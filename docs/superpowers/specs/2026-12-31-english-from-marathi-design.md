@@ -1,6 +1,7 @@
-# Nemka (नेमका): design
+# Arthaat (अर्थात): design
 
-Named on 2026-12-31 by the user; earlier working name: Roj English. नेमका means exact. Line: "Say exactly what you mean."
+Named on 2026-12-31 by the user; earlier names: Roj English, then Nemka for a short while. अर्थात means "that is to say" and
+contains अर्थ, meaning. Line: "Say exactly what you mean."
 
 ← Back to [project notes](../../../NOTES.md)
 

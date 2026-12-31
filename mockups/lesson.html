@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nemka: Place decides meaning</title>
+<title>Arthaat: Place decides meaning</title>
 <link rel="stylesheet" href="day-1.css">
 <link rel="stylesheet" href="lesson.css">
 </head>
@@ -407,7 +407,7 @@ function drawPane(current) {
   chapters.forEach(([title, parts], i) => { const row = el('li', i ? '' : 'is-now'); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${parts} parts`)); book.append(row); });
   const head = (mr, en) => { const h = inMr('h2', '', mr), note = el('span', '', en); note.lang = 'en'; h.append(note); return h; };
   const scrolled = pane.scrollTop;
-  const home = el('a', 'name', 'Nemka '); home.href = '../'; home.append(inMr('b', '', 'नेमका'));
+  const home = el('a', 'name', 'Arthaat '); home.href = '../'; home.append(inMr('b', '', 'अर्थात'));
   pane.replaceChildren(home, el('p', '', `Chapter 1, lesson 1: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All chapters'), book);
   pane.scrollTop = scrolled;
   $('b', menu).textContent = current === 'revision' ? 'Revision' : at < 0 ? 'Lesson 1' : `Lesson 1: part ${at + 1} of ${pages.length}`;

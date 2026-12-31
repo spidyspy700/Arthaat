@@ -1,4 +1,4 @@
-# Nemka (नेमका)
+# Arthaat (अर्थात)
 
 ← Back to [area](../CLAUDE.md) · Index: [PROJECTS.md](../../docs/PROJECTS.md)
 
@@ -58,7 +58,7 @@ Work is on branch `week-1`.
   (now twelve chapters, still 60 portions), phrasal verbs, prepositions of time and place, "I wish", "used to".
 - 2026-12-31 — Tone: never suggest that learners don't know English; it's a tool to become advanced through their own language
   (user). Lesson 1.1 was raised to the middle level with 8 words, and later lessons follow it (user's yes).
-- 2026-12-31 — Name: Nemka (user's choice over Dhaga and Arthaat), with "Say exactly what you mean." The folder, the preview
+- 2026-12-31 — Name: Arthaat (user's final choice; Nemka was used briefly, Dhaga was the third idea), with "Say exactly what you mean." The folder, the preview
   name `roj-english` and the saved-progress key `roj-lesson-1-1` keep the old name on purpose. Before going public: check web
   addresses and trademarks; only a quick web search has been done.
 
