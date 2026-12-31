@@ -39,7 +39,7 @@ MISSING = """<!DOCTYPE html>
 
 def files():
     yield 'index.html'
-    yield from ('mockups/lesson.html', 'mockups/day-1.css', 'mockups/lesson.css', 'mockups/start.css')
+    yield from ('mockups/lesson.html', 'mockups/day-1.css', 'mockups/lesson.css', 'mockups/start.css', 'mockups/menu.css')
     for folder, pattern in (('js', '*.js'), ('fonts', '*')):
         yield from (p.relative_to(ROOT).as_posix() for p in sorted((ROOT / folder).glob(pattern)))
     for lesson in LESSONS:

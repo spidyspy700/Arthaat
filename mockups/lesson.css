@@ -3,11 +3,9 @@
 .steps a { min-height: 44px; }
 aside h2 span { margin-left: 6px; color: var(--quiet); font: 400 14.5px/1.4 var(--teach); }
 .steps a { grid-template-columns: 1fr 16px; }
-.chapters li { grid-template-columns: 1fr auto; gap: 12px; }
 /* one piece for each line in the contents */
 .bar { display: flex; gap: 4px; height: 4px; background: none; }
 .bar span { flex: 1; background: var(--line); }
-.chapters .is-now { color: var(--ink); font-weight: 600; }
 .section + .lead { margin-top: 6px; }
 .section + .examples { margin-top: 8px; }
 
@@ -79,7 +77,6 @@ summary { min-height: 44px; padding: 9px 0; font-weight: 600; cursor: pointer; }
 
 /* the Marathi meaning is part of the lesson, not a footnote */
 .examples [lang="mr"] { font-size: 18.5px; }
-.chapters li { align-items: baseline; }
 .answers .hear { grid-area: auto; }
 .head + .ask, .lead + .ask, .notice + .ask { margin-top: 30px; }
 
@@ -104,10 +101,6 @@ aside a.name:hover { text-decoration: underline; text-underline-offset: 5px; }
   .words8 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; }
 }
 .name b, .mast b { margin-left: 4px; color: var(--spot-text); font-size: .82em; font-weight: 500; }
-.later .part { display: block; padding: 2px 0 6px 14px; font-weight: 400; }
-.part a { display: inline-block; padding: 3px 0; color: var(--quiet); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
-.part a:hover, .part a[aria-current] { color: var(--ink); }
-.part a[aria-current] { font-weight: 600; text-decoration: none; }
 
 /* what a lesson teaches, the sentence each step is about, and what to take away */
 .title-mr { margin-top: 12px; font: 600 21px/1.6 "Noto Serif Deva", serif; }
@@ -124,7 +117,6 @@ aside a.name:hover { text-decoration: underline; text-underline-offset: 5px; }
 .takeaway p { font: 400 22px/1.4 var(--book); }
 .takeaway p[lang="mr"] { margin-top: 4px; font: 500 18.5px/1.7 "Noto Serif Deva", serif; }
 .letter--plain p:first-child { font: inherit; }
-.later .half { display: block; padding: 12px 0 4px; color: var(--ink); font-size: 14.5px; font-weight: 600; }
 .model { display: grid; gap: 4px; max-width: 66ch; margin-top: 20px; padding: 18px 0 20px; border-block: 1px solid var(--line); }
 .model__mr { font: 500 20px/1.6 "Noto Serif Deva", serif; }
 .model__en { font: 400 clamp(25px, 4.4cqi, 32px)/1.3 var(--book); text-wrap: balance; }

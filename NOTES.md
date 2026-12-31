@@ -148,3 +148,7 @@ changed after recording, so its Listen button is hidden until then. If its model
   sample is right.
 - 2026-12-31 — Grammar lessons must be detailed, so the site is not a waste of time. Lesson rules in the plan
   changed to match: 8-12 rule screens with reasons, exceptions and common mistakes.
+
+## The menu of all lessons (built 2027-01-01)
+
+"All lessons" is on every page and opens one menu: five groups (`groups` in `js/course.js`), each with its chapters and lessons. `js/menu.js` draws it, `mockups/menu.css` styles it, and the start page's "See all 60 lessons" uses the same list. The side panel holds only this lesson's pages, revision, and the previous and next lesson. Lesson numbers and order didn't change.

@@ -1,15 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { chapters, halves, lessonNumber, lessonRange } from '../js/course.js';
+import { chapters, groups, lessonNumber, lessonRange } from '../js/course.js';
 
 test('fourteen chapters add up to sixty parts, grammar first, and each says what it is for', () => {
   assert.equal(chapters.length, 14);
-  const [grammar, situations] = halves.map(([, , from]) => from - 1);
-  assert.equal(grammar, 0);
-  assert.equal(chapters.slice(0, situations).reduce((sum, [, parts]) => sum + parts, 0), 42);
+  assert.equal(chapters.slice(0, 9).reduce((sum, [, parts]) => sum + parts, 0), 42);
   assert.equal(chapters.reduce((sum, [, parts]) => sum + parts, 0), 60);
   for (const [title, , does, mr] of chapters) assert.ok(title && does && mr, title);
+});
+
+test('the menu has five groups in course order, and situations start a group of their own', () => {
+  const firsts = groups.map(([, , from]) => from);
+  assert.deepEqual(firsts, [1, 4, 7, 10, 13]);
+  for (const [title, mr] of groups) assert.ok(title && /[\u0900-\u097f]/.test(mr), title);
+});
+
+test('every page can open the menu', () => {
+  for (const file of ['index.html', 'mockups/lesson.html']) assert.match(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'), /data-menu/, file);
 });
 
 test('lessons are numbered straight through the course, so no number is used twice', () => {

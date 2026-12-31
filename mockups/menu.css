@@ -1,0 +1,63 @@
+/* The menu of all lessons, and the bar that opens it. */
+.all { flex: none; min-height: 44px; padding: 6px 14px; border: 1px solid var(--ink); border-radius: 6px; background: var(--paper); font-weight: 600; font-size: 16px; }
+.all:hover { background: var(--wash); }
+.all [lang="mr"] { margin-right: 5px; }
+
+.menu { width: min(920px, 100%); max-width: none; height: 100dvh; max-height: none; margin: 0 auto; padding: 0 0 40px; border: 0; background: var(--paper); color: var(--ink); overflow-y: auto; overscroll-behavior: contain; }
+.menu::backdrop { background: rgb(42 36 32 / .45); }
+.menu__top { position: sticky; z-index: 1; top: 0; display: flex; justify-content: space-between; align-items: center; min-height: 60px; padding: 6px 26px; border-bottom: 2px solid var(--ink); background: var(--tint); }
+.menu__top h2 { font-size: 23px; font-weight: 600; }
+.menu__top h2 span { font: 400 16px/1.4 var(--teach); }
+.menu__next { display: flex; flex-wrap: wrap; gap: 0 8px; margin: 18px 26px 0; padding: 12px 16px; border-radius: 6px; background: var(--wash); color: inherit; text-decoration: none; }
+.menu__next b { text-decoration: underline; text-underline-offset: 4px; }
+.menu .book { padding: 0 26px; }
+
+.book__group { padding: 22px 0 14px; border-bottom: 1px solid var(--line); }
+.book__group:last-child { border-bottom: 0; }
+.book__head h3 { font-size: 20px; font-weight: 600; line-height: 1.5; }
+.book__range { color: var(--quiet); font-size: 15px; }
+.menu .book__chapter, .path .book__chapter { margin: 0; padding: 0; border: 0; }
+.book__chapter summary { display: flex; justify-content: space-between; align-items: center; gap: 14px; min-height: 48px; padding: 8px 0; cursor: pointer; list-style: none; }
+.book__chapter summary::-webkit-details-marker { display: none; }
+.book__chapter summary::before { content: ""; flex: none; width: 8px; height: 8px; margin: 0 3px; border: solid var(--spot-text); border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform .15s; }
+.book__chapter[open] summary::before { transform: rotate(45deg); }
+.book__chapter summary:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.book__name { flex: 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; line-height: 1.45; }
+.book__name b { font-weight: 600; }
+.book__name span { color: var(--quiet); font-size: 16px; }
+.book__count { flex: none; color: var(--quiet); font-size: 15px; }
+.book__chapter ul { margin: 0 0 12px 28px; }
+.book__chapter a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 10px; border-radius: 4px; scroll-margin: 80px 0; color: inherit; line-height: 1.4; text-decoration: none; }
+.book__chapter a:hover { background: var(--wash); }
+.book__chapter a[aria-current] { background: var(--tint); font-weight: 600; }
+.book__number { flex: none; width: 26px; color: var(--quiet); }
+.book__chapter a[aria-current] .book__number { color: inherit; }
+.book__chapter em { margin-left: 10px; color: var(--spot-text); font-size: 15px; font-style: normal; font-weight: 400; }
+.book svg { flex: none; width: 14px; height: 14px; margin-left: auto; fill: none; stroke: var(--spot-text); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 760px) { .book__group { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 28px; } .book__head { padding-top: 8px; } }
+@media (max-width: 599px) { .menu__top, .menu .book { padding-left: 18px; padding-right: 18px; } .menu__next { margin-left: 18px; margin-right: 18px; } .book__chapter ul { margin-left: 8px; } }
+@media (prefers-reduced-motion: reduce) { .book__chapter summary::before { transition: none; } }
+
+/* Lesson pages: a bar on a phone, and the head of the side panel on anything wider. */
+.topbar { display: flex; align-items: center; gap: 10px; position: sticky; z-index: 2; top: 0; min-width: 0; padding: 4px 18px 4px 0; border-bottom: 2px solid var(--ink); background: var(--tint); }
+.topbar #menu { position: static; display: block; flex: 1; min-width: 0; min-height: 48px; padding: 4px 0 4px 18px; border: 0; background: none; line-height: 1.3; }
+.topbar #menu b, .topbar #menu span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topbar #menu span { font-size: 14.5px; }
+aside .all { display: none; }
+.nearby { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.nearby a { display: block; padding: 8px 0; color: inherit; font-size: 15.5px; line-height: 1.4; text-decoration: none; }
+.nearby a span { display: block; color: var(--quiet); font-size: 14.5px; }
+.nearby a:hover b, .nearby a:focus-visible b { text-decoration: underline; text-underline-offset: 4px; }
+.nearby b { font-weight: 600; }
+@media (min-width: 600px) {
+  .topbar { display: none; }
+  .side__top { position: sticky; z-index: 1; top: -22px; margin: -22px -18px 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); background: var(--index); }
+  aside .side__top a.name { margin: 0 0 12px; }
+  aside .all { display: block; width: calc(100% - 36px); margin: 0 18px; }
+}
+
+/* Start page */
+.mast__go { display: flex; align-items: center; gap: 12px; }
+.path .book { border-top: 1px solid #dfc9a3; }
+.path .book__group { border-color: #ead9ba; }
+@media (max-width: 599px) { .mast .all [lang="mr"] { display: none; } .is-past .mast > p { display: none; } .is-past .mast__go { flex: 1; justify-content: space-between; } body:not(.is-past) .mast .button { display: none; } }

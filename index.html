@@ -8,9 +8,10 @@
 <link rel="stylesheet" href="mockups/day-1.css">
 <link rel="stylesheet" href="mockups/lesson.css">
 <link rel="stylesheet" href="mockups/start.css">
+<link rel="stylesheet" href="mockups/menu.css">
 </head>
 <body>
-<header class="mast"><p>Arthaat <b lang="mr">अर्थात</b></p><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a></header>
+<header class="mast"><p>Arthaat <b lang="mr">अर्थात</b></p><div class="mast__go"><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a><button class="all" type="button" data-menu><span lang="mr">सर्व धडे</span>All lessons</button></div></header>
 
 <main id="main">
   <section class="film" id="film" hidden aria-label="One day, four thoughts">
@@ -46,7 +47,7 @@
     <h2 id="path-title">Where 60 lessons can take you</h2>
     <p class="path__lead">One lesson takes about half an hour. One a day gets you to the end in two months.</p>
     <ol id="miles"></ol>
-    <details class="fold"><summary>See all 60 lessons</summary><ol class="toc" id="toc"></ol></details>
+    <details class="fold"><summary>See all 60 lessons</summary><div id="toc"></div></details>
   </section>
 
   <section class="ask-us">
@@ -70,9 +71,10 @@
 <script type="module">
 import { drawing, scene } from './js/art.js';
 import { $, el, inMr } from './js/ui.js';
-import { chapters, halves, lessonNumber, lessonRange, lessons } from './js/course.js';
+import { lessonNumber, lessons } from './js/course.js';
 import { film } from './js/film.js';
 import { localDate } from './js/progress.js';
+import { contents, lessonMenu } from './js/menu.js';
 import { nextUp, readStore } from './js/shelf.js';
 import { milestones, nextMilestone } from './js/story.js';
 
@@ -138,20 +140,9 @@ let from = 0, long = 0;
 const follow = () => { const h = Math.max(0, Math.min(long, scrollY + innerHeight * 0.62 - from)); if (cord.lastChild) cord.lastChild.style.clipPath = `inset(0 -20px ${long - h}px -20px)`; };
 addEventListener('scroll', follow, { passive: true }); addEventListener('resize', cordFor); document.fonts.ready.then(cordFor);
 
-chapters.forEach(([title, , does, mr], i) => {
-  const half = halves.find(([, , from]) => from === i + 1);
-  if (half) { const row = el('li', 'toc__half'); row.append(el('h3', '', half[0]), inMr('p', '', half[1])); $('#toc').append(row); }
-  const li = el('li');
-  li.append(el('h3', '', title), el('span', '', `Lessons ${lessonRange(i).join('–')}`), inMr('p', 'toc__mr', mr), el('p', '', does));
-  const ready = lessons.filter((l) => l.id.startsWith(`${i + 1}-`));
-  if (ready.length) {
-    const list = el('ul', 'toc__lessons');
-    for (const l of ready) { const row = el('li'), a = el('a', '', `Lesson ${lessonNumber(l.id)}: ${l.title}`); a.href = page(l.id); row.append(a); list.append(row); }
-    li.append(list);
-  }
-  $('#toc').append(li);
-});
-$('#ready').textContent = `All ${lessons.length}. Start with lesson 1, or open any lesson from the list above.`;
+$('#toc').append(contents({ stores, open: next.id, page }));
+lessonMenu({ stores, page, next: () => ({ id: next.id, href: page(next.id, hash), label: hash ? 'Today’s revision:' : 'Next for you:', title: `${n}. ${name}` }) });
+$('#ready').textContent = `All ${lessons.length}. Start with lesson 1, or open any lesson from “All lessons” at the top.`;
 </script>
 </body>
 </html>

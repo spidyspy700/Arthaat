@@ -158,21 +158,6 @@ html.cover body { display: block; }
 .fold > p { max-width: 62ch; padding-bottom: 20px; }
 .fold > p[lang="mr"] { font-size: 18px; line-height: 1.75; }
 .path .fold { border-top: 1px solid #dfc9a3; }
-.toc { display: grid; padding-bottom: 26px; }
-.toc li { display: grid; align-content: start; grid-template-columns: 1fr auto; gap: 0 10px; align-items: baseline; padding: 13px 0; border-top: 1px solid #ead9ba; }
-.toc h3 { font: 400 21px/1.35 var(--book); }
-.toc p { grid-column: 1 / -1; color: var(--quiet); font-size: 16px; }
-.toc span:last-of-type { color: var(--quiet); font-size: 15px; }
-.toc .toc__lessons { grid-column: 1 / -1; margin-top: 4px; }
-.toc .toc__lessons li { display: block; padding: 0; border: 0; }
-.toc__lessons a, .plainlink { color: inherit; text-underline-offset: 4px; }
-.toc__lessons a { display: inline-block; padding: 9px 0; font-size: 16px; }
-.toc .toc__mr { color: var(--ink); font: 500 17px/1.6 "Noto Serif Deva", serif; }
-.toc .toc__half { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; grid-column: 1 / -1; padding-top: 26px; }
-.toc .toc__half h3 { font-size: 25px; }
-.toc .toc__half p { font: 500 18px/1.6 "Noto Serif Deva", serif; }
-@media (min-width: 760px) { .toc { grid-template-columns: 1fr 1fr; column-gap: 44px; } }
-@media (max-width: 759px) { .toc li > p:not([lang]) { display: none; } }
 
 .cover .fold { margin: 0; }
 .ask-us { display: grid; gap: 26px; padding: clamp(56px, 8vw, 100px) max(20px, 7vw); }
@@ -186,3 +171,5 @@ html.cover body { display: block; }
 /* the page for a wrong address */
 .go { margin-top: 26px; }
 .page { max-width: 1080px; margin: 0 auto; }
+
+.plainlink { color: inherit; text-underline-offset: 4px; }

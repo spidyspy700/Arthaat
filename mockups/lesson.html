@@ -6,10 +6,11 @@
 <title>Arthaat: lesson</title>
 <link rel="stylesheet" href="day-1.css">
 <link rel="stylesheet" href="lesson.css">
+<link rel="stylesheet" href="menu.css">
 </head>
 <body>
-<button id="menu" type="button" aria-expanded="false" aria-controls="lessons"><b></b><span>Contents</span></button>
-<aside id="lessons" aria-label="Contents"></aside>
+<div class="topbar"><button id="menu" type="button" aria-expanded="false" aria-controls="lessons"><b></b><span>Show this lesson’s pages</span></button><button class="all" type="button" data-menu>All lessons</button></div>
+<aside id="lessons" aria-label="This lesson"></aside>
 <div class="page"><main tabindex="-1"></main></div>
 <script type="module">
 // Shows any lesson: lesson.html?lesson=1-2. The words live in lessons/*.json; marking and revision dates use the app's real code.
@@ -18,8 +19,9 @@ import { mark } from '../js/marking.js';
 import { nextSteps, ownTurn, threeWays } from '../js/chapter-test.js';
 import { nextMilestone } from '../js/story.js';
 import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/progress.js';
-import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
+import { chapters, lessonNumber, lessons } from '../js/course.js';
 import { allDue, blank, firstWords, keepFirst, nextUp, readStore, storeKey } from '../js/shelf.js';
+import { lessonMenu } from '../js/menu.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
 
 const asked = new URLSearchParams(location.search).get('lesson');
@@ -550,7 +552,7 @@ function bar(text, steps, at) {
 }
 const tick = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="m2 7.6 3.4 3.4L12 3.4"/></svg>';
 function drawPane(current) {
-  const at = pages.findIndex((p) => p.id === current), list = el('ol', 'steps'), book = el('ol', 'later chapters'), rev = el('ol', 'steps');
+  const at = pages.findIndex((p) => p.id === current), list = el('ol', 'steps'), near = el('nav', 'nearby'), rev = el('ol', 'steps');
   pages.forEach((p, i) => {
     const li = el('li'), a = el('a'), name = el('span', '', p.menu), done = store.done.includes(p.id);
     a.href = `#${p.id}`;
@@ -562,25 +564,25 @@ function drawPane(current) {
   });
   const li = el('li'), a = el('a'); a.href = '#revision'; if (current === 'revision') a.setAttribute('aria-current', 'step');
   a.append(el('span', '', '5-minute revision')); li.append(a); rev.append(li);
-  chapters.forEach(([title], i) => {
-    const half = halves.find(([, , from]) => from === i + 1);
-    if (half) book.append(el('li', 'half', half[0]));
-    const row = el('li', i + 1 === lesson.chapter ? 'is-now' : ''); row.append(el('span', '', title), el('span', '', lessonRange(i).join('–'))); book.append(row);
-    for (const l of lessons.filter((x) => x.id.startsWith(`${i + 1}-`))) {
-      const li = el('li', 'part'), a = el('a', '', `${lessonNumber(l.id)}. ${l.title}`); a.href = `?lesson=${l.id}`;
-      if (l.id === here) a.setAttribute('aria-current', 'page');
-      li.append(a); book.append(li);
-    }
-  });
+  near.setAttribute('aria-label', 'Other lessons');
+  for (const [word, l] of [['Previous lesson', lessons[ids.indexOf(here) - 1]], ['Next lesson', lessons[ids.indexOf(here) + 1]]]) {
+    if (!l) continue;
+    const a = el('a'); a.href = `?lesson=${l.id}`; a.append(el('span', '', word), el('b', '', `${lessonNumber(l.id)}. ${l.title}`)); near.append(a);
+  }
   const head = (mr, en) => { const h = inMr('h2', '', mr), note = el('span', '', en); note.lang = 'en'; h.append(note); return h; };
   const scrolled = pane.scrollTop;
   const front = el('a', 'name', 'Arthaat '); front.href = '../'; front.append(inMr('b', '', 'अर्थात'));
-  pane.replaceChildren(front, el('p', '', `Lesson ${number}: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All lessons'), book);
+  const top = el('div', 'side__top'), all = button('', 'all', () => openMenu()); all.append(inMr('span', '', 'सर्व धडे'), 'All lessons'); top.append(front, all);
+  pane.replaceChildren(top, el('p', '', `Lesson ${number}: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, near);
   pane.scrollTop = scrolled;
   $('b', menu).textContent = current === 'revision' ? 'Revision' : `Lesson ${number}: ${lesson.title}`;
   openPane(false);
 }
-function openPane(open) { pane.classList.toggle('is-open', open); menu.setAttribute('aria-expanded', open); $('span', menu).textContent = open ? 'Close' : 'Contents'; }
+function openPane(open) { pane.classList.toggle('is-open', open); menu.setAttribute('aria-expanded', open); $('span', menu).textContent = open ? 'Close' : 'Show this lesson’s pages'; }
+const openMenu = lessonMenu({ stores, here, page: (id) => `?lesson=${id}`, next: () => {
+  const { kind, id } = nextUp(ids, stores, today), hash = { revise: '#revision', mistakes: '#revision-mistakes' }[kind] ?? '';
+  return { id, href: `?lesson=${id}${hash}`, label: hash ? 'Today’s revision:' : 'Next for you:', title: `${lessonNumber(id)}. ${lessons.find((l) => l.id === id).title}` };
+} });
 menu.onclick = () => openPane(!pane.classList.contains('is-open'));
 pane.onclick = (event) => { if (event.target.closest('[aria-current="step"]')) openPane(false); };
 addEventListener('keydown', (event) => { if (event.key === 'Escape' && pane.classList.contains('is-open')) { openPane(false); menu.focus(); } });

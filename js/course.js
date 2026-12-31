@@ -16,8 +16,14 @@ export const chapters = [
   ['Following serials and songs', 2, 'Follow fast, everyday English, and what idioms really mean.', 'सीरियल आणि गाणी'],
   ['Style and humour', 2, 'Be brief, be exact and, when the moment is right, be funny.', 'शैली आणि विनोद'],
 ];
-// The two halves of the course: name, Marathi name, first chapter.
-export const halves = [['First, grammar', 'आधी व्याकरण', 1], ['Then, situations', 'मग प्रत्यक्ष वापर', 10]];
+// The five groups of the menu, in the order of the course: name, Marathi name, first chapter.
+export const groups = [
+  ['Build your sentence', 'वाक्य घडवा', 1],
+  ['Be exact', 'नेमकं सांगा', 4],
+  ['Say more in one sentence', 'एका वाक्यात जास्त सांगा', 7],
+  ['Write and speak with people', 'लोकांशी संवाद', 10],
+  ['Enjoy it and be witty', 'मजा घ्या, मजा आणा', 13],
+];
 
 // The lessons that are ready, in order. An id is chapter-lesson. Drafts wait in lessons/drafts/.
 export const lessons = [
