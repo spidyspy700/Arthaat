@@ -143,7 +143,7 @@ const [go, where, hash = ''] = {
   start: [`Start lesson ${n}`, next.id === ids[0] ? 'Free, with no sign-up.' : `Lesson ${n - 1} is done. This one takes about half an hour.`],
   continue: [`Continue lesson ${n}`, 'It opens where you stopped.'],
   revise: ['Start today’s revision', `Five minutes on lesson ${n}.`, '#revision'],
-  mistakes: ['Start today’s revision', 'A few questions from earlier are back.', '#revision-mistakes'],
+  mistakes: ['Start today’s revision', 'A few questions you missed earlier are back, so you can try them again.', '#revision-mistakes'],
   again: [`Open lesson ${n} again`, 'You’ve finished every lesson that’s ready.'],
 }[next.kind];
 $('#where').textContent = where;

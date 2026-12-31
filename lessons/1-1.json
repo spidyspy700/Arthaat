@@ -257,7 +257,7 @@
         {
           "en": "Rohan and two people from his team checked every figure in the report.",
           "add": "every figure in",
-          "note": "Now the “thing” is longer too. The order hasn’t moved.",
+          "note": "Now the “thing” is longer too. The order is still the same.",
           "mr": "रोहन आणि त्याच्या टीममधल्या दोघांनी रिपोर्टमधला प्रत्येक आकडा तपासला."
         }
       ]
@@ -553,7 +553,7 @@
         {
           "wrong": "We have sent already the invoice.",
           "right": "We have already sent the invoice.",
-          "why": "It goes right after the helper, “have”.",
+          "why": "“Already” goes right after the helper, “have”.",
           "mr": "आम्ही इन्व्हॉइस आधीच पाठवलं आहे."
         },
         {
@@ -577,7 +577,7 @@
             },
             {
               "text": "I’ve already booked the tickets.",
-              "reason": "It goes right after the helper, “have”."
+              "reason": "“Already” goes right after the helper, “have”."
             },
             {
               "text": "Already I’ve booked the tickets.",
@@ -702,7 +702,7 @@
       "Rohan had been in his first job for four days when he was asked, at the last minute, to announce the result of the office cricket final. He was tired, he was in a hurry, and he translated straight from Marathi: “Accounts team Sales team yesterday defeated.”",
       "In his head, the sentence made perfect sense. In Marathi, it would have made sense to everyone. But Leena from HR, who hadn’t seen the match, read the first name, noticed the word “defeated”, assumed the rest, and ordered a cake.",
       "The cake arrived at four o’clock. It said, “Well played, Accounts!”",
-      "The Accounts team, who had lost by ninety runs, looked at it for a long time. Then their captain, a man known for checking every bill twice, picked up the knife and said that it would be rude to question the paperwork.",
+      "The Accounts team, who had lost by ninety runs, looked at it for a long time. Then their captain, a man known for checking every bill twice, picked up the knife and said that it would be rude to question a cake.",
       "Isha from the content team sat down beside Rohan. “In Marathi, one little -ला would have saved you,” she pointed out. “In English, all you have is the order.”",
       "Rohan sent a correction: “The Sales team defeated the Accounts team yesterday.” It was clear, it was correct, and it was far too late. There was no cake left."
     ],
@@ -714,10 +714,6 @@
       [
         "by ninety runs",
         "नव्वद धावांनी"
-      ],
-      [
-        "paperwork",
-        "कागदपत्रं"
       ],
       [
         "far too late",
@@ -733,7 +729,7 @@
         "options": [
           {
             "text": "The Sales team won.",
-            "reason": "He was thinking: अकाउंट्स टीमला सेल्स टीमने काल हरवलं. The -ला and -ने were lost on the way."
+            "reason": "He was thinking: अकाउंट्स टीमला सेल्स टीमने काल हरवलं. English has no -ला or -ने, so his meaning was lost."
           },
           {
             "text": "The Accounts team won.",
@@ -764,7 +760,7 @@
       {
         "id": "d3",
         "type": "choose",
-        "ask": "What does the captain really mean?",
+        "ask": "The captain says that it would be rude to question a cake. What does he really mean?",
         "correct": 2,
         "options": [
           {
@@ -772,17 +768,17 @@
             "reason": "They lost by ninety runs. He knows."
           },
           {
-            "text": "He wants Leena to check the papers.",
-            "reason": "He wants the opposite. If she checks, there’s no cake."
+            "text": "He wants Leena to correct the words on the cake.",
+            "reason": "He wants the opposite. If she corrects it, the cake goes to the Sales team."
           },
           {
             "text": "He knows it’s a mistake, and he wants the cake anyway.",
-            "reason": "He hides a greedy idea behind polite, serious words. That’s the joke."
+            "reason": "He wants the cake, but he makes it sound like good manners. That’s the joke."
           }
         ]
       }
     ],
-    "jokeMr": "हा माणूस प्रत्येक बिल दोनदा तपासतो. पण फुकटचा केक समोर आल्यावर म्हणतो, “कागदपत्रांवर शंका घेणं बरं दिसत नाही.” गंभीर चेहऱ्याने केलेल्या अशा विनोदाला इंग्रजीत “deadpan” म्हणतात. हसू न येता बोललं, की जास्त हसू येतं."
+    "jokeMr": "हा माणूस प्रत्येक बिल दोनदा तपासतो. पण फुकटचा केक समोर आल्यावर म्हणतो, “केकवर शंका घेणं बरं दिसत नाही.” गंभीर चेहऱ्याने केलेल्या अशा विनोदाला इंग्रजीत “deadpan” म्हणतात. सांगणारा हसत नाही, म्हणून ऐकणाऱ्याला जास्त हसू येतं."
   },
   "words": {
     "menu": "Eight word partners",
@@ -820,11 +816,11 @@
         "place": "the story",
         "seen": "assumed the rest",
         "example": "I assumed that the meeting was online.",
-        "pair": "In Marathi, you “hold” it: गृहीत धरतो. English has one word, “assume”."
+        "pair": "गृहीत धरतो is two words. English has one: “assume”."
       },
       {
         "en": "known for",
-        "mr": "त्यासाठी ओळखला जाणारा",
+        "mr": "एखाद्या गोष्टीसाठी ओळखला जाणारा",
         "place": "the story",
         "seen": "a man known for checking",
         "example": "Our college is known for its library.",
@@ -834,7 +830,7 @@
         "en": "question a bill",
         "mr": "एखाद्या गोष्टीवर शंका घेणं",
         "place": "the story",
-        "seen": "question the paperwork",
+        "seen": "question a cake",
         "example": "Nobody questioned the final figure.",
         "pair": "In Marathi, शंका घेतो. In English, you question it. You don’t “take a doubt”."
       },
@@ -922,11 +918,11 @@
           },
           {
             "text": "I felt that Sameer had booked the room.",
-            "reason": "People will understand, but it sounds like a mood."
+            "reason": "“Felt” is for a feeling. Here, you believed something without checking it."
           },
           {
             "text": "I assumed that Sameer had booked the room.",
-            "reason": "गृहीत धरलं: you took it as true without checking. It also admits the mistake politely."
+            "reason": "गृहीत धरलं: you took it as true without checking. It also admits that you never checked."
           }
         ]
       }
@@ -940,7 +936,7 @@
     "versions": [
       {
         "name": "College",
-        "task": "Write about your college week: something a friend or a teacher did, something you did (with a place and a time), and something you usually or already do.",
+        "task": "Write about your college week: something a friend or a teacher did, something you did (with a place and a time), and something you usually do or have already done.",
         "model": [
           "Our team finished the survey.",
           "I presented the results in the seminar hall on Tuesday.",
@@ -949,7 +945,7 @@
       },
       {
         "name": "Work",
-        "task": "Write about your work week: something a colleague did, something you did (with a place and a time), and something you usually or already do.",
+        "task": "Write about your work week: something a colleague did, something you did (with a place and a time), and something you usually do or have already done.",
         "model": [
           "My manager approved the budget.",
           "We discussed the new design in the office on Wednesday.",

@@ -295,7 +295,7 @@ const lessonSteps = [
 const revisionSteps = [
   { id: 'revision', label: 'Revision 1 of 3', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map((r) => recall(r))] },
   { id: 'revision-fresh', label: 'Revision 2 of 3', title: 'The same three things in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
-  { id: 'revision-mistakes', label: 'Revision 3 of 3', title: 'A few questions from earlier', lead: 'These are the ones worth a second look.', body: oldMistakes },
+  { id: 'revision-mistakes', label: 'Revision 3 of 3', title: 'A few questions from earlier', lead: 'You missed these the first time. Try them again.', body: oldMistakes },
 ];
 
 // What the lesson teaches, on one page: each point with its own sentence.
@@ -350,7 +350,7 @@ function reading() {
   joke.append(inMr('p', '', lesson.read.jokeMr));
   more.append(el('summary', '', 'Where’s the joke? Answer the questions first.'), joke);
   const listen = [];
-  if (sounds?.story) { const b = button('Listen to the story', 'button', () => play(b, sounds.story)); b.dataset.name = 'Listen to the story'; const row = el('div', 'storyplay'); row.append(b); listen.push(row); }
+  if (sounds?.story && sounds.storyText === lesson.read.story.join('\n')) { const b = button('Listen to the story', 'button', () => play(b, sounds.story)); b.dataset.name = 'Listen to the story'; const row = el('div', 'storyplay'); row.append(b); listen.push(row); }
   return [...listen, story, section('शब्दार्थ', 'Meanings'), gloss, section('स्वाध्याय', 'Exercises'), ...lesson.read.ask.map((q) => question(q)), more];
 }
 function wordsPage() {
@@ -373,7 +373,7 @@ function oneMinute() {
 }
 function oldMistakes() {
   const due = allDue(everyone(), revisionDay()).map((m) => [m.lesson, find(m)]).filter(([, q]) => q);
-  if (!due.length) return [el('p', 'lead', 'Nothing is due today. Mistakes from your lessons will appear here on the day they’re due.')];
+  if (!due.length) return [el('p', 'lead', 'There’s nothing to revise today. Questions you miss will come back here, a day or more later.')];
   return due.map(([from, q]) => (q.answer ? recall(q, from) : question(q, { review: true, from })));
 }
 function finishLesson() { if (!store.finishedOn) { store.finishedOn = today; } if (!store.done.includes('minute')) store.done.push('minute'); save(); }
