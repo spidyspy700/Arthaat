@@ -18,7 +18,8 @@ syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
   No basic grammar — the user already has good English.
 
 ## Next steps
-**Resume here:** get the user's verdict on the clickable Day 1 preview (`mockups/day-1.html`), then revise the plan's Tasks 5-8 and start Task 2.
+**Resume here:** PAUSED by the user (Tasks 1-3 of the plan are done). Get their yes on the clickable Day 1
+preview (`mockups/day-1.html`), then start Task 4.
 
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and 60-day syllabus
