@@ -14,7 +14,8 @@ html.cover body { display: block; }
 /* ---------- the film ---------- */
 .film { position: relative; height: 640svh; }
 .film__stage { position: sticky; top: 60px; height: calc(100svh - 60px); overflow: hidden; background: var(--paper); }
-.film__skip { position: absolute; z-index: 7; bottom: 12px; left: max(20px, 5vw); padding: 10px 14px; border-radius: 5px; background: #fffaf0e6; color: var(--ink); font-size: 16px; text-underline-offset: 4px; }
+.film__skip { position: absolute; z-index: 7; bottom: 12px; left: max(20px, 5vw); padding: 10px 14px; border: 1.5px solid var(--ink); border-radius: 5px; background: #fffdf8; color: var(--ink); font-size: 16px; font-weight: 600; text-decoration: none; }
+.film__skip:hover { background: var(--tint); }
 .film__sky { position: absolute; inset: 0; }
 .film__sky--morning { background: linear-gradient(var(--paper) 30%, var(--wash)); }
 .film__sky--evening { opacity: 0; background: linear-gradient(var(--wash) 10%, #f7dfb7 62%, #efc07c); }
@@ -51,13 +52,15 @@ html.cover body { display: block; }
 .hero p + p { margin-top: 14px; }
 .hero .hero__mr { font: 500 clamp(19px, 1.75vw, 25px)/1.65 "Noto Serif Deva", serif; }
 .hero__cue, .hero p.hero__cue { color: #5b4f43; font-size: 16px; }
-.say__where { color: #5b4f43; font-size: 17px; line-height: 1.45; }
-.say__mr { margin-top: 6px; font: 600 clamp(23px, 2.3vw, 34px)/1.5 "Noto Serif Deva", serif; text-wrap: balance; }
+.say__when { color: var(--spot-text); font-size: 17px; font-weight: 600; line-height: 1.45; }
+.say__where { font-size: 18px; line-height: 1.45; }
+.say__lead { margin-top: 12px; color: #5b4f43; font: 500 17px/1.6 "Noto Serif Deva", serif; }
+.say__mr { margin-top: 0; font: 600 clamp(23px, 2.3vw, 34px)/1.5 "Noto Serif Deva", serif; text-wrap: balance; }
 .say__en { position: relative; }
 .say__ask { position: absolute; font: 500 19px/1.6 "Noto Serif Deva", serif; color: var(--spot-text); }
 .say__line { font: 400 clamp(29px, 3.5vw, 52px)/1.14 var(--book); letter-spacing: -.008em; text-wrap: balance; }
 .say__line .w { display: inline-block; }
-.say__you { margin-top: 10px; color: var(--spot-text); font-size: 17px; font-weight: 600; }
+.say__you { margin-top: 10px; color: #7d3f08; font-size: 17px; font-weight: 600; }
 @media (min-width: 760px) {
   .film { height: 760svh; }
   .hero, .say { grid-template-columns: 1.15fr 1fr; gap: 0 6vw; padding: clamp(24px, 6svh, 64px) max(24px, 5vw) 0; }
@@ -67,7 +70,9 @@ html.cover body { display: block; }
 }
 @media (min-width: 760px) and (min-height: 560px) { .film__world, .film__clip, .film__far.film__art { height: 63%; } }
 @media (max-width: 759px) { .film__world, .film__clip, .film__far.film__art { height: 44%; } }
-@media (max-width: 759px) and (min-height: 740px) { .film__world, .film__clip, .film__far.film__art { height: 52%; } }
+@media (max-width: 759px) { .film__sun { width: 62px; } .say { gap: 8px; padding-top: 18px; } .say__lead { margin-top: 6px; } .say__line { font-size: 27px; } }
+@media (max-width: 759px) and (max-height: 700px) { .film__world, .film__clip, .film__far.film__art { height: 40%; } .say__where { font-size: 16.5px; } .say__mr { font-size: 20px; } .say__you { margin-top: 4px; } }
+@media (max-width: 759px) and (min-height: 740px) { .film__world, .film__clip, .film__far.film__art { height: 48%; } }
 
 /* ---------- someone who has been here before ---------- */
 .back { display: grid; align-items: center; gap: 30px; padding: 44px max(20px, 5vw) 50px; background: linear-gradient(var(--paper), var(--wash)); }

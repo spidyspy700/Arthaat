@@ -91,6 +91,11 @@ Work is on branch `week-1`.
 - 2026-12-31 — **Grouped like a news page** *(user, "only if it really helps")*: on wide screens `spread()` puts the reason beside the threads, meanings beside the story and the plan beside the writing box. Not used for
   exercises, word lists or phones, where one column is easier to follow.
 
+- 2026-12-31 — **Main words are marked in every explanation** *(user: subtle, and in every portion still to come)*. In the lesson files, put `**two stars**` round the one to three phrases that carry the point (`why`, `reason`, `notice`,
+  `understand`, `jokeMr`, grow notes). Never most of the line; a very short line needs none. `tests/lessons.test.js` checks this for every lesson.
+- 2026-12-31 — **Each stop of the story names the time and place, says what happened, and then "तुम्हाला म्हणायचंय:"** *(user: the bus scene confused, and its joke didn't land)*. The joke is now the hair that was black when the wait began.
+  A joke must be clear from the situation alone.
+
 ## Next steps
 **Done:** lessons 1.1 "Word order", 1.2 "It" and "there" and 1.3 "Questions" follow the approved [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md);
 the tests check its pattern for every lesson.

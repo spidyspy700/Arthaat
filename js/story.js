@@ -1,10 +1,10 @@
 // The start page's story: one day, four thoughts. Each is said in Marathi first, and then in the English it deserves.
 // `at` is where the camera rests in the long drawing (js/film.js).
 export const stops = [
-  { at: 1080, where: 'Morning. The bus is late again.', mr: 'बस वेळेवर आली, तर मला काळजीच वाटेल.', en: 'If the bus ever came on time, I’d be worried.', you: 'That’s you, making people laugh.' },
-  { at: 1750, where: 'Noon. “You don’t have much experience,” says the interviewer.', mr: 'अनुभव कमी आहे, पण उत्सुकता भरपूर आहे.', en: 'I’m short on experience, but not on curiosity.', you: 'That’s you, winning someone over.' },
-  { at: 2735, where: 'Evening. Your brother is leaving for a new job.', mr: 'पोचलास, की फोन कर. तोपर्यंत मला झोप लागणार नाही.', en: 'Call me when you get there. I won’t sleep until you do.', you: 'That’s you, saying what you feel.' },
-  { at: 3400, where: 'Night. A family wedding, and somebody hands you the mic.', mr: 'थोडक्यात बोलते. तुम्ही कशासाठी आलात, ते मला माहीत आहे: जेवणासाठी!', en: 'I’ll keep this short. I know what you’re really here for: dinner.', you: 'That’s you, and the whole room is listening.' },
+  { at: 1080, when: 'Morning, at the bus stop', where: 'The bus is very late. A friend calls and asks, “Still waiting?”', mr: 'या बसची वाट बघता बघता माझे केस पांढरे झाले.', en: 'I had black hair when I started waiting for this bus.', you: 'That’s you, making people laugh.' },
+  { at: 1750, when: 'Noon, in an interview', where: 'The interviewer says, “You don’t have much experience.”', mr: 'अनुभव कमी आहे, पण उत्सुकता भरपूर आहे.', en: 'I’m short on experience, but not on curiosity.', you: 'That’s you, winning someone over.' },
+  { at: 2735, when: 'Evening, at the station', where: 'Your brother is leaving for a new job in another city.', mr: 'पोचलास, की फोन कर. तोपर्यंत मला झोप लागणार नाही.', en: 'Call me when you get there. I won’t sleep until you do.', you: 'That’s you, saying what you feel.' },
+  { at: 3400, when: 'Night, at a family wedding', where: 'Somebody hands you the mic. Everyone is waiting.', mr: 'थोडक्यात बोलते. तुम्ही कशासाठी आलात, ते मला माहीत आहे: जेवणासाठी!', en: 'I’ll keep this short. I know what you’re really here for: dinner.', you: 'That’s you, and the whole room is listening.' },
 ];
 
 // What people can do by the end of a chapter. Each is something real, not a grammar topic.

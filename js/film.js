@@ -76,7 +76,8 @@ export function film(box, opening, ending) {
     const row = el('div', 'say'), left = el('div'), right = el('div', 'say__en'), mr = el('p', 'say__mr', s.mr), ask = el('p', 'say__ask', 'हे इंग्रजीत कसं म्हणाल?'), en = el('p', 'say__line'), you = el('p', 'say__you', s.you), spans = words(s.en);
     mr.lang = ask.lang = 'mr';
     spans.forEach((w) => en.append(w, ' '));
-    left.append(el('p', 'say__where', s.where), mr); right.append(ask, en, you); row.append(left, right);
+    const lead = el('p', 'say__lead', 'तुम्हाला म्हणायचंय:'); lead.lang = 'mr';
+    left.append(el('p', 'say__when', s.when), el('p', 'say__where', s.where), lead, mr); right.append(ask, en, you); row.append(left, right);
     return Object.assign(row, { parts: { ask, spans, you } });
   });
   const panels = [opening, ...say, ending];

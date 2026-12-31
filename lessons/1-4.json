@@ -58,7 +58,7 @@
         "There is an ancient fort near the sea.",
         "There is an ancient fort near the seashore."
       ],
-      "reason": "Your friend is hearing about the fort for the first time, so start with “there’s”.",
+      "reason": "Your friend is hearing about the fort **for the first time**, so **start with “there’s”**.",
       "checks": [
         "1-2",
         "there"
@@ -74,7 +74,7 @@
         "Before Friday, I'll book the rooms.",
         "I'll book rooms before Friday."
       ],
-      "reason": "First the thing, “the rooms”, and then the time, “before Friday”.",
+      "reason": "**First the thing**, “the rooms”, and **then the time**, “before Friday”.",
       "checks": [
         "1-1",
         "place-time"
@@ -116,7 +116,7 @@
         "Can you tell me how far the hotel is from the beach, please?",
         "Would you tell me how far the hotel is from the beach, please?"
       ],
-      "reason": "After “Could you tell me”, the plain order: the hotel is. So “is” comes after “the hotel”, not before it.",
+      "reason": "After “Could you tell me”, **the plain order**: the hotel is. So “is” **comes after “the hotel”**, not before it.",
       "checks": [
         "1-3",
         "polite"
@@ -454,7 +454,7 @@
         "Driving in the rain is hard, so we should go by the bus.",
         "Driving in the rain is hard, so we should go on the bus."
       ],
-      "reason": "Nobody in particular is doing the action, so both halves can start with “it’s”: it’s difficult, it’s better.",
+      "reason": "Nobody in particular is doing the action, so both halves **can start with “it’s”**: it’s difficult, it’s better.",
       "checks": [
         "1-2",
         "it"
@@ -468,15 +468,15 @@
       "options": [
         {
           "text": "Did you paid for the bus?",
-          "reason": "“Did” already shows the past, so the action stays short: “pay”."
+          "reason": "“Did” already **shows the past**, so the action **stays short**: “pay”."
         },
         {
           "text": "You paid for the bus or not?",
-          "reason": "The words are in the order of a plain sentence. A direct question needs “did” at the front."
+          "reason": "The words are in the **order of a plain sentence**. A direct question needs “did” **at the front**."
         },
         {
           "text": "Did you pay for the bus?",
-          "reason": "“Did” comes before “you”, and the action stays short."
+          "reason": "“Did” **comes before “you”**, and the action **stays short**."
         }
       ],
       "checks": [
@@ -497,7 +497,7 @@
         "Meera found two good hotels and sent both of them to me.",
         "Meera has found two good hotels and sent them to me."
       ],
-      "reason": "Sent what? There are two hotels, so “them”. In Marathi, “मला पाठवली” is enough.",
+      "reason": "Sent what? There are two hotels, so **“them”**. In Marathi, “मला पाठवली” is enough.",
       "checks": [
         "1-2",
         "again"
@@ -557,7 +557,7 @@
         "We bought our bus tickets already.",
         "We bought our bus tickets in advance."
       ],
-      "reason": "“Already” goes after “have” and before the action: have already booked.",
+      "reason": "“Already” **goes after “have”** and **before the action**: have already booked.",
       "checks": [
         "1-1",
         "always"
@@ -571,15 +571,15 @@
       "options": [
         {
           "text": "Please ask is breakfast included.",
-          "reason": "A yes or no question inside a sentence needs “whether” to join it."
+          "reason": "A yes or no question inside a sentence needs “whether” **to join it**."
         },
         {
           "text": "Please ask whether breakfast is included.",
-          "reason": "“Whether” joins the question, and the rest is in the plain order."
+          "reason": "“Whether” **joins the question**, and the rest is in **the plain order**."
         },
         {
           "text": "Please ask whether is breakfast included.",
-          "reason": "“Whether” is right, but after it the plain order comes back: breakfast is."
+          "reason": "“Whether” is right, but after it **the plain order comes back**: breakfast is."
         }
       ],
       "checks": [
@@ -631,7 +631,7 @@
         "My two friends have selected the hotel.",
         "My two friends have selected a hotel."
       ],
-      "reason": "Who, action, thing. In Marathi, -नी shows who chose. In English, only the place shows it, so “two of my friends” comes first.",
+      "reason": "**Who, action, thing**. In Marathi, -नी shows who chose. In English, **only the place shows it**, so “two of my friends” comes first.",
       "checks": [
         "1-1",
         "order"
@@ -726,7 +726,7 @@
         "As soon as you have left, please let me know.",
         "As soon as you have left, tell me."
       ],
-      "reason": "कळव is one word. English says “let me know”. After “when”, say “you leave”, not “you will leave”.",
+      "reason": "कळव is one word. English says **“let me know”**. After “when”, say **“you leave”, not “you will leave”**.",
       "checks": [
         "1-3",
         "words"
@@ -827,7 +827,7 @@
             "fits": "a colleague asks whether to wait for him"
           }
         ],
-        "why": "“always” क्रियेच्या आधी येतो. पण “is” असेल, तर असा शब्द “is” च्या नंतर येतो: “He’s rarely”, “He’s never”."
+        "why": "“always” **क्रियेच्या आधी येतो**. पण “is” असेल, तर असा शब्द **“is” च्या नंतर येतो**: “He’s rarely”, “He’s never”."
       },
       {
         "id": "sea",
@@ -847,7 +847,7 @@
             "fits": "you’re writing to your friends’ group"
           }
         ],
-        "why": "नवीन गोष्ट सांगताना “there’s”, आणि मग त्याच गोष्टीबद्दल “it”. गंमत त्या दुसऱ्या वाक्यात आहे: समुद्र दिसतो, पण कॅलेंडरवरच्या चित्रात!"
+        "why": "नवीन गोष्ट सांगताना “there’s”, आणि **मग त्याच गोष्टीबद्दल “it”**. गंमत त्या दुसऱ्या वाक्यात आहे: समुद्र दिसतो, पण कॅलेंडरवरच्या चित्रात!"
       },
       {
         "id": "food",
@@ -867,7 +867,7 @@
             "fits": "you’re joking with the friends at your table"
           }
         ],
-        "why": "“could you” नेच प्रश्न विचारलेला असतो. म्हणून पुढे साधा क्रम येतो: “when the food will be ready”, “whether we ordered”."
+        "why": "“could you” नेच प्रश्न विचारलेला असतो. म्हणून **पुढे साधा क्रम येतो**: “when the food will be ready”, “whether we ordered”."
       }
     ],
     "own": {

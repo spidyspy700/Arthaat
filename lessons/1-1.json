@@ -48,7 +48,7 @@
         ],
         "pick": 1
       },
-      "why": "मराठीत “खूप” हा शब्द “आवडली” च्या शेजारी असतो, म्हणून “liked very much” म्हणावंसं वाटतं. इंग्रजीत मात्र काय आवडलं, ते लगेच सांगतात: “liked this place”."
+      "why": "मराठीत “खूप” हा शब्द “आवडली” च्या शेजारी असतो, म्हणून **“liked very much”** म्हणावंसं वाटतं. इंग्रजीत मात्र काय आवडलं, ते लगेच सांगतात: **“liked this place”**."
     },
     "can": [
       {
@@ -85,7 +85,7 @@
       "model": {
         "mr": "रोहनने रिपोर्ट तपासला.",
         "en": "Rohan checked the report.",
-        "notice": "Who: Rohan. Action: checked. Thing: the report."
+        "notice": "**Who**: Rohan. **Action**: checked. **Thing**: the report."
       },
       "understand": {
         "loom": {
@@ -116,8 +116,8 @@
           ],
           "pick": 1
         },
-        "mr": "मराठीत क्रिया शेवटी येते, आणि “-ने” सांगतं, कोणी तपासला. इंग्रजीत “-ने” नाही, म्हणून शब्दाची जागाच हे सांगते. त्यामुळे क्रम ठरलेला आहे: आधी कोणी, मग क्रिया, मग काय.",
-        "en": "Marathi keeps the action for the end. English puts it in the middle, between the person and the thing. That order tells the reader who did it, so it stays the same however long the sentence gets."
+        "mr": "मराठीत क्रिया शेवटी येते, आणि “-ने” सांगतं, कोणी तपासला. इंग्रजीत “-ने” नाही, म्हणून **शब्दाची जागाच** हे सांगते. त्यामुळे क्रम ठरलेला आहे: **आधी कोणी, मग क्रिया, मग काय**.",
+        "en": "Marathi keeps the action for the end. English puts it in the middle, **between the person and the thing**. That order tells the reader who did it, so it stays the same however long the sentence gets."
       },
       "takeaway": [
         "Who comes first, then the action, then the thing.",
@@ -127,19 +127,19 @@
         {
           "wrong": "The report Rohan checked.",
           "right": "Rohan checked the report.",
-          "why": "This is the Marathi order, रिपोर्ट रोहनने तपासला. In English, start with who.",
+          "why": "This is the Marathi order. In English, **start with who**.",
           "mr": "रिपोर्ट रोहनने तपासला."
         },
         {
           "wrong": "My manager the budget has approved.",
           "right": "My manager has approved the budget.",
-          "why": "The action, “has approved”, goes before the thing.",
+          "why": "The action, “has approved”, **goes before the thing**.",
           "mr": "माझ्या मॅनेजरने बजेट मंजूर केलं आहे."
         },
         {
           "wrong": "Hindi I can understand.",
           "right": "I can understand Hindi.",
-          "why": "Starting with the topic works in Marathi: हिंदी मला समजते. English starts with who, “I”.",
+          "why": "Marathi can start with the topic. English **starts with who**, “I”.",
           "mr": "हिंदी मला समजते.",
           "fluent": true
         }
@@ -157,11 +157,11 @@
             },
             {
               "text": "The client approved the design.",
-              "reason": "Who: the client. Action: approved. Thing: the design."
+              "reason": "**Who**: the client. **Action**: approved. **Thing**: the design."
             },
             {
               "text": "Approved the client the design.",
-              "reason": "Here the action comes first."
+              "reason": "Here **the action comes first**."
             }
           ]
         },
@@ -179,7 +179,7 @@
           "accepted": [
             "The bank has approved our application."
           ],
-          "reason": "Who: the bank. Action: has approved. Thing: our application."
+          "reason": "**Who**: the bank. **Action**: has approved. **Thing**: our application."
         },
         {
           "id": "a3",
@@ -189,7 +189,7 @@
           "accepted": [
             "My professor has approved my project."
           ],
-          "reason": "The action, “has approved”, goes before the thing, “my project”."
+          "reason": "The action, “has approved”, **goes before the thing**, “my project”."
         },
         {
           "id": "a5",
@@ -283,7 +283,7 @@
             "Two from my team have checked all of the numbers.",
             "Two from my team have checked every number."
           ],
-          "reason": "The “who” is long: two people from my team. Then the action, and then the thing."
+          "reason": "The “who” is long: two people from my team. **Then the action, and then the thing**."
         }
       ],
       "grow": [
@@ -294,13 +294,13 @@
         {
           "en": "Rohan and two people from his team checked the report.",
           "add": "and two people from his team",
-          "note": "The “who” is longer. The action still comes right after it.",
+          "note": "The “who” is longer. The action **still comes right after it**.",
           "mr": "रोहन आणि त्याच्या टीममधल्या दोघांनी रिपोर्ट तपासला."
         },
         {
           "en": "Rohan and two people from his team checked every figure in the report.",
           "add": "every figure in",
-          "note": "Now the “thing” is longer too. The order is still the same.",
+          "note": "Now the “thing” is longer too. The **order is still the same**.",
           "mr": "रोहन आणि त्याच्या टीममधल्या दोघांनी रिपोर्टमधला प्रत्येक आकडा तपासला."
         }
       ]
@@ -314,7 +314,7 @@
       "model": {
         "mr": "रोहनने काल रात्री रिपोर्ट तपासला.",
         "en": "Rohan checked the report last night.",
-        "notice": "“Rohan checked the report” doesn’t change. The time, “last night”, goes after it."
+        "notice": "“Rohan checked the report” **doesn’t change**. The time, “last night”, **goes after it**."
       },
       "understand": {
         "loom": {
@@ -351,8 +351,8 @@
           ],
           "pick": 3
         },
-        "mr": "मराठीत वेळ आणि जागा सहसा मधे येतात. इंग्रजीत क्रिया आणि वस्तू शेजारी राहतात, त्यांच्या मधे काही येत नाही: checked the report. म्हणून “last night” शेवटी जातं.",
-        "en": "In English, the action and the thing stay side by side: checked the report. So the place and the time wait until after the thing. You can also begin with the time: Last night, Rohan checked the report."
+        "mr": "मराठीत वेळ आणि जागा सहसा मधे येतात. इंग्रजीत **क्रिया आणि वस्तू शेजारी** राहतात, त्यांच्या मधे काही येत नाही: checked the report. म्हणून “last night” **शेवटी जातं**.",
+        "en": "In English, **the action and the thing stay side by side**: checked the report. So the place and the time wait **until after the thing**. You can also begin with the time: Last night, Rohan checked the report."
       },
       "takeaway": [
         "Place and time go after the thing. If you have both, say the place first.",
@@ -362,13 +362,13 @@
         {
           "wrong": "Rohan checked last night the report.",
           "right": "Rohan checked the report last night.",
-          "why": "“Checked” and “the report” stay side by side.",
+          "why": "“Checked” and “the report” stay **side by side**.",
           "mr": "रोहनने काल रात्री रिपोर्ट तपासला."
         },
         {
           "wrong": "I’ll send by evening the file.",
           "right": "I’ll send the file by evening.",
-          "why": "“Send” and “the file” stay side by side.",
+          "why": "“Send” and “the file” stay **side by side**.",
           "mr": "मी संध्याकाळपर्यंत फाइल पाठवतो.",
           "fluent": true
         },
@@ -388,15 +388,15 @@
           "options": [
             {
               "text": "I’ll send tomorrow the invoice.",
-              "reason": "“Send” and “the invoice” should stay side by side."
+              "reason": "“Send” and “the invoice” should stay **side by side**."
             },
             {
               "text": "I’ll tomorrow send the invoice.",
-              "reason": "The time doesn’t go before the action."
+              "reason": "The time doesn’t go **before the action**."
             },
             {
               "text": "I’ll send the invoice tomorrow.",
-              "reason": "The time goes after the thing."
+              "reason": "The time goes **after the thing**."
             }
           ]
         },
@@ -429,7 +429,7 @@
             "Please send the signed form by Friday.",
             "By Friday, please send the signed form."
           ],
-          "reason": "“Send” and “the signed form” stay side by side. The time goes last."
+          "reason": "“Send” and “the signed form” stay **side by side**. The time **goes last**."
         },
         {
           "id": "b4",
@@ -511,7 +511,7 @@
             "On Monday, we demonstrated a project in the college.",
             "On Monday, we demonstrated a project at the college."
           ],
-          "reason": "Who, action, thing: we presented the project. Then the place, and then the time."
+          "reason": "**Who, action, thing**: we presented the project. **Then the place, and then the time**."
         }
       ],
       "grow": [
@@ -522,13 +522,13 @@
         {
           "en": "Rohan checked the report at home last night.",
           "add": "at home",
-          "note": "Place and time together: the place comes first.",
+          "note": "Place and time together: the **place comes first**.",
           "mr": "रोहनने काल रात्री घरी रिपोर्ट तपासला."
         },
         {
           "en": "Rohan checked the report at home last night, so it was ready before the morning meeting.",
           "add": "so it was ready before the morning meeting",
-          "note": "The second half has its time at the end too.",
+          "note": "The second half has **its time at the end** too.",
           "mr": "रोहनने काल रात्री घरी रिपोर्ट तपासला, म्हणून तो सकाळच्या मीटिंगआधी तयार होता."
         }
       ]
@@ -542,7 +542,7 @@
       "model": {
         "mr": "रोहन नेहमी रिपोर्ट तपासतो.",
         "en": "Rohan always checks the report.",
-        "notice": "“Always” goes just before the action, “checks”."
+        "notice": "“Always” goes **just before the action**, “checks”."
       },
       "understand": {
         "loom": {
@@ -579,8 +579,8 @@
           ],
           "pick": 1
         },
-        "mr": "मराठीत “नेहमी” पुढे-मागे केलं, तरी चालतं. इंग्रजीत “always” ची जागा ठरलेली आहे, क्रियेच्या अगदी आधी: always checks. “has” किंवा “will” असेल, तर त्याच्या लगेच नंतर: has already checked.",
-        "en": "A few words do this: always, usually, often, never, already, just and also. They go just before the action, or right after a helper such as “has” or “will”. With “is”, they go after it: Rohan is always careful."
+        "mr": "मराठीत “नेहमी” पुढे-मागे केलं, तरी चालतं. इंग्रजीत “always” ची जागा ठरलेली आहे, **क्रियेच्या अगदी आधी**: always checks. “has” किंवा “will” असेल, तर **त्याच्या लगेच नंतर**: has already checked.",
+        "en": "A few words do this: always, usually, often, never, already, just and also. They go **just before the action**, or **right after a helper** such as “has” or “will”. With “is”, they go after it: Rohan is always careful."
       },
       "takeaway": [
         "“Always”, “already” and “also” go just before the action, and after “has”, “will” or “is”.",
@@ -590,19 +590,19 @@
         {
           "wrong": "Rohan checks always the report.",
           "right": "Rohan always checks the report.",
-          "why": "“Always” goes before the action, not after it.",
+          "why": "“Always” **goes before the action**, not after it.",
           "mr": "रोहन नेहमी रिपोर्ट तपासतो."
         },
         {
           "wrong": "We have sent already the invoice.",
           "right": "We have already sent the invoice.",
-          "why": "“Already” goes right after the helper, “have”.",
+          "why": "“Already” **goes right after the helper**, “have”.",
           "mr": "आम्ही इन्व्हॉइस आधीच पाठवलं आहे."
         },
         {
           "wrong": "He comes always late.",
           "right": "He always comes late.",
-          "why": "“Always” goes before the action, “comes”.",
+          "why": "“Always” **goes before the action**, “comes”.",
           "mr": "तो नेहमी उशिरा येतो.",
           "fluent": true
         }
@@ -620,11 +620,11 @@
             },
             {
               "text": "I’ve already booked the tickets.",
-              "reason": "“Already” goes right after the helper, “have”."
+              "reason": "“Already” **goes right after the helper**, “have”."
             },
             {
               "text": "Already I’ve booked the tickets.",
-              "reason": "“Already” doesn’t usually begin a sentence."
+              "reason": "“Already” **doesn’t usually begin a sentence**."
             }
           ]
         },
@@ -645,7 +645,7 @@
             "On Mondays we usually meet.",
             "Usually we meet on Mondays."
           ],
-          "reason": "“Usually” goes before the action. The time goes last."
+          "reason": "“Usually” **goes before the action**. The time **goes last**."
         },
         {
           "id": "c2",
@@ -655,7 +655,7 @@
           "accepted": [
             "She always checks the figures twice."
           ],
-          "reason": "“Always” goes just before the action, “checks”."
+          "reason": "“Always” goes **just before the action**, “checks”."
         },
         {
           "id": "c5",
@@ -713,7 +713,7 @@
             "I always set out early, but the train's already gone today.",
             "I always set out early, but the train's already departed today."
           ],
-          "reason": "“Always” goes before the action, “leave”. “Already” goes right after the helper, “has”."
+          "reason": "“Always” **goes before the action**, “leave”. “Already” **goes right after the helper**, “has”."
         }
       ],
       "grow": [
@@ -724,13 +724,13 @@
         {
           "en": "Rohan always checks the report before the morning meeting.",
           "add": "before the morning meeting",
-          "note": "“Always” stays with the action. The time goes to the end.",
+          "note": "“Always” **stays with the action**. The time **goes to the end**.",
           "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो."
         },
         {
           "en": "Rohan always checks the report before the morning meeting, and today he has already sent it to the client.",
           "add": "and today he has already sent it to the client",
-          "note": "“Already” comes right after “has”. This is the sentence from the first page.",
+          "note": "“Already” **comes right after “has”**. This is the sentence from the first page.",
           "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो, आणि आज त्याने तो क्लायंटला आधीच पाठवला आहे."
         }
       ]
@@ -772,15 +772,15 @@
         "options": [
           {
             "text": "The Sales team won.",
-            "reason": "He was thinking: अकाउंट्स टीमला सेल्स टीमने काल हरवलं. English has no -ला or -ने, so his meaning was lost."
+            "reason": "He was thinking: अकाउंट्स टीमला सेल्स टीमने काल हरवलं. English has **no -ला or -ने**, so **his meaning was lost**."
           },
           {
             "text": "The Accounts team won.",
-            "reason": "That’s what Leena understood, because “Accounts” came first."
+            "reason": "That’s what Leena understood, **because “Accounts” came first**."
           },
           {
             "text": "The match was a draw.",
-            "reason": "Nobody drew. Accounts lost by ninety runs."
+            "reason": "Nobody drew. Accounts **lost by ninety runs**."
           }
         ]
       },
@@ -792,11 +792,11 @@
         "options": [
           {
             "text": "They lost the match by ninety runs.",
-            "reason": "That happened earlier, in the match. The part between the commas is extra information."
+            "reason": "That happened **earlier, in the match**. The part between the commas is extra information."
           },
           {
             "text": "They looked at it for a long time.",
-            "reason": "Leave out the part between the commas, and you have who and action: the Accounts team looked."
+            "reason": "Leave out the part between the commas, and you have who and action: **the Accounts team looked**."
           }
         ]
       },
@@ -808,20 +808,20 @@
         "options": [
           {
             "text": "He believes that his team won.",
-            "reason": "They lost by ninety runs. He knows."
+            "reason": "They **lost by ninety runs**. **He knows**."
           },
           {
             "text": "He wants Leena to correct the words on the cake.",
-            "reason": "He wants the opposite. If she corrects it, the cake goes to the Sales team."
+            "reason": "He **wants the opposite**. If she corrects it, the cake goes to the Sales team."
           },
           {
             "text": "He knows it’s a mistake, and he wants the cake anyway.",
-            "reason": "He wants the cake, but he makes it sound like good manners. That’s the joke."
+            "reason": "He wants the cake, but he makes it **sound like good manners**. That’s the joke."
           }
         ]
       }
     ],
-    "jokeMr": "हा माणूस प्रत्येक बिल दोनदा तपासतो. पण फुकटचा केक समोर आल्यावर म्हणतो, “केकवर शंका घेणं बरं दिसत नाही.” गंभीर चेहऱ्याने केलेल्या अशा विनोदाला इंग्रजीत “deadpan” म्हणतात. सांगणारा हसत नाही, म्हणून ऐकणाऱ्याला जास्त हसू येतं."
+    "jokeMr": "हा माणूस प्रत्येक बिल दोनदा तपासतो. पण फुकटचा केक समोर आल्यावर म्हणतो, “केकवर शंका घेणं बरं दिसत नाही.” गंभीर चेहऱ्याने केलेल्या अशा विनोदाला इंग्रजीत **“deadpan”** म्हणतात. **सांगणारा हसत नाही**, म्हणून ऐकणाऱ्याला जास्त हसू येतं."
   },
   "words": {
     "menu": "Eight word partners",
@@ -903,15 +903,15 @@
         "options": [
           {
             "text": "in the last minute",
-            "reason": "This would mean during the final sixty seconds."
+            "reason": "This would mean during the **final sixty seconds**."
           },
           {
             "text": "at the last minute",
-            "reason": "ऐनवेळी is always “at the last minute” or “at the last moment”."
+            "reason": "ऐनवेळी is always **“at the last minute”** or “at the last moment”."
           },
           {
             "text": "on last minute",
-            "reason": "The phrase needs “at” and “the”."
+            "reason": "The phrase **needs “at” and “the”**."
           }
         ]
       },
@@ -929,7 +929,7 @@
           "Meera has pointed out my mistake.",
           "Mira pointed out my mistake."
         ],
-        "reason": "“Point out” is polite and exact: she noticed it and told you."
+        "reason": "“Point out” is **polite and exact**: she noticed it and told you."
       },
       {
         "id": "w3",
@@ -947,7 +947,7 @@
           "The company announced a new office yesterday.",
           "Yesterday the company announced a new office."
         ],
-        "reason": "The same order again: who, action, thing. Then the time."
+        "reason": "The same order again: **who, action, thing**. **Then the time**."
       },
       {
         "id": "w4",
@@ -957,15 +957,15 @@
         "options": [
           {
             "text": "I knew that Sameer had booked the room.",
-            "reason": "You didn’t know. You only thought so."
+            "reason": "You didn’t know. You **only thought so**."
           },
           {
             "text": "I felt that Sameer had booked the room.",
-            "reason": "“Felt” is for a feeling. Here, you believed something without checking it."
+            "reason": "“Felt” is **for a feeling**. Here, you believed something **without checking** it."
           },
           {
             "text": "I assumed that Sameer had booked the room.",
-            "reason": "गृहीत धरलं: you took it as true without checking. It also admits that you never checked."
+            "reason": "गृहीत धरलं: you took it as true **without checking**. It also admits that you never checked."
           }
         ]
       }
@@ -1027,7 +1027,7 @@
       "options": [
         {
           "text": "The team won the match.",
-          "reason": "Who: the team. Action: won. Thing: the match."
+          "reason": "**Who**: the team. **Action**: won. **Thing**: the match."
         },
         {
           "text": "The team the match won.",
@@ -1044,7 +1044,7 @@
         "We'll discuss the new design on Monday.",
         "On Monday, we'll discuss the new design."
       ],
-      "reason": "“Discuss” and “the new design” stay side by side. The time goes last."
+      "reason": "“Discuss” and “the new design” stay **side by side**. The time **goes last**."
     },
     {
       "id": "t3",
@@ -1054,7 +1054,7 @@
       "options": [
         {
           "text": "I left my bag yesterday in the library.",
-          "reason": "People will understand you, but the usual order is place first."
+          "reason": "People will understand you, but **the usual order is place first**."
         },
         {
           "text": "I left my bag in the library yesterday.",
@@ -1070,7 +1070,7 @@
       "accepted": [
         "He never forgets a name."
       ],
-      "reason": "“Never” goes just before the action, “forgets”."
+      "reason": "“Never” goes **just before the action**, “forgets”."
     },
     {
       "id": "t5",
@@ -1116,7 +1116,7 @@
         "Mira's already sent the e-mail.",
         "Mira's already sent the mail."
       ],
-      "reason": "The helper is “has”, so: has already sent."
+      "reason": "The helper is “has”, so: **has already sent**."
     }
   ],
   "revision": {
@@ -1177,7 +1177,7 @@
         "accepted": [
           "Please read the question again."
         ],
-        "reason": "“Read” and “the question” stay side by side, and “again” goes last."
+        "reason": "“Read” and “the question” stay **side by side**, and “again” **goes last**."
       },
       {
         "id": "f3",
@@ -1189,7 +1189,7 @@
           "In the morning, I usually drink tea.",
           "Usually, I drink tea in the morning."
         ],
-        "reason": "“Usually” goes just before the action, “drink”."
+        "reason": "“Usually” goes **just before the action**, “drink”."
       },
       {
         "id": "f4",
@@ -1199,11 +1199,11 @@
         "options": [
           {
             "text": "The guests have left just the hotel.",
-            "reason": "“Just” goes after the helper, “have”."
+            "reason": "“Just” **goes after the helper**, “have”."
           },
           {
             "text": "The guests have just left the hotel.",
-            "reason": "The helper is “have”, so: have just left."
+            "reason": "The helper is “have”, so: **have just left**."
           }
         ]
       },
@@ -1225,7 +1225,7 @@
           "The sentence doesn't make any sense.",
           "I can't make sense of this sentence."
         ],
-        "reason": "“Make sense” does the whole job. You can also say, “This doesn’t make sense to me”, which is softer."
+        "reason": "“Make sense” **does the whole job**. You can also say, “This doesn’t make sense to me”, which is softer."
       },
       {
         "id": "f6",
@@ -1235,11 +1235,11 @@
         "options": [
           {
             "text": "questioned",
-            "reason": "शंका घेतली: nobody asked whether it was right."
+            "reason": "शंका घेतली: **nobody asked whether it was right**."
           },
           {
             "text": "doubted about",
-            "reason": "“Doubt” doesn’t take “about”, and it means you think something is untrue."
+            "reason": "“Doubt” **doesn’t take “about”**, and it means you think something is untrue."
           },
           {
             "text": "asked",

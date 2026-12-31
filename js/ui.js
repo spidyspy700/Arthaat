@@ -1,6 +1,12 @@
 // Small building blocks shared by the starter page and the lessons.
 export const $ = (s, root = document) => root.querySelector(s);
-export const el = (tag, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+// In the lesson files, **two stars** on each side mark the words of an explanation that matter most.
+export const parts = (text) => String(text).split(/\*\*([^*]+)\*\*/).map((t, i) => ({ text: t, key: i % 2 === 1 })).filter((p) => p.text);
+export const el = (tag, cls = '', text = '') => {
+  const n = document.createElement(tag); if (cls) n.className = cls;
+  if (text) for (const p of parts(text)) { if (!p.key) { n.append(p.text); continue; } const b = document.createElement('b'); b.className = 'focus'; b.textContent = p.text; n.append(b); }
+  return n;
+};
 export const inMr = (tag, cls, text) => { const n = el(tag, cls, text); n.lang = 'mr'; return n; };
 export const button = (text, cls, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
 

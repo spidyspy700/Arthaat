@@ -10,7 +10,7 @@ const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 test('the start page tells a story and never tests anyone: the lessons do the teaching', () => {
   assert.doesNotMatch(html, /challenge\(|loom/);
   assert.ok(stops.length >= 3);
-  for (const s of stops) assert.ok(s.where && s.mr && s.en && s.you && s.at > 0, s.where);
+  for (const s of stops) assert.ok(s.when && s.where && s.mr && s.en && s.you && s.at > 0, s.where);
 });
 
 test('no line in the story gives away an answer from a lesson', () => {

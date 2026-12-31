@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { mark } from '../js/marking.js';
+import { parts } from '../js/ui.js';
 
 const folder = new URL('../lessons/', import.meta.url);
 const lessons = readdirSync(folder).filter((f) => f.endsWith('.json')).map((f) => [f, JSON.parse(readFileSync(new URL(f, folder), 'utf8'))]).filter(([, l]) => l.kind !== 'test'); // chapter tests have their own checks
@@ -132,3 +133,22 @@ for (const [file, lesson] of lessons) {
     assert.ok(index.storyText);
   });
 }
+
+test('explanations mark the words that matter: a few, never most of the line', () => {
+  const marks = (text) => [...text.matchAll(/\*\*(.+?)\*\*/g)].map((m) => m[1]);
+  const walk = (o, path, found) => { for (const [k, v] of Object.entries(o)) typeof v === 'string' ? found.push([`${path}/${k}`, k, v]) : v && typeof v === 'object' && walk(v, `${path}/${k}`, found); return found; };
+  for (const id of readdirSync(folder).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))) {
+    const lesson = JSON.parse(readFileSync(new URL(`../lessons/${id}.json`, import.meta.url), 'utf8'));
+    for (const [path, key, text] of walk(lesson, id, [])) {
+      const m = marks(text);
+      assert.equal(text.split('**').length % 2, 1, `${path}: a mark isn’t closed`);
+      if (m.length) assert.ok(m.length <= 3 && m.join('').length <= 0.8 * text.length, `${path}: too much is marked`);
+      if (/\/understand\/(en|mr|also\/\d)$/.test(path) || (['why', 'reason', 'notice', 'jokeMr'].includes(key) && text.length > 60)) assert.ok(m.length, `${path}: nothing is marked`);
+    }
+  }
+});
+
+test('only words between two stars are marked; a row of stars is a decoration and stays', () => {
+  assert.deepEqual(parts('In English, **start with who**.'), [{ text: 'In English, ', key: false }, { text: 'start with who', key: true }, { text: '.', key: false }]);
+  assert.deepEqual(parts('*'.repeat(60)), [{ text: '*'.repeat(60), key: false }]);
+});

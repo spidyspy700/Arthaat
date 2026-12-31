@@ -42,7 +42,7 @@
         ],
         "pick": 2
       },
-      "why": "मराठीत “अजून उघडलं नाही” एवढं पुरतं. काय उघडलं नाही, ते आपोआप कळतं. इंग्रजीत “it” हवंच. नाहीतर “I haven’t opened yet” ऐकून एखादा दुकानदार बोलतोय असं वाटतं!"
+      "why": "मराठीत “अजून उघडलं नाही” एवढं पुरतं. काय उघडलं नाही, ते आपोआप कळतं. **इंग्रजीत “it” हवंच**. नाहीतर “I haven’t opened yet” ऐकून एखादा दुकानदार बोलतोय असं वाटतं!"
     },
     "can": [
       {
@@ -79,7 +79,7 @@
       "model": {
         "mr": "तीन तास लागतात.",
         "en": "It takes three hours.",
-        "notice": "Nobody is doing anything here, so “it” takes the place of “who”."
+        "notice": "Nobody is doing anything here, so **“it”** **takes the place of “who”**."
       },
       "understand": {
         "loom": {
@@ -104,8 +104,8 @@
           ],
           "pick": 0
         },
-        "mr": "मराठीत “तीन तास लागतात” एवढं पुरतं. इंग्रजी वाक्याला मात्र सुरुवातीला “कोणी” लागतंच. कोणीच काही करत नसेल, तर ती रिकामी जागा “it” भरतं: It takes three hours.",
-        "en": "In the picture above, no Marathi word is joined to “it”. An English sentence needs something in the “who” place, even when nobody is doing anything. So use “it” for time, distance and weather, and in sentences like “It’s better to wait”."
+        "mr": "मराठीत “तीन तास लागतात” एवढं पुरतं. इंग्रजी वाक्याला मात्र **सुरुवातीला “कोणी” लागतंच**. कोणीच काही करत नसेल, तर ती **रिकामी जागा “it” भरतं**: It takes three hours.",
+        "en": "In the picture above, no Marathi word is joined to “it”. An English sentence needs **something in the “who” place**, even when nobody is doing anything. So use “it” for **time, distance and weather**, and in sentences like “It’s better to wait”."
       },
       "takeaway": [
         "If nobody is doing the action, start with “it”.",
@@ -119,13 +119,13 @@
         {
           "en": "It takes three hours to get to Mumbai.",
           "add": "to get to Mumbai",
-          "note": "“It” stays at the start. The new part says what takes three hours.",
+          "note": "“It” **stays at the start**. The new part **says what takes three hours**.",
           "mr": "मुंबईला जायला तीन तास लागतात."
         },
         {
           "en": "It takes three hours to get to Mumbai, so it’s better to leave early.",
           "add": "so it’s better to leave early",
-          "note": "The second half needs its own “it”. This is the sentence from the first page.",
+          "note": "The second half **needs its own “it”**. This is the sentence from the first page.",
           "mr": "मुंबईला जायला तीन तास लागतात, म्हणून लवकर निघालेलं बरं."
         }
       ],
@@ -133,19 +133,19 @@
         {
           "wrong": "Takes three hours to get to Mumbai.",
           "right": "It takes three hours to get to Mumbai.",
-          "why": "The Marathi sentence is complete without a “who”. The English one isn’t.",
+          "why": "The Marathi sentence is complete without a “who”. **The English one isn’t**.",
           "mr": "मुंबईला जायला तीन तास लागतात."
         },
         {
           "wrong": "Is difficult to find a seat on Mondays.",
           "right": "It’s difficult to find a seat on Mondays.",
-          "why": "“Difficult” describes the whole job of finding a seat, so “it” begins the sentence.",
+          "why": "“Difficult” describes the whole job of finding a seat, so **“it”** **begins the sentence**.",
           "mr": "सोमवारी सीट मिळणं कठीण असतं."
         },
         {
           "wrong": "In Pune is very hot today.",
           "right": "It’s very hot in Pune today.",
-          "why": "Sentences about the weather start with “it”. The place goes later.",
+          "why": "Sentences about the weather **start with “it”**. The place goes later.",
           "mr": "आज पुण्यात खूप गरम आहे.",
           "fluent": true
         }
@@ -159,15 +159,15 @@
           "options": [
             {
               "text": "Is raining in Mumbai.",
-              "reason": "“It” is missing. An English sentence needs a word before “is”."
+              "reason": "**“It” is missing**. An English sentence needs a word before “is”."
             },
             {
               "text": "It’s raining in Mumbai.",
-              "reason": "Sentences about the weather start with “it”: it’s raining, it’s hot, it’s windy."
+              "reason": "Sentences about the weather **start with “it”**: it’s raining, it’s hot, it’s windy."
             },
             {
               "text": "In Mumbai is raining.",
-              "reason": "“It” is missing. A place such as “in Mumbai” can’t stand in for it."
+              "reason": "**“It” is missing**. A place such as “in Mumbai” **can’t stand in for it**."
             }
           ]
         },
@@ -186,7 +186,7 @@
             "It takes twenty minutes to get to the station.",
             "To get to the station, it takes twenty minutes."
           ],
-          "reason": "“It” comes first, then how long, and then for what."
+          "reason": "“It” comes first, then **how long, and then for what**."
         },
         {
           "id": "a3",
@@ -196,7 +196,7 @@
           "accepted": [
             "It's better to book early."
           ],
-          "reason": "“Better” describes booking early, so “it” begins the sentence."
+          "reason": "“Better” describes booking early, so **“it”** **begins the sentence**."
         },
         {
           "id": "a4",
@@ -386,7 +386,7 @@
             "It's tough to find taxis at night, so it's best to set out early.",
             "It's tough to find taxis at night, so it's best to go early."
           ],
-          "reason": "Both halves need “it”: it’s difficult, and it’s better."
+          "reason": "**Both halves need “it”**: it’s difficult, and it’s better."
         }
       ]
     },
@@ -399,7 +399,7 @@
       "model": {
         "mr": "सहा वाजता एक ट्रेन आहे.",
         "en": "There’s a train at six.",
-        "notice": "The train is news to the listener, so the sentence starts with “there’s”."
+        "notice": "The train **is news to the listener**, so the sentence starts with “there’s”."
       },
       "understand": {
         "loom": {
@@ -430,8 +430,8 @@
           ],
           "pick": 0
         },
-        "mr": "मराठीत “आहे” शेवटी येतं, आणि तेवढं पुरतं. इंग्रजीत एखादी गोष्ट पहिल्यांदा सांगताना ते सुरुवातीला येतं, “there” बरोबर: There’s a train at six. एकासाठी “there’s”, जास्त असतील तर “there are”.",
-        "en": "“There” tells the listener that something new is coming. After that, they know the thing, so you can call it “it”: There’s a train at six. It’s direct."
+        "mr": "मराठीत “आहे” शेवटी येतं, आणि तेवढं पुरतं. इंग्रजीत एखादी गोष्ट पहिल्यांदा सांगताना **ते सुरुवातीला येतं**, “there” बरोबर: There’s a train at six. **एकासाठी “there’s”**, **जास्त असतील तर “there are”**.",
+        "en": "“There” tells the listener that **something new is coming**. After that, they know the thing, so **you can call it “it”**: There’s a train at six. It’s direct."
       },
       "takeaway": [
         "Telling someone about a thing for the first time? Start with “there’s” or “there are”.",
@@ -445,13 +445,13 @@
         {
           "en": "There’s a direct train at six.",
           "add": "direct",
-          "note": "The thing gets longer. “There’s” stays at the start.",
+          "note": "The thing gets longer. “There’s” **stays at the start**.",
           "mr": "सहा वाजता एक थेट ट्रेन आहे."
         },
         {
           "en": "There’s a direct train at six, but there are only two seats left.",
           "add": "but there are only two seats left",
-          "note": "One train, so “there’s”. Two seats, so “there are”.",
+          "note": "One train, so **“there’s”**. Two seats, so **“there are”**.",
           "mr": "सहा वाजता एक थेट ट्रेन आहे, पण दोनच सीट शिल्लक आहेत."
         }
       ],
@@ -459,19 +459,19 @@
         {
           "wrong": "At six one train is.",
           "right": "There’s a train at six.",
-          "why": "This is the Marathi order, with आहे at the end. English opens with “there’s”.",
+          "why": "This is the Marathi order, with आहे at the end. **English opens with “there’s”**.",
           "mr": "सहा वाजता एक ट्रेन आहे."
         },
         {
           "wrong": "There is two seats left.",
           "right": "There are two seats left.",
-          "why": "Look at what comes next. Two seats, so “there are”.",
+          "why": "Look at what comes next. Two seats, so **“there are”**.",
           "mr": "दोन सीट शिल्लक आहेत."
         },
         {
           "wrong": "In our office one cafeteria is there.",
           "right": "There’s a cafeteria in our office.",
-          "why": "“There” opens the sentence, and the place goes to the end.",
+          "why": "“There” **opens the sentence**, and the place **goes to the end**.",
           "mr": "आमच्या ऑफिसमध्ये एक कॅफेटेरिया आहे.",
           "fluent": true
         }
@@ -485,15 +485,15 @@
           "options": [
             {
               "text": "A new café is there near our college.",
-              "reason": "This puts “there” where Marathi puts आहे. In English, it opens the sentence."
+              "reason": "This puts “there” where Marathi puts आहे. In English, it **opens the sentence**."
             },
             {
               "text": "There’s a new café near our college.",
-              "reason": "The café is news to your friend, so “there’s” comes first."
+              "reason": "The café **is news to your friend**, so **“there’s”** comes first."
             },
             {
               "text": "It’s a new café near our college.",
-              "reason": "“It’s” is for something your friend already knows about."
+              "reason": "“It’s” is for something **your friend already knows about**."
             }
           ]
         },
@@ -512,7 +512,7 @@
             "There are two banks on this road.",
             "On this road, there are two banks."
           ],
-          "reason": "Two banks, so “there are”. The place goes to the end."
+          "reason": "Two banks, so **“there are”**. The place **goes to the end**."
         },
         {
           "id": "b3",
@@ -523,7 +523,7 @@
             "There are three trains before noon.",
             "Before noon, there are three trains."
           ],
-          "reason": "Three trains, so “there are”."
+          "reason": "Three trains, so **“there are”**."
         },
         {
           "id": "b4",
@@ -581,7 +581,7 @@
             "There is one bus at 5 o'clock, but only one seat is remaining.",
             "There is one bus at 5 o'clock, but there's only a single seat left."
           ],
-          "reason": "One bus and one seat, so “there’s” both times."
+          "reason": "One bus and one seat, so **“there’s”** both times."
         }
       ]
     },
@@ -594,7 +594,7 @@
       "model": {
         "mr": "मी तिकीट काढून मीराला पाठवलं.",
         "en": "I booked the ticket and sent it to Meera.",
-        "notice": "Sent what? English has to say it: “it”, the ticket."
+        "notice": "Sent what? **English has to say it**: “it”, the ticket."
       },
       "understand": {
         "loom": {
@@ -625,8 +625,8 @@
           ],
           "pick": 2
         },
-        "mr": "मराठीत तिकीट एकदा सांगितलं, की पुढच्या क्रियेला ते पुन्हा सांगावं लागत नाही. इंग्रजीत send, receive, like अशा प्रत्येक क्रियेला तिची वस्तू लागते: booked the ticket, sent it. एकच असेल तर “it”, जास्त असतील तर “them”.",
-        "en": "Here too, no Marathi word is joined to “it”. Marathi names the ticket once, and the second action understands it. In English, actions such as send, receive, find and like need their thing every time."
+        "mr": "मराठीत तिकीट एकदा सांगितलं, की पुढच्या क्रियेला ते पुन्हा सांगावं लागत नाही. इंग्रजीत send, receive, like अशा प्रत्येक क्रियेला **तिची वस्तू लागते**: booked the ticket, sent it. **एकच असेल तर “it”**, **जास्त असतील तर “them”**.",
+        "en": "Here too, no Marathi word is joined to “it”. Marathi names the ticket once, and the second action understands it. In English, actions such as send, receive, find and like **need their thing every time**."
       },
       "takeaway": [
         "After the action, say what: “it” for one, “them” for more.",
@@ -640,13 +640,13 @@
         {
           "en": "I booked the ticket last night and sent it to Meera.",
           "add": "last night",
-          "note": "The time goes after the thing, as in lesson 1. “It” stays right after “sent”.",
+          "note": "The time goes **after the thing**, as in lesson 1. “It” **stays right after “sent”**.",
           "mr": "मी काल रात्री तिकीट काढून मीराला पाठवलं."
         },
         {
           "en": "I booked the ticket last night and sent it to Meera, but she can’t find it.",
           "add": "but she can’t find it",
-          "note": "Find what? A new action, so “it” comes again.",
+          "note": "Find what? A new action, so **“it” comes again**.",
           "mr": "मी काल रात्री तिकीट काढून मीराला पाठवलं, पण तिला ते सापडत नाही."
         }
       ],
@@ -654,19 +654,19 @@
         {
           "wrong": "I booked the ticket and sent to Meera.",
           "right": "I booked the ticket and sent it to Meera.",
-          "why": "Sent what? Say it again, in one small word.",
+          "why": "Sent what? Say it again, **in one small word**.",
           "mr": "मी तिकीट काढून मीराला पाठवलं."
         },
         {
           "wrong": "The photos are lovely. Where did you take?",
           "right": "The photos are lovely. Where did you take them?",
-          "why": "More than one photo, so “them”.",
+          "why": "More than one photo, so **“them”**.",
           "mr": "फोटो छान आहेत. कुठे काढलेस?"
         },
         {
           "wrong": "Yes, I received.",
           "right": "Yes, I received it.",
-          "why": "In Marathi, हो, मिळालं is a full answer. In English, “received” needs its thing.",
+          "why": "In Marathi, हो, मिळालं is a full answer. In English, “received” **needs its thing**.",
           "mr": "हो, मिळालं.",
           "fluent": true
         }
@@ -680,15 +680,15 @@
           "options": [
             {
               "text": "Yes, I got.",
-              "reason": "Got what? “Got” needs its thing."
+              "reason": "Got what? “Got” **needs its thing**."
             },
             {
               "text": "Yes, I got it.",
-              "reason": "One message, so “it”."
+              "reason": "One message, so **“it”**."
             },
             {
               "text": "Yes, I got them.",
-              "reason": "There’s only one message, so “it”, not “them”."
+              "reason": "There’s only one message, so **“it”**, not “them”."
             }
           ]
         },
@@ -708,7 +708,7 @@
           "accepted": [
             "She filled in the form and sent it to the college."
           ],
-          "reason": "Two actions, and each has its thing: the form, it."
+          "reason": "Two actions, and **each has its thing**: the form, it."
         },
         {
           "id": "c3",
@@ -718,7 +718,7 @@
           "accepted": [
             "I bought two books and left them on the train."
           ],
-          "reason": "Left what? Two books, so “them”."
+          "reason": "Left what? Two books, so **“them”**."
         },
         {
           "id": "c4",
@@ -848,7 +848,7 @@
             "Yesterday, I took some pictures and sent them to Mira, but she hasn't looked at them.",
             "Yesterday, I took some pictures and sent them to Mira, but she didn't look at them."
           ],
-          "reason": "Three actions, and each has its thing: the photos, them, them."
+          "reason": "Three actions, and **each has its thing**: the photos, them, them."
         }
       ]
     }
@@ -893,11 +893,11 @@
         "options": [
           {
             "text": "What he sent, and to whom.",
-            "reason": "“Booked and sent” has two actions, and no thing or person after them."
+            "reason": "“Booked and sent” has two actions, and **no thing or person after them**."
           },
           {
             "text": "That he had already booked something.",
-            "reason": "He did say that: “booked”."
+            "reason": "**He did say that**: “booked”."
           },
           {
             "text": "When Meera’s interview was going to be.",
@@ -913,11 +913,11 @@
         "options": [
           {
             "text": "He knew about the mistake.",
-            "reason": "He found nothing wrong. That’s why he slept so well."
+            "reason": "He **found nothing wrong**. That’s why he slept so well."
           },
           {
             "text": "He thought that Meera had her ticket.",
-            "reason": "He had booked it and sent it. He didn’t notice which Meera got it."
+            "reason": "He had booked it and sent it. He **didn’t notice which Meera got it**."
           },
           {
             "text": "He had an interview on Monday, too.",
@@ -933,7 +933,7 @@
         "options": [
           {
             "text": "She’s angry with him, and means the opposite.",
-            "reason": "She isn’t angry at all. She has a seat and a box of laddoos."
+            "reason": "She **isn’t angry at all**. She has a seat and a box of laddoos."
           },
           {
             "text": "She thinks that Rohan is on the train.",
@@ -941,12 +941,12 @@
           },
           {
             "text": "She thinks he planned it, but he didn’t.",
-            "reason": "He sent her the ticket by mistake. We know that, but she doesn’t, and that’s the joke."
+            "reason": "He sent her the ticket by mistake. We know that, but **she doesn’t, and that’s the joke**."
           }
         ]
       }
     ],
-    "jokeMr": "आत्याला वाटतं, रोहनने तिकीट मुद्दाम पाठवलं. आपल्याला माहीत आहे, की ती चूक होती. जे वाचणाऱ्याला माहीत असतं, पण गोष्टीतल्या माणसाला नसतं, त्यातून हा विनोद होतो. इंग्रजीत त्याला “dramatic irony” म्हणतात."
+    "jokeMr": "आत्याला वाटतं, रोहनने तिकीट मुद्दाम पाठवलं. आपल्याला माहीत आहे, की ती चूक होती. **जे वाचणाऱ्याला माहीत असतं, पण गोष्टीतल्या माणसाला नसतं**, त्यातून हा विनोद होतो. इंग्रजीत त्याला **“dramatic irony”** म्हणतात."
   },
   "words": {
     "menu": "Eight word partners",
@@ -1028,15 +1028,15 @@
         "options": [
           {
             "text": "lost",
-            "reason": "You lose something that you own, such as an umbrella."
+            "reason": "You lose **something that you own**, such as an umbrella."
           },
           {
             "text": "left",
-            "reason": "“Left” means that you went away from it."
+            "reason": "“Left” means that you **went away from it**."
           },
           {
             "text": "missed",
-            "reason": "बस चुकली: in English, you miss it."
+            "reason": "बस चुकली: in English, **you miss it**."
           }
         ]
       },
@@ -1055,7 +1055,7 @@
           "I have picked up your bag by mistake.",
           "I took your bag away by mistake."
         ],
-        "reason": "चुकून is “by mistake”. It usually goes at the end."
+        "reason": "चुकून is **“by mistake”**. It usually goes at the end."
       },
       {
         "id": "w3",
@@ -1073,7 +1073,7 @@
           "We ran out of time in the meeting.",
           "In the meeting, we ran out of time."
         ],
-        "reason": "In Marathi, the time ends. In English, you run out of it."
+        "reason": "In Marathi, the time ends. In English, you **run out of it**."
       },
       {
         "id": "w4",
@@ -1083,15 +1083,15 @@
         "options": [
           {
             "text": "I’m not sure.",
-            "reason": "This means that you have some idea, but you may be wrong."
+            "reason": "This means that you have some idea, **but you may be wrong**."
           },
           {
             "text": "I have no idea.",
-            "reason": "काहीच कल्पना नाही: you don’t know at all."
+            "reason": "काहीच कल्पना नाही: **you don’t know at all**."
           },
           {
             "text": "I have no ideas.",
-            "reason": "This means that you can’t think of a plan."
+            "reason": "This means that you **can’t think of a plan**."
           }
         ]
       }
@@ -1154,7 +1154,7 @@
       "accepted": [
         "It's raining, so take an umbrella."
       ],
-      "reason": "Sentences about the weather start with “it”."
+      "reason": "Sentences about the weather **start with “it”**."
     },
     {
       "id": "t2",
@@ -1172,7 +1172,7 @@
         "They showed a film in the park on Sunday.",
         "On Sunday, they showed a film in the park."
       ],
-      "reason": "From lesson 1: who, action, thing. Then the place, and then the time."
+      "reason": "From lesson 1: **who, action, thing**. **Then the place, and then the time**."
     },
     {
       "id": "t3",
@@ -1182,15 +1182,15 @@
       "options": [
         {
           "text": "There’s a lift behind the stairs.",
-          "reason": "The lift is news to the visitor, so “there’s” comes first."
+          "reason": "The lift **is news to the visitor**, so **“there’s”** comes first."
         },
         {
           "text": "A lift is there behind the stairs.",
-          "reason": "This is the Marathi order. “There” opens the sentence."
+          "reason": "This is the Marathi order. “There” **opens the sentence**."
         },
         {
           "text": "Is a lift behind the stairs.",
-          "reason": "“There” is missing. An English sentence needs a word before “is”."
+          "reason": "**“There” is missing**. An English sentence needs a word before “is”."
         }
       ]
     },
@@ -1202,7 +1202,7 @@
       "accepted": [
         "She has just finished her lunch."
       ],
-      "reason": "From lesson 1: “just” goes right after the helper, “has”."
+      "reason": "From lesson 1: “just” **goes right after the helper**, “has”."
     },
     {
       "id": "t5",
@@ -1252,7 +1252,7 @@
         "I searched for my keys, but didn't find them.",
         "I searched for my keys, but I haven't found them."
       ],
-      "reason": "Find what? “It”, the key. Marathi leaves it out."
+      "reason": "Find what? “It”, the key. **Marathi leaves it out**."
     }
   ],
   "revision": {
@@ -1302,7 +1302,7 @@
           "It took an hour to get to the office.",
           "To get to the office, it took an hour."
         ],
-        "reason": "The same “it”, about the past: it took."
+        "reason": "The same “it”, about the past: **it took**."
       },
       {
         "id": "f2",
@@ -1312,7 +1312,7 @@
         "accepted": [
           "It's important to read the question twice."
         ],
-        "reason": "“Important” describes reading the question, so “it” begins the sentence."
+        "reason": "“Important” describes reading the question, so **“it”** **begins the sentence**."
       },
       {
         "id": "f3",
@@ -1322,15 +1322,15 @@
         "options": [
           {
             "text": "There is two messages for you.",
-            "reason": "Two messages, so “there are”."
+            "reason": "Two messages, so **“there are”**."
           },
           {
             "text": "There are two messages for you.",
-            "reason": "More than one, so “there are”."
+            "reason": "More than one, so **“there are”**."
           },
           {
             "text": "Two messages are there for you.",
-            "reason": "“There” opens the sentence."
+            "reason": "“There” **opens the sentence**."
           }
         ]
       },
@@ -1343,7 +1343,7 @@
           "The mangoes were sweet, so I bought them for my mother.",
           "The mangoes were sweet, so I bought some for my mother."
         ],
-        "reason": "Bought what? “Them”, or “some” if you didn’t buy them all."
+        "reason": "Bought what? “Them”, **or “some”** if you didn’t buy them all."
       },
       {
         "id": "f5",
@@ -1360,7 +1360,7 @@
           "I haven't any idea where the meeting is.",
           "I have no idea about where the meeting is."
         ],
-        "reason": "काहीच कल्पना नाही is “I have no idea”."
+        "reason": "काहीच कल्पना नाही is **“I have no idea”**."
       },
       {
         "id": "f6",
@@ -1370,11 +1370,11 @@
         "options": [
           {
             "text": "I’ll send the photos tomorrow.",
-            "reason": "The action and the thing side by side, and then the time."
+            "reason": "The action and the thing **side by side**, and then the time."
           },
           {
             "text": "I’ll send tomorrow the photos.",
-            "reason": "“Send” and “the photos” should stay side by side."
+            "reason": "“Send” and “the photos” should stay **side by side**."
           }
         ]
       }
