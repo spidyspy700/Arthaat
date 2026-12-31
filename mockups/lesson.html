@@ -15,10 +15,11 @@
 // Trial of lesson 1.1. The words live in lessons/1-1.json; marking and revision dates use the app's real code.
 import { mark } from '../js/marking.js';
 import { addDays, addDispute, dueMistakes, localDate, newState, recordAnswer } from '../js/progress.js';
+import { chapters } from '../js/course.js';
+import { $, button, el, inMr, loom, section, toMr } from '../js/ui.js';
 
 const lesson = await (await fetch('../lessons/1-1.json')).json();
 const { ideas, revision } = lesson;
-const chapters = [['The sentence', 4], ['Time', 7], ['Certainty', 4], ['Which one, how many', 5], ['Words that go together', 5], ['Complex sentences', 8], ['Emphasis and control', 5], ['Paragraphs', 4], ['Tone', 5], ['College to office', 7], ['Style and wit', 6]];
 
 /* ---------- what the learner has done ---------- */
 const KEY = 'roj-lesson-1-1', today = localDate(), tomorrow = addDays(today, 1);
@@ -29,14 +30,9 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } c
 const progress = () => rehearsal ?? store.progress;
 const keep = (state) => { if (rehearsal) rehearsal = state; else { store.progress = state; save(); } };
 const revisionDay = () => (rehearsal ? tomorrow : today);
-const byId = new Map([...lesson.test, ...ideas.flatMap((i) => i.try), ...lesson.read.ask, ...revision.fresh, ...revision.recall].map((x) => [x.id, x]));
+const byId = new Map([...lesson.test, ...ideas.flatMap((i) => i.try), ...lesson.read.ask, ...lesson.words.ask, ...revision.fresh, ...revision.recall].map((x) => [x.id, x]));
 
 /* ---------- small helpers ---------- */
-const $ = (s, root = document) => root.querySelector(s);
-const el = (tag, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
-const inMr = (tag, cls, text) => { const n = el(tag, cls, text); n.lang = 'mr'; return n; };
-const button = (text, cls, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
-const toMr = (n) => String(n).replace(/\d/g, (d) => '०१२३४५६७८९'[d]);
 const letters = ['अ', 'आ', 'इ', 'ई'];
 const main = $('main'), pane = $('aside'), menu = $('#menu');
 let redraw = null;
@@ -49,32 +45,9 @@ const art = {
   clip: '<path class="p l" d="M60 24h80l18 18v76H60Z"/><path class="s" d="M74 64h32v13H74ZM109 64h35v13h-35Z"/><path class="l" d="M140 24v18h18M74 64h32v13H74ZM109 64h35v13h-35ZM74 92h70M74 104h48M100 52V22c0-13-20-13-20 0v28c0 21 30 21 30 0V28"/>',
   cake: '<path class="p l" d="M58 72h100v38H58Z"/><path class="s" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0Z"/><path class="l" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0ZM40 110h136"/><path class="p l" d="M104 38h8v20h-8Z"/><path class="l" d="M108 20c7 8 5 14 0 14s-7-6 0-14Z"/>',
   envelope: '<path class="p l" d="M54 36h108v74H54Z"/><path class="l" d="m54 36 54 44 54-44M54 110l40-41M162 110l-40-41"/><circle class="s" cx="108" cy="80" r="10"/><circle class="l" cx="108" cy="80" r="10"/>',
+  cards: '<path class="p l" d="m64 44 58-20 24 66-58 20Z"/><path class="s" d="M82 40h70v66H82Z"/><path class="l" d="M82 40h70v66H82ZM94 58h30M94 72h46M94 86h38"/>',
   mic: '<path class="p l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0Z"/><path class="s" d="M92 48h32v16a16 16 0 0 1-32 0Z"/><path class="l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0ZM92 48h32M78 60c0 38 60 38 60 0M108 89v23M86 112h44M60 38c-7 8-7 20 0 28M156 38c7 8 7 20 0 28"/>',
 };
-
-/* ---------- the threads between the two languages ---------- */
-function loom(spec) {
-  const box = el('div', 'loom'), up = inMr('div', 'loom__row'), low = el('div', 'loom__row loom__row--en');
-  spec.mr.forEach((w) => up.append(el('span', '', w)));
-  spec.en.forEach((w, i) => low.append(el('span', i === spec.pick ? 'loom__pick' : '', w)));
-  box.append(up, el('div', 'loom__gap'), low);
-  redraw = () => {
-    $('svg', box)?.remove();
-    const frame = box.getBoundingClientRect(), svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    svg.setAttribute('aria-hidden', 'true');
-    for (const [m, e, key] of [...spec.pairs].sort((a, b) => Boolean(a[2]) - Boolean(b[2]))) {
-      const a = up.children[m].getBoundingClientRect(), b = low.children[e].getBoundingClientRect();
-      const x1 = a.left + a.width / 2 - frame.left, y1 = a.bottom - frame.top, x2 = b.left + b.width / 2 - frame.left, y2 = b.top - frame.top - 5, mid = (y1 + y2) / 2;
-      const path = document.createElementNS(svg.namespaceURI, 'path');
-      path.setAttribute('d', `M${x1} ${y1} C${x1} ${mid} ${x2} ${mid} ${x2} ${y2}`);
-      path.setAttribute('pathLength', '1');
-      if (key) path.classList.add('is-key');
-      svg.append(path);
-    }
-    box.append(svg);
-  };
-  return box;
-}
 
 /* ---------- listening: recordings first, the device's own voice only if one is missing ---------- */
 const sounds = await fetch(`../audio/${lesson.id}/index.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -300,19 +273,20 @@ function speaking(s) {
 const label = { test: 'Before you start', see: 'See and understand', use: 'Avoid and try' };
 const pages = [
   { id: 'test', menu: 'Quick test' }, ...ideas.map(({ id, menu }) => ({ id, menu })),
-  { id: 'read', menu: lesson.read.menu }, { id: 'write', menu: lesson.write.menu }, { id: 'speak', menu: lesson.speak.menu }, { id: 'minute', menu: 'In one minute' },
+  { id: 'read', menu: lesson.read.menu }, { id: 'words', menu: lesson.words.menu }, { id: 'write', menu: lesson.write.menu }, { id: 'speak', menu: lesson.speak.menu }, { id: 'minute', menu: 'In one minute' },
 ];
 const lessonSteps = [
-  { id: 'test', page: 'test', label: label.test, title: 'What do you know already?', lead: 'Five questions. If you get all five right, you can skip the ideas.', last: true, body: quickTest },
+  { id: 'test', page: 'test', label: label.test, title: 'Five quick questions', lead: 'Get all five and you can skip straight to the reading.', last: true, body: quickTest },
   ...ideas.flatMap((idea, i) => [
     { id: idea.id, page: idea.id, art: idea.art, label: `Idea ${i + 1} of ${ideas.length}: see and understand`, title: idea.title, lead: idea.lead, why: idea.why, body: () => [
-      examples(idea.see), section('समजून घ्या', 'Understand'), loom(idea.understand.loom), explain(idea.understand)] },
-    { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Idea ${i + 1} of ${ideas.length}: avoid and try`, title: 'Where it goes wrong', body: () => [
+      examples(idea.see), section('समजून घ्या', 'Understand'), threads(idea.understand.loom), explain(idea.understand)] },
+    { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Idea ${i + 1} of ${ideas.length}: avoid and try`, title: 'Small slips worth fixing', body: () => [
       section('टाळा', 'Avoid'), mistakes(idea.avoid),
       ...(idea.heard ? [section('ऐका', 'In serials, you’ll hear'), el('p', 'lead', idea.heard.lead), examples(idea.heard.rows)] : []),
       section('करून पहा', 'Try'), ...idea.try.map((q) => question(q))] },
   ]),
   { ...lesson.read, id: 'read', page: 'read', label: 'Read', last: true, body: reading },
+  { ...lesson.words, id: 'words', page: 'words', label: 'Words', last: true, body: wordsPage },
   { ...lesson.write, id: 'write', page: 'write', label: 'Write', last: true, body: () => [writing(lesson.write)] },
   { ...lesson.speak, id: 'speak', page: 'speak', label: 'Speak', last: true, body: () => [speaking(lesson.speak)] },
   { id: 'minute', page: 'minute', label: 'In one minute', title: 'The whole lesson in three lines', last: true, body: oneMinute },
@@ -335,6 +309,7 @@ function quickTest() {
   };
   return [...lesson.test.map((q) => question(q, { after })), note];
 }
+function threads(spec) { const box = loom(spec); redraw = box.redraw; return box; }
 function explain({ en, mr }) { const both = el('div', 'explain explain--mr'); both.append(inMr('p', '', mr), el('p', '', en)); return both; }
 function reading() {
   const story = el('div', 'story'), gloss = el('dl', 'meanings'), joke = el('div', 'gloss'), more = el('details');
@@ -346,11 +321,21 @@ function reading() {
   if (sounds?.story) { const b = button('Listen to the story', 'button', () => play(b, sounds.story)); b.dataset.name = 'Listen to the story'; const row = el('div', 'storyplay'); row.append(b); listen.push(row); }
   return [...listen, story, section('शब्दार्थ', 'Meanings'), gloss, section('स्वाध्याय', 'Exercises'), ...lesson.read.ask.map((q) => question(q)), more];
 }
+function wordsPage() {
+  const list = el('ol', 'words8');
+  for (const w of lesson.words.list) {
+    const li = el('li');
+    li.append(el('h2', '', w.en), inMr('p', 'words8__mr', w.mr), el('p', 'words8__use', w.example), el('p', 'note', `In ${w.place}: “${w.seen}”`));
+    if (canHear(w.example)) li.append(hear(w.example));
+    list.append(li);
+  }
+  return [list, section('करून पहा', 'Try'), ...lesson.words.ask.map((q) => question(q))];
+}
 function summary() { const list = el('ol', 'plan plan--big'); revision.summary.forEach(([en, mr], i) => { const li = el('li'), t = el('div'); t.append(el('p', '', en), inMr('p', '', mr)); li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li); }); return list; }
 const plural = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
 function oneMinute() {
   const n = store.progress.mistakes.length, box = el('div', 'gloss');
-  box.append(el('p', '', `When you come back tomorrow, the site opens with 5 minutes of revision: these three ideas from memory, ${revision.fresh.length} new sentences, and ${n ? plural(n, 'question') + ' you got wrong today' : 'nothing from today’s mistakes, because you haven’t made any'}. Mistakes come back after 1 day, then 3 days, then 7.`));
+  box.append(el('p', '', `When you come back tomorrow, the site opens with 5 minutes of revision: the three ideas and the new words from memory, ${revision.fresh.length} new sentences, and ${n ? plural(n, 'question') + ' you got wrong today' : 'nothing from today’s mistakes, because you haven’t made any'}. Mistakes come back after 1 day, then 3 days, then 7.`));
   const go = button('Try tomorrow’s revision now', 'button', () => { finishLesson(); location.hash = 'revision'; });
   return [summary(), section('उजळणी', 'Revision'), box, go];
 }
@@ -398,12 +383,6 @@ function heading(s, steps) {
   box.append(h);
   return box;
 }
-function section(mr, en) {
-  const row = el('div', 'section'), h = inMr('h2', '', mr), note = el('span', '', en), stars = el('i', '', '*'.repeat(90));
-  note.lang = 'en'; stars.setAttribute('aria-hidden', 'true');
-  h.append(note); row.append(h, stars);
-  return row;
-}
 function bar(text, part, back) {
   const row = el('div', 'top'), track = el('div', 'bar'), fill = el('i');
   row.append(el('span', '', text));
@@ -425,10 +404,11 @@ function drawPane(current) {
   });
   const li = el('li'), a = el('a'); a.href = '#revision'; if (current === 'revision') a.setAttribute('aria-current', 'step');
   a.append(el('i'), el('span', '', '5-minute revision')); li.append(a); rev.append(li);
-  chapters.forEach(([title, days], i) => { const row = el('li', i ? '' : 'is-now'); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${days} days`)); book.append(row); });
+  chapters.forEach(([title, parts], i) => { const row = el('li', i ? '' : 'is-now'); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${parts} parts`)); book.append(row); });
   const head = (mr, en) => { const h = inMr('h2', '', mr), note = el('span', '', en); note.lang = 'en'; h.append(note); return h; };
   const scrolled = pane.scrollTop;
-  pane.replaceChildren(el('p', 'name', 'Roj English'), el('p', '', `Chapter 1, lesson 1: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All chapters'), book);
+  const home = el('a', 'name', 'Roj English'); home.href = '../';
+  pane.replaceChildren(home, el('p', '', `Chapter 1, lesson 1: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All chapters'), book);
   pane.scrollTop = scrolled;
   $('b', menu).textContent = current === 'revision' ? 'Revision' : at < 0 ? 'Lesson 1' : `Lesson 1: part ${at + 1} of ${pages.length}`;
   openPane(false);

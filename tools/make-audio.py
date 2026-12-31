@@ -32,6 +32,8 @@ def lines(lesson):
             yield "mr", mr
     for name in ("plain", "polished"):
         yield "en", lesson["speak"][name][1]
+    for word in lesson["words"]["list"]:
+        yield "en", word["example"]
 
 
 def sentences(paragraph):
@@ -69,7 +71,9 @@ class Speaker:
         with self.torch.no_grad():
             a = self.model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask,
                                     prompt_input_ids=p.input_ids, prompt_attention_mask=p.attention_mask)
-        soundfile.write(str(out), a.float().cpu().numpy().squeeze(), self.model.config.sampling_rate)
+        sound = a.float().cpu().numpy().squeeze()
+        soundfile.write(str(out), sound, self.model.config.sampling_rate)
+        return len(sound) / self.model.config.sampling_rate
 
 
 def main():
@@ -108,7 +112,10 @@ def main():
                     part = PARTS / f"{k}-{takes.get(k, 0)}.wav"
                     if not part.exists():
                         speaker = speaker or Speaker()
-                        speaker.wav(sentence, 7 + 101 * takes.get(k, 0), part)
+                        for again in range(4):  # a line that ends too early was cut off: try once more
+                            seconds = speaker.wav(sentence, 7 + 101 * takes.get(k, 0) + 1009 * again, part)
+                            if len(re.sub(r"[\s.,:;?!“”‘’'-]", "", sentence)) / seconds < 15.5:
+                                break
                         print(f"  {k} {sentence[:70]}", flush=True)
                     gap = 0.12 if text != story else 0.75 if sentence == paragraph[-1] else 0.35
                     joins.append(f"[{len(joins)}:a]{TRIM},aresample=44100,apad=pad_dur={gap}[p{len(joins)}]")

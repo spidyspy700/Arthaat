@@ -45,7 +45,7 @@ button { cursor: pointer; }
 aside { display: none; padding: 22px 18px 30px; border-bottom: 1px solid var(--line); background: var(--index); }
 aside.is-open { display: block; }
 aside .name { font: 400 26px/1.2 var(--book); }
-aside p:not(.name) { color: var(--quiet); font-size: 15px; }
+aside p { color: var(--quiet); font-size: 15px; }
 aside h2 { margin: 22px 0 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 15.5px; font-weight: 600; }
 aside h2[lang="mr"] { font-size: 18px; }
 .steps a { display: grid; grid-template-columns: 24px 1fr 16px; gap: 6px; align-items: baseline; min-height: 40px; padding: 8px 8px 7px; margin: 0 -8px; border-radius: 4px; color: inherit; font-size: 15.5px; line-height: 1.4; text-decoration: none; }

@@ -88,3 +88,16 @@ summary { min-height: 44px; padding: 9px 0; font-weight: 600; cursor: pointer; }
 .storyplay { margin-top: 18px; }
 .why { max-width: 62ch; margin-top: 12px; }
 .why b { margin-right: 4px; line-height: 1; }
+
+.words8 { margin-top: 20px; border-top: 1px solid var(--line); }
+.words8 li { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-content: start; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.words8 li > :not(.hear) { grid-column: 1; }
+.words8 h2 { font: 400 23px/1.35 var(--book); }
+.words8__mr { font-size: 18.5px; line-height: 1.6; }
+.words8__use { margin-top: 4px; }
+.words8 .hear { grid-row: 1 / span 4; align-self: center; }
+aside a.name { display: inline-block; padding: 6px 0; color: inherit; text-decoration: none; }
+aside a.name:hover { text-decoration: underline; text-underline-offset: 5px; }
+@container (min-width: 660px) {
+  .words8 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; }
+}

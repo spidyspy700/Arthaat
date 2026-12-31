@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roj English: advanced English, understood in Marathi</title>
+<meta name="description" content="For Marathi speakers who already use English and want to speak and write it at an advanced level.">
+<link rel="stylesheet" href="mockups/day-1.css">
+<link rel="stylesheet" href="mockups/lesson.css">
+<link rel="stylesheet" href="mockups/start.css">
+</head>
+<body>
+<div class="page"><main>
+  <header class="mast"><p>Roj English</p><span>Advanced English, understood in Marathi</span></header>
+
+  <div class="open">
+    <div>
+      <h1>Your English is good. Marathi can make it excellent.</h1>
+      <p class="lead">You already read, write and speak English. Roj English takes you further: complex sentences that stay clear, emails that get answers, and words that say exactly what you mean. You understand each idea in Marathi, then use it in English.</p>
+      <p class="go"><a class="button" id="go" href="mockups/lesson.html">Start lesson 1</a><a class="link" href="#difference">See the difference first</a></p>
+      <p class="small" id="where">About half an hour. Free, with no sign-up.</p>
+    </div>
+    <div class="plate" id="plate"><p>“It” has no partner in the Marathi sentence. That’s why it slips out of even very good English, and why seeing both languages together helps.</p></div>
+  </div>
+
+  <div id="difference"></div>
+  <div class="versions" id="versions"></div>
+
+  <div id="why"></div>
+  <div class="prose">
+    <p lang="mr">तुमच्याकडे आधीच एक समृद्ध भाषा आहे. विनोद, आदर, टोमणा, आग्रह: हे सगळं तुम्हाला मराठीत सहज जमतं. तीच समज इंग्रजीत आणायची आहे.</p>
+    <p>Most advanced courses explain English only in English. Here, Marathi is part of the method. It shows why a sentence works, where the two languages part ways, and which English word carries the feeling you had in mind.</p>
+  </div>
+
+  <div id="fits"></div>
+  <ul class="fits">
+    <li>You’re comfortable in English, and you want to sound as sharp as you think.</li>
+    <li>You’re finishing a degree, in any subject, or settling into your first job.</li>
+    <li>You know exactly what you want to say in Marathi, and want the English to be just as good.</li>
+  </ul>
+
+  <div id="hour"></div>
+  <ol class="hour">
+    <li><b>5 min</b><p>Revision of what you learned last time, from your second visit on.</p></li>
+    <li><b>15 min</b><p>Five quick questions, then up to three ideas. Each one shows real sentences, explains them in Marathi and English, and lets you try.</p></li>
+    <li><b>5 min</b><p>A short story or email to read, and eight words to start using.</p></li>
+    <li><b>5 min</b><p>Something to write or say yourself: an email, an interview answer, a point in a meeting.</p></li>
+  </ol>
+
+  <div id="chapters"></div>
+  <ol class="toc" id="toc"></ol>
+
+  <div id="honest"></div>
+  <div class="prose">
+    <p>The 60 parts add up to about 30 hours. That’s time enough to make your writing clearer, your long sentences steadier and your English more like you. An advanced level also needs what no course can do for you: reading, watching and speaking English in your own life.</p>
+    <p>Lesson 1 is ready to try. The others are being written.</p>
+    <p>Your answers and recordings stay on your device.</p>
+  </div>
+  <p class="go"><a class="button" href="mockups/lesson.html">Start lesson 1</a></p>
+</main></div>
+<script type="module">
+import { $, button, el, inMr, loom, section, toMr } from './js/ui.js';
+import { chapters } from './js/course.js';
+import { localDate } from './js/progress.js';
+
+const plate = loom({ mr: ['मला', 'दोन दिवस', 'लागले'], en: ['It', 'took me', 'two days'], pairs: [[0, 1], [1, 2], [2, 1]], pick: 0 });
+$('#plate').prepend(plate);
+plate.redraw();
+document.fonts.ready.then(plate.redraw);
+addEventListener('resize', plate.redraw);
+
+const heads = { difference: ['फरक बघा', 'The same thought, said better'], why: ['मराठी कशासाठी?', 'Why Marathi?'], fits: ['कोणासाठी?', 'Who it’s for'], hour: ['रोजचा अर्धा तास', 'Your half hour'], chapters: ['अनुक्रमणिका', 'Twelve chapters'], honest: ['खरं सांगायचं तर', 'What to expect'] };
+for (const [id, [mr, en]] of Object.entries(heads)) $(`#${id}`).append(section(mr, en));
+
+const situations = [
+  { name: 'An email', mr: 'रिपोर्ट द्यायला अजून दोन दिवस लागतील.', good: 'I need two more days to finish the report.', best: 'Could I send the report on Wednesday? The final figures came in only today, and I’d like to check them first.', change: 'आधी विनंती, मग नेमकी तारीख आणि कारण. वाचणाऱ्याला लगेच “हो” म्हणता येतं.' },
+  { name: 'A meeting', mr: 'मला हे पटत नाही.', good: 'I don’t agree with this idea.', best: 'I can see why that’s appealing, but I’m not sure the numbers support it.', change: 'नकार तोच आहे. पण तो माणसाला नाही, मुद्द्याला आहे.' },
+  { name: 'An interview', mr: 'या प्रोजेक्टमधून मला खूप शिकायला मिळालं.', good: 'I learned a lot from this project.', best: 'That project taught me to ask why before I ask how.', change: '“A lot” कोणीही म्हणू शकतं. एक नेमकी गोष्ट लक्षात राहते.' },
+];
+const box = $('#versions'), pick = el('fieldset', 'dial'), row = el('div'), shown = el('dl');
+const pair = (cls, name, text, mr) => { const d = el('div', cls); d.append(el('dt', '', name), mr ? inMr('dd', '', text) : el('dd', '', text)); return d; };
+const use = (s) => {
+  const changed = pair('changed', 'What changed', s.change, true); changed.lastChild.className = 'change';
+  shown.replaceChildren(pair('', 'What you want to say', s.mr, true), pair('', 'Good English', s.good), pair('best', 'Advanced English', s.best), changed);
+  [...row.children].forEach((b) => b.setAttribute('aria-pressed', b.textContent === s.name));
+};
+situations.forEach((s) => row.append(button(s.name, '', () => use(s))));
+pick.append(el('legend', '', 'Choose a situation'), row);
+shown.setAttribute('aria-live', 'polite');
+box.append(pick, shown);
+use(situations[0]);
+
+chapters.forEach(([title, parts, does], i) => {
+  const li = el('li');
+  li.append(inMr('span', '', `${toMr(i + 1)}.`), el('h3', '', title), el('span', '', `${parts} parts`), el('p', '', does));
+  $('#toc').append(li);
+});
+
+// Someone who has been here before goes straight to where they stopped.
+let been = null;
+try { been = JSON.parse(localStorage.getItem('roj-lesson-1-1')); } catch { /* blocked or damaged storage: treat as a first visit */ }
+if (been?.finishedOn && been.finishedOn < localDate() && been.revisedOn !== localDate()) {
+  $('#go').textContent = 'Start today’s revision'; $('#where').textContent = 'Five minutes on what you learned last time.';
+} else if (been?.finishedOn) {
+  $('#go').textContent = 'Open lesson 1 again'; $('#where').textContent = 'You’ve finished lesson 1. Your revision will be ready tomorrow.';
+  if (been.revisedOn === localDate()) $('#where').textContent = 'Today’s revision is done.';
+} else if (been?.done?.length) {
+  $('#go').textContent = 'Continue lesson 1'; $('#where').textContent = 'It opens where you stopped.';
+}
+for (const b of document.querySelectorAll('.go .button')) b.textContent = $('#go').textContent;
+</script>
+</body>
+</html>

@@ -71,6 +71,10 @@ in Pune (first language and school medium Marathi), only 19.9% of answers used "
 
 ## 4. What the learner does
 
+**Starter page** *(user, 2026-12-31)*: says what the tool is, before any lesson. "Your English is good. Marathi can make it
+excellent." The same thought in Marathi, good English and advanced English; why Marathi; who it's for; the half hour; the
+twelve chapters; an honest note on what 30 hours can do. Its button follows the learner: start, continue or revise.
+
 **First visit.** A short welcome, then a few writing prompts. The answers are saved and shown beside new answers
 at the end, so progress is visible *(my call)*.
 
@@ -84,7 +88,7 @@ do more than one portion a day, or take longer than 60 days.
 | 5 min | उजळणी, Revision | From the second visit on. See "Revision" below |
 | 2 min | Quick test | 5 questions. All correct: offer to skip the ideas |
 | 13 min | Two or three ideas | Each in four steps, below |
-| 5 min | Read | A short story, email or conversation. Questions on meaning, sentence structure and tone |
+| 5 min | Read, and 8 words | A short story, email or conversation, with questions. Then the lesson's 8 words, with exercises |
 | 5 min | Write or speak | They alternate. Lesson 1.1 has both, so the user can judge both |
 
 **Every idea has four steps** *(agreed 2026-12-31, after the "a, an, the" preview confused the user)*
@@ -183,6 +187,12 @@ aren't tests.
 
 - **Every example passes one test** *(user, 2026-12-31: examples must be natural and keep the core idea)*: would a final-year
   student or a new joiner really say, write or hear this? No textbook sentences ("It's raining", who won a match).
+- **Tone: respect** *(user, 2026-12-31)*: never make learners feel that they don't know English. They do. The site gives them
+  a tool: understanding in their own language, to become advanced speakers. Write "you already...", "start using", "small slips
+  worth fixing"; never "learn the basics", "common mistakes you make" or "don't worry". Explain slips by how the two
+  languages differ, never by what the learner lacks.
+- **Every lesson follows upgraded lesson 1.1** *(user's yes, 2026-12-31)*: sentences a middle-level reader has to think about, each
+  explained by its Marathi twin, natural college and first-job situations, and 8 words met in the lesson's own texts.
 - **Every idea says why it matters** in one line (कशासाठी?), before the examples.
 - **Main language:** English, for the whole site: buttons, headings, explanations and instructions
   *(user, 2026-12-31)*.

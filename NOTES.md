@@ -56,16 +56,16 @@ Work is on branch `week-1`.
   simple rule is only a short reminder; the lesson's time goes to what a middle-level speaker still gets wrong.
 - 2026-12-31 — The user said yes to the syllabus changes: 8 words in every lesson, a new chapter "Describing and comparing"
   (now twelve chapters, still 60 portions), phrasal verbs, prepositions of time and place, "I wish", "used to".
+- 2026-12-31 — Tone: never suggest that learners don't know English; it's a tool to become advanced through their own language
+  (user). Lesson 1.1 was raised to the middle level with 8 words, and later lessons follow it (user's yes).
 
 ## Next steps
-**Waiting for the user:** a yes to raising lesson 1.1 to the middle level. Idea 1 ("Meera trained Rohan", "Meera called the
-client") is too easy; ideas 2 and 3 fit. Proposal: "The manager who trained Rohan has left" against "The manager Rohan
-trained has left", and add the lesson's 8 words. Also whether Sanjay's Marathi sounds right (the speech checker is poor at
-Marathi, so only a person can judge).
+**Waiting for the user:** what they think of the starter page (`index.html`, opens at http://127.0.0.1:8090/) and upgraded
+lesson 1.1, and whether Sanjay's Marathi sounds right (the speech checker is poor at Marathi, so only a person can judge).
 
-**Resume here:** the user tries lesson 1.1 (`mockups/lesson.html`, content in `lessons/1-1.json`). Then fix what they
-found, write a new plan for Chapter 1 as a working site (the old plan's Tasks 4-9 are out of date), and find 3-5
-people to try it. Open question: who records natural speech for the listening parts.
+**Resume here:** write lesson 1.2, "Questions inside sentences, and there is", in the same shape as `lessons/1-1.json`. Lesson 1.2
+needs the lesson page to load any lesson, not only 1.1 (the page is still `mockups/lesson.html`). Then the rest of Chapter 1, and
+3-5 people to try it. The old plan's Tasks 4-9 are out of date. Open question: who records natural speech for listening.
 
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the twelve chapters

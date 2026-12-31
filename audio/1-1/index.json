@@ -1,19 +1,19 @@
 {
  "lines": {
-  "Meera trained Rohan.": "2d8728196f.mp3",
-  "मीराने रोहनला काम शिकवलं.": "d070477171.mp3",
-  "Rohan trained Meera.": "13e64aff7b.mp3",
-  "रोहनने मीराला काम शिकवलं.": "bd16264985.mp3",
-  "Rohan was trained by Meera.": "cc210ceeb9.mp3",
-  "रोहनला मीराने काम शिकवलं.": "3fef14956b.mp3",
-  "Did Meera train Rohan?": "f93e08613c.mp3",
-  "मीराने रोहनला काम शिकवलं का?": "6f6b1abd23.mp3",
+  "The manager who trained Rohan has left.": "66c2b66fa6.mp3",
+  "ज्या मॅनेजरने रोहनला काम शिकवलं, त्याने नोकरी सोडली.": "e60941be5d.mp3",
+  "The manager Rohan trained has left.": "2f75a89c58.mp3",
+  "ज्या मॅनेजरला रोहनने काम शिकवलं, त्याने नोकरी सोडली.": "e39aad749e.mp3",
+  "The manager Rohan was trained by has left.": "a698550179.mp3",
+  "रोहनला ज्या मॅनेजरने काम शिकवलं, त्याने नोकरी सोडली.": "60e8eeeb41.mp3",
+  "Do you know why the manager who trained Rohan left?": "80128322c8.mp3",
+  "रोहनला काम शिकवणाऱ्या मॅनेजरने नोकरी का सोडली, माहिती आहे का?": "c0b9eabedb.mp3",
   "It’s urgent.": "a7c8ef9030.mp3",
   "अर्जंट आहे.": "129e7913ff.mp3",
-  "Sorry, I’m late.": "8a53d8f692.mp3",
-  "सॉरी, मला उशीर झाला.": "7996cc2685.mp3",
-  "I need two more days.": "012423cfb6.mp3",
-  "मला अजून दोन दिवस हवे आहेत.": "3699601c30.mp3",
+  "It took me two days to finish the report.": "fd77234347.mp3",
+  "मला रिपोर्ट पूर्ण करायला दोन दिवस लागले.": "032a2ba746.mp3",
+  "I find it hard to say no.": "ca494f4989.mp3",
+  "मला नाही म्हणणं अवघड जातं.": "f18f0467d4.mp3",
   "I finished the report and sent it to Meera.": "1ed5168212.mp3",
   "मी रिपोर्ट पूर्ण केला आणि मीराला पाठवला.": "c010a2c592.mp3",
   "Sounds good.": "601b1b67be.mp3",
@@ -31,13 +31,22 @@
   "Last month’s sales report is ready for Friday’s meeting, thanks to the new intern from the Pune office.": "993f38b394.mp3",
   "गेल्या महिन्याचा सेल्स रिपोर्ट शुक्रवारच्या मीटिंगसाठी तयार आहे. पुण्याच्या ऑफिसमधल्या नव्या इंटर्नने तो तयार केला.": "4a8ad721c8.mp3",
   "I did a project on water. It was a group project. We did a survey of three villages. It was a good experience and I learned many things.": "2bc983e255.mp3",
-  "In my final year, four of us studied the drinking water in three villages near Satara. We tested sixty samples, and the results surprised us: the cleanest well was the one that nobody used. The village has now reopened it.": "e469f07064.mp3"
+  "In my final year, four of us studied the drinking water in three villages near Satara. We tested sixty samples, and the results surprised us: the cleanest well was the one that nobody used. The village has now reopened it.": "e469f07064.mp3",
+  "The client changed the date at the last minute.": "9ad471c823.mp3",
+  "Does this paragraph make sense to you?": "f6caaf8962.mp3",
+  "I assumed that the meeting was online.": "9f31e6fc46.mp3",
+  "Our college is known for its library.": "98069320ec.mp3",
+  "Nobody questioned the final figure.": "f5500282a4.mp3",
+  "Thank you for pointing out the mistake.": "a313c879f6.mp3",
+  "I’ve saved a copy in case you need it.": "57efed91b7.mp3",
+  "Will the delay affect your plans?": "375c1ba49c.mp3"
  },
- "story": "aa15cc615c.mp3",
+ "story": "f3304120d3.mp3",
  "takes": {
   "f1764c4885": 1,
   "307b306971": 2,
   "2d8728196f": 1,
-  "1bd7e729f2": 1
+  "1bd7e729f2": 1,
+  "032a2ba746": 1
  }
 }
