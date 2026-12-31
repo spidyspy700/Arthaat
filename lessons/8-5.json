@@ -719,6 +719,35 @@
    "Nobody has been bitten by mistake."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "This morning",
+  "art": "mic",
+  "lead": "Describe your morning in two or three sentences. Join the actions, instead of saying “and then” five times.",
+  "plan": [
+   [
+    "काय करून झालं?",
+    "One with “Having”."
+   ],
+   [
+    "न करता काय केलं?",
+    "One with “without”."
+   ]
+  ],
+  "checks": [
+   "Was the same person doing both things?",
+   "Did you say “and then” once at most?"
+  ],
+  "plain": [
+   "Joined",
+   "Having made the tea, I sat down. I drank it looking at the rain."
+  ],
+  "polished": [
+   "Joined, with a surprise",
+   "Having made the tea, I sat by the window, watching the rain. I left the house without checking the clock. It was Sunday."
+  ],
+  "mr": "“Having made”: करून झालं. “Watching”: करत करत. “Without checking”: न बघता. “And then” शिवाय सकाळ एका चित्रात बसते."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

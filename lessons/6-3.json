@@ -868,6 +868,35 @@
    "“Stopped” says exactly what you mean."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "New year, new you",
+  "art": "mic",
+  "lead": "It’s the first of January. Say one thing you enjoy, one thing you’ve decided to do, and one thing you’ve stopped doing.",
+  "plan": [
+   [
+    "काय आवडतं?",
+    "“I enjoy”, and “-ing”."
+   ],
+   [
+    "काय ठरवलंय?",
+    "“I’ve decided”, and “to”."
+   ]
+  ],
+  "checks": [
+   "Did each action take the form that its partner wants?",
+   "Will you keep at least one of them?"
+  ],
+  "plain": [
+   "Three promises",
+   "I enjoy cooking. I’ve decided to run every day. I’ve stopped eating late."
+  ],
+  "polished": [
+   "The honest version",
+   "I enjoy cooking, so I’m going to keep doing it. I’ve decided to run every day. I’ve also stopped making promises in January, so please forget the second one."
+  ],
+  "mr": "“Enjoy”, “keep”, “stop” नंतर “-ing”. “Decide” नंतर “to”. तिसऱ्या वाक्यात स्वतःवरच हसल्यामुळे उत्तर लक्षात राहतं."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

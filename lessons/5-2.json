@@ -671,6 +671,35 @@
    "“The” comes in both halves of the last line."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Train or bus?",
+  "art": "mic",
+  "lead": "Your aunt asks how she should come to your city. Compare two ways, and help her to choose.",
+  "plan": [
+   [
+    "कोणतं आणि का?",
+    "Say which one, and give two reasons."
+   ],
+   [
+    "एक “जितकं… तितकं...”",
+    "Add one line with “the” and “the”."
+   ]
+  ],
+  "checks": [
+   "Did you avoid “more faster”?",
+   "Does she know what to do now?"
+  ],
+  "plain": [
+   "A clear choice",
+   "Take the train. It’s faster than the bus, and it’s more comfortable."
+  ],
+  "polished": [
+   "With the whole truth",
+   "The train is faster than the bus, and it’s much more comfortable. The bus is cheaper, though. And the earlier you book, the better your seat, so please don’t ring me from the platform."
+  ],
+  "mr": "छोटा शब्द: “faster”, “cheaper”. मोठा शब्द: “more comfortable”. आणि “The earlier, the better” ने सल्ला लक्षात राहतो."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

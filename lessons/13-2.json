@@ -1,0 +1,882 @@
+{
+ "id": "13-2",
+ "chapter": 13,
+ "title": "Idioms and song lines",
+ "titleMr": "वाक्प्रचार आणि गाण्याच्या ओळी",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "radio",
+  "lead": "You know every word in the line, and the line still makes no sense. That’s when you should smile. Somebody is painting a picture, not giving you information.",
+  "hook": {
+   "mr": "मला खूप भूक लागलीये.",
+   "options": [
+    "I’m feeling too much hunger.",
+    "I’m starving."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "मला",
+     "खूप भूक",
+     "लागलीये"
+    ],
+    "en": [
+     "I’m",
+     "starving"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      "key"
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "भूक मराठीत **लागते**, इंग्रजीत माणूसच “hungry” असतो. आणि खूप भूक असेल, तर एकच शब्द पुरतो: **“starving”**."
+  },
+  "whole": {
+   "title": "Four lines of a song that isn’t on the radio",
+   "lead": "We wrote it for you. What does each line really say?",
+   "rows": [
+    {
+     "text": "Baby, the rain knows my name,",
+     "note": "“Baby” is the person the singer loves. And he’s wet very often."
+    },
+    {
+     "text": "and the moon don’t wait for me.",
+     "note": "“Doesn’t”, but the tune wanted one beat less.",
+     "lesson": "2-1"
+    },
+    {
+     "text": "Been walking since the last bus,",
+     "note": "“I’ve been walking”. The front has dropped off.",
+     "lesson": "2-4"
+    },
+    {
+     "text": "ain’t nobody home but the key.",
+     "note": "“There’s nobody home.” Two noes here still make one no."
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "idiom",
+    "mark": "eat a horse",
+    "en": "The picture isn’t the meaning",
+    "mr": "चित्र वेगळं, अर्थ वेगळा"
+   },
+   {
+    "idea": "song",
+    "mark": "doesn’t",
+    "en": "Songs bend the grammar",
+    "mr": "गाण्यात व्याकरण वाकतं"
+   }
+  ],
+  "build": {
+   "en": "The moon doesn’t wait for me when I miss the train, but the tea seller does.",
+   "mr": "माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही, पण चहावाला थांबतो."
+  }
+ },
+ "ideas": [
+  {
+   "id": "idiom",
+   "menu": "Idioms are pictures",
+   "title": "The picture isn’t the meaning",
+   "titleMr": "चित्र वेगळं, अर्थ वेगळा",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "It costed an arm and a leg.",
+     "right": "It cost an arm and a leg.",
+     "why": "Cost, cost, **cost**: it never changes.",
+     "mr": "त्याला भरमसाट पैसे पडले."
+    },
+    {
+     "wrong": "She spilled the bean.",
+     "right": "She spilled the beans.",
+     "why": "An idiom is frozen: it’s always **“the beans”**.",
+     "mr": "तिने गुपित फोडलं."
+    },
+    {
+     "wrong": "It’s raining cats and dogs.",
+     "right": "It’s pouring.",
+     "why": "It’s in every textbook, and in almost **nobody’s mouth**.",
+     "mr": "धो धो पाऊस पडतोय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I could eat a horse.",
+     "mr": "माझ्या पोटात कावळे ओरडतायत."
+    },
+    {
+     "en": "I could eat a horse after that climb.",
+     "add": "after that climb",
+     "note": "Now even a stranger can **guess** the meaning.",
+     "mr": "तो डोंगर चढल्यावर माझ्या पोटात कावळे ओरडतायत."
+    },
+    {
+     "en": "I could eat a horse after that climb, so let’s not wait for the photographer.",
+     "add": "so let’s not wait for the photographer",
+     "note": "The idiom is the joke, and the rest is **plain English**.",
+     "mr": "तो डोंगर चढल्यावर माझ्या पोटात कावळे ओरडतायत, म्हणून फोटोग्राफरसाठी थांबायला नको."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Everybody knows about the surprise party, because Omkar spilled the beans. What did he do?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "He dropped the food.",
+       "reason": "It could happen, but how would **everybody know**?"
+      },
+      {
+       "text": "He told the secret.",
+       "reason": "गुपित फोडलं. **No beans** were hurt."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आजच्यापुरतं पुरे करूया.",
+     "quoteMr": true,
+     "parts": [
+      "a day",
+      "it",
+      "call",
+      "let’s"
+     ],
+     "accepted": [
+      "Let’s call it a day."
+     ],
+     "reason": "You stop work, and **“it”** is the work."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Horror films are not my cup of the tea.",
+     "accepted": [
+      "Horror films are not my cup of tea.",
+      "Horror films aren’t my cup of tea."
+     ],
+     "reason": "It’s **frozen**: “my cup of tea”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तो तुझी गंमत करतोय.",
+     "quoteMr": true,
+     "accepted": [
+      "He’s pulling your leg.",
+      "He is pulling your leg.",
+      "He’s joking with you.",
+      "He is joking with you.",
+      "He’s just joking.",
+      "He is just joking.",
+      "He’s only joking.",
+      "He is only joking.",
+      "He’s kidding you.",
+      "He is kidding you.",
+      "He’s teasing you.",
+      "He is teasing you."
+     ],
+     "reason": "गंमत करणं can be **“pull your leg”**, or plain “joke”."
+    }
+   ],
+   "model": {
+    "mr": "माझ्या पोटात कावळे ओरडतायत.",
+    "en": "I could eat a horse.",
+    "notice": "Nobody is cooking a horse, and **nobody has crows** inside."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "माझ्या",
+      "पोटात",
+      "कावळे",
+      "ओरडतायत"
+     ],
+     "en": [
+      "I",
+      "could eat",
+      "a horse"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "आपल्या पोटात **कावळे ओरडतात**, आणि त्यांना **घोडा खावासा** वाटतो. चित्र वेगळं, भूक तीच! म्हणून वाक्प्रचार शब्दाला शब्द नेऊ नका, त्या जागी त्यांचं चित्र शोधा.",
+    "en": "Look at **the moment** before the words. If people are waiting for lunch and someone mentions a horse, it’s about hunger. An idiom is also **frozen**: you can’t change its words, its “a” or its “the”."
+   },
+   "takeaway": [
+    "Look at the moment, and then at the picture.",
+    "आधी प्रसंग बघा, मग शब्द."
+   ],
+   "heard": {
+    "lead": "Three pictures that you’ll meet in serials.",
+    "rows": [
+     [
+      "It’s not my cup of tea.",
+      "“I don’t much like it.” It can be about films, or people.",
+      "मला ते फारसं आवडत नाही."
+     ],
+     [
+      "Let’s call it a day.",
+      "“Let’s stop working now.”",
+      "आजच्यापुरतं पुरे करू."
+     ],
+     [
+      "He’s pulling your leg.",
+      "“He’s joking with you.” पाय ओढणं is something else!",
+      "तो तुझी गंमत करतोय."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "song",
+   "menu": "How songs bend grammar",
+   "title": "Songs bend the grammar",
+   "titleMr": "गाण्यात व्याकरण वाकतं",
+   "art": "mic",
+   "avoid": [
+    {
+     "wrong": "I don’t have no umbrella.",
+     "right": "I don’t have an umbrella.",
+     "why": "In plain English, **one no** is enough.",
+     "mr": "माझ्याकडे छत्री नाही."
+    },
+    {
+     "wrong": "She don’t know the tune.",
+     "right": "She doesn’t know the tune.",
+     "why": "With “she”: **“doesn’t”**.",
+     "mr": "तिला चाल माहीत नाही."
+    },
+    {
+     "wrong": "Me and Rohan wrote a song.",
+     "right": "Rohan and I wrote a song.",
+     "why": "You’d never say “me wrote”. It’s common in speech, but on paper, it’s **“I”**.",
+     "mr": "मी आणि रोहनने एक गाणं लिहिलं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The moon doesn’t wait for me.",
+     "mr": "चंद्र माझ्यासाठी थांबत नाही."
+    },
+    {
+     "en": "The moon doesn’t wait for me when I miss the train.",
+     "add": "when I miss the train",
+     "note": "Add a plain reason, and a song becomes **a story**.",
+     "mr": "माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही."
+    },
+    {
+     "en": "The moon doesn’t wait for me when I miss the train, but the tea seller does.",
+     "add": "but the tea seller does",
+     "note": "“Does” stands for **“waits”**.",
+     "mr": "माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही, पण चहावाला थांबतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "A singer sings, “I ain’t going home.” What does it mean?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I’m surely going home.",
+       "reason": "Then he’d have sung **a shorter song**."
+      },
+      {
+       "text": "I’m not going home.",
+       "reason": "“Ain’t” is **“am not”** here."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "घरी कोणीच नाही.",
+     "quoteMr": true,
+     "parts": [
+      "at",
+      "home",
+      "nobody",
+      "there’s"
+     ],
+     "accepted": [
+      "There’s nobody at home."
+     ],
+     "reason": "One no: **“nobody”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "It’s a song line. Turn it into plain English.",
+     "quote": "She don’t need no umbrella.",
+     "accepted": [
+      "She doesn’t need an umbrella.",
+      "She does not need an umbrella.",
+      "She doesn’t need any umbrella.",
+      "She needs no umbrella."
+     ],
+     "reason": "**“Doesn’t”**, and only one no."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "त्याच्याकडे पैसे नाहीत.",
+     "quoteMr": true,
+     "accepted": [
+      "He doesn’t have any money.",
+      "He does not have any money.",
+      "He has no money.",
+      "He doesn’t have money.",
+      "He does not have money.",
+      "He hasn’t got any money.",
+      "He has not got any money.",
+      "He’s got no money.",
+      "He has got no money."
+     ],
+     "reason": "One no is enough: **“doesn’t have any”** or “has no”."
+    }
+   ],
+   "model": {
+    "mr": "चंद्र माझ्यासाठी थांबत नाही.",
+    "en": "The moon doesn’t wait for me.",
+    "notice": "The singer sang “don’t”. You’d **say** “doesn’t”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "चंद्र",
+      "माझ्यासाठी",
+      "थांबत नाही"
+     ],
+     "en": [
+      "The moon",
+      "doesn’t",
+      "wait",
+      "for me"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठी गाण्यातही चालीसाठी “नाही” चं **“ना”** होतं, आणि शब्द मागेपुढे होतात. इंग्रजी गाण्यात “doesn’t” चं **“don’t”**, “isn’t” चं “ain’t” होतं. गाताना मजा घ्या, लिहिताना सरळ लिहा.",
+    "en": "A song has to fit **the tune**, so it drops words, swaps them and says “no” twice. It isn’t bad English, it’s song English. Turn each line back into **plain English** in your head, and the meaning walks out."
+   },
+   "takeaway": [
+    "Sing it as they sing it. Write it in plain English.",
+    "गाणं गाण्यासारखं, लिहिणं लिहिण्यासारखं."
+   ],
+   "heard": {
+    "lead": "You’ll hear these sung. Here’s what they say.",
+    "rows": [
+     [
+      "I ain’t sorry.",
+      "“I’m not sorry.”",
+      "मला वाईट वाटत नाही."
+     ],
+     [
+      "We was young.",
+      "“We were young.”",
+      "आम्ही तरुण होतो."
+     ],
+     [
+      "Gone are the summers.",
+      "“The summers are gone.” The words have changed places.",
+      "गेले ते उन्हाळे."
+     ]
+    ]
+   }
+  }
+ ],
+ "read": {
+  "menu": "Story: baby",
+  "title": "Baby",
+  "art": "mic",
+  "lead": "The old radio is on in the kitchen. Aaji has a bowl of beans and a few questions.",
+  "story": [
+   "“Baby, bring the car round,” sang the man on the radio.",
+   "Aaji had been listening hard. She put down the beans. “He’s asking a baby to drive?”",
+   "“Baby is just his name for her, Aaji,” said Isha. “The woman he loves. She’s a grown-up.”",
+   "“Baby, my heart’s on fire,” sang the man.",
+   "“Then what’s he waiting for?” said Aaji. “He should ring the fire brigade.”",
+   "“It isn’t a real fire. It means that he’s madly in love.”",
+   "Aaji thought about that until the end of the song. Then Aajoba put his head round the kitchen door, and he asked for his third cup of tea.",
+   "Aaji gave him her sweetest smile. “Baby,” she said, “make it yourself.”"
+  ],
+  "gloss": [
+   [
+    "bring the car round",
+    "गाडी दारापाशी आण"
+   ],
+   [
+    "the fire brigade",
+    "अग्निशमन दल"
+   ],
+   [
+    "her sweetest smile",
+    "तिचं सगळ्यात गोड हसू"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why was Aaji worried about the baby?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She’d heard a child crying outside.",
+      "reason": "It was only **a song**."
+     },
+     {
+      "text": "She took the word quite literally.",
+      "reason": "A baby can’t **drive**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Is the man’s heart really on fire?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "No, he’s madly in love.",
+      "reason": "It’s **a picture**, not information."
+     },
+     {
+      "text": "No, he’s angry about the car.",
+      "reason": "He’s asking for the car **sweetly**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What did Aaji learn from the song?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "You can refuse with a sweet word.",
+      "reason": "“Baby” first, and **“yourself”** after it."
+     },
+     {
+      "text": "You can’t make tea without a car.",
+      "reason": "Aajoba only needs **a kettle**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "आजी आधी प्रत्येक शब्द **शब्दशः** घेते: बाळ गाडी चालवणार? आग लागली, तर बंब बोलवा! पण शेवटी गाण्यातला एक शब्द ती बरोबर उचलते: **“बेबी, स्वतः करून घे.”**"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Choose two for a love song, and two for a kitchen.",
+  "list": [
+   {
+    "en": "listen hard",
+    "mr": "लक्षपूर्वक ऐकणं",
+    "pair": "“Hard” is जोरात प्रयत्न करून. “Hardly” is जेमतेम.",
+    "place": "the lesson",
+    "seen": "listening hard",
+    "example": "Listen hard, and you’ll hear the train."
+   },
+   {
+    "en": "bring the car round",
+    "mr": "गाडी दारापाशी आणणं",
+    "pair": "“Round” means “to where we are”.",
+    "place": "the lesson",
+    "seen": "bring the car round",
+    "example": "I’ll bring the car round to the gate."
+   },
+   {
+    "en": "a grown-up",
+    "mr": "मोठं माणूस",
+    "pair": "“Adult” is for forms. “Grown-up” is for families.",
+    "place": "the lesson",
+    "seen": "She’s a grown-up",
+    "example": "Ask a grown-up to help you."
+   },
+   {
+    "en": "on fire",
+    "mr": "पेटलेलं",
+    "pair": "It’s “on fire”, with no “the”.",
+    "place": "the lesson",
+    "seen": "my heart’s on fire",
+    "example": "Call someone! The bin’s on fire!"
+   },
+   {
+    "en": "what’s he waiting for",
+    "mr": "मग थांबलाय कशाला?",
+    "pair": "The “for” stays at the end.",
+    "place": "the lesson",
+    "seen": "what’s he waiting for",
+    "example": "The food’s here. What are you waiting for?"
+   },
+   {
+    "en": "madly in love",
+    "mr": "प्रेमात वेडा",
+    "pair": "You “fall” in love, and then you “are” in love.",
+    "place": "the lesson",
+    "seen": "madly in love",
+    "example": "They’re still madly in love."
+   },
+   {
+    "en": "put your head round the door",
+    "mr": "दारातून डोकावणं",
+    "pair": "Only the head comes in, not the person.",
+    "place": "the lesson",
+    "seen": "put his head round the kitchen door",
+    "example": "She put her head round the door and said hello."
+   },
+   {
+    "en": "make it yourself",
+    "mr": "स्वतः कर",
+    "pair": "“Yourself” at the end says that nobody else will.",
+    "place": "the lesson",
+    "seen": "make it yourself",
+    "example": "It’s cheaper if you make it yourself."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Look! That car is in fire!",
+    "accepted": [
+     "Look! That car is on fire!",
+     "Look! That car’s on fire!"
+    ],
+    "reason": "पेटलेलं is **“on fire”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Your friend has the ticket, the bag and the time. Why’s he still here? What do you ask?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "For what you are waiting?",
+      "reason": "It ends with **“waiting”**, and “for” is lost at the front."
+     },
+     {
+      "text": "What are you waiting for?",
+      "reason": "It ends with **“for”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "ते प्रेमात पडले.",
+    "quoteMr": true,
+    "accepted": [
+     "They fell in love.",
+     "They’ve fallen in love.",
+     "They have fallen in love."
+    ],
+    "reason": "प्रेमात पडणं is **“fall in love”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Your four lines",
+  "art": "mic",
+  "lead": "You don’t need a tune. You need one picture, one feeling and four short lines.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write four lines of a song about missing the last bus, the exam or the person. Then write what it means in one plain sentence.",
+    "model": [
+     "Bus nine, you never look back, / I’m just a shoe on the shore. / The rain and me, we’re walking, / and I can’t feel my feet any more. In plain English: I missed the bus, and it was my own fault."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write four lines of a song about a Monday. Then write what it means in one plain sentence.",
+    "model": [
+     "Monday, you came too early, / I ain’t even found my shoes. / My coffee’s cold, my inbox is old, / and everybody’s got news. In plain English: I need one more day of weekend."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "एक चित्र निवडा.",
+    "Choose one picture."
+   ],
+   [
+    "चार छोट्या ओळी. एक नियम वाकवा.",
+    "Four short lines. Bend one rule."
+   ],
+   [
+    "मग अर्थ, साध्या इंग्रजीत.",
+    "Then the meaning, in plain English."
+   ]
+  ],
+  "checks": [
+   "Could somebody draw your picture?",
+   "Did you bend the grammar on purpose?",
+   "Is the plain sentence correct?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "What does it mean?",
+  "art": "mic",
+  "lead": "Your cousin has heard “Let’s call it a day” in a serial, and asks, “Call what a day?” Explain it in two or three sentences.",
+  "plan": [
+   [
+    "साधा अर्थ.",
+    "The plain meaning."
+   ],
+   [
+    "कधी वापरायचं? एक प्रसंग.",
+    "When you’d say it: one small scene."
+   ]
+  ],
+  "checks": [
+   "Did you explain it without another idiom?",
+   "Could your cousin use it tomorrow?"
+  ],
+  "plain": [
+   "The meaning",
+   "It means “let’s stop working now”. You say it when you’re tired and you’ve done enough."
+  ],
+  "polished": [
+   "The meaning and a scene",
+   "It means “let’s stop working now”. Imagine us painting this room until nine at night. I’d put down the brush and say, “Let’s call it a day.”"
+  ],
+  "mr": "फक्त अर्थ सांगितला, तर तो विसरतो. एक छोटा प्रसंग जोडला, की वाक्प्रचार डोक्यात राहतो, तुमच्याही."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The repair costed an arm and a leg.",
+   "accepted": [
+    "The repair cost an arm and a leg."
+   ],
+   "reason": "Cost never changes: **“cost”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "A friend says, “Opera isn’t my cup of tea.” What does she mean?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "She doesn’t much like opera.",
+     "reason": "It’s about **taste**, and not about tea."
+    },
+    {
+     "text": "She doesn’t get tea at the opera.",
+     "reason": "Look at the **moment**: she’s talking about music."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला काहीच माहीत नाही.",
+   "quoteMr": true,
+   "accepted": [
+    "I don’t know anything.",
+    "I do not know anything.",
+    "I know nothing.",
+    "I have no idea.",
+    "I don’t have any idea.",
+    "I do not have any idea."
+   ],
+   "reason": "One no is enough: **“don’t know anything”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I could of helped you.",
+   "accepted": [
+    "I could’ve helped you.",
+    "I could have helped you."
+   ],
+   "reason": "From lesson 57: it sounds like “of”, but it’s **“have”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मला वाटतं, हे काम करणार नाही.",
+   "quoteMr": true,
+   "parts": [
+    "work",
+    "will",
+    "I",
+    "this",
+    "don’t",
+    "think"
+   ],
+   "accepted": [
+    "I don’t think this will work."
+   ],
+   "reason": "From lesson 56: the “not” goes with **“think”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "idiom",
+    "ask": "You know every word, and the line makes no sense. What do you look at first?",
+    "answer": "The moment. Then the picture.",
+    "mr": "आधी प्रसंग, मग शब्द."
+   },
+   {
+    "id": "r2",
+    "idea": "song",
+    "ask": "A singer sings “She don’t”. What do you write?",
+    "answer": "She doesn’t.",
+    "mr": "गाणं गाण्यासारखं, लिहिणं लिहिण्यासारखं."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say दारातून डोकावणं, and स्वतः कर?",
+    "answer": "Put your head round the door, and make it yourself.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We don’t need no ticket.",
+    "accepted": [
+     "We don’t need a ticket.",
+     "We don’t need any ticket.",
+     "We don’t need any tickets.",
+     "We need no ticket.",
+     "We do not need a ticket."
+    ],
+    "reason": "One no is **enough**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तिने गुपित फोडलं.",
+    "quoteMr": true,
+    "accepted": [
+     "She spilled the beans.",
+     "She spilt the beans.",
+     "She told the secret.",
+     "She gave away the secret.",
+     "She let out the secret.",
+     "She gave the secret away.",
+     "She let the secret out."
+    ],
+    "reason": "गुपित फोडणं is **“spill the beans”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "It’s nine at night, and everyone is tired. What does the kind manager say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Let’s call it a day.",
+      "reason": "आजच्यापुरतं **पुरे**."
+     },
+     {
+      "text": "Let’s call it the night.",
+      "reason": "It’s frozen: **“a day”**, even at night."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तुम्ही कशाची वाट बघताय?",
+    "quoteMr": true,
+    "parts": [
+     "you",
+     "are",
+     "waiting",
+     "what",
+     "for"
+    ],
+    "accepted": [
+     "What are you waiting for?"
+    ],
+    "reason": "The **“for”** stays at the end."
+   }
+  ]
+ }
+}

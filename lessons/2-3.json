@@ -873,6 +873,35 @@
    "After “have”, you’ve used the third form: “done”, “gone”, “written”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Is it done?",
+  "art": "mic",
+  "lead": "Your mother rings to ask about the electricity bill. Tell her that it’s done, and then tell her when.",
+  "plan": [
+   [
+    "झालं का?",
+    "First, the result, with no time."
+   ],
+   [
+    "कधी?",
+    "Then the day."
+   ]
+  ],
+  "checks": [
+   "Did you leave the time out of the “have” sentence?",
+   "Did you change to the simple past for Monday?"
+  ],
+  "plain": [
+   "Straight answer",
+   "Yes, I’ve paid it. I paid it on Monday."
+  ],
+  "polished": [
+   "Good news first",
+   "I’ve paid it, Aai, and I’ve put the receipt in the blue file. I did it on Monday, before the queue got long."
+  ],
+  "mr": "आधी निकाल: “I’ve paid it”. मग वेळ आली, की साधा भूतकाळ: “on Monday”. याच क्रमाने प्रश्न आणि काळजी दोन्ही संपतात."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

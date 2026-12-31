@@ -684,6 +684,35 @@
    "A stranger could find you with these three lines."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Where are you?",
+  "art": "mic",
+  "lead": "A friend is trying to find you at a crowded station. Tell them the time, the platform and exactly where you’re standing.",
+  "plan": [
+   [
+    "कोणत्या फलाटावर, कशापाशी?",
+    "The platform, and the point."
+   ],
+   [
+    "किती वाजता?",
+    "The time."
+   ]
+  ],
+  "checks": [
+   "Did you use “on” for the platform and “at” for the time?",
+   "Could your friend walk straight to you?"
+  ],
+  "plain": [
+   "Easy to find",
+   "I’m on platform two, at the tea stall. The train leaves at nine."
+  ],
+  "polished": [
+   "Impossible to miss",
+   "I’m on platform two, at the tea stall, next to a man in a yellow raincoat. The train leaves at nine. If you can’t see me, look for the raincoat. The whole station can."
+  ],
+  "mr": "“On” platform, “at” the stall, “at” nine, “in” a raincoat. जागा जितकी नेमकी, तितकं शोधणं सोपं."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

@@ -106,6 +106,15 @@ h The favour says exactly what you want.
 h After "Would you mind", there's an "-ing".
 h The offer begins with "Shall I", because it's for them.
 
++ speak | The heavy bag | You're on a train, and your bag won't fit on the shelf. The person beside you is tall. Ask, and then offer something back.
+sp Ask | Excuse me, could you put this bag up for me?
+sq Ask, and then offer | Excuse me, could you put this bag up for me? Thank you! Shall I hold your tea while you do it?
+sm मागताना "Could you", आणि मदत देऊ करताना "Shall I". दुसऱ्यात देवाणघेवाण आहे, म्हणून प्रवास गप्पांनी सुरू होतो.
+n काय हवंय? | Ask with "Could you".
+n तुम्ही काय कराल? | Offer with "Shall I".
+h Was it clear who does what?
+h Did you say thank you?
+
 + test
 f Would you mind to speak louder? | Would you mind speaking louder? // Would you mind speaking a little louder? // Could you speak louder? // Would you speak louder? | After "mind", **"-ing"**.
 c The person next to you is cold, and the window is open. What do you say?

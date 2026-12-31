@@ -727,6 +727,35 @@
    "Nobody will read “call off” where you meant “put off”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Change of plan",
+  "art": "mic",
+  "lead": "The picnic can’t happen on Sunday. Ring a friend and tell them. Don’t use the words “cancel” or “postpone”.",
+  "plan": [
+   [
+    "काय बदललं?",
+    "Say it with “put off”."
+   ],
+   [
+    "आता पुढे काय?",
+    "Say what you’ll find out."
+   ]
+  ],
+  "checks": [
+   "Did you put “it” in the middle?",
+   "Does your friend know that the picnic is still alive?"
+  ],
+  "plain": [
+   "Two lines",
+   "We’ve put the picnic off. We’ll work out a new date tomorrow."
+  ],
+  "polished": [
+   "With the reason",
+   "We’ve had to put the picnic off, because the driver has let us down. Don’t worry, we haven’t called it off. I’m going to find out who else has a bus, and I’ll ring you tonight."
+  ],
+  "mr": "“Put off”: पुढे ढकललं. “Call off”: रद्द. “Find out”: शोधून काढणं. बोलताना हे छोटे शब्दच जास्त सहज वाटतात."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

@@ -687,6 +687,35 @@
    "You’ve said both aloud, without looking."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "A usual day, and this week",
+  "art": "mic",
+  "lead": "An old friend rings and asks, “So what’s life like these days?” Say what you usually do, and what’s different this week.",
+  "plan": [
+   [
+    "रोज काय करता?",
+    "What you usually do."
+   ],
+   [
+    "या आठवड्यात वेगळं काय?",
+    "What’s different at the moment."
+   ]
+  ],
+  "checks": [
+   "Did the habit have the short form?",
+   "Did this week have “-ing”?"
+  ],
+  "plain": [
+   "In two lines",
+   "I usually cook at home. This week, I’m eating at my sister’s."
+  ],
+  "polished": [
+   "With a reason",
+   "I usually cook at home, but this week, I’m eating at my sister’s, because I’m painting my kitchen. It’s going well. Only half of the paint is on me."
+  ],
+  "mr": "सवय: “I cook”. या आठवड्यापुरतं: “I’m eating”. दुसऱ्या उत्तरात कारण आल्यामुळे मित्राला पुढे विचारायला काहीतरी मिळतं."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

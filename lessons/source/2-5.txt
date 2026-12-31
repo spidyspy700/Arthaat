@@ -99,6 +99,15 @@ h The earlier action has "had".
 h After "had" comes the third form: "gone", "left", "hidden".
 h The later action is in the simple past, with no "had".
 
++ speak | Too late by a minute | You reached the station, and something had already happened. Tell a friend what, in two or three sentences.
+sp The bare facts | By the time I reached the station, the train had left.
+sq As a story | By the time I reached the station, the train had left. I'd run all the way with a cake in my hands. The cake had arrived in three pieces, and I ate two of them.
+sm "Reached" ही भूतकाळातली वेळ, आणि त्याआधी घडलेलं "had left". दुसऱ्यात एकदा चित्र तयार झालं, की पुढच्या घटना साध्या भूतकाळात.
+n कधी पोहोचलात? | Start with "By the time".
+n त्याआधी काय झालं होतं? | Use "had" for what came first.
+h Is it clear what happened first?
+h Did you use "had" only where you needed it?
+
 + test
 f When we got to the airport, the flight has left. | When we got to the airport, the flight had left. // When we got to the airport, the flight had already left. | Two past things, and the flight was **first**: **"had left"**.
 c You went to a wedding last Sunday. It's your only news. What do you say?

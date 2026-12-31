@@ -649,6 +649,35 @@
    "Neither sentence starts with “Near me”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "The menu",
+  "art": "mic",
+  "lead": "You’re in a restaurant with friends, and nobody can decide. Say what you know, what you want, and what you don’t understand on the menu.",
+  "plan": [
+   [
+    "काय हवंय?",
+    "What you want."
+   ],
+   [
+    "काय कळलं नाही?",
+    "What you don’t understand."
+   ]
+  ],
+  "checks": [
+   "Did “know” and “want” stay without “-ing”?",
+   "Would the waiter know what to bring?"
+  ],
+  "plain": [
+   "Quick",
+   "I want something hot. I don’t know what this one is."
+  ],
+  "polished": [
+   "The one who decides",
+   "I know this place, and I love their dal. I don’t understand half of this menu, but I want whatever that table is having."
+  ],
+  "mr": "“Know”, “want”, “love”, “understand” या मनातल्या गोष्टी, म्हणून साधं रूप. पण “having” इथे चालतं, कारण ते खातायत."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

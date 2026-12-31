@@ -103,6 +103,15 @@ h There's no extra "he", "she" or "it" after "who" or "that".
 h "Whose" is followed straight away by the thing.
 h Extra information has commas on both sides.
 
++ speak | Who's that? | You're looking at an old school photo with a friend. Describe two people in it, using "who" and "whose".
+sp Two faces | That's the boy who sat behind me. That's the girl whose lunch we all wanted.
+sq Two faces and a teacher | That's the boy who sat behind me, and that's the girl whose lunch we all wanted. The man at the back is Mr Joshi, who taught us maths and never once raised his voice. We were terrified of him.
+sm "The boy who sat", परत "he" नाही. "Whose lunch": जिचा डबा. आणि जास्तीची माहिती स्वल्पविरामानंतर: "Mr Joshi, who taught us".
+n एक व्यक्ती: who. | One person, with "who".
+n दुसरी: whose. | Another, with "whose".
+h Did you leave out the extra "he" or "she"?
+h Could your friend point to them?
+
 + test
 f The phone which I bought it last week has stopped working. | The phone which I bought last week has stopped working. // The phone I bought last week has stopped working. // The phone that I bought last week has stopped working. | "Which" **is the phone**, so there's no "it".
 c You're describing your neighbour. Her dog sings. What do you say?

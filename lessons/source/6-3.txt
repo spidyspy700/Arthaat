@@ -125,6 +125,15 @@ h After "enjoy", there's an "-ing".
 h After "to", there's the short form, except in "look forward to".
 h "Stopped" says exactly what you mean.
 
++ speak | New year, new you | It's the first of January. Say one thing you enjoy, one thing you've decided to do, and one thing you've stopped doing.
+sp Three promises | I enjoy cooking. I've decided to run every day. I've stopped eating late.
+sq The honest version | I enjoy cooking, so I'm going to keep doing it. I've decided to run every day. I've also stopped making promises in January, so please forget the second one.
+sm "Enjoy", "keep", "stop" नंतर "-ing". "Decide" नंतर "to". तिसऱ्या वाक्यात स्वतःवरच हसल्यामुळे उत्तर लक्षात राहतं.
+n काय आवडतं? | "I enjoy", and "-ing".
+n काय ठरवलंय? | "I've decided", and "to".
+h Did each action take the form that its partner wants?
+h Will you keep at least one of them?
+
 + test
 f She avoided to answer the question. | She avoided answering the question. | "Avoid" takes **"-ing"**.
 c You don't smoke any more. What do you tell the doctor?

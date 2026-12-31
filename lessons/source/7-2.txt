@@ -102,6 +102,15 @@ h "Told" is followed by a person.
 h There's no "do", "did" or question mark in the question you pass on.
 h "I" has become "he", "she" or "they".
 
++ speak | What did the doctor say? | You went to the doctor with your grandfather. Now the whole family wants to know what was said. Pass it on.
+sp The message | He said that Ajoba was fine. He told him to walk every day.
+sq The message and the question | He said that Ajoba was fine, and he told him to walk every day. Then he asked who had been giving him the sweets. Everyone looked at me.
+sm सांगितलं: "He said that… was". आज्ञा: "He told him to walk". प्रश्न: "asked who had been giving", साध्या क्रमात.
+n काय सांगितलं? | One thing that was said.
+n काय करायला सांगितलं, किंवा विचारलं? | One order, or one question.
+h Did "is" become "was"?
+h After "told", was there a person?
+
 + test
 f She said to me that she can't come last night. | She told me that she couldn't come last night. // She said that she couldn't come last night. // She said to me that she couldn't come last night. // She told me she couldn't come last night. | It's in the past, so "can't" **steps back**: "couldn't".
 c Your friend's words were, "Where do you live?" How do you pass that on?

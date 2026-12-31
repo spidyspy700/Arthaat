@@ -720,6 +720,35 @@
    "The offer begins with “Shall I”, because it’s for them."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "The heavy bag",
+  "art": "mic",
+  "lead": "You’re on a train, and your bag won’t fit on the shelf. The person beside you is tall. Ask, and then offer something back.",
+  "plan": [
+   [
+    "काय हवंय?",
+    "Ask with “Could you”."
+   ],
+   [
+    "तुम्ही काय कराल?",
+    "Offer with “Shall I”."
+   ]
+  ],
+  "checks": [
+   "Was it clear who does what?",
+   "Did you say thank you?"
+  ],
+  "plain": [
+   "Ask",
+   "Excuse me, could you put this bag up for me?"
+  ],
+  "polished": [
+   "Ask, and then offer",
+   "Excuse me, could you put this bag up for me? Thank you! Shall I hold your tea while you do it?"
+  ],
+  "mr": "मागताना “Could you”, आणि मदत देऊ करताना “Shall I”. दुसऱ्यात देवाणघेवाण आहे, म्हणून प्रवास गप्पांनी सुरू होतो."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

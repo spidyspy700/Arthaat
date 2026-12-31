@@ -107,6 +107,15 @@ h The general sentences have no "the" before life, people or money.
 h "Home" has no "to" before it.
 h Meals and ways to travel stand alone: "have dinner", "by train".
 
++ speak | Three places | Say where the people in your family are right now: at work, in bed, at the bank.
+sp Simply | My father is at work, and my sister is in bed. My mother is at the bank.
+sq With a smile | My father is at work, my sister is in bed, and my mother is at the bank. The dog is on the sofa, where dogs aren't allowed. Life is quiet when nobody is watching.
+sm "At work", "in bed" ला "the" नको, पण "the bank" ला हवं. "Dogs" म्हणजे सगळे कुत्रे, "the dog" म्हणजे आपला.
+n कोण कुठे आहे? | Two or three people, and their places.
+n आणि एक सर्वसाधारण वाक्य. | One line about life, dogs or people in general.
+h Did "work" and "bed" stay without "the"?
+h Did the general line have no "the"?
+
 + test
 f The love makes the people do strange things. | Love makes people do strange things. | Both are **in general**: no "the".
 c It's late, and you're tired. What do you say?

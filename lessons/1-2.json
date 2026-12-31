@@ -1144,6 +1144,35 @@
       "You’ve said all three aloud."
     ]
   },
+  "speak": {
+    "menu": "Say it aloud",
+    "title": "The weather, the news, the way",
+    "art": "mic",
+    "lead": "You’re on the phone with a friend who’s coming to visit. Tell them what it’s like outside, and what’s near your house.",
+    "plan": [
+      [
+        "बाहेर कसं आहे?",
+        "Start with “It’s”."
+      ],
+      [
+        "घराजवळ काय आहे?",
+        "Go on with “There’s”."
+      ]
+    ],
+    "checks": [
+      "Did the weather begin with “It’s”?",
+      "Could your friend find the gate?"
+    ],
+    "plain": [
+      "Two quick facts",
+      "It’s raining here, so bring an umbrella. There’s a tea stall opposite the gate."
+    ],
+    "polished": [
+      "As if they can see it",
+      "It’s raining here, and it’s getting dark early. There’s a tea stall opposite the gate, and there’s always somebody arguing about cricket in front of it. Turn left there."
+    ],
+    "mr": "हवामान आणि वेळ “It’s” ने, आणि काय कुठे आहे ते “There’s” ने. दुसऱ्या उत्तरात तोच रस्ता चित्रासारखा दिसतो."
+  },
   "testLead": "Three from today, and two from “Word order”.",
   "test": [
     {

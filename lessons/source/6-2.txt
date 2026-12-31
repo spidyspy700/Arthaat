@@ -105,6 +105,15 @@ h There's no "about" after "discuss".
 h "Reach" has no "to" or "at".
 h Each pair is complete: "listen to", "wait for", "depend on".
 
++ speak | The phone call you've waited for | You've been waiting for a call all day, and it has come. Tell a friend who it was and what you talked about.
+sp In a breath | I've been waiting for that call all day! We discussed the flat, and she agreed with me.
+sq With the ending | I waited for that call all day, and it came when I was in the shower. We discussed the rent for ten minutes. She agreed with everything I said. Then she told me that she'd called the wrong person.
+sm "Wait for", "agree with" ला जोडी हवी. "Discuss", "call" ला काहीच नको. चुकून "discuss about" आलं, तर एकदा परत म्हणा.
+n कोणाची वाट बघत होतात? | Begin with "I waited for".
+n काय चर्चा झाली? | Go on with "We discussed".
+h Did "discuss" go straight to the thing?
+h Did "wait" keep its "for"?
+
 + test
 f We reached at the airport at six. | We reached the airport at six. // We arrived at the airport at six. // We got to the airport at six. | "Reach" goes **straight to the place**.
 c Your brother has headphones on. What do you tell your mother?

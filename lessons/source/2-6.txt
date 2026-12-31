@@ -111,6 +111,15 @@ h The arrangement has "am", "is" or "are", an "-ing" and a time.
 h The promise has "I'll" and then the short form.
 h There's no "will" after "when" or "as soon as".
 
++ speak | Your weekend | A colleague asks, "Doing anything this weekend?" Tell them what's arranged, and then offer something on the spot.
+sp Plan and offer | I'm going to Lonavala on Saturday. I'll bring you some chikki.
+sq Plan, cloud and offer | I'm going to Lonavala on Saturday with my cousins. It's going to rain, from the look of those clouds. I'll bring you some chikki if we don't finish it on the way.
+sm ठरलेलं: "I'm going". खुणा दिसतायत: "It's going to rain". आत्ता ठरवलं: "I'll bring". एका उत्तरात तिन्ही.
+n काय ठरलंय? | What's already arranged.
+n आत्ता काय सुचलं? | What you've just decided to do.
+h Did you use "I'll" for the offer?
+h Did the plan sound as if it's already in your calendar?
+
 + test
 f Sit down, please. I make some tea. | Sit down, please. I'll make some tea. // Sit down, please. I will make some tea. | **An offer**, made right now: **"I'll make"**.
 s आम्ही शनिवारी नवीन गाडी घेतोय. | We're [buying/getting] a new car on Saturday. // On Saturday, we're [buying/getting] a new car. // We're going to buy a new car on Saturday. | It's **arranged**, with a day: "we're buying".

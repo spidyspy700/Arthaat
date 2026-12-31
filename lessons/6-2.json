@@ -705,6 +705,35 @@
    "Each pair is complete: “listen to”, “wait for”, “depend on”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "The phone call you’ve waited for",
+  "art": "mic",
+  "lead": "You’ve been waiting for a call all day, and it has come. Tell a friend who it was and what you talked about.",
+  "plan": [
+   [
+    "कोणाची वाट बघत होतात?",
+    "Begin with “I waited for”."
+   ],
+   [
+    "काय चर्चा झाली?",
+    "Go on with “We discussed”."
+   ]
+  ],
+  "checks": [
+   "Did “discuss” go straight to the thing?",
+   "Did “wait” keep its “for”?"
+  ],
+  "plain": [
+   "In a breath",
+   "I’ve been waiting for that call all day! We discussed the flat, and she agreed with me."
+  ],
+  "polished": [
+   "With the ending",
+   "I waited for that call all day, and it came when I was in the shower. We discussed the rent for ten minutes. She agreed with everything I said. Then she told me that she’d called the wrong person."
+  ],
+  "mr": "“Wait for”, “agree with” ला जोडी हवी. “Discuss”, “call” ला काहीच नको. चुकून “discuss about” आलं, तर एकदा परत म्हणा."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

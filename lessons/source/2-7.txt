@@ -107,6 +107,15 @@ h "Used to" has its "d".
 h The scene has "was" or "were" and an "-ing".
 h Something happens in the simple past.
 
++ speak | When I was ten | Tell somebody younger than you about something you used to do, and about the day it went wrong.
+sp Before and once | We used to steal mangoes from the next garden. One day, the owner came home early.
+sq With the scene | We used to steal mangoes from the next garden. One day, I was sitting in the tree when the owner came home. He looked up, and he asked me to throw one down for him.
+sm नेहमीचं: "used to". चित्र: "was sitting". घटना: "came home". या तीन गोष्टी आल्या, की गोष्ट डोळ्यांसमोर उभी राहते.
+n नेहमी काय करायचात? | What you used to do.
+n आणि एक दिवस? | What happened one day.
+h Did you paint the scene before the event?
+h Did you stop at the best line?
+
 + test
 f We are used to visit our uncle every Diwali, but now he lives abroad. | We used to visit our uncle every Diwali, but now he lives abroad. // We would visit our uncle every Diwali, but now he lives abroad. | An old habit that has **ended**: "used to", with no "are".
 c You saw an accident on your way to work. How do you begin?

@@ -663,6 +663,35 @@
    "“I” has become “he”, “she” or “they”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "What did the doctor say?",
+  "art": "mic",
+  "lead": "You went to the doctor with your grandfather. Now the whole family wants to know what was said. Pass it on.",
+  "plan": [
+   [
+    "काय सांगितलं?",
+    "One thing that was said."
+   ],
+   [
+    "काय करायला सांगितलं, किंवा विचारलं?",
+    "One order, or one question."
+   ]
+  ],
+  "checks": [
+   "Did “is” become “was”?",
+   "After “told”, was there a person?"
+  ],
+  "plain": [
+   "The message",
+   "He said that Ajoba was fine. He told him to walk every day."
+  ],
+  "polished": [
+   "The message and the question",
+   "He said that Ajoba was fine, and he told him to walk every day. Then he asked who had been giving him the sweets. Everyone looked at me."
+  ],
+  "mr": "सांगितलं: “He said that… was”. आज्ञा: “He told him to walk”. प्रश्न: “asked who had been giving”, साध्या क्रमात."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

@@ -668,6 +668,35 @@
    "“Advice”, “information” and “work” have no “s”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "How was the wedding?",
+  "art": "mic",
+  "lead": "A cousin who couldn’t come wants to know everything: people, food, noise. Use “a few”, “many” and “much”.",
+  "plan": [
+   [
+    "किती लोक, किती जागा?",
+    "People you can count, and space you can’t."
+   ],
+   [
+    "काय कमी पडलं?",
+    "One thing there were few of."
+   ]
+  ],
+  "checks": [
+   "Did “few” and “a few” mean what you wanted?",
+   "Did “much” go with something you can’t count?"
+  ],
+  "plain": [
+   "The short report",
+   "A few people danced. There wasn’t much noise, but there were many sweets."
+  ],
+  "polished": [
+   "The full report",
+   "There were a lot of guests, and very few chairs. A few brave uncles danced. There wasn’t much space, so they danced in the car park, and I’ve never seen so many phones in the air."
+  ],
+  "mr": "“A few uncles” म्हणजे होते थोडे. “Few chairs” म्हणजे फारच कमी. एक “a” गेला, की आनंदाची तक्रार होते."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

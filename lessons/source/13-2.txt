@@ -1,0 +1,139 @@
+title Idioms and song lines | वाक्प्रचार आणि गाण्याच्या ओळी
+scene radio
+lead You know every word in the line, and the line still makes no sense. That's when you should smile. Somebody is painting a picture, not giving you information.
+hook मला खूप भूक लागलीये. | *I'm starving. | I'm feeling too much hunger.
+hookloom मला;खूप भूक;लागलीये > I'm;starving > 0-0 1-1! 2-1 ^1
+hookwhy भूक मराठीत **लागते**, इंग्रजीत माणूसच "hungry" असतो. आणि खूप भूक असेल, तर एकच शब्द पुरतो: **"starving"**.
+
++ whole | Four lines of a song that isn't on the radio | We wrote it for you. What does each line really say?
+b Baby, the rain knows my name, | "Baby" is the person the singer loves. And he's wet very often.
+b and the moon don't wait for me. | "Doesn't", but the tune wanted one beat less. | 2-1
+b Been walking since the last bus, | "I've been walking". The front has dropped off. | 2-4
+b ain't nobody home but the key. | "There's nobody home." Two noes here still make one no.
+
+= idiom | The picture isn't the meaning | चित्र वेगळं, अर्थ वेगळा | eat a horse | lens | Idioms are pictures
+m माझ्या पोटात कावळे ओरडतायत. | I could eat a horse. | Nobody is cooking a horse, and **nobody has crows** inside.
+l माझ्या;पोटात;कावळे;ओरडतायत > I;could eat;a horse > 0-0 1-1 2-2! 3-1 ^2
+u आपल्या पोटात **कावळे ओरडतात**, आणि त्यांना **घोडा खावासा** वाटतो. चित्र वेगळं, भूक तीच! म्हणून वाक्प्रचार शब्दाला शब्द नेऊ नका, त्या जागी त्यांचं चित्र शोधा.
+v Look at **the moment** before the words. If people are waiting for lunch and someone mentions a horse, it's about hunger. An idiom is also **frozen**: you can't change its words, its "a" or its "the".
+k Look at the moment, and then at the picture. | आधी प्रसंग बघा, मग शब्द.
+g I could eat a horse after that climb. | after that climb | Now even a stranger can **guess** the meaning. | तो डोंगर चढल्यावर माझ्या पोटात कावळे ओरडतायत.
+g I could eat a horse after that climb, so let's not wait for the photographer. | so let's not wait for the photographer | The idiom is the joke, and the rest is **plain English**. | तो डोंगर चढल्यावर माझ्या पोटात कावळे ओरडतायत, म्हणून फोटोग्राफरसाठी थांबायला नको.
+x It costed an arm and a leg. | It cost an arm and a leg. | Cost, cost, **cost**: it never changes. | त्याला भरमसाट पैसे पडले.
+x She spilled the bean. | She spilled the beans. | An idiom is frozen: it's always **"the beans"**. | तिने गुपित फोडलं.
+X It's raining cats and dogs. | It's pouring. | It's in every textbook, and in almost **nobody's mouth**. | धो धो पाऊस पडतोय.
+hd Three pictures that you'll meet in serials.
+hr It's not my cup of tea. | "I don't much like it." It can be about films, or people. | मला ते फारसं आवडत नाही.
+hr Let's call it a day. | "Let's stop working now." | आजच्यापुरतं पुरे करू.
+hr He's pulling your leg. | "He's joking with you." पाय ओढणं is something else! | तो तुझी गंमत करतोय.
+c Everybody knows about the surprise party, because Omkar spilled the beans. What did he do?
+* He told the secret. | गुपित फोडलं. **No beans** were hurt.
+- He dropped the food. | It could happen, but how would **everybody know**?
+a आजच्यापुरतं पुरे करूया. | Let's ; call ; it ; a day. | You stop work, and **"it"** is the work.
+f Horror films are not my cup of the tea. | Horror films are not my cup of tea. // Horror films aren't my cup of tea. | It's **frozen**: "my cup of tea".
+s तो तुझी गंमत करतोय. | [He's/He is] pulling your leg. // [He's/He is] joking with you. // [He's/He is] just joking. // [He's/He is] only joking. // [He's/He is] kidding you. // [He's/He is] teasing you. | गंमत करणं can be **"pull your leg"**, or plain "joke".
+no He is making your fun. | He is doing your comedy.
+
+= song | Songs bend the grammar | गाण्यात व्याकरण वाकतं | doesn't | mic | How songs bend grammar
+m चंद्र माझ्यासाठी थांबत नाही. | The moon doesn't wait for me. | The singer sang "don't". You'd **say** "doesn't".
+l चंद्र;माझ्यासाठी;थांबत नाही > The moon;doesn't;wait;for me > 0-0 1-3 2-2 2-1! ^1
+u मराठी गाण्यातही चालीसाठी "नाही" चं **"ना"** होतं, आणि शब्द मागेपुढे होतात. इंग्रजी गाण्यात "doesn't" चं **"don't"**, "isn't" चं "ain't" होतं. गाताना मजा घ्या, लिहिताना सरळ लिहा.
+v A song has to fit **the tune**, so it drops words, swaps them and says "no" twice. It isn't bad English, it's song English. Turn each line back into **plain English** in your head, and the meaning walks out.
+k Sing it as they sing it. Write it in plain English. | गाणं गाण्यासारखं, लिहिणं लिहिण्यासारखं.
+g The moon doesn't wait for me when I miss the train. | when I miss the train | Add a plain reason, and a song becomes **a story**. | माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही.
+g The moon doesn't wait for me when I miss the train, but the tea seller does. | but the tea seller does | "Does" stands for **"waits"**. | माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही, पण चहावाला थांबतो.
+x I don't have no umbrella. | I don't have an umbrella. | In plain English, **one no** is enough. | माझ्याकडे छत्री नाही.
+x She don't know the tune. | She doesn't know the tune. | With "she": **"doesn't"**. | तिला चाल माहीत नाही.
+X Me and Rohan wrote a song. | Rohan and I wrote a song. | You'd never say "me wrote". It's common in speech, but on paper, it's **"I"**. | मी आणि रोहनने एक गाणं लिहिलं.
+hd You'll hear these sung. Here's what they say.
+hr I ain't sorry. | "I'm not sorry." | मला वाईट वाटत नाही.
+hr We was young. | "We were young." | आम्ही तरुण होतो.
+hr Gone are the summers. | "The summers are gone." The words have changed places. | गेले ते उन्हाळे.
+c A singer sings, "I ain't going home." What does it mean?
+* I'm not going home. | "Ain't" is **"am not"** here.
+- I'm surely going home. | Then he'd have sung **a shorter song**.
+a घरी कोणीच नाही. | There's ; nobody ; at ; home. | One no: **"nobody"**.
+f She don't need no umbrella. | She doesn't need an umbrella. // She does not need an umbrella. // She doesn't need any umbrella. // She needs no umbrella. | **"Doesn't"**, and only one no. | It's a song line. Turn it into plain English.
+s त्याच्याकडे पैसे नाहीत. | He [doesn't/does not] have any money. // He has no money. // He [doesn't/does not] have money. // He [hasn't/has not] got any money. // [He's/He has] got no money. | One no is enough: **"doesn't have any"** or "has no".
+no He don't have no money. | He doesn't have no money.
+
++ read | Baby | mic | The old radio is on in the kitchen. Aaji has a bowl of beans and a few questions.
+p "Baby, bring the car round," sang the man on the radio.
+p Aaji had been listening hard. She put down the beans. "He's asking a baby to drive?"
+p "Baby is just his name for her, Aaji," said Isha. "The woman he loves. She's a grown-up."
+p "Baby, my heart's on fire," sang the man.
+p "Then what's he waiting for?" said Aaji. "He should ring the fire brigade."
+p "It isn't a real fire. It means that he's madly in love."
+p Aaji thought about that until the end of the song. Then Aajoba put his head round the kitchen door, and he asked for his third cup of tea.
+p Aaji gave him her sweetest smile. "Baby," she said, "make it yourself."
+gl bring the car round | गाडी दारापाशी आण
+gl the fire brigade | अग्निशमन दल
+gl her sweetest smile | तिचं सगळ्यात गोड हसू
+c Why was Aaji worried about the baby?
+* She took the word quite literally. | A baby can't **drive**.
+- She'd heard a child crying outside. | It was only **a song**.
+c Is the man's heart really on fire?
+* No, he's madly in love. | It's **a picture**, not information.
+- No, he's angry about the car. | He's asking for the car **sweetly**.
+c What did Aaji learn from the song?
+* You can refuse with a sweet word. | "Baby" first, and **"yourself"** after it.
+- You can't make tea without a car. | Aajoba only needs **a kettle**.
+j आजी आधी प्रत्येक शब्द **शब्दशः** घेते: बाळ गाडी चालवणार? आग लागली, तर बंब बोलवा! पण शेवटी गाण्यातला एक शब्द ती बरोबर उचलते: **"बेबी, स्वतः करून घे."**
+
++ words | Choose two for a love song, and two for a kitchen.
+w listen hard | लक्षपूर्वक ऐकणं | "Hard" is जोरात प्रयत्न करून. "Hardly" is जेमतेम. | listening hard | Listen hard, and you'll hear the train.
+w bring the car round | गाडी दारापाशी आणणं | "Round" means "to where we are". | bring the car round | I'll bring the car round to the gate.
+w a grown-up | मोठं माणूस | "Adult" is for forms. "Grown-up" is for families. | She's a grown-up | Ask a grown-up to help you.
+w on fire | पेटलेलं | It's "on fire", with no "the". | my heart's on fire | Call someone! The bin's on fire!
+w what's he waiting for | मग थांबलाय कशाला? | The "for" stays at the end. | what's he waiting for | The food's here. What are you waiting for?
+w madly in love | प्रेमात वेडा | You "fall" in love, and then you "are" in love. | madly in love | They're still madly in love.
+w put your head round the door | दारातून डोकावणं | Only the head comes in, not the person. | put his head round the kitchen door | She put her head round the door and said hello.
+w make it yourself | स्वतः कर | "Yourself" at the end says that nobody else will. | make it yourself | It's cheaper if you make it yourself.
+f Look! That car is in fire! | Look! That car is on fire! // Look! That car's on fire! | पेटलेलं is **"on fire"**.
+c Your friend has the ticket, the bag and the time. Why's he still here? What do you ask?
+* What are you waiting for? | It ends with **"for"**.
+- For what you are waiting? | It ends with **"waiting"**, and "for" is lost at the front.
+s ते प्रेमात पडले. | They fell in love. // [They've/They have] fallen in love. | प्रेमात पडणं is **"fall in love"**.
+no They felt in love. | They falled in the love.
+
++ write | Your four lines | mic | You don't need a tune. You need one picture, one feeling and four short lines.
+t College | Write four lines of a song about missing the last bus, the exam or the person. Then write what it means in one plain sentence.
+y Bus nine, you never look back, / I'm just a shoe on the shore. / The rain and me, we're walking, / and I can't feel my feet any more. In plain English: I missed the bus, and it was my own fault.
+t Work | Write four lines of a song about a Monday. Then write what it means in one plain sentence.
+y Monday, you came too early, / I ain't even found my shoes. / My coffee's cold, my inbox is old, / and everybody's got news. In plain English: I need one more day of weekend.
+n एक चित्र निवडा. | Choose one picture.
+n चार छोट्या ओळी. एक नियम वाकवा. | Four short lines. Bend one rule.
+n मग अर्थ, साध्या इंग्रजीत. | Then the meaning, in plain English.
+h Could somebody draw your picture?
+h Did you bend the grammar on purpose?
+h Is the plain sentence correct?
+
++ speak | What does it mean? | Your cousin has heard "Let's call it a day" in a serial, and asks, "Call what a day?" Explain it in two or three sentences.
+sp The meaning | It means "let's stop working now". You say it when you're tired and you've done enough.
+sq The meaning and a scene | It means "let's stop working now". Imagine us painting this room until nine at night. I'd put down the brush and say, "Let's call it a day."
+sm फक्त अर्थ सांगितला, तर तो विसरतो. एक छोटा प्रसंग जोडला, की वाक्प्रचार डोक्यात राहतो, तुमच्याही.
+n साधा अर्थ. | The plain meaning.
+n कधी वापरायचं? एक प्रसंग. | When you'd say it: one small scene.
+h Did you explain it without another idiom?
+h Could your cousin use it tomorrow?
+
++ test
+f The repair costed an arm and a leg. | The repair cost an arm and a leg. | Cost never changes: **"cost"**.
+c A friend says, "Opera isn't my cup of tea." What does she mean?
+* She doesn't much like opera. | It's about **taste**, and not about tea.
+- She doesn't get tea at the opera. | Look at the **moment**: she's talking about music.
+s मला काहीच माहीत नाही. | I [don't/do not] know anything. // I know nothing. // I have no idea. // I [don't/do not] have any idea. | One no is enough: **"don't know anything"**.
+no I don't know nothing.
+f I could of helped you. | I could've helped you. // I could have helped you. | From lesson 57: it sounds like "of", but it's **"have"**.
+a मला वाटतं, हे काम करणार नाही. | I ; don't ; think ; this ; will ; work. | From lesson 56: the "not" goes with **"think"**.
++ revision
+r idiom | You know every word, and the line makes no sense. What do you look at first? | The moment. Then the picture. | आधी प्रसंग, मग शब्द.
+r song | A singer sings "She don't". What do you write? | She doesn't. | गाणं गाण्यासारखं, लिहिणं लिहिण्यासारखं.
+r words | How do you say दारातून डोकावणं, and स्वतः कर? | Put your head round the door, and make it yourself. | दोन्ही वापरून एक वाक्य म्हणा.
+f We don't need no ticket. | We don't need a ticket. // We don't need any ticket. // We don't need any tickets. // We need no ticket. // We do not need a ticket. | One no is **enough**.
+s तिने गुपित फोडलं. | She spilled the beans. // She spilt the beans. // She told the secret. // She gave away the secret. // She let out the secret. // She gave the secret away. // She let the secret out. | गुपित फोडणं is **"spill the beans"**.
+no She broke the secret. | She spilled the bean.
+c It's nine at night, and everyone is tired. What does the kind manager say?
+* Let's call it a day. | आजच्यापुरतं **पुरे**.
+- Let's call it the night. | It's frozen: **"a day"**, even at night.
+a तुम्ही कशाची वाट बघताय? | What ; are ; you ; waiting ; for? | The **"for"** stays at the end.

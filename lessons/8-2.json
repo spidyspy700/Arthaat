@@ -675,6 +675,35 @@
    "Extra information has commas on both sides."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Who’s that?",
+  "art": "mic",
+  "lead": "You’re looking at an old school photo with a friend. Describe two people in it, using “who” and “whose”.",
+  "plan": [
+   [
+    "एक व्यक्ती: who.",
+    "One person, with “who”."
+   ],
+   [
+    "दुसरी: whose.",
+    "Another, with “whose”."
+   ]
+  ],
+  "checks": [
+   "Did you leave out the extra “he” or “she”?",
+   "Could your friend point to them?"
+  ],
+  "plain": [
+   "Two faces",
+   "That’s the boy who sat behind me. That’s the girl whose lunch we all wanted."
+  ],
+  "polished": [
+   "Two faces and a teacher",
+   "That’s the boy who sat behind me, and that’s the girl whose lunch we all wanted. The man at the back is Mr Joshi, who taught us maths and never once raised his voice. We were terrified of him."
+  ],
+  "mr": "“The boy who sat”, परत “he” नाही. “Whose lunch”: जिचा डबा. आणि जास्तीची माहिती स्वल्पविरामानंतर: “Mr Joshi, who taught us”."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

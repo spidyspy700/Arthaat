@@ -717,6 +717,35 @@
    "Something happens in the simple past."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "When I was ten",
+  "art": "mic",
+  "lead": "Tell somebody younger than you about something you used to do, and about the day it went wrong.",
+  "plan": [
+   [
+    "नेहमी काय करायचात?",
+    "What you used to do."
+   ],
+   [
+    "आणि एक दिवस?",
+    "What happened one day."
+   ]
+  ],
+  "checks": [
+   "Did you paint the scene before the event?",
+   "Did you stop at the best line?"
+  ],
+  "plain": [
+   "Before and once",
+   "We used to steal mangoes from the next garden. One day, the owner came home early."
+  ],
+  "polished": [
+   "With the scene",
+   "We used to steal mangoes from the next garden. One day, I was sitting in the tree when the owner came home. He looked up, and he asked me to throw one down for him."
+  ],
+  "mr": "नेहमीचं: “used to”. चित्र: “was sitting”. घटना: “came home”. या तीन गोष्टी आल्या, की गोष्ट डोळ्यांसमोर उभी राहते."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

@@ -104,6 +104,15 @@ h Your listener could never ask "Which one?" after a "the".
 h No single thing is left without "a", "the" or a word like "our".
 h Any job in your lines has "a" or "an".
 
++ speak | I saw a dog | Tell a short story about an animal you saw. The first time, it's "a". After that, it's "the".
+sp Three lines | I saw a dog at the station. The dog had a ticket in its mouth. The ticket was mine.
+sq With people in it | I saw a dog at the station with a ticket in its mouth. The dog looked at me, and the ticket looked like mine. An old man said, "He only wants a biscuit." So I bought the most expensive ticket of my life.
+sm पहिल्यांदा सांगताना "a dog". एकदा ओळख झाली, की "the dog". ऐकणाऱ्याला कोणता कुत्रा, ते आपोआप कळतं.
+n काय दिसलं? | Bring it in with "a" or "an".
+n मग त्याने काय केलं? | Go on with "the".
+h Did every new thing come in with "a"?
+h Did it become "the" after that?
+
 + test
 f Could you pass me salt, please? | Could you pass me the salt, please? // Could you please pass me the salt? // Could you pass the salt, please? | It's on the table, and you both see it: **"the salt"**.
 c You tell a friend about your new job. The friend knows nothing about it. How do you start?

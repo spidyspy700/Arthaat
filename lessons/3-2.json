@@ -820,6 +820,35 @@
    "You’ve used “don’t have to” for something that’s free, not for something that’s forbidden."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "A cousin’s first day",
+  "art": "mic",
+  "lead": "Your cousin starts college tomorrow and is nervous. Give one piece of advice, one rule, and one thing that isn’t necessary.",
+  "plan": [
+   [
+    "एक सल्ला, एक नियम.",
+    "One “should”, and one “have to”."
+   ],
+   [
+    "कशाची गरज नाही?",
+    "Finish with “don’t have to”."
+   ]
+  ],
+  "checks": [
+   "Did the rule sound stronger than the advice?",
+   "Would your cousin sleep better?"
+  ],
+  "plain": [
+   "Three lines",
+   "You should go early. You have to carry your card. You don’t have to know anyone."
+  ],
+  "polished": [
+   "As an older cousin",
+   "You should go early, because the good seats disappear. You have to carry your card, or the guard won’t let you in. But you don’t have to know anyone. Nobody does on the first day."
+  ],
+  "mr": "सल्ला: “should”. नियम: “have to”. गरज नाही: “don’t have to”. शेवटची ओळ धीर देते, म्हणून ती शेवटीच हवी."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

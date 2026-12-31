@@ -104,6 +104,15 @@ h Each sentence has one joining word, not two.
 h After "despite" or "because of", there's a thing, not a sentence.
 h The "although" half is a full sentence, with its own action.
 
++ speak | Why were you late? | You're the last one at the dinner table, and everybody is looking at you. Give a reason, and then a surprise.
+sp A reason | I'm late because the lift was broken.
+sq A reason and a surprise | I'm late because the lift was broken. Although I live on the ninth floor, I ran all the way down. Then I remembered the gift, so I ran all the way up again.
+sm कारण: "because". तरीही: "although". परिणाम: "so". एका वाक्यात एकच जोडशब्द, म्हणून ऐकणारा गोंधळत नाही.
+n का उशीर झाला? | One line with "because".
+n तरीही काय केलंत? | One with "although".
+h Was there only one joining word in each sentence?
+h Did they pass you the food?
+
 + test
 f Although he had studied, but he couldn't answer. | Although he had studied, he couldn't answer. // He had studied, but he couldn't answer. // Even though he had studied, he couldn't answer. | **"Although" or "but"**, never both.
 c The match stopped. What do you write?

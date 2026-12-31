@@ -105,6 +105,15 @@ h Each pair has both its words.
 h "It" and "them" sit in the middle.
 h Nobody will read "call off" where you meant "put off".
 
++ speak | Change of plan | The picnic can't happen on Sunday. Ring a friend and tell them. Don't use the words "cancel" or "postpone".
+sp Two lines | We've put the picnic off. We'll work out a new date tomorrow.
+sq With the reason | We've had to put the picnic off, because the driver has let us down. Don't worry, we haven't called it off. I'm going to find out who else has a bus, and I'll ring you tonight.
+sm "Put off": पुढे ढकललं. "Call off": रद्द. "Find out": शोधून काढणं. बोलताना हे छोटे शब्दच जास्त सहज वाटतात.
+n काय बदललं? | Say it with "put off".
+n आता पुढे काय? | Say what you'll find out.
+h Did you put "it" in the middle?
+h Does your friend know that the picnic is still alive?
+
 + test
 f Your shoes are wet. Take off them. | Your shoes are wet. Take them off. // Your shoes are wet. Take them off, please. | **"Them"** goes in the middle.
 c The concert will never happen now. What do you tell your friends?

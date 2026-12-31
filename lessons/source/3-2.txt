@@ -129,6 +129,15 @@ h After "should", there's no "to".
 h "Has to" goes with he, she or one person.
 h You've used "don't have to" for something that's free, not for something that's forbidden.
 
++ speak | A cousin's first day | Your cousin starts college tomorrow and is nervous. Give one piece of advice, one rule, and one thing that isn't necessary.
+sp Three lines | You should go early. You have to carry your card. You don't have to know anyone.
+sq As an older cousin | You should go early, because the good seats disappear. You have to carry your card, or the guard won't let you in. But you don't have to know anyone. Nobody does on the first day.
+sm सल्ला: "should". नियम: "have to". गरज नाही: "don't have to". शेवटची ओळ धीर देते, म्हणून ती शेवटीच हवी.
+n एक सल्ला, एक नियम. | One "should", and one "have to".
+n कशाची गरज नाही? | Finish with "don't have to".
+h Did the rule sound stronger than the advice?
+h Would your cousin sleep better?
+
 + test
 f You should to back up your files every week. | You should back up your files every week. // You ought to back up your files every week. | After "should", **no "to"**.
 c There's a dangerous wire on the floor. What do you tell a child?

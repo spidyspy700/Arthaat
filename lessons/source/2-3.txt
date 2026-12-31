@@ -107,6 +107,15 @@ h The sentence with "have" doesn't name a finished time.
 h The sentence with a time has no "have".
 h After "have", you've used the third form: "done", "gone", "written".
 
++ speak | Is it done? | Your mother rings to ask about the electricity bill. Tell her that it's done, and then tell her when.
+sp Straight answer | Yes, I've paid it. I paid it on Monday.
+sq Good news first | I've paid it, Aai, and I've put the receipt in the blue file. I did it on Monday, before the queue got long.
+sm आधी निकाल: "I've paid it". मग वेळ आली, की साधा भूतकाळ: "on Monday". याच क्रमाने प्रश्न आणि काळजी दोन्ही संपतात.
+n झालं का? | First, the result, with no time.
+n कधी? | Then the day.
+h Did you leave the time out of the "have" sentence?
+h Did you change to the simple past for Monday?
+
 + test
 f I have spoken to her yesterday. | I spoke to her yesterday. // I [talked to/spoke with] her yesterday. // Yesterday, I spoke to her. | "Yesterday" is **finished**: "spoke".
 s तू कधी गोव्याला गेलायस का? | Have you ever been to Goa? // Have you ever gone to Goa? // Have you ever visited Goa? // Have you been to Goa? | कधी here means "at any time in your life", so **"have you ever"**. "Been to" means that you went and came back.

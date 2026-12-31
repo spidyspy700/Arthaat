@@ -111,6 +111,15 @@ h After "was" or "were", there's a third form: "built", "sent", "written".
 h In the second sentence, the thing is in the middle.
 h If the person matters, you've added "by".
 
++ speak | The old house | You're showing a visitor an old building in your town. You don't know who built it. Tell them what you do know.
+sp Two facts | It was built in 1890. The roof was repaired last year.
+sq As a guide | It was built in 1890, and nobody is quite sure by whom. The roof was repaired last year. We've also had the clock mended twice, and it's right for ten minutes every day.
+sm कोणी बांधलं ते माहीत नाही, तरी वाक्य अडत नाही: "was built". आणि करून घेतलं: "had the clock mended".
+n कधी बांधलं गेलं? | When it was built.
+n काय करून घेतलंय? | What you've had done to it.
+h Did you use "was" and the third form?
+h Did you manage without "they" or "someone"?
+
 + test
 f The tickets were sell in an hour. | The tickets were sold in an hour. | After "were", **the third form: "sold"**.
 c You didn't cut the grass yourself. What do you tell your neighbour?

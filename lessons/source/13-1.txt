@@ -1,0 +1,164 @@
+title What fast speech does to words | भरभर बोलताना शब्दांचं काय होतं
+scene serial
+lead You read English easily. Then two people on a screen have a chat, and half the words are missing. You didn't miss them. They were never said.
+hook तू काय करणार आहेस? | *What are you going to do? | What you are going to do?
+hookloom तू;काय;करणार आहेस > What;are you;going to do > 0-1 1-0! 2-2 ^0
+hookwhy प्रश्नात **"are"** आधी येतं: "What are you". सीरियलमध्ये हेच वाक्य **"Whatcha gonna do?"** असं ऐकू येतं. शब्द तेच, फक्त घाईत.
+
++ whole | Fifteen seconds of a serial | This is what the ear gets. The note tells you what the mouth meant.
+b Where've you been? | "Where have you been?" The "have" is one small breath. | 2-3
+b Had to help my mum. Lift's broken again. | No "I", and no "the". You fill them in yourself.
+b Could've called me. | "You could have called me." | 3-3
+b Didn't wanna wake you. | "I didn't want to wake you."
+b It's four in the afternoon! | Every word is clear, because this one matters. | 9-1
+
+= shrink | Small words shrink | छोटे शब्द आक्रसतात | Let me | lens | Words that shrink
+m मी त्याला एक फोन करतो. | Let me give him a call. | In fast speech, it's "lemme give 'im a call".
+l मी;त्याला;एक फोन;करतो > Let me;give;him;a call > 0-0! 1-2 2-3 3-1 ^0
+u मराठीतही "काय करतो आहेस" चं **"काय करतोयस"** होतं, आणि कोणी अडखळत नाही. इंग्रजीत "let me" चं **"lemme"**, "want to" चं "wanna" होतं. कान एकदा तयार झाला, की हे नवे शब्द वाटत नाहीत.
+v The words that carry the meaning stay whole: give, call, four. The **small ones** shrink: to, of, him, have, and. So listen for **the strong words**, and let the small ones fall into place.
+k Lemme is "let me". Wanna is "want to". Gotta is "got to". | ऐकताना ओळखा, लिहिताना पूर्ण लिहा.
+g Let me give him a call before he leaves. | before he leaves | "Before 'e leaves": the **"h"** goes too. | तो निघायच्या आधी मी त्याला एक फोन करतो.
+g Let me give him a call before he leaves, because I've got to know. | because I've got to know | You'll hear **"I gotta know"**. | तो निघायच्या आधी मी त्याला एक फोन करतो, कारण मला कळायलाच हवं.
+x She wanna go home. | She wants to go home. | "Wanna" is "want to". With "she", it's **"wants to"**. | तिला घरी जायचंय.
+x I gonna call him. | I'm going to call him. | Even in the fastest serial, the **"I'm"** is there. | मी त्याला फोन करणार आहे.
+X I gotta inform you that the fees are due. | I have to tell you that the fees are due. | "Gotta" is for the ear. On paper, write it **in full**. | फी भरायची वेळ झाली आहे, हे मला तुम्हाला सांगायचंय.
+hd Four that come in every episode.
+hr I dunno. | "I don't know." | मला माहीत नाही.
+hr Gimme a minute. | "Give me a minute." | मला एक मिनिट दे.
+hr It's kinda late. | "It's kind of late." | तसा उशीरच झालाय.
+hr We oughta go. | "We ought to go." It means "we should go". | आपण निघायला हवं.
+c You hear, "Lemme see." What did the person say?
+* Let me see. | "Let me" becomes **"lemme"**.
+- Tell me, see. | The **"t"** of "tell" would be loud and clear.
+a मला आता जायलाच हवं. | I've ; got to ; go ; now. | In a serial, it's **"I gotta go"**.
+f I dunno the answer. | I don't know the answer. // I do not know the answer. | On paper, it's **three words**. | Write it in full, as you would in an email.
+s मला चहा करायचाय. | I want to make [tea/some tea/a cup of tea]. // [I'd/I would] like to make [tea/some tea/a cup of tea]. // I wanna make [tea/some tea]. | करायचाय is **"want to make"**, even if you say "wanna".
+no I wants to make tea. | I want make tea.
+
+= link | Words hold hands | शब्द हात धरतात | it | clip | Words that join
+m तू तो बंद करशील का? | Can you turn it off? | Listen: "tur-ni-toff". Three words, and **one breath**.
+l तू;तो;बंद करशील का > Can you;turn;it;off > 0-0 1-2! 2-1 2-3 ^2
+u मराठीत सूर्य आणि उदय मिळून **सूर्योदय** होतो. इंग्रजीतही बोलताना अशी **संधी** होते, फक्त ती लिहीत नाहीत. शब्द व्यंजनाने संपला आणि पुढचा स्वराने सुरू झाला, की ते जोडले जातात.
+v When one word ends in a consonant and the next begins with a vowel, they **join up**: "pick it up" sounds like "pi-ki-tup". So the gap that you hear **isn't always** the gap that you'd write.
+k Turn it off: tur-ni-toff. | ऐकलेली जागा आणि लिहिलेली जागा वेगळी असते.
+g Can you turn it off when you go out? | when you go out | "Go out" joins too, with a small **"w"** inside: "go-wout". | तू बाहेर जाताना तो बंद करशील का?
+g Can you turn it off when you go out, and leave it off all night? | and leave it off all night | "Lea-vi-toff": the same **hand-holding** again. | तू बाहेर जाताना तो बंद करशील का, आणि रात्रभर बंदच ठेवशील का?
+x Turn off it, please. | Turn it off, please. | From lesson 28: "it" sits **in the middle**. | तो बंद कर, प्लीज.
+x Pick up me at six. | Pick me up at six. | "Me" sits **in the middle** too. | मला सहा वाजता घ्यायला ये.
+X I could of called you. | I could've called you. | "Could've" sounds like "could of", so people write what they **hear**. It's always "have". | मी तुला फोन करू शकलो असतो.
+hd Say each one fast, three times, and the gaps will move.
+hr Take it easy. | "Tay-ki-teasy." It means "relax". | निवांत घे.
+hr Not at all. | "No-ta-tall." | अजिबात नाही.
+c You hear something like "a napple a day". What is it?
+* an apple a day | The **"n"** has moved over to its neighbour.
+- a nap all day | It's a nice plan, but it's **another sentence**.
+a मला आठ वाजता उठव. | Wake ; me ; up ; at ; eight. | It sounds like "way-k'me-yup". "Me" stays **in the middle**.
+f You should of told me. | You should've told me. // You should have told me. | It sounds like "of", but it's **"have"**.
+s तो चालू कर. | Turn it on. // Switch it on. // Please turn it on. // Please switch it on. // Put it on. | चालू करणं is **"turn on"**, with "it" inside.
+no Turn on it. | Start on it.
+
+= drop | The beginning goes missing | सुरुवातच गायब होते | Do you | badge | Words that drop off
+m तुला थोडा चहा हवाय का? | Do you want some tea? | You'll often hear only "Want some tea?"
+l तुला;थोडा चहा;हवाय का > Do you;want;some tea > 0-0! 1-2 2-1 ^0
+u "चहा हवाय" म्हणताना आपणही **"तुला"** गाळतो, कारण समोर एकच माणूस असतो. इंग्रजीतही ओळखीच्या लोकांत **"Do you"**, "Are you", "I" गळून पडतात. बाकीचं वाक्य तसंच राहतं.
+v If a sentence seems to start **in the middle**, it does. Ask yourself who it's about, and put the front back. It's friendly, so keep it for **friends**.
+k Want some tea? Got a minute? See you! | सुरुवात मनातच जोडा.
+g Do you want some tea before we go? | before we go | The end is always there. Only **the front** drops off. | निघायच्या आधी तुला थोडा चहा हवाय का?
+g Do you want some tea before we go, or did you have some on the train? | or did you have some on the train | In the middle, "did you" stays, but it sounds like **"didja"**. | निघायच्या आधी तुला थोडा चहा हवाय का, की ट्रेनमध्ये घेतलास?
+x Want you some tea? | Do you want some tea? | You may drop **"Do you"**, but you can't turn the words round. | तुला थोडा चहा हवाय का?
+x Got you a minute? | Have you got a minute? | Drop the front, and it's **"Got a minute?"** | तुला एक मिनिट वेळ आहे का?
+X Got your mail. Will revert. | I've got your email. I'll reply tomorrow. | It sounds **bare** to a stranger, and outside India, "revert" doesn't mean "reply". | तुमचा ईमेल मिळाला. मी उद्या उत्तर देते.
+hd The front is missing. Can you put it back?
+hr You ready? | "Are you ready?" | झालं का तुझं?
+hr Sounds good. | "That sounds good." | चालेल, छान.
+hr Been here long? | "Have you been here long?" | बराच वेळ झाला का येऊन?
+c Your friend opens the door and says, "Coming in?" What's the full sentence?
+* Are you coming in? | **"Are you"** has dropped off.
+- Is coming in? | A sentence needs to know **who**.
+a तू तयार आहेस का? | Are ; you ; ready? | In a serial, it's often just **"You ready?"**
+f Seen my keys? | Have you seen my keys? | The front that dropped off is **"Have you"**. | Put the missing words back.
+s तुला एक मिनिट वेळ आहे का? | Have you got a minute? // Do you have a minute? // Got a minute? // Can you spare a minute? // [Do you have/Have you got] one minute? | Any of them, as long as "Got you" **isn't turned round**.
+no Got you a minute time? | Is there a one minute to you?
+
++ read | A town called Gotta | ticket | Isha and Aaji watch the same English serial every night. Isha reads messages. Aaji watches.
+p The hero looked at the clock. "I gotta go," he said, and he went.
+p "Where's Gotta?" asked Aaji.
+p Isha didn't look up from her phone. "What?"
+p "He says it every night. I Gotta go, I Gotta go. Is it far?"
+p Isha paused the serial. "It isn't a place, Aaji. It's 'got to'. He has to leave. They just say it fast."
+p "Ah," said Aaji. "So they swallow half of it, as we do." Isha was very proud of her.
+p They went on watching. At the airport, the heroine took the hero's hand. "I'm gonna miss you," she said.
+p Aaji shook her head sadly. "Poor girl," she said. "He's off to Gotta, and she's only got a ticket to Gonna."
+gl the heroine | नायिका
+gl I'm gonna miss you | मला तुझी आठवण येईल
+gl He's off to Gotta | तो गोट्टाला निघालाय
+c What does the hero mean by "I gotta go"?
+* I've got to go. | He **has to** leave.
+- I'm going to Gotta. | That's what **Aaji** heard.
+c What did Aaji understand after Isha's explanation?
+* one of the words, but not the next | "Gotta" is clear now. **"Gonna"** isn't.
+- every word in the rest of the serial | Listen to her **last line** again.
+c What's "Gonna" in Aaji's mind?
+* another town, and not his | So the two of them will **never meet**.
+- another man, and not a kind one | She's only got **a ticket** to it.
+j आजीला वाटतं, हिरो रोज **"गोट्टा" नावाच्या गावाला** जातो. ईशा समजावते, आणि तिला पटतंही. मग नायिका म्हणते "gonna", आणि आजी हळहळते: बिचारीला **दुसऱ्याच गावाचं तिकीट** मिळालं!
+
++ words | Which three could you use about your own family and their screens?
+w look up from your phone | फोनमधून डोकं वर काढणं | "Up" and "from" both belong. | look up from her phone | Look up from your phone for a minute.
+w is it far | लांब आहे का? | For a walk that's too long: "It's a long way." | Is it far | Is it far from the station?
+w pause a serial | मध्येच थांबवणं | "Pause" is for a while, and "stop" is for good. | paused the serial | Pause it. I'm making tea.
+w say it fast | भरभर म्हणणं | "Fast" never becomes "fastly". | They just say it fast | Say it fast, and it sounds like one word.
+w swallow a word | शब्द गिळणं | The same picture in both languages. | swallow half of it | He swallows the ends of his words.
+w be proud of | -चा अभिमान वाटणं | It's "of", never "about". | very proud of her | We're proud of you.
+w shake your head | नकारार्थी मान हलवणं | "Shake" is नाही, and "nod" is हो. | shook her head | She shook her head and smiled.
+w be off to | -ला निघणं | Friendly and quick: I'm off! | He's off to Gotta | We're off to Goa on Friday.
+f I'm very proud about my sister. | I'm very proud of my sister. | You're proud **"of"** someone.
+c You asked whether he wanted more rice, and he didn't. What did he do?
+* He shook his head. | नाही is **"shake"**.
+- He nodded his head. | You'd have given him **more rice**.
+s आम्ही उद्या दिल्लीला निघालोय. | [We're/We are] off to Delhi tomorrow. // [We're/We are] leaving for Delhi tomorrow. // [We're/We are] going to Delhi tomorrow. // Tomorrow [we're/we are] off to Delhi. | निघालोय, with a place, is **"off to"** or "leaving for".
+no We are off for Delhi from tomorrow.
+
++ write | Fast, and in full | paper | A good ear can hear it both ways. Write a tiny scene as people say it, and then one line of it as you'd write it.
+t College | Two friends are late for a film. Write four quick lines, as they'd say them. Then write one of them in full.
+y "You ready?" "Gimme a minute." "You said that ten minutes ago." "Yeah, and I'm nearly there!" In full: Give me a minute, please. I'm nearly ready.
+t Work | Two colleagues are leaving the office in the rain. Write four quick lines, as they'd say them. Then write one of them in full.
+y "Got an umbrella?" "Nope. Wanna run for it?" "In these shoes?" "Could've told me before I took mine off!" In full: Do you want to run to the station?
+n चार छोट्या ओळी. | Four short lines.
+n एका ओळीची सुरुवात गाळा. | Drop the front off one of them.
+n मग एक ओळ पूर्ण लिहा. | Then write one line in full.
+h Would your friends really talk like that?
+h Is the full line good enough for an email?
+h Did you write "could've", and not "could of"?
+
++ speak | Slow, then fast | Say this three times: I've got to go, but I'm going to call you. Slowly first, then quickly, and then as if the train is moving.
+sp Clear | I've got to go, but I'm going to call you.
+sq Fast | Gotta go, but I'm gonna call you!
+sm दोन्ही बरोबर आहेत. तुम्ही स्वतः नेहमी स्पष्ट बोललात तरी चालतं. वेगाने म्हणून बघितलं, की कानाला ते पटकन ओळखता येतं.
+n आधी सावकाश, सगळे शब्द. | Slowly, with every word.
+n मग एका श्वासात. | Then in one breath.
+h Could you hear "gotta" and "gonna" in your own voice?
+h Did "call" stay strong?
+
++ test
+c Which line can go in an email to your professor?
+* I have to leave at four. | Every word is **in full**.
+- I gotta leave at four. | It's for **the ear**.
+f He wanna buy a bike. | He wants to buy a bike. | With "he", it's **"wants to"**.
+s तुला पाणी हवंय का? | Do you want [some/] water? // Do you want some water? // Would you like [some/] water? // Would you like some water? // Want some water? | You may drop **"Do you"**, and nothing else.
+no Want you water? | You wants water?
+f I'll not able to come tonight. | I'll not be able to come tonight. // I won't be able to come tonight. // I will not be able to come tonight. | From lesson 55: "able" needs its **"be"**.
+a मला वाटतं, हे खरं नाही. | I ; don't ; think ; it's ; true. | From lesson 56: the "not" goes with **"think"**.
++ revision
+r shrink | What are "lemme", "wanna" and "gotta" in full? | Let me, want to, and got to. | ऐकताना ओळखा, लिहिताना पूर्ण लिहा.
+r link | Why does "pick it up" sound like "pi-ki-tup"? | A consonant joins the vowel that comes after it. | बोलण्यातली संधी.
+r drop | What's missing from "Got a minute?" | "Have you", at the front. | सुरुवात मनातच जोडा.
+r words | How do you say नकारार्थी मान हलवणं, and -चा अभिमान वाटणं? | Shake your head, and be proud of. | दोन्ही वापरून एक वाक्य म्हणा.
+f We should of left earlier. | We should've left earlier. // We should have left earlier. | It's always **"have"**.
+s तो टीव्ही बंद कर. | Turn [the/that] TV off. // Turn off [the/that] TV. // Switch [the/that] TV off. // Switch off [the/that] TV. // Please turn [the/that] TV off. // Please turn off [the/that] TV. | बंद करणं is **"turn off"**.
+no Close the TV. | Off the TV.
+c You hear, "Been waiting long?" What's the full question?
+* Have you been waiting long? | **"Have you"** dropped off.
+- Are you been waiting long? | "Been" needs **"have"**.
+a मला बघू दे. | Let ; me ; have ; a look. | In a serial: **"Lemme have a look."**

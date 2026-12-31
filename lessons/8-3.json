@@ -700,6 +700,35 @@
    "The other half has “will”, “can” or an order."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "If it rains",
+  "art": "mic",
+  "lead": "You’re planning a day at the beach, and the sky is grey. Tell the group what happens if it rains and what to bring in case.",
+  "plan": [
+   [
+    "पाऊस पडला तर?",
+    "Start with “If”."
+   ],
+   [
+    "सोबत काय असू दे?",
+    "Add “in case”."
+   ]
+  ],
+  "checks": [
+   "Was there only one “will” in the “if” sentence?",
+   "Does everyone know what to do?"
+  ],
+  "plain": [
+   "The plan",
+   "If it rains, we’ll go to a film. Bring a jacket in case it gets cold."
+  ],
+  "polished": [
+   "The plan, with rules",
+   "If it rains, we’ll go to a film. Bring a jacket in case it gets cold. We’re leaving at seven, unless Omkar is driving. In that case, we’re leaving at nine."
+  ],
+  "mr": "“If it rains” मध्ये “will” नाही, पुढच्या भागात आहे. “In case”: असावं म्हणून. “Unless”: -नसेल तर, त्यात “not” आलंच."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

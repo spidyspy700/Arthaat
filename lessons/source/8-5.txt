@@ -105,6 +105,15 @@ h The person after the comma is the one who did both things.
 h After "having", there's a third form.
 h Nobody has been bitten by mistake.
 
++ speak | This morning | Describe your morning in two or three sentences. Join the actions, instead of saying "and then" five times.
+sp Joined | Having made the tea, I sat down. I drank it looking at the rain.
+sq Joined, with a surprise | Having made the tea, I sat by the window, watching the rain. I left the house without checking the clock. It was Sunday.
+sm "Having made": करून झालं. "Watching": करत करत. "Without checking": न बघता. "And then" शिवाय सकाळ एका चित्रात बसते.
+n काय करून झालं? | One with "Having".
+n न करता काय केलं? | One with "without".
+h Was the same person doing both things?
+h Did you say "and then" once at most?
+
 + test
 f Having broke his pen, he borrowed mine. | Having broken his pen, he borrowed mine. // He had broken his pen, so he borrowed mine. | After "having", **the third form: "broken"**.
 c The cook burnt the rice, and there was no dinner. What do you write?

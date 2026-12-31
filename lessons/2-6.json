@@ -734,6 +734,35 @@
    "There’s no “will” after “when” or “as soon as”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Your weekend",
+  "art": "mic",
+  "lead": "A colleague asks, “Doing anything this weekend?” Tell them what’s arranged, and then offer something on the spot.",
+  "plan": [
+   [
+    "काय ठरलंय?",
+    "What’s already arranged."
+   ],
+   [
+    "आत्ता काय सुचलं?",
+    "What you’ve just decided to do."
+   ]
+  ],
+  "checks": [
+   "Did you use “I’ll” for the offer?",
+   "Did the plan sound as if it’s already in your calendar?"
+  ],
+  "plain": [
+   "Plan and offer",
+   "I’m going to Lonavala on Saturday. I’ll bring you some chikki."
+  ],
+  "polished": [
+   "Plan, cloud and offer",
+   "I’m going to Lonavala on Saturday with my cousins. It’s going to rain, from the look of those clouds. I’ll bring you some chikki if we don’t finish it on the way."
+  ],
+  "mr": "ठरलेलं: “I’m going”. खुणा दिसतायत: “It’s going to rain”. आत्ता ठरवलं: “I’ll bring”. एका उत्तरात तिन्ही."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

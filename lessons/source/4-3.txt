@@ -104,6 +104,15 @@ h "A few" and "few" say what you really feel.
 h "Much" isn't beside anything you can count.
 h "Advice", "information" and "work" have no "s".
 
++ speak | How was the wedding? | A cousin who couldn't come wants to know everything: people, food, noise. Use "a few", "many" and "much".
+sp The short report | A few people danced. There wasn't much noise, but there were many sweets.
+sq The full report | There were a lot of guests, and very few chairs. A few brave uncles danced. There wasn't much space, so they danced in the car park, and I've never seen so many phones in the air.
+sm "A few uncles" म्हणजे होते थोडे. "Few chairs" म्हणजे फारच कमी. एक "a" गेला, की आनंदाची तक्रार होते.
+n किती लोक, किती जागा? | People you can count, and space you can't.
+n काय कमी पडलं? | One thing there were few of.
+h Did "few" and "a few" mean what you wanted?
+h Did "much" go with something you can't count?
+
 + test
 f There's only little milk in the fridge. | There's only a little milk in the fridge. // There is only a little milk in the fridge. | With "only", it's **"a little"**.
 c You want to encourage a shy speaker after a talk. What do you say?

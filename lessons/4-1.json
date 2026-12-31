@@ -695,6 +695,35 @@
    "Any job in your lines has “a” or “an”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "I saw a dog",
+  "art": "mic",
+  "lead": "Tell a short story about an animal you saw. The first time, it’s “a”. After that, it’s “the”.",
+  "plan": [
+   [
+    "काय दिसलं?",
+    "Bring it in with “a” or “an”."
+   ],
+   [
+    "मग त्याने काय केलं?",
+    "Go on with “the”."
+   ]
+  ],
+  "checks": [
+   "Did every new thing come in with “a”?",
+   "Did it become “the” after that?"
+  ],
+  "plain": [
+   "Three lines",
+   "I saw a dog at the station. The dog had a ticket in its mouth. The ticket was mine."
+  ],
+  "polished": [
+   "With people in it",
+   "I saw a dog at the station with a ticket in its mouth. The dog looked at me, and the ticket looked like mine. An old man said, “He only wants a biscuit.” So I bought the most expensive ticket of my life."
+  ],
+  "mr": "पहिल्यांदा सांगताना “a dog”. एकदा ओळख झाली, की “the dog”. ऐकणाऱ्याला कोणता कुत्रा, ते आपोआप कळतं."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

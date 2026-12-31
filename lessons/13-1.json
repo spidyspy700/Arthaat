@@ -1,0 +1,1067 @@
+{
+ "id": "13-1",
+ "chapter": 13,
+ "title": "What fast speech does to words",
+ "titleMr": "भरभर बोलताना शब्दांचं काय होतं",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "serial",
+  "lead": "You read English easily. Then two people on a screen have a chat, and half the words are missing. You didn’t miss them. They were never said.",
+  "hook": {
+   "mr": "तू काय करणार आहेस?",
+   "options": [
+    "What you are going to do?",
+    "What are you going to do?"
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "तू",
+     "काय",
+     "करणार आहेस"
+    ],
+    "en": [
+     "What",
+     "are you",
+     "going to do"
+    ],
+    "pairs": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      "key"
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "pick": 0
+   },
+   "why": "प्रश्नात **“are”** आधी येतं: “What are you”. सीरियलमध्ये हेच वाक्य **“Whatcha gonna do?”** असं ऐकू येतं. शब्द तेच, फक्त घाईत."
+  },
+  "whole": {
+   "title": "Fifteen seconds of a serial",
+   "lead": "This is what the ear gets. The note tells you what the mouth meant.",
+   "rows": [
+    {
+     "text": "Where’ve you been?",
+     "note": "“Where have you been?” The “have” is one small breath.",
+     "lesson": "2-3"
+    },
+    {
+     "text": "Had to help my mum. Lift’s broken again.",
+     "note": "No “I”, and no “the”. You fill them in yourself."
+    },
+    {
+     "text": "Could’ve called me.",
+     "note": "“You could have called me.”",
+     "lesson": "3-3"
+    },
+    {
+     "text": "Didn’t wanna wake you.",
+     "note": "“I didn’t want to wake you.”"
+    },
+    {
+     "text": "It’s four in the afternoon!",
+     "note": "Every word is clear, because this one matters.",
+     "lesson": "9-1"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "shrink",
+    "mark": "Let me",
+    "en": "Small words shrink",
+    "mr": "छोटे शब्द आक्रसतात"
+   },
+   {
+    "idea": "link",
+    "mark": "it",
+    "en": "Words hold hands",
+    "mr": "शब्द हात धरतात"
+   },
+   {
+    "idea": "drop",
+    "mark": "Do you",
+    "en": "The beginning goes missing",
+    "mr": "सुरुवातच गायब होते"
+   }
+  ],
+  "build": {
+   "en": "Do you want some tea before we go, or did you have some on the train?",
+   "mr": "निघायच्या आधी तुला थोडा चहा हवाय का, की ट्रेनमध्ये घेतलास?"
+  }
+ },
+ "ideas": [
+  {
+   "id": "shrink",
+   "menu": "Words that shrink",
+   "title": "Small words shrink",
+   "titleMr": "छोटे शब्द आक्रसतात",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "She wanna go home.",
+     "right": "She wants to go home.",
+     "why": "“Wanna” is “want to”. With “she”, it’s **“wants to”**.",
+     "mr": "तिला घरी जायचंय."
+    },
+    {
+     "wrong": "I gonna call him.",
+     "right": "I’m going to call him.",
+     "why": "Even in the fastest serial, the **“I’m”** is there.",
+     "mr": "मी त्याला फोन करणार आहे."
+    },
+    {
+     "wrong": "I gotta inform you that the fees are due.",
+     "right": "I have to tell you that the fees are due.",
+     "why": "“Gotta” is for the ear. On paper, write it **in full**.",
+     "mr": "फी भरायची वेळ झाली आहे, हे मला तुम्हाला सांगायचंय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Let me give him a call.",
+     "mr": "मी त्याला एक फोन करतो."
+    },
+    {
+     "en": "Let me give him a call before he leaves.",
+     "add": "before he leaves",
+     "note": "“Before ’e leaves”: the **“h”** goes too.",
+     "mr": "तो निघायच्या आधी मी त्याला एक फोन करतो."
+    },
+    {
+     "en": "Let me give him a call before he leaves, because I’ve got to know.",
+     "add": "because I’ve got to know",
+     "note": "You’ll hear **“I gotta know”**.",
+     "mr": "तो निघायच्या आधी मी त्याला एक फोन करतो, कारण मला कळायलाच हवं."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You hear, “Lemme see.” What did the person say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Tell me, see.",
+       "reason": "The **“t”** of “tell” would be loud and clear."
+      },
+      {
+       "text": "Let me see.",
+       "reason": "“Let me” becomes **“lemme”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला आता जायलाच हवं.",
+     "quoteMr": true,
+     "parts": [
+      "now",
+      "go",
+      "I’ve",
+      "got to"
+     ],
+     "accepted": [
+      "I’ve got to go now."
+     ],
+     "reason": "In a serial, it’s **“I gotta go”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Write it in full, as you would in an email.",
+     "quote": "I dunno the answer.",
+     "accepted": [
+      "I don’t know the answer.",
+      "I do not know the answer."
+     ],
+     "reason": "On paper, it’s **three words**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला चहा करायचाय.",
+     "quoteMr": true,
+     "accepted": [
+      "I want to make tea.",
+      "I want to make some tea.",
+      "I want to make a cup of tea.",
+      "I’d like to make tea.",
+      "I’d like to make some tea.",
+      "I’d like to make a cup of tea.",
+      "I would like to make tea.",
+      "I would like to make some tea.",
+      "I would like to make a cup of tea.",
+      "I wanna make tea.",
+      "I wanna make some tea."
+     ],
+     "reason": "करायचाय is **“want to make”**, even if you say “wanna”."
+    }
+   ],
+   "model": {
+    "mr": "मी त्याला एक फोन करतो.",
+    "en": "Let me give him a call.",
+    "notice": "In fast speech, it’s “lemme give ’im a call”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "त्याला",
+      "एक फोन",
+      "करतो"
+     ],
+     "en": [
+      "Let me",
+      "give",
+      "him",
+      "a call"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "मराठीतही “काय करतो आहेस” चं **“काय करतोयस”** होतं, आणि कोणी अडखळत नाही. इंग्रजीत “let me” चं **“lemme”**, “want to” चं “wanna” होतं. कान एकदा तयार झाला, की हे नवे शब्द वाटत नाहीत.",
+    "en": "The words that carry the meaning stay whole: give, call, four. The **small ones** shrink: to, of, him, have, and. So listen for **the strong words**, and let the small ones fall into place."
+   },
+   "takeaway": [
+    "Lemme is “let me”. Wanna is “want to”. Gotta is “got to”.",
+    "ऐकताना ओळखा, लिहिताना पूर्ण लिहा."
+   ],
+   "heard": {
+    "lead": "Four that come in every episode.",
+    "rows": [
+     [
+      "I dunno.",
+      "“I don’t know.”",
+      "मला माहीत नाही."
+     ],
+     [
+      "Gimme a minute.",
+      "“Give me a minute.”",
+      "मला एक मिनिट दे."
+     ],
+     [
+      "It’s kinda late.",
+      "“It’s kind of late.”",
+      "तसा उशीरच झालाय."
+     ],
+     [
+      "We oughta go.",
+      "“We ought to go.” It means “we should go”.",
+      "आपण निघायला हवं."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "link",
+   "menu": "Words that join",
+   "title": "Words hold hands",
+   "titleMr": "शब्द हात धरतात",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "Turn off it, please.",
+     "right": "Turn it off, please.",
+     "why": "From lesson 28: “it” sits **in the middle**.",
+     "mr": "तो बंद कर, प्लीज."
+    },
+    {
+     "wrong": "Pick up me at six.",
+     "right": "Pick me up at six.",
+     "why": "“Me” sits **in the middle** too.",
+     "mr": "मला सहा वाजता घ्यायला ये."
+    },
+    {
+     "wrong": "I could of called you.",
+     "right": "I could’ve called you.",
+     "why": "“Could’ve” sounds like “could of”, so people write what they **hear**. It’s always “have”.",
+     "mr": "मी तुला फोन करू शकलो असतो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Can you turn it off?",
+     "mr": "तू तो बंद करशील का?"
+    },
+    {
+     "en": "Can you turn it off when you go out?",
+     "add": "when you go out",
+     "note": "“Go out” joins too, with a small **“w”** inside: “go-wout”.",
+     "mr": "तू बाहेर जाताना तो बंद करशील का?"
+    },
+    {
+     "en": "Can you turn it off when you go out, and leave it off all night?",
+     "add": "and leave it off all night",
+     "note": "“Lea-vi-toff”: the same **hand-holding** again.",
+     "mr": "तू बाहेर जाताना तो बंद करशील का, आणि रात्रभर बंदच ठेवशील का?"
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You hear something like “a napple a day”. What is it?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "an apple a day",
+       "reason": "The **“n”** has moved over to its neighbour."
+      },
+      {
+       "text": "a nap all day",
+       "reason": "It’s a nice plan, but it’s **another sentence**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला आठ वाजता उठव.",
+     "quoteMr": true,
+     "parts": [
+      "eight",
+      "up",
+      "at",
+      "me",
+      "wake"
+     ],
+     "accepted": [
+      "Wake me up at eight."
+     ],
+     "reason": "It sounds like “way-k’me-yup”. “Me” stays **in the middle**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "You should of told me.",
+     "accepted": [
+      "You should’ve told me.",
+      "You should have told me."
+     ],
+     "reason": "It sounds like “of”, but it’s **“have”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तो चालू कर.",
+     "quoteMr": true,
+     "accepted": [
+      "Turn it on.",
+      "Switch it on.",
+      "Please turn it on.",
+      "Please switch it on.",
+      "Put it on."
+     ],
+     "reason": "चालू करणं is **“turn on”**, with “it” inside."
+    }
+   ],
+   "model": {
+    "mr": "तू तो बंद करशील का?",
+    "en": "Can you turn it off?",
+    "notice": "Listen: “tur-ni-toff”. Three words, and **one breath**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तू",
+      "तो",
+      "बंद करशील का"
+     ],
+     "en": [
+      "Can you",
+      "turn",
+      "it",
+      "off"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत सूर्य आणि उदय मिळून **सूर्योदय** होतो. इंग्रजीतही बोलताना अशी **संधी** होते, फक्त ती लिहीत नाहीत. शब्द व्यंजनाने संपला आणि पुढचा स्वराने सुरू झाला, की ते जोडले जातात.",
+    "en": "When one word ends in a consonant and the next begins with a vowel, they **join up**: “pick it up” sounds like “pi-ki-tup”. So the gap that you hear **isn’t always** the gap that you’d write."
+   },
+   "takeaway": [
+    "Turn it off: tur-ni-toff.",
+    "ऐकलेली जागा आणि लिहिलेली जागा वेगळी असते."
+   ],
+   "heard": {
+    "lead": "Say each one fast, three times, and the gaps will move.",
+    "rows": [
+     [
+      "Take it easy.",
+      "“Tay-ki-teasy.” It means “relax”.",
+      "निवांत घे."
+     ],
+     [
+      "Not at all.",
+      "“No-ta-tall.”",
+      "अजिबात नाही."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "drop",
+   "menu": "Words that drop off",
+   "title": "The beginning goes missing",
+   "titleMr": "सुरुवातच गायब होते",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "Want you some tea?",
+     "right": "Do you want some tea?",
+     "why": "You may drop **“Do you”**, but you can’t turn the words round.",
+     "mr": "तुला थोडा चहा हवाय का?"
+    },
+    {
+     "wrong": "Got you a minute?",
+     "right": "Have you got a minute?",
+     "why": "Drop the front, and it’s **“Got a minute?”**",
+     "mr": "तुला एक मिनिट वेळ आहे का?"
+    },
+    {
+     "wrong": "Got your mail. Will revert.",
+     "right": "I’ve got your email. I’ll reply tomorrow.",
+     "why": "It sounds **bare** to a stranger, and outside India, “revert” doesn’t mean “reply”.",
+     "mr": "तुमचा ईमेल मिळाला. मी उद्या उत्तर देते.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Do you want some tea?",
+     "mr": "तुला थोडा चहा हवाय का?"
+    },
+    {
+     "en": "Do you want some tea before we go?",
+     "add": "before we go",
+     "note": "The end is always there. Only **the front** drops off.",
+     "mr": "निघायच्या आधी तुला थोडा चहा हवाय का?"
+    },
+    {
+     "en": "Do you want some tea before we go, or did you have some on the train?",
+     "add": "or did you have some on the train",
+     "note": "In the middle, “did you” stays, but it sounds like **“didja”**.",
+     "mr": "निघायच्या आधी तुला थोडा चहा हवाय का, की ट्रेनमध्ये घेतलास?"
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "Your friend opens the door and says, “Coming in?” What’s the full sentence?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Are you coming in?",
+       "reason": "**“Are you”** has dropped off."
+      },
+      {
+       "text": "Is coming in?",
+       "reason": "A sentence needs to know **who**."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तू तयार आहेस का?",
+     "quoteMr": true,
+     "parts": [
+      "you",
+      "ready",
+      "are"
+     ],
+     "accepted": [
+      "Are you ready?"
+     ],
+     "reason": "In a serial, it’s often just **“You ready?”**"
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Put the missing words back.",
+     "quote": "Seen my keys?",
+     "accepted": [
+      "Have you seen my keys?"
+     ],
+     "reason": "The front that dropped off is **“Have you”**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तुला एक मिनिट वेळ आहे का?",
+     "quoteMr": true,
+     "accepted": [
+      "Have you got a minute?",
+      "Do you have a minute?",
+      "Got a minute?",
+      "Can you spare a minute?",
+      "Do you have one minute?",
+      "Have you got one minute?"
+     ],
+     "reason": "Any of them, as long as “Got you” **isn’t turned round**."
+    }
+   ],
+   "model": {
+    "mr": "तुला थोडा चहा हवाय का?",
+    "en": "Do you want some tea?",
+    "notice": "You’ll often hear only “Want some tea?”"
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तुला",
+      "थोडा चहा",
+      "हवाय का"
+     ],
+     "en": [
+      "Do you",
+      "want",
+      "some tea"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“चहा हवाय” म्हणताना आपणही **“तुला”** गाळतो, कारण समोर एकच माणूस असतो. इंग्रजीतही ओळखीच्या लोकांत **“Do you”**, “Are you”, “I” गळून पडतात. बाकीचं वाक्य तसंच राहतं.",
+    "en": "If a sentence seems to start **in the middle**, it does. Ask yourself who it’s about, and put the front back. It’s friendly, so keep it for **friends**."
+   },
+   "takeaway": [
+    "Want some tea? Got a minute? See you!",
+    "सुरुवात मनातच जोडा."
+   ],
+   "heard": {
+    "lead": "The front is missing. Can you put it back?",
+    "rows": [
+     [
+      "You ready?",
+      "“Are you ready?”",
+      "झालं का तुझं?"
+     ],
+     [
+      "Sounds good.",
+      "“That sounds good.”",
+      "चालेल, छान."
+     ],
+     [
+      "Been here long?",
+      "“Have you been here long?”",
+      "बराच वेळ झाला का येऊन?"
+     ]
+    ]
+   }
+  }
+ ],
+ "read": {
+  "menu": "Story: a town called Gotta",
+  "title": "A town called Gotta",
+  "art": "ticket",
+  "lead": "Isha and Aaji watch the same English serial every night. Isha reads messages. Aaji watches.",
+  "story": [
+   "The hero looked at the clock. “I gotta go,” he said, and he went.",
+   "“Where’s Gotta?” asked Aaji.",
+   "Isha didn’t look up from her phone. “What?”",
+   "“He says it every night. I Gotta go, I Gotta go. Is it far?”",
+   "Isha paused the serial. “It isn’t a place, Aaji. It’s ’got to’. He has to leave. They just say it fast.”",
+   "“Ah,” said Aaji. “So they swallow half of it, as we do.” Isha was very proud of her.",
+   "They went on watching. At the airport, the heroine took the hero’s hand. “I’m gonna miss you,” she said.",
+   "Aaji shook her head sadly. “Poor girl,” she said. “He’s off to Gotta, and she’s only got a ticket to Gonna.”"
+  ],
+  "gloss": [
+   [
+    "the heroine",
+    "नायिका"
+   ],
+   [
+    "I’m gonna miss you",
+    "मला तुझी आठवण येईल"
+   ],
+   [
+    "He’s off to Gotta",
+    "तो गोट्टाला निघालाय"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What does the hero mean by “I gotta go”?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I’ve got to go.",
+      "reason": "He **has to** leave."
+     },
+     {
+      "text": "I’m going to Gotta.",
+      "reason": "That’s what **Aaji** heard."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What did Aaji understand after Isha’s explanation?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "every word in the rest of the serial",
+      "reason": "Listen to her **last line** again."
+     },
+     {
+      "text": "one of the words, but not the next",
+      "reason": "“Gotta” is clear now. **“Gonna”** isn’t."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What’s “Gonna” in Aaji’s mind?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "another town, and not his",
+      "reason": "So the two of them will **never meet**."
+     },
+     {
+      "text": "another man, and not a kind one",
+      "reason": "She’s only got **a ticket** to it."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "आजीला वाटतं, हिरो रोज **“गोट्टा” नावाच्या गावाला** जातो. ईशा समजावते, आणि तिला पटतंही. मग नायिका म्हणते “gonna”, आणि आजी हळहळते: बिचारीला **दुसऱ्याच गावाचं तिकीट** मिळालं!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Which three could you use about your own family and their screens?",
+  "list": [
+   {
+    "en": "look up from your phone",
+    "mr": "फोनमधून डोकं वर काढणं",
+    "pair": "“Up” and “from” both belong.",
+    "place": "the lesson",
+    "seen": "look up from her phone",
+    "example": "Look up from your phone for a minute."
+   },
+   {
+    "en": "is it far",
+    "mr": "लांब आहे का?",
+    "pair": "For a walk that’s too long: “It’s a long way.”",
+    "place": "the lesson",
+    "seen": "Is it far",
+    "example": "Is it far from the station?"
+   },
+   {
+    "en": "pause a serial",
+    "mr": "मध्येच थांबवणं",
+    "pair": "“Pause” is for a while, and “stop” is for good.",
+    "place": "the lesson",
+    "seen": "paused the serial",
+    "example": "Pause it. I’m making tea."
+   },
+   {
+    "en": "say it fast",
+    "mr": "भरभर म्हणणं",
+    "pair": "“Fast” never becomes “fastly”.",
+    "place": "the lesson",
+    "seen": "They just say it fast",
+    "example": "Say it fast, and it sounds like one word."
+   },
+   {
+    "en": "swallow a word",
+    "mr": "शब्द गिळणं",
+    "pair": "The same picture in both languages.",
+    "place": "the lesson",
+    "seen": "swallow half of it",
+    "example": "He swallows the ends of his words."
+   },
+   {
+    "en": "be proud of",
+    "mr": "-चा अभिमान वाटणं",
+    "pair": "It’s “of”, never “about”.",
+    "place": "the lesson",
+    "seen": "very proud of her",
+    "example": "We’re proud of you."
+   },
+   {
+    "en": "shake your head",
+    "mr": "नकारार्थी मान हलवणं",
+    "pair": "“Shake” is नाही, and “nod” is हो.",
+    "place": "the lesson",
+    "seen": "shook her head",
+    "example": "She shook her head and smiled."
+   },
+   {
+    "en": "be off to",
+    "mr": "-ला निघणं",
+    "pair": "Friendly and quick: I’m off!",
+    "place": "the lesson",
+    "seen": "He’s off to Gotta",
+    "example": "We’re off to Goa on Friday."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I’m very proud about my sister.",
+    "accepted": [
+     "I’m very proud of my sister."
+    ],
+    "reason": "You’re proud **“of”** someone."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You asked whether he wanted more rice, and he didn’t. What did he do?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "He shook his head.",
+      "reason": "नाही is **“shake”**."
+     },
+     {
+      "text": "He nodded his head.",
+      "reason": "You’d have given him **more rice**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आम्ही उद्या दिल्लीला निघालोय.",
+    "quoteMr": true,
+    "accepted": [
+     "We’re off to Delhi tomorrow.",
+     "We are off to Delhi tomorrow.",
+     "We’re leaving for Delhi tomorrow.",
+     "We are leaving for Delhi tomorrow.",
+     "We’re going to Delhi tomorrow.",
+     "We are going to Delhi tomorrow.",
+     "Tomorrow we’re off to Delhi.",
+     "Tomorrow we are off to Delhi."
+    ],
+    "reason": "निघालोय, with a place, is **“off to”** or “leaving for”."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Fast, and in full",
+  "art": "paper",
+  "lead": "A good ear can hear it both ways. Write a tiny scene as people say it, and then one line of it as you’d write it.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Two friends are late for a film. Write four quick lines, as they’d say them. Then write one of them in full.",
+    "model": [
+     "“You ready?” “Gimme a minute.” “You said that ten minutes ago.” “Yeah, and I’m nearly there!” In full: Give me a minute, please. I’m nearly ready."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Two colleagues are leaving the office in the rain. Write four quick lines, as they’d say them. Then write one of them in full.",
+    "model": [
+     "“Got an umbrella?” “Nope. Wanna run for it?” “In these shoes?” “Could’ve told me before I took mine off!” In full: Do you want to run to the station?"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "चार छोट्या ओळी.",
+    "Four short lines."
+   ],
+   [
+    "एका ओळीची सुरुवात गाळा.",
+    "Drop the front off one of them."
+   ],
+   [
+    "मग एक ओळ पूर्ण लिहा.",
+    "Then write one line in full."
+   ]
+  ],
+  "checks": [
+   "Would your friends really talk like that?",
+   "Is the full line good enough for an email?",
+   "Did you write “could’ve”, and not “could of”?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Slow, then fast",
+  "art": "mic",
+  "lead": "Say this three times: I’ve got to go, but I’m going to call you. Slowly first, then quickly, and then as if the train is moving.",
+  "plan": [
+   [
+    "आधी सावकाश, सगळे शब्द.",
+    "Slowly, with every word."
+   ],
+   [
+    "मग एका श्वासात.",
+    "Then in one breath."
+   ]
+  ],
+  "checks": [
+   "Could you hear “gotta” and “gonna” in your own voice?",
+   "Did “call” stay strong?"
+  ],
+  "plain": [
+   "Clear",
+   "I’ve got to go, but I’m going to call you."
+  ],
+  "polished": [
+   "Fast",
+   "Gotta go, but I’m gonna call you!"
+  ],
+  "mr": "दोन्ही बरोबर आहेत. तुम्ही स्वतः नेहमी स्पष्ट बोललात तरी चालतं. वेगाने म्हणून बघितलं, की कानाला ते पटकन ओळखता येतं."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "choose",
+   "ask": "Which line can go in an email to your professor?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "I gotta leave at four.",
+     "reason": "It’s for **the ear**."
+    },
+    {
+     "text": "I have to leave at four.",
+     "reason": "Every word is **in full**."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "He wanna buy a bike.",
+   "accepted": [
+    "He wants to buy a bike."
+   ],
+   "reason": "With “he”, it’s **“wants to”**."
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तुला पाणी हवंय का?",
+   "quoteMr": true,
+   "accepted": [
+    "Do you want some water?",
+    "Do you want water?",
+    "Would you like some water?",
+    "Would you like water?",
+    "Want some water?"
+   ],
+   "reason": "You may drop **“Do you”**, and nothing else."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’ll not able to come tonight.",
+   "accepted": [
+    "I’ll not be able to come tonight.",
+    "I won’t be able to come tonight.",
+    "I will not be able to come tonight."
+   ],
+   "reason": "From lesson 55: “able” needs its **“be”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मला वाटतं, हे खरं नाही.",
+   "quoteMr": true,
+   "parts": [
+    "it’s",
+    "don’t",
+    "think",
+    "I",
+    "true"
+   ],
+   "accepted": [
+    "I don’t think it’s true."
+   ],
+   "reason": "From lesson 56: the “not” goes with **“think”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "shrink",
+    "ask": "What are “lemme”, “wanna” and “gotta” in full?",
+    "answer": "Let me, want to, and got to.",
+    "mr": "ऐकताना ओळखा, लिहिताना पूर्ण लिहा."
+   },
+   {
+    "id": "r2",
+    "idea": "link",
+    "ask": "Why does “pick it up” sound like “pi-ki-tup”?",
+    "answer": "A consonant joins the vowel that comes after it.",
+    "mr": "बोलण्यातली संधी."
+   },
+   {
+    "id": "r3",
+    "idea": "drop",
+    "ask": "What’s missing from “Got a minute?”",
+    "answer": "“Have you”, at the front.",
+    "mr": "सुरुवात मनातच जोडा."
+   },
+   {
+    "id": "r4",
+    "idea": "words",
+    "ask": "How do you say नकारार्थी मान हलवणं, and -चा अभिमान वाटणं?",
+    "answer": "Shake your head, and be proud of.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We should of left earlier.",
+    "accepted": [
+     "We should’ve left earlier.",
+     "We should have left earlier."
+    ],
+    "reason": "It’s always **“have”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तो टीव्ही बंद कर.",
+    "quoteMr": true,
+    "accepted": [
+     "Turn the TV off.",
+     "Turn that TV off.",
+     "Turn off the TV.",
+     "Turn off that TV.",
+     "Switch the TV off.",
+     "Switch that TV off.",
+     "Switch off the TV.",
+     "Switch off that TV.",
+     "Please turn the TV off.",
+     "Please turn that TV off.",
+     "Please turn off the TV.",
+     "Please turn off that TV."
+    ],
+    "reason": "बंद करणं is **“turn off”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You hear, “Been waiting long?” What’s the full question?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Have you been waiting long?",
+      "reason": "**“Have you”** dropped off."
+     },
+     {
+      "text": "Are you been waiting long?",
+      "reason": "“Been” needs **“have”**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "मला बघू दे.",
+    "quoteMr": true,
+    "parts": [
+     "have",
+     "me",
+     "let",
+     "a look"
+    ],
+    "accepted": [
+     "Let me have a look."
+    ],
+    "reason": "In a serial: **“Lemme have a look.”**"
+   }
+  ]
+ }
+}

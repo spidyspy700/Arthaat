@@ -108,6 +108,15 @@ h There's no "will" after "if", "unless" or "in case".
 h "Unless" has no "not" beside it.
 h The other half has "will", "can" or an order.
 
++ speak | If it rains | You're planning a day at the beach, and the sky is grey. Tell the group what happens if it rains and what to bring in case.
+sp The plan | If it rains, we'll go to a film. Bring a jacket in case it gets cold.
+sq The plan, with rules | If it rains, we'll go to a film. Bring a jacket in case it gets cold. We're leaving at seven, unless Omkar is driving. In that case, we're leaving at nine.
+sm "If it rains" मध्ये "will" नाही, पुढच्या भागात आहे. "In case": असावं म्हणून. "Unless": -नसेल तर, त्यात "not" आलंच.
+n पाऊस पडला तर? | Start with "If".
+n सोबत काय असू दे? | Add "in case".
+h Was there only one "will" in the "if" sentence?
+h Does everyone know what to do?
+
 + test
 f If you will need anything, just ask. | If you need anything, just ask. // Just ask if you need anything. | In the "if" half, **no "will"**.
 c The party is in the garden. Only rain can stop it. What do you say?

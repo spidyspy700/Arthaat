@@ -820,6 +820,35 @@
    "You’ve written “have”, and never “of”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Where is he?",
+  "art": "mic",
+  "lead": "Your friend is an hour late, and he isn’t answering. Make two guesses, and say how sure you are.",
+  "plan": [
+   [
+    "कदाचित काय?",
+    "One guess with “might”."
+   ],
+   [
+    "नक्कीच काय?",
+    "One with “must” or “can’t”."
+   ]
+  ],
+  "checks": [
+   "Could a listener tell how sure you were?",
+   "After “must have”, did you use the third form?"
+  ],
+  "plain": [
+   "Two guesses",
+   "He might be on the train. He must have forgotten his phone."
+  ],
+  "polished": [
+   "Guess like a detective",
+   "He can’t be asleep, because he sent me a message at nine. He might be on the train. He must have left his phone at home again. He should have tied it to his wrist by now."
+  ],
+  "mr": "खात्री किती, ते एका शब्दात कळतं: “can’t”, “might”, “must”. आणि “should have” मध्ये थोडी तक्रार, तीही प्रेमाची."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

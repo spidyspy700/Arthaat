@@ -727,6 +727,35 @@
    "The later action is in the simple past, with no “had”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Too late by a minute",
+  "art": "mic",
+  "lead": "You reached the station, and something had already happened. Tell a friend what, in two or three sentences.",
+  "plan": [
+   [
+    "कधी पोहोचलात?",
+    "Start with “By the time”."
+   ],
+   [
+    "त्याआधी काय झालं होतं?",
+    "Use “had” for what came first."
+   ]
+  ],
+  "checks": [
+   "Is it clear what happened first?",
+   "Did you use “had” only where you needed it?"
+  ],
+  "plain": [
+   "The bare facts",
+   "By the time I reached the station, the train had left."
+  ],
+  "polished": [
+   "As a story",
+   "By the time I reached the station, the train had left. I’d run all the way with a cake in my hands. The cake had arrived in three pieces, and I ate two of them."
+  ],
+  "mr": "“Reached” ही भूतकाळातली वेळ, आणि त्याआधी घडलेलं “had left”. दुसऱ्यात एकदा चित्र तयार झालं, की पुढच्या घटना साध्या भूतकाळात."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

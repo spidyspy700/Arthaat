@@ -106,6 +106,15 @@ h The hour has "at", and the day has "on".
 h There's nothing before "next", "this" or "every".
 h A stranger could find you with these three lines.
 
++ speak | Where are you? | A friend is trying to find you at a crowded station. Tell them the time, the platform and exactly where you're standing.
+sp Easy to find | I'm on platform two, at the tea stall. The train leaves at nine.
+sq Impossible to miss | I'm on platform two, at the tea stall, next to a man in a yellow raincoat. The train leaves at nine. If you can't see me, look for the raincoat. The whole station can.
+sm "On" platform, "at" the stall, "at" nine, "in" a raincoat. जागा जितकी नेमकी, तितकं शोधणं सोपं.
+n कोणत्या फलाटावर, कशापाशी? | The platform, and the point.
+n किती वाजता? | The time.
+h Did you use "on" for the platform and "at" for the time?
+h Could your friend walk straight to you?
+
 + test
 f I'll call you on evening. | I'll call you in the evening. // I'll call you this evening. // I will call you in the evening. | A part of the day, with no day named: **"in the evening"**.
 c You're writing about a photo in a frame. Where is it?

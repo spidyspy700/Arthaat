@@ -885,6 +885,35 @@
    "“Should have” is written with “have”, not “of”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "If I had a day off",
+  "art": "mic",
+  "lead": "A friend asks, “What would you do with a free day tomorrow?” You don’t have one. Dream, and then regret something small.",
+  "plan": [
+   [
+    "आत्ता असतं तर?",
+    "“If I had”, and “I’d”."
+   ],
+   [
+    "तेव्हा कळलं असतं तर?",
+    "“If I’d known”, and “I wouldn’t have”."
+   ]
+  ],
+  "checks": [
+   "Could they tell that you don’t have a free day?",
+   "Did the past regret have “have” in it?"
+  ],
+  "plain": [
+   "A small dream",
+   "If I had a free day, I’d sleep until noon."
+  ],
+  "polished": [
+   "A dream and a regret",
+   "If I had a free day, I’d sleep until noon and then have breakfast twice. I had one last month, actually. If I’d known how rare they were, I wouldn’t have spent it cleaning a cupboard."
+  ],
+  "mr": "आता नाही: “If I had, I’d sleep”. होऊन गेलं: “If I’d known, I wouldn’t have spent”. एक पाऊल मागे गेलं, की खरं नाही ते कळतं."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

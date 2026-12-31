@@ -671,6 +671,35 @@
    "After “look”, “feel” or “sound”, there’s a short word."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "The three-hour film",
+  "art": "mic",
+  "lead": "You’ve just come out of a very long film. Your friend loved it. Say how you felt, and what made you feel that way.",
+  "plan": [
+   [
+    "तुम्हाला कसं वाटलं?",
+    "How you felt."
+   ],
+   [
+    "कशामुळे?",
+    "What caused it."
+   ]
+  ],
+  "checks": [
+   "Was the feeling “-ed” and the cause “-ing”?",
+   "Is your friend still your friend?"
+  ],
+  "plain": [
+   "Honest",
+   "I was bored. The story was slow, and the songs were long."
+  ],
+  "polished": [
+   "Honest and kind",
+   "The film was beautiful, but I was a bit bored in the second half. The hero spoke so slowly that I could finish his sentences. The ending was exciting, or perhaps I was just excited to go home."
+  ],
+  "mr": "मी: “bored”, “excited”. कारण: “boring”, “exciting”. आणि बोलण्याची पद्धत: “spoke slowly”, “-ly” सह."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

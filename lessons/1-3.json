@@ -1251,6 +1251,35 @@
       "You’ve said all three aloud."
     ]
   },
+  "speak": {
+    "menu": "Say it aloud",
+    "title": "Lost, and polite",
+    "art": "mic",
+    "lead": "You’re in a new city, and your phone is dead. Ask a stranger where the station is and whether it’s too far to walk.",
+    "plan": [
+      [
+        "आधी लक्ष वेधून घ्या.",
+        "Begin with “Excuse me”."
+      ],
+      [
+        "मग नम्र प्रश्न.",
+        "Ask with “Could you tell me”."
+      ]
+    ],
+    "checks": [
+      "After “where”, did you keep the plain order?",
+      "Would a stranger be glad to stop?"
+    ],
+    "plain": [
+      "Short and kind",
+      "Excuse me, could you tell me where the station is? Is it far?"
+    ],
+    "polished": [
+      "Polite all the way",
+      "Excuse me, could you tell me where the station is? I’d also like to know whether I can walk there with this suitcase, or whether I’ll regret it."
+    ],
+    "mr": "“Could you tell me” नंतर साधा क्रम: “where the station is”. दुसऱ्यात “whether” दोनदा येतं, आणि शेवटी एक हलकासा विनोदही."
+  },
   "testLead": "Three from today, and one each from lessons 1 and 2.",
   "test": [
     {

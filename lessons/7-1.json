@@ -655,6 +655,35 @@
    "If the person matters, you’ve added “by”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "The old house",
+  "art": "mic",
+  "lead": "You’re showing a visitor an old building in your town. You don’t know who built it. Tell them what you do know.",
+  "plan": [
+   [
+    "कधी बांधलं गेलं?",
+    "When it was built."
+   ],
+   [
+    "काय करून घेतलंय?",
+    "What you’ve had done to it."
+   ]
+  ],
+  "checks": [
+   "Did you use “was” and the third form?",
+   "Did you manage without “they” or “someone”?"
+  ],
+  "plain": [
+   "Two facts",
+   "It was built in 1890. The roof was repaired last year."
+  ],
+  "polished": [
+   "As a guide",
+   "It was built in 1890, and nobody is quite sure by whom. The roof was repaired last year. We’ve also had the clock mended twice, and it’s right for ten minutes every day."
+  ],
+  "mr": "कोणी बांधलं ते माहीत नाही, तरी वाक्य अडत नाही: “was built”. आणि करून घेतलं: “had the clock mended”."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

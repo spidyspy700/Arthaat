@@ -673,6 +673,35 @@
    "The “although” half is a full sentence, with its own action."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Why were you late?",
+  "art": "mic",
+  "lead": "You’re the last one at the dinner table, and everybody is looking at you. Give a reason, and then a surprise.",
+  "plan": [
+   [
+    "का उशीर झाला?",
+    "One line with “because”."
+   ],
+   [
+    "तरीही काय केलंत?",
+    "One with “although”."
+   ]
+  ],
+  "checks": [
+   "Was there only one joining word in each sentence?",
+   "Did they pass you the food?"
+  ],
+  "plain": [
+   "A reason",
+   "I’m late because the lift was broken."
+  ],
+  "polished": [
+   "A reason and a surprise",
+   "I’m late because the lift was broken. Although I live on the ninth floor, I ran all the way down. Then I remembered the gift, so I ran all the way up again."
+  ],
+  "mr": "कारण: “because”. तरीही: “although”. परिणाम: “so”. एका वाक्यात एकच जोडशब्द, म्हणून ऐकणारा गोंधळत नाही."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

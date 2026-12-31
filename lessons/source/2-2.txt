@@ -106,6 +106,15 @@ h "Know", "want", "need" and "understand" have no "-ing".
 h "Have" is there for things, people, time and problems.
 h Neither sentence starts with "Near me".
 
++ speak | The menu | You're in a restaurant with friends, and nobody can decide. Say what you know, what you want, and what you don't understand on the menu.
+sp Quick | I want something hot. I don't know what this one is.
+sq The one who decides | I know this place, and I love their dal. I don't understand half of this menu, but I want whatever that table is having.
+sm "Know", "want", "love", "understand" या मनातल्या गोष्टी, म्हणून साधं रूप. पण "having" इथे चालतं, कारण ते खातायत.
+n काय हवंय? | What you want.
+n काय कळलं नाही? | What you don't understand.
+h Did "know" and "want" stay without "-ing"?
+h Would the waiter know what to bring?
+
 + test
 f I'm not understanding the last question. | I don't understand the last question. // I do not understand the last question. | "Understand" is **in the mind**, so it's **"I don't understand"**.
 c You're at a meeting, and you want to ask something. What do you say?

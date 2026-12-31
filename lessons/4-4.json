@@ -648,6 +648,35 @@
    "“News” goes with “is”, and “people” goes with “are”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Everyone in my building",
+  "art": "mic",
+  "lead": "Describe your neighbours. Say something about each of them, one of them, and a number of them.",
+  "plan": [
+   [
+    "सगळे: everyone.",
+    "Begin with “Everyone”."
+   ],
+   [
+    "त्यातली एक व्यक्ती.",
+    "Go on with “One of”."
+   ]
+  ],
+  "checks": [
+   "Did “everyone” take “knows”, with an “s”?",
+   "Did “One of” have a word for many after it?"
+  ],
+  "plain": [
+   "Two lines",
+   "Everyone knows my name. One of them knows my marks, too."
+  ],
+  "polished": [
+   "The whole building",
+   "Everyone in my building knows my name. One of the aunties has my timetable on her fridge. A number of people are planning my wedding, and none of them have asked me."
+  ],
+  "mr": "“Everyone knows”, “One of the aunties has”: एकवचन. “A number of people are”: अनेकवचन. कानाला सवय झाली, की विचार करावा लागत नाही."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

@@ -648,6 +648,35 @@
    "Meals and ways to travel stand alone: “have dinner”, “by train”."
   ]
  },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Three places",
+  "art": "mic",
+  "lead": "Say where the people in your family are right now: at work, in bed, at the bank.",
+  "plan": [
+   [
+    "कोण कुठे आहे?",
+    "Two or three people, and their places."
+   ],
+   [
+    "आणि एक सर्वसाधारण वाक्य.",
+    "One line about life, dogs or people in general."
+   ]
+  ],
+  "checks": [
+   "Did “work” and “bed” stay without “the”?",
+   "Did the general line have no “the”?"
+  ],
+  "plain": [
+   "Simply",
+   "My father is at work, and my sister is in bed. My mother is at the bank."
+  ],
+  "polished": [
+   "With a smile",
+   "My father is at work, my sister is in bed, and my mother is at the bank. The dog is on the sofa, where dogs aren’t allowed. Life is quiet when nobody is watching."
+  ],
+  "mr": "“At work”, “in bed” ला “the” नको, पण “the bank” ला हवं. “Dogs” म्हणजे सगळे कुत्रे, “the dog” म्हणजे आपला."
+ },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
   {

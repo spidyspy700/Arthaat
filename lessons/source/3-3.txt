@@ -125,6 +125,15 @@ h For the past, there's "have" and the third form.
 h "Might" and "must" show how sure you are.
 h You've written "have", and never "of".
 
++ speak | Where is he? | Your friend is an hour late, and he isn't answering. Make two guesses, and say how sure you are.
+sp Two guesses | He might be on the train. He must have forgotten his phone.
+sq Guess like a detective | He can't be asleep, because he sent me a message at nine. He might be on the train. He must have left his phone at home again. He should have tied it to his wrist by now.
+sm खात्री किती, ते एका शब्दात कळतं: "can't", "might", "must". आणि "should have" मध्ये थोडी तक्रार, तीही प्रेमाची.
+n कदाचित काय? | One guess with "might".
+n नक्कीच काय? | One with "must" or "can't".
+h Could a listener tell how sure you were?
+h After "must have", did you use the third form?
+
 + test
 f He isn't answering. He must fallen asleep. | He isn't answering. He must have fallen asleep. // He isn't answering. He might have fallen asleep. // He isn't answering. He must be asleep. | About the past: **"must have fallen"**.
 c Your friend has just run up five floors. What do you say?

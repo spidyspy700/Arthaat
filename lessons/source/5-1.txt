@@ -104,6 +104,15 @@ h People feel "-ed", and things are "-ing".
 h The words about actions have "-ly", except "well", "fast" and "hard".
 h After "look", "feel" or "sound", there's a short word.
 
++ speak | The three-hour film | You've just come out of a very long film. Your friend loved it. Say how you felt, and what made you feel that way.
+sp Honest | I was bored. The story was slow, and the songs were long.
+sq Honest and kind | The film was beautiful, but I was a bit bored in the second half. The hero spoke so slowly that I could finish his sentences. The ending was exciting, or perhaps I was just excited to go home.
+sm मी: "bored", "excited". कारण: "boring", "exciting". आणि बोलण्याची पद्धत: "spoke slowly", "-ly" सह.
+n तुम्हाला कसं वाटलं? | How you felt.
+n कशामुळे? | What caused it.
+h Was the feeling "-ed" and the cause "-ing"?
+h Is your friend still your friend?
+
 + test
 f I was very confusing by his explanation. | I was very confused by his explanation. // His explanation was very confusing. // I found his explanation very confusing. | You **have the feeling**: "confused".
 c Your friend has just finished a race. How do you praise the run?

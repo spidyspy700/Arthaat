@@ -103,6 +103,15 @@ h You've covered the words after "of" and checked the rest.
 h After "one of", the thing has an "s".
 h "News" goes with "is", and "people" goes with "are".
 
++ speak | Everyone in my building | Describe your neighbours. Say something about each of them, one of them, and a number of them.
+sp Two lines | Everyone knows my name. One of them knows my marks, too.
+sq The whole building | Everyone in my building knows my name. One of the aunties has my timetable on her fridge. A number of people are planning my wedding, and none of them have asked me.
+sm "Everyone knows", "One of the aunties has": एकवचन. "A number of people are": अनेकवचन. कानाला सवय झाली, की विचार करावा लागत नाही.
+n सगळे: everyone. | Begin with "Everyone".
+n त्यातली एक व्यक्ती. | Go on with "One of".
+h Did "everyone" take "knows", with an "s"?
+h Did "One of" have a word for many after it?
+
 + test
 f One of the windows are broken. | One of the windows is broken. | The main word is **"one"**: "is".
 c Your team finished everything on time. What do you write to your manager?

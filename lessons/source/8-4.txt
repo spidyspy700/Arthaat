@@ -106,6 +106,15 @@ h There's no "would" straight after "if".
 h For the past, both halves have a third form.
 h "Should have" is written with "have", not "of".
 
++ speak | If I had a day off | A friend asks, "What would you do with a free day tomorrow?" You don't have one. Dream, and then regret something small.
+sp A small dream | If I had a free day, I'd sleep until noon.
+sq A dream and a regret | If I had a free day, I'd sleep until noon and then have breakfast twice. I had one last month, actually. If I'd known how rare they were, I wouldn't have spent it cleaning a cupboard.
+sm आता नाही: "If I had, I'd sleep". होऊन गेलं: "If I'd known, I wouldn't have spent". एक पाऊल मागे गेलं, की खरं नाही ते कळतं.
+n आत्ता असतं तर? | "If I had", and "I'd".
+n तेव्हा कळलं असतं तर? | "If I'd known", and "I wouldn't have".
+h Could they tell that you don't have a free day?
+h Did the past regret have "have" in it?
+
 + test
 f If they would have asked, we would have said yes. | If they had asked, we would have said yes. // If they'd asked, we would have said yes. // If they'd asked, we'd have said yes. // We would have said yes if they had asked. // We would have said yes if they'd asked. | After "if", **"had asked"**.
 c The top shelf is too high for you. What do you say?
