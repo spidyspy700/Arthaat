@@ -1,21 +1,22 @@
 title Bored or boring, good or well | कंटाळलेला, की कंटाळवाणा?
 scene lecture
-lead "I'm boring" and "I'm bored" are one small ending apart, and only one of them is about you having a dull day. This lesson sorts out the endings that describe people, things and actions.
+order new
+lead During a long lecture, a friend whispered some good news: tomorrow's exam was off. Now you're telling someone at home how you felt. How would you say it?
 hook ऐकून मला आश्चर्य वाटलं. | *I was surprised to hear it. | I was surprising to hear it.
 hookloom ऐकून;मला;आश्चर्य वाटलं > I was;surprised;to hear it > 0-2 1-0 2-1! ^1
 hookwhy आश्चर्य **तुम्हाला वाटलं**, म्हणून "surprised". **"Surprising"** ती बातमी आहे, तुम्ही नाही. एका टोकाला भावना, आणि दुसऱ्या टोकाला तिचं कारण.
 
 = feel | "Bored" is the feeling. "Boring" is the cause. | "-ed" भावना, "-ing" कारण | bored | bubble | The feeling, or the cause
-m मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे. | I'm bored. The lecture is boring. | **You feel it: "-ed"**. The lecture causes it: "-ing".
+m मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे. | I'm bored. The lecture is boring.
 l मला;कंटाळा आलाय;लेक्चर;कंटाळवाणं आहे > I'm;bored;The lecture;is boring > 0-0 1-1! 2-2 3-3 ^1
-u मराठीत दोन वेगळे शब्द आहेत: **कंटाळलेला माणूस, कंटाळवाणं लेक्चर**. इंग्रजीत शब्द एकच, फक्त शेवट बदलतो. भावना ज्याला होते त्याला **"-ed"**, आणि भावना ज्याच्यामुळे होते त्याला **"-ing"**.
+u कंटाळलेला माणूस, कंटाळवाणं लेक्चर: मराठीतही शब्दाचा शेवट वेगळा आहे. माणसाला ती **भावना होते**, आणि लेक्चर तिचं **कारण** असतं. इंग्रजीतही हाच फरक शब्दाचा शेवट दाखवतो.
 v The person who has the feeling is **bored, tired, excited, confused**. The thing behind the feeling is **boring, tiring, exciting, confusing**. If a person is "boring", everyone else is yawning.
-k I'm bored, because it's boring. | मी: bored. कारण: boring.
+k The feeling takes "-ed": I'm bored. The cause takes "-ing": it's boring. | भावना: "-ed", I'm bored. कारण: "-ing", it's boring.
 g I'm bored. The lecture is boring, and the room is warm. | and the room is warm | "Warm" has **only one form**, so there's nothing to choose. | मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे, आणि खोली उबदार आहे.
 g I'm bored. The lecture is boring, and the room is warm, so half the class looks tired. | so half the class looks tired | "Look" is like "be" here: **they look tired**, and there's no "are". | मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे, आणि खोली उबदार आहे, त्यामुळे अर्धा वर्ग थकलेला दिसतोय.
 x I'm very interesting in history. | I'm very interested in history. | You **have the interest**, so "interested". Its partner is "in". | मला इतिहासात खूप रस आहे.
 x The instructions were confused. | The instructions were confusing. | Instructions don't feel anything. They **cause** it: "confusing". | सूचना गोंधळात टाकणाऱ्या होत्या.
-X I'm very much interested to join your company. | I'm very interested in joining your company. | Many cover letters say this. **"Interested in"** takes "-ing", and "very" is enough. | मला तुमच्या कंपनीत यायला आवडेल.
+X I'm very much interested to join your company. | I'm very interested in joining your company. | **"Interested in"** takes "-ing", and "very" is enough. | मला तुमच्या कंपनीत यायला आवडेल.
 c You've walked for six hours. How do you describe the day?
 * It was a tiring day. | The day is **the cause**.
 - It was a tired day. | A day can't **feel** anything.
@@ -26,17 +27,17 @@ s निकाल निराशाजनक होता, पण आम्ह�
 no The result was disappointed, but we weren't disappointing.
 
 = manner | "Clear" for a thing, "clearly" for an action | गोष्ट कशी? क्रिया कशी? | clearly | mic | A thing, or an action
-m मीरा स्पष्ट बोलते. | Meera speaks clearly. | It's about **how she speaks**, so "clearly", with "-ly".
+m मीरा स्पष्ट बोलते. | Meera speaks clearly.
 l मीरा;स्पष्ट;बोलते > Meera;speaks;clearly > 0-0 1-2! 2-1 ^2
-u मराठीत "स्पष्ट आवाज" आणि "स्पष्ट बोलते", दोन्हीकडे शब्द तोच. इंग्रजीत वस्तूसाठी **"clear"**, आणि क्रियेसाठी **"clearly"**. म्हणजे a clear voice, पण she speaks clearly.
+u मराठीत "स्पष्ट आवाज" आणि "स्पष्ट बोलते", दोन्हीकडे शब्द तोच. इंग्रजीत **क्रियेसाठी शब्दाचा शेवट बदलतो**: speaks clearly. तीन शब्द वेगळे आहेत: "good" चं **"well"** होतं, आणि "fast" आणि "hard" तसेच राहतात.
 v Describe a thing with the short word: a **clear** answer, a **quick** lunch. Describe an action with **"-ly"**: answer clearly, eat quickly. Three don't follow the rule: good becomes "well", while "fast" and "hard" don't change at all.
 also After "look", "feel", "sound", "smell" and "taste", use the **short word**: She looks happy. It smells good. | "look", "feel", "sound", "smell", "taste" यांच्यानंतर **साधा शब्द**: She looks happy.
-k A clear answer. Answer clearly. | वस्तू: clear. क्रिया: clearly.
+k A thing: a clear answer. An action: answer clearly. | वस्तू किंवा गोष्ट: a clear answer. क्रिया: answer clearly.
 g Meera speaks clearly, and she asks interesting questions. | and she asks interesting questions | The questions are **the cause** of the interest: "interesting". | मीरा स्पष्ट बोलते, आणि रंजक प्रश्न विचारते.
 g Meera speaks clearly, and she asks surprisingly interesting questions. | surprisingly | "-ly" can also describe **another quality**: how interesting? Surprisingly interesting. | मीरा स्पष्ट बोलते, आणि आश्चर्य वाटेल इतके रंजक प्रश्न विचारते.
 x He drives very careful. | He drives very carefully. | How does he drive? **"Carefully"**. | तो खूप काळजीपूर्वक गाडी चालवतो.
 x She works very hardly. | She works very hard. | "Hard" doesn't change. **"Hardly" means "almost not"**, so this says the opposite! | ती खूप मेहनत करते.
-X I did good in the interview. | I did well in the interview. | You'll hear "I did good" in films. In careful English, **an action takes "well"**. | माझा इंटरव्ह्यू चांगला झाला.
+X I did good in the interview. | I did well in the interview. | This is about **how you did**, an action, so it takes **"well"**. | माझा इंटरव्ह्यू चांगला झाला.
 c Your aunt's kitchen is full of the smell of fresh bread. What do you say?
 * That smells wonderful! | After "smell", use **the short word**.
 - That smells wonderfully! | This would mean that the bread is **good at smelling things**.

@@ -1,17 +1,18 @@
 title Comparing | तुलना
 scene phoneshop
-lead In Marathi, मोठा stays मोठा, and -पेक्षा does all the comparing. In English, the word itself changes, and there's a beautiful pattern for जितकं... तितकं... as well.
+order new
+lead In a phone shop, the one you like is on the top shelf. You can't reach it, but your sister can. How would you say why?
 hook माझी बहीण माझ्यापेक्षा उंच आहे. | *My sister is taller than me. | My sister is more taller than me.
 hookloom माझी बहीण;माझ्यापेक्षा;उंच आहे > My sister;is taller;than me > 0-0 1-2 2-1! ^1
 hookwhy "उंच" मराठीत बदलत नाही, म्हणून इंग्रजीत काहीतरी जास्त लावावंसं वाटतं. पण **"-er" मध्येच "जास्त" आलं**. "More" आणि "-er" **एकत्र येत नाहीत**.
 
 = than | One against another: "-er" or "more" | एक दुसऱ्यापेक्षा: "-er" किंवा "more" | cheaper than | lens | One against another
-m हा फोन त्या फोनपेक्षा स्वस्त आहे. | This phone is cheaper than that one. | -पेक्षा is "than", but it isn't enough. **"Cheap" becomes "cheaper"**.
+m हा फोन त्या फोनपेक्षा स्वस्त आहे. | This phone is cheaper than that one.
 l हा फोन;त्या फोनपेक्षा;स्वस्त;आहे > This phone;is;cheaper;than that one > 0-0 1-3 2-2! 3-1 ^2
-u मराठीत "-पेक्षा" लावलं, की तुलना झाली: **स्वस्त तसाच राहतो**. इंग्रजीत दोन गोष्टी लागतात: "than", आणि शब्दाचं नवीन रूप. लहान शब्दाला **"-er"**, आणि मोठ्या शब्दाच्या आधी **"more"**.
+u मराठीत "-पेक्षा" लावलं, की तुलना झाली: **स्वस्त तसाच राहतो**. इंग्रजीत "than" पुरत नाही, **शब्दही बदलतो**: cheap, cheaper. लांब शब्द बदलत नाहीत, म्हणून त्यांच्या आधी "more" येतं.
 v Short words take **"-er"**: cheaper, faster, easier. Longer ones take **"more"**: more expensive, more useful. For कमी, there's "less", and to make a difference bigger, say **"much" or "far"**, never "very": much cheaper.
 also If two things are equal, use **"as ... as"**. "It's not as good as it looks" is a gentle way to say that it's worse. | दोन्ही सारखे असतील, तर **"as ... as"**: as big as.
-k Cheaper than, or more expensive than. Never both. | "-er" किंवा "more". दोन्ही एकत्र नाही.
+k Short word: cheaper than. Long word: more expensive than. Never both together. | लहान शब्द: cheaper than. लांब शब्द: more expensive than. दोन्ही एकत्र कधीच नाही.
 g This phone is much cheaper than that one. | much | फारच स्वस्त is **"much cheaper"**. "Very cheaper" isn't used. | हा फोन त्या फोनपेक्षा फारच स्वस्त आहे.
 g This phone is much cheaper than that one, but its camera is not as good. | but its camera is not as good | You can stop at "as good", because we know **as good as what**. | हा फोन त्या फोनपेक्षा फारच स्वस्त आहे, पण त्याचा कॅमेरा तितका चांगला नाही.
 x This road is more better. | This road is better. | "Better" **already means** "more good". | हा रस्ता जास्त चांगला आहे.
@@ -27,15 +28,15 @@ s आजचा पेपर कालच्या पेपरपेक्षा
 no Today's paper was more easier than yesterday's. | Today's paper was easy than yesterday's.
 
 = the | "The earlier, the better" | जितकं... तितकं... | the better | clip | जितकं... तितकं...
-m जितकं लवकर, तितकं बरं. | The earlier, the better. | जितकं is **"the"**, and तितकं is **"the"** again. The rhythm is the same in both languages.
+m जितकं लवकर, तितकं बरं. | The earlier, the better.
 l जितकं;लवकर;तितकं;बरं > The;earlier;the;better > 0-0! 1-1 2-2 3-3 ^0
-u जितकं आणि तितकं, दोन्हींसाठी इंग्रजीत **एकच शब्द दोनदा येतो: "the"**, आणि त्याच्या मागोमाग "-er" किंवा "more" असलेला शब्द: the earlier, the better. इथे "the" चा नेहमीचा अर्थ नाही.
+u मराठीत दोन वेगळे शब्द आहेत: जितकं आणि तितकं. इंग्रजीत **एकच शब्द दोनदा येतो: "the"**. इथे "the" चा नेहमीचा अर्थ नाही.
 v Say **"the" and a comparing word, twice**. You can stop there, or add who does what: the more you read, the faster you get. The comparing word always comes **first** in its half.
-k The + "-er", the + "-er". | जितकं... तितकं... : the..., the...
+k Say "the" and a comparing word, twice: the earlier, the better. | "the" आणि तुलनेचा शब्द, दोनदा: the earlier, the better.
 g The earlier we start, the better. | we start | "We start" goes **after "earlier"**, not before it. | आपण जितकं लवकर निघू, तितकं बरं.
 g The earlier we start, the better, because the morning train is far less crowded than the evening one. | because the morning train is far less crowded than the evening one | "Far less" is **फारच कमी**. "One" saves you from saying "train" twice. | आपण जितकं लवकर निघू, तितकं बरं, कारण सकाळची ट्रेन संध्याकाळच्या ट्रेनपेक्षा फारच कमी गर्दीची असते.
-x More you practise, better you become. | The more you practise, the better you become. | Both halves need **"the"**. | जितका सराव, तितकी प्रगती.
-x The more you wait, the more it gets hard. | The longer you wait, the harder it gets. | Put **the whole comparing word first**: "the harder it gets". For time, it's "longer". | जितका उशीर करशील, तितकं ते अवघड होईल.
+x More you practise, better you become. | The more you practise, the better you become. | Both halves need **"the"**. | जितका सराव करशील, तितका तरबेज होशील.
+x The longer you wait, the more it gets hard. | The longer you wait, the harder it gets. | Put **the whole comparing word first**: "the harder it gets". | जितका जास्त वेळ थांबशील, तितकं ते अवघड होईल.
 X As more people joined, the noise was more. | The more people joined, the louder it got. | It's understandable, but **"the..., the..."** is shorter and much stronger. | जसजसे लोक वाढले, तसतसा आवाज वाढला. | better
 c Your guest asks how much chilli you'd like in the curry. You love it hot. What do you say?
 * The hotter, the better. | जितकं तिखट, तितकं बरं.

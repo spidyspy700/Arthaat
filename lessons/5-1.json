@@ -1,12 +1,13 @@
 {
  "id": "5-1",
  "chapter": 5,
+ "compareFirst": true,
  "title": "Bored or boring, good or well",
  "titleMr": "कंटाळलेला, की कंटाळवाणा?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "lecture",
-  "lead": "“I’m boring” and “I’m bored” are one small ending apart, and only one of them is about you having a dull day. This lesson sorts out the endings that describe people, things and actions.",
+  "lead": "During a long lecture, a friend whispered some good news: tomorrow’s exam was off. Now you’re telling someone at home how you felt. How would you say it?",
   "hook": {
    "mr": "ऐकून मला आश्चर्य वाटलं.",
    "options": [
@@ -86,7 +87,7 @@
     {
      "wrong": "I’m very much interested to join your company.",
      "right": "I’m very interested in joining your company.",
-     "why": "Many cover letters say this. **“Interested in”** takes “-ing”, and “very” is enough.",
+     "why": "**“Interested in”** takes “-ing”, and “very” is enough.",
      "mr": "मला तुमच्या कंपनीत यायला आवडेल.",
      "fluent": true
     }
@@ -177,8 +178,7 @@
    ],
    "model": {
     "mr": "मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे.",
-    "en": "I’m bored. The lecture is boring.",
-    "notice": "**You feel it: “-ed”**. The lecture causes it: “-ing”."
+    "en": "I’m bored. The lecture is boring."
    },
    "understand": {
     "loom": {
@@ -215,12 +215,12 @@
      ],
      "pick": 1
     },
-    "mr": "मराठीत दोन वेगळे शब्द आहेत: **कंटाळलेला माणूस, कंटाळवाणं लेक्चर**. इंग्रजीत शब्द एकच, फक्त शेवट बदलतो. भावना ज्याला होते त्याला **“-ed”**, आणि भावना ज्याच्यामुळे होते त्याला **“-ing”**.",
+    "mr": "कंटाळलेला माणूस, कंटाळवाणं लेक्चर: मराठीतही शब्दाचा शेवट वेगळा आहे. माणसाला ती **भावना होते**, आणि लेक्चर तिचं **कारण** असतं. इंग्रजीतही हाच फरक शब्दाचा शेवट दाखवतो.",
     "en": "The person who has the feeling is **bored, tired, excited, confused**. The thing behind the feeling is **boring, tiring, exciting, confusing**. If a person is “boring”, everyone else is yawning."
    },
    "takeaway": [
-    "I’m bored, because it’s boring.",
-    "मी: bored. कारण: boring."
+    "The feeling takes “-ed”: I’m bored. The cause takes “-ing”: it’s boring.",
+    "भावना: “-ed”, I’m bored. कारण: “-ing”, it’s boring."
    ]
   },
   {
@@ -245,7 +245,7 @@
     {
      "wrong": "I did good in the interview.",
      "right": "I did well in the interview.",
-     "why": "You’ll hear “I did good” in films. In careful English, **an action takes “well”**.",
+     "why": "This is about **how you did**, an action, so it takes **“well”**.",
      "mr": "माझा इंटरव्ह्यू चांगला झाला.",
      "fluent": true
     }
@@ -366,8 +366,7 @@
    ],
    "model": {
     "mr": "मीरा स्पष्ट बोलते.",
-    "en": "Meera speaks clearly.",
-    "notice": "It’s about **how she speaks**, so “clearly”, with “-ly”."
+    "en": "Meera speaks clearly."
    },
    "understand": {
     "loom": {
@@ -398,7 +397,7 @@
      ],
      "pick": 2
     },
-    "mr": "मराठीत “स्पष्ट आवाज” आणि “स्पष्ट बोलते”, दोन्हीकडे शब्द तोच. इंग्रजीत वस्तूसाठी **“clear”**, आणि क्रियेसाठी **“clearly”**. म्हणजे a clear voice, पण she speaks clearly.",
+    "mr": "मराठीत “स्पष्ट आवाज” आणि “स्पष्ट बोलते”, दोन्हीकडे शब्द तोच. इंग्रजीत **क्रियेसाठी शब्दाचा शेवट बदलतो**: speaks clearly. तीन शब्द वेगळे आहेत: “good” चं **“well”** होतं, आणि “fast” आणि “hard” तसेच राहतात.",
     "en": "Describe a thing with the short word: a **clear** answer, a **quick** lunch. Describe an action with **“-ly”**: answer clearly, eat quickly. Three don’t follow the rule: good becomes “well”, while “fast” and “hard” don’t change at all.",
     "also": [
      "After “look”, “feel”, “sound”, “smell” and “taste”, use the **short word**: She looks happy. It smells good.",
@@ -406,8 +405,8 @@
     ]
    },
    "takeaway": [
-    "A clear answer. Answer clearly.",
-    "वस्तू: clear. क्रिया: clearly."
+    "A thing: a clear answer. An action: answer clearly.",
+    "वस्तू किंवा गोष्ट: a clear answer. क्रिया: answer clearly."
    ]
   }
  ],

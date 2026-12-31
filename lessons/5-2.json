@@ -1,12 +1,13 @@
 {
  "id": "5-2",
  "chapter": 5,
+ "compareFirst": true,
  "title": "Comparing",
  "titleMr": "तुलना",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "phoneshop",
-  "lead": "In Marathi, मोठा stays मोठा, and -पेक्षा does all the comparing. In English, the word itself changes, and there’s a beautiful pattern for जितकं... तितकं... as well.",
+  "lead": "In a phone shop, the one you like is on the top shelf. You can’t reach it, but your sister can. How would you say why?",
   "hook": {
    "mr": "माझी बहीण माझ्यापेक्षा उंच आहे.",
    "options": [
@@ -186,8 +187,7 @@
    ],
    "model": {
     "mr": "हा फोन त्या फोनपेक्षा स्वस्त आहे.",
-    "en": "This phone is cheaper than that one.",
-    "notice": "-पेक्षा is “than”, but it isn’t enough. **“Cheap” becomes “cheaper”**."
+    "en": "This phone is cheaper than that one."
    },
    "understand": {
     "loom": {
@@ -224,7 +224,7 @@
      ],
      "pick": 2
     },
-    "mr": "मराठीत “-पेक्षा” लावलं, की तुलना झाली: **स्वस्त तसाच राहतो**. इंग्रजीत दोन गोष्टी लागतात: “than”, आणि शब्दाचं नवीन रूप. लहान शब्दाला **“-er”**, आणि मोठ्या शब्दाच्या आधी **“more”**.",
+    "mr": "मराठीत “-पेक्षा” लावलं, की तुलना झाली: **स्वस्त तसाच राहतो**. इंग्रजीत “than” पुरत नाही, **शब्दही बदलतो**: cheap, cheaper. लांब शब्द बदलत नाहीत, म्हणून त्यांच्या आधी “more” येतं.",
     "en": "Short words take **“-er”**: cheaper, faster, easier. Longer ones take **“more”**: more expensive, more useful. For कमी, there’s “less”, and to make a difference bigger, say **“much” or “far”**, never “very”: much cheaper.",
     "also": [
      "If two things are equal, use **“as ... as”**. “It’s not as good as it looks” is a gentle way to say that it’s worse.",
@@ -232,8 +232,8 @@
     ]
    },
    "takeaway": [
-    "Cheaper than, or more expensive than. Never both.",
-    "“-er” किंवा “more”. दोन्ही एकत्र नाही."
+    "Short word: cheaper than. Long word: more expensive than. Never both together.",
+    "लहान शब्द: cheaper than. लांब शब्द: more expensive than. दोन्ही एकत्र कधीच नाही."
    ]
   },
   {
@@ -247,13 +247,13 @@
      "wrong": "More you practise, better you become.",
      "right": "The more you practise, the better you become.",
      "why": "Both halves need **“the”**.",
-     "mr": "जितका सराव, तितकी प्रगती."
+     "mr": "जितका सराव करशील, तितका तरबेज होशील."
     },
     {
-     "wrong": "The more you wait, the more it gets hard.",
+     "wrong": "The longer you wait, the more it gets hard.",
      "right": "The longer you wait, the harder it gets.",
-     "why": "Put **the whole comparing word first**: “the harder it gets”. For time, it’s “longer”.",
-     "mr": "जितका उशीर करशील, तितकं ते अवघड होईल."
+     "why": "Put **the whole comparing word first**: “the harder it gets”.",
+     "mr": "जितका जास्त वेळ थांबशील, तितकं ते अवघड होईल."
     },
     {
      "wrong": "As more people joined, the noise was more.",
@@ -360,8 +360,7 @@
    ],
    "model": {
     "mr": "जितकं लवकर, तितकं बरं.",
-    "en": "The earlier, the better.",
-    "notice": "जितकं is **“the”**, and तितकं is **“the”** again. The rhythm is the same in both languages."
+    "en": "The earlier, the better."
    },
    "understand": {
     "loom": {
@@ -398,12 +397,12 @@
      ],
      "pick": 0
     },
-    "mr": "जितकं आणि तितकं, दोन्हींसाठी इंग्रजीत **एकच शब्द दोनदा येतो: “the”**, आणि त्याच्या मागोमाग “-er” किंवा “more” असलेला शब्द: the earlier, the better. इथे “the” चा नेहमीचा अर्थ नाही.",
+    "mr": "मराठीत दोन वेगळे शब्द आहेत: जितकं आणि तितकं. इंग्रजीत **एकच शब्द दोनदा येतो: “the”**. इथे “the” चा नेहमीचा अर्थ नाही.",
     "en": "Say **“the” and a comparing word, twice**. You can stop there, or add who does what: the more you read, the faster you get. The comparing word always comes **first** in its half."
    },
    "takeaway": [
-    "The + “-er”, the + “-er”.",
-    "जितकं... तितकं... : the..., the..."
+    "Say “the” and a comparing word, twice: the earlier, the better.",
+    "“the” आणि तुलनेचा शब्द, दोनदा: the earlier, the better."
    ]
   }
  ],
