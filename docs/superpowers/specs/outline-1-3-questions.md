@@ -1,6 +1,6 @@
 # Lesson 1.3: Questions (outline)
 
-← [Lesson plan](2026-12-31-lesson-plan.md) · **Status:** waiting for the user's yes. Nothing is written yet.
+← [Lesson plan](2026-12-31-lesson-plan.md) · **Status:** approved and written (2026-12-31).
 
 **The one difference:** a Marathi question keeps the order of a plain sentence. An English question changes it, but only when you ask directly.
 **The small world:** Sagar and Aisha have been to a wedding in Satara, a town they don't know, and are taking the train home to Pune.
@@ -21,9 +21,10 @@ The first page shows the advanced sentence from step 2. "Nearest" is new; the pl
 
 Small notes inside the lesson: "Who called?" needs no "did", because "who" is already in first place. In step 3, "if" works too: "I'll check if the train is on time."
 
-**Story, "On time":** Sagar messages Aisha: "The train is on time." He means it as a question, ट्रेन वेळेवर आहे?, but forgets the question mark and the
-English order. Aisha reads it as news. "Great!" she replies, and orders more tea. Sagar takes "Great!" as a yes, and goes back to his packing. They reach the
-station at 6:20. "Could you tell me whether the 6:15 has left?" asks Aisha. "It has," says the man at the counter. "It was on time today. We were all surprised."
+**Story, "On time":** Sagar messages Aisha: "The train is late." He means it as a question, but leaves "is" in the middle and forgets the question mark. Aisha
+reads it as news. "Great! No hurry, then," she replies, and Sagar takes that as a yes. They reach the station at 6:20. "Could you tell me whether the 6:15 has
+left?" asks Aisha. "It has," says the man at the counter. "It was on time today. We were all surprised." (The outline first had "The train is on time", but
+then Aisha would have hurried.)
 
 **Eight word partners:** on time (वेळेवर) · let someone know (कळवणं) · make sure (खात्री करणं) · leave the hotel, with no "from" (हॉटेलमधून निघणं) ·
 wait for a train (ट्रेनची वाट पाहणं) · have tea (चहा घेणं) · set an alarm (गजर लावणं) · on the way (वाटेत)

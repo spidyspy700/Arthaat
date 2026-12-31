@@ -2,7 +2,7 @@
 
 ← Back to [project notes](../../../NOTES.md) · Full design: [design](2026-12-31-english-from-marathi-design.md)
 
-**Status:** approved by the user on 2026-12-31. Lessons 1.1 and 1.2 follow it ([outline of 1.2](outline-1-2-it-and-there.md)).
+**Status:** approved by the user on 2026-12-31. Lessons 1.1 to 1.3 follow it (outlines: [1.2](outline-1-2-it-and-there.md), [1.3](outline-1-3-questions.md)).
 
 ## 1. The core idea
 
@@ -113,7 +113,7 @@ its lesson. Each chapter ends in a test that mixes its lessons, and **one real p
 |---|---|---|---|---|
 | 1. Word order | रोहनने रिपोर्ट तपासला. | Rohan checked the report. | Rohan always checks the report before the morning meeting, and today he has already sent it to the client. | The place of a word shows who did it. |
 | 2. "It" and "there" | तीन तास लागतात. | It takes three hours. | It takes three hours to get to Mumbai, so it's better to leave early. | Marathi can leave these words out. English can't. |
-| 3. Questions | स्टेशन कुठे आहे, ते सांगाल का? | Could you tell me where the station is? | Could you tell me where the station is and how long it takes to get there? | Turn the words around in the main question only. |
+| 3. Questions | स्टेशन कुठे आहे, ते सांगाल का? | Could you tell me where the station is? | Could you tell me where the nearest station is and how long it takes to get there? | Turn the words around in the main question only. |
 | 4. Test | | | **Real use:** Write a message to arrange a trip with a friend, asking two things politely | |
 
 ### Chapter 2. Tenses (8)

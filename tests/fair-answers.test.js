@@ -28,6 +28,21 @@ const fair = {
     f4: [['The mangoes were sweet, so I bought some for my mother.'], ['The mangoes were sweet, so I bought it for my mother.']],
     f5: [['I have no idea where the meeting is.', 'I’ve no idea where the meeting is.'], ['I have no idea where is the meeting.']],
   },
+  '1-3': {
+    a2: [['When did you fill in the form?'], ['When you did fill in the form?']],
+    a3: [['Where does she live now'], ['Where does she lives now?', 'Where is she live now?']],
+    a4: [['When does the next bus come and does it go to the station?', 'What time does the next bus arrive, and does it go to the station?', 'When is the next bus, and does it go to the station?'], ['When the next bus comes, and does it go to the station?', 'When does the next bus comes, and does it go to the station?', 'When does the next bus come, and it goes to the station?']],
+    b3: [['I do not know where I kept my ID card.', 'I don’t know where I’ve kept my ID card.'], ['I don’t know where I did keep my ID card.', 'I don’t know where I keep my ID card.']],
+    b4: [['Could you tell me when the bus leaves and how much the ticket is?', 'Can you please tell me what time the bus leaves and how much a ticket costs?'], ['Could you tell me when does the bus leave and how much is the ticket?', 'Could you tell me when the bus leaves and how much is the ticket?']],
+    c3: [['I will ask them if they have a room.'], ['I’ll ask them do they have a room.', 'I’ll ask them that they have a room.']],
+    c4: [['I’ll check whether the shop is open and call you.', 'I will see if the shop is open, and I will call you.'], ['I’ll check is the shop open and call you.', 'I’ll check whether is the shop open and call you.', 'I’ll check the shop is open or not and call you.']],
+    t1: [['When does the shop close?'], ['What time does the shop closes?', 'What time is the shop close?']],
+    t5: [['I don’t know if the meeting has started.', 'I do not know whether the meeting started.'], ['I don’t know has the meeting started.', 'I don’t know the meeting has started or not.']],
+    w2: [['I leave the house at 8.', 'I leave home at eight o’clock.'], ['I leave from home at eight.']],
+    f2: [['Do you know what time it is?'], ['Do you know what is the time?']],
+    f4: [['Please let me know if you are free on Friday.'], ['Please let me know you are free on Friday.', 'Please let me know whether are you free on Friday.']],
+    f5: [['We are waiting for the results.'], ['We are waiting the results.', 'We are seeing the way of the results.']],
+  },
 };
 
 for (const [id, cases] of Object.entries(fair)) {

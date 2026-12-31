@@ -342,7 +342,12 @@ function grow(rows) {
   return box;
 }
 function threads(spec) { const box = loom(spec); redraw = box.redraw; return box; }
-function explain({ en, mr }) { const both = el('div', 'explain explain--mr'); both.append(inMr('p', '', mr), el('p', '', en)); return both; }
+function explain({ en, mr, also }) { // also: one exception worth knowing, in English and Marathi
+  const both = el('div', 'explain explain--mr');
+  both.append(inMr('p', '', mr), el('p', '', en));
+  if (also) both.append(inMr('p', '', also[1]), el('p', '', also[0]));
+  return both;
+}
 function reading() {
   const story = el('div', 'story'), gloss = el('dl', 'meanings'), joke = el('div', 'gloss'), more = el('details');
   lesson.read.story.forEach((t) => story.append(el('p', '', t)));

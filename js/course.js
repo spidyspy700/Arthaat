@@ -23,5 +23,6 @@ export const halves = [['First, grammar', 'आधी व्याकरण', 1],
 export const lessons = [
   { id: '1-1', title: 'Word order' },
   { id: '1-2', title: '“It” and “there”' },
+  { id: '1-3', title: 'Questions' },
 ];
 export const lessonNumber = (id) => id.split('-')[1];
