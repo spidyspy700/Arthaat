@@ -1,0 +1,130 @@
+title "Tell me about yourself" | "स्वतःबद्दल सांगा"
+scene panel
+lead It's the first question in almost every interview, and it isn't really a question. You have about a minute. Where do you begin: at birth, or this morning?
+hook मी मूळचा नाशिकचा आहे. | *I'm originally from Nashik. | I'm belonging to Nashik.
+hookloom मी;मूळचा;नाशिकचा;आहे > I'm;originally;from Nashik > 0-0 1-1 2-2! 3-0 ^2
+hookwhy नाशिक**चा** म्हणजे **"from Nashik"**. "Belong to" वस्तूंसाठी असतं: ही छत्री माझी आहे.
+
++ whole | One minute, in three steps | Listen for the order: now, before, next.
+b I'm in the final year of a commerce degree in Nashik, and I've just finished a project on small shops. | Now: who you are today. | 2-3
+b Before that, I helped my aunt to run one for two summers, so I knew what to ask. | Before: where it comes from. | 2-7
+b I found out that most of them lose money on things that nobody buys. | One result that people will remember. | 6-4
+b I'm hoping to work on the buying side of a larger company, which is why I'm here. | Next: and why this room. | 2-6
+
+= now | Start with now, not with your birth | सुरुवात आत्तापासून, जन्मापासून नाही | I've just finished | flag | Now comes first
+m मी नुकताच एक प्रकल्प पूर्ण केलाय. | I've just finished a project. | नुकताच is **"just"**, right after "I've".
+l मी;नुकताच;एक प्रकल्प;पूर्ण केलाय > I've;just;finished;a project > 0-0 1-1! 2-3 3-2 ^1
+u "स्वतःबद्दल सांगा" ऐकलं, की नाव, गाव आणि घरचे आठवतात. ते सगळं त्यांच्यासमोरच्या कागदावर असतं. त्यांना हवं असतं **आत्ता**, मग थोडं **आधीचं**, आणि शेवटी **पुढचं**.
+v Three steps fit into a minute: **now, before, next**. "Just" goes between "have" and the action, and it says that something is **fresh**. Leave out your name, because they've already called it.
+k Now, before, next. | आत्ता, आधी, पुढे.
+g I've just finished a project on small shops. | on small shops | A project **about what**? | मी नुकताच छोट्या दुकानांवर एक प्रकल्प पूर्ण केलाय.
+g I've just finished a project on small shops, which taught me to ask better questions. | which taught me to ask better questions | What you **got from it** matters more than its title. | मी नुकताच छोट्या दुकानांवर एक प्रकल्प पूर्ण केलाय, ज्यातून मी चांगले प्रश्न विचारायला शिकलो.
+x Myself Rohan. | I'm Rohan. | "Myself" can't **do** anything alone: I made it myself. | मी रोहन.
+x I have just finish my degree. | I have just finished my degree. | After "have", **the third form**. | मी नुकतीच पदवी पूर्ण केलीये.
+X My native place is Satara. | I'm originally from Satara. | "Native place" is clear in India. Elsewhere, it sounds **strange**. | माझं मूळ गाव सातारा आहे.
+c Which opening helps the panel most?
+* I'm in my final year of commerce. | It says who you are **today**.
+- I was born in Nashik in 2004. | A true start, but **twenty years** too early.
+a मी दोन वर्षांपासून इथे काम करतोय. | I've ; been working ; here ; for ; two years. | From lesson 8: started before, and **still going on**.
+f We have just move to a new office. | We have just moved to a new office. // We've just moved to a new office. // We just moved to a new office. | After "have just", **the third form**.
+s मी नुकतीच एक नवी नोकरी सुरू केलीये. | [I've/I have] just started a new job. // I just started a new job. // [I've/I have] recently started a new job. // I recently started a new job. | नुकतीच is **"just"**.
+no I am just starting a new job since. | I have just start a new job.
+
+= next | Say where you're going, and why it's here | पुढे काय, आणि इथेच का | I'm hoping to | lens | What comes next
+m मला शिक्षक व्हायची आशा आहे. | I'm hoping to become a teacher. | "I'm hoping to" is warm, and it doesn't **push**.
+l मला;शिक्षक;व्हायची;आशा आहे > I'm hoping;to become;a teacher > 0-0 1-2 2-1 3-0! ^0
+u "मला हे हवंय" मित्रांमध्ये चालतं. अनोळखी लोकांसमोर **"I'm hoping to"** किंवा "I'd like to" जास्त शोभतं: इच्छा दिसते, पण हट्ट नाही. त्यानंतर **"which is why"** ने या ठिकाणाशी जोडा.
+v **"I'm hoping to"** and "I'd like to" carry a wish politely. Then tie it to this room with **"which is why"**. If you can't finish that sentence, the panel will notice that too.
+k I'm hoping to, which is why I'm here. | इच्छा, आणि मग "म्हणूनच इथे".
+g I'm hoping to become a teacher in a small town. | in a small town | The place makes it **real**. | मला एका छोट्या गावात शिक्षक व्हायची आशा आहे.
+g I'm hoping to become a teacher in a small town, which is why your training course caught my eye. | which is why your training course caught my eye | "Which" stands for **the whole plan**. | मला एका छोट्या गावात शिक्षक व्हायची आशा आहे, म्हणूनच तुमच्या प्रशिक्षणाकडे माझं लक्ष गेलं.
+x My aim is become a nurse. | My aim is to become a nurse. | An aim looks ahead, so **"to"**. | परिचारिका होणं हे माझं ध्येय आहे.
+x I'm hoping for join your team. | I'm hoping to join your team. | "Hope" takes **"to"** before an action. | तुमच्या टीममध्ये यायची मला आशा आहे.
+X I want a job with good scope. | I want a job where I can grow. | "Scope" in this sense is **Indian English**. Say what you mean by it. | मला पुढे जायला वाव असलेली नोकरी हवीये.
+c They ask, "Where do you see yourself in five years?" What works best?
+* I'd like to lead a small team. | It's a wish with **a shape**.
+- I'd like to be in your chair. | It's funny at home. Here, it's **a risk**.
+a म्हणूनच मी इथे अर्ज केला. | That's ; why ; I ; applied ; here. | म्हणूनच is **"that's why"**.
+f My plan is start my own shop. | My plan is to start my own shop. // I plan to start my own shop. | A plan looks ahead: **"to start"**.
+s मला लहान मुलांना शिकवायला आवडेल. | [I'd/I would] [like/love] to teach [small/young/little/] [children/kids]. | आवडेल is **"I'd like to"**, or "I'd love to".
+no I would like teaching to small children.
+
++ read | A rainy Tuesday | bubble | Three people sit behind a long table. Sagar has practised for a week.
+p "Tell us about yourself," said the woman in the middle.
+p Sagar was ready. "I was born on a rainy Tuesday," he began, "in a village with one bus."
+p He told them about the bus. Then he told them about the driver, the school, the school's only football and the day it fell into the well. The man on the left put down his pen. The man on the right forgot his tea.
+p After twenty minutes, Sagar had reached the age of eleven.
+p "I'm afraid that's all the time we have," said the woman.
+p Sagar's face fell. "But I haven't told you about my degree."
+p "No," she agreed. She looked at the other two, and they both nodded. "Could you come back tomorrow? We can read about the degree. What we need to know is this: did you ever get the ball out of the well?"
+gl the day it fell into the well | तो विहिरीत पडला तो दिवस
+gl put down his pen | पेन खाली ठेवलं
+gl they both nodded | दोघांनी मान डोलावली
+c What was wrong with Sagar's answer?
+* It began much too early. | In twenty minutes, he was only **eleven**.
+- It wasn't true at all. | Nobody **doubts** him.
+c How did the panel feel about it?
+* They wanted to hear more. | One put down his pen, and one **forgot his tea**.
+- They wanted him to leave. | They ask him to **come back**.
+c Why does the woman say "What we need to know is this"?
+* The ball matters most to her now. | The stress goes on **the ball**, not the degree.
+- The degree matters most to her now. | They can **read** about that.
+j सागरने उत्तर **जन्मापासून** सुरू केलं, म्हणजे नियम मोडलाच! पण गोष्ट इतकी रंगली, की पॅनेलला पदवीचं काही पडलं नाही. त्यांना फक्त हवंय, **चेंडू विहिरीतून निघाला का**.
+
++ words | Pick three, and tell somebody about your school with them.
+w be born | जन्म होणं | From lesson 30: always "was born". | I was born on a rainy Tuesday | She was born in Latur.
+w reach the age of eleven | अकरा वर्षांचा होणं | A little formal. In a chat, "turn eleven". | reached the age of eleven | He learnt to swim before the age of six.
+w someone's face falls | चेहरा पडणं | The same picture in both languages. | Sagar's face fell | Her face fell when she saw the price.
+w nod | मान डोलावणं | The head is inside the word, so there's no "nod your head yes". | they both nodded | He nodded, but he hadn't understood.
+w get something out of | -मधून बाहेर काढणं | For a ball in a well or a splinter in a finger. | get the ball out of the well | I can't get the key out of the lock.
+w on the left | डावीकडे | Left and right take "on the". | The man on the left | Our house is on the left.
+w I'm afraid that | सांगायला वाईट वाटतं, पण | It isn't fear here. It softens bad news. | I'm afraid that's all | I'm afraid that we're closed.
+w the final year | शेवटचं वर्ष | You're "in" your final year. | in the final year | She's in the final year of law.
+c The shop has no more milk. What does a kind shopkeeper say?
+* I'm afraid that we have no milk. | It **softens** the news.
+- I'm scared that we have no milk. | Now the shopkeeper needs **a doctor**.
+f My brother is born in 2010. | My brother was born in 2010. | It happened **once**, in 2010: "was born".
+s बँक उजवीकडे आहे. | The bank is on the right. // The bank's on the right. // The bank is on your right. | Right and left take **"on the"**.
+no The bank is in right side.
+
++ write | Your one minute | paper | Write it once, so that you'll never have to learn it by heart.
+t College | Write your answer to "Tell me about yourself" for a college club or a course. Three steps: now, before, next.
+y I'm in my second year of biology, and I've just started a small garden on the hostel roof. Before college, I spent my holidays on my uncle's farm, so I know what a goat can do to a tomato plant. I'm hoping to learn about city farming, which is why I'd like to join your club.
+t Work | Write your answer to "Tell me about yourself" for a job you'd like. Three steps: now, before, next.
+y I run the front desk of a dental clinic, and I've just moved all our appointments online. Before that, I worked in a hotel, where I learnt to stay polite at three in the morning. I'm hoping to manage a larger team, which is why your new branch interests me.
+n आत्ता: काय करता, काय नुकतंच केलं? | Now: what you do, and what you've just done.
+n आधी: एकच प्रसंग. | Before: one thing that explains it.
+n पुढे: आणि इथेच का? | Next: and why here.
+h Does it start with today?
+h Is there one detail that people will remember?
+h Can you say it in a minute?
+
++ speak | Say it to someone new | You're at a wedding. A friendly stranger asks, "So what do you do?" Use the same three steps, but keep it light.
+sp Two lines | I'm in my last year of design. I'm hoping to make things that my mother can use without calling me.
+sq With a before | I'm in my last year of design. I started by drawing on my school desk, and I got into trouble for it. Now I'm hoping to do the same thing for money.
+sm लग्नात मुलाखतीसारखं बोलायची गरज नाही. आत्ता, आधी, पुढे हाच क्रम, पण शेवटी एक हलकीशी ओळ.
+n आत्ता काय करता? | Say what you do, in plain words.
+n पुढे काय, हसत? | Finish with a line that invites a question.
+h Did you begin with now?
+h Did you give them something to ask about?
+
++ test
+f Myself Tanvi, and I work in a bank. | I'm Tanvi, and I work in a bank. // I am Tanvi, and I work in a bank. // My name is Tanvi, and I work in a bank. // My name's Tanvi, and I work in a bank. | "Myself" can't **start** a sentence like this.
+c "Tell me about yourself." You have a minute. What comes first?
+* what you're doing at present | **Now**, then before, then next.
+- where your parents come from | They're nice people, but they **aren't applying**.
+s मी नुकताच पुण्याला राहायला आलोय. | [I've/I have] just moved to Pune. // I just moved to Pune. // [I've/I have] recently moved to Pune. // I recently moved to Pune. // [I've/I have] just come to live in Pune. | नुकताच is **"just"**.
+no I am just shifted to Pune.
+f I am interested to work with animals. | I am interested in working with animals. // I'm interested in working with animals. | From lesson 46: **"interested in"**, and then "-ing".
+a चालल्याने डोकं शांत होतं. | Walking ; clears ; your ; head. | From lesson 45: the action is the subject, so **"walking"**.
++ revision
+r now | What are the three steps of a one-minute answer? | Now, before, next. | आत्ता, आधी, पुढे.
+r next | Which words tie your plan to this place? | Which is why. | म्हणूनच इथे.
+r words | How do you say चेहरा पडणं, and मान डोलावणं? | Someone's face falls, and nod. | दोन्ही वापरून एक वाक्य म्हणा.
+f I'm hoping find a flat near the office. | I'm hoping to find a flat near the office. // I hope to find a flat near the office. | "Hope" looks ahead: **"to find"**.
+s माझा जन्म मुंबईत झाला. | I was born in [Mumbai/Bombay]. | जन्म झाला is **"was born"**.
+no My birth happened in Mumbai. | I am born in Mumbai.
+c An interviewer asks where you come from. What do you say?
+* I'm originally from Sangli. | It's clear **everywhere**.
+- I belong from Sangli. | "Belong" has **another partner**, and it's for things.
+a मी नुकतंच जेवण केलंय. | I've ; just ; had ; lunch. | "Just" sits **after "I've"**.

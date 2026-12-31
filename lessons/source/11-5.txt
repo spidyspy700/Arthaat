@@ -1,0 +1,134 @@
+title Explaining numbers | आकडे समजावून सांगताना
+scene numbers
+lead "Growth was 48.7 per cent in the second quarter." Did anyone smile? Did anyone sit up? A number does nothing until somebody can see it. Let's make them see it.
+hook किंमत दहा टक्क्यांनी वाढली. | *The price rose by ten per cent. | The price raised with ten per cent.
+hookloom किंमत;दहा टक्क्यांनी;वाढली > The price;rose;by ten per cent > 0-0 1-2 2-1! ^1
+hookwhy वाढणं आपोआप होतं: **"rise, rose"**. "Raise" म्हणजे कोणीतरी वाढवणं. आणि टक्क्यां**नी** साठी **"by"**, "with" नाही.
+
++ whole | Forty cups, sixty cups | Rohan has one minute and one number. He turns it into a small story.
+b We used to sell forty cups of tea a day. In March, we moved the stall nearer the gate. | Where it began, and what changed. | 11-2
+b Since then, sales have risen to sixty. | The number, once. | 2-4
+b About one customer in three is somebody we've never seen before. | A number that has a face.
+b What this means is simple: the tea hasn't changed, but the gate has. | Say what it means. | 9-1
+b I'd like to try a second stall near the library. | And what you want next. | 10-2
+
+= change | From forty to sixty, by twenty | चाळीसवरून साठवर, वीसने | rose | flag | Up, down, by how much
+m विक्री चाळीसवरून साठवर गेली. | Sales rose from forty to sixty. | -वरून is **"from"**, and -वर is "to".
+l विक्री;चाळीसवरून;साठवर;गेली > Sales;rose;from forty;to sixty > 0-0 1-2 2-3 3-1! ^1
+u चाळीसवरून साठवर म्हणजे **from forty to sixty**. फरक सांगायचा असेल, तर वीसने, म्हणजे **by** twenty. एक छोटा शब्द चुकला, तर **आकडाच बदलतो**: "rose to twenty" म्हणजे घसरली!
+v **"To"** gives the place where it stopped, and **"by"** gives the size of the change. Things rise, fall, go up and come down by themselves. If somebody does it on purpose, they **raise** or cut it: They raised the rent.
+k Rose to sixty. Rose by twenty. | to: कुठे पोहोचलं. by: किती फरक.
+g Sales rose from forty to sixty a day. | a day | दिवसाला is **"a day"**. | विक्री दिवसाला चाळीसवरून साठवर गेली.
+g Sales rose from forty to sixty a day after we moved the stall. | after we moved the stall | Now the number has **a reason**. | आम्ही टपरी हलवल्यानंतर विक्री दिवसाला चाळीसवरून साठवर गेली.
+x The rent has rose. | The rent has risen. | Rise, rose, **risen**. | भाडं वाढलंय.
+x Sales fell with ten per cent. | Sales fell by ten per cent. | The size of a change takes **"by"**. | विक्री दहा टक्क्यांनी कमी झाली.
+X The petrol price has been increased. | The petrol price has gone up. | It's correct, but it hides somebody. In a chat, prices simply **go up**. | पेट्रोलची किंमत वाढलीये.
+c A ticket was a hundred rupees. Now it's a hundred and thirty. What happened?
+* It went up by thirty. | **The size** of the change is thirty.
+- It went up to thirty. | Then it would be **cheaper** than before!
+a तापमान पाच अंशांनी वाढलं. | The temperature ; rose ; by ; five degrees. | -नी is **"by"**.
+f The number of visitors have doubled. | The number of visitors has doubled. | From lesson 43: the subject is **"the number"**.
+s किंमत वीस रुपयांनी कमी झाली. | The price [fell/dropped/went down/came down/decreased/has fallen/has dropped/has gone down/has come down/has decreased] by [twenty/20] rupees. // The price was reduced by [twenty/20] rupees. | वीस रुपयांनी is **"by twenty rupees"**.
+no The price became less with twenty rupees. | The price fell to twenty rupees.
+
+= people | Turn the number into people | आकड्याला चेहरा द्या | in three | lens | A number that people can see
+m दर तीनपैकी एक जण चालत येतो. | One person in three walks here. | You can **see** three people, and one of them is walking.
+l दर;तीनपैकी;एक जण;चालत येतो > One person;in three;walks here > 0-1 1-1! 2-0 3-2 ^1
+u "३३.३ टक्के" ऐकून डोळ्यांसमोर काहीच येत नाही. **"तीनपैकी एक"** म्हटलं, की तीन माणसं दिसतात. इंग्रजीत **"one in three"**, आणि क्रिया एकट्या माणसाची: walks.
+v Round your numbers when you speak: **nearly half**, just over a third, about one in ten. Then finish with what it means, using **"so"** or "which means that". The exact figure can stay on the slide.
+k One in three. Nearly half. Which means that. | आकडा, चित्र, अर्थ.
+g About one person in three walks here. | About | साधारण is **"about"**, right before the number. | साधारण दर तीनपैकी एक जण चालत येतो.
+g About one person in three walks here, so we don't need such a big car park. | so we don't need such a big car park | **"So"** turns a number into a decision. | साधारण दर तीनपैकी एक जण चालत येतो, म्हणून आपल्याला एवढ्या मोठ्या पार्किंगची गरज नाही.
+x One person in ten walk to work. | One person in ten walks to work. | Only **one** person is walking. | दहापैकी एक जण चालत कामाला जातो.
+x Almost of half the seats are empty. | Almost half the seats are empty. | "Almost" and "nearly" stand **right next to** "half". | जवळजवळ अर्ध्या खुर्च्या रिकाम्या आहेत.
+X Majority of people agreed. | Most people agreed. | "Majority" needs "the" and "of the". **"Most"** needs nothing. | बहुतेक लोकांनी होकार दिला.
+c The report says that 48.7 per cent came by bus. What do you say aloud?
+* Nearly half of them came by bus. | People can **see** a half.
+- Exactly 48.7 per cent came by bus. | It's right, but it's gone **in a second**.
+a दहापैकी एक ऑर्डर उशिरा पोहोचते. | One order ; in ten ; arrives ; late. | One order, so **"arrives"**.
+f Most of people prefer the train. | Most people prefer the train. // Most of the people prefer the train. | **"Most people"**, or "most of the people".
+s जवळजवळ अर्धे विद्यार्थी चालत येतात. | [Nearly/Almost] half [the/of the] students [walk/walk here/come on foot/come walking]. // [Nearly/Almost] half of the students [walk/walk here/come on foot]. | जवळजवळ is **"nearly"** or "almost".
+no Nearly of half students come by walk.
+
++ read | A hundred per cent | bubble | Rohan has a chart with one line on it. It goes up like a rocket.
+p "Since April," said Rohan, "the number of happy customers has doubled."
+p Mr Rao was delighted. "Doubled! What did you do?"
+p "We started to smile at people, sir."
+p "Wonderful. How much is that in numbers?"
+p "An increase of a hundred per cent, sir."
+p "Yes, but how many people is that?" asked Tanvi, who had studied statistics.
+p Rohan looked down at his shoes. "In April, there was one," he said. "Now there are two."
+p It was very quiet. The line on the chart no longer looked like a rocket. It looked like a man climbing one step.
+p "Well, it's a good start," said Mr Rao bravely. "And who's the new one?"
+p "My mother," said Rohan. "But she wants to see how it goes."
+gl Mr Rao was delighted | राव साहेब खूश झाले
+gl no longer looked like a rocket | आता रॉकेटसारखी दिसत नव्हती
+gl she wants to see how it goes | पुढे कसं होतंय ते बघून ती ठरवणार आहे
+c Was "doubled" true?
+* Yes, it went from one to two. | It's true, and it **tells you nothing**.
+- No, it only went up by half. | From one to two is **twice as many**.
+c Which question brought out the truth?
+* How many people is that? | It asks for **people**, not per cent.
+- What did you do, Rohan? | He was **happy** to answer that.
+c What does his mother think of the shop?
+* She hasn't decided yet. | She's **waiting** to see how it goes.
+- She's its happiest customer. | Even she isn't **sure**.
+j आकडा **अगदी खरा** आहे: एकाचे दोन झाले, म्हणजे शंभर टक्के वाढ! आणि तो दुसरा ग्राहक म्हणजे **रोहनची आई**. तीही म्हणते, बघू पुढे कसं होतंय.
+
++ words | Use three of these to talk about cricket, rain or your marks.
+w double | दुप्पट होणं | One word does it all: no "become double". | has doubled | The price has doubled in a year.
+w be delighted | खूप आनंद होणं | Stronger than "happy", and at home in a polite email. | was delighted | We'd be delighted to come.
+w an increase of | इतकी वाढ | "Of" for the size, and "in" for the thing: an increase in rent. | An increase of a hundred per cent | There was an increase of five per cent.
+w no longer | आता नाही | It goes before the action, and it's calmer than "not any more". | no longer looked like a rocket | He no longer works here.
+w a good start | चांगली सुरुवात | It's praise, and it says that there's more to do. | a good start | Ten pages? That's a good start.
+w see how it goes | कसं होतंय ते बघणं | For a plan that you haven't promised yet. | see how it goes | Let's try it for a week and see how it goes.
+w since then | तेव्हापासून | From lesson 8: a point, so "since", and "have". | Since then | We met in 2015. Since then, we've been friends.
+w near the gate, nearer the gate | गेटच्या जवळ, अजून जवळ | "Near" takes no "to" when it's about a place. | nearer the gate | Sit nearer the fan.
+f He is no longer work here. | He no longer works here. // He is no longer working here. // He's no longer working here. // He doesn't work here any more. | आता नाही goes **before** the action.
+c Your guests ask whether they may bring a cake. What do you say?
+* We'd be delighted. | A warm yes is **"delighted"**.
+- We'd be doubled. | That's what happens **after** the cake.
+s भाडं दुप्पट झालं. | The rent [doubled/has doubled]. // The rent's doubled. | दुप्पट होणं is **"double"**, in one word.
+no The rent became double times.
+
++ write | One number, one story | flag | Choose a number from your own life. How many hours, how many cups, how many unread messages?
+t College | Explain one number about student life in three or four sentences: from and to, a picture, and what it means.
+y In June, about twenty of us used the reading room. By October, that had risen to ninety. One student in three now sits on the floor, which means that we don't need more books. We need more chairs.
+t Work | Explain one number from your work in three or four sentences: from and to, a picture, and what it means.
+y Last year, a repair took nine days. Now it takes four, because the parts are kept in Pune. About one customer in ten still has to wait longer, and nearly all of them live outside the city. I'd like to look at that next.
+n कुठून कुठे? | From where to where?
+n लोक दिसतील असा आकडा. | A number that people can see.
+n मग काय? | So what?
+h Is there one main number, and not five?
+h Did you use "by" for the change and "to" for the end?
+h Does it finish with what the number means?
+
++ speak | Just say it | Your phone shows four hours and fifty-two minutes a day. Last month, it was three. Tell a friend about it in two or three sentences.
+sp The number | I'm on my phone for nearly five hours a day. Last month, it was three.
+sq The number and its meaning | I'm on my phone for nearly five hours a day, and last month, it was three. That's about one waking hour in three, which means that I know a lot about other people's holidays.
+sm पहिल्यात आकडा सोपा करून सांगितलाय. दुसऱ्यात तो डोळ्यांसमोर येतो, आणि शेवटी त्याचा अर्थही कळतो, तोही हसत.
+n आकडा सोपा करा. | Round the number.
+n म्हणजे काय? | Say what it means.
+h Did you say "nearly" or "about" instead of the exact figure?
+h Did you end with the meaning, not the number?
+
++ test
+f The rent rose with two thousand rupees. | The rent rose by two thousand rupees. | The size of a change takes **"by"**.
+c There were fifty members. Now there are eighty. Which line is right?
+* The club has grown by thirty. | **The change** is thirty.
+- The club has grown by eighty. | Then there would be **a hundred and thirty**.
+s दर चारपैकी एक मूल चष्मा लावतं. | One child in four wears [glasses/spectacles/specs]. // One in four children [wears/wear] [glasses/spectacles/specs]. // One out of four children [wears/wear] [glasses/spectacles/specs]. // About one child in four wears [glasses/spectacles/specs]. | चारपैकी एक is **"one in four"**, and one child "wears".
+no One child from four wear glasses.
+f I'll be there after five minutes. | I'll be there in five minutes. // I will be there in five minutes. | From lesson 51: from this moment, it's **"in"**.
+a माझ्या मते आपण थांबायला हवं. | I think ; we ; should ; wait. | From lesson 50: your own view is **"I think"**.
++ revision
+r change | "Rose to twenty" and "rose by twenty". What's the difference? | "To" is where it stopped, and "by" is the size of the change. | to: कुठे. by: किती.
+r people | How do you help people to see 33 per cent? | One person in three. | आकड्याला चेहरा द्या.
+r words | How do you say आता नाही, and तेव्हापासून? | No longer, and since then. | दोन्ही वापरून एक वाक्य म्हणा.
+f The price of onions has raised. | The price of onions has risen. // The price of onions has gone up. // The price of onions has increased. | It went up by itself: rise, rose, **"risen"**.
+s बहुतेक लोक लवकर निघाले. | Most people left early. // Most of the people left early. // Most of them left early. | बहुतेक is **"most"**, and nothing else.
+no Majority people left early. | Most of people left early.
+c Fifty-one per cent said yes. How do you say it to a friend?
+* Just over half said yes. | It's round, and it's **true**.
+- Nearly half said yes. | "Nearly" means **a little less**.
+a दहापैकी नऊ जण खूश आहेत. | Nine ; people ; in ten ; are ; happy. | Nine people, so **"are"**.

@@ -1,0 +1,61 @@
+kind test
+title Test: interviews, meetings and calls | चाचणी: इंटरव्ह्यू, मीटिंग आणि कॉल
+scene conference
+lead It's a long day for Nikhil: an interview at ten, a meeting at two, and a call at five. He'd like somebody beside him who knows what to say.
+screen Five lines before lunch | Say each one aloud first, and then write it. The reason comes after your answer.
+s मी नुकताच एक कोर्स पूर्ण केलाय. | [I've/I have] just [finished/completed] a course. // I just [finished/completed] a course. // [I've/I have] recently [finished/completed] a course. // I recently [finished/completed] a course. | नुकताच is **"just"**, after "I've".
+no I am just completed a course.
+@ 11-1 now
+f I'm hoping find a job near home. | I'm hoping to find a job near home. // I hope to find a job near home. | "Hope" looks ahead: **"to find"**.
+@ 11-1 next
+s मी आधी मीटिंगमध्ये कधीच बोलायचो नाही. | I never used to [speak/talk] in meetings. // I didn't use to [speak/talk] in meetings. // I never used to [speak/talk] in a meeting. // I used to never [speak/talk] in meetings. | बोलायचो is **"used to"**, and कधीच नाही is "never".
+no I was never used to speaking in meetings before since.
+@ 11-2 used
+c They ask whether he has ever trained anyone. He hasn't. What does he say?
+* Not yet, but I've taught my cousins. | "Yet", and then **the nearest true thing**.
+- No, I have never done anything like it. | It's true, but it **shuts the door**.
+@ 11-2 yet
+f Could you explain me the chart? | Could you explain the chart to me? // Could you explain the chart? | You explain something **to** someone.
+@ 11-3 enter
+screen Five lines after lunch | The meeting has begun, and the phone will ring at five.
+s आयशाने म्हटल्याप्रमाणे, वेळ कमी आहे. | As Aisha [said/mentioned/pointed out], [we're/we are] short of time. // As Aisha [said/mentioned/pointed out], we [don't/do not] have much time. // As Aisha [said/mentioned/pointed out], there [isn't/is not] much time. // As Aisha [said/mentioned/pointed out], time is short. | म्हटल्याप्रमाणे is **"as Aisha said"**.
+no As Aisha told, time is less.
+@ 11-3 build
+s तुम्ही तेरा म्हणालात की तीस? | Did you say thirteen or thirty? // Sorry, did you say thirteen or thirty? // Was that thirteen or thirty? // Sorry, was that thirteen or thirty? // Did you say 13 or 30? | Ask only for **the part you missed**.
+no You said thirteen or thirty you told?
+@ 11-4 check
+f I'll call back you in an hour. | I'll call you back in an hour. // I will call you back in an hour. | "You" goes **in the middle**.
+@ 11-4 back
+s विक्री पंधरा टक्क्यांनी वाढली. | Sales [rose/went up/increased/have risen/have gone up/have increased/grew/have grown] by [fifteen/15] [per cent/percent]. // Sales [rose/went up/increased/have risen/have gone up/have increased] [fifteen/15] [per cent/percent]. | -नी is **"by"**.
+no Sales raised with fifteen per cent.
+@ 11-5 change
+c The report says 24.8 per cent. What does he say on the call?
+* About one in four. | People can **see** four customers.
+- Twenty-four point eight, roughly. | It isn't rough, and nobody can **see** it.
+@ 11-5 people
+write The answer you'll use for years | bubble | "Tell me about yourself." You'll hear it in interviews, at weddings and on trains. After today, you'll be glad to. | Write your own answer in 60 to 80 words: now, before and next. Give one number and one detail that people will remember.
+y I'm a physiotherapist at a small hospital in Kolhapur, and I've just started a walking group for people over seventy. We began with four members, and now there are thirty-one.
+y Before that, I worked with wrestlers, who are much worse at following instructions.
+y I'm hoping to run a clinic where older people come before they fall, and not after, which is why your training programme interests me so much.
+n आत्ता काय करता? | Now: what you do.
+n आधी, एका ओळीत. | Before: one line.
+n पुढे काय, आणि इथेच का? | Next: and why here.
+h It starts with today, not with your birth.
+h There's one number, and it means something.
+h There's one detail that somebody will repeat at dinner.
+h You could say it in a minute, without learning it by heart.
+way मला समजलं नाही. | I didn't understand. | The speaker is quick, the room is full, and you're lost. Which line fits? | polished
+wp Could you take us through that last part once more? | others are probably lost too
+ww I was with you until "Good morning". | the speaker is your friend, and there's tea after this
+wy **"Take us through"** मध्ये "us" आहे: फक्त मलाच नाही, तर सगळ्यांनाच परत ऐकायला आवडेल. दुसऱ्यात "गुड मॉर्निंग" पर्यंत सगळं कळलं होतं, म्हणजे **काहीच कळलं नाही**!
+way माझा अनुभव कमी आहे. | I don't have much experience. | It's an interview, and they've noticed. Which line fits? | polished
+wp I'm at the beginning, so I ask questions, and I only have to ask them once. | you want your weakness to work for you
+ww I have ten years of experience in giving advice, and none in taking it. | you're among friends who know how true it is
+wy पहिल्यात कमी अनुभव मान्य केला, आणि लगेच **त्याचा फायदा** सांगितला. दुसऱ्यात अनुभव दहा वर्षांचा आहे, पण तो **सल्ला द्यायचा**, घ्यायचा नाही.
+way ही मीटिंग खूप लांबली. | This meeting is too long. | It's half past six, and you're beside your best friend. Which line fits? | witty
+wp Could we settle the date now and take the rest by email? | you want to help everyone to go home
+ww When this meeting began, I had more hair. | you're whispering
+wy पहिलं वाक्य खरंच **मीटिंग संपवतं**: एक निर्णय आत्ता, बाकीचं ईमेलवर. दुसरं फक्त शेजारच्याच्या कानात: मीटिंग इतकी लांबली, की **केसच गळले**.
+own मला लोकांसमोर बोलायला भीती वाटते. | I'm afraid of speaking in public. | I used to avoid speaking in public, so now I say one thing in every meeting, before I have time to worry. | I'm not afraid of public speaking. I'm afraid of the public. | Yours can be different and just as good. The polished line turns a fear into a habit that anyone can copy. | One thing, early, in every meeting. That's how it starts. | प्रत्येक मीटिंगमध्ये, लवकर, एक गोष्ट बोला. सुरुवात तिथूनच होते.
+later q1 q6 q9
+ready You can answer, ask, check and explain, on your feet. You're ready for chapter 12: tone.

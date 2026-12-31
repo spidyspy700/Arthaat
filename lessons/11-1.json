@@ -1,0 +1,861 @@
+{
+ "id": "11-1",
+ "chapter": 11,
+ "title": "“Tell me about yourself”",
+ "titleMr": "“स्वतःबद्दल सांगा”",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "panel",
+  "lead": "It’s the first question in almost every interview, and it isn’t really a question. You have about a minute. Where do you begin: at birth, or this morning?",
+  "hook": {
+   "mr": "मी मूळचा नाशिकचा आहे.",
+   "options": [
+    "I’m originally from Nashik.",
+    "I’m belonging to Nashik."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मी",
+     "मूळचा",
+     "नाशिकचा",
+     "आहे"
+    ],
+    "en": [
+     "I’m",
+     "originally",
+     "from Nashik"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      "key"
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "नाशिक**चा** म्हणजे **“from Nashik”**. “Belong to” वस्तूंसाठी असतं: ही छत्री माझी आहे."
+  },
+  "whole": {
+   "title": "One minute, in three steps",
+   "lead": "Listen for the order: now, before, next.",
+   "rows": [
+    {
+     "text": "I’m in the final year of a commerce degree in Nashik, and I’ve just finished a project on small shops.",
+     "note": "Now: who you are today.",
+     "lesson": "2-3"
+    },
+    {
+     "text": "Before that, I helped my aunt to run one for two summers, so I knew what to ask.",
+     "note": "Before: where it comes from.",
+     "lesson": "2-7"
+    },
+    {
+     "text": "I found out that most of them lose money on things that nobody buys.",
+     "note": "One result that people will remember.",
+     "lesson": "6-4"
+    },
+    {
+     "text": "I’m hoping to work on the buying side of a larger company, which is why I’m here.",
+     "note": "Next: and why this room.",
+     "lesson": "2-6"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "now",
+    "mark": "I’ve just finished",
+    "en": "Start with now, not with your birth",
+    "mr": "सुरुवात आत्तापासून, जन्मापासून नाही"
+   },
+   {
+    "idea": "next",
+    "mark": "I’m hoping to",
+    "en": "Say where you’re going, and why it’s here",
+    "mr": "पुढे काय, आणि इथेच का"
+   }
+  ],
+  "build": {
+   "en": "I’m hoping to become a teacher in a small town, which is why your training course caught my eye.",
+   "mr": "मला एका छोट्या गावात शिक्षक व्हायची आशा आहे, म्हणूनच तुमच्या प्रशिक्षणाकडे माझं लक्ष गेलं."
+  }
+ },
+ "ideas": [
+  {
+   "id": "now",
+   "menu": "Now comes first",
+   "title": "Start with now, not with your birth",
+   "titleMr": "सुरुवात आत्तापासून, जन्मापासून नाही",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "Myself Rohan.",
+     "right": "I’m Rohan.",
+     "why": "“Myself” can’t **do** anything alone: I made it myself.",
+     "mr": "मी रोहन."
+    },
+    {
+     "wrong": "I have just finish my degree.",
+     "right": "I have just finished my degree.",
+     "why": "After “have”, **the third form**.",
+     "mr": "मी नुकतीच पदवी पूर्ण केलीये."
+    },
+    {
+     "wrong": "My native place is Satara.",
+     "right": "I’m originally from Satara.",
+     "why": "“Native place” is clear in India. Elsewhere, it sounds **strange**.",
+     "mr": "माझं मूळ गाव सातारा आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’ve just finished a project.",
+     "mr": "मी नुकताच एक प्रकल्प पूर्ण केलाय."
+    },
+    {
+     "en": "I’ve just finished a project on small shops.",
+     "add": "on small shops",
+     "note": "A project **about what**?",
+     "mr": "मी नुकताच छोट्या दुकानांवर एक प्रकल्प पूर्ण केलाय."
+    },
+    {
+     "en": "I’ve just finished a project on small shops, which taught me to ask better questions.",
+     "add": "which taught me to ask better questions",
+     "note": "What you **got from it** matters more than its title.",
+     "mr": "मी नुकताच छोट्या दुकानांवर एक प्रकल्प पूर्ण केलाय, ज्यातून मी चांगले प्रश्न विचारायला शिकलो."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Which opening helps the panel most?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’m in my final year of commerce.",
+       "reason": "It says who you are **today**."
+      },
+      {
+       "text": "I was born in Nashik in 2004.",
+       "reason": "A true start, but **twenty years** too early."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी दोन वर्षांपासून इथे काम करतोय.",
+     "quoteMr": true,
+     "parts": [
+      "here",
+      "I’ve",
+      "for",
+      "been working",
+      "two years"
+     ],
+     "accepted": [
+      "I’ve been working here for two years."
+     ],
+     "reason": "From lesson 8: started before, and **still going on**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We have just move to a new office.",
+     "accepted": [
+      "We have just moved to a new office.",
+      "We’ve just moved to a new office.",
+      "We just moved to a new office."
+     ],
+     "reason": "After “have just”, **the third form**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी नुकतीच एक नवी नोकरी सुरू केलीये.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ve just started a new job.",
+      "I have just started a new job.",
+      "I just started a new job.",
+      "I’ve recently started a new job.",
+      "I have recently started a new job.",
+      "I recently started a new job."
+     ],
+     "reason": "नुकतीच is **“just”**."
+    }
+   ],
+   "model": {
+    "mr": "मी नुकताच एक प्रकल्प पूर्ण केलाय.",
+    "en": "I’ve just finished a project.",
+    "notice": "नुकताच is **“just”**, right after “I’ve”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "नुकताच",
+      "एक प्रकल्प",
+      "पूर्ण केलाय"
+     ],
+     "en": [
+      "I’ve",
+      "just",
+      "finished",
+      "a project"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       "key"
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“स्वतःबद्दल सांगा” ऐकलं, की नाव, गाव आणि घरचे आठवतात. ते सगळं त्यांच्यासमोरच्या कागदावर असतं. त्यांना हवं असतं **आत्ता**, मग थोडं **आधीचं**, आणि शेवटी **पुढचं**.",
+    "en": "Three steps fit into a minute: **now, before, next**. “Just” goes between “have” and the action, and it says that something is **fresh**. Leave out your name, because they’ve already called it."
+   },
+   "takeaway": [
+    "Now, before, next.",
+    "आत्ता, आधी, पुढे."
+   ]
+  },
+  {
+   "id": "next",
+   "menu": "What comes next",
+   "title": "Say where you’re going, and why it’s here",
+   "titleMr": "पुढे काय, आणि इथेच का",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "My aim is become a nurse.",
+     "right": "My aim is to become a nurse.",
+     "why": "An aim looks ahead, so **“to”**.",
+     "mr": "परिचारिका होणं हे माझं ध्येय आहे."
+    },
+    {
+     "wrong": "I’m hoping for join your team.",
+     "right": "I’m hoping to join your team.",
+     "why": "“Hope” takes **“to”** before an action.",
+     "mr": "तुमच्या टीममध्ये यायची मला आशा आहे."
+    },
+    {
+     "wrong": "I want a job with good scope.",
+     "right": "I want a job where I can grow.",
+     "why": "“Scope” in this sense is **Indian English**. Say what you mean by it.",
+     "mr": "मला पुढे जायला वाव असलेली नोकरी हवीये.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’m hoping to become a teacher.",
+     "mr": "मला शिक्षक व्हायची आशा आहे."
+    },
+    {
+     "en": "I’m hoping to become a teacher in a small town.",
+     "add": "in a small town",
+     "note": "The place makes it **real**.",
+     "mr": "मला एका छोट्या गावात शिक्षक व्हायची आशा आहे."
+    },
+    {
+     "en": "I’m hoping to become a teacher in a small town, which is why your training course caught my eye.",
+     "add": "which is why your training course caught my eye",
+     "note": "“Which” stands for **the whole plan**.",
+     "mr": "मला एका छोट्या गावात शिक्षक व्हायची आशा आहे, म्हणूनच तुमच्या प्रशिक्षणाकडे माझं लक्ष गेलं."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "They ask, “Where do you see yourself in five years?” What works best?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I’d like to be in your chair.",
+       "reason": "It’s funny at home. Here, it’s **a risk**."
+      },
+      {
+       "text": "I’d like to lead a small team.",
+       "reason": "It’s a wish with **a shape**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "म्हणूनच मी इथे अर्ज केला.",
+     "quoteMr": true,
+     "parts": [
+      "I",
+      "that’s",
+      "applied",
+      "why",
+      "here"
+     ],
+     "accepted": [
+      "That’s why I applied here."
+     ],
+     "reason": "म्हणूनच is **“that’s why”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "My plan is start my own shop.",
+     "accepted": [
+      "My plan is to start my own shop.",
+      "I plan to start my own shop."
+     ],
+     "reason": "A plan looks ahead: **“to start”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला लहान मुलांना शिकवायला आवडेल.",
+     "quoteMr": true,
+     "accepted": [
+      "I’d like to teach small children.",
+      "I’d like to teach small kids.",
+      "I’d like to teach young children.",
+      "I’d like to teach young kids.",
+      "I’d like to teach little children.",
+      "I’d like to teach little kids.",
+      "I’d like to teach children.",
+      "I’d like to teach kids.",
+      "I’d love to teach small children.",
+      "I’d love to teach small kids.",
+      "I’d love to teach young children.",
+      "I’d love to teach young kids.",
+      "I’d love to teach little children.",
+      "I’d love to teach little kids.",
+      "I’d love to teach children.",
+      "I’d love to teach kids.",
+      "I would like to teach small children.",
+      "I would like to teach small kids.",
+      "I would like to teach young children.",
+      "I would like to teach young kids.",
+      "I would like to teach little children.",
+      "I would like to teach little kids.",
+      "I would like to teach children.",
+      "I would like to teach kids.",
+      "I would love to teach small children.",
+      "I would love to teach small kids.",
+      "I would love to teach young children.",
+      "I would love to teach young kids.",
+      "I would love to teach little children.",
+      "I would love to teach little kids.",
+      "I would love to teach children.",
+      "I would love to teach kids."
+     ],
+     "reason": "आवडेल is **“I’d like to”**, or “I’d love to”."
+    }
+   ],
+   "model": {
+    "mr": "मला शिक्षक व्हायची आशा आहे.",
+    "en": "I’m hoping to become a teacher.",
+    "notice": "“I’m hoping to” is warm, and it doesn’t **push**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "शिक्षक",
+      "व्हायची",
+      "आशा आहे"
+     ],
+     "en": [
+      "I’m hoping",
+      "to become",
+      "a teacher"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0,
+       "key"
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“मला हे हवंय” मित्रांमध्ये चालतं. अनोळखी लोकांसमोर **“I’m hoping to”** किंवा “I’d like to” जास्त शोभतं: इच्छा दिसते, पण हट्ट नाही. त्यानंतर **“which is why”** ने या ठिकाणाशी जोडा.",
+    "en": "**“I’m hoping to”** and “I’d like to” carry a wish politely. Then tie it to this room with **“which is why”**. If you can’t finish that sentence, the panel will notice that too."
+   },
+   "takeaway": [
+    "I’m hoping to, which is why I’m here.",
+    "इच्छा, आणि मग “म्हणूनच इथे”."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: a rainy Tuesday",
+  "title": "A rainy Tuesday",
+  "art": "bubble",
+  "lead": "Three people sit behind a long table. Sagar has practised for a week.",
+  "story": [
+   "“Tell us about yourself,” said the woman in the middle.",
+   "Sagar was ready. “I was born on a rainy Tuesday,” he began, “in a village with one bus.”",
+   "He told them about the bus. Then he told them about the driver, the school, the school’s only football and the day it fell into the well. The man on the left put down his pen. The man on the right forgot his tea.",
+   "After twenty minutes, Sagar had reached the age of eleven.",
+   "“I’m afraid that’s all the time we have,” said the woman.",
+   "Sagar’s face fell. “But I haven’t told you about my degree.”",
+   "“No,” she agreed. She looked at the other two, and they both nodded. “Could you come back tomorrow? We can read about the degree. What we need to know is this: did you ever get the ball out of the well?”"
+  ],
+  "gloss": [
+   [
+    "the day it fell into the well",
+    "तो विहिरीत पडला तो दिवस"
+   ],
+   [
+    "put down his pen",
+    "पेन खाली ठेवलं"
+   ],
+   [
+    "they both nodded",
+    "दोघांनी मान डोलावली"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What was wrong with Sagar’s answer?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It began much too early.",
+      "reason": "In twenty minutes, he was only **eleven**."
+     },
+     {
+      "text": "It wasn’t true at all.",
+      "reason": "Nobody **doubts** him."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "How did the panel feel about it?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "They wanted him to leave.",
+      "reason": "They ask him to **come back**."
+     },
+     {
+      "text": "They wanted to hear more.",
+      "reason": "One put down his pen, and one **forgot his tea**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why does the woman say “What we need to know is this”?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The degree matters most to her now.",
+      "reason": "They can **read** about that."
+     },
+     {
+      "text": "The ball matters most to her now.",
+      "reason": "The stress goes on **the ball**, not the degree."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "सागरने उत्तर **जन्मापासून** सुरू केलं, म्हणजे नियम मोडलाच! पण गोष्ट इतकी रंगली, की पॅनेलला पदवीचं काही पडलं नाही. त्यांना फक्त हवंय, **चेंडू विहिरीतून निघाला का**."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Pick three, and tell somebody about your school with them.",
+  "list": [
+   {
+    "en": "be born",
+    "mr": "जन्म होणं",
+    "pair": "From lesson 30: always “was born”.",
+    "place": "the lesson",
+    "seen": "I was born on a rainy Tuesday",
+    "example": "She was born in Latur."
+   },
+   {
+    "en": "reach the age of eleven",
+    "mr": "अकरा वर्षांचा होणं",
+    "pair": "A little formal. In a chat, “turn eleven”.",
+    "place": "the lesson",
+    "seen": "reached the age of eleven",
+    "example": "He learnt to swim before the age of six."
+   },
+   {
+    "en": "someone’s face falls",
+    "mr": "चेहरा पडणं",
+    "pair": "The same picture in both languages.",
+    "place": "the lesson",
+    "seen": "Sagar’s face fell",
+    "example": "Her face fell when she saw the price."
+   },
+   {
+    "en": "nod",
+    "mr": "मान डोलावणं",
+    "pair": "The head is inside the word, so there’s no “nod your head yes”.",
+    "place": "the lesson",
+    "seen": "they both nodded",
+    "example": "He nodded, but he hadn’t understood."
+   },
+   {
+    "en": "get something out of",
+    "mr": "-मधून बाहेर काढणं",
+    "pair": "For a ball in a well or a splinter in a finger.",
+    "place": "the lesson",
+    "seen": "get the ball out of the well",
+    "example": "I can’t get the key out of the lock."
+   },
+   {
+    "en": "on the left",
+    "mr": "डावीकडे",
+    "pair": "Left and right take “on the”.",
+    "place": "the lesson",
+    "seen": "The man on the left",
+    "example": "Our house is on the left."
+   },
+   {
+    "en": "I’m afraid that",
+    "mr": "सांगायला वाईट वाटतं, पण",
+    "pair": "It isn’t fear here. It softens bad news.",
+    "place": "the lesson",
+    "seen": "I’m afraid that’s all",
+    "example": "I’m afraid that we’re closed."
+   },
+   {
+    "en": "the final year",
+    "mr": "शेवटचं वर्ष",
+    "pair": "You’re “in” your final year.",
+    "place": "the lesson",
+    "seen": "in the final year",
+    "example": "She’s in the final year of law."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "The shop has no more milk. What does a kind shopkeeper say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I’m afraid that we have no milk.",
+      "reason": "It **softens** the news."
+     },
+     {
+      "text": "I’m scared that we have no milk.",
+      "reason": "Now the shopkeeper needs **a doctor**."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "My brother is born in 2010.",
+    "accepted": [
+     "My brother was born in 2010."
+    ],
+    "reason": "It happened **once**, in 2010: “was born”."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "बँक उजवीकडे आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "The bank is on the right.",
+     "The bank’s on the right.",
+     "The bank is on your right."
+    ],
+    "reason": "Right and left take **“on the”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Your one minute",
+  "art": "paper",
+  "lead": "Write it once, so that you’ll never have to learn it by heart.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write your answer to “Tell me about yourself” for a college club or a course. Three steps: now, before, next.",
+    "model": [
+     "I’m in my second year of biology, and I’ve just started a small garden on the hostel roof. Before college, I spent my holidays on my uncle’s farm, so I know what a goat can do to a tomato plant. I’m hoping to learn about city farming, which is why I’d like to join your club."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write your answer to “Tell me about yourself” for a job you’d like. Three steps: now, before, next.",
+    "model": [
+     "I run the front desk of a dental clinic, and I’ve just moved all our appointments online. Before that, I worked in a hotel, where I learnt to stay polite at three in the morning. I’m hoping to manage a larger team, which is why your new branch interests me."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आत्ता: काय करता, काय नुकतंच केलं?",
+    "Now: what you do, and what you’ve just done."
+   ],
+   [
+    "आधी: एकच प्रसंग.",
+    "Before: one thing that explains it."
+   ],
+   [
+    "पुढे: आणि इथेच का?",
+    "Next: and why here."
+   ]
+  ],
+  "checks": [
+   "Does it start with today?",
+   "Is there one detail that people will remember?",
+   "Can you say it in a minute?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Say it to someone new",
+  "art": "mic",
+  "lead": "You’re at a wedding. A friendly stranger asks, “So what do you do?” Use the same three steps, but keep it light.",
+  "plan": [
+   [
+    "आत्ता काय करता?",
+    "Say what you do, in plain words."
+   ],
+   [
+    "पुढे काय, हसत?",
+    "Finish with a line that invites a question."
+   ]
+  ],
+  "checks": [
+   "Did you begin with now?",
+   "Did you give them something to ask about?"
+  ],
+  "plain": [
+   "Two lines",
+   "I’m in my last year of design. I’m hoping to make things that my mother can use without calling me."
+  ],
+  "polished": [
+   "With a before",
+   "I’m in my last year of design. I started by drawing on my school desk, and I got into trouble for it. Now I’m hoping to do the same thing for money."
+  ],
+  "mr": "लग्नात मुलाखतीसारखं बोलायची गरज नाही. आत्ता, आधी, पुढे हाच क्रम, पण शेवटी एक हलकीशी ओळ."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Myself Tanvi, and I work in a bank.",
+   "accepted": [
+    "I’m Tanvi, and I work in a bank.",
+    "I am Tanvi, and I work in a bank.",
+    "My name is Tanvi, and I work in a bank.",
+    "My name’s Tanvi, and I work in a bank."
+   ],
+   "reason": "“Myself” can’t **start** a sentence like this."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "“Tell me about yourself.” You have a minute. What comes first?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "where your parents come from",
+     "reason": "They’re nice people, but they **aren’t applying**."
+    },
+    {
+     "text": "what you’re doing at present",
+     "reason": "**Now**, then before, then next."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी नुकताच पुण्याला राहायला आलोय.",
+   "quoteMr": true,
+   "accepted": [
+    "I’ve just moved to Pune.",
+    "I have just moved to Pune.",
+    "I just moved to Pune.",
+    "I’ve recently moved to Pune.",
+    "I have recently moved to Pune.",
+    "I recently moved to Pune.",
+    "I’ve just come to live in Pune.",
+    "I have just come to live in Pune."
+   ],
+   "reason": "नुकताच is **“just”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I am interested to work with animals.",
+   "accepted": [
+    "I am interested in working with animals.",
+    "I’m interested in working with animals."
+   ],
+   "reason": "From lesson 46: **“interested in”**, and then “-ing”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "चालल्याने डोकं शांत होतं.",
+   "quoteMr": true,
+   "parts": [
+    "clears",
+    "your",
+    "walking",
+    "head"
+   ],
+   "accepted": [
+    "Walking clears your head."
+   ],
+   "reason": "From lesson 45: the action is the subject, so **“walking”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "now",
+    "ask": "What are the three steps of a one-minute answer?",
+    "answer": "Now, before, next.",
+    "mr": "आत्ता, आधी, पुढे."
+   },
+   {
+    "id": "r2",
+    "idea": "next",
+    "ask": "Which words tie your plan to this place?",
+    "answer": "Which is why.",
+    "mr": "म्हणूनच इथे."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say चेहरा पडणं, and मान डोलावणं?",
+    "answer": "Someone’s face falls, and nod.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I’m hoping find a flat near the office.",
+    "accepted": [
+     "I’m hoping to find a flat near the office.",
+     "I hope to find a flat near the office."
+    ],
+    "reason": "“Hope” looks ahead: **“to find”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "माझा जन्म मुंबईत झाला.",
+    "quoteMr": true,
+    "accepted": [
+     "I was born in Mumbai.",
+     "I was born in Bombay."
+    ],
+    "reason": "जन्म झाला is **“was born”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "An interviewer asks where you come from. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "I belong from Sangli.",
+      "reason": "“Belong” has **another partner**, and it’s for things."
+     },
+     {
+      "text": "I’m originally from Sangli.",
+      "reason": "It’s clear **everywhere**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "मी नुकतंच जेवण केलंय.",
+    "quoteMr": true,
+    "parts": [
+     "had",
+     "lunch",
+     "I’ve",
+     "just"
+    ],
+    "accepted": [
+     "I’ve just had lunch."
+    ],
+    "reason": "“Just” sits **after “I’ve”**."
+   }
+  ]
+ }
+}

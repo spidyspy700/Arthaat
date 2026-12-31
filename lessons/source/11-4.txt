@@ -1,0 +1,132 @@
+title Phone and video calls | फोन आणि व्हिडिओ कॉल
+scene videocall
+lead The line is bad, the cooker is whistling, and somebody has just said a number. Was it fifteen or fifty? On a call, the best speakers aren't the fastest. They're the ones who check.
+hook तुझा आवाज तुटतोय. | *You're breaking up. | Your voice is breaking down.
+hookloom तुझा आवाज;तुटतोय > You're;breaking up > 0-0 1-1! ^1
+hookwhy फोनवर आवाज तुटतो, तेव्हा इंग्रजीत **माणूसच तुटतो**: "You're breaking up." "Break down" म्हणजे बंद पडणं किंवा रडायला लागणं!
+
++ whole | A good call, line by line | It lasts forty seconds, and nobody has to call back.
+b Hi, this is Meera Kulkarni from the design team. Is this a good time? | Who you are, and then a small courtesy. | 11-1
+b I'm calling about Friday's order. | One reason for the call. | 9-2
+b Sorry, did you say fifteen or fifty? | Check every number. | 1-3
+b So that's fifty chairs, by noon on Friday. | Say it back. | 10-1
+b Great. I'll send you a message, so that we both have it in writing. | Close the door behind you. | 8-1
+
+= check | Ask for the part you missed | जे ऐकू आलं नाही, तेवढंच विचारा | Did you say | lens | Checking what you heard
+m तुम्ही पंधरा म्हणालात की पन्नास? | Did you say fifteen or fifty? | You ask for **one word**, not for the whole story again.
+l तुम्ही;पंधरा;म्हणालात;की;पन्नास > Did you;say;fifteen;or;fifty > 0-0 1-2 2-1! 3-3 4-4 ^1
+u घरी नुसतं "काय" चालतं, पण फोनवर नुसतं "What" **तुटक** वाटतं. **"Sorry, did you say"** म्हणा, आणि जेवढं ऐकू आलं नाही, तेवढंच विचारा.
+v **"Sorry, I didn't catch that"** is the polite way to say काय म्हणालात? Even better, ask only for the missing part. At the end, **say it back**: "So that's Tuesday at four."
+k Did you say fifteen or fifty? | नेमकं तेवढंच विचारा, आणि मग परत सांगा.
+g Sorry, did you say fifteen or fifty? | Sorry, | One small word **takes the edge off**. | सॉरी, तुम्ही पंधरा म्हणालात की पन्नास?
+g Sorry, did you say fifteen or fifty, because I've already ordered the chairs? | because I've already ordered the chairs | Now they know **why it matters**. | सॉरी, तुम्ही पंधरा म्हणालात की पन्नास, कारण मी खुर्च्या आधीच मागवल्यात?
+x I didn't heard you. | I didn't hear you. | From lesson 3: after "didn't", **the short form**. | मला ऐकू आलं नाही.
+x I can't able to hear you. | I can't hear you. | "Can't" and "able to" do **the same job**. | मला तुमचा आवाज येत नाहीये.
+X Can you repeat again? | Can you say that again? | "Repeat" already means **"say again"**. | तुम्ही परत सांगाल का?
+c She's reading out a phone number, and you missed the end. What do you say?
+* I've got 98220. What comes next? | She only has to repeat **the end**.
+- What? Say the whole number again. | It's **more work** for her, and it sounds cross.
+a म्हणजे मंगळवारी चार वाजता, बरोबर? | So ; that's ; Tuesday ; at four, ; right? | You **say it back**, and nobody turns up on Wednesday.
+f Sorry, I didn't caught the last part. | Sorry, I didn't catch the last part. // Sorry, I did not catch the last part. | After "didn't", **the short form: "catch"**.
+s तुम्ही सोमवार म्हणालात की मंगळवार? | Did you say Monday or Tuesday? // Sorry, did you say Monday or Tuesday? // Was that Monday or Tuesday? // Sorry, was that Monday or Tuesday? | म्हणालात का is **"did you say"**.
+no You told Monday or Tuesday? | Did you said Monday or Tuesday?
+
+= back | "I'll call you back": and say when | "परत फोन करतो", आणि कधी ते सांगा | call you back | clip | Hold on, or call back
+m मी तुम्हाला पाच मिनिटांत परत फोन करतो. | I'll call you back in five minutes. | From lesson 28: "you" sits **in the middle**.
+l मी;तुम्हाला;पाच मिनिटांत;परत फोन करतो > I'll;call;you;back;in five minutes > 0-0 1-2 2-4 3-1 3-3! ^3
+u "पाच मिनिटांत" म्हणजे आत्तापासून पाच मिनिटांनी. इंग्रजीत त्यासाठी **"in five minutes"**, "after" नाही. वेळ सांगितली, की समोरचा माणूस **फोनकडे बघत बसत नाही**.
+v To make somebody wait, say **"Could you hold on a second?"** To stop and come back, say **"I'll call you back"**, and give a time. And to end a call kindly, say that it's for them: "I'll let you go."
+k Hold on a second. I'll call you back in five minutes. | in five minutes: आत्तापासून पाच मिनिटांनी.
+g I'll call you back in five minutes from a quieter room. | from a quieter room | It says why you're **going**. | मी तुम्हाला पाच मिनिटांत एका शांत खोलीतून परत फोन करतो.
+g I'll call you back in five minutes from a quieter room, once the cooker has finished talking. | once the cooker has finished talking | "Once" is **झाला की**. Cookers do talk. | कुकरचं बोलणं संपलं, की मी तुम्हाला पाच मिनिटांत एका शांत खोलीतून परत फोन करतो.
+x I'll call back you tonight. | I'll call you back tonight. | "You" goes **in the middle**. | मी तुला आज रात्री परत फोन करतो.
+x Cut the phone now. | You can hang up now. | We say कट कर. In English, you **"hang up"**. | आता फोन ठेव.
+X I'll call you after ten minutes. | I'll call you in ten minutes. | From this moment, it's **"in"**. "After" goes with an event: after lunch. | मी तुला दहा मिनिटांनी फोन करतो.
+c You're on an important call, and the doorbell rings. What do you say?
+* Could you hold on a second? | It's polite, and it's **a second**.
+- Wait, somebody is at the door. | It's fine with a friend, but **bare** with a client.
+a मला वाटतं, तुमचा माइक बंद आहे. | I think ; you're ; on mute. | Three words that every call needs: **"you're on mute"**.
+f Thank you for call me back. | Thank you for calling me back. // Thanks for calling me back. | After "for", it's **"calling"**.
+s मी तुला उद्या परत फोन करेन. | I'll call you back tomorrow. // I will call you back tomorrow. // I'll [phone/ring] you back tomorrow. // I'll call you again tomorrow. | परत फोन करणं is **"call back"**, with "you" inside.
+no I'll call back you tomorrow.
+
++ read | One more whistle | bubble | Tanvi is at home, on a call with the strictest client in the company. There's dal on the stove.
+p "Let's turn to page four," said Ms D'Souza. The eleven people on the call turned to page four.
+p The cooker whistled.
+p "I'm so sorry about that," said Tanvi. "Please go on."
+p Ms D'Souza went on. She had reached the second table when it whistled again, much louder this time. Tanvi reached for the mute button and switched off her camera instead.
+p When her face came back, nobody was smiling. Then came the third whistle.
+p Ms D'Souza held up her hand. "One moment, please," she said. The whole call fell silent. "Tanvi, is that rice or dal?"
+p "Dal," whispered Tanvi.
+p "Then we'll wait for one more," said Ms D'Souza, and she picked up her tea.
+gl the strictest client | सगळ्यात कडक ग्राहक
+gl on the stove | गॅसवर
+gl The whole call fell silent | कॉलवर सगळे गप्प झाले
+c What did Tanvi want to press?
+* the mute button | She **reached for** it, and pressed the wrong one.
+- the camera button | She switched that off **by mistake**.
+c What did everybody expect from Ms D'Souza?
+* a few angry words | Nobody was **smiling**, and she held up her hand.
+- a question about lunch | That's why it's **a surprise**.
+c Why does she want to wait?
+* Dal needs four whistles. | Three have gone, and she knows **her cooker**.
+- Page four is too long. | Page four **isn't the problem**.
+j सगळ्यांना वाटतं, आता **तन्वीला ओरडा** बसणार. कडक क्लायंट हात वर करते, सगळे गप्प, आणि ती विचारते, **भात की डाळ**? डाळीला अजून एक शिट्टी हवी, म्हणून मीटिंग थांबते!
+
++ words | Close your eyes and think of your last bad call. Which of these did you need?
+w be on a call | कॉलवर असणं | You're "on" a call, a bus and a committee. | on the call | She's on a call. Can you wait?
+w turn to page four | पान चार उघडणं | You "turn to" a page. You "open" a book. | turn to page four | Please turn to the last page.
+w go on | पुढे बोलणं, चालू ठेवणं | "Please go on" is a gift to any speaker. | Please go on | Go on. I'm listening.
+w this time | या वेळी | No "in" before it. | louder this time | This time, I'll bring a map.
+w reach for something | -कडे हात नेणं | Your hand goes towards it. It may not get there. | reached for the mute button | He reached for the last biscuit.
+w one moment | एक मिनिट, जरा थांबा | Softer than "Wait". | One moment, please | One moment, please. I'll check.
+w fall silent | गप्प होणं | A room, a crowd or a call can "fall silent". | The whole call fell silent | The class fell silent.
+w have it in writing | लेखी असणं | लेखी is "in writing", with no "a". | have it in writing | Could I have that in writing?
+f She is in a call with the bank. | She is on a call with the bank. // She's on a call with the bank. | You're **"on"** a call.
+c The speaker stopped when you coughed. What do you say?
+* Sorry about that. Please go on. | पुढे बोला is **"go on"**.
+- Sorry about that. Please go ahead of. | "Go ahead" is fine, but it has **no "of"**.
+s मला ते लेखी हवंय. | I [want/need/would like] [it/that] in writing. // [I'd/I would] like [it/that] in writing. // I want to have it in writing. | लेखी is **"in writing"**.
+no I want it in written. | I need that by writing.
+
++ write | After the call | envelope | Half of all arguments begin with "But you said on the phone". One short message ends them all.
+t College | You've just phoned a speaker, and she has agreed to visit your college. Write the message that puts it in writing.
+y Dear Ms Naik, Thank you for talking to me today. So that's Saturday, 9 August, at eleven, in the main hall. You'll speak for thirty minutes, and there'll be time for questions. I'll be at the gate at half past ten. Please let me know if I got anything wrong. Isha
+t Work | You've just phoned a customer about an order. Write the message that puts it in writing.
+y Hi Mr Shah, Thanks for your time this morning. To put it in writing: fifty chairs, by noon on Friday, at the back entrance. You asked for blue, and I've noted that too. If anything here looks wrong, please call me before six today. Meera
+n काय ठरलं? | What was agreed: what, when, where.
+n आकडे परत तपासा. | Check every number.
+n चूक असेल तर काय? | What they should do if something's wrong.
+h Could somebody who wasn't on the call understand it?
+h Are the day, the time and the number all there?
+h Is it short enough to read on a phone?
+
++ speak | A bad line | You're calling the courier about a parcel. The line is bad, and you didn't hear the time. Check it, say it back, and end the call.
+sp Check and close | Sorry, did you say two or ten? Ten. Great. Thank you.
+sq Check, say it back, close | Sorry, you're breaking up a little. Did you say two or ten? So that's ten tomorrow morning, at the back gate. That's perfect. I'll let you go.
+sm पहिल्यात प्रश्न नेमका आहे. दुसऱ्यात वेळ, दिवस आणि जागा परत सांगितल्यामुळे चूक राहत नाही, आणि शेवटही गोड होतो.
+n काय ऐकू आलं नाही? | Ask for the missing part.
+n परत सांगा. | Say the whole thing back.
+h Did you ask only for what you'd missed?
+h Did you say the time back to them?
+
++ test
+f I'll call you after two minutes. | I'll call you in two minutes. // I will call you in two minutes. | From this moment, it's **"in"**.
+c Your friend is talking, but there's no sound. What do you tell him?
+* I think you're on mute. | He can **fix** that.
+- I think your mouth is off. | It's his **microphone**.
+s तुम्ही ते परत सांगाल का? | [Could/Can/Would] you say that again[, please/ please/]? // [Could/Can/Would] you please say that again? // [Could/Can/Would] you repeat that[, please/ please/]? // [Could/Can/Would] you please repeat that? | "Say that again" or **"repeat that"**, but not both.
+no Can you repeat that again back?
+f As Rohan told, the road is closed. | As Rohan said, the road is closed. // As Rohan told us, the road is closed. // As Rohan told me, the road is closed. | From lesson 50: "told" needs **a person**.
+a तुम्ही मला योजना समजावून सांगाल का? | Could ; you ; explain ; the plan ; to me? | From lesson 50: you explain it **to** someone.
++ revision
+r check | You missed one word. What do you ask for? | Only that word: Did you say fifteen or fifty? | जेवढं चुकलं, तेवढंच.
+r back | How do you say पाच मिनिटांत परत फोन करतो? | I'll call you back in five minutes. | in: आत्तापासून.
+r words | How do you say लेखी असणं, and पुढे बोला? | Have it in writing, and go on. | दोन्ही वापरून एक वाक्य म्हणा.
+f Call back me when you're free. | Call me back when you're free. // When you're free, call me back. | "Me" sits **in the middle**.
+s मी सध्या कॉलवर आहे. | [I'm/I am] on a call [now/right now/at the moment/at present]. // [I'm/I am] currently on a call. // Right now, [I'm/I am] on a call. | You're **"on"** a call.
+no I am in the call currently.
+c The train leaves ten minutes from now. What do you say?
+* It leaves in ten minutes. | आत्तापासून: **"in"**.
+- It leaves after ten minutes. | People understand you, but it's **"in"**.
+a सॉरी, मला तुमचं नाव कळलं नाही. | Sorry, ; I ; didn't ; catch ; your name. | "Catch" is for words that **fly past** you.

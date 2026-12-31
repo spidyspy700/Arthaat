@@ -1,0 +1,870 @@
+{
+ "id": "11-4",
+ "chapter": 11,
+ "title": "Phone and video calls",
+ "titleMr": "फोन आणि व्हिडिओ कॉल",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "videocall",
+  "lead": "The line is bad, the cooker is whistling, and somebody has just said a number. Was it fifteen or fifty? On a call, the best speakers aren’t the fastest. They’re the ones who check.",
+  "hook": {
+   "mr": "तुझा आवाज तुटतोय.",
+   "options": [
+    "Your voice is breaking down.",
+    "You’re breaking up."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "तुझा आवाज",
+     "तुटतोय"
+    ],
+    "en": [
+     "You’re",
+     "breaking up"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "फोनवर आवाज तुटतो, तेव्हा इंग्रजीत **माणूसच तुटतो**: “You’re breaking up.” “Break down” म्हणजे बंद पडणं किंवा रडायला लागणं!"
+  },
+  "whole": {
+   "title": "A good call, line by line",
+   "lead": "It lasts forty seconds, and nobody has to call back.",
+   "rows": [
+    {
+     "text": "Hi, this is Meera Kulkarni from the design team. Is this a good time?",
+     "note": "Who you are, and then a small courtesy.",
+     "lesson": "11-1"
+    },
+    {
+     "text": "I’m calling about Friday’s order.",
+     "note": "One reason for the call.",
+     "lesson": "9-2"
+    },
+    {
+     "text": "Sorry, did you say fifteen or fifty?",
+     "note": "Check every number.",
+     "lesson": "1-3"
+    },
+    {
+     "text": "So that’s fifty chairs, by noon on Friday.",
+     "note": "Say it back.",
+     "lesson": "10-1"
+    },
+    {
+     "text": "Great. I’ll send you a message, so that we both have it in writing.",
+     "note": "Close the door behind you.",
+     "lesson": "8-1"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "check",
+    "mark": "Did you say",
+    "en": "Ask for the part you missed",
+    "mr": "जे ऐकू आलं नाही, तेवढंच विचारा"
+   },
+   {
+    "idea": "back",
+    "mark": "call you back",
+    "en": "“I’ll call you back”: and say when",
+    "mr": "“परत फोन करतो”, आणि कधी ते सांगा"
+   }
+  ],
+  "build": {
+   "en": "I’ll call you back in five minutes from a quieter room, once the cooker has finished talking.",
+   "mr": "कुकरचं बोलणं संपलं, की मी तुम्हाला पाच मिनिटांत एका शांत खोलीतून परत फोन करतो."
+  }
+ },
+ "ideas": [
+  {
+   "id": "check",
+   "menu": "Checking what you heard",
+   "title": "Ask for the part you missed",
+   "titleMr": "जे ऐकू आलं नाही, तेवढंच विचारा",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "I didn’t heard you.",
+     "right": "I didn’t hear you.",
+     "why": "From lesson 3: after “didn’t”, **the short form**.",
+     "mr": "मला ऐकू आलं नाही."
+    },
+    {
+     "wrong": "I can’t able to hear you.",
+     "right": "I can’t hear you.",
+     "why": "“Can’t” and “able to” do **the same job**.",
+     "mr": "मला तुमचा आवाज येत नाहीये."
+    },
+    {
+     "wrong": "Can you repeat again?",
+     "right": "Can you say that again?",
+     "why": "“Repeat” already means **“say again”**.",
+     "mr": "तुम्ही परत सांगाल का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Did you say fifteen or fifty?",
+     "mr": "तुम्ही पंधरा म्हणालात की पन्नास?"
+    },
+    {
+     "en": "Sorry, did you say fifteen or fifty?",
+     "add": "Sorry,",
+     "note": "One small word **takes the edge off**.",
+     "mr": "सॉरी, तुम्ही पंधरा म्हणालात की पन्नास?"
+    },
+    {
+     "en": "Sorry, did you say fifteen or fifty, because I’ve already ordered the chairs?",
+     "add": "because I’ve already ordered the chairs",
+     "note": "Now they know **why it matters**.",
+     "mr": "सॉरी, तुम्ही पंधरा म्हणालात की पन्नास, कारण मी खुर्च्या आधीच मागवल्यात?"
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "She’s reading out a phone number, and you missed the end. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’ve got 98220. What comes next?",
+       "reason": "She only has to repeat **the end**."
+      },
+      {
+       "text": "What? Say the whole number again.",
+       "reason": "It’s **more work** for her, and it sounds cross."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "म्हणजे मंगळवारी चार वाजता, बरोबर?",
+     "quoteMr": true,
+     "parts": [
+      "at four",
+      "right",
+      "Tuesday",
+      "so",
+      "that’s"
+     ],
+     "accepted": [
+      "So that’s Tuesday at four, right?"
+     ],
+     "reason": "You **say it back**, and nobody turns up on Wednesday."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Sorry, I didn’t caught the last part.",
+     "accepted": [
+      "Sorry, I didn’t catch the last part.",
+      "Sorry, I did not catch the last part."
+     ],
+     "reason": "After “didn’t”, **the short form: “catch”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तुम्ही सोमवार म्हणालात की मंगळवार?",
+     "quoteMr": true,
+     "accepted": [
+      "Did you say Monday or Tuesday?",
+      "Sorry, did you say Monday or Tuesday?",
+      "Was that Monday or Tuesday?",
+      "Sorry, was that Monday or Tuesday?"
+     ],
+     "reason": "म्हणालात का is **“did you say”**."
+    }
+   ],
+   "model": {
+    "mr": "तुम्ही पंधरा म्हणालात की पन्नास?",
+    "en": "Did you say fifteen or fifty?",
+    "notice": "You ask for **one word**, not for the whole story again."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तुम्ही",
+      "पंधरा",
+      "म्हणालात",
+      "की",
+      "पन्नास"
+     ],
+     "en": [
+      "Did you",
+      "say",
+      "fifteen",
+      "or",
+      "fifty"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "घरी नुसतं “काय” चालतं, पण फोनवर नुसतं “What” **तुटक** वाटतं. **“Sorry, did you say”** म्हणा, आणि जेवढं ऐकू आलं नाही, तेवढंच विचारा.",
+    "en": "**“Sorry, I didn’t catch that”** is the polite way to say काय म्हणालात? Even better, ask only for the missing part. At the end, **say it back**: “So that’s Tuesday at four.”"
+   },
+   "takeaway": [
+    "Did you say fifteen or fifty?",
+    "नेमकं तेवढंच विचारा, आणि मग परत सांगा."
+   ]
+  },
+  {
+   "id": "back",
+   "menu": "Hold on, or call back",
+   "title": "“I’ll call you back”: and say when",
+   "titleMr": "“परत फोन करतो”, आणि कधी ते सांगा",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I’ll call back you tonight.",
+     "right": "I’ll call you back tonight.",
+     "why": "“You” goes **in the middle**.",
+     "mr": "मी तुला आज रात्री परत फोन करतो."
+    },
+    {
+     "wrong": "Cut the phone now.",
+     "right": "You can hang up now.",
+     "why": "We say कट कर. In English, you **“hang up”**.",
+     "mr": "आता फोन ठेव."
+    },
+    {
+     "wrong": "I’ll call you after ten minutes.",
+     "right": "I’ll call you in ten minutes.",
+     "why": "From this moment, it’s **“in”**. “After” goes with an event: after lunch.",
+     "mr": "मी तुला दहा मिनिटांनी फोन करतो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’ll call you back in five minutes.",
+     "mr": "मी तुम्हाला पाच मिनिटांत परत फोन करतो."
+    },
+    {
+     "en": "I’ll call you back in five minutes from a quieter room.",
+     "add": "from a quieter room",
+     "note": "It says why you’re **going**.",
+     "mr": "मी तुम्हाला पाच मिनिटांत एका शांत खोलीतून परत फोन करतो."
+    },
+    {
+     "en": "I’ll call you back in five minutes from a quieter room, once the cooker has finished talking.",
+     "add": "once the cooker has finished talking",
+     "note": "“Once” is **झाला की**. Cookers do talk.",
+     "mr": "कुकरचं बोलणं संपलं, की मी तुम्हाला पाच मिनिटांत एका शांत खोलीतून परत फोन करतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You’re on an important call, and the doorbell rings. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Could you hold on a second?",
+       "reason": "It’s polite, and it’s **a second**."
+      },
+      {
+       "text": "Wait, somebody is at the door.",
+       "reason": "It’s fine with a friend, but **bare** with a client."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला वाटतं, तुमचा माइक बंद आहे.",
+     "quoteMr": true,
+     "parts": [
+      "you’re",
+      "on mute",
+      "I think"
+     ],
+     "accepted": [
+      "I think you’re on mute."
+     ],
+     "reason": "Three words that every call needs: **“you’re on mute”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Thank you for call me back.",
+     "accepted": [
+      "Thank you for calling me back.",
+      "Thanks for calling me back."
+     ],
+     "reason": "After “for”, it’s **“calling”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी तुला उद्या परत फोन करेन.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ll call you back tomorrow.",
+      "I will call you back tomorrow.",
+      "I’ll phone you back tomorrow.",
+      "I’ll ring you back tomorrow.",
+      "I’ll call you again tomorrow."
+     ],
+     "reason": "परत फोन करणं is **“call back”**, with “you” inside."
+    }
+   ],
+   "model": {
+    "mr": "मी तुम्हाला पाच मिनिटांत परत फोन करतो.",
+    "en": "I’ll call you back in five minutes.",
+    "notice": "From lesson 28: “you” sits **in the middle**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "तुम्हाला",
+      "पाच मिनिटांत",
+      "परत फोन करतो"
+     ],
+     "en": [
+      "I’ll",
+      "call",
+      "you",
+      "back",
+      "in five minutes"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3,
+       "key"
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "“पाच मिनिटांत” म्हणजे आत्तापासून पाच मिनिटांनी. इंग्रजीत त्यासाठी **“in five minutes”**, “after” नाही. वेळ सांगितली, की समोरचा माणूस **फोनकडे बघत बसत नाही**.",
+    "en": "To make somebody wait, say **“Could you hold on a second?”** To stop and come back, say **“I’ll call you back”**, and give a time. And to end a call kindly, say that it’s for them: “I’ll let you go.”"
+   },
+   "takeaway": [
+    "Hold on a second. I’ll call you back in five minutes.",
+    "in five minutes: आत्तापासून पाच मिनिटांनी."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: one more whistle",
+  "title": "One more whistle",
+  "art": "bubble",
+  "lead": "Tanvi is at home, on a call with the strictest client in the company. There’s dal on the stove.",
+  "story": [
+   "“Let’s turn to page four,” said Ms D’Souza. The eleven people on the call turned to page four.",
+   "The cooker whistled.",
+   "“I’m so sorry about that,” said Tanvi. “Please go on.”",
+   "Ms D’Souza went on. She had reached the second table when it whistled again, much louder this time. Tanvi reached for the mute button and switched off her camera instead.",
+   "When her face came back, nobody was smiling. Then came the third whistle.",
+   "Ms D’Souza held up her hand. “One moment, please,” she said. The whole call fell silent. “Tanvi, is that rice or dal?”",
+   "“Dal,” whispered Tanvi.",
+   "“Then we’ll wait for one more,” said Ms D’Souza, and she picked up her tea."
+  ],
+  "gloss": [
+   [
+    "the strictest client",
+    "सगळ्यात कडक ग्राहक"
+   ],
+   [
+    "on the stove",
+    "गॅसवर"
+   ],
+   [
+    "The whole call fell silent",
+    "कॉलवर सगळे गप्प झाले"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What did Tanvi want to press?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "the mute button",
+      "reason": "She **reached for** it, and pressed the wrong one."
+     },
+     {
+      "text": "the camera button",
+      "reason": "She switched that off **by mistake**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What did everybody expect from Ms D’Souza?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "a few angry words",
+      "reason": "Nobody was **smiling**, and she held up her hand."
+     },
+     {
+      "text": "a question about lunch",
+      "reason": "That’s why it’s **a surprise**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why does she want to wait?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Dal needs four whistles.",
+      "reason": "Three have gone, and she knows **her cooker**."
+     },
+     {
+      "text": "Page four is too long.",
+      "reason": "Page four **isn’t the problem**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "सगळ्यांना वाटतं, आता **तन्वीला ओरडा** बसणार. कडक क्लायंट हात वर करते, सगळे गप्प, आणि ती विचारते, **भात की डाळ**? डाळीला अजून एक शिट्टी हवी, म्हणून मीटिंग थांबते!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Close your eyes and think of your last bad call. Which of these did you need?",
+  "list": [
+   {
+    "en": "be on a call",
+    "mr": "कॉलवर असणं",
+    "pair": "You’re “on” a call, a bus and a committee.",
+    "place": "the lesson",
+    "seen": "on the call",
+    "example": "She’s on a call. Can you wait?"
+   },
+   {
+    "en": "turn to page four",
+    "mr": "पान चार उघडणं",
+    "pair": "You “turn to” a page. You “open” a book.",
+    "place": "the lesson",
+    "seen": "turn to page four",
+    "example": "Please turn to the last page."
+   },
+   {
+    "en": "go on",
+    "mr": "पुढे बोलणं, चालू ठेवणं",
+    "pair": "“Please go on” is a gift to any speaker.",
+    "place": "the lesson",
+    "seen": "Please go on",
+    "example": "Go on. I’m listening."
+   },
+   {
+    "en": "this time",
+    "mr": "या वेळी",
+    "pair": "No “in” before it.",
+    "place": "the lesson",
+    "seen": "louder this time",
+    "example": "This time, I’ll bring a map."
+   },
+   {
+    "en": "reach for something",
+    "mr": "-कडे हात नेणं",
+    "pair": "Your hand goes towards it. It may not get there.",
+    "place": "the lesson",
+    "seen": "reached for the mute button",
+    "example": "He reached for the last biscuit."
+   },
+   {
+    "en": "one moment",
+    "mr": "एक मिनिट, जरा थांबा",
+    "pair": "Softer than “Wait”.",
+    "place": "the lesson",
+    "seen": "One moment, please",
+    "example": "One moment, please. I’ll check."
+   },
+   {
+    "en": "fall silent",
+    "mr": "गप्प होणं",
+    "pair": "A room, a crowd or a call can “fall silent”.",
+    "place": "the lesson",
+    "seen": "The whole call fell silent",
+    "example": "The class fell silent."
+   },
+   {
+    "en": "have it in writing",
+    "mr": "लेखी असणं",
+    "pair": "लेखी is “in writing”, with no “a”.",
+    "place": "the lesson",
+    "seen": "have it in writing",
+    "example": "Could I have that in writing?"
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She is in a call with the bank.",
+    "accepted": [
+     "She is on a call with the bank.",
+     "She’s on a call with the bank."
+    ],
+    "reason": "You’re **“on”** a call."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "The speaker stopped when you coughed. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Sorry about that. Please go on.",
+      "reason": "पुढे बोला is **“go on”**."
+     },
+     {
+      "text": "Sorry about that. Please go ahead of.",
+      "reason": "“Go ahead” is fine, but it has **no “of”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला ते लेखी हवंय.",
+    "quoteMr": true,
+    "accepted": [
+     "I want it in writing.",
+     "I want that in writing.",
+     "I need it in writing.",
+     "I need that in writing.",
+     "I would like it in writing.",
+     "I would like that in writing.",
+     "I’d like it in writing.",
+     "I’d like that in writing.",
+     "I want to have it in writing."
+    ],
+    "reason": "लेखी is **“in writing”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "After the call",
+  "art": "envelope",
+  "lead": "Half of all arguments begin with “But you said on the phone”. One short message ends them all.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "You’ve just phoned a speaker, and she has agreed to visit your college. Write the message that puts it in writing.",
+    "model": [
+     "Dear Ms Naik, Thank you for talking to me today. So that’s Saturday, 9 August, at eleven, in the main hall. You’ll speak for thirty minutes, and there’ll be time for questions. I’ll be at the gate at half past ten. Please let me know if I got anything wrong. Isha"
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "You’ve just phoned a customer about an order. Write the message that puts it in writing.",
+    "model": [
+     "Hi Mr Shah, Thanks for your time this morning. To put it in writing: fifty chairs, by noon on Friday, at the back entrance. You asked for blue, and I’ve noted that too. If anything here looks wrong, please call me before six today. Meera"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "काय ठरलं?",
+    "What was agreed: what, when, where."
+   ],
+   [
+    "आकडे परत तपासा.",
+    "Check every number."
+   ],
+   [
+    "चूक असेल तर काय?",
+    "What they should do if something’s wrong."
+   ]
+  ],
+  "checks": [
+   "Could somebody who wasn’t on the call understand it?",
+   "Are the day, the time and the number all there?",
+   "Is it short enough to read on a phone?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "A bad line",
+  "art": "mic",
+  "lead": "You’re calling the courier about a parcel. The line is bad, and you didn’t hear the time. Check it, say it back, and end the call.",
+  "plan": [
+   [
+    "काय ऐकू आलं नाही?",
+    "Ask for the missing part."
+   ],
+   [
+    "परत सांगा.",
+    "Say the whole thing back."
+   ]
+  ],
+  "checks": [
+   "Did you ask only for what you’d missed?",
+   "Did you say the time back to them?"
+  ],
+  "plain": [
+   "Check and close",
+   "Sorry, did you say two or ten? Ten. Great. Thank you."
+  ],
+  "polished": [
+   "Check, say it back, close",
+   "Sorry, you’re breaking up a little. Did you say two or ten? So that’s ten tomorrow morning, at the back gate. That’s perfect. I’ll let you go."
+  ],
+  "mr": "पहिल्यात प्रश्न नेमका आहे. दुसऱ्यात वेळ, दिवस आणि जागा परत सांगितल्यामुळे चूक राहत नाही, आणि शेवटही गोड होतो."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’ll call you after two minutes.",
+   "accepted": [
+    "I’ll call you in two minutes.",
+    "I will call you in two minutes."
+   ],
+   "reason": "From this moment, it’s **“in”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Your friend is talking, but there’s no sound. What do you tell him?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "I think your mouth is off.",
+     "reason": "It’s his **microphone**."
+    },
+    {
+     "text": "I think you’re on mute.",
+     "reason": "He can **fix** that."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तुम्ही ते परत सांगाल का?",
+   "quoteMr": true,
+   "accepted": [
+    "Could you say that again, please?",
+    "Could you say that again please?",
+    "Could you say that again?",
+    "Can you say that again, please?",
+    "Can you say that again please?",
+    "Can you say that again?",
+    "Would you say that again, please?",
+    "Would you say that again please?",
+    "Would you say that again?",
+    "Could you please say that again?",
+    "Can you please say that again?",
+    "Would you please say that again?",
+    "Could you repeat that, please?",
+    "Could you repeat that please?",
+    "Could you repeat that?",
+    "Can you repeat that, please?",
+    "Can you repeat that please?",
+    "Can you repeat that?",
+    "Would you repeat that, please?",
+    "Would you repeat that please?",
+    "Would you repeat that?",
+    "Could you please repeat that?",
+    "Can you please repeat that?",
+    "Would you please repeat that?"
+   ],
+   "reason": "“Say that again” or **“repeat that”**, but not both."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "As Rohan told, the road is closed.",
+   "accepted": [
+    "As Rohan said, the road is closed.",
+    "As Rohan told us, the road is closed.",
+    "As Rohan told me, the road is closed."
+   ],
+   "reason": "From lesson 50: “told” needs **a person**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तुम्ही मला योजना समजावून सांगाल का?",
+   "quoteMr": true,
+   "parts": [
+    "you",
+    "could",
+    "explain",
+    "to me",
+    "the plan"
+   ],
+   "accepted": [
+    "Could you explain the plan to me?"
+   ],
+   "reason": "From lesson 50: you explain it **to** someone."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "check",
+    "ask": "You missed one word. What do you ask for?",
+    "answer": "Only that word: Did you say fifteen or fifty?",
+    "mr": "जेवढं चुकलं, तेवढंच."
+   },
+   {
+    "id": "r2",
+    "idea": "back",
+    "ask": "How do you say पाच मिनिटांत परत फोन करतो?",
+    "answer": "I’ll call you back in five minutes.",
+    "mr": "in: आत्तापासून."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say लेखी असणं, and पुढे बोला?",
+    "answer": "Have it in writing, and go on.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Call back me when you’re free.",
+    "accepted": [
+     "Call me back when you’re free.",
+     "When you’re free, call me back."
+    ],
+    "reason": "“Me” sits **in the middle**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी सध्या कॉलवर आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "I’m on a call now.",
+     "I’m on a call right now.",
+     "I’m on a call at the moment.",
+     "I’m on a call at present.",
+     "I am on a call now.",
+     "I am on a call right now.",
+     "I am on a call at the moment.",
+     "I am on a call at present.",
+     "I’m currently on a call.",
+     "I am currently on a call.",
+     "Right now, I’m on a call.",
+     "Right now, I am on a call."
+    ],
+    "reason": "You’re **“on”** a call."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "The train leaves ten minutes from now. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It leaves after ten minutes.",
+      "reason": "People understand you, but it’s **“in”**."
+     },
+     {
+      "text": "It leaves in ten minutes.",
+      "reason": "आत्तापासून: **“in”**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "सॉरी, मला तुमचं नाव कळलं नाही.",
+    "quoteMr": true,
+    "parts": [
+     "your name",
+     "I",
+     "sorry",
+     "catch",
+     "didn’t"
+    ],
+    "accepted": [
+     "Sorry, I didn’t catch your name."
+    ],
+    "reason": "“Catch” is for words that **fly past** you."
+   }
+  ]
+ }
+}

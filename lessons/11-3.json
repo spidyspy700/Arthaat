@@ -1,0 +1,850 @@
+{
+ "id": "11-3",
+ "chapter": 11,
+ "title": "Speaking in a meeting",
+ "titleMr": "मीटिंगमध्ये बोलताना",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "roundtable",
+  "lead": "You have something to say. By the time the sentence is ready, somebody else is speaking. How do you get in without pushing, and what do you say first?",
+  "hook": {
+   "mr": "मला एक शंका आहे.",
+   "options": [
+    "I have a question.",
+    "I have one doubt."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मला",
+     "एक",
+     "शंका",
+     "आहे"
+    ],
+    "en": [
+     "I",
+     "have",
+     "a",
+     "question"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3,
+      "key"
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "pick": 3
+   },
+   "why": "शंका विचारायची असेल, तर **“question”**. “Doubt” म्हणजे **विश्वास नसणं**, म्हणून “I have a doubt” ऐकून समोरच्याला वाटतं, आपण चुकलो की काय."
+  },
+  "whole": {
+   "title": "Twenty seconds at the table",
+   "lead": "Aisha speaks once in this meeting. The plan changes. How?",
+   "rows": [
+    {
+     "text": "Could I come in here?",
+     "note": "Knock first.",
+     "lesson": "3-1"
+    },
+    {
+     "text": "As Meera said, we’re short of time, and I agree.",
+     "note": "Give someone else a little credit.",
+     "lesson": "7-2"
+    },
+    {
+     "text": "What worries me is the bus. It takes forty people, and sixty have signed up.",
+     "note": "One point, with a fact.",
+     "lesson": "9-1"
+    },
+    {
+     "text": "Could we hire a second one, or ask some of them to come by train?",
+     "note": "Leave them something to decide.",
+     "lesson": "8-6"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "enter",
+    "mark": "add something",
+    "en": "Knock, and then come in",
+    "mr": "आधी दार वाजवा, मग आत या"
+   },
+   {
+    "idea": "build",
+    "mark": "As Meera said",
+    "en": "Build on what somebody said",
+    "mr": "दुसऱ्याच्या मुद्द्यावर पुढे बांधा"
+   }
+  ],
+  "build": {
+   "en": "As Meera said, we’re short of time, so let’s start with the bus and leave the food until tomorrow.",
+   "mr": "मीराने म्हटल्याप्रमाणे, वेळ कमी आहे, म्हणून बसपासून सुरुवात करूया, आणि जेवणाचं उद्यावर ठेवूया."
+  }
+ },
+ "ideas": [
+  {
+   "id": "enter",
+   "menu": "Getting in",
+   "title": "Knock, and then come in",
+   "titleMr": "आधी दार वाजवा, मग आत या",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "Let me to say something.",
+     "right": "Let me say something.",
+     "why": "After “let me”, **the short form**.",
+     "mr": "मला काहीतरी बोलू द्या."
+    },
+    {
+     "wrong": "Can I put one point?",
+     "right": "Can I make a point?",
+     "why": "You **“make”** a point in English.",
+     "mr": "मी एक मुद्दा मांडू का?"
+    },
+    {
+     "wrong": "Could you explain me the plan?",
+     "right": "Could you explain the plan to me?",
+     "why": "You explain a thing **to** a person.",
+     "mr": "तुम्ही मला योजना समजावून सांगाल का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Could I add something here?",
+     "mr": "मी इथे काही सांगू का?"
+    },
+    {
+     "en": "Could I add something here before we decide?",
+     "add": "before we decide",
+     "note": "It says why you can’t **wait**.",
+     "mr": "आपण ठरवण्याआधी मी इथे काही सांगू का?"
+    },
+    {
+     "en": "Could I add something here before we decide, since nobody has asked the driver?",
+     "add": "since nobody has asked the driver",
+     "note": "“Since” is **कारण** here.",
+     "mr": "आपण ठरवण्याआधी मी इथे काही सांगू का, कारण ड्रायव्हरला कोणी विचारलंच नाही?"
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Somebody has just finished speaking. How do you get in?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Could I come in here?",
+       "reason": "It **knocks** before it enters."
+      },
+      {
+       "text": "Now it’s my turn.",
+       "reason": "It’s true, but it **pushes** the others."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तुम्ही ते परत सांगाल का?",
+     "quoteMr": true,
+     "parts": [
+      "that",
+      "could",
+      "you",
+      "say",
+      "again"
+     ],
+     "accepted": [
+      "Could you say that again?"
+     ],
+     "reason": "Polite, short and **always allowed**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Please explain us the second point.",
+     "accepted": [
+      "Please explain the second point to us.",
+      "Please explain the second point.",
+      "Please explain to us the second point."
+     ],
+     "reason": "You explain something **to** someone."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी एक प्रश्न विचारू का?",
+     "quoteMr": true,
+     "accepted": [
+      "Can I ask a question?",
+      "Could I ask a question?",
+      "May I ask a question?",
+      "Can I ask you a question?",
+      "Could I ask you a question?",
+      "May I ask you a question?",
+      "Can I ask one question?",
+      "Could I ask one question?",
+      "May I ask one question?",
+      "Can I ask something?",
+      "Could I ask something?",
+      "May I ask something?"
+     ],
+     "reason": "विचारू का is **“Can I ask”** or “Could I ask”."
+    }
+   ],
+   "model": {
+    "mr": "मी इथे काही सांगू का?",
+    "en": "Could I add something here?",
+    "notice": "“Add” says that you’re **building**, not breaking in."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "इथे",
+      "काही",
+      "सांगू का"
+     ],
+     "en": [
+      "Could I",
+      "add",
+      "something",
+      "here"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "बोलणाऱ्याचं वाक्य संपलं, की लगेच छोटं वाक्य टाका: **“Could I add something here?”** लोक थांबतात, आणि मोठं वाक्य जुळवायला तुम्हाला **दोन सेकंद मिळतात**.",
+    "en": "The first line is only a **door**. “Sorry to jump in” works too. Say it as soon as the speaker breathes, and the room will **wait for you** while you find your words."
+   },
+   "takeaway": [
+    "A short line first, and then your point.",
+    "आधी छोटं वाक्य, मग मुद्दा."
+   ]
+  },
+  {
+   "id": "build",
+   "menu": "Building on a point",
+   "title": "Build on what somebody said",
+   "titleMr": "दुसऱ्याच्या मुद्द्यावर पुढे बांधा",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I am agree with you.",
+     "right": "I agree with you.",
+     "why": "“Agree” is an action, so **no “am”**.",
+     "mr": "मी तुझ्याशी सहमत आहे."
+    },
+    {
+     "wrong": "As Rohan told, it’s expensive.",
+     "right": "As Rohan said, it’s expensive.",
+     "why": "From lesson 31: “told” needs **a person** after it.",
+     "mr": "रोहनने म्हटल्याप्रमाणे, ते महाग आहे."
+    },
+    {
+     "wrong": "According to me, it’s too late.",
+     "right": "I think it’s too late.",
+     "why": "“According to” is for **other people**: according to the driver.",
+     "mr": "माझ्या मते, उशीर झालाय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "As Meera said, we’re short of time.",
+     "mr": "मीराने म्हटल्याप्रमाणे, वेळ कमी आहे."
+    },
+    {
+     "en": "As Meera said, we’re short of time, so let’s start with the bus.",
+     "add": "so let’s start with the bus",
+     "note": "Now you’re **leading**, and nobody has been pushed.",
+     "mr": "मीराने म्हटल्याप्रमाणे, वेळ कमी आहे, म्हणून बसपासून सुरुवात करूया."
+    },
+    {
+     "en": "As Meera said, we’re short of time, so let’s start with the bus and leave the food until tomorrow.",
+     "add": "and leave the food until tomorrow",
+     "note": "“Leave it until” is **ठेवणं**, for a later day.",
+     "mr": "मीराने म्हटल्याप्रमाणे, वेळ कमी आहे, म्हणून बसपासून सुरुवात करूया, आणि जेवणाचं उद्यावर ठेवूया."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You like Omkar’s idea, and you have one of your own. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I thought of that before you did.",
+       "reason": "It may be true, but it **helps nobody**."
+      },
+      {
+       "text": "I like that, and we could start earlier.",
+       "reason": "It **builds** on his idea."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी तुझ्या पहिल्या मुद्द्याशी सहमत आहे.",
+     "quoteMr": true,
+     "parts": [
+      "your",
+      "agree",
+      "I",
+      "first point",
+      "with"
+     ],
+     "accepted": [
+      "I agree with your first point."
+     ],
+     "reason": "You agree **with** a person or a point."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "According to me, the hall is too small.",
+     "accepted": [
+      "I think the hall is too small.",
+      "In my opinion, the hall is too small.",
+      "In my view, the hall is too small."
+     ],
+     "reason": "For your own view: **“I think”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ईशाने म्हटल्याप्रमाणे, हॉल लहान आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "As Isha said, the hall is small.",
+      "As Isha said, the hall is little.",
+      "As Isha mentioned, the hall is small.",
+      "As Isha mentioned, the hall is little.",
+      "As Isha pointed out, the hall is small.",
+      "As Isha pointed out, the hall is little.",
+      "Like Isha said, the hall is small.",
+      "Like Isha said, the hall is little."
+     ],
+     "reason": "म्हटल्याप्रमाणे is **“as Isha said”**."
+    }
+   ],
+   "model": {
+    "mr": "मीराने म्हटल्याप्रमाणे, वेळ कमी आहे.",
+    "en": "As Meera said, we’re short of time.",
+    "notice": "-प्रमाणे is **“as”**, and no “told” follows it."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मीराने",
+      "म्हटल्याप्रमाणे",
+      "वेळ",
+      "कमी आहे"
+     ],
+     "en": [
+      "As Meera said",
+      "we’re short",
+      "of time"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "दुसऱ्याचं नाव घेतलं, की ती व्यक्ती **तुमच्या बाजूने** होते. “मीराने म्हटल्याप्रमाणे” म्हणजे **“As Meera said”**. त्यानंतर तुमचा मुद्दा आला, की तो एकट्याचा राहत नाही.",
+    "en": "Start with a name, agree with one part, and then add **your own step**. “As Meera said” and “I like Omkar’s idea, and” make people listen. Your own view needs **“I think”**, because “according to” is only for other people."
+   },
+   "takeaway": [
+    "As Meera said, and then your point.",
+    "आधी नाव, मग आपला मुद्दा."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the meeting about listening",
+  "title": "The meeting about listening",
+  "art": "bubble",
+  "lead": "Everybody is in the big room by ten. Tanvi has taken the chair by the window.",
+  "story": [
+   "Mr Rao had called a meeting, and the topic was listening.",
+   "“Could I add something here?” said Tanvi, two minutes after it began.",
+   "“As I was saying,” said Mr Rao, “nobody in this office listens.”",
+   "Everyone agreed, and everyone said so at length. Rohan built on Aisha’s point. Aisha built on Rohan’s.",
+   "“Sorry to jump in,” said Tanvi, “but I think you should all look out of the window.”",
+   "“In a minute, Tanvi,” said Mr Rao kindly. “We must let people finish.”",
+   "An hour later, there were nine points on the board. The first was LISTEN MORE.",
+   "“What a useful meeting!” said Mr Rao. “Now, Tanvi. You’ve been very quiet. What did you want to say?”",
+   "Tanvi looked out of the window. “It doesn’t matter now,” she said. “They’ve taken your car away.”"
+  ],
+  "gloss": [
+   [
+    "at length",
+    "सविस्तर, लांबण लावत"
+   ],
+   [
+    "jump in",
+    "मध्येच बोलणं"
+   ],
+   [
+    "They’ve taken your car away",
+    "ते तुमची गाडी घेऊन गेले"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What was happening outside?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Someone was waiting to join them.",
+      "reason": "She talks about **a car**."
+     },
+     {
+      "text": "Someone was taking the car away.",
+      "reason": "It was **still there** when she first spoke."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What was wrong with Tanvi’s first two tries?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She was rude to Mr Rao.",
+      "reason": "“Sorry to jump in” is **kind**."
+     },
+     {
+      "text": "Nothing, but nobody was listening.",
+      "reason": "Both lines were **polite and clear**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why is the first point on the board funny?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "They wrote it and didn’t do it.",
+      "reason": "LISTEN MORE, and Tanvi was **waiting** all the time."
+     },
+     {
+      "text": "They wrote it with a mistake.",
+      "reason": "There’s **no mistake** in it."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "मीटिंगचा विषयच होता **“ऐकणं”**, आणि तन्वीचं कोणीच ऐकलं नाही! फळ्यावर पहिला मुद्दा “जास्त ऐका”, आणि खिडकीबाहेर **साहेबांची गाडी उचलून नेली** जातेय."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Two of these can save a long meeting. Which two?",
+  "list": [
+   {
+    "en": "call a meeting",
+    "mr": "मीटिंग बोलावणं",
+    "pair": "You “call” it when you arrange it, and “cancel” it when you don’t want it.",
+    "place": "the lesson",
+    "seen": "had called a meeting",
+    "example": "They called a meeting about the lift."
+   },
+   {
+    "en": "at length",
+    "mr": "लांबण लावून",
+    "pair": "A polite way to say “for too long”.",
+    "place": "the lesson",
+    "seen": "said so at length",
+    "example": "He spoke at length about his knee."
+   },
+   {
+    "en": "let someone finish",
+    "mr": "बोलणं पूर्ण करू देणं",
+    "pair": "After “let” and the person, the short form.",
+    "place": "the lesson",
+    "seen": "let people finish",
+    "example": "Let her finish, please."
+   },
+   {
+    "en": "it doesn’t matter",
+    "mr": "काही हरकत नाही, आता काही फरक पडत नाही",
+    "pair": "“Matter” is an action here.",
+    "place": "the lesson",
+    "seen": "It doesn’t matter now",
+    "example": "It doesn’t matter who started it."
+   },
+   {
+    "en": "take something away",
+    "mr": "घेऊन जाणं",
+    "pair": "“Away” says that it’s gone from here.",
+    "place": "the lesson",
+    "seen": "taken your car away",
+    "example": "The waiter took my plate away."
+   },
+   {
+    "en": "look out of the window",
+    "mr": "खिडकीबाहेर बघणं",
+    "pair": "“Out of”, in two words.",
+    "place": "the lesson",
+    "seen": "look out of the window",
+    "example": "She looked out of the window and smiled."
+   },
+   {
+    "en": "sign up",
+    "mr": "नाव नोंदवणं",
+    "pair": "You sign up “for” a trip or a class.",
+    "place": "the lesson",
+    "seen": "sixty have signed up",
+    "example": "I’ve signed up for a swimming class."
+   },
+   {
+    "en": "short of time",
+    "mr": "वेळ कमी असणं",
+    "pair": "You can be short of money, chairs or breath too.",
+    "place": "the lesson",
+    "seen": "we’re short of time",
+    "example": "We’re short of chairs."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He didn’t let me to finish.",
+    "accepted": [
+     "He didn’t let me finish.",
+     "He did not let me finish."
+    ],
+    "reason": "After “let me”, **the short form**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You lost a cheap pen that a friend gave you. What does a kind friend say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It doesn’t matter at all.",
+      "reason": "काही हरकत नाही is **“it doesn’t matter”**."
+     },
+     {
+      "text": "It isn’t matter at all.",
+      "reason": "“Matter” is an action, so **“doesn’t”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आपल्याकडे पैसे कमी आहेत.",
+    "quoteMr": true,
+    "accepted": [
+     "We’re short of money.",
+     "We are short of money.",
+     "We don’t have enough money.",
+     "We do not have enough money.",
+     "We don’t have much money.",
+     "We do not have much money."
+    ],
+    "reason": "कमी असणं is **“be short of”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "What you’d have said",
+  "art": "paper",
+  "lead": "Everybody thinks of the perfect line on the way home. Write it now, and keep it for next time.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Your group is choosing a topic, and you have a worry. Write three or four sentences: get in, build on someone, make your point, and ask.",
+    "model": [
+     "Could I come in here? As Nikhil said, the topic is interesting, and I like it too. What worries me is the time, because all the books are in Mumbai. Could we choose something that we can see from this window?"
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Your team is choosing a date, and you have a worry. Write three or four sentences: get in, build on someone, make your point, and ask.",
+    "model": [
+     "Sorry to jump in. I agree with Aisha that we should tell the customer soon. But Friday is a holiday in Kolkata, so half of them won’t read it. Could we send it on Thursday morning instead?"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "दार वाजवा.",
+    "Knock with a short line."
+   ],
+   [
+    "कोणाशी सहमत आहात?",
+    "Agree with someone by name."
+   ],
+   [
+    "तुमचा एक मुद्दा, आणि प्रश्न.",
+    "Make one point, and end with a question."
+   ]
+  ],
+  "checks": [
+   "Is your first line short enough to say without thinking?",
+   "Did you give somebody credit?",
+   "Is there one clear thing for the others to decide?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Ten seconds to get in",
+  "art": "mic",
+  "lead": "The others are choosing a restaurant for forty people, and nobody has asked about the price. The speaker takes a breath. Go.",
+  "plan": [
+   [
+    "दार वाजवा.",
+    "One short line to get in."
+   ],
+   [
+    "एक प्रश्न.",
+    "One question, and stop."
+   ]
+  ],
+  "checks": [
+   "Did you start before the sentence in your head was perfect?",
+   "Did you stop after your question?"
+  ],
+  "plain": [
+   "Knock and ask",
+   "Could I just check something? How much is it for each person?"
+  ],
+  "polished": [
+   "Build and ask",
+   "I like Rohan’s idea, and it’s near the station too. Could I just check the price for each person before we book?"
+  ],
+  "mr": "पहिलं वाक्य दार वाजवतं, आणि लगेच प्रश्न येतो. दुसऱ्यात रोहनला श्रेय मिळतं, म्हणून प्रश्न विरोधासारखा वाटत नाही."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I am not agree with the second point.",
+   "accepted": [
+    "I don’t agree with the second point.",
+    "I do not agree with the second point.",
+    "I disagree with the second point."
+   ],
+   "reason": "“Agree” is an action: **“I don’t agree”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You didn’t understand a slide. What do you ask?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "I have a doubt about it.",
+     "reason": "They may think that you **don’t believe** them."
+    },
+    {
+     "text": "Could you explain that chart again?",
+     "reason": "It says **which part** you mean."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला एक मुद्दा मांडायचा आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "I’d like to make a point.",
+    "I would like to make a point.",
+    "I want to make a point.",
+    "I have a point to make."
+   ],
+   "reason": "मुद्दा मांडणं is **“make a point”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I used to living in Kolhapur.",
+   "accepted": [
+    "I used to live in Kolhapur."
+   ],
+   "reason": "From lesson 49: after “used to”, **the short form**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी आत्ताच तुमचा ईमेल वाचला.",
+   "quoteMr": true,
+   "parts": [
+    "email",
+    "your",
+    "read",
+    "I’ve",
+    "just"
+   ],
+   "accepted": [
+    "I’ve just read your email."
+   ],
+   "reason": "From lesson 48: आत्ताच is **“just”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "enter",
+    "ask": "What do you say before you make your point?",
+    "answer": "A short line, such as “Could I add something here?”",
+    "mr": "आधी दार वाजवा."
+   },
+   {
+    "id": "r2",
+    "idea": "build",
+    "ask": "How do you bring in somebody else’s point?",
+    "answer": "As Meera said. And then your own.",
+    "mr": "आधी नाव, मग आपला मुद्दा."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say नाव नोंदवणं, and खिडकीबाहेर बघणं?",
+    "answer": "Sign up, and look out of the window.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She explained me the rules.",
+    "accepted": [
+     "She explained the rules to me.",
+     "She explained the rules."
+    ],
+    "reason": "You explain something **to** someone."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी तुझ्याशी सहमत आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "I agree with you.",
+     "I’m in agreement with you.",
+     "I am in agreement with you."
+    ],
+    "reason": "सहमत असणं is one word: **“agree”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "It’s your own opinion. How do you begin?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "According to me, we should wait.",
+      "reason": "“According to” is for **other people**."
+     },
+     {
+      "text": "I think we should wait.",
+      "reason": "Your own view needs **“I think”**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "त्याला बोलणं पूर्ण करू दे.",
+    "quoteMr": true,
+    "parts": [
+     "him",
+     "let",
+     "finish"
+    ],
+    "accepted": [
+     "Let him finish."
+    ],
+    "reason": "After “let him”, **the short form**."
+   }
+  ]
+ }
+}

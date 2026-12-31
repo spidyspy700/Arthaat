@@ -1,0 +1,132 @@
+title Speaking in a meeting | मीटिंगमध्ये बोलताना
+scene roundtable
+lead You have something to say. By the time the sentence is ready, somebody else is speaking. How do you get in without pushing, and what do you say first?
+hook मला एक शंका आहे. | *I have a question. | I have one doubt.
+hookloom मला;एक;शंका;आहे > I;have;a;question > 0-0 1-2 2-3! 3-1 ^3
+hookwhy शंका विचारायची असेल, तर **"question"**. "Doubt" म्हणजे **विश्वास नसणं**, म्हणून "I have a doubt" ऐकून समोरच्याला वाटतं, आपण चुकलो की काय.
+
++ whole | Twenty seconds at the table | Aisha speaks once in this meeting. The plan changes. How?
+b Could I come in here? | Knock first. | 3-1
+b As Meera said, we're short of time, and I agree. | Give someone else a little credit. | 7-2
+b What worries me is the bus. It takes forty people, and sixty have signed up. | One point, with a fact. | 9-1
+b Could we hire a second one, or ask some of them to come by train? | Leave them something to decide. | 8-6
+
+= enter | Knock, and then come in | आधी दार वाजवा, मग आत या | add something | badge | Getting in
+m मी इथे काही सांगू का? | Could I add something here? | "Add" says that you're **building**, not breaking in.
+l मी;इथे;काही;सांगू का > Could I;add;something;here > 0-0 1-3 2-2 3-0 3-1! ^1
+u बोलणाऱ्याचं वाक्य संपलं, की लगेच छोटं वाक्य टाका: **"Could I add something here?"** लोक थांबतात, आणि मोठं वाक्य जुळवायला तुम्हाला **दोन सेकंद मिळतात**.
+v The first line is only a **door**. "Sorry to jump in" works too. Say it as soon as the speaker breathes, and the room will **wait for you** while you find your words.
+k A short line first, and then your point. | आधी छोटं वाक्य, मग मुद्दा.
+g Could I add something here before we decide? | before we decide | It says why you can't **wait**. | आपण ठरवण्याआधी मी इथे काही सांगू का?
+g Could I add something here before we decide, since nobody has asked the driver? | since nobody has asked the driver | "Since" is **कारण** here. | आपण ठरवण्याआधी मी इथे काही सांगू का, कारण ड्रायव्हरला कोणी विचारलंच नाही?
+x Let me to say something. | Let me say something. | After "let me", **the short form**. | मला काहीतरी बोलू द्या.
+x Can I put one point? | Can I make a point? | You **"make"** a point in English. | मी एक मुद्दा मांडू का?
+X Could you explain me the plan? | Could you explain the plan to me? | You explain a thing **to** a person. | तुम्ही मला योजना समजावून सांगाल का?
+c Somebody has just finished speaking. How do you get in?
+* Could I come in here? | It **knocks** before it enters.
+- Now it's my turn. | It's true, but it **pushes** the others.
+a तुम्ही ते परत सांगाल का? | Could ; you ; say ; that ; again? | Polite, short and **always allowed**.
+f Please explain us the second point. | Please explain the second point to us. // Please explain the second point. // Please explain to us the second point. | You explain something **to** someone.
+s मी एक प्रश्न विचारू का? | [Can/Could/May] I ask a question? // [Can/Could/May] I ask you a question? // [Can/Could/May] I ask one question? // [Can/Could/May] I ask something? | विचारू का is **"Can I ask"** or "Could I ask".
+no Can I ask one doubt?
+
+= build | Build on what somebody said | दुसऱ्याच्या मुद्द्यावर पुढे बांधा | As Meera said | clip | Building on a point
+m मीराने म्हटल्याप्रमाणे, वेळ कमी आहे. | As Meera said, we're short of time. | -प्रमाणे is **"as"**, and no "told" follows it.
+l मीराने;म्हटल्याप्रमाणे;वेळ;कमी आहे > As Meera said;we're short;of time > 0-0 1-0! 2-2 3-1 ^0
+u दुसऱ्याचं नाव घेतलं, की ती व्यक्ती **तुमच्या बाजूने** होते. "मीराने म्हटल्याप्रमाणे" म्हणजे **"As Meera said"**. त्यानंतर तुमचा मुद्दा आला, की तो एकट्याचा राहत नाही.
+v Start with a name, agree with one part, and then add **your own step**. "As Meera said" and "I like Omkar's idea, and" make people listen. Your own view needs **"I think"**, because "according to" is only for other people.
+k As Meera said, and then your point. | आधी नाव, मग आपला मुद्दा.
+g As Meera said, we're short of time, so let's start with the bus. | so let's start with the bus | Now you're **leading**, and nobody has been pushed. | मीराने म्हटल्याप्रमाणे, वेळ कमी आहे, म्हणून बसपासून सुरुवात करूया.
+g As Meera said, we're short of time, so let's start with the bus and leave the food until tomorrow. | and leave the food until tomorrow | "Leave it until" is **ठेवणं**, for a later day. | मीराने म्हटल्याप्रमाणे, वेळ कमी आहे, म्हणून बसपासून सुरुवात करूया, आणि जेवणाचं उद्यावर ठेवूया.
+x I am agree with you. | I agree with you. | "Agree" is an action, so **no "am"**. | मी तुझ्याशी सहमत आहे.
+x As Rohan told, it's expensive. | As Rohan said, it's expensive. | From lesson 31: "told" needs **a person** after it. | रोहनने म्हटल्याप्रमाणे, ते महाग आहे.
+X According to me, it's too late. | I think it's too late. | "According to" is for **other people**: according to the driver. | माझ्या मते, उशीर झालाय.
+c You like Omkar's idea, and you have one of your own. What do you say?
+* I like that, and we could start earlier. | It **builds** on his idea.
+- I thought of that before you did. | It may be true, but it **helps nobody**.
+a मी तुझ्या पहिल्या मुद्द्याशी सहमत आहे. | I ; agree ; with ; your ; first point. | You agree **with** a person or a point.
+f According to me, the hall is too small. | I think the hall is too small. // In my opinion, the hall is too small. // In my view, the hall is too small. | For your own view: **"I think"**.
+s ईशाने म्हटल्याप्रमाणे, हॉल लहान आहे. | As Isha [said/mentioned/pointed out], the hall is [small/little]. // Like Isha said, the hall is [small/little]. | म्हटल्याप्रमाणे is **"as Isha said"**.
+no As Isha told, the hall is small. | As per Isha said, the hall is small.
+
++ read | The meeting about listening | bubble | Everybody is in the big room by ten. Tanvi has taken the chair by the window.
+p Mr Rao had called a meeting, and the topic was listening.
+p "Could I add something here?" said Tanvi, two minutes after it began.
+p "As I was saying," said Mr Rao, "nobody in this office listens."
+p Everyone agreed, and everyone said so at length. Rohan built on Aisha's point. Aisha built on Rohan's.
+p "Sorry to jump in," said Tanvi, "but I think you should all look out of the window."
+p "In a minute, Tanvi," said Mr Rao kindly. "We must let people finish."
+p An hour later, there were nine points on the board. The first was LISTEN MORE.
+p "What a useful meeting!" said Mr Rao. "Now, Tanvi. You've been very quiet. What did you want to say?"
+p Tanvi looked out of the window. "It doesn't matter now," she said. "They've taken your car away."
+gl at length | सविस्तर, लांबण लावत
+gl jump in | मध्येच बोलणं
+gl They've taken your car away | ते तुमची गाडी घेऊन गेले
+c What was happening outside?
+* Someone was taking the car away. | It was **still there** when she first spoke.
+- Someone was waiting to join them. | She talks about **a car**.
+c What was wrong with Tanvi's first two tries?
+* Nothing, but nobody was listening. | Both lines were **polite and clear**.
+- She was rude to Mr Rao. | "Sorry to jump in" is **kind**.
+c Why is the first point on the board funny?
+* They wrote it and didn't do it. | LISTEN MORE, and Tanvi was **waiting** all the time.
+- They wrote it with a mistake. | There's **no mistake** in it.
+j मीटिंगचा विषयच होता **"ऐकणं"**, आणि तन्वीचं कोणीच ऐकलं नाही! फळ्यावर पहिला मुद्दा "जास्त ऐका", आणि खिडकीबाहेर **साहेबांची गाडी उचलून नेली** जातेय.
+
++ words | Two of these can save a long meeting. Which two?
+w call a meeting | मीटिंग बोलावणं | You "call" it when you arrange it, and "cancel" it when you don't want it. | had called a meeting | They called a meeting about the lift.
+w at length | लांबण लावून | A polite way to say "for too long". | said so at length | He spoke at length about his knee.
+w let someone finish | बोलणं पूर्ण करू देणं | After "let" and the person, the short form. | let people finish | Let her finish, please.
+w it doesn't matter | काही हरकत नाही, आता काही फरक पडत नाही | "Matter" is an action here. | It doesn't matter now | It doesn't matter who started it.
+w take something away | घेऊन जाणं | "Away" says that it's gone from here. | taken your car away | The waiter took my plate away.
+w look out of the window | खिडकीबाहेर बघणं | "Out of", in two words. | look out of the window | She looked out of the window and smiled.
+w sign up | नाव नोंदवणं | You sign up "for" a trip or a class. | sixty have signed up | I've signed up for a swimming class.
+w short of time | वेळ कमी असणं | You can be short of money, chairs or breath too. | we're short of time | We're short of chairs.
+f He didn't let me to finish. | He didn't let me finish. // He did not let me finish. | After "let me", **the short form**.
+c You lost a cheap pen that a friend gave you. What does a kind friend say?
+* It doesn't matter at all. | काही हरकत नाही is **"it doesn't matter"**.
+- It isn't matter at all. | "Matter" is an action, so **"doesn't"**.
+s आपल्याकडे पैसे कमी आहेत. | [We're/We are] short of money. // We [don't/do not] have enough money. // We [don't/do not] have much money. | कमी असणं is **"be short of"**.
+no We are less of money. | Our money is short.
+
++ write | What you'd have said | paper | Everybody thinks of the perfect line on the way home. Write it now, and keep it for next time.
+t College | Your group is choosing a topic, and you have a worry. Write three or four sentences: get in, build on someone, make your point, and ask.
+y Could I come in here? As Nikhil said, the topic is interesting, and I like it too. What worries me is the time, because all the books are in Mumbai. Could we choose something that we can see from this window?
+t Work | Your team is choosing a date, and you have a worry. Write three or four sentences: get in, build on someone, make your point, and ask.
+y Sorry to jump in. I agree with Aisha that we should tell the customer soon. But Friday is a holiday in Kolkata, so half of them won't read it. Could we send it on Thursday morning instead?
+n दार वाजवा. | Knock with a short line.
+n कोणाशी सहमत आहात? | Agree with someone by name.
+n तुमचा एक मुद्दा, आणि प्रश्न. | Make one point, and end with a question.
+h Is your first line short enough to say without thinking?
+h Did you give somebody credit?
+h Is there one clear thing for the others to decide?
+
++ speak | Ten seconds to get in | The others are choosing a restaurant for forty people, and nobody has asked about the price. The speaker takes a breath. Go.
+sp Knock and ask | Could I just check something? How much is it for each person?
+sq Build and ask | I like Rohan's idea, and it's near the station too. Could I just check the price for each person before we book?
+sm पहिलं वाक्य दार वाजवतं, आणि लगेच प्रश्न येतो. दुसऱ्यात रोहनला श्रेय मिळतं, म्हणून प्रश्न विरोधासारखा वाटत नाही.
+n दार वाजवा. | One short line to get in.
+n एक प्रश्न. | One question, and stop.
+h Did you start before the sentence in your head was perfect?
+h Did you stop after your question?
+
++ test
+f I am not agree with the second point. | I don't agree with the second point. // I do not agree with the second point. // I disagree with the second point. | "Agree" is an action: **"I don't agree"**.
+c You didn't understand a slide. What do you ask?
+* Could you explain that chart again? | It says **which part** you mean.
+- I have a doubt about it. | They may think that you **don't believe** them.
+s मला एक मुद्दा मांडायचा आहे. | [I'd/I would] like to make a point. // I want to make a point. // I have a point to make. | मुद्दा मांडणं is **"make a point"**.
+no I want to put one point.
+f I used to living in Kolhapur. | I used to live in Kolhapur. | From lesson 49: after "used to", **the short form**.
+a मी आत्ताच तुमचा ईमेल वाचला. | I've ; just ; read ; your ; email. | From lesson 48: आत्ताच is **"just"**.
++ revision
+r enter | What do you say before you make your point? | A short line, such as "Could I add something here?" | आधी दार वाजवा.
+r build | How do you bring in somebody else's point? | As Meera said. And then your own. | आधी नाव, मग आपला मुद्दा.
+r words | How do you say नाव नोंदवणं, and खिडकीबाहेर बघणं? | Sign up, and look out of the window. | दोन्ही वापरून एक वाक्य म्हणा.
+f She explained me the rules. | She explained the rules to me. // She explained the rules. | You explain something **to** someone.
+s मी तुझ्याशी सहमत आहे. | I agree with you. // [I'm/I am] in agreement with you. | सहमत असणं is one word: **"agree"**.
+no I am agree with you. | I agree to you.
+c It's your own opinion. How do you begin?
+* I think we should wait. | Your own view needs **"I think"**.
+- According to me, we should wait. | "According to" is for **other people**.
+a त्याला बोलणं पूर्ण करू दे. | Let ; him ; finish. | After "let him", **the short form**.

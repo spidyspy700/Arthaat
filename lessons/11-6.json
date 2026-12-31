@@ -1,0 +1,454 @@
+{
+ "id": "11-6",
+ "kind": "test",
+ "chapter": 11,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "conference",
+  "lead": "It’s a long day for Nikhil: an interview at ten, a meeting at two, and a call at five. He’d like somebody beside him who knows what to say.",
+  "parts": [
+   [
+    "Ten questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "10 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी नुकताच एक कोर्स पूर्ण केलाय.",
+   "quoteMr": true,
+   "accepted": [
+    "I’ve just finished a course.",
+    "I’ve just completed a course.",
+    "I have just finished a course.",
+    "I have just completed a course.",
+    "I just finished a course.",
+    "I just completed a course.",
+    "I’ve recently finished a course.",
+    "I’ve recently completed a course.",
+    "I have recently finished a course.",
+    "I have recently completed a course.",
+    "I recently finished a course.",
+    "I recently completed a course."
+   ],
+   "reason": "नुकताच is **“just”**, after “I’ve”.",
+   "checks": [
+    "11-1",
+    "now"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’m hoping find a job near home.",
+   "accepted": [
+    "I’m hoping to find a job near home.",
+    "I hope to find a job near home."
+   ],
+   "reason": "“Hope” looks ahead: **“to find”**.",
+   "checks": [
+    "11-1",
+    "next"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी आधी मीटिंगमध्ये कधीच बोलायचो नाही.",
+   "quoteMr": true,
+   "accepted": [
+    "I never used to speak in meetings.",
+    "I never used to talk in meetings.",
+    "I didn’t use to speak in meetings.",
+    "I didn’t use to talk in meetings.",
+    "I never used to speak in a meeting.",
+    "I never used to talk in a meeting.",
+    "I used to never speak in meetings.",
+    "I used to never talk in meetings."
+   ],
+   "reason": "बोलायचो is **“used to”**, and कधीच नाही is “never”.",
+   "checks": [
+    "11-2",
+    "used"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "choose",
+   "ask": "They ask whether he has ever trained anyone. He hasn’t. What does he say?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "No, I have never done anything like it.",
+     "reason": "It’s true, but it **shuts the door**."
+    },
+    {
+     "text": "Not yet, but I’ve taught my cousins.",
+     "reason": "“Yet”, and then **the nearest true thing**."
+    }
+   ],
+   "checks": [
+    "11-2",
+    "yet"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Could you explain me the chart?",
+   "accepted": [
+    "Could you explain the chart to me?",
+    "Could you explain the chart?"
+   ],
+   "reason": "You explain something **to** someone.",
+   "checks": [
+    "11-3",
+    "enter"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आयशाने म्हटल्याप्रमाणे, वेळ कमी आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "As Aisha said, we’re short of time.",
+    "As Aisha said, we are short of time.",
+    "As Aisha mentioned, we’re short of time.",
+    "As Aisha mentioned, we are short of time.",
+    "As Aisha pointed out, we’re short of time.",
+    "As Aisha pointed out, we are short of time.",
+    "As Aisha said, we don’t have much time.",
+    "As Aisha said, we do not have much time.",
+    "As Aisha mentioned, we don’t have much time.",
+    "As Aisha mentioned, we do not have much time.",
+    "As Aisha pointed out, we don’t have much time.",
+    "As Aisha pointed out, we do not have much time.",
+    "As Aisha said, there isn’t much time.",
+    "As Aisha said, there is not much time.",
+    "As Aisha mentioned, there isn’t much time.",
+    "As Aisha mentioned, there is not much time.",
+    "As Aisha pointed out, there isn’t much time.",
+    "As Aisha pointed out, there is not much time.",
+    "As Aisha said, time is short.",
+    "As Aisha mentioned, time is short.",
+    "As Aisha pointed out, time is short."
+   ],
+   "reason": "म्हटल्याप्रमाणे is **“as Aisha said”**.",
+   "checks": [
+    "11-3",
+    "build"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तुम्ही तेरा म्हणालात की तीस?",
+   "quoteMr": true,
+   "accepted": [
+    "Did you say thirteen or thirty?",
+    "Sorry, did you say thirteen or thirty?",
+    "Was that thirteen or thirty?",
+    "Sorry, was that thirteen or thirty?",
+    "Did you say 13 or 30?"
+   ],
+   "reason": "Ask only for **the part you missed**.",
+   "checks": [
+    "11-4",
+    "check"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’ll call back you in an hour.",
+   "accepted": [
+    "I’ll call you back in an hour.",
+    "I will call you back in an hour."
+   ],
+   "reason": "“You” goes **in the middle**.",
+   "checks": [
+    "11-4",
+    "back"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "विक्री पंधरा टक्क्यांनी वाढली.",
+   "quoteMr": true,
+   "accepted": [
+    "Sales rose by fifteen per cent.",
+    "Sales rose by fifteen percent.",
+    "Sales rose by 15 per cent.",
+    "Sales rose by 15 percent.",
+    "Sales went up by fifteen per cent.",
+    "Sales went up by fifteen percent.",
+    "Sales went up by 15 per cent.",
+    "Sales went up by 15 percent.",
+    "Sales increased by fifteen per cent.",
+    "Sales increased by fifteen percent.",
+    "Sales increased by 15 per cent.",
+    "Sales increased by 15 percent.",
+    "Sales have risen by fifteen per cent.",
+    "Sales have risen by fifteen percent.",
+    "Sales have risen by 15 per cent.",
+    "Sales have risen by 15 percent.",
+    "Sales have gone up by fifteen per cent.",
+    "Sales have gone up by fifteen percent.",
+    "Sales have gone up by 15 per cent.",
+    "Sales have gone up by 15 percent.",
+    "Sales have increased by fifteen per cent.",
+    "Sales have increased by fifteen percent.",
+    "Sales have increased by 15 per cent.",
+    "Sales have increased by 15 percent.",
+    "Sales grew by fifteen per cent.",
+    "Sales grew by fifteen percent.",
+    "Sales grew by 15 per cent.",
+    "Sales grew by 15 percent.",
+    "Sales have grown by fifteen per cent.",
+    "Sales have grown by fifteen percent.",
+    "Sales have grown by 15 per cent.",
+    "Sales have grown by 15 percent.",
+    "Sales rose fifteen per cent.",
+    "Sales rose fifteen percent.",
+    "Sales rose 15 per cent.",
+    "Sales rose 15 percent.",
+    "Sales went up fifteen per cent.",
+    "Sales went up fifteen percent.",
+    "Sales went up 15 per cent.",
+    "Sales went up 15 percent.",
+    "Sales increased fifteen per cent.",
+    "Sales increased fifteen percent.",
+    "Sales increased 15 per cent.",
+    "Sales increased 15 percent.",
+    "Sales have risen fifteen per cent.",
+    "Sales have risen fifteen percent.",
+    "Sales have risen 15 per cent.",
+    "Sales have risen 15 percent.",
+    "Sales have gone up fifteen per cent.",
+    "Sales have gone up fifteen percent.",
+    "Sales have gone up 15 per cent.",
+    "Sales have gone up 15 percent.",
+    "Sales have increased fifteen per cent.",
+    "Sales have increased fifteen percent.",
+    "Sales have increased 15 per cent.",
+    "Sales have increased 15 percent."
+   ],
+   "reason": "-नी is **“by”**.",
+   "checks": [
+    "11-5",
+    "change"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "choose",
+   "ask": "The report says 24.8 per cent. What does he say on the call?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "About one in four.",
+     "reason": "People can **see** four customers."
+    },
+    {
+     "text": "Twenty-four point eight, roughly.",
+     "reason": "It isn’t rough, and nobody can **see** it."
+    }
+   ],
+   "checks": [
+    "11-5",
+    "people"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Five lines before lunch",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ]
+  },
+  {
+   "id": "questions-2",
+   "title": "Five lines after lunch",
+   "lead": "The meeting has begun, and the phone will ring at five.",
+   "questions": [
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10"
+   ]
+  }
+ ],
+ "title": "Test: interviews, meetings and calls",
+ "titleMr": "चाचणी: इंटरव्ह्यू, मीटिंग आणि कॉल",
+ "write": {
+  "menu": "A real task",
+  "title": "The answer you’ll use for years",
+  "art": "bubble",
+  "lead": "“Tell me about yourself.” You’ll hear it in interviews, at weddings and on trains. After today, you’ll be glad to.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "Write your own answer in 60 to 80 words: now, before and next. Give one number and one detail that people will remember.",
+    "model": [
+     "I’m a physiotherapist at a small hospital in Kolhapur, and I’ve just started a walking group for people over seventy. We began with four members, and now there are thirty-one.",
+     "Before that, I worked with wrestlers, who are much worse at following instructions.",
+     "I’m hoping to run a clinic where older people come before they fall, and not after, which is why your training programme interests me so much."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आत्ता काय करता?",
+    "Now: what you do."
+   ],
+   [
+    "आधी, एका ओळीत.",
+    "Before: one line."
+   ],
+   [
+    "पुढे काय, आणि इथेच का?",
+    "Next: and why here."
+   ]
+  ],
+  "checks": [
+   "It starts with today, not with your birth.",
+   "There’s one number, and it means something.",
+   "There’s one detail that somebody will repeat at dinner.",
+   "You could say it in a minute, without learning it by heart."
+  ]
+ },
+ "later": [
+  "q1",
+  "q6",
+  "q9"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "मला समजलं नाही.",
+    "plain": "I didn’t understand.",
+    "ask": "The speaker is quick, the room is full, and you’re lost. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "Could you take us through that last part once more?",
+      "fits": "others are probably lost too"
+     },
+     {
+      "kind": "witty",
+      "text": "I was with you until “Good morning”.",
+      "fits": "the speaker is your friend, and there’s tea after this"
+     }
+    ],
+    "why": "**“Take us through”** मध्ये “us” आहे: फक्त मलाच नाही, तर सगळ्यांनाच परत ऐकायला आवडेल. दुसऱ्यात “गुड मॉर्निंग” पर्यंत सगळं कळलं होतं, म्हणजे **काहीच कळलं नाही**!"
+   },
+   {
+    "id": "way2",
+    "mr": "माझा अनुभव कमी आहे.",
+    "plain": "I don’t have much experience.",
+    "ask": "It’s an interview, and they’ve noticed. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "I have ten years of experience in giving advice, and none in taking it.",
+      "fits": "you’re among friends who know how true it is"
+     },
+     {
+      "kind": "polished",
+      "text": "I’m at the beginning, so I ask questions, and I only have to ask them once.",
+      "fits": "you want your weakness to work for you"
+     }
+    ],
+    "why": "पहिल्यात कमी अनुभव मान्य केला, आणि लगेच **त्याचा फायदा** सांगितला. दुसऱ्यात अनुभव दहा वर्षांचा आहे, पण तो **सल्ला द्यायचा**, घ्यायचा नाही."
+   },
+   {
+    "id": "way3",
+    "mr": "ही मीटिंग खूप लांबली.",
+    "plain": "This meeting is too long.",
+    "ask": "It’s half past six, and you’re beside your best friend. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "When this meeting began, I had more hair.",
+      "fits": "you’re whispering"
+     },
+     {
+      "kind": "polished",
+      "text": "Could we settle the date now and take the rest by email?",
+      "fits": "you want to help everyone to go home"
+     }
+    ],
+    "why": "पहिलं वाक्य खरंच **मीटिंग संपवतं**: एक निर्णय आत्ता, बाकीचं ईमेलवर. दुसरं फक्त शेजारच्याच्या कानात: मीटिंग इतकी लांबली, की **केसच गळले**."
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "मला लोकांसमोर बोलायला भीती वाटते.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "I’m afraid of speaking in public.",
+    "polished": "I used to avoid speaking in public, so now I say one thing in every meeting, before I have time to worry.",
+    "witty": "I’m not afraid of public speaking. I’m afraid of the public."
+   },
+   "note": "Yours can be different and just as good. The polished line turns a fear into a habit that anyone can copy.",
+   "takeaway": [
+    "One thing, early, in every meeting. That’s how it starts.",
+    "प्रत्येक मीटिंगमध्ये, लवकर, एक गोष्ट बोला. सुरुवात तिथूनच होते."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can answer, ask, check and explain, on your feet. You’re ready for chapter 12: tone.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

@@ -1,0 +1,862 @@
+{
+ "id": "11-2",
+ "chapter": 11,
+ "title": "Harder interview questions",
+ "titleMr": "अवघड प्रश्न",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "waiting",
+  "lead": "“What’s your biggest weakness?” “Have you ever used this software?” Some questions seem to have no good answer. They do, and it’s usually the honest one, said in the right order.",
+  "hook": {
+   "mr": "त्याबद्दल मला फारसं माहीत नाही.",
+   "options": [
+    "I’m not having much idea about it.",
+    "I don’t know much about it."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "त्याबद्दल",
+     "मला",
+     "फारसं",
+     "माहीत नाही"
+    ],
+    "en": [
+     "I",
+     "don’t know",
+     "much",
+     "about it"
+    ],
+    "pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "माहीत असणं ही **सतत असणारी स्थिती** आहे, म्हणून “I’m knowing” किंवा “I’m having” नको. साधं **“I don’t know much”** पुरतं."
+  },
+  "whole": {
+   "title": "“What’s your biggest weakness?”",
+   "lead": "A real weakness, a real story, and what happens now. It takes twenty seconds.",
+   "rows": [
+    {
+     "text": "I used to say yes to everything, and then finish it all at midnight.",
+     "note": "A true habit, but in the past.",
+     "lesson": "2-7"
+    },
+    {
+     "text": "Last year, I missed my cousin’s engagement because of a poster that nobody had asked for.",
+     "note": "One small story. It makes you human.",
+     "lesson": "8-1"
+    },
+    {
+     "text": "So now, before I say yes, I ask when it’s needed.",
+     "note": "What you do about it today.",
+     "lesson": "7-2"
+    },
+    {
+     "text": "I still like to help, but I’m in bed by eleven.",
+     "note": "End on your feet.",
+     "lesson": "10-1"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "used",
+    "mark": "I used to",
+    "en": "A weakness: before, and now",
+    "mr": "कमतरता: आधी आणि आता"
+   },
+   {
+    "idea": "yet",
+    "mark": "yet",
+    "en": "“Yet” keeps the door open",
+    "mr": "“yet”: दार उघडं ठेवा"
+   }
+  ],
+  "build": {
+   "en": "I haven’t used it yet, but I learnt something similar last year in about three weeks.",
+   "mr": "मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी साधारण तीन आठवड्यांत शिकलो."
+  }
+ },
+ "ideas": [
+  {
+   "id": "used",
+   "menu": "Before and now",
+   "title": "A weakness: before, and now",
+   "titleMr": "कमतरता: आधी आणि आता",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "I used to working late.",
+     "right": "I used to work late.",
+     "why": "After “used to”, **the short form**.",
+     "mr": "मी उशिरापर्यंत काम करायचो."
+    },
+    {
+     "wrong": "I didn’t used to like it.",
+     "right": "I didn’t use to like it.",
+     "why": "“Did” already carries the past, so **“use”**.",
+     "mr": "मला ते आधी आवडायचं नाही."
+    },
+    {
+     "wrong": "My weakness is that I’m a perfectionist.",
+     "right": "I sometimes spend too long on small things.",
+     "why": "The word is worn out. Say **what really happens**.",
+     "mr": "मी कधीकधी छोट्या गोष्टींवर खूप वेळ घालवतो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I used to say yes to everyone.",
+     "mr": "मी आधी सगळ्यांना हो म्हणायचो."
+    },
+    {
+     "en": "I used to say yes to everyone, but now I look at my week first.",
+     "add": "but now I look at my week first",
+     "note": "“But now” **turns** the answer.",
+     "mr": "मी आधी सगळ्यांना हो म्हणायचो, पण आता मी आधी माझा आठवडा बघतो."
+    },
+    {
+     "en": "I used to say yes to everyone, but now I look at my week first, and nobody has minded.",
+     "add": "and nobody has minded",
+     "note": "“Mind” is **वाईट वाटणं** here.",
+     "mr": "मी आधी सगळ्यांना हो म्हणायचो, पण आता मी आधी माझा आठवडा बघतो, आणि कोणाला वाईटही वाटलेलं नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Which weakness will they believe?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I really don’t have any weaknesses.",
+       "reason": "That’s **one** already."
+      },
+      {
+       "text": "I used to avoid phone calls.",
+       "reason": "It’s **small and true**, and it can change."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आता मी रोज एक यादी करतो.",
+     "quoteMr": true,
+     "parts": [
+      "make",
+      "I",
+      "a list",
+      "every day",
+      "now"
+     ],
+     "accepted": [
+      "Now, I make a list every day."
+     ],
+     "reason": "It’s a habit today, so **the short form**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I am used to wake up late, but now I don’t.",
+     "accepted": [
+      "I used to wake up late, but now I don’t.",
+      "I used to wake up late, but I don’t now."
+     ],
+     "reason": "An old habit is **“I used to”**, with no “am”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी आधी खूप वेगाने बोलायचो.",
+     "quoteMr": true,
+     "accepted": [
+      "I used to speak very fast.",
+      "I used to speak very quickly.",
+      "I used to speak too fast.",
+      "I used to speak too quickly.",
+      "I used to speak really fast.",
+      "I used to speak really quickly.",
+      "I used to talk very fast.",
+      "I used to talk very quickly.",
+      "I used to talk too fast.",
+      "I used to talk too quickly.",
+      "I used to talk really fast.",
+      "I used to talk really quickly."
+     ],
+     "reason": "बोलायचो is **“used to speak”**."
+    }
+   ],
+   "model": {
+    "mr": "मी आधी सगळ्यांना हो म्हणायचो.",
+    "en": "I used to say yes to everyone.",
+    "notice": "म्हणायचो tells us that it **isn’t true now**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "आधी",
+      "सगळ्यांना",
+      "हो",
+      "म्हणायचो"
+     ],
+     "en": [
+      "I",
+      "used to",
+      "say",
+      "yes",
+      "to everyone"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1,
+       "key"
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "**-चो, -ची, -चे** म्हणजे सवय होती, आता नाही. इंग्रजीत ते **“used to”**. मुलाखतीत हे फार उपयोगी आहे: कमतरता खरी असते, पण **मागे पडलेली** असते.",
+    "en": "Choose a weakness that’s true, small and **nearly over**. Say **“I used to”**, tell one short story, and finish with what you do now. “I work too hard” isn’t an answer, and they’ve heard it since morning."
+   },
+   "takeaway": [
+    "I used to, so now I.",
+    "आधी असं होतं, म्हणून आता असं करतो."
+   ]
+  },
+  {
+   "id": "yet",
+   "menu": "Honest, with a next step",
+   "title": "“Yet” keeps the door open",
+   "titleMr": "“yet”: दार उघडं ठेवा",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "I didn’t used it yet.",
+     "right": "I haven’t used it yet.",
+     "why": "“Yet” goes with **“haven’t”**.",
+     "mr": "मी ते अजून वापरलं नाही."
+    },
+    {
+     "wrong": "I have never drive a van.",
+     "right": "I have never driven a van.",
+     "why": "After “have never”, **the third form**.",
+     "mr": "मी कधीच व्हॅन चालवली नाही."
+    },
+    {
+     "wrong": "I will try my level best.",
+     "right": "I’ll do my best.",
+     "why": "“Level best” is old-fashioned now. A **plain promise** is stronger.",
+     "mr": "मी माझ्या परीने पूर्ण प्रयत्न करेन.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I haven’t used it yet.",
+     "mr": "मी ते अजून वापरलेलं नाही."
+    },
+    {
+     "en": "I haven’t used it yet, but I learnt something similar last year.",
+     "add": "but I learnt something similar last year",
+     "note": "The **nearest true thing**.",
+     "mr": "मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी शिकलो."
+    },
+    {
+     "en": "I haven’t used it yet, but I learnt something similar last year in about three weeks.",
+     "add": "in about three weeks",
+     "note": "Now they can **guess** how long this one will take.",
+     "mr": "मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी साधारण तीन आठवड्यांत शिकलो."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "They ask about a program that you’ve only heard of. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I know it extremely well.",
+       "reason": "The next question will be **about it**."
+      },
+      {
+       "text": "I haven’t tried it yet.",
+       "reason": "It’s **honest**, and the door is open."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला क्षणभर विचार करू द्या.",
+     "quoteMr": true,
+     "parts": [
+      "for",
+      "a moment",
+      "think",
+      "let",
+      "me"
+     ],
+     "accepted": [
+      "Let me think for a moment."
+     ],
+     "reason": "It’s a fair request, and **nobody minds**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I am not knowing the answer, but I can find out.",
+     "accepted": [
+      "I don’t know the answer, but I can find out.",
+      "I do not know the answer, but I can find out."
+     ],
+     "reason": "From lesson 6: “know” takes **no “-ing”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी अजून तिथे गेलेलो नाही.",
+     "quoteMr": true,
+     "accepted": [
+      "I haven’t been there yet.",
+      "I have not been there yet.",
+      "I haven’t gone there yet.",
+      "I have not gone there yet.",
+      "I’ve not been there yet.",
+      "I’ve not gone there yet."
+     ],
+     "reason": "अजून is **“yet”**, at the end."
+    }
+   ],
+   "model": {
+    "mr": "मी ते अजून वापरलेलं नाही.",
+    "en": "I haven’t used it yet.",
+    "notice": "Without “yet”, the door is shut. **With it**, you’re on your way."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "ते",
+      "अजून",
+      "वापरलेलं नाही"
+     ],
+     "en": [
+      "I",
+      "haven’t used",
+      "it",
+      "yet"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "“अजून” या एका शब्दाने वाक्याचा सूर बदलतो: आज नाही, पण उद्या नक्की. इंग्रजीत ते **“yet”**, आणि ते **शेवटी** येतं. त्यानंतर तुम्हाला येणारी सगळ्यात जवळची गोष्ट सांगा.",
+    "en": "Say the truth, add **“yet”**, and then give them the nearest thing that you **have** done. If you need time, ask for it: “Let me think for a moment.” A short silence sounds wiser than a quick guess."
+   },
+   "takeaway": [
+    "Not yet, but.",
+    "अजून नाही, पण."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the man in the new suit",
+  "title": "The man in the new suit",
+  "art": "bubble",
+  "lead": "Aisha is early for her interview. Somebody else is even more nervous than she is.",
+  "story": [
+   "Aisha sat down beside a man in a new suit. His hands were shaking.",
+   "“First time?” she asked. He nodded.",
+   "“You’ll be fine,” said Aisha, and she gave him some water. “Sit up straight. Speak slowly. And whatever you do, don’t say that you’re a perfectionist.”",
+   "He wrote it down. “What if I don’t know what to say?”",
+   "“Then take a moment. Nobody minds.”",
+   "He thanked her, stood up and went in. Ten minutes later, somebody called Aisha’s name. The man in the new suit was sitting behind the desk.",
+   "“It’s my first day as an interviewer,” he said. “So. What’s your biggest weakness?”",
+   "Aisha thought about it. “I give advice to strangers,” she said.",
+   "He sat up straight. He took a moment. “Thank you,” he said, speaking slowly. “And what should I ask next?”"
+  ],
+  "gloss": [
+   [
+    "His hands were shaking",
+    "त्याचे हात थरथरत होते"
+   ],
+   [
+    "a perfectionist",
+    "सगळं अचूकच हवं असणारा"
+   ],
+   [
+    "strangers",
+    "अनोळखी लोक"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why was the man nervous?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It was his first day of asking.",
+      "reason": "He’s the **interviewer**, not a candidate."
+     },
+     {
+      "text": "It was his first day of answering.",
+      "reason": "That’s what **Aisha** thought."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "“I give advice to strangers.” Is it a good answer?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Yes, because he has just seen it.",
+      "reason": "He’s **the stranger**, and the advice helped."
+     },
+     {
+      "text": "No, because he doesn’t believe it.",
+      "reason": "He **wrote it down** himself."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What shows that he took her advice?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He gave her a glass of water.",
+      "reason": "**She** gave it to him."
+     },
+     {
+      "text": "He sat up and spoke slowly.",
+      "reason": "Those are **her own words**, a few lines earlier."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "आयशाला वाटतं, तो आपल्यासारखाच **मुलाखत द्यायला** आलाय. तोच निघतो मुलाखत घेणारा! आणि तिची कमतरता तो आत्ताच अनुभवतोय: **अनोळखी माणसाला सल्ला**. शेवटी तो पुढचा प्रश्नही तिलाच विचारतो."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Which of these would you say to a friend before an exam?",
+  "list": [
+   {
+    "en": "you’ll be fine",
+    "mr": "काही होणार नाही, सगळं नीट होईल",
+    "pair": "For fear, not for illness.",
+    "place": "the lesson",
+    "seen": "You’ll be fine",
+    "example": "Don’t worry. You’ll be fine."
+   },
+   {
+    "en": "sit up straight",
+    "mr": "ताठ बसणं",
+    "pair": "“Up” and “straight” both belong.",
+    "place": "the lesson",
+    "seen": "Sit up straight",
+    "example": "Sit up straight and breathe."
+   },
+   {
+    "en": "whatever you do",
+    "mr": "काहीही झालं तरी",
+    "pair": "It comes before a “don’t”, and it makes it stronger.",
+    "place": "the lesson",
+    "seen": "whatever you do",
+    "example": "Whatever you do, don’t press that button."
+   },
+   {
+    "en": "what if",
+    "mr": "समजा -झालं तर?",
+    "pair": "A whole worry in two words.",
+    "place": "the lesson",
+    "seen": "What if I don’t know",
+    "example": "What if it rains?"
+   },
+   {
+    "en": "nobody minds",
+    "mr": "कोणी काही मनाला लावून घेत नाही",
+    "pair": "“I don’t mind” is माझी हरकत नाही.",
+    "place": "the lesson",
+    "seen": "Nobody minds",
+    "example": "Come late. Nobody minds."
+   },
+   {
+    "en": "give advice",
+    "mr": "सल्ला देणं",
+    "pair": "From lesson 20: “advice” has no “s” and no “an”.",
+    "place": "the lesson",
+    "seen": "give advice to strangers",
+    "example": "He gave me some good advice."
+   },
+   {
+    "en": "behind the desk",
+    "mr": "टेबलापलीकडे",
+    "pair": "A “table” is for eating. A “desk” is for working.",
+    "place": "the lesson",
+    "seen": "behind the desk",
+    "example": "Who’s that behind the desk?"
+   },
+   {
+    "en": "hands shake",
+    "mr": "हात थरथरणं",
+    "pair": "“Shake hands” is हात मिळवणं. Turn the words round, and it’s nerves.",
+    "place": "the lesson",
+    "seen": "hands were shaking",
+    "example": "My hands shake when I speak on stage."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She gave me two good advices.",
+    "accepted": [
+     "She gave me two good pieces of advice.",
+     "She gave me some good advice.",
+     "She gave me good advice."
+    ],
+    "reason": "“Advice” can’t be counted: **“pieces of advice”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Your friend is about to sing in public. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Don’t worry. You’ll be cured.",
+      "reason": "This is for **an illness**."
+     },
+     {
+      "text": "Don’t worry. You’ll be fine.",
+      "reason": "It’s for **fear**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "समजा ट्रेन चुकली तर?",
+    "quoteMr": true,
+    "accepted": [
+     "What if we miss the train?",
+     "What if I miss the train?",
+     "What if you miss the train?",
+     "What if they miss the train?",
+     "What if the train is missed?"
+    ],
+    "reason": "समजा -तर is **“what if”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Two hard answers",
+  "art": "paper",
+  "lead": "Write them at home, where nobody is looking at a watch.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Answer two questions in two or three sentences each: “What’s your weakness?” and “Have you ever led a team?”",
+    "model": [
+     "I used to leave everything until the last night. After one very long night with a printer, I now start with the smallest part on the first day.",
+     "I haven’t led a team yet, but last year, I was the one who got nine cousins to an airport on time."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Answer two questions in two or three sentences each: “What’s your weakness?” and “Have you ever worked with our software?”",
+    "model": [
+     "I used to explain things too quickly. Now I stop after each step and ask the other person to show me, and I get fewer calls at night.",
+     "I haven’t worked with it yet, but I taught myself a similar program in three weeks. I’d like to spend an evening with yours before I start."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "खरी, छोटी, मागे पडलेली कमतरता.",
+    "A weakness that’s true, small and nearly over."
+   ],
+   [
+    "एक प्रसंग.",
+    "One small story."
+   ],
+   [
+    "आता काय करता?",
+    "What you do now."
+   ]
+  ],
+  "checks": [
+   "Would a friend say, “Yes, that’s you”?",
+   "Did you finish with what you do now?",
+   "Is there a “yet” where you need one?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "“Why should we choose you?”",
+  "art": "mic",
+  "lead": "It isn’t a trap. They want one reason that they can repeat to each other after you’ve left.",
+  "plan": [
+   [
+    "एक गुण, तीन शब्दांत.",
+    "One strength, in three words."
+   ],
+   [
+    "त्याचा पुरावा कोणता?",
+    "The story that proves it."
+   ]
+  ],
+  "checks": [
+   "Could they repeat your reason in one line?",
+   "Did you tell a story instead of a list?"
+  ],
+  "plain": [
+   "One reason",
+   "I finish things. My last three projects were all in on time."
+  ],
+  "polished": [
+   "A reason and a story",
+   "I finish things. When our printer broke the night before the exhibition, I drew the last four posters by hand. They weren’t perfect, but they were on the wall by nine."
+  ],
+  "mr": "“मी सगळ्यांत चांगला आहे” असं म्हणू नका. एक गुण, आणि त्याचा पुरावा म्हणून एक प्रसंग, एवढंच त्यांच्या लक्षात राहतं."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I used to playing the flute.",
+   "accepted": [
+    "I used to play the flute."
+   ],
+   "reason": "After “used to”, **the short form**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Which answer keeps the door open?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I haven’t done it yet.",
+     "reason": "**“Yet”** promises more."
+    },
+    {
+     "text": "I have never done it.",
+     "reason": "It’s true, but it **stops** there."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी आधी लाजाळू होतो, पण आता नाही.",
+   "quoteMr": true,
+   "accepted": [
+    "I used to be shy, but not now.",
+    "I used to be shy, but not any more.",
+    "I used to be shy, but I’m not now.",
+    "I used to be shy, but I am not now.",
+    "I used to be shy, but I’m not any more.",
+    "I used to be shy, but I am not any more.",
+    "I was shy before, but I’m not now.",
+    "I was shy before, but I am not now.",
+    "I was shy before, but not now."
+   ],
+   "reason": "होतो, for something that lasted, is **“used to be”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’ve just finish my first book.",
+   "accepted": [
+    "I’ve just finished my first book.",
+    "I just finished my first book."
+   ],
+   "reason": "From lesson 48: after “I’ve just”, **the third form**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तुम्ही मला अजून एक संधी द्याल का?",
+   "quoteMr": true,
+   "parts": [
+    "one more",
+    "could",
+    "me",
+    "you",
+    "chance",
+    "give"
+   ],
+   "accepted": [
+    "Could you give me one more chance?"
+   ],
+   "reason": "From lesson 44: **“one more”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "used",
+    "ask": "How do you talk about a weakness that’s nearly over?",
+    "answer": "I used to do it, and now I do this.",
+    "mr": "आधी असं, आता असं."
+   },
+   {
+    "id": "r2",
+    "idea": "yet",
+    "ask": "What does “yet” change in “I haven’t used it”?",
+    "answer": "It says that you will. The door stays open.",
+    "mr": "अजून नाही, पण लवकरच."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say काहीही झालं तरी, and सल्ला देणं?",
+    "answer": "Whatever you do, and give advice.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We didn’t finished it yet.",
+    "accepted": [
+     "We haven’t finished it yet.",
+     "We didn’t finish it yet.",
+     "We have not finished it yet."
+    ],
+    "reason": "“Yet” goes with **“haven’t”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "ती आधी इथे राहायची.",
+    "quoteMr": true,
+    "accepted": [
+     "She used to live here.",
+     "She used to stay here.",
+     "She lived here before."
+    ],
+    "reason": "राहायची is **“used to live”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You need ten seconds before you answer. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Let me think for a moment.",
+      "reason": "It’s **calm**, and nobody minds."
+     },
+     {
+      "text": "Wait, wait, I’m still thinking.",
+      "reason": "It’s true, but it sounds **worried**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "मी अजून उत्तर दिलेलं नाही.",
+    "quoteMr": true,
+    "parts": [
+     "haven’t",
+     "I",
+     "yet",
+     "replied"
+    ],
+    "accepted": [
+     "I haven’t replied yet."
+    ],
+    "reason": "“Yet” goes **last**."
+   }
+  ]
+ }
+}

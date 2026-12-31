@@ -1,0 +1,134 @@
+title Harder interview questions | अवघड प्रश्न
+scene waiting
+lead "What's your biggest weakness?" "Have you ever used this software?" Some questions seem to have no good answer. They do, and it's usually the honest one, said in the right order.
+hook त्याबद्दल मला फारसं माहीत नाही. | *I don't know much about it. | I'm not having much idea about it.
+hookloom त्याबद्दल;मला;फारसं;माहीत नाही > I;don't know;much;about it > 0-3 1-0 2-2 3-1! ^1
+hookwhy माहीत असणं ही **सतत असणारी स्थिती** आहे, म्हणून "I'm knowing" किंवा "I'm having" नको. साधं **"I don't know much"** पुरतं.
+
++ whole | "What's your biggest weakness?" | A real weakness, a real story, and what happens now. It takes twenty seconds.
+b I used to say yes to everything, and then finish it all at midnight. | A true habit, but in the past. | 2-7
+b Last year, I missed my cousin's engagement because of a poster that nobody had asked for. | One small story. It makes you human. | 8-1
+b So now, before I say yes, I ask when it's needed. | What you do about it today. | 7-2
+b I still like to help, but I'm in bed by eleven. | End on your feet. | 10-1
+
+= used | A weakness: before, and now | कमतरता: आधी आणि आता | I used to | badge | Before and now
+m मी आधी सगळ्यांना हो म्हणायचो. | I used to say yes to everyone. | म्हणायचो tells us that it **isn't true now**.
+l मी;आधी;सगळ्यांना;हो;म्हणायचो > I;used to;say;yes;to everyone > 0-0 1-1 2-4 3-3 4-1! 4-2 ^1
+u **-चो, -ची, -चे** म्हणजे सवय होती, आता नाही. इंग्रजीत ते **"used to"**. मुलाखतीत हे फार उपयोगी आहे: कमतरता खरी असते, पण **मागे पडलेली** असते.
+v Choose a weakness that's true, small and **nearly over**. Say **"I used to"**, tell one short story, and finish with what you do now. "I work too hard" isn't an answer, and they've heard it since morning.
+k I used to, so now I. | आधी असं होतं, म्हणून आता असं करतो.
+g I used to say yes to everyone, but now I look at my week first. | but now I look at my week first | "But now" **turns** the answer. | मी आधी सगळ्यांना हो म्हणायचो, पण आता मी आधी माझा आठवडा बघतो.
+g I used to say yes to everyone, but now I look at my week first, and nobody has minded. | and nobody has minded | "Mind" is **वाईट वाटणं** here. | मी आधी सगळ्यांना हो म्हणायचो, पण आता मी आधी माझा आठवडा बघतो, आणि कोणाला वाईटही वाटलेलं नाही.
+x I used to working late. | I used to work late. | After "used to", **the short form**. | मी उशिरापर्यंत काम करायचो.
+x I didn't used to like it. | I didn't use to like it. | "Did" already carries the past, so **"use"**. | मला ते आधी आवडायचं नाही.
+X My weakness is that I'm a perfectionist. | I sometimes spend too long on small things. | The word is worn out. Say **what really happens**. | मी कधीकधी छोट्या गोष्टींवर खूप वेळ घालवतो.
+c Which weakness will they believe?
+* I used to avoid phone calls. | It's **small and true**, and it can change.
+- I really don't have any weaknesses. | That's **one** already.
+a आता मी रोज एक यादी करतो. | Now, ; I ; make ; a list ; every day. | It's a habit today, so **the short form**.
+f I am used to wake up late, but now I don't. | I used to wake up late, but now I don't. // I used to wake up late, but I don't now. | An old habit is **"I used to"**, with no "am".
+s मी आधी खूप वेगाने बोलायचो. | I used to [speak/talk] [very/too/really] [fast/quickly]. | बोलायचो is **"used to speak"**.
+no I was used to speak very fast. | I use to speaking very fast.
+
+= yet | "Yet" keeps the door open | "yet": दार उघडं ठेवा | yet | flag | Honest, with a next step
+m मी ते अजून वापरलेलं नाही. | I haven't used it yet. | Without "yet", the door is shut. **With it**, you're on your way.
+l मी;ते;अजून;वापरलेलं नाही > I;haven't used;it;yet > 0-0 1-2 2-3! 3-1 ^3
+u "अजून" या एका शब्दाने वाक्याचा सूर बदलतो: आज नाही, पण उद्या नक्की. इंग्रजीत ते **"yet"**, आणि ते **शेवटी** येतं. त्यानंतर तुम्हाला येणारी सगळ्यात जवळची गोष्ट सांगा.
+v Say the truth, add **"yet"**, and then give them the nearest thing that you **have** done. If you need time, ask for it: "Let me think for a moment." A short silence sounds wiser than a quick guess.
+k Not yet, but. | अजून नाही, पण.
+g I haven't used it yet, but I learnt something similar last year. | but I learnt something similar last year | The **nearest true thing**. | मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी शिकलो.
+g I haven't used it yet, but I learnt something similar last year in about three weeks. | in about three weeks | Now they can **guess** how long this one will take. | मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी साधारण तीन आठवड्यांत शिकलो.
+x I didn't used it yet. | I haven't used it yet. | "Yet" goes with **"haven't"**. | मी ते अजून वापरलं नाही.
+x I have never drive a van. | I have never driven a van. | After "have never", **the third form**. | मी कधीच व्हॅन चालवली नाही.
+X I will try my level best. | I'll do my best. | "Level best" is old-fashioned now. A **plain promise** is stronger. | मी माझ्या परीने पूर्ण प्रयत्न करेन.
+c They ask about a program that you've only heard of. What do you say?
+* I haven't tried it yet. | It's **honest**, and the door is open.
+- I know it extremely well. | The next question will be **about it**.
+a मला क्षणभर विचार करू द्या. | Let ; me ; think ; for ; a moment. | It's a fair request, and **nobody minds**.
+f I am not knowing the answer, but I can find out. | I don't know the answer, but I can find out. // I do not know the answer, but I can find out. | From lesson 6: "know" takes **no "-ing"**.
+s मी अजून तिथे गेलेलो नाही. | I [haven't/have not] been there yet. // I [haven't/have not] gone there yet. // [I've/I have] not been there yet. // [I've/I have] not gone there yet. | अजून is **"yet"**, at the end.
+no I haven't went there yet. | I am not gone there yet.
+
++ read | The man in the new suit | bubble | Aisha is early for her interview. Somebody else is even more nervous than she is.
+p Aisha sat down beside a man in a new suit. His hands were shaking.
+p "First time?" she asked. He nodded.
+p "You'll be fine," said Aisha, and she gave him some water. "Sit up straight. Speak slowly. And whatever you do, don't say that you're a perfectionist."
+p He wrote it down. "What if I don't know what to say?"
+p "Then take a moment. Nobody minds."
+p He thanked her, stood up and went in. Ten minutes later, somebody called Aisha's name. The man in the new suit was sitting behind the desk.
+p "It's my first day as an interviewer," he said. "So. What's your biggest weakness?"
+p Aisha thought about it. "I give advice to strangers," she said.
+p He sat up straight. He took a moment. "Thank you," he said, speaking slowly. "And what should I ask next?"
+gl His hands were shaking | त्याचे हात थरथरत होते
+gl a perfectionist | सगळं अचूकच हवं असणारा
+gl strangers | अनोळखी लोक
+c Why was the man nervous?
+* It was his first day of asking. | He's the **interviewer**, not a candidate.
+- It was his first day of answering. | That's what **Aisha** thought.
+c "I give advice to strangers." Is it a good answer?
+* Yes, because he has just seen it. | He's **the stranger**, and the advice helped.
+- No, because he doesn't believe it. | He **wrote it down** himself.
+c What shows that he took her advice?
+* He sat up and spoke slowly. | Those are **her own words**, a few lines earlier.
+- He gave her a glass of water. | **She** gave it to him.
+j आयशाला वाटतं, तो आपल्यासारखाच **मुलाखत द्यायला** आलाय. तोच निघतो मुलाखत घेणारा! आणि तिची कमतरता तो आत्ताच अनुभवतोय: **अनोळखी माणसाला सल्ला**. शेवटी तो पुढचा प्रश्नही तिलाच विचारतो.
+
++ words | Which of these would you say to a friend before an exam?
+w you'll be fine | काही होणार नाही, सगळं नीट होईल | For fear, not for illness. | You'll be fine | Don't worry. You'll be fine.
+w sit up straight | ताठ बसणं | "Up" and "straight" both belong. | Sit up straight | Sit up straight and breathe.
+w whatever you do | काहीही झालं तरी | It comes before a "don't", and it makes it stronger. | whatever you do | Whatever you do, don't press that button.
+w what if | समजा -झालं तर? | A whole worry in two words. | What if I don't know | What if it rains?
+w nobody minds | कोणी काही मनाला लावून घेत नाही | "I don't mind" is माझी हरकत नाही. | Nobody minds | Come late. Nobody minds.
+w give advice | सल्ला देणं | From lesson 20: "advice" has no "s" and no "an". | give advice to strangers | He gave me some good advice.
+w behind the desk | टेबलापलीकडे | A "table" is for eating. A "desk" is for working. | behind the desk | Who's that behind the desk?
+w hands shake | हात थरथरणं | "Shake hands" is हात मिळवणं. Turn the words round, and it's nerves. | hands were shaking | My hands shake when I speak on stage.
+f She gave me two good advices. | She gave me two good pieces of advice. // She gave me some good advice. // She gave me good advice. | "Advice" can't be counted: **"pieces of advice"**.
+c Your friend is about to sing in public. What do you say?
+* Don't worry. You'll be fine. | It's for **fear**.
+- Don't worry. You'll be cured. | This is for **an illness**.
+s समजा ट्रेन चुकली तर? | What if [we/I/you/they] miss the train? // What if the train is missed? | समजा -तर is **"what if"**.
+no Suppose if missed the train? | What if will we miss the train?
+
++ write | Two hard answers | paper | Write them at home, where nobody is looking at a watch.
+t College | Answer two questions in two or three sentences each: "What's your weakness?" and "Have you ever led a team?"
+y I used to leave everything until the last night. After one very long night with a printer, I now start with the smallest part on the first day.
+y I haven't led a team yet, but last year, I was the one who got nine cousins to an airport on time.
+t Work | Answer two questions in two or three sentences each: "What's your weakness?" and "Have you ever worked with our software?"
+y I used to explain things too quickly. Now I stop after each step and ask the other person to show me, and I get fewer calls at night.
+y I haven't worked with it yet, but I taught myself a similar program in three weeks. I'd like to spend an evening with yours before I start.
+n खरी, छोटी, मागे पडलेली कमतरता. | A weakness that's true, small and nearly over.
+n एक प्रसंग. | One small story.
+n आता काय करता? | What you do now.
+h Would a friend say, "Yes, that's you"?
+h Did you finish with what you do now?
+h Is there a "yet" where you need one?
+
++ speak | "Why should we choose you?" | It isn't a trap. They want one reason that they can repeat to each other after you've left.
+sp One reason | I finish things. My last three projects were all in on time.
+sq A reason and a story | I finish things. When our printer broke the night before the exhibition, I drew the last four posters by hand. They weren't perfect, but they were on the wall by nine.
+sm "मी सगळ्यांत चांगला आहे" असं म्हणू नका. एक गुण, आणि त्याचा पुरावा म्हणून एक प्रसंग, एवढंच त्यांच्या लक्षात राहतं.
+n एक गुण, तीन शब्दांत. | One strength, in three words.
+n त्याचा पुरावा कोणता? | The story that proves it.
+h Could they repeat your reason in one line?
+h Did you tell a story instead of a list?
+
++ test
+f I used to playing the flute. | I used to play the flute. | After "used to", **the short form**.
+c Which answer keeps the door open?
+* I haven't done it yet. | **"Yet"** promises more.
+- I have never done it. | It's true, but it **stops** there.
+s मी आधी लाजाळू होतो, पण आता नाही. | I used to be shy, but not now. // I used to be shy, but not any more. // I used to be shy, but [I'm/I am] not now. // I used to be shy, but [I'm/I am] not any more. // I was shy before, but [I'm/I am] not now. // I was shy before, but not now. | होतो, for something that lasted, is **"used to be"**.
+no I used to shy, but now not.
+f I've just finish my first book. | I've just finished my first book. // I just finished my first book. | From lesson 48: after "I've just", **the third form**.
+a तुम्ही मला अजून एक संधी द्याल का? | Could ; you ; give ; me ; one more ; chance? | From lesson 44: **"one more"**.
++ revision
+r used | How do you talk about a weakness that's nearly over? | I used to do it, and now I do this. | आधी असं, आता असं.
+r yet | What does "yet" change in "I haven't used it"? | It says that you will. The door stays open. | अजून नाही, पण लवकरच.
+r words | How do you say काहीही झालं तरी, and सल्ला देणं? | Whatever you do, and give advice. | दोन्ही वापरून एक वाक्य म्हणा.
+f We didn't finished it yet. | We haven't finished it yet. // We didn't finish it yet. // We have not finished it yet. | "Yet" goes with **"haven't"**.
+s ती आधी इथे राहायची. | She used to live here. // She used to stay here. // She lived here before. | राहायची is **"used to live"**.
+no She was used to live here. | She use to living here.
+c You need ten seconds before you answer. What do you say?
+* Let me think for a moment. | It's **calm**, and nobody minds.
+- Wait, wait, I'm still thinking. | It's true, but it sounds **worried**.
+a मी अजून उत्तर दिलेलं नाही. | I ; haven't ; replied ; yet. | "Yet" goes **last**.
