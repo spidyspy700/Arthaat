@@ -1,0 +1,65 @@
+kind test
+title Test: can, should, must | चाचणी: करू शकतो, हवं, असणार
+scene cabin
+lead Tanvi has a project to submit on Friday, a cold, and a very patient professor. Can you help her find the right words?
+screen Ten questions: a cold and a deadline | Say each one aloud first, and then write it. The reason comes after your answer.
+s मॅडम, दोन मिनिटं वेळ आहे का? जरा मदत कराल का? | Madam, do you have two minutes? Could you help me? // Ma'am, do you have two minutes? Could you help me? // Do you have two minutes, [madam/ma'am]? Could you help me? // [Madam/Ma'am], do you have [two/a couple of] minutes? [Could/Would/Can] you [please/] help me [a little/a bit/with something/please/]? // [Madam/Ma'am], have you got two minutes? Could you help me? | Time is something you "have". And कराल का is **"Could you"**.
+no Madam, are you having two minutes? Could you help me?
+@ 3-1 could
+c Her roommate sees that the room is dark. What does she say?
+* Shall I switch on the light? | It's **for Tanvi**, so it's an offer.
+- Do I switch on the light? | This asks about **a habit**.
+- Must I switch on the light? | This sounds as if she'd **rather not**.
+@ 3-1 shall
+s तू डॉक्टरांकडे जायला हवंस. | You should [see/go to/visit/consult] [a/the] doctor. // You ought to [see/go to/visit] [a/the] doctor. // I think you should [see/go to/visit] [a/the] doctor. // You should go and see [a/the] doctor. | जायला हवं is **advice: "should"**. In English, you usually "see" a doctor.
+no You should to see a doctor.
+@ 3-2 should
+f She must to submit the project by Friday. | She must submit the project by Friday. // She has to submit the project by Friday. | After "must", there's **no "to"**. After "has", there is.
+@ 3-2 haveto
+s प्रिंट काढायची गरज नाही. तू ईमेल करू शकतेस. | You don't [have/need] to print it. You can email it. // You don't [have/need] to print it out. You can email it. // You don't [have/need] to take a [print/printout]. You can email it. // You needn't print it. You can email it. // There's no need to print it. You can email it. // You don't [have/need] to print it, you can email it. // You don't [have/need] to print it. You can send it by email. | गरज नाही gives **freedom**: "don't have to".
+no You mustn't print it. You can email it.
+@ 3-2 noneed
+screen Ten questions: Friday morning
+s ती लायब्ररीत असेल कदाचित. | She [might/may/could] be [in/at] the library. // Maybe she's [in/at] the library. // Perhaps she's [in/at] the library. // Maybe she is [in/at] the library. // Perhaps she is [in/at] the library. | Only a guess: **"might be"**.
+no She maybe in the library.
+@ 3-3 sure
+f Her lamp is still on. She must worked all night. | Her lamp is still on. She must have worked all night. // Her lamp is still on. She must have been working all night. | The lamp is the proof, and it's about the past: **"must have worked"**.
+@ 3-3 musthave
+s मी लवकर सुरुवात करायला हवी होती. | I should have started [earlier/early/sooner]. // I should have begun [earlier/early/sooner]. // I should've started [earlier/early/sooner]. // I should have made an early start. | हवी होती: it's **too late now**, so "should have started".
+no I should had started earlier. | I should start earlier.
+@ 3-3 shouldhave
+f The printer is out of the order. | The printer is out of order. // The printer isn't working. | बंद पडलेलं is **"out of order"**, with no "the".
+@ 3-1 words
+s मी चहा सोडून दिलाय. | I've given up tea. // I have given up tea. // I've given tea up. // I've stopped drinking tea. // I have stopped drinking tea. | सोडून देणं is **"give up"** for a habit, and दिलाय is the result now.
+no I have left tea.
+@ 3-2 words
+write Ask for two more days | paper | Everybody needs more time one day. A good request is short, honest and easy to say yes to. | Write to a professor or a manager and ask for two more days, in 60 to 80 words. Say what is done, what is in the way, and what you should have done earlier. Offer a second choice.
+y Dear Professor Kale,
+y I'm writing about the project that's due on Friday. I've finished four of the five chapters, but I've been ill since Sunday, and I won't be able to finish the last one in time. I should have told you earlier, and I'm sorry about that.
+y Could I have two more days, please? If that's difficult, I can submit the four chapters on Friday and the last one on Monday.
+y Kind regards,
+y Tanvi
+n आधी विषय: कशाबद्दल लिहिताय. | First, the subject: what you're writing about.
+n किती झालंय, आणि काय अडलंय. | What's done, and what's in the way.
+n चूक असेल, तर एका वाक्यात मान्य करा: should have. | If you made a mistake, admit it in one sentence: "I should have".
+n मग विनंती, आणि दुसरा पर्याय. | Then the request, and a second choice.
+h The request starts with "Could I" or "Could you".
+h "Should have" is followed by the third form: "told", "asked", "started".
+h You've asked for an exact number of days.
+h There's a second choice, so it's easy to answer.
+h You've said sorry once, not five times.
+way मी विसरलो. | I forgot. | You forgot to send a file that a colleague was waiting for. Which line fits? | polished
+wp I should have sent it yesterday. I'll do it right now. | someone was waiting for your work
+ww I must have remembered it at some point, because I remember forgetting it. | you've forgotten to bring the biscuits, and your friends are laughing
+wy **"should have"** ने चूक मान्य होते, आणि "I'll do it right now" ने लगेच उपाय मिळतो. दुसऱ्यात "विसरल्याचं आठवतंय" हा **उलटा विचार** आहे, म्हणून तो मित्रांसाठीच.
+way तू दमलेला दिसतोस. | You look tired. | A colleague has just come back from a long journey. Which line fits? | polished
+wp You must be tired after that journey. Shall I get you some tea? | you want to be kind to someone
+ww You look as if you carried the train here. | a close friend drops onto your sofa
+wy "You look tired" ऐकून लोकांना कधीकधी वाईट वाटतं. **"You must be tired"** मध्ये कारण प्रवासाचं आहे, माणसाचं नाही. दुसऱ्यात **अतिशयोक्ती** आहे: ट्रेनच उचलून आणली!
+way मला यायला जमणार नाही. | I can't come. | Your cousin has invited you to a five-hour music programme, and you're close enough to joke. Which line fits? | witty
+wp I'm afraid I won't be able to come, but thank you for asking me. | you're refusing a formal invitation
+ww I'd love to come, but I have to sit at home and do nothing, and I've already started. | the person knows you well and won't be hurt
+wy **"I'm afraid"** म्हणजे इथे भीती नाही, तो नम्र नकार आहे. विनोदात **"have to"** आणि "do nothing" एकत्र आले: काहीच न करण्याची सक्ती! जवळच्या माणसालाच हे सांगा.
+own तुझी खोली खूप पसरलेली आहे. | Your room is very messy. | You might feel better if you tidied up a little. | There must be a floor somewhere under all this. | Yours can be different and just as good. The polished line gives a reason instead of a complaint. | A joke can point at the room. It shouldn't point at the person. | विनोद खोलीवर असू दे, माणसावर नको.
+later q5 q6 q8
+ready You can ask, advise and say how sure you are. You're ready for chapter 4: a, an, the and quantities.

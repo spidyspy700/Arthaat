@@ -1,0 +1,605 @@
+{
+ "id": "2-8",
+ "kind": "test",
+ "chapter": 2,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "library",
+  "lead": "Nikhil and Isha have three weeks to finish their final-year project. Can you help them say where things stand?",
+  "parts": [
+   [
+    "Fourteen questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "14 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही रोज लायब्ररीत काम करतो.",
+   "quoteMr": true,
+   "accepted": [
+    "We work in the library every day.",
+    "We work in the library daily.",
+    "We work at the library every day.",
+    "We work at the library daily.",
+    "Every day, we work in the library.",
+    "Every day, we work at the library."
+   ],
+   "reason": "A habit: **the short form, “work”**.",
+   "checks": [
+    "2-1",
+    "habit"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "This week, we work at Isha’s house because the library is closed.",
+   "accepted": [
+    "This week, we’re working at Isha’s house because the library is closed.",
+    "This week, we are working at Isha’s house because the library is closed.",
+    "We’re working at Isha’s house this week because the library is closed."
+   ],
+   "reason": "It’s **just for now**: “we’re working”.",
+   "checks": [
+    "2-1",
+    "now"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्हाला समस्या समजतीये.",
+   "quoteMr": true,
+   "accepted": [
+    "We understand the problem.",
+    "We understand the issue.",
+    "We know what the problem is."
+   ],
+   "reason": "“Understand” is **in the mind**, so there’s no “-ing”.",
+   "checks": [
+    "2-2",
+    "mind"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "choose",
+   "ask": "Their guide asks how much time is left. What does Nikhil say?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "We’re having three weeks, sir.",
+     "reason": "“Having” is for **things you do**."
+    },
+    {
+     "text": "Near us there are three weeks, sir.",
+     "reason": "आमच्याकडे isn’t “near us”. Start with **“we have”**."
+    },
+    {
+     "text": "We have three weeks, sir.",
+     "reason": "Time is **something you have**."
+    }
+   ],
+   "checks": [
+    "2-2",
+    "have"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही सोमवारी सरांना भेटलो.",
+   "quoteMr": true,
+   "accepted": [
+    "We met sir on Monday.",
+    "We met our guide on Monday.",
+    "We met our teacher on Monday.",
+    "We met our professor on Monday.",
+    "We met the professor on Monday.",
+    "We met the teacher on Monday.",
+    "We met our sir on Monday.",
+    "We saw sir on Monday.",
+    "We saw our guide on Monday.",
+    "We saw our teacher on Monday.",
+    "We saw our professor on Monday.",
+    "We saw the professor on Monday.",
+    "We saw the teacher on Monday.",
+    "We saw our sir on Monday.",
+    "On Monday, we met sir.",
+    "On Monday, we met our guide.",
+    "On Monday, we met our teacher.",
+    "On Monday, we met our professor.",
+    "On Monday, we met the professor.",
+    "On Monday, we met the teacher.",
+    "On Monday, we saw sir.",
+    "On Monday, we saw our guide.",
+    "On Monday, we saw our teacher.",
+    "On Monday, we saw our professor.",
+    "On Monday, we saw the professor.",
+    "On Monday, we saw the teacher."
+   ],
+   "reason": "“On Monday” is **a finished time**: “met”.",
+   "checks": [
+    "2-3",
+    "when"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी पहिला भाग लिहिला आहे. तू वाचशील का?",
+   "quoteMr": true,
+   "accepted": [
+    "I’ve written the first part. Will you read it?",
+    "I’ve written the first part. Could you read it?",
+    "I’ve written the first part. Can you read it?",
+    "I’ve written the first part. Would you read it?",
+    "I’ve written the first chapter. Will you read it?",
+    "I’ve written the first chapter. Could you read it?",
+    "I’ve written the first chapter. Can you read it?",
+    "I’ve written the first chapter. Would you read it?",
+    "I’ve written the first section. Will you read it?",
+    "I’ve written the first section. Could you read it?",
+    "I’ve written the first section. Can you read it?",
+    "I’ve written the first section. Would you read it?",
+    "I have written the first part. Will you please read it?",
+    "I have written the first part. Will you read it?",
+    "I have written the first part. Could you please read it?",
+    "I have written the first part. Could you read it?",
+    "I have written the first part. Can you please read it?",
+    "I have written the first part. Can you read it?",
+    "I have written the first part. Would you please read it?",
+    "I have written the first part. Would you read it?",
+    "I have written the first chapter. Will you please read it?",
+    "I have written the first chapter. Will you read it?",
+    "I have written the first chapter. Could you please read it?",
+    "I have written the first chapter. Could you read it?",
+    "I have written the first chapter. Can you please read it?",
+    "I have written the first chapter. Can you read it?",
+    "I have written the first chapter. Would you please read it?",
+    "I have written the first chapter. Would you read it?",
+    "I have written the first section. Will you please read it?",
+    "I have written the first section. Will you read it?",
+    "I have written the first section. Could you please read it?",
+    "I have written the first section. Could you read it?",
+    "I have written the first section. Can you please read it?",
+    "I have written the first section. Can you read it?",
+    "I have written the first section. Would you please read it?",
+    "I have written the first section. Would you read it?",
+    "I’ve written the first part. Will you please read it?",
+    "I’ve written the first part. Could you please read it?",
+    "I’ve written the first part. Can you please read it?",
+    "I’ve written the first part. Would you please read it?",
+    "I’ve written the first chapter. Will you please read it?",
+    "I’ve written the first chapter. Could you please read it?",
+    "I’ve written the first chapter. Can you please read it?",
+    "I’ve written the first chapter. Would you please read it?",
+    "I’ve written the first section. Will you please read it?",
+    "I’ve written the first section. Could you please read it?",
+    "I’ve written the first section. Can you please read it?",
+    "I’ve written the first section. Would you please read it?"
+   ],
+   "reason": "No time, and it matters **now**: “I’ve written”.",
+   "checks": [
+    "2-3",
+    "result"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही जूनपासून यावर काम करतोय.",
+   "quoteMr": true,
+   "accepted": [
+    "We’ve been working on this since June.",
+    "We’ve been working on it since June.",
+    "We have been working on this since June.",
+    "We have been working on it since June."
+   ],
+   "reason": "It started in June and **it’s still going on**: “have been working”.",
+   "checks": [
+    "2-4",
+    "still"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We haven’t slept properly since four days.",
+   "accepted": [
+    "We haven’t slept properly for four days.",
+    "We have not slept properly for four days.",
+    "We haven’t slept properly in four days."
+   ],
+   "reason": "Four days is **a length**: “for”.",
+   "checks": [
+    "2-4",
+    "sincefor"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "choose",
+   "ask": "Isha saved the file, and then the laptop died. How does she tell it?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I had saved it before the laptop died.",
+     "reason": "Saving came **first**, so “had saved”. Everyone can relax."
+    },
+    {
+     "text": "I was saved it before the laptop died.",
+     "reason": "“Was” is for **a scene**, with “-ing”."
+    },
+    {
+     "text": "I have saved it before the laptop died.",
+     "reason": "“Have” is about **now**. The laptop died in the past."
+    }
+   ],
+   "checks": [
+    "2-5",
+    "had"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही पोहोचेपर्यंत दुकान बंद झालं होतं.",
+   "quoteMr": true,
+   "accepted": [
+    "By the time we arrived, the shop had closed.",
+    "By the time we got there, the shop had closed.",
+    "By the time we reached, the shop had closed.",
+    "By the time we reached there, the shop had closed.",
+    "By the time we reached the shop, the shop had closed.",
+    "By the time we got to the shop, the shop had closed.",
+    "The shop had closed by the time we arrived.",
+    "The shop had closed by the time we got there.",
+    "The shop had closed by the time we reached.",
+    "The shop had closed by the time we reached there.",
+    "The shop had closed by the time we reached it.",
+    "By the time we arrived, the shop had already closed.",
+    "By the time we arrived, the shop was closed.",
+    "By the time we arrived, the shop was already closed.",
+    "By the time we got there, the shop had already closed.",
+    "By the time we got there, the shop was closed.",
+    "By the time we got there, the shop was already closed.",
+    "By the time we reached there, the shop had already closed.",
+    "By the time we reached there, the shop was closed.",
+    "By the time we reached there, the shop was already closed.",
+    "By the time we reached the shop, the shop had already closed.",
+    "By the time we reached the shop, the shop was closed.",
+    "By the time we reached the shop, the shop was already closed."
+   ],
+   "reason": "पोहोचेपर्यंत is **“by the time we arrived”**, and the shop closed **earlier**.",
+   "checks": [
+    "2-5",
+    "bythetime"
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "आम्ही शुक्रवारी प्रोजेक्ट सादर करतोय.",
+   "quoteMr": true,
+   "parts": [
+    "the project",
+    "we’re",
+    "on Friday",
+    "presenting"
+   ],
+   "accepted": [
+    "We’re presenting the project on Friday.",
+    "On Friday, we’re presenting the project."
+   ],
+   "reason": "It’s **already arranged**: “we’re presenting”.",
+   "checks": [
+    "2-6",
+    "arranged"
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तू लिही. मी चहा आणतो.",
+   "quoteMr": true,
+   "accepted": [
+    "You write. I’ll get some tea.",
+    "You write. I’ll get the tea.",
+    "You write. I’ll get tea.",
+    "You write. I’ll get us some tea.",
+    "You write. I’ll bring some tea.",
+    "You write. I’ll bring the tea.",
+    "You write. I’ll bring tea.",
+    "You write. I’ll bring us some tea.",
+    "You write. I’ll fetch some tea.",
+    "You write. I’ll fetch the tea.",
+    "You write. I’ll fetch tea.",
+    "You write. I’ll fetch us some tea.",
+    "You write. I’ll go and get some tea.",
+    "You write. I’ll go and get the tea.",
+    "You write. I’ll go and get tea.",
+    "You write. I’ll go and get us some tea.",
+    "You write. I’ll make some tea.",
+    "You write. I’ll make the tea.",
+    "You write. I’ll make tea.",
+    "You write. I’ll make us some tea.",
+    "You do the writing. I’ll get some tea.",
+    "You do the writing. I’ll get the tea.",
+    "You do the writing. I’ll get tea.",
+    "You do the writing. I’ll bring some tea.",
+    "You do the writing. I’ll bring the tea.",
+    "You do the writing. I’ll bring tea.",
+    "You do the writing. I’ll fetch some tea.",
+    "You do the writing. I’ll fetch the tea.",
+    "You do the writing. I’ll fetch tea.",
+    "You keep writing. I’ll get some tea.",
+    "You keep writing. I’ll get the tea.",
+    "You keep writing. I’ll get tea.",
+    "You keep writing. I’ll bring some tea.",
+    "You keep writing. I’ll bring the tea.",
+    "You keep writing. I’ll bring tea.",
+    "You keep writing. I’ll fetch some tea.",
+    "You keep writing. I’ll fetch the tea.",
+    "You keep writing. I’ll fetch tea.",
+    "You carry on writing. I’ll get some tea.",
+    "You carry on writing. I’ll get the tea.",
+    "You carry on writing. I’ll get tea.",
+    "You carry on writing. I’ll bring some tea.",
+    "You carry on writing. I’ll bring the tea.",
+    "You carry on writing. I’ll bring tea.",
+    "You carry on writing. I’ll fetch some tea.",
+    "You carry on writing. I’ll fetch the tea.",
+    "You carry on writing. I’ll fetch tea.",
+    "You write, and I’ll get some tea.",
+    "You write, and I’ll get the tea.",
+    "You write, and I’ll get tea.",
+    "You write, and I’ll bring some tea.",
+    "You write, and I’ll bring the tea.",
+    "You write, and I’ll bring tea.",
+    "You write, and I’ll fetch some tea.",
+    "You write, and I’ll fetch the tea.",
+    "You write, and I’ll fetch tea."
+   ],
+   "reason": "It’s **an offer**, decided right now: “I’ll”.",
+   "checks": [
+    "2-6",
+    "decided"
+   ]
+  },
+  {
+   "id": "q13",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी पूर्वी सगळं हाताने लिहायचो.",
+   "quoteMr": true,
+   "accepted": [
+    "I used to write everything by hand.",
+    "Earlier, I used to write everything by hand.",
+    "I used to write it all by hand."
+   ],
+   "reason": "लिहायचो is **true then, not now**: “used to write”.",
+   "checks": [
+    "2-7",
+    "usedto"
+   ]
+  },
+  {
+   "id": "q14",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We practised the talk when the lights went out.",
+   "accepted": [
+    "We were practising the talk when the lights went out.",
+    "When the lights went out, we were practising the talk."
+   ],
+   "reason": "Practising is **the scene**, and the lights are the event.",
+   "checks": [
+    "2-7",
+    "story"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Fourteen questions: the project",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7"
+   ]
+  },
+  {
+   "id": "questions-2",
+   "title": "Fourteen questions: the last three weeks",
+   "questions": [
+    "q8",
+    "q9",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14"
+   ]
+  }
+ ],
+ "title": "Test: tenses",
+ "titleMr": "चाचणी: काळ",
+ "write": {
+  "menu": "A real task",
+  "title": "Send an update",
+  "art": "envelope",
+  "lead": "Guides, managers and parents all want to know the same three things: what’s done, what you’re doing now, and what comes next.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "Write to your guide or your manager about something you’re working on, in 60 to 80 words. Say what you’ve done and when, what you’re doing now, and what happens next.",
+    "model": [
+     "Dear Ms Deshpande,",
+     "Here’s a short update on the project. We’ve finished the survey, and 120 people have answered it. We closed it on Tuesday, two days later than we had planned, because of the holidays.",
+     "This week, we’re going through the answers and drawing the charts. We’re meeting on Friday to choose the best ones, and I’ll send you the first draft on Monday.",
+     "Kind regards,",
+     "Nikhil"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी काय झालंय, ते सांगा: have.",
+    "First, what’s done: “we’ve finished”."
+   ],
+   [
+    "कधी झालं, ते सांगताना साधा भूतकाळ.",
+    "When it happened: the simple past, “on Tuesday”."
+   ],
+   [
+    "आत्ता काय चालू आहे: are + -ing.",
+    "What you’re doing now: “we’re drawing”."
+   ],
+   [
+    "पुढे काय: आधीच ठरलेलं आणि वचन.",
+    "What’s next: something arranged, and one promise."
+   ]
+  ],
+  "checks": [
+   "What’s done has “have”, with no finished time beside it.",
+   "A finished time, such as “on Tuesday”, goes with the simple past.",
+   "What’s going on now has “am”, “is” or “are” and “-ing”.",
+   "The last line is a promise with “I’ll”.",
+   "Your reader knows what they’ll get, and when."
+  ]
+ },
+ "later": [
+  "q1",
+  "q6",
+  "q10"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "माझं अजून झालेलं नाही.",
+    "plain": "It isn’t finished yet.",
+    "ask": "Your manager asks about a report that’s due today. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "It isn’t quite finished yet, but you’ll have it by five.",
+      "fits": "someone is waiting for your work"
+     },
+     {
+      "kind": "witty",
+      "text": "It’s nearly finished. It has been nearly finished since March.",
+      "fits": "you’re laughing about your own novel with a friend"
+     }
+    ],
+    "why": "“Yet” शेवटी किंवा “finished” च्या नंतर येतो. पहिल्या वाक्यात **कधी मिळेल** ते सांगितलं, म्हणून समोरचा निश्चिंत होतो. दुसऱ्यात “nearly” आणि **“since March”** एकत्र आले, त्यात गंमत आहे."
+   },
+   {
+    "id": "way2",
+    "mr": "तो पूर्वी लवकर उठायचा.",
+    "plain": "He used to get up early.",
+    "ask": "You’re giving a short speech about your brother at his wedding, and you want people to smile. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "He used to be an early riser.",
+      "fits": "you’re describing someone politely"
+     },
+     {
+      "kind": "witty",
+      "text": "He used to get up early. Then he bought a phone.",
+      "fits": "the listeners know him well"
+     }
+    ],
+    "why": "“used to” म्हणजे **पूर्वी, आता नाही**. मग प्रश्न पडतो: काय बदललं? दुसरं वाक्य त्याचंच उत्तर देतं. **छोटं, साधं आणि अचानक**, म्हणून हसू येतं."
+   },
+   {
+    "id": "way3",
+    "mr": "मी एक तासापासून वाट बघतोय.",
+    "plain": "I’ve been waiting for an hour.",
+    "ask": "You’re calling the clinic, and you want to be firm but polite. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "I’ve been waiting so long that the waiter has started asking about my family.",
+      "fits": "your friend has just arrived, very late"
+     },
+     {
+      "kind": "polished",
+      "text": "I’ve been waiting for about an hour. Could you tell me how much longer it will take?",
+      "fits": "you’re speaking to an office or a clinic"
+     }
+    ],
+    "why": "**“have been waiting”** मुळे तक्रार न करता कळतं, की वाट बघणं अजून चालू आहे. मग एक सौम्य प्रश्न. दुसऱ्यात **वेळ न सांगता तिचा परिणाम** सांगितला, त्यामुळे चित्र डोळ्यांसमोर येतं."
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "सध्या मी खूप कामात आहे.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "I’m very busy these days.",
+    "polished": "I’m rather busy this week, but I’m free on Monday evening.",
+    "witty": "I’ve been so busy lately that all my tea is iced tea."
+   },
+   "note": "Yours can be different and just as good. The polished line doesn’t only say “no”. It offers another time.",
+   "takeaway": [
+    "Show the result, and let people guess the reason.",
+    "परिणाम दाखवा, कारण लोकांना ओळखू द्या."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can say what’s done, what’s going on and what’s next. You’re ready for chapter 3: can, should, must and might.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

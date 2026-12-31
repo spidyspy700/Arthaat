@@ -1,0 +1,66 @@
+kind test
+title Test: a, an, the and quantities | चाचणी: a, an, the, थोडे, खूप
+scene exhibition
+lead Aisha and Omkar have built a machine for the science exhibition. People keep asking about it. Can you help them explain?
+screen Ten questions: the machine | Say each one aloud first, and then write it. The reason comes after your answer.
+s आम्ही एक मशीन बनवलंय. मशीन पाणी साफ करतं. | We've [made/built] a machine. The machine [cleans/purifies] water. // We have [made/built] a machine. The machine [cleans/purifies] water. // We've [made/built] a machine. It [cleans/purifies] water. // We have [made/built] a machine. It [cleans/purifies] water. // We've [made/built] a machine that [cleans/purifies] water. // We have [made/built] a machine that [cleans/purifies] water. | New first: **"a machine"**. Then you both know it: "the machine" or "it".
+no We've made machine. Machine cleans water. | We've made the machine. A machine cleans water.
+@ 4-1 known
+f My mother is nurse, and she gave us the idea. | My mother is a nurse, and she gave us the idea. | A job takes **"a"**.
+@ 4-1 job
+s स्वच्छ पाणी आयुष्य बदलतं. | Clean water changes [lives/life/people's lives]. // Clean water can change [lives/life/people's lives]. | Water and life **in general**: no "the".
+no The clean water changes the life.
+@ 4-2 general
+c A visitor asks whether they built it during term. What does Omkar say?
+* We worked on it after college every day. | After **classes**, so there's no "the".
+- We worked on it after the college every day. | "The college" is only **the building**.
+- We worked on it after a college every day. | It sounds as if they don't know **which college**.
+@ 4-2 places
+s सुरुवातीला फारच थोड्या लोकांचा विश्वास बसला. | At first, few people believed [us/it/in it/in us]. // In the beginning, few people believed [us/it/in it/in us]. // Few people believed [us/it/in it/in us] at first. // At first, very few people believed [us/it/in it/in us]. // Very few people believed [us/it/in it/in us] at first. // In the beginning, very few people believed [us/it/in it/in us]. | Almost nobody: **"few"**, with no "a".
+no At first, a few people believed us.
+@ 4-3 few
+screen Ten questions: the visitors
+s ते फार वीज वापरत नाही. | It doesn't use much [electricity/power]. // It does not use much [electricity/power]. // It doesn't use a lot of [electricity/power]. // It uses very little [electricity/power]. | You can't count electricity: **"much"**.
+no It doesn't use many electricity.
+@ 4-3 much
+f Each of these three pipes have a different job. | Each of these three pipes has a different job. | The main word is **"each"**: "has".
+@ 4-4 each
+c Omkar reads out his notes. Which line is correct?
+* The number of villages without clean water is falling. | **"The number"** is one figure: "is".
+- The number of villages without clean water are falling. | "Villages" is near, but it **doesn't decide**.
+- A number of villages without clean water is falling. | "A number of" means several, and **villages don't fall**.
+@ 4-4 number
+s बऱ्याच लोकांनी फोटो काढले. | Quite a few people took [photos/pictures/photographs]. // A number of people took [photos/pictures/photographs]. // Many people took [photos/pictures/photographs]. // A lot of people took [photos/pictures/photographs]. // Several people took [photos/pictures/photographs]. | बरेच is **"quite a few"**, "a number of" or "a lot of". And फोटो काढणं is "take".
+no Few people took photos. | Many people removed photos.
+@ 4-3 words
+s आजोबांनी आमचं काम गांभीर्याने घेतलं. | [My/Our/] [grandfather/grandpa] took our work seriously. // [My/Our/] [grandfather/grandpa] took our work very seriously. | गांभीर्याने घेणं is **"take seriously"**, with "-ly".
+no Grandfather took our work serious.
+@ 4-4 words
+write Explain it to someone new | lens | You know your project so well that you forget how new it is to others. This is where "a" and "the" do their best work. | Describe your project, your work or a hobby to someone who knows nothing about it, in 60 to 80 words. Introduce each new thing, and then say something about it.
+y We've built a small machine that cleans river water. The machine has three pipes and a filter. The filter is made of sand and coconut shells, so it costs very little.
+y Each of the pipes has a different job. The first one catches leaves, and the second one catches mud. The last one is the clever one, because it uses sunlight.
+y It doesn't need much electricity, and anyone can repair it in a few minutes.
+n आधी एका वाक्यात: हे काय आहे? | First, one sentence: what is it?
+n नवीन गोष्ट: a. तीच परत: the. | Each new thing with "a", and then "the".
+n किती, किती वेळ, किती खर्च. | How many, how long, how much.
+n शेवटी: ते का महत्त्वाचं आहे. | Last: why it matters.
+h Everything new comes in with "a", "an" or a number.
+h The second time, it has "the".
+h General words, such as "sunlight" or "electricity", stand alone.
+h "Each" goes with "has" or "is".
+h Your grandmother could read it, and tell someone else.
+way थोडेच लोक आले. | Only a few people came. | You're writing a report on an event for your manager. Which line fits? | polished
+wp The number of visitors was lower than we had hoped. | you're writing a report
+ww There were so few people that we learnt all their names. | you're telling a friend about it
+wy **"lower than we had hoped"** म्हणजे वाईट बातमी, पण शांतपणे. दुसऱ्यात "so few... that" ने **परिणाम दाखवला**: इतके कमी, की सगळ्यांची नावं पाठ झाली.
+way मला स्वयंपाक येत नाही. | I can't cook. | Your new flatmates are deciding who does what, and everyone is joking. Which line fits? | witty
+wp I'm not much of a cook, but I'm happy to wash up. | you want to be useful
+ww I make a very good glass of water. | the mood is light
+wy "Not much of a cook" म्हणजे **फारसा चांगला नाही**: नम्र आणि नैसर्गिक. विनोदात **"very good" ने अपेक्षा वाढवली**, आणि शेवटी निघालं फक्त पाणी!
+way हे खूप महाग आहे. | This is very expensive. | You like the shop, and you hope for a better price. Which line fits? | polished
+wp It's lovely, but it's a little more than I wanted to spend. | you want to keep talking about the price
+ww It's a lovely shirt. Does it come with a job? | you and the shopkeeper are already joking
+wy **"a little more than"** मुळे नकार सौम्य होतो, आणि बोलणं चालू राहतं. विनोदात "किंमत जास्त आहे" असं **म्हटलंच नाही**: इतकी महाग, की सोबत नोकरीही हवी!
+own मला गाडी चालवता येते, पण फारशी चांगली नाही. | I can drive, but not very well. | I can drive, but I still need a little practice. | I drive so carefully that people on foot wave at me as they go past. | Yours can be different and just as good. "A little practice" is honest, and it sounds hopeful. | Laugh at yourself first. It's the safest joke there is. | आधी स्वतःवर हसा. तो सगळ्यात सुरक्षित विनोद आहे.
+later q1 q5 q9
+ready You can introduce anything to anyone, and say how much and how many. You're ready for chapter 5: describing and comparing.

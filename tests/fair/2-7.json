@@ -1,0 +1,41 @@
+{
+ "a4": [
+  [
+   "When I was a child, I used to fight a lot."
+  ],
+  [
+   "I was fighting a lot as a child.",
+   "I use to fight a lot as a child."
+  ]
+ ],
+ "b4": [
+  [
+   "When you called, I was asleep."
+  ],
+  [
+   "I slept when you called.",
+   "I was sleep when you called."
+  ]
+ ],
+ "w1": [
+  [],
+  [
+   "The lights were gone two hours yesterday night.",
+   "The lights went for two hours yesterday night."
+  ]
+ ],
+ "t3": [
+  [],
+  [
+   "We were sleeping on the terrace in childhood.",
+   "We use to sleep on the terrace as children."
+  ]
+ ],
+ "f2": [
+  [],
+  [
+   "We walked when it was started raining.",
+   "We were walk when it started raining."
+  ]
+ ]
+}

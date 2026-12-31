@@ -1,0 +1,545 @@
+{
+ "id": "3-4",
+ "kind": "test",
+ "chapter": 3,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "cabin",
+  "lead": "Tanvi has a project to submit on Friday, a cold, and a very patient professor. Can you help her find the right words?",
+  "parts": [
+   [
+    "Ten questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "10 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मॅडम, दोन मिनिटं वेळ आहे का? जरा मदत कराल का?",
+   "quoteMr": true,
+   "accepted": [
+    "Madam, do you have two minutes? Could you help me?",
+    "Ma’am, do you have two minutes? Could you help me?",
+    "Do you have two minutes, madam? Could you help me?",
+    "Do you have two minutes, ma’am? Could you help me?",
+    "Madam, do you have two minutes? Could you please help me a little?",
+    "Madam, do you have two minutes? Could you please help me a bit?",
+    "Madam, do you have two minutes? Could you please help me with something?",
+    "Madam, do you have two minutes? Could you please help me please?",
+    "Madam, do you have two minutes? Could you please help me?",
+    "Madam, do you have two minutes? Could you help me a little?",
+    "Madam, do you have two minutes? Could you help me a bit?",
+    "Madam, do you have two minutes? Could you help me with something?",
+    "Madam, do you have two minutes? Could you help me please?",
+    "Madam, do you have two minutes? Would you please help me a little?",
+    "Madam, do you have two minutes? Would you please help me a bit?",
+    "Madam, do you have two minutes? Would you please help me with something?",
+    "Madam, do you have two minutes? Would you please help me please?",
+    "Madam, do you have two minutes? Would you please help me?",
+    "Madam, do you have two minutes? Would you help me a little?",
+    "Madam, do you have two minutes? Would you help me a bit?",
+    "Madam, do you have two minutes? Would you help me with something?",
+    "Madam, do you have two minutes? Would you help me please?",
+    "Madam, do you have two minutes? Would you help me?",
+    "Madam, do you have two minutes? Can you please help me a little?",
+    "Madam, do you have two minutes? Can you please help me a bit?",
+    "Madam, do you have two minutes? Can you please help me with something?",
+    "Madam, do you have two minutes? Can you please help me please?",
+    "Madam, do you have two minutes? Can you please help me?",
+    "Madam, do you have two minutes? Can you help me a little?",
+    "Madam, do you have two minutes? Can you help me a bit?",
+    "Madam, do you have two minutes? Can you help me with something?",
+    "Madam, do you have two minutes? Can you help me please?",
+    "Madam, do you have two minutes? Can you help me?",
+    "Madam, do you have a couple of minutes? Could you please help me a little?",
+    "Madam, do you have a couple of minutes? Could you please help me a bit?",
+    "Madam, do you have a couple of minutes? Could you please help me with something?",
+    "Madam, do you have a couple of minutes? Could you please help me please?",
+    "Madam, do you have a couple of minutes? Could you please help me?",
+    "Madam, do you have a couple of minutes? Could you help me a little?",
+    "Madam, do you have a couple of minutes? Could you help me a bit?",
+    "Madam, do you have a couple of minutes? Could you help me with something?",
+    "Madam, do you have a couple of minutes? Could you help me please?",
+    "Madam, do you have a couple of minutes? Could you help me?",
+    "Madam, do you have a couple of minutes? Would you please help me a little?",
+    "Madam, do you have a couple of minutes? Would you please help me a bit?",
+    "Madam, do you have a couple of minutes? Would you please help me with something?",
+    "Madam, do you have a couple of minutes? Would you please help me please?",
+    "Madam, do you have a couple of minutes? Would you please help me?",
+    "Madam, do you have a couple of minutes? Would you help me a little?",
+    "Madam, do you have a couple of minutes? Would you help me a bit?",
+    "Madam, do you have a couple of minutes? Would you help me with something?",
+    "Madam, do you have a couple of minutes? Would you help me please?",
+    "Madam, do you have a couple of minutes? Would you help me?",
+    "Madam, do you have a couple of minutes? Can you please help me a little?",
+    "Madam, do you have a couple of minutes? Can you please help me a bit?",
+    "Madam, do you have a couple of minutes? Can you please help me with something?",
+    "Madam, do you have a couple of minutes? Can you please help me please?",
+    "Madam, do you have a couple of minutes? Can you please help me?",
+    "Madam, do you have a couple of minutes? Can you help me a little?",
+    "Madam, do you have a couple of minutes? Can you help me a bit?",
+    "Madam, do you have a couple of minutes? Can you help me with something?",
+    "Madam, do you have a couple of minutes? Can you help me please?",
+    "Madam, do you have a couple of minutes? Can you help me?",
+    "Ma’am, do you have two minutes? Could you please help me a little?",
+    "Ma’am, do you have two minutes? Could you please help me a bit?",
+    "Ma’am, do you have two minutes? Could you please help me with something?",
+    "Ma’am, do you have two minutes? Could you please help me please?",
+    "Ma’am, do you have two minutes? Could you please help me?",
+    "Ma’am, do you have two minutes? Could you help me a little?",
+    "Ma’am, do you have two minutes? Could you help me a bit?",
+    "Ma’am, do you have two minutes? Could you help me with something?",
+    "Ma’am, do you have two minutes? Could you help me please?",
+    "Ma’am, do you have two minutes? Would you please help me a little?",
+    "Ma’am, do you have two minutes? Would you please help me a bit?",
+    "Ma’am, do you have two minutes? Would you please help me with something?",
+    "Ma’am, do you have two minutes? Would you please help me please?",
+    "Ma’am, do you have two minutes? Would you please help me?",
+    "Ma’am, do you have two minutes? Would you help me a little?",
+    "Ma’am, do you have two minutes? Would you help me a bit?",
+    "Ma’am, do you have two minutes? Would you help me with something?",
+    "Ma’am, do you have two minutes? Would you help me please?",
+    "Ma’am, do you have two minutes? Would you help me?",
+    "Ma’am, do you have two minutes? Can you please help me a little?",
+    "Ma’am, do you have two minutes? Can you please help me a bit?",
+    "Ma’am, do you have two minutes? Can you please help me with something?",
+    "Ma’am, do you have two minutes? Can you please help me please?",
+    "Ma’am, do you have two minutes? Can you please help me?",
+    "Ma’am, do you have two minutes? Can you help me a little?",
+    "Ma’am, do you have two minutes? Can you help me a bit?",
+    "Ma’am, do you have two minutes? Can you help me with something?",
+    "Ma’am, do you have two minutes? Can you help me please?",
+    "Ma’am, do you have two minutes? Can you help me?",
+    "Ma’am, do you have a couple of minutes? Could you please help me a little?",
+    "Ma’am, do you have a couple of minutes? Could you please help me a bit?",
+    "Ma’am, do you have a couple of minutes? Could you please help me with something?",
+    "Ma’am, do you have a couple of minutes? Could you please help me please?",
+    "Ma’am, do you have a couple of minutes? Could you please help me?",
+    "Ma’am, do you have a couple of minutes? Could you help me a little?",
+    "Ma’am, do you have a couple of minutes? Could you help me a bit?",
+    "Ma’am, do you have a couple of minutes? Could you help me with something?",
+    "Ma’am, do you have a couple of minutes? Could you help me please?",
+    "Ma’am, do you have a couple of minutes? Could you help me?",
+    "Ma’am, do you have a couple of minutes? Would you please help me a little?",
+    "Ma’am, do you have a couple of minutes? Would you please help me a bit?",
+    "Ma’am, do you have a couple of minutes? Would you please help me with something?",
+    "Ma’am, do you have a couple of minutes? Would you please help me please?",
+    "Ma’am, do you have a couple of minutes? Would you please help me?",
+    "Ma’am, do you have a couple of minutes? Would you help me a little?",
+    "Ma’am, do you have a couple of minutes? Would you help me a bit?",
+    "Ma’am, do you have a couple of minutes? Would you help me with something?",
+    "Ma’am, do you have a couple of minutes? Would you help me please?",
+    "Ma’am, do you have a couple of minutes? Would you help me?",
+    "Ma’am, do you have a couple of minutes? Can you please help me a little?",
+    "Ma’am, do you have a couple of minutes? Can you please help me a bit?",
+    "Ma’am, do you have a couple of minutes? Can you please help me with something?",
+    "Ma’am, do you have a couple of minutes? Can you please help me please?",
+    "Ma’am, do you have a couple of minutes? Can you please help me?",
+    "Ma’am, do you have a couple of minutes? Can you help me a little?",
+    "Ma’am, do you have a couple of minutes? Can you help me a bit?",
+    "Ma’am, do you have a couple of minutes? Can you help me with something?",
+    "Ma’am, do you have a couple of minutes? Can you help me please?",
+    "Ma’am, do you have a couple of minutes? Can you help me?",
+    "Madam, have you got two minutes? Could you help me?",
+    "Ma’am, have you got two minutes? Could you help me?"
+   ],
+   "reason": "Time is something you “have”. And कराल का is **“Could you”**.",
+   "checks": [
+    "3-1",
+    "could"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "choose",
+   "ask": "Her roommate sees that the room is dark. What does she say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "Shall I switch on the light?",
+     "reason": "It’s **for Tanvi**, so it’s an offer."
+    },
+    {
+     "text": "Do I switch on the light?",
+     "reason": "This asks about **a habit**."
+    },
+    {
+     "text": "Must I switch on the light?",
+     "reason": "This sounds as if she’d **rather not**."
+    }
+   ],
+   "checks": [
+    "3-1",
+    "shall"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तू डॉक्टरांकडे जायला हवंस.",
+   "quoteMr": true,
+   "accepted": [
+    "You should see a doctor.",
+    "You should see the doctor.",
+    "You should go to a doctor.",
+    "You should go to the doctor.",
+    "You should visit a doctor.",
+    "You should visit the doctor.",
+    "You should consult a doctor.",
+    "You should consult the doctor.",
+    "You ought to see a doctor.",
+    "You ought to see the doctor.",
+    "You ought to go to a doctor.",
+    "You ought to go to the doctor.",
+    "You ought to visit a doctor.",
+    "You ought to visit the doctor.",
+    "I think you should see a doctor.",
+    "I think you should see the doctor.",
+    "I think you should go to a doctor.",
+    "I think you should go to the doctor.",
+    "I think you should visit a doctor.",
+    "I think you should visit the doctor.",
+    "You should go and see a doctor.",
+    "You should go and see the doctor."
+   ],
+   "reason": "जायला हवं is **advice: “should”**. In English, you usually “see” a doctor.",
+   "checks": [
+    "3-2",
+    "should"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She must to submit the project by Friday.",
+   "accepted": [
+    "She must submit the project by Friday.",
+    "She has to submit the project by Friday."
+   ],
+   "reason": "After “must”, there’s **no “to”**. After “has”, there is.",
+   "checks": [
+    "3-2",
+    "haveto"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "प्रिंट काढायची गरज नाही. तू ईमेल करू शकतेस.",
+   "quoteMr": true,
+   "accepted": [
+    "You don’t have to print it. You can email it.",
+    "You don’t need to print it. You can email it.",
+    "You don’t have to print it out. You can email it.",
+    "You don’t need to print it out. You can email it.",
+    "You don’t have to take a print. You can email it.",
+    "You don’t have to take a printout. You can email it.",
+    "You don’t need to take a print. You can email it.",
+    "You don’t need to take a printout. You can email it.",
+    "You needn’t print it. You can email it.",
+    "There’s no need to print it. You can email it.",
+    "You don’t have to print it, you can email it.",
+    "You don’t need to print it, you can email it.",
+    "You don’t have to print it. You can send it by email.",
+    "You don’t need to print it. You can send it by email."
+   ],
+   "reason": "गरज नाही gives **freedom**: “don’t have to”.",
+   "checks": [
+    "3-2",
+    "noneed"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "ती लायब्ररीत असेल कदाचित.",
+   "quoteMr": true,
+   "accepted": [
+    "She might be in the library.",
+    "She might be at the library.",
+    "She may be in the library.",
+    "She may be at the library.",
+    "She could be in the library.",
+    "She could be at the library.",
+    "Maybe she’s in the library.",
+    "Maybe she’s at the library.",
+    "Perhaps she’s in the library.",
+    "Perhaps she’s at the library.",
+    "Maybe she is in the library.",
+    "Maybe she is at the library.",
+    "Perhaps she is in the library.",
+    "Perhaps she is at the library."
+   ],
+   "reason": "Only a guess: **“might be”**.",
+   "checks": [
+    "3-3",
+    "sure"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Her lamp is still on. She must worked all night.",
+   "accepted": [
+    "Her lamp is still on. She must have worked all night.",
+    "Her lamp is still on. She must have been working all night."
+   ],
+   "reason": "The lamp is the proof, and it’s about the past: **“must have worked”**.",
+   "checks": [
+    "3-3",
+    "musthave"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी लवकर सुरुवात करायला हवी होती.",
+   "quoteMr": true,
+   "accepted": [
+    "I should have started earlier.",
+    "I should have started early.",
+    "I should have started sooner.",
+    "I should have begun earlier.",
+    "I should have begun early.",
+    "I should have begun sooner.",
+    "I should’ve started earlier.",
+    "I should’ve started early.",
+    "I should’ve started sooner.",
+    "I should have made an early start."
+   ],
+   "reason": "हवी होती: it’s **too late now**, so “should have started”.",
+   "checks": [
+    "3-3",
+    "shouldhave"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The printer is out of the order.",
+   "accepted": [
+    "The printer is out of order.",
+    "The printer isn’t working."
+   ],
+   "reason": "बंद पडलेलं is **“out of order”**, with no “the”.",
+   "checks": [
+    "3-1",
+    "words"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी चहा सोडून दिलाय.",
+   "quoteMr": true,
+   "accepted": [
+    "I’ve given up tea.",
+    "I have given up tea.",
+    "I’ve given tea up.",
+    "I’ve stopped drinking tea.",
+    "I have stopped drinking tea."
+   ],
+   "reason": "सोडून देणं is **“give up”** for a habit, and दिलाय is the result now.",
+   "checks": [
+    "3-2",
+    "words"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Ten questions: a cold and a deadline",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ]
+  },
+  {
+   "id": "questions-2",
+   "title": "Ten questions: Friday morning",
+   "questions": [
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10"
+   ]
+  }
+ ],
+ "title": "Test: can, should, must",
+ "titleMr": "चाचणी: करू शकतो, हवं, असणार",
+ "write": {
+  "menu": "A real task",
+  "title": "Ask for two more days",
+  "art": "paper",
+  "lead": "Everybody needs more time one day. A good request is short, honest and easy to say yes to.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "Write to a professor or a manager and ask for two more days, in 60 to 80 words. Say what is done, what is in the way, and what you should have done earlier. Offer a second choice.",
+    "model": [
+     "Dear Professor Kale,",
+     "I’m writing about the project that’s due on Friday. I’ve finished four of the five chapters, but I’ve been ill since Sunday, and I won’t be able to finish the last one in time. I should have told you earlier, and I’m sorry about that.",
+     "Could I have two more days, please? If that’s difficult, I can submit the four chapters on Friday and the last one on Monday.",
+     "Kind regards,",
+     "Tanvi"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी विषय: कशाबद्दल लिहिताय.",
+    "First, the subject: what you’re writing about."
+   ],
+   [
+    "किती झालंय, आणि काय अडलंय.",
+    "What’s done, and what’s in the way."
+   ],
+   [
+    "चूक असेल, तर एका वाक्यात मान्य करा: should have.",
+    "If you made a mistake, admit it in one sentence: “I should have”."
+   ],
+   [
+    "मग विनंती, आणि दुसरा पर्याय.",
+    "Then the request, and a second choice."
+   ]
+  ],
+  "checks": [
+   "The request starts with “Could I” or “Could you”.",
+   "“Should have” is followed by the third form: “told”, “asked”, “started”.",
+   "You’ve asked for an exact number of days.",
+   "There’s a second choice, so it’s easy to answer.",
+   "You’ve said sorry once, not five times."
+  ]
+ },
+ "later": [
+  "q5",
+  "q6",
+  "q8"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "मी विसरलो.",
+    "plain": "I forgot.",
+    "ask": "You forgot to send a file that a colleague was waiting for. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "I should have sent it yesterday. I’ll do it right now.",
+      "fits": "someone was waiting for your work"
+     },
+     {
+      "kind": "witty",
+      "text": "I must have remembered it at some point, because I remember forgetting it.",
+      "fits": "you’ve forgotten to bring the biscuits, and your friends are laughing"
+     }
+    ],
+    "why": "**“should have”** ने चूक मान्य होते, आणि “I’ll do it right now” ने लगेच उपाय मिळतो. दुसऱ्यात “विसरल्याचं आठवतंय” हा **उलटा विचार** आहे, म्हणून तो मित्रांसाठीच."
+   },
+   {
+    "id": "way2",
+    "mr": "तू दमलेला दिसतोस.",
+    "plain": "You look tired.",
+    "ask": "A colleague has just come back from a long journey. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "You look as if you carried the train here.",
+      "fits": "a close friend drops onto your sofa"
+     },
+     {
+      "kind": "polished",
+      "text": "You must be tired after that journey. Shall I get you some tea?",
+      "fits": "you want to be kind to someone"
+     }
+    ],
+    "why": "“You look tired” ऐकून लोकांना कधीकधी वाईट वाटतं. **“You must be tired”** मध्ये कारण प्रवासाचं आहे, माणसाचं नाही. दुसऱ्यात **अतिशयोक्ती** आहे: ट्रेनच उचलून आणली!"
+   },
+   {
+    "id": "way3",
+    "mr": "मला यायला जमणार नाही.",
+    "plain": "I can’t come.",
+    "ask": "Your cousin has invited you to a five-hour music programme, and you’re close enough to joke. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "I’m afraid I won’t be able to come, but thank you for asking me.",
+      "fits": "you’re refusing a formal invitation"
+     },
+     {
+      "kind": "witty",
+      "text": "I’d love to come, but I have to sit at home and do nothing, and I’ve already started.",
+      "fits": "the person knows you well and won’t be hurt"
+     }
+    ],
+    "why": "**“I’m afraid”** म्हणजे इथे भीती नाही, तो नम्र नकार आहे. विनोदात **“have to”** आणि “do nothing” एकत्र आले: काहीच न करण्याची सक्ती! जवळच्या माणसालाच हे सांगा."
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "तुझी खोली खूप पसरलेली आहे.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "Your room is very messy.",
+    "polished": "You might feel better if you tidied up a little.",
+    "witty": "There must be a floor somewhere under all this."
+   },
+   "note": "Yours can be different and just as good. The polished line gives a reason instead of a complaint.",
+   "takeaway": [
+    "A joke can point at the room. It shouldn’t point at the person.",
+    "विनोद खोलीवर असू दे, माणसावर नको."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can ask, advise and say how sure you are. You’re ready for chapter 4: a, an, the and quantities.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

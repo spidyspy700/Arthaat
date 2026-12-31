@@ -1,0 +1,838 @@
+{
+ "id": "4-3",
+ "chapter": 4,
+ "title": "Few, a few, much, many",
+ "titleMr": "थोडे, फारच थोडे, खूप",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "hall",
+  "lead": "थोडे लोक आले, and फारच थोडे लोक आले: you can hear the disappointment in the second one. English puts all that disappointment into one missing letter.",
+  "hook": {
+   "mr": "चहात थोडीशी साखर घाल.",
+   "options": [
+    "Put a little sugar in the tea.",
+    "Put little sugar in the tea."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "चहात",
+     "थोडीशी",
+     "साखर",
+     "घाल"
+    ],
+    "en": [
+     "Put",
+     "a little",
+     "sugar",
+     "in the tea"
+    ],
+    "pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      1,
+      "key"
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "“A little” म्हणजे **थोडी, पण आहे**. “Little” एकटा आला, की **जवळजवळ नाहीच** असा अर्थ होतो. साखर हवी असेल, तर “a” विसरू नका!"
+  },
+  "can": [
+   {
+    "idea": "few",
+    "mark": "few",
+    "en": "“A few” is some. “Few” is almost none.",
+    "mr": "“a few”: थोडे. “few”: नाहीच म्हणा."
+   },
+   {
+    "idea": "much",
+    "mark": "much time",
+    "en": "“Much” and “many”, and a friend for both",
+    "mr": "किती मोजता येतं?"
+   }
+  ],
+  "build": {
+   "en": "We don’t have much time to answer all the questions, because so many people have sent one.",
+   "mr": "सगळ्या प्रश्नांची उत्तरं द्यायला आपल्याकडे फार वेळ नाही, कारण इतक्या लोकांनी प्रश्न पाठवलेत."
+  }
+ },
+ "ideas": [
+  {
+   "id": "few",
+   "menu": "Some, or almost none",
+   "title": "“A few” is some. “Few” is almost none.",
+   "titleMr": "“a few”: थोडे. “few”: नाहीच म्हणा.",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "I have a few money left.",
+     "right": "I have a little money left.",
+     "why": "You can’t count money as “one money, two moneys”, so it’s **“a little”**.",
+     "mr": "माझ्याकडे थोडे पैसे उरलेत."
+    },
+    {
+     "wrong": "Only few people know this.",
+     "right": "Only a few people know this.",
+     "why": "With “only”, you need **“a few”**.",
+     "mr": "हे फक्त थोड्याच लोकांना माहीत आहे."
+    },
+    {
+     "wrong": "I have few questions.",
+     "right": "I have a few questions.",
+     "why": "People say this at the end of every talk. Without “a”, it means that you have **almost none**.",
+     "mr": "माझे काही प्रश्न आहेत.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Yesterday, a few people came. Today, few people came.",
+     "mr": "काल थोडे लोक आले. आज फारच थोडे आले."
+    },
+    {
+     "en": "Yesterday, a few people came. Today, few people came because of the rain.",
+     "add": "because of the rain",
+     "note": "“Because of” takes **a thing**, not a sentence: because of the rain.",
+     "mr": "काल थोडे लोक आले. आज पावसामुळे फारच थोडे आले."
+    },
+    {
+     "en": "Yesterday, a few people came. Today, few people came because of the rain, but quite a few watched it online.",
+     "add": "but quite a few watched it online",
+     "note": "**“Quite a few” means many!** It’s बरेच, not थोडे.",
+     "mr": "काल थोडे लोक आले. आज पावसामुळे फारच थोडे आले, पण बऱ्याच जणांनी ऑनलाईन पाहिलं."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’re new in the city, but you aren’t lonely. What do you tell your mother?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I have few friends here.",
+       "reason": "This means “almost none”, and **she’ll worry**."
+      },
+      {
+       "text": "I have a little friends here.",
+       "reason": "You can count friends, so **“few”**, not “little”."
+      },
+      {
+       "text": "I have a few friends here.",
+       "reason": "There are **some**, and that’s good news."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "माझ्याकडे थोडा वेळ आहे.",
+     "quoteMr": true,
+     "parts": [
+      "time",
+      "I",
+      "have",
+      "a little"
+     ],
+     "accepted": [
+      "I have a little time."
+     ],
+     "reason": "Time can’t be counted here, and you **have some**: “a little”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I’ve got little time before my train, so let’s have some tea.",
+     "accepted": [
+      "I’ve got a little time before my train, so let’s have some tea.",
+      "I’ve got some time before my train, so let’s have some tea."
+     ],
+     "reason": "There’s **enough for tea**, so “a little”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी काही दिवसांनी फोन करतो.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ll call in a few days.",
+      "I’ll call you in a few days.",
+      "I’ll phone in a few days.",
+      "I’ll phone you in a few days.",
+      "I’ll ring you in a few days.",
+      "I’ll call after a few days.",
+      "I’ll call you after a few days.",
+      "I’ll phone after a few days.",
+      "I’ll phone you after a few days.",
+      "I’ll ring you after a few days.",
+      "In a few days, I’ll call.",
+      "In a few days, I’ll call you.",
+      "In a few days, I’ll phone.",
+      "In a few days, I’ll phone you."
+     ],
+     "reason": "काही दिवस is **“a few days”**, and from now, English says “in”."
+    }
+   ],
+   "model": {
+    "mr": "काल थोडे लोक आले. आज फारच थोडे आले.",
+    "en": "Yesterday, a few people came. Today, few people came.",
+    "notice": "“A few” sounds **content**. “Few” sounds **sad**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "काल",
+      "थोडे लोक",
+      "आले",
+      "आज",
+      "फारच थोडे",
+      "आले"
+     ],
+     "en": [
+      "Yesterday",
+      "a few people",
+      "came",
+      "Today",
+      "few people",
+      "came"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4,
+       "key"
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "pick": 4
+    },
+    "mr": "“थोडे” म्हटलं, की **काहीतरी आहे** असं वाटतं. “फारच थोडे” म्हटलं, की **पुरेसे नाहीत** असं वाटतं. इंग्रजीत हा फरक **“a” दाखवतं**: a few म्हणजे थोडे, few म्हणजे फारच थोडे.",
+    "en": "**“A few”** counts what’s there, and **“few”** counts what’s missing. For things you can’t count, use “a little” and “little”: a little time, little hope. In speech, “not many” is more common than “few”."
+   },
+   "takeaway": [
+    "A few friends: good. Few friends: sad.",
+    "“a few”: थोडे आहेत. “few”: फारच थोडे."
+   ]
+  },
+  {
+   "id": "much",
+   "menu": "Can you count it?",
+   "title": "“Much” and “many”, and a friend for both",
+   "titleMr": "किती मोजता येतं?",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "How many money do you need?",
+     "right": "How much money do you need?",
+     "why": "You count rupees, but **not “money”**: “how much”.",
+     "mr": "तुला किती पैसे हवेत?"
+    },
+    {
+     "wrong": "She gave me many advices.",
+     "right": "She gave me a lot of advice.",
+     "why": "“Advice” has **no “s”**, and so do “information”, “furniture” and “homework”.",
+     "mr": "तिने मला खूप सल्ले दिले."
+    },
+    {
+     "wrong": "There were too much people in the bus.",
+     "right": "There were too many people on the bus.",
+     "why": "People can be counted: **“too many”**. And you’re “on” a bus.",
+     "mr": "बसमध्ये खूपच गर्दी होती.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We don’t have much time.",
+     "mr": "आपल्याकडे फार वेळ नाही."
+    },
+    {
+     "en": "We don’t have much time to answer all the questions.",
+     "add": "to answer all the questions",
+     "note": "“Time” is followed by **“to”** and the action.",
+     "mr": "सगळ्या प्रश्नांची उत्तरं द्यायला आपल्याकडे फार वेळ नाही."
+    },
+    {
+     "en": "We don’t have much time to answer all the questions, because so many people have sent one.",
+     "add": "because so many people have sent one",
+     "note": "You **can** count people, so “many”. “So many” is इतके.",
+     "mr": "सगळ्या प्रश्नांची उत्तरं द्यायला आपल्याकडे फार वेळ नाही, कारण इतक्या लोकांनी प्रश्न पाठवलेत."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You’re helping your cousin to pack. What do you ask?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "How many bags do you have?",
+       "reason": "You can **count** bags."
+      },
+      {
+       "text": "How much bags do you have?",
+       "reason": "“Much” is for things you **can’t count**."
+      },
+      {
+       "text": "How many luggage do you have?",
+       "reason": "“Luggage” can’t be counted: **“how much luggage”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आज रस्त्यावर फार ट्रॅफिक नाहीये.",
+     "quoteMr": true,
+     "parts": [
+      "today",
+      "there",
+      "traffic",
+      "isn’t",
+      "much"
+     ],
+     "accepted": [
+      "There isn’t much traffic today."
+     ],
+     "reason": "You can count cars, but **not “traffic”**: “much”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "He doesn’t have many experience, but he learns fast.",
+     "accepted": [
+      "He doesn’t have much experience, but he learns fast.",
+      "He does not have much experience, but he learns fast."
+     ],
+     "reason": "On a CV, “experience” **can’t be counted**: “much experience”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तुला किती माहिती हवीये?",
+     "quoteMr": true,
+     "accepted": [
+      "How much information do you need?",
+      "How much information do you want?",
+      "How much information do you require?"
+     ],
+     "reason": "माहिती is **“information”**, which can’t be counted."
+    }
+   ],
+   "model": {
+    "mr": "आपल्याकडे फार वेळ नाही.",
+    "en": "We don’t have much time.",
+    "notice": "You can’t count time as “one time, two times” here, so it’s **“much”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आपल्याकडे",
+      "फार",
+      "वेळ",
+      "नाही"
+     ],
+     "en": [
+      "We",
+      "don’t have",
+      "much",
+      "time"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “फार” सगळ्यालाच चालतं: फार लोक, फार वेळ. इंग्रजीत **मोजता येणाऱ्या गोष्टींना “many”**: many people. **मोजता न येणाऱ्यांना “much”**: much time, much work, much traffic.",
+    "en": "**“Many”** goes with things you count, and **“much”** with things you don’t. Use them mainly in questions and with “not”. In an ordinary positive sentence, **“a lot of”** works for both: a lot of people, a lot of work."
+   },
+   "takeaway": [
+    "People: many. Time: much. Not sure? “A lot of”.",
+    "मोजता येतं? many. येत नाही? much. दोन्हीला: a lot of."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the poet and the chairs",
+  "title": "The poet and the chairs",
+  "art": "mic",
+  "lead": "A rainy evening, a great poet and a small audience.",
+  "story": [
+   "The poet Dinkar Sathe was reading his new poems on Saturday, and there were two hundred chairs in the hall.",
+   "A few people came at six. By half past six, quite a few had remembered something important at home. The poems were long, and the poet had a lot of them.",
+   "At eight, there were four people left. At nine, there was one. He was an old man in the last row, and he hadn’t moved for two hours.",
+   "The poet was touched. He put down his papers and walked through the empty hall. “My friend,” he said, “few people understand poetry today. I have read a little of my work to thousands, but tonight I have read all of it to you.”",
+   "“Thank you, sir,” said the old man, and he stood up.",
+   "“Did you have any questions?”",
+   "“Just one,” said the old man, and he took out a large key. “Do you have many more? I have to lock the hall, and there are two hundred chairs to put away.”"
+  ],
+  "gloss": [
+   [
+    "quite a few",
+    "बरेच जण"
+   ],
+   [
+    "the last row",
+    "शेवटची रांग"
+   ],
+   [
+    "The poet was touched",
+    "कवी भारावून गेले"
+   ],
+   [
+    "a little of my work",
+    "माझं थोडंसं लेखन"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "“Quite a few had remembered something important at home.” What does it mean?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "One or two people left.",
+      "reason": "“Quite a few” is **more than a few**."
+     },
+     {
+      "text": "Many people left early.",
+      "reason": "**“Quite a few”** is बरेच, and the reasons at home were excuses."
+     },
+     {
+      "text": "Nobody left before eight.",
+      "reason": "They left **by half past six**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "The poet says, “Few people understand poetry today.” How does he feel?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "quite happy about it",
+      "reason": "Then he’d say **“A few people** understand poetry.”"
+     },
+     {
+      "text": "a little sad about it",
+      "reason": "**“Few”** means almost nobody."
+     },
+     {
+      "text": "not interested in it",
+      "reason": "He has **written a lot** of it."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why did the old man stay until the end?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It was his job to lock up.",
+      "reason": "He has **the key**, and he’s waiting for the chairs."
+     },
+     {
+      "text": "He was fast asleep in his chair.",
+      "reason": "He answers **at once**."
+     },
+     {
+      "text": "He loved every poem.",
+      "reason": "His only question is **“Do you have many more?”**"
+     }
+    ]
+   }
+  ],
+  "jokeMr": "कवींना वाटतं, शेवटपर्यंत थांबलेला एकच **खरा रसिक** आहे. तो प्रश्न विचारतो: “Do you have many more?” आणि मग कळतं, तो **हॉल बंद करायला थांबलाय**! ज्याला आपण कौतुक समजलो, ते काम निघालं."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "quite a few",
+    "mr": "बरेच",
+    "pair": "It looks like थोडे, but it means बरेच. English is having a joke with you.",
+    "place": "the lesson",
+    "seen": "quite a few had remembered",
+    "example": "Quite a few shops were open."
+   },
+   {
+    "en": "be touched",
+    "mr": "भारावून जाणं",
+    "pair": "स्पर्श is a touch on the hand. In English, a kind word can touch you too.",
+    "place": "the lesson",
+    "seen": "The poet was touched",
+    "example": "I was touched by your letter."
+   },
+   {
+    "en": "the last row",
+    "mr": "शेवटची रांग",
+    "pair": "रांग is a “row” for chairs, and a “queue” for people who are waiting.",
+    "place": "the lesson",
+    "seen": "the last row",
+    "example": "We sat in the last row."
+   },
+   {
+    "en": "half past six",
+    "mr": "साडेसहा",
+    "pair": "साडे has no single word in English. You say “half past” and the hour before.",
+    "place": "the lesson",
+    "seen": "half past six",
+    "example": "The film starts at half past nine."
+   },
+   {
+    "en": "take out a key",
+    "mr": "किल्ली बाहेर काढणं",
+    "pair": "काढणं is “take out” when something comes out of a pocket or a bag.",
+    "place": "the lesson",
+    "seen": "took out a large key",
+    "example": "She took out her notebook."
+   },
+   {
+    "en": "have a lot of work",
+    "mr": "खूप काम असणं",
+    "pair": "In Marathi, work “is”. In English, you have it. “Works” is only for books and paintings.",
+    "place": "the lesson",
+    "seen": "had a lot of them",
+    "example": "I have a lot of work this week."
+   },
+   {
+    "en": "stand up",
+    "mr": "उभं राहणं",
+    "pair": "उभा राहिला is “stood up”. “Was standing” is उभा होता.",
+    "place": "the lesson",
+    "seen": "he stood up",
+    "example": "Everyone stood up when she came in."
+   },
+   {
+    "en": "lock up",
+    "mr": "कुलूप लावून बंद करणं",
+    "pair": "कुलूप लावणं is one word: “lock”. “Lock up” means the whole building.",
+    "place": "the lesson",
+    "seen": "lock the hall",
+    "example": "Don’t forget to lock the door."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "It’s 7.30. What time is it?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "half past seven",
+      "reason": "साडेसात is **“half past seven”**."
+     },
+     {
+      "text": "half past eight",
+      "reason": "In some languages, yes. In English, that’s **8.30**."
+     },
+     {
+      "text": "half to eight",
+      "reason": "“To” goes with **“a quarter”** or minutes: a quarter to eight."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तिने बॅगेतून एक पत्र बाहेर काढलं.",
+    "quoteMr": true,
+    "accepted": [
+     "She took a letter out of her bag.",
+     "She took out a letter from her bag.",
+     "She took a letter from her bag.",
+     "She pulled a letter out of her bag."
+    ],
+    "reason": "बाहेर काढणं is **“take out”**, and the letter is new: “a letter”."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I have many works to finish today.",
+    "accepted": [
+     "I have a lot of work to finish today.",
+     "I have a lot of work to do today.",
+     "I have lots of work to finish today."
+    ],
+    "reason": "“Work” **can’t be counted**: “a lot of work”."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "How much, how many",
+  "art": "clip",
+  "lead": "Numbers tell people the facts. These small words tell them how you feel about the facts.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Describe an event or a class in three sentences. Use “a few” or “few”, and “much” or “many”.",
+    "model": [
+     "Few students came to the first lecture, because nobody had told them about it.",
+     "There weren’t many chairs, so that was lucky.",
+     "A few of us stayed to ask questions."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Describe a meeting, a trip or a project in three sentences. Use “a few” or “few”, and “much” or “many”.",
+    "model": [
+     "We had a few good ideas and very little time.",
+     "There wasn’t much discussion, because everyone was hungry.",
+     "Quite a few problems disappeared after lunch."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "थोडे, पण आहेत: a few, a little.",
+    "Some: “a few” or “a little”."
+   ],
+   [
+    "फारच थोडे: few, little.",
+    "Almost none: “few” or “little”."
+   ],
+   [
+    "मोजता येतं: many. येत नाही: much.",
+    "You can count it: “many”. You can’t: “much”."
+   ]
+  ],
+  "checks": [
+   "“A few” and “few” say what you really feel.",
+   "“Much” isn’t beside anything you can count.",
+   "“Advice”, “information” and “work” have no “s”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "There’s only little milk in the fridge.",
+   "accepted": [
+    "There’s only a little milk in the fridge.",
+    "There is only a little milk in the fridge."
+   ],
+   "reason": "With “only”, it’s **“a little”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You want to encourage a shy speaker after a talk. What do you say?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "You made a little good points.",
+     "reason": "You can count points: **“a few”**."
+    },
+    {
+     "text": "You made a few good points.",
+     "reason": "There were **some**, and they were good."
+    },
+    {
+     "text": "You made few good points.",
+     "reason": "This says that there were **almost none**!"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "किती लोक येणार आहेत?",
+   "quoteMr": true,
+   "accepted": [
+    "How many people are coming?",
+    "How many people will come?",
+    "How many people will be coming?",
+    "How many people are going to come?",
+    "How many people will be there?"
+   ],
+   "reason": "People can be **counted**: “how many”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The patience is what you need for this job.",
+   "accepted": [
+    "Patience is what you need for this job.",
+    "You need patience for this job."
+   ],
+   "reason": "From lesson 18: patience **in general** takes no “the”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "माझा भाऊ पोलीस अधिकारी आहे.",
+   "quoteMr": true,
+   "parts": [
+    "a",
+    "my brother",
+    "is",
+    "police officer"
+   ],
+   "accepted": [
+    "My brother is a police officer."
+   ],
+   "reason": "From lesson 17: a job takes **“a”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "few",
+    "ask": "What’s the difference between “A few people came” and “Few people came”?",
+    "answer": "“A few” means some, and that’s fine. “Few” means almost none, and that’s a pity.",
+    "mr": "थोडे, आणि फारच थोडे."
+   },
+   {
+    "id": "r2",
+    "idea": "much",
+    "ask": "When do you use “much”, and when “many”? What works for both in a positive sentence?",
+    "answer": "“Much” for what you can’t count, and “many” for what you can. “A lot of” works for both.",
+    "mr": "मोजता येतं? many. नाही? much."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say साडेसहा, बरेच and भारावून जाणं? Use each in a sentence of your own.",
+    "answer": "Half past six, quite a few and be touched. For example: “Quite a few friends came at half past six in the morning to say goodbye. I was touched.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He gave me few minutes to think, and that was enough.",
+    "accepted": [
+     "He gave me a few minutes to think, and that was enough."
+    ],
+    "reason": "It was **enough**, so “a few”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "माझ्याकडे फार पैसे नाहीत.",
+    "quoteMr": true,
+    "accepted": [
+     "I don’t have much money.",
+     "I don’t have a lot of money.",
+     "I haven’t got much money.",
+     "I do not have much money."
+    ],
+    "reason": "Money **can’t be counted**: “much money”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your guest looks thirsty. What do you offer?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Would you like little more tea?",
+      "reason": "Without “a”, it means **almost none**."
+     },
+     {
+      "text": "Would you like a little more tea?",
+      "reason": "Some **more**, in a friendly way."
+     },
+     {
+      "text": "Would you like a few more tea?",
+      "reason": "You can’t count tea, only **cups of tea**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "या शहरात बरीच छान हॉटेलं आहेत.",
+    "quoteMr": true,
+    "parts": [
+     "restaurants",
+     "in this city",
+     "there",
+     "quite a few",
+     "are",
+     "good"
+    ],
+    "accepted": [
+     "There are quite a few good restaurants in this city."
+    ],
+    "reason": "बरीच is **“quite a few”**. For eating, English says “restaurant”."
+   }
+  ]
+ }
+}

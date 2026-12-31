@@ -1,0 +1,886 @@
+{
+ "id": "4-1",
+ "chapter": 4,
+ "title": "“A” or “the”",
+ "titleMr": "“A” की “the”",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "flat",
+  "lead": "Marathi has no “a” and no “the”. घर मोठं आहे is enough, and the listener understands which house. In English, these little words tell your listener whether they should already know which one you mean.",
+  "hook": {
+   "mr": "दार उघडं आहे. बंद कर ना.",
+   "options": [
+    "The door’s open. Could you close it?",
+    "A door’s open. Could you close it?"
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "दार",
+     "उघडं आहे",
+     "बंद कर ना"
+    ],
+    "en": [
+     "The door’s",
+     "open",
+     "Could you close it?"
+    ],
+    "pairs": [
+     [
+      0,
+      0,
+      "key"
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "pick": 0
+   },
+   "why": "दार कोणतं, ते **दोघांनाही माहीत आहे**: समोरचंच. म्हणून “the”. **“A door”** म्हटलं, तर ऐकणारा विचारेल, “कोणतं दार?”"
+  },
+  "can": [
+   {
+    "idea": "known",
+    "mark": "The",
+    "en": "New: “a”. You both know which: “the”",
+    "mr": "नवीन: “a”. दोघांना माहीत: “the”"
+   },
+   {
+    "idea": "job",
+    "mark": "an engineer",
+    "en": "“A” with jobs, and “an” with a sound",
+    "mr": "कामासाठी “a”, आवाजासाठी “an”"
+   }
+  ],
+  "build": {
+   "en": "My sister is an engineer with a big company, and the company has an office in our street.",
+   "mr": "माझी बहीण एका मोठ्या कंपनीत इंजिनियर आहे, आणि त्या कंपनीचं आमच्या रस्त्यावर एक ऑफिस आहे."
+  }
+ },
+ "ideas": [
+  {
+   "id": "known",
+   "menu": "New, or known",
+   "title": "New: “a”. You both know which: “the”",
+   "titleMr": "नवीन: “a”. दोघांना माहीत: “the”",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "I have interview tomorrow.",
+     "right": "I have an interview tomorrow.",
+     "why": "It’s new to the listener, so **“an interview”**. English doesn’t leave one thing bare.",
+     "mr": "उद्या माझा इंटरव्ह्यू आहे."
+    },
+    {
+     "wrong": "Please open window.",
+     "right": "Please open the window.",
+     "why": "You can both see it, so **“the window”**.",
+     "mr": "कृपया खिडकी उघड."
+    },
+    {
+     "wrong": "I met one friend at the station.",
+     "right": "I met a friend at the station.",
+     "why": "From एक, many people say “one”. But **“one” counts**: one friend, not two. To introduce someone, use “a”.",
+     "mr": "मला स्टेशनवर एक मित्र भेटला.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We saw a house. The house is big.",
+     "mr": "आम्ही एक घर पाहिलं. घर मोठं आहे."
+    },
+    {
+     "en": "We saw a house near the station. The house is big.",
+     "add": "near the station",
+     "note": "It’s **new**, so “a house”. But there’s one station that everyone knows, so “the station”.",
+     "mr": "आम्ही स्टेशनजवळ एक घर पाहिलं. घर मोठं आहे."
+    },
+    {
+     "en": "We saw a house near the station. The house is big, and the owner showed us a room with a lovely view.",
+     "add": "and the owner showed us a room with a lovely view",
+     "note": "A house has an owner, so **“the owner”** needs no introduction. The room is new: “a room”.",
+     "mr": "आम्ही स्टेशनजवळ एक घर पाहिलं. घर मोठं आहे, आणि मालकाने आम्हाला छान दृश्य दिसणारी एक खोली दाखवली."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You bought a shirt and a bag. The bag tore the next day. What do you tell the shop?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Bag has torn already.",
+       "reason": "One bag can’t stand **alone** in English."
+      },
+      {
+       "text": "The bag has torn already.",
+       "reason": "They know **which bag**: the one they sold you."
+      },
+      {
+       "text": "A bag has torn already.",
+       "reason": "Then they’ll ask, **“Which bag?”**"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला एक कल्पना सुचलीये.",
+     "quoteMr": true,
+     "parts": [
+      "have",
+      "an",
+      "I",
+      "idea"
+     ],
+     "accepted": [
+      "I have an idea."
+     ],
+     "reason": "It’s **new to the listener**, so “an idea”. And in English, you have it."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "She bought a car last week. A car is blue.",
+     "accepted": [
+      "She bought a car last week. The car is blue.",
+      "She bought a car last week. It’s blue.",
+      "She bought a car last week. It is blue."
+     ],
+     "reason": "The second time, you both know which: **“the car”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी काल एक सिनेमा पाहिला. शेवट छान होता.",
+     "quoteMr": true,
+     "accepted": [
+      "I saw a film yesterday. The ending was good.",
+      "I saw a film yesterday. The ending was great.",
+      "I saw a film yesterday. The ending was lovely.",
+      "I saw a film yesterday. The ending was nice.",
+      "I saw a film yesterday. The ending was wonderful.",
+      "I saw a film yesterday. The ending was beautiful.",
+      "I saw a movie yesterday. The ending was good.",
+      "I saw a movie yesterday. The ending was great.",
+      "I saw a movie yesterday. The ending was lovely.",
+      "I saw a movie yesterday. The ending was nice.",
+      "I saw a movie yesterday. The ending was wonderful.",
+      "I saw a movie yesterday. The ending was beautiful.",
+      "I watched a film yesterday. The ending was good.",
+      "I watched a film yesterday. The ending was great.",
+      "I watched a film yesterday. The ending was lovely.",
+      "I watched a film yesterday. The ending was nice.",
+      "I watched a film yesterday. The ending was wonderful.",
+      "I watched a film yesterday. The ending was beautiful.",
+      "I watched a movie yesterday. The ending was good.",
+      "I watched a movie yesterday. The ending was great.",
+      "I watched a movie yesterday. The ending was lovely.",
+      "I watched a movie yesterday. The ending was nice.",
+      "I watched a movie yesterday. The ending was wonderful.",
+      "I watched a movie yesterday. The ending was beautiful.",
+      "Yesterday, I saw a film. The ending was good.",
+      "Yesterday, I saw a film. The ending was great.",
+      "Yesterday, I saw a film. The ending was lovely.",
+      "Yesterday, I saw a film. The ending was nice.",
+      "Yesterday, I saw a film. The ending was wonderful.",
+      "Yesterday, I saw a film. The ending was beautiful.",
+      "Yesterday, I saw a movie. The ending was good.",
+      "Yesterday, I saw a movie. The ending was great.",
+      "Yesterday, I saw a movie. The ending was lovely.",
+      "Yesterday, I saw a movie. The ending was nice.",
+      "Yesterday, I saw a movie. The ending was wonderful.",
+      "Yesterday, I saw a movie. The ending was beautiful.",
+      "Yesterday, I watched a film. The ending was good.",
+      "Yesterday, I watched a film. The ending was great.",
+      "Yesterday, I watched a film. The ending was lovely.",
+      "Yesterday, I watched a film. The ending was nice.",
+      "Yesterday, I watched a film. The ending was wonderful.",
+      "Yesterday, I watched a film. The ending was beautiful.",
+      "Yesterday, I watched a movie. The ending was good.",
+      "Yesterday, I watched a movie. The ending was great.",
+      "Yesterday, I watched a movie. The ending was lovely.",
+      "Yesterday, I watched a movie. The ending was nice.",
+      "Yesterday, I watched a movie. The ending was wonderful.",
+      "Yesterday, I watched a movie. The ending was beautiful.",
+      "I saw a film yesterday. The end was good.",
+      "I saw a film yesterday. The end was great.",
+      "I saw a film yesterday. The end was lovely.",
+      "I saw a film yesterday. The end was nice.",
+      "I saw a movie yesterday. The end was good.",
+      "I saw a movie yesterday. The end was great.",
+      "I saw a movie yesterday. The end was lovely.",
+      "I saw a movie yesterday. The end was nice.",
+      "I watched a film yesterday. The end was good.",
+      "I watched a film yesterday. The end was great.",
+      "I watched a film yesterday. The end was lovely.",
+      "I watched a film yesterday. The end was nice.",
+      "I watched a movie yesterday. The end was good.",
+      "I watched a movie yesterday. The end was great.",
+      "I watched a movie yesterday. The end was lovely.",
+      "I watched a movie yesterday. The end was nice."
+     ],
+     "reason": "The film is new: **“a film”**. Every film has one ending, so **“the ending”**."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही एक घर पाहिलं. घर मोठं आहे.",
+    "en": "We saw a house. The house is big.",
+    "notice": "First, the house is **new** to the listener. Then you **both know which one**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "एक घर",
+      "पाहिलं",
+      "घर",
+      "मोठं आहे"
+     ],
+     "en": [
+      "We",
+      "saw",
+      "a house",
+      "The house",
+      "is big"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3,
+       "key"
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "पहिल्यांदा सांगताना ऐकणाऱ्याला ते घर माहीत नसतं, म्हणून **“a house”**. दुसऱ्यांदा त्याला कळलेलं असतं, म्हणून **“the house”**. मराठीत “एक” कधी कधी येतो, पण “the” साठी शब्दच नाही.",
+    "en": "Ask one question: **does my listener know which one?** If not, use “a”. If yes, use **“the”**: you’ve already mentioned it, you can both see it, or there’s only one, such as the sun or the kitchen of a house."
+   },
+   "takeaway": [
+    "Can your listener ask “Which one?” Then “a”. If not, “the”.",
+    "“कोणतं?” असा प्रश्न पडेल? “a”. नाही पडणार? “the”."
+   ]
+  },
+  {
+   "id": "job",
+   "menu": "One of many",
+   "title": "“A” with jobs, and “an” with a sound",
+   "titleMr": "कामासाठी “a”, आवाजासाठी “an”",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "He wants to become doctor.",
+     "right": "He wants to become a doctor.",
+     "why": "A job always takes **“a”** or “an”.",
+     "mr": "त्याला डॉक्टर व्हायचंय."
+    },
+    {
+     "wrong": "We waited for a hour.",
+     "right": "We waited for an hour.",
+     "why": "The “h” is **silent**, so “hour” starts with a vowel sound.",
+     "mr": "आम्ही एक तास थांबलो."
+    },
+    {
+     "wrong": "She has a MBA from Pune.",
+     "right": "She has an MBA from Pune.",
+     "why": "You say “em-B-A”, and **“em” starts with a vowel sound**. CVs get this wrong all the time.",
+     "mr": "तिने पुण्यातून एमबीए केलंय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "My sister is an engineer.",
+     "mr": "माझी बहीण इंजिनियर आहे."
+    },
+    {
+     "en": "My sister is an engineer with a big company.",
+     "add": "with a big company",
+     "note": "The listener doesn’t know **which company** yet: “a big company”.",
+     "mr": "माझी बहीण एका मोठ्या कंपनीत इंजिनियर आहे."
+    },
+    {
+     "en": "My sister is an engineer with a big company, and the company has an office in our street.",
+     "add": "and the company has an office in our street",
+     "note": "Now you **both know which company**: “the company”. The office is new.",
+     "mr": "माझी बहीण एका मोठ्या कंपनीत इंजिनियर आहे, आणि त्या कंपनीचं आमच्या रस्त्यावर एक ऑफिस आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your friend asks what your mother does. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "She’s the teacher.",
+       "reason": "This means the one teacher that **you both know**."
+      },
+      {
+       "text": "She’s a teacher.",
+       "reason": "A job, so **“a teacher”**."
+      },
+      {
+       "text": "She’s teacher.",
+       "reason": "In English, a job doesn’t stand **alone**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "माझा भाऊ वकील आहे.",
+     "quoteMr": true,
+     "parts": [
+      "a",
+      "lawyer",
+      "is",
+      "my brother"
+     ],
+     "accepted": [
+      "My brother is a lawyer."
+     ],
+     "reason": "A job takes **“a”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "He’s a honest man with a unusual hobby.",
+     "accepted": [
+      "He’s an honest man with an unusual hobby.",
+      "He is an honest man with an unusual hobby."
+     ],
+     "reason": "The “h” in “honest” is **silent**, and “unusual” starts with a vowel sound."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ती एका युनिव्हर्सिटीत प्राध्यापक आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "She’s a professor at a university.",
+      "She is a professor at a university.",
+      "She’s a professor in a university.",
+      "She is a professor in a university."
+     ],
+     "reason": "A job: “a professor”. **“University” starts with a “y” sound**, so “a university”."
+    }
+   ],
+   "model": {
+    "mr": "माझी बहीण इंजिनियर आहे.",
+    "en": "My sister is an engineer.",
+    "notice": "English says that she’s **one of the many engineers** in the world: “an engineer”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "माझी बहीण",
+      "इंजिनियर",
+      "आहे"
+     ],
+     "en": [
+      "My sister",
+      "is",
+      "an engineer"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “इंजिनियर आहे” पुरतं. इंग्रजीत **पेशा सांगताना “a” किंवा “an” लागतंच**. आणि “an” हे अक्षरावर नाही, तर **उच्चारावर** ठरतं: an hour (आवर), a university (युनिव्हर्सिटी).",
+    "en": "A person’s job always takes **“a” or “an”**: She’s a doctor, he’s an actor. Choose by **the sound**, not the letter. “Hour” starts with a vowel sound, so “an hour”, and “European” starts with a “y” sound, so “a European”."
+   },
+   "takeaway": [
+    "Jobs take “a” or “an”. Listen for a vowel sound: an hour, an MBA.",
+    "पेशा: a, an. आवाज ऐका: an hour, an MBA."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: near station",
+  "title": "Near station",
+  "art": "ticket",
+  "lead": "A very short advertisement, and one very small missing word.",
+  "story": [
+   "Rohan and Aisha were looking for a flat, and their eyes were tired. Then Aisha saw an advertisement: “Lovely flat, big hall, near station.”",
+   "“Near the station!” said Aisha. “We could walk to the train in five minutes.”",
+   "They met the agent on Saturday. He was a cheerful man with a large bunch of keys. The flat was on the third floor, and it really was lovely. There was a big hall and a small balcony, and the kitchen had a window.",
+   "“And the station?” asked Rohan. “Which way is it?”",
+   "“Just behind the building,” said the agent. “You can see it from the balcony.”",
+   "They went out to the balcony and looked. They saw a banyan tree, a tea stall and a blue and red building with four jeeps outside. There were no trains.",
+   "“That’s a police station,” said Aisha slowly.",
+   "“Very near, isn’t it?” said the agent. “That’s why it’s the safest flat in Pune.”"
+  ],
+  "gloss": [
+   [
+    "a cheerful man",
+    "हसतमुख माणूस"
+   ],
+   [
+    "a large bunch of keys",
+    "किल्ल्यांचा मोठा जुडगा"
+   ],
+   [
+    "a tea stall",
+    "चहाची टपरी"
+   ],
+   [
+    "the safest flat",
+    "सगळ्यात सुरक्षित फ्लॅट"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Which word was missing from the advertisement?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "the word “train”",
+      "reason": "It would have helped, but the agent **avoided** it."
+     },
+     {
+      "text": "the word “a”",
+      "reason": "“Near **a** station” would have made Aisha ask, “Which station?”"
+     },
+     {
+      "text": "the word “not”",
+      "reason": "The flat **is** near a station."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why does Aisha say “the station” at first?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "She works for the railway.",
+      "reason": "The story **doesn’t say** that."
+     },
+     {
+      "text": "She has already visited the flat.",
+      "reason": "They only see it **on Saturday**."
+     },
+     {
+      "text": "She thinks of the one everyone uses.",
+      "reason": "In a town, **“the station”** is the railway station."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does the agent do when his trick is found out?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "He says sorry and drops the price.",
+      "reason": "He **never apologises**."
+     },
+     {
+      "text": "He offers another flat.",
+      "reason": "He’s still **selling this one**."
+     },
+     {
+      "text": "He turns it into a selling point.",
+      "reason": "A police station next door makes it **“the safest flat”**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "जाहिरातीत फक्त “near station” होतं. आयेशाने **“the station” गृहीत धरलं**, म्हणजे रेल्वे स्टेशन. एजंटचा अर्थ मात्र **“a station” होता, पोलीस स्टेशन**! एका छोट्या शब्दाने सगळं बदललं."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "look for a flat",
+    "mr": "फ्लॅट शोधणं",
+    "pair": "शोधणं is “look for” while you’re searching. When you succeed, you “find” it.",
+    "place": "the lesson",
+    "seen": "looking for a flat",
+    "example": "I’m looking for my glasses."
+   },
+   {
+    "en": "a bunch of keys",
+    "mr": "किल्ल्यांचा जुडगा",
+    "pair": "English has a word for each group: a bunch of keys, a bunch of flowers, a pack of cards.",
+    "place": "the lesson",
+    "seen": "a large bunch of keys",
+    "example": "He gave her a bunch of flowers."
+   },
+   {
+    "en": "on the third floor",
+    "mr": "तिसऱ्या मजल्यावर",
+    "pair": "मजला takes “on”. In British English, the ground floor comes first, and then the first floor.",
+    "place": "the lesson",
+    "seen": "on the third floor",
+    "example": "We live on the second floor."
+   },
+   {
+    "en": "which way",
+    "mr": "कुठल्या बाजूला",
+    "pair": "For a direction, English asks “Which way?”",
+    "place": "the lesson",
+    "seen": "Which way is it",
+    "example": "Which way is the library?"
+   },
+   {
+    "en": "walk to the train",
+    "mr": "चालत जाणं",
+    "pair": "चालत जाणं is one word: “walk”. You don’t need “go by walking”.",
+    "place": "the lesson",
+    "seen": "walk to the train",
+    "example": "She walks to work."
+   },
+   {
+    "en": "just behind",
+    "mr": "अगदी मागे",
+    "pair": "अगदी is “just” or “right” here: just behind, right in front.",
+    "place": "the lesson",
+    "seen": "Just behind the building",
+    "example": "The shop is just behind the temple."
+   },
+   {
+    "en": "a tea stall",
+    "mr": "चहाची टपरी",
+    "pair": "टपरी is a “stall”. A “hotel” in English is a place to sleep, not a place for tea.",
+    "place": "the lesson",
+    "seen": "a tea stall",
+    "example": "There’s a good tea stall near the gate."
+   },
+   {
+    "en": "that’s why",
+    "mr": "म्हणूनच",
+    "pair": "म्हणूनच at the start of a sentence is “That’s why”.",
+    "place": "the lesson",
+    "seen": "That’s why it’s the safest",
+    "example": "That’s why I called you."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "Your phone is lost, and you’re searching. What do you tell your brother?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I’m looking for my phone.",
+      "reason": "You’re still **searching**."
+     },
+     {
+      "text": "I’m finding for my phone.",
+      "reason": "“Find” is for the moment when you **get it**."
+     },
+     {
+      "text": "I’m searching to my phone.",
+      "reason": "You can say “searching **for** my phone”."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We go to college by walking.",
+    "accepted": [
+     "We walk to college.",
+     "We go to college on foot."
+    ],
+    "reason": "चालत जाणं is one word: **“walk”**."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "त्यांचं ऑफिस पाचव्या मजल्यावर आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "Their office is on the fifth floor.",
+     "Their office is on the 5th floor."
+    ],
+    "reason": "मजल्यावर is **“on the floor”**, with “the”, because there’s only one fifth floor."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "A place you know",
+  "art": "lens",
+  "lead": "Take your listener into a place that they’ve never seen. They don’t know anything about it yet.",
+  "versions": [
+   {
+    "name": "A home",
+    "task": "Describe a home in three sentences. Introduce each new thing with “a”, and go back to it with “the”.",
+    "model": [
+     "There’s a small house behind our school.",
+     "The house has a red door and a very old lamp.",
+     "The lamp is never on, and nobody knows who lives there."
+    ]
+   },
+   {
+    "name": "A place in town",
+    "task": "Describe a shop or a tea stall in three sentences. Introduce each new thing with “a”, and go back to it with “the”.",
+    "model": [
+     "There’s a tea stall near our office, with a wooden bench.",
+     "The bench has room for three people, but six always sit on it.",
+     "The owner is a poet, so the tea takes time."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "नवीन गोष्ट: a.",
+    "Something new: “a” or “an”."
+   ],
+   [
+    "परत तीच गोष्ट: the.",
+    "The same thing again: “the”."
+   ]
+  ],
+  "checks": [
+   "Your listener could never ask “Which one?” after a “the”.",
+   "No single thing is left without “a”, “the” or a word like “our”.",
+   "Any job in your lines has “a” or “an”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Could you pass me salt, please?",
+   "accepted": [
+    "Could you pass me the salt, please?",
+    "Could you please pass me the salt?",
+    "Could you pass the salt, please?"
+   ],
+   "reason": "It’s on the table, and you both see it: **“the salt”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You tell a friend about your new job. The friend knows nothing about it. How do you start?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "I’ve joined the small company.",
+     "reason": "Your friend would ask, **“Which company?”**"
+    },
+    {
+     "text": "I’ve joined a small company.",
+     "reason": "It’s **new to the listener**."
+    },
+    {
+     "text": "I’ve joined small company.",
+     "reason": "One company can’t stand **alone**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तिचे वडील डॉक्टर आहेत, आणि आई अभिनेत्री आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "Her father is a doctor, and her mother is an actor.",
+    "Her father is a doctor, and her mother is an actress.",
+    "Her father is a doctor and her mother is an actor.",
+    "Her father is a doctor and her mother is an actress.",
+    "Her dad’s a doctor, and her mum’s an actor.",
+    "Her dad’s a doctor, and her mum’s an actress.",
+    "Her dad’s a doctor, and her mother’s an actor.",
+    "Her dad’s a doctor, and her mother’s an actress.",
+    "Her father’s a doctor, and her mum’s an actor.",
+    "Her father’s a doctor, and her mum’s an actress.",
+    "Her father’s a doctor, and her mother’s an actor.",
+    "Her father’s a doctor, and her mother’s an actress."
+   ],
+   "reason": "Jobs take **“a” or “an”**. “Actor” starts with a vowel sound."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "He might went home already.",
+   "accepted": [
+    "He might have gone home already.",
+    "He may have gone home already.",
+    "He might have already gone home."
+   ],
+   "reason": "From lesson 15: a guess about the past is **“might have gone”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तुला उद्या यायची गरज नाही.",
+   "quoteMr": true,
+   "parts": [
+    "tomorrow",
+    "come",
+    "don’t have to",
+    "you"
+   ],
+   "accepted": [
+    "You don’t have to come tomorrow.",
+    "Tomorrow, you don’t have to come."
+   ],
+   "reason": "From lesson 14: गरज नाही is **“don’t have to”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "known",
+    "ask": "आम्ही एक घर पाहिलं. घर मोठं आहे. Why does “house” have “a” first, and then “the”?",
+    "answer": "First, it’s new to the listener. Then you both know which one.",
+    "mr": "नवीन: a. माहीत: the."
+   },
+   {
+    "id": "r2",
+    "idea": "job",
+    "ask": "How do you say ती इंजिनियर आहे in English? And why is it “an hour”?",
+    "answer": "She’s an engineer. “Hour” starts with a vowel sound, because the “h” is silent.",
+    "mr": "पेशा: a, an. आवाज ऐका."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say तिसऱ्या मजल्यावर, अगदी मागे and शोधणं? Use each in a sentence of your own.",
+    "answer": "On the third floor, just behind and look for. For example: “I was looking for the clinic. It was just behind me, on the third floor.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "My uncle is owner of this shop.",
+    "accepted": [
+     "My uncle is the owner of this shop.",
+     "My uncle owns this shop."
+    ],
+    "reason": "This shop has **one owner**, so “the owner”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "बाहेर एक कुत्रा आहे. तो खूप मोठा आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "There’s a dog outside. It’s very big.",
+     "There’s a dog outside. It’s really big.",
+     "There’s a dog outside. It’s so big.",
+     "There is a dog outside. It is very big.",
+     "There is a dog outside. It is really big.",
+     "There is a dog outside. It is so big.",
+     "There’s a dog outside. He’s very big.",
+     "There’s a dog outside. He’s really big.",
+     "There’s a dog outside. He’s so big.",
+     "There’s a dog outside, and it’s very big.",
+     "There’s a dog outside, and it’s really big.",
+     "There’s a dog outside, and it’s so big.",
+     "There’s a very big dog outside.",
+     "There’s a huge dog outside."
+    ],
+    "reason": "It’s new, so **“a dog”**. And from lesson 2, a new thing begins with “there’s”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your cousin asks where you left the car. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It’s in the garage.",
+      "reason": "You both know **which garage**."
+     },
+     {
+      "text": "It’s in a garage.",
+      "reason": "This sounds as if you’ve **forgotten which one**."
+     },
+     {
+      "text": "It’s in garage.",
+      "reason": "One garage can’t stand **alone**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "मला एका तासात निघायचंय.",
+    "quoteMr": true,
+    "parts": [
+     "an hour",
+     "I",
+     "leave",
+     "in",
+     "have to"
+    ],
+    "accepted": [
+     "I have to leave in an hour.",
+     "In an hour, I have to leave."
+    ],
+    "reason": "“Hour” begins with **a vowel sound**: “an hour”."
+   }
+  ]
+ }
+}

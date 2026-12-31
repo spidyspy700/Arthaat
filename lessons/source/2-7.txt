@@ -1,0 +1,131 @@
+title Telling a story | गोष्ट सांगताना
+scene terrace
+lead राहायचो, जायचो, जेवत होतो: Marathi has lovely forms for telling a story. English has a match for each of them. With these two, your stories will hold people.
+hook मी रोज पोहायला जायचो. | *I used to go swimming every day. | I was going swimming every day.
+hookloom मी;रोज;पोहायला;जायचो > I;used to go;swimming;every day > 0-0 1-3 2-2 3-1! ^1
+hookwhy "जायचो" म्हणजे **पूर्वी सवय होती, आता नाही**. इंग्रजीत हे काम **"used to"** करतं. "I was going" म्हणजे त्या वेळी जात होतो, इतकंच.
+
+= usedto | True then, not now: "used to" | पूर्वी, आता नाही: "used to" | used to live | flag | True then, not now
+m पूर्वी आम्ही इथे राहायचो. | We used to live here. | "Used to" says two things at once: **it was true then, and it isn't now**.
+l पूर्वी;आम्ही;इथे;राहायचो > We;used to live;here > 0-1 1-0 2-2 3-1! ^1
+u राहायचो, जायचो, खेळायचो: अशा रूपातून **जुनी सवय** कळते. इंग्रजीत क्रियेच्या आधी **"used to"** लावायचं, आणि क्रिया साध्या रूपात: used to live. माणूस कोणीही असो, "used to" बदलत नाही.
+v Use **"used to"** for an old habit or an old fact that has changed. Once your listener knows that you're in the past, **"would"** can carry the habit on: she would tell us stories. For something that happened only once, use the simple past.
+also "I'm used to it" is a different thing: **I'm comfortable with it now**. "I'm used to the noise." | "I'm used to it" वेगळं आहे. त्याचा अर्थ **मला त्याची सवय झालीये**.
+k राहायचो, जायचो? Used to live, used to go. | राहायचो, जायचो? "used to live", "used to go".
+g We used to live here, and every summer my grandmother would tell us stories. | and every summer my grandmother would tell us stories | We're already in the past, so **"would"** can carry on the habit, like सांगायची. | पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गोष्टी सांगायची.
+g We used to live here, and every summer my grandmother would tell us stories on the terrace. | on the terrace | The place comes **last**. It gives your listener a picture. | पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गच्चीवर गोष्टी सांगायची.
+x I am used to play the flute as a child. | I used to play the flute as a child. | "Am used to" means that **you're comfortable with it now**. For an old habit, there's no "am". | मी लहानपणी बासरी वाजवायचो.
+x She use to work in a bank. | She used to work in a bank. | In speech, the "d" disappears. In writing, **keep it: "used to"**. | ती पूर्वी बँकेत काम करायची.
+X I didn't used to like tea. | I didn't use to like tea. | After "didn't", the short form: **"use to"**. They sound the same, so even newspapers get this wrong. | मला पूर्वी चहा आवडायचा नाही.
+c You had a dog when you were small. You don't have one now. What do you say?
+* We used to have a dog. | It was true **then, and it isn't now**.
+- We're used to having a dog. | This says that you have one, and you're **comfortable with it**.
+- We would have a dog. | "Would" is for **repeated actions**. Having a dog is a fact, not an action.
+a इथे पूर्वी एक मोठं झाड असायचं. | There ; used to be ; a big tree ; here. | असायचं is **"used to be"**. And a new thing begins with "there", as in lesson 2.
+f My father use to cycle to school. | My father used to cycle to school. // My father would cycle to school. | The habit is over: **"used to"**, with the "d".
+s मी लहानपणी खूप भांडायचो. | I used to [fight/argue/quarrel] a lot [as a child/when I was a child/when I was little/when I was small/when I was young/in my childhood]. // [As a child/When I was a child/When I was little/When I was small/When I was young/In my childhood], I used to [fight/argue/quarrel] a lot. | भांडायचो is an old habit: **"used to fight"**.
+ok When I was a child, I used to fight a lot.
+no I was fighting a lot as a child. | I use to fight a lot as a child.
+
+= story | Going on, when something happened | चालू होतं, तेवढ्यात काहीतरी झालं | were having dinner | cards | The scene, and the event
+m आम्ही जेवत होतो, तेवढ्यात दिवे गेले. | We were having dinner when the lights went out. | Dinner is **the scene**: "were having". The lights are **the event**: "went out".
+l आम्ही;जेवत होतो;तेवढ्यात;दिवे;गेले > We;were having dinner;when;the lights;went out > 0-0 1-1! 2-2 3-3 4-4 ^1
+u गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, पाऊस पडत होता, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. इंग्रजीतही तसंच: "were having" हे चित्र, "went out" ही घटना.
+v Paint the scene with **"was" or "were" and "-ing"**: it was raining, we were having dinner. Then let things happen in the **simple past**: the lights went out, someone knocked. "When" brings in the event.
+k The scene: "was raining". The event: "went out". | चित्र: was raining. घटना: went out.
+g We were having dinner when the lights went out, and somebody screamed. | and somebody screamed | **A second event**, so the simple past again. | आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं.
+g We were having dinner when the lights went out, and somebody screamed because a cat had jumped in through the window. | because a cat had jumped in through the window | The cat came **before the scream**, so "had jumped", as in lesson 9. | आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं, कारण खिडकीतून मांजर आत आलं होतं.
+x When I walked home, I was seeing an old friend. | When I was walking home, I saw an old friend. | Walking is **the scene**. Seeing your friend is **the event**. | मी घरी चालत जात होतो, तेव्हा मला जुना मित्र दिसला.
+x It rained when I woke up, so I went back to sleep. | It was raining when I woke up, so I went back to sleep. | पडत होता: it had already begun, so **"was raining"**. | मी उठलो तेव्हा पाऊस पडत होता, म्हणून मी परत झोपलो.
+X I was working there for two years, and then I left. | I worked there for two years, and then I left. | It's **one finished piece** of your life, not a scene. On a CV, "worked" is stronger too. | मी तिथे दोन वर्षं काम केलं, आणि मग सोडलं.
+c The phone rang in the middle of your bath. How do you tell it?
+* I was having a bath when the phone rang. | The bath is **the scene**, and the phone is **the event**.
+- I had a bath when the phone was ringing. | This sounds as if the phone was **the reason for the bath**.
+- I was having a bath when the phone was ringing. | Then nothing **happens**. The event needs "rang".
+a ती वाचत होती, तेवढ्यात कोणीतरी दार वाजवलं. | She ; was reading ; when ; someone ; knocked. | Reading is **the scene**, and the knock is **the event**.
+f I cut vegetables when I heard the news. | I was cutting vegetables when I heard the news. // When I heard the news, I was cutting vegetables. | The cutting was **going on**: "was cutting".
+s मी झोपलो होतो, तेव्हा तुझा फोन आला. | I was [sleeping/asleep] when you [called/phoned/rang/called me/phoned me/rang me]. // When you [called/phoned/rang/called me/phoned me/rang me], I was [sleeping/asleep]. // I was [sleeping/asleep] when your call came. | The sleep was **going on**: "was sleeping" or "was asleep".
+ok When you called, I was asleep.
+no I slept when you called. | I was sleep when you called.
+
++ read | The mango thief | ticket | A hot night, three grandchildren and a ghost.
+p The lights had gone out again, so everyone went up to the terrace. "Tell us a story, Aaji," said Isha.
+p Aaji thought for a moment. "There used to be a ghost in this lane," she began. "When I was nineteen, we had a mango tree behind the house. Every night, a mango would disappear. My mother used to say that it was the ghost."
+p Isha moved closer to her brother.
+p "One night, my father hid behind the well with a stick. The moon was shining, and the dogs were barking. Then he saw it. Something white was climbing our tree."
+p "What did he do?" whispered Isha.
+p "He shouted. The ghost fell out of the tree and ran, and it left one slipper behind."
+p "Did it ever come back?"
+p "The next day," said Aaji. "It had combed its hair. It wanted to talk to my father."
+p The children looked at her. Then, slowly, they all looked at their grandfather, who was eating a mango in the corner.
+p "They were very good mangoes," he said.
+gl a mango would disappear | एक आंबा गायब व्हायचा
+gl behind the well | विहिरीच्या मागे
+gl the dogs were barking | कुत्रे भुंकत होते
+gl It had combed its hair | त्याने केस विंचरले होते
+c Which sentence paints the scene, and doesn't move the story?
+* The dogs were barking. | "Were barking" is **going on in the background**.
+- He shouted. | That's **an event**.
+- The ghost fell out of the tree. | That's **an event** too.
+c How often did a mango disappear?
+* every night | "Every night, a mango **would disappear**" is a habit.
+- only once | "Would" shows that it happened **again and again**.
+- every summer | The story says **"every night"**.
+c Who was the ghost?
+* the children's grandfather | He says that they were **very good mangoes**. How would he know?
+- the children's father | He **isn't in the story** that night.
+- nobody, because Aaji invented it | Then why does Aajoba **remember the taste**?
+j भूत दुसऱ्या दिवशी **केस विंचरून** आजीच्या वडिलांना भेटायला आलं, म्हणजे मागणी घालायला! आणि आजोबा फक्त एवढंच म्हणतात: आंबे फार छान होते. **चोरीची कबुली एका वाक्यात!**
+
++ words
+w tell a story | गोष्ट सांगणं | सांगणं is "tell" for a story, a joke or a secret. "Say a story" isn't used. | Tell us a story | She tells wonderful stories.
+w go out (lights) | दिवे जाणं | In Marathi, the lights go. In English, they go out. | The lights had gone out | The lights went out at nine.
+w leave something behind | मागे ठेवून जाणं, विसरणं | सोडणं is "leave". "Behind" adds that the thing stayed there without you. | left one slipper behind | I left my umbrella behind.
+w fall out of a tree | झाडावरून पडणं | झाडावरून is "from on the tree". In English, you're in a tree, so you fall out of it. | fell out of the tree | A coconut fell out of the tree.
+w comb your hair | केस विंचरणं | केस are many in Marathi. In English, "hair" is one thing: your hair is long. | combed its hair | His hair is grey now.
+w come back | परत येणं | परत येणं is "come back". "Return back" says it twice. | ever come back | When did you come back?
+w think for a moment | क्षणभर विचार करणं | विचार करणं is one word in English: "think". You don't "do thinking". | thought for a moment | Think for a moment before you reply.
+w move closer to someone | -च्या जवळ सरकणं | "Close" is जवळ, and "closer" is अजून जवळ. It takes "to". | moved closer to her brother | Could you move closer to the screen?
+s काल रात्री दोन तास दिवे गेले होते. | The [lights/power] went out for two hours last night. // Last night, the [lights/power] went out for two hours. // The [lights/power] [were/was] out for two hours last night. // Last night, the [lights/power] [were/was] out for two hours. // There was no [electricity/power/light] for two hours last night. // There was a power cut for two hours last night. | दिवे जाणं is **"go out"**. "Last night" is finished, so there's no "have".
+no The lights were gone two hours yesterday night. | The lights went for two hours yesterday night.
+f Her hairs are very long now. | Her hair is very long now. | All of it together is **"hair"**, and it's one thing: "is".
+c Which sentence is correct?
+* Grandfather told us a funny story. | You **tell** a story.
+- Grandfather said us a funny story. | "Say" doesn't take **a person** straight after it.
+- Grandfather spoke us a funny story. | You speak **a language**, or to a person.
+
++ write | Then and now | flag | Everyone has one story that they tell again and again. Start yours in English today.
+t Childhood | Write one sentence about something you used to do. Then write one about a day when something happened while you were doing it.
+y I used to climb the wall behind our school to buy samosas.
+y One day, I was climbing back with six samosas when the headmaster looked up.
+t A place | Write one sentence about a place that has changed. Then write one about something that happened to you there.
+y There used to be a small cinema near our house, with wooden chairs and one fan.
+y We were watching a love story there when the fan stopped, and nobody left.
+n पूर्वीची सवय: used to. | The old habit: "used to".
+n चित्र: was + -ing. घटना: साधा भूतकाळ. | The scene: "was" and "-ing". The event: the simple past.
+h "Used to" has its "d".
+h The scene has "was" or "were" and an "-ing".
+h Something happens in the simple past.
+
++ test
+f We are used to visit our uncle every Diwali, but now he lives abroad. | We used to visit our uncle every Diwali, but now he lives abroad. // We would visit our uncle every Diwali, but now he lives abroad. | An old habit that has **ended**: "used to", with no "are".
+c You saw an accident on your way to work. How do you begin?
+* I was driving to work when I saw it. | The drive is **the scene**, and seeing it is **the event**.
+- I drove to work when I was seeing it. | They're the wrong way round. Seeing it is **the event**.
+- I used to drive to work when I saw it. | "Used to" is for **an old habit**, not for one morning.
+s आम्ही लहानपणी गच्चीवर झोपायचो. | We used to sleep on the terrace [as children/when we were children/when we were little/when we were small/when we were young/when we were kids/in our childhood]. // [As children/When we were children/When we were little/When we were small/When we were young/When we were kids/In our childhood], we used to sleep on the terrace. | झोपायचो is **"used to sleep"**.
+no We were sleeping on the terrace in childhood. | We use to sleep on the terrace as children.
+f Don't worry, I tell her tonight. | Don't worry, I'll tell her tonight. // Don't worry, I will tell her tonight. | From lesson 10: it's **a promise**, so "I'll".
+a मी आलो, तेव्हा त्यांनी जेवण संपवलं होतं. | They ; had finished ; dinner ; when ; I ; came. | From lesson 9: dinner was over **first**, so "had finished". | When I came, they had finished dinner.
++ revision
+r usedto | पूर्वी आम्ही इथे राहायचो. What two things does "used to" tell your listener? | It was true then, and it isn't true now. | पूर्वी होतं, आता नाही.
+r story | आम्ही जेवत होतो, तेवढ्यात दिवे गेले. Which part is the scene, and which is the event? | "We were having dinner" is the scene. "The lights went out" is the event. | चित्र: was + -ing. घटना: साधा भूतकाळ.
+r words | Which word partners say परत येणं, मागे ठेवून जाणं and क्षणभर विचार करणं? Use each in a sentence of your own. | Come back, leave behind and think for a moment. For example: "He thought for a moment. Then he came back, because he'd left his lunch behind." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f Did you used to play cricket at school? | Did you use to play cricket at school? // Did you play cricket at school? | After "did", the short form: **"use to"**.
+s आम्ही फिरत होतो, तेवढ्यात पाऊस आला. | We were [walking/taking a walk/having a walk/out walking/going for a walk/on a walk/strolling] when it [started raining/started to rain/began to rain/began raining/rained]. // We were [walking/taking a walk/out walking/on a walk] when the rain [came/started/began]. // We were out for a walk when it [started raining/started to rain/began to rain]. | फिरत होतो is **the scene**: "were walking". The rain is **the event**.
+no We walked when it was started raining. | We were walk when it started raining.
+c A friend is surprised that you drink black coffee. You drink it every day now. What do you say?
+* I'm used to it now. | You're **comfortable with it**: मला सवय झालीये.
+- I used to it now. | "Used to" needs **an action** after it. Here you want "I'm used to it".
+- I use to it now. | This isn't a sentence in English. Add **"I'm"** and the "d".
+a ती पूर्वी आमच्या शेजारी राहायची. | She ; used to ; live ; next door ; to us. | राहायची: true then, **not now**.

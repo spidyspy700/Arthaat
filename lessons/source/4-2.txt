@@ -1,0 +1,131 @@
+title When there's no "the" | "the" कधी नको?
+scene city
+lead Once people learn "the", they often put it everywhere: "The life is hard." In Marathi, आयुष्य stands alone, and in English it does too. This lesson shows you when to leave the word out.
+hook मला मांजरी आवडतात. | *I like cats. | I like the cats.
+hookloom मला;मांजरी;आवडतात > I;like;cats > 0-0 1-2! 2-1 ^2
+hookwhy "मांजरी आवडतात" म्हणजे **जगातल्या सगळ्या मांजरी**, कोणत्या ठराविक नाहीत. "The cats" म्हटलं, तर ऐकणारा विचारेल, **"कोणत्या मांजरी?"**
+
+= general | Speaking in general: nothing | सगळ्यांबद्दल बोलताना: काहीच नको | Life | flag | Speaking in general
+m आयुष्य सोपं नसतं. | Life isn't easy. | It's about **life in general**, everyone's life, so there's no "the".
+l आयुष्य;सोपं;नसतं > Life;isn't;easy > 0-0! 1-2 2-1 ^0
+u आयुष्य, प्रेम, पैसा, माणसं: **सगळ्यांबद्दल बोलत असाल**, तर इंग्रजीत मराठीसारखंच, काहीच लावायचं नाही. "The life" म्हटलं, तर **कोणाचं तरी ठराविक आयुष्य** होतं: the life of a farmer.
+v For things in general, use **no "the"**: life, love, money, people, music. If you add words that say which one, "the" comes back: **the music in this film**, the people in our office.
+k In general? No "the". Which ones, exactly? "The". | सगळ्यांबद्दल: काहीच नको. ठराविक: the.
+g Life isn't easy in a new city. | in a new city | It's still about **anyone's life**, so nothing changes. | नवीन शहरात आयुष्य सोपं नसतं.
+g Life isn't easy in a new city, but people are kind and the food is wonderful. | but people are kind and the food is wonderful | People **in general**: no "the". But "the food" is the food in that city, so you know which. | नवीन शहरात आयुष्य सोपं नसतं, पण माणसं प्रेमळ आहेत आणि तिथलं जेवण अप्रतिम आहे.
+x The money can't buy happiness. | Money can't buy happiness. | **All money, all happiness**: no "the" for either. | पैशाने सुख विकत घेता येत नाही.
+x I love the music. What about you? | I love music. What about you? | You mean **music in general**. | मला संगीत खूप आवडतं. तुला?
+X In the today's world, everyone is busy. | In today's world, everyone is busy. | "Today's" already says **which world**, so "the" has no work to do. | आजच्या जगात सगळेच कामात असतात.
+c You're writing about education for a college magazine. How do you begin?
+* Education changes lives. | It's about education **in general**.
+- The education changes lives. | Readers would ask, **"Which education?"**
+- An education changes lives. | "An education" is possible for one person's schooling, but **not for the idea**.
+a मुलांना गोष्टी आवडतात. | Children ; love ; stories. | All children, all stories: **no "the"**.
+f The honesty is the best policy. | Honesty is the best policy. | Honesty **in general** takes nothing. "The best" keeps its "the", because there's only one best.
+s माणसं बदलतात. | People change. // People do change. | People **in general**, so no "the". It's a habit of the world, so "change" is short.
+no The people change. | The peoples change.
+
+= places | "Go to college", but "go to the bank" | "to college", पण "to the bank" | to college | ticket | Places without "the"
+m मी बसने कॉलेजला जाते. | I go to college by bus. | You go there **to study**, so there's no "the". The bus is a way to travel, so it takes nothing either.
+l मी;बसने;कॉलेजला;जाते > I;go;to college;by bus > 0-0 1-3 2-2! 3-1 ^2
+u कॉलेजला, शाळेत, घरी, झोपायला: इथे **जागेपेक्षा तिथलं काम महत्त्वाचं** असतं, म्हणून "the" नको. To college म्हणजे शिकायला. **"To the college" म्हणजे फक्त त्या इमारतीत**.
+v When you go for **the usual reason**, there's no "the": at school, in bed, at work, go home, by train. With other places, use **"the"**: the bank, the market, the station, the cinema. Meals take nothing: have lunch, after dinner.
+also Most names take nothing: Pune, India, Mount Abu. A few take "the": **the Taj Mahal, the Ganga, the USA**. | बहुतेक नावांना काहीच नको. काहींना मात्र "the" लागतं: **the Taj Mahal, the Ganga, the USA**.
+k To study, to sleep, to work: no "the". The bank, the market: with "the". | शिकायला, झोपायला, कामाला: "the" नको.
+g I go to college by bus, but I walk home. | but I walk home | "Home" takes **no "to" and no "the"** after "go", "come" and "walk". | मी बसने कॉलेजला जाते, पण घरी चालत येते.
+g I go to college by bus, but I walk home because the bank is on the way. | because the bank is on the way | "Bank" is one of the places that **keep "the"**. | मी बसने कॉलेजला जाते, पण घरी चालत येते, कारण बँक वाटेत आहे.
+x She's in the bed with a fever. | She's in bed with a fever. | She's there **to rest**, so there's no "the". | तिला ताप आलाय, ती झोपून आहे.
+x We had the lunch at two. | We had lunch at two. | **Meals take nothing**: breakfast, lunch, dinner. | आम्ही दोन वाजता जेवलो.
+X I'm going to home. | I'm going home. | "Home" already has "to" inside it: घरी is one word, and **"home"** is too. | मी घरी चाललोय.
+c Your sister is ten. It's eleven on a Monday morning. Where is she?
+* She's at school. | She's there **to study**.
+- She's at the school. | This is only the building. **A visitor** might be "at the school".
+- She's at a school. | It sounds as if you don't know **which one**.
+a बाबा अजून कामावर आहेत. | My father ; is ; still ; at ; work. | कामावर is **"at work"**, with no "the".
+f We went to Goa by the train. | We went to Goa by train. // We took the train to Goa. // We took a train to Goa. | The way you travel takes **nothing** after "by".
+s मी अकरा वाजता झोपायला जातो. | I go to bed at [eleven/11/eleven o'clock]. // At [eleven/11/eleven o'clock], I go to bed. | झोपायला जाणं is **"go to bed"**, with no "the".
+no I go to the bed at eleven. | I go for sleep at eleven.
+
++ read | To the college | cake | Omkar has moved to Mumbai to study. His parents call on Sunday.
+p Omkar had been in Mumbai for a month. On Sunday evening, the phone rang, and both his parents were on the line.
+p "How's life there?" asked his mother.
+p "Life is fast," said Omkar. "But people are kind. Yesterday, a man held my bag on the train for half an hour."
+p "And the food?"
+p "The food in the hostel is a surprise every day," he said carefully. "I miss home."
+p His mother was pleased with this answer. She told him about the new neighbours, the price of tomatoes and a wedding in the family.
+p Then his father took the phone. He had been a teacher for thirty years, and he listened to small words. "Do you go to college every day?" he asked.
+p Omkar thought about it. "I go to the college every day, Baba," he said.
+p There was a pause. "To the college," said his father.
+p "Yes," said Omkar. "The canteen is excellent."
+gl on the line | फोनवर
+gl held my bag | माझी बॅग धरली
+gl His mother was pleased | आईला बरं वाटलं
+gl There was a pause | क्षणभर शांतता पसरली
+c What's the difference between Omkar's words and his father's?
+* He goes to the building, not to study. | "To **the** college" is only the place. "To college" is for classes.
+- He goes to a different college these days. | It's **the same college**.
+- He doesn't go there at all. | He's there **every day**, in the canteen.
+c Omkar says, "People are kind." Which people does he mean?
+* people in the city, in general | There's **no "the"**, so it isn't a special group.
+- the people in his hostel | That would be **"the people** in my hostel".
+- his parents and neighbours | They live **somewhere else**.
+c What does "The food in the hostel is a surprise every day" really mean?
+* It isn't very good. | He says it **"carefully"**, because he doesn't want to worry her.
+- It's better than at home. | Then he wouldn't add, **"I miss home."**
+- It's free for students. | He **doesn't mention** the price.
+j वडिलांनी विचारलं, **"to college"**, म्हणजे शिकायला जातोस का? ओमकार खोटं बोलत नाही. तो फक्त एक शब्द जास्त घालतो: **"to the college"**, म्हणजे कॉलेजच्या इमारतीत. तिथलं कॅन्टीन छान आहे ना!
+
++ words
+w miss home | घरची आठवण येणं | In Marathi, the memory comes to you. In English, you miss home, or a person. | I miss home | I miss my school friends.
+w hold a bag | बॅग धरणं | धरणं is "hold". "Catch" is for something that's moving, such as a ball or a train. | held my bag | Could you hold this for a second?
+w the price of tomatoes | टोमॅटोचा भाव | भाव of one thing is its "price". The "cost of living" is for everything together. | the price of tomatoes | The price of milk has gone up.
+w a wedding in the family | घरातलं लग्न | A "wedding" is the ceremony. A "marriage" is the life after it. | a wedding in the family | There's a wedding in the family next week.
+w both my parents | माझे आईवडील दोघंही | दोघंही comes after in Marathi. In English, "both" comes first. | both his parents | Both my sisters live abroad.
+w be pleased with something | -ने बरं वाटणं, समाधान होणं | "Pleased" takes "with" for a thing, and "to" before an action: pleased to meet you. | was pleased with this answer | The guide was pleased with our work.
+w how's life | काय म्हणतंय आयुष्य? | A warm question for a friend. For someone you don't know well, "How are you?" is enough. | How's life there | How's life in Bengaluru?
+w take the phone | फोन हातात घेणं | फोन घेणं can also mean answering it. That's "answer the phone". | took the phone | Can you take the phone for a second?
+s मला गावाची खूप आठवण येते. | I miss my [village/hometown/town] [a lot/very much/so much/]. // I really miss my [village/hometown/town]. | आठवण येणं is **"miss"**, and "I" does it.
+no My village's memory comes to me a lot. | I remember my village very much.
+f My both brothers are in Pune. | Both my brothers are in Pune. // Both of my brothers are in Pune. // My brothers are both in Pune. | **"Both"** comes before "my".
+c Your friend throws you an apple. What do you do?
+* You catch it. | It's **moving**, so you catch it.
+- You hold it. | You hold something that's **already in your hand**.
+- You keep it. | "Keep" means that you **don't give it back**.
+
++ write | What you believe | flag | Good speakers can say big things in small sentences. Try it: no "the", and no fear.
+t Big ideas | Write two sentences about life, people, money, friendship or work in general. Then write one about a place you go to regularly.
+y Friendship needs time, not money.
+y People remember how you made them feel.
+y I go to college by train, and I do my best thinking there.
+t Everyday life | Write two sentences about food, music, children, rain or traffic in general. Then write one about a place you go to regularly.
+y Tea solves most problems, and coffee solves the rest.
+y Children ask better questions than managers.
+y I get home at eight, and I have dinner with my grandmother.
+n सगळ्यांबद्दल बोलताना "the" नको. | In general: no "the".
+n College, work, home, bed: "the" नको. | College, work, home and bed: no "the".
+h The general sentences have no "the" before life, people or money.
+h "Home" has no "to" before it.
+h Meals and ways to travel stand alone: "have dinner", "by train".
+
++ test
+f The love makes the people do strange things. | Love makes people do strange things. | Both are **in general**: no "the".
+c It's late, and you're tired. What do you say?
+* I'm going to bed. | You're going there **to sleep**.
+- I'm going to the bed. | This sounds as if you're **walking towards the furniture**.
+- I'm going to a bed. | It sounds as if **any bed** will do.
+s आम्ही सात वाजता घरी पोहोचलो आणि मग जेवलो. | We [got/reached/arrived/came] home at [seven/7], and then we [had dinner/ate/had food/had a meal/ate dinner]. // We [got/reached/arrived/came] home at [seven/7] and then [had dinner/ate/ate dinner/had a meal]. // We [got/reached/arrived/came] home at [seven/7]. Then we [had dinner/ate/ate dinner/had a meal]. | "Home" and "dinner" take **nothing** before them.
+no We reached to home at seven, and then we had the dinner. | We got to home at seven, and then had the dinner.
+f There's the letter for you. It came this morning. | There's a letter for you. It came this morning. | From lesson 17: the letter is **new**, so "a letter".
+a त्यांनी आपल्याला पाहिलं असणार. | They ; must have ; seen ; us. | From lesson 15: about the past, **"must have"** and the third form.
++ revision
+r general | आयुष्य सोपं नसतं. Why is there no "the" in English? | It's about life in general, not one life: Life isn't easy. | सगळ्यांबद्दल: काहीच नको.
+r places | What's the difference between "to college" and "to the college"? | "To college" is for studying. "To the college" is only for the building. | शिकायला, की फक्त इमारतीत?
+r words | Which word partners say घरची आठवण येणं, दोघंही and बॅग धरणं? Use each in a sentence of your own. | Miss home, both and hold a bag. For example: "Both my cousins missed home, so I held their bags and they called their mother." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f The patience is important for the teachers. | Patience is important for teachers. | **In general**: neither needs "the".
+s मला पावसाळ्यात प्रवास करायला आवडतं. | I [like/love/enjoy] travelling [in/during] the [monsoon/rainy season/monsoons/rains]. // I [like/love] to travel [in/during] the [monsoon/rainy season/monsoons/rains]. // I [like/love/enjoy] [travelling/traveling] [in/during] the [monsoon/rainy season/rains]. | Travelling in general takes nothing. But **"the monsoon"** is the one that you all know.
+no I like the travelling in monsoon.
+c Which sentence is about your own office, and not about offices in general?
+* The coffee here is terrible. | **"The coffee here"**: you know exactly which.
+- Coffee keeps people awake. | That's about **all coffee**.
+- Meetings make people hungry. | That's about **all meetings**.
+a तो अजून हॉस्पिटलमध्ये आहे, पण बरा आहे. | He's ; still ; in ; hospital, ; but ; he's fine. | In British English, a patient is **"in hospital"**, with no "the".

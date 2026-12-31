@@ -1,0 +1,78 @@
+kind test
+title Test: tenses | चाचणी: काळ
+scene library
+lead Nikhil and Isha have three weeks to finish their final-year project. Can you help them say where things stand?
+screen Fourteen questions: the project | Say each one aloud first, and then write it. The reason comes after your answer.
+s आम्ही रोज लायब्ररीत काम करतो. | We work [in/at] the library [every day/daily]. // Every day, we work [in/at] the library. | A habit: **the short form, "work"**.
+no We are working in the library every day.
+@ 2-1 habit
+f This week, we work at Isha's house because the library is closed. | This week, we're working at Isha's house because the library is closed. // This week, we are working at Isha's house because the library is closed. // We're working at Isha's house this week because the library is closed. | It's **just for now**: "we're working".
+@ 2-1 now
+s आम्हाला समस्या समजतीये. | We understand the [problem/issue]. // We know what the problem is. | "Understand" is **in the mind**, so there's no "-ing".
+no We are understanding the problem.
+@ 2-2 mind
+c Their guide asks how much time is left. What does Nikhil say?
+* We have three weeks, sir. | Time is **something you have**.
+- We're having three weeks, sir. | "Having" is for **things you do**.
+- Near us there are three weeks, sir. | आमच्याकडे isn't "near us". Start with **"we have"**.
+@ 2-2 have
+s आम्ही सोमवारी सरांना भेटलो. | We [met/saw] [sir/our guide/our teacher/our professor/the professor/the teacher/our sir] on Monday. // On Monday, we [met/saw] [sir/our guide/our teacher/our professor/the professor/the teacher]. | "On Monday" is **a finished time**: "met".
+no We have met our guide on Monday.
+@ 2-3 when
+s मी पहिला भाग लिहिला आहे. तू वाचशील का? | I've written the first [part/chapter/section]. [Will/Could/Can/Would] you read it? // I have written the first [part/chapter/section]. [Will/Could/Can/Would] you [please/] read it? // I've written the first [part/chapter/section]. [Will/Could/Can/Would] you please read it? | No time, and it matters **now**: "I've written".
+no I have wrote the first part. Will you read it?
+@ 2-3 result
+s आम्ही जूनपासून यावर काम करतोय. | We've been working on [this/it] since June. // We have been working on [this/it] since June. | It started in June and **it's still going on**: "have been working".
+no We are working on this since June.
+@ 2-4 still
+screen Fourteen questions: the last three weeks
+f We haven't slept properly since four days. | We haven't slept properly for four days. // We have not slept properly for four days. // We haven't slept properly in four days. | Four days is **a length**: "for".
+@ 2-4 sincefor
+c Isha saved the file, and then the laptop died. How does she tell it?
+* I had saved it before the laptop died. | Saving came **first**, so "had saved". Everyone can relax.
+- I have saved it before the laptop died. | "Have" is about **now**. The laptop died in the past.
+- I was saved it before the laptop died. | "Was" is for **a scene**, with "-ing".
+@ 2-5 had
+s आम्ही पोहोचेपर्यंत दुकान बंद झालं होतं. | By the time we [arrived/got there/reached/reached there/reached the shop/got to the shop], the shop had closed. // The shop had closed by the time we [arrived/got there/reached/reached there/reached it]. // By the time we [arrived/got there/reached there/reached the shop], the shop [had already closed/was closed/was already closed]. | पोहोचेपर्यंत is **"by the time we arrived"**, and the shop closed **earlier**.
+no Until we arrived, the shop had closed. | By the time we arrived, the shop has closed.
+@ 2-5 bythetime
+a आम्ही शुक्रवारी प्रोजेक्ट सादर करतोय. | We're ; presenting ; the project ; on Friday. | It's **already arranged**: "we're presenting". | On Friday, we're presenting the project.
+@ 2-6 arranged
+s तू लिही. मी चहा आणतो. | You write. I'll [get/bring/fetch/go and get/make] [some tea/the tea/tea/us some tea]. // You [do the writing/keep writing/carry on writing]. I'll [get/bring/fetch] [some tea/the tea/tea]. // You write, and I'll [get/bring/fetch] [some tea/the tea/tea]. | It's **an offer**, decided right now: "I'll".
+no You write. I bring tea.
+@ 2-6 decided
+s मी पूर्वी सगळं हाताने लिहायचो. | I used to write everything by hand. // Earlier, I used to write everything by hand. // I used to write it all by hand. | लिहायचो is **true then, not now**: "used to write".
+no I was write everything by hand. | I use to write everything by hand.
+@ 2-7 usedto
+f We practised the talk when the lights went out. | We were practising the talk when the lights went out. // When the lights went out, we were practising the talk. | Practising is **the scene**, and the lights are the event.
+@ 2-7 story
+write Send an update | envelope | Guides, managers and parents all want to know the same three things: what's done, what you're doing now, and what comes next. | Write to your guide or your manager about something you're working on, in 60 to 80 words. Say what you've done and when, what you're doing now, and what happens next.
+y Dear Ms Deshpande,
+y Here's a short update on the project. We've finished the survey, and 120 people have answered it. We closed it on Tuesday, two days later than we had planned, because of the holidays.
+y This week, we're going through the answers and drawing the charts. We're meeting on Friday to choose the best ones, and I'll send you the first draft on Monday.
+y Kind regards,
+y Nikhil
+n आधी काय झालंय, ते सांगा: have. | First, what's done: "we've finished".
+n कधी झालं, ते सांगताना साधा भूतकाळ. | When it happened: the simple past, "on Tuesday".
+n आत्ता काय चालू आहे: are + -ing. | What you're doing now: "we're drawing".
+n पुढे काय: आधीच ठरलेलं आणि वचन. | What's next: something arranged, and one promise.
+h What's done has "have", with no finished time beside it.
+h A finished time, such as "on Tuesday", goes with the simple past.
+h What's going on now has "am", "is" or "are" and "-ing".
+h The last line is a promise with "I'll".
+h Your reader knows what they'll get, and when.
+way माझं अजून झालेलं नाही. | It isn't finished yet. | Your manager asks about a report that's due today. Which line fits? | polished
+wp It isn't quite finished yet, but you'll have it by five. | someone is waiting for your work
+ww It's nearly finished. It has been nearly finished since March. | you're laughing about your own novel with a friend
+wy "Yet" शेवटी किंवा "finished" च्या नंतर येतो. पहिल्या वाक्यात **कधी मिळेल** ते सांगितलं, म्हणून समोरचा निश्चिंत होतो. दुसऱ्यात "nearly" आणि **"since March"** एकत्र आले, त्यात गंमत आहे.
+way तो पूर्वी लवकर उठायचा. | He used to get up early. | You're giving a short speech about your brother at his wedding, and you want people to smile. Which line fits? | witty
+wp He used to be an early riser. | you're describing someone politely
+ww He used to get up early. Then he bought a phone. | the listeners know him well
+wy "used to" म्हणजे **पूर्वी, आता नाही**. मग प्रश्न पडतो: काय बदललं? दुसरं वाक्य त्याचंच उत्तर देतं. **छोटं, साधं आणि अचानक**, म्हणून हसू येतं.
+way मी एक तासापासून वाट बघतोय. | I've been waiting for an hour. | You're calling the clinic, and you want to be firm but polite. Which line fits? | polished
+wp I've been waiting for about an hour. Could you tell me how much longer it will take? | you're speaking to an office or a clinic
+ww I've been waiting so long that the waiter has started asking about my family. | your friend has just arrived, very late
+wy **"have been waiting"** मुळे तक्रार न करता कळतं, की वाट बघणं अजून चालू आहे. मग एक सौम्य प्रश्न. दुसऱ्यात **वेळ न सांगता तिचा परिणाम** सांगितला, त्यामुळे चित्र डोळ्यांसमोर येतं.
+own सध्या मी खूप कामात आहे. | I'm very busy these days. | I'm rather busy this week, but I'm free on Monday evening. | I've been so busy lately that all my tea is iced tea. | Yours can be different and just as good. The polished line doesn't only say "no". It offers another time. | Show the result, and let people guess the reason. | परिणाम दाखवा, कारण लोकांना ओळखू द्या.
+later q1 q6 q10
+ready You can say what's done, what's going on and what's next. You're ready for chapter 3: can, should, must and might.

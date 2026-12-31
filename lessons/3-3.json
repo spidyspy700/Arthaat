@@ -1,0 +1,1006 @@
+{
+ "id": "3-3",
+ "chapter": 3,
+ "title": "How sure are you?",
+ "titleMr": "किती खात्री आहे?",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "downpour",
+  "lead": "ती ट्रेनमध्ये असेल. That one word, असेल, can be a guess or something you’re almost sure of. In English, you choose a different word for each, so your listener knows how much to believe you.",
+  "hook": {
+   "mr": "दिवे चालू आहेत. ते घरीच असणार.",
+   "options": [
+    "The lights are on. They should be at home.",
+    "The lights are on. They must be at home."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "दिवे चालू आहेत",
+     "ते",
+     "घरीच",
+     "असणार"
+    ],
+    "en": [
+     "The lights are on",
+     "They",
+     "must be",
+     "at home"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2,
+      "key"
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“असणार” म्हणजे पुरावा समोर आहे, आणि **मला जवळजवळ खात्री आहे**. त्यासाठी इंग्रजीत **“must be”**. “Should be” म्हणजे ठरल्याप्रमाणे असायला हवेत, पण बघितलं पाहिजे."
+  },
+  "can": [
+   {
+    "idea": "sure",
+    "mark": "must be",
+    "en": "Perhaps, or almost certain",
+    "mr": "कदाचित, की नक्कीच?"
+   },
+   {
+    "idea": "musthave",
+    "mark": "must have missed",
+    "en": "Working out the past: “must have”",
+    "mr": "मागे काय झालं असणार?"
+   },
+   {
+    "idea": "shouldhave",
+    "mark": "should have reminded",
+    "en": "Too late now: “should have”",
+    "mr": "करायला हवं होतं"
+   }
+  ],
+  "build": {
+   "en": "I should have reminded her last night, because she had a hundred things to do.",
+   "mr": "मी तिला काल रात्री आठवण करून द्यायला हवी होती, कारण तिला शंभर कामं होती."
+  }
+ },
+ "ideas": [
+  {
+   "id": "sure",
+   "menu": "A guess, or almost certain",
+   "title": "Perhaps, or almost certain",
+   "titleMr": "कदाचित, की नक्कीच?",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "He maybe at home.",
+     "right": "He may be at home.",
+     "why": "**“May be” is two words** after a person. “Maybe” is one word, and it goes at the start: Maybe he’s at home.",
+     "mr": "तो घरी असेल."
+    },
+    {
+     "wrong": "She must to be tired.",
+     "right": "She must be tired.",
+     "why": "After “must”, **no “to”**, just as in lesson 14.",
+     "mr": "ती थकलेली असणार."
+    },
+    {
+     "wrong": "It must not be true.",
+     "right": "It can’t be true.",
+     "why": "When you’re sure that something is impossible, British English says **“can’t”**. You’ll hear “must not” in American films.",
+     "mr": "हे खरं असणं शक्यच नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "She must be on the train.",
+     "mr": "ती ट्रेनमध्ये असणार."
+    },
+    {
+     "en": "She must be on the train, because her phone isn’t reachable.",
+     "add": "because her phone isn’t reachable",
+     "note": "**The reason** shows how you worked it out.",
+     "mr": "ती ट्रेनमध्ये असणार, कारण तिचा फोन लागत नाहीये."
+    },
+    {
+     "en": "She must be on the train, because her phone isn’t reachable, but she might call from the next station.",
+     "add": "but she might call from the next station",
+     "note": "Now it’s **only a guess**, so “might”.",
+     "mr": "ती ट्रेनमध्ये असणार, कारण तिचा फोन लागत नाहीये, पण ती पुढच्या स्टेशनवरून कदाचित फोन करेल."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Someone is knocking at midnight. You have no idea who it is. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "It might be the neighbours.",
+       "reason": "It’s **only a guess**."
+      },
+      {
+       "text": "It must be the neighbours.",
+       "reason": "This says that you’ve **worked it out**, but you have no reason."
+      },
+      {
+       "text": "It maybe the neighbours.",
+       "reason": "After “it”, it’s **two words: “may be”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "दमला असशील. बस ना.",
+     "quoteMr": true,
+     "parts": [
+      "tired",
+      "must be",
+      "you",
+      "Sit down"
+     ],
+     "accepted": [
+      "You must be tired. Sit down."
+     ],
+     "reason": "You can **see the reason**, so “must be”. It’s a kind thing to say to someone who has just arrived."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "There’s no answer. They maybe asleep.",
+     "accepted": [
+      "There’s no answer. They may be asleep.",
+      "There’s no answer. They might be asleep.",
+      "There’s no answer. Maybe they’re asleep."
+     ],
+     "reason": "After “they”, it’s **“may be”**, in two words."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "उद्या पाऊस पडेल कदाचित.",
+     "quoteMr": true,
+     "accepted": [
+      "It might rain tomorrow.",
+      "It may rain tomorrow.",
+      "It could rain tomorrow.",
+      "Tomorrow, it might rain.",
+      "Tomorrow, it may rain.",
+      "Tomorrow, it could rain.",
+      "Maybe it’ll rain tomorrow.",
+      "Maybe it will rain tomorrow.",
+      "Perhaps it’ll rain tomorrow.",
+      "Perhaps it will rain tomorrow."
+     ],
+     "reason": "कदाचित is **“might”**, and from lesson 2, the weather starts with “it”."
+    }
+   ],
+   "model": {
+    "mr": "ती ट्रेनमध्ये असणार.",
+    "en": "She must be on the train.",
+    "notice": "You have **a good reason** to think so, but you can’t see her."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "ती",
+      "ट्रेनमध्ये",
+      "असणार"
+     ],
+     "en": [
+      "She",
+      "must be",
+      "on the train"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“असेल” म्हणजे कदाचित, आणि **“असणारच” म्हणजे नक्कीच**. इंग्रजीत कदाचितसाठी **“might be”**, जवळजवळ खात्री असेल तर **“must be”**, आणि शक्यच नसेल तर “can’t be”. इथे “must” म्हणजे सक्ती नाही.",
+    "en": "**“Might”**, “may” and “could” are for a guess. **“Must”** is for something you’ve worked out from what you know. **“Can’t”** is its opposite: it’s impossible."
+   },
+   "takeaway": [
+    "Perhaps: might. Almost certain: must. Impossible: can’t.",
+    "कदाचित: might. नक्कीच: must. शक्यच नाही: can’t."
+   ]
+  },
+  {
+   "id": "musthave",
+   "menu": "Working out the past",
+   "title": "Working out the past: “must have”",
+   "titleMr": "मागे काय झालं असणार?",
+   "art": "train",
+   "avoid": [
+    {
+     "wrong": "He must forgot his keys.",
+     "right": "He must have forgotten his keys.",
+     "why": "For the past, **“have”** and the third form: “have forgotten”.",
+     "mr": "तो किल्ल्या विसरला असणार."
+    },
+    {
+     "wrong": "She might has left already.",
+     "right": "She might have left already.",
+     "why": "After “might”, it’s **always “have”**, for one person too.",
+     "mr": "ती निघालीसुद्धा असेल."
+    },
+    {
+     "wrong": "They must of gone home.",
+     "right": "They must have gone home.",
+     "why": "You hear “must’ve”, so it’s easy to write “of”. **It’s “have”**.",
+     "mr": "ते घरी गेले असणार.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "She must have missed the train.",
+     "mr": "तिची ट्रेन चुकली असणार."
+    },
+    {
+     "en": "She must have missed the train, or she would be here.",
+     "add": "or she would be here",
+     "note": "**“Or”** means “if not”: नाहीतर ती इथे असती.",
+     "mr": "तिची ट्रेन चुकली असणार, नाहीतर ती इथे असती."
+    },
+    {
+     "en": "She must have missed the train, or she would be here by now.",
+     "add": "by now",
+     "note": "“By now” is एव्हाना, and it goes **at the end**.",
+     "mr": "तिची ट्रेन चुकली असणार, नाहीतर ती एव्हाना इथे असती."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "The road is wet this morning, but it isn’t raining. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "It must rained last night.",
+       "reason": "For the past, you need **“have”**."
+      },
+      {
+       "text": "It must have rained last night.",
+       "reason": "The wet road is **the proof**."
+      },
+      {
+       "text": "It must be raining last night.",
+       "reason": "“Must be raining” is about **now**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तो फोन घरी विसरला असेल.",
+     "quoteMr": true,
+     "parts": [
+      "might have",
+      "he",
+      "left",
+      "his phone",
+      "at home"
+     ],
+     "accepted": [
+      "He might have left his phone at home."
+     ],
+     "reason": "असेल is **a guess**: “might have”. And “forget” doesn’t take a place, so English says “left at home”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I can’t find my wallet. I must dropped it on the bus.",
+     "accepted": [
+      "I can’t find my wallet. I must have dropped it on the bus.",
+      "I can’t find my wallet. I might have dropped it on the bus.",
+      "I can’t find my wallet. I may have dropped it on the bus."
+     ],
+     "reason": "About the past: **“must have dropped”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "त्यांनी आपल्याला पाहिलं नसणार.",
+     "quoteMr": true,
+     "accepted": [
+      "They can’t have seen us.",
+      "They couldn’t have seen us.",
+      "They must not have seen us.",
+      "They probably didn’t see us.",
+      "I don’t think they saw us."
+     ],
+     "reason": "नसणार about the past is **“can’t have”**, and then the third form, “seen”."
+    }
+   ],
+   "model": {
+    "mr": "तिची ट्रेन चुकली असणार.",
+    "en": "She must have missed the train.",
+    "notice": "You didn’t see it, but **it explains everything**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तिची",
+      "ट्रेन",
+      "चुकली",
+      "असणार"
+     ],
+     "en": [
+      "She",
+      "must",
+      "have missed",
+      "the train"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "“चुकली असणार” ही **मागे घडलेल्या गोष्टीबद्दलची खात्री** आहे. इंग्रजीत “must” च्या नंतर **“have” आणि तिसरं रूप**: must have missed. कदाचित असेल तर “might have missed”, आणि शक्य नसेल तर “can’t have missed”.",
+    "en": "To guess about the past, put **“have”** and the third form after the small word: must have left, might have forgotten, can’t have seen. In speech, it’s quick: **“must’ve”**. It sounds like “must of”, but it’s never written that way."
+   },
+   "takeaway": [
+    "Past guess: must have, might have, can’t have, and the third form.",
+    "झालं असणार: must have. झालं असेल: might have."
+   ]
+  },
+  {
+   "id": "shouldhave",
+   "menu": "Too late now",
+   "title": "Too late now: “should have”",
+   "titleMr": "करायला हवं होतं",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "You should had told me.",
+     "right": "You should have told me.",
+     "why": "After “should”, it’s **“have”**, never “had”.",
+     "mr": "तू मला सांगायला हवं होतंस."
+    },
+    {
+     "wrong": "I should have went earlier.",
+     "right": "I should have gone earlier.",
+     "why": "After “have”, the **third form: “gone”**.",
+     "mr": "मी लवकर जायला हवं होतं."
+    },
+    {
+     "wrong": "I should have been called you.",
+     "right": "I should have called you.",
+     "why": "“Been called” means that **someone called you**. For your own action, “have called” is enough.",
+     "mr": "मी तुला फोन करायला हवा होता.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I should have reminded her.",
+     "mr": "मी तिला आठवण करून द्यायला हवी होती."
+    },
+    {
+     "en": "I should have reminded her last night.",
+     "add": "last night",
+     "note": "The time goes **last**, and it says when you missed the chance.",
+     "mr": "मी तिला काल रात्री आठवण करून द्यायला हवी होती."
+    },
+    {
+     "en": "I should have reminded her last night, because she had a hundred things to do.",
+     "add": "because she had a hundred things to do",
+     "note": "You **take the blame**, and you give her a good excuse.",
+     "mr": "मी तिला काल रात्री आठवण करून द्यायला हवी होती, कारण तिला शंभर कामं होती."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "You ate six gulab jamuns, and now you can’t move. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I shouldn’t have eaten so many.",
+       "reason": "You **did it**, and now you’re sorry."
+      },
+      {
+       "text": "I should have eaten so many.",
+       "reason": "This says that you **didn’t**, and you wish you had."
+      },
+      {
+       "text": "I shouldn’t had eaten so many.",
+       "reason": "After “shouldn’t”, it’s **“have”**."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आपण आधीच जागा बुक करायला हवी होती.",
+     "quoteMr": true,
+     "parts": [
+      "earlier",
+      "a table",
+      "booked",
+      "we",
+      "should have"
+     ],
+     "accepted": [
+      "We should have booked a table earlier."
+     ],
+     "reason": "हवी होती: you didn’t, and **now it’s too late**."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I should have listen to my mother.",
+     "accepted": [
+      "I should have listened to my mother."
+     ],
+     "reason": "After “have”, the **third form: “listened”**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी असं बोलायला नको होतं.",
+     "quoteMr": true,
+     "accepted": [
+      "I shouldn’t have said that.",
+      "I should not have said that.",
+      "I shouldn’t have said so.",
+      "I shouldn’t have said it.",
+      "I shouldn’t have said such a thing.",
+      "I shouldn’t have spoken like that.",
+      "I shouldn’t have talked like that."
+     ],
+     "reason": "नको होतं is **“shouldn’t have”**, and then “said”."
+    }
+   ],
+   "model": {
+    "mr": "मी तिला आठवण करून द्यायला हवी होती.",
+    "en": "I should have reminded her.",
+    "notice": "You didn’t do it, and **now you wish you had**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "तिला",
+      "आठवण करून द्यायला",
+      "हवी होती"
+     ],
+     "en": [
+      "I",
+      "should have",
+      "reminded",
+      "her"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“द्यायला हवी” हा सल्ला आहे. **“हवी होती” म्हणजे वेळ निघून गेली**, आणि आता वाईट वाटतंय. इंग्रजीत “should” च्या नंतर **“have” आणि तिसरं रूप** लावलं, की हाच अर्थ मिळतो.",
+    "en": "**“Should have”** looks back at something that didn’t happen: I should have called. **“Shouldn’t have”** looks back at something that did: I shouldn’t have said that. It’s a good way to admit a mistake, but if you say it to someone else, it can sound like blame."
+   },
+   "takeaway": [
+    "हवी होती: “should have”, and the third form.",
+    "हवं होतं: should have. नको होतं: shouldn’t have."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: he must be soaked",
+  "title": "He must be soaked",
+  "art": "lens",
+  "lead": "Heavy rain, a late son, and a family that likes to work things out.",
+  "story": [
+   "At eight, it was raining hard, and Sagar still wasn’t home. “He must have taken an umbrella,” said his father.",
+   "“He can’t have,” said his mother. “It’s behind the door.”",
+   "“Then he must be waiting somewhere. He might be at Nikhil’s place.”",
+   "They called Nikhil. He hadn’t seen Sagar since Tuesday. “He might have gone to the gym,” Nikhil said kindly, but nobody believed that.",
+   "By nine, the whole family was trying to work things out. His sister thought that he must have missed the bus. His uncle, who watched a lot of detective serials, thought that he must have met someone. “We should have bought him a raincoat,” said his mother, and she looked at the rain.",
+   "Just then, the door of Sagar’s room opened. He was in his pyjamas, and his hair was standing up.",
+   "“Could you all speak a little more quietly?” he said. “I’ve been trying to sleep since six.”",
+   "There was a silence. “You see?” said his uncle at last. “I told you. He can’t be in the rain.”"
+  ],
+  "gloss": [
+   [
+    "He must be soaked",
+    "तो पूर्ण भिजला असणार"
+   ],
+   [
+    "trying to work things out",
+    "विचार करून उत्तर काढायचा प्रयत्न करत होते"
+   ],
+   [
+    "his hair was standing up",
+    "त्याचे केस उभे राहिले होते"
+   ],
+   [
+    "at last",
+    "शेवटी एकदाचं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "How does his mother know that Sagar hasn’t taken the umbrella?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "She called and asked him.",
+      "reason": "They called **Nikhil**, not Sagar."
+     },
+     {
+      "text": "She’s only guessing.",
+      "reason": "A guess would be **“might not have”**."
+     },
+     {
+      "text": "It’s there behind the door.",
+      "reason": "She has **proof**, so she says “He can’t have”."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Which sentence is only a guess?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "He must have missed the bus.",
+      "reason": "The speaker is **quite sure**, though quite wrong."
+     },
+     {
+      "text": "He can’t have taken an umbrella.",
+      "reason": "That’s **almost certain**."
+     },
+     {
+      "text": "He might be at Nikhil’s place.",
+      "reason": "**“Might”** means “perhaps”."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why is the uncle’s last line funny?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "He never said that before.",
+      "reason": "He had thought that Sagar **must have met someone**."
+     },
+     {
+      "text": "He still thinks Sagar is outside.",
+      "reason": "Sagar is standing **in front of him**."
+     },
+     {
+      "text": "He’s angry about the noise.",
+      "reason": "It’s **Sagar** who wants quiet."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "सगळ्यांचे अंदाज चुकले, आणि सागर **सहा वाजल्यापासून घरातच झोपला होता**. तरी काका म्हणतात, “I told you.” त्यांनी असं कधी म्हटलंच नव्हतं! **चूक मान्य न करता जिंकण्याची** ही जुनी युक्ती आहे."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "rain hard",
+    "mr": "जोरात पाऊस पडणं",
+    "pair": "जोरात is “loudly” for a voice, but “hard” or “heavily” for rain.",
+    "place": "the lesson",
+    "seen": "it was raining hard",
+    "example": "It rained hard all night."
+   },
+   {
+    "en": "at Nikhil’s place",
+    "mr": "निखिलकडे",
+    "pair": "-कडे is one ending. English says “at Nikhil’s place”, or just “at Nikhil’s”.",
+    "place": "the lesson",
+    "seen": "at Nikhil’s place",
+    "example": "We had dinner at my uncle’s."
+   },
+   {
+    "en": "a lot of",
+    "mr": "खूप",
+    "pair": "खूप is “a lot of” before a thing, and “very” before a quality: a lot of rain, very wet.",
+    "place": "the lesson",
+    "seen": "a lot of detective serials",
+    "example": "We had a lot of fun."
+   },
+   {
+    "en": "just then",
+    "mr": "तेवढ्यात",
+    "pair": "तेवढ्यात is very useful in a story. “Just then” goes at the start.",
+    "place": "the lesson",
+    "seen": "Just then",
+    "example": "Just then, the phone rang."
+   },
+   {
+    "en": "work something out",
+    "mr": "विचार करून उत्तर काढणं",
+    "pair": "To find the answer by thinking: a sum, a plan or a mystery.",
+    "place": "the lesson",
+    "seen": "work things out",
+    "example": "We’ll work it out together."
+   },
+   {
+    "en": "speak quietly",
+    "mr": "हळू बोलणं",
+    "pair": "हळू is “slowly” for speed, but “quietly” for sound.",
+    "place": "the lesson",
+    "seen": "speak a little more quietly",
+    "example": "Please speak quietly in the library."
+   },
+   {
+    "en": "buy someone something",
+    "mr": "-साठी विकत घेणं",
+    "pair": "The person can come first, with no “for”: bought him a raincoat.",
+    "place": "the lesson",
+    "seen": "bought him a raincoat",
+    "example": "She bought me a watch."
+   },
+   {
+    "en": "since Tuesday",
+    "mr": "मंगळवारपासून",
+    "pair": "From lesson 8: a starting point takes “since”.",
+    "place": "the lesson",
+    "seen": "since Tuesday",
+    "example": "I haven’t slept since Tuesday."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "The baby is asleep, and your friend is too loud. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Could you speak quietly?",
+      "reason": "हळू for sound is **“quietly”**."
+     },
+     {
+      "text": "Could you speak less?",
+      "reason": "It’s a little rude, and it’s about **how much**, not how loud."
+     },
+     {
+      "text": "Could you speak slowly?",
+      "reason": "“Slowly” is about **speed**. The baby will still wake up."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तेवढ्यात लिफ्ट बंद पडली.",
+    "quoteMr": true,
+    "accepted": [
+     "Just then, the lift stopped working.",
+     "Just then, the lift stopped.",
+     "Just then, the lift broke down.",
+     "At that moment, the lift stopped working.",
+     "At that moment, the lift stopped.",
+     "At that moment, the lift broke down."
+    ],
+    "reason": "तेवढ्यात is **“just then”**, at the start."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She is a lot tired today.",
+    "accepted": [
+     "She is very tired today.",
+     "She’s very tired today.",
+     "She is really tired today.",
+     "She’s so tired today."
+    ],
+    "reason": "Before a quality, खूप is **“very”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Work it out",
+  "art": "lens",
+  "lead": "Think of a small mystery, and show how sure you are of each part.",
+  "versions": [
+   {
+    "name": "A mystery",
+    "task": "Somebody didn’t come, something is missing, or a neighbour is behaving strangely. Write three short sentences: something you’re almost sure of, a guess, and something you should have done.",
+    "model": [
+     "Someone must have eaten the last piece of cake, because the plate is in the sink.",
+     "It might have been my brother, but he says he hates cake.",
+     "I should have hidden it behind the vegetables."
+    ]
+   },
+   {
+    "name": "A message",
+    "task": "A friend didn’t come to dinner, and the phone is off. Write to another friend in three short sentences: something you’re almost sure of, a guess, and something you should have done.",
+    "model": [
+     "Meera must have forgotten about dinner, because she’s usually early.",
+     "She might still be at work.",
+     "I should have reminded her this morning."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "जवळजवळ खात्री: must have.",
+    "Almost certain: “must be” or “must have”."
+   ],
+   [
+    "अंदाज: might.",
+    "A guess: “might be” or “might have”."
+   ],
+   [
+    "वेळ निघून गेली: should have.",
+    "Too late now: “should have”."
+   ]
+  ],
+  "checks": [
+   "For the past, there’s “have” and the third form.",
+   "“Might” and “must” show how sure you are.",
+   "You’ve written “have”, and never “of”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "He isn’t answering. He must fallen asleep.",
+   "accepted": [
+    "He isn’t answering. He must have fallen asleep.",
+    "He isn’t answering. He might have fallen asleep.",
+    "He isn’t answering. He must be asleep."
+   ],
+   "reason": "About the past: **“must have fallen”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Your friend has just run up five floors. What do you say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "You must be thirsty.",
+     "reason": "You can **see the reason**, so you’re almost certain."
+    },
+    {
+     "text": "You might to be thirsty.",
+     "reason": "After “might”, there’s **no “to”**."
+    },
+    {
+     "text": "You must have thirsty.",
+     "reason": "“Thirsty” goes with **“be”**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी छत्री आणायला हवी होती.",
+   "quoteMr": true,
+   "accepted": [
+    "I should have brought an umbrella.",
+    "I should have brought my umbrella.",
+    "I should have brought the umbrella.",
+    "I should have brought my umbrella with me.",
+    "I should’ve brought an umbrella.",
+    "I should’ve brought my umbrella.",
+    "I should’ve brought the umbrella."
+   ],
+   "reason": "हवी होती: it’s **too late now**, so “should have brought”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "You mustn’t pay now. You can pay next week.",
+   "accepted": [
+    "You don’t have to pay now. You can pay next week.",
+    "You needn’t pay now. You can pay next week.",
+    "You don’t need to pay now. You can pay next week."
+   ],
+   "reason": "From lesson 14: there’s **no need**, so “don’t have to”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी तुमच्यासाठी रिक्षा थांबवू का?",
+   "quoteMr": true,
+   "parts": [
+    "for you",
+    "a rickshaw",
+    "I",
+    "shall",
+    "stop"
+   ],
+   "accepted": [
+    "Shall I stop a rickshaw for you?"
+   ],
+   "reason": "From lesson 13: it’s **an offer**, so “Shall I”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "sure",
+    "ask": "ती ट्रेनमध्ये असेल, and ती ट्रेनमध्येच असणार. How do you say each?",
+    "answer": "She might be on the train. She must be on the train.",
+    "mr": "कदाचित: might. नक्कीच: must."
+   },
+   {
+    "id": "r2",
+    "idea": "musthave",
+    "ask": "ट्रेन चुकली असणार. What comes after “must” when you talk about the past?",
+    "answer": "“Have” and the third form: She must have missed the train.",
+    "mr": "झालं असणार: must have."
+   },
+   {
+    "id": "r3",
+    "idea": "shouldhave",
+    "ask": "What do you say when it’s too late: आठवण करून द्यायला हवी होती?",
+    "answer": "I should have reminded her.",
+    "mr": "हवं होतं: should have."
+   },
+   {
+    "id": "r4",
+    "idea": "words",
+    "ask": "Which word partners say तेवढ्यात, निखिलकडे and हळू बोलणं? Use each in a sentence of your own.",
+    "answer": "Just then, at Nikhil’s place and speak quietly. For example: “We were speaking quietly at Nikhil’s place. Just then, his father laughed in his sleep.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She might went to the market.",
+    "accepted": [
+     "She might have gone to the market.",
+     "She may have gone to the market.",
+     "She might have been to the market."
+    ],
+    "reason": "A guess about the past: **“might have gone”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तू खूप दमला असशील.",
+    "quoteMr": true,
+    "accepted": [
+     "You must be very tired.",
+     "You must be really tired.",
+     "You must be so tired.",
+     "You must be very exhausted.",
+     "You must be really exhausted.",
+     "You must be so exhausted.",
+     "You must be exhausted."
+    ],
+    "reason": "असशील here isn’t a doubt. You’re **almost sure**: “must be”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You told your friend’s secret, and now you feel bad. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I shouldn’t have told anyone.",
+      "reason": "You **did it**, and you’re sorry."
+     },
+     {
+      "text": "I should have told anyone.",
+      "reason": "“Should have” says that you **didn’t**."
+     },
+     {
+      "text": "I shouldn’t tell anyone.",
+      "reason": "This is advice for **the future**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "त्याने मेसेज वाचला नसेल.",
+    "quoteMr": true,
+    "parts": [
+     "read",
+     "he",
+     "your",
+     "message",
+     "might not have"
+    ],
+    "accepted": [
+     "He might not have read your message."
+    ],
+    "reason": "A guess about the past: **“might not have”** and the third form."
+   }
+  ]
+ }
+}

@@ -1,0 +1,969 @@
+{
+ "id": "4-2",
+ "chapter": 4,
+ "title": "When there’s no “the”",
+ "titleMr": "“the” कधी नको?",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "city",
+  "lead": "Once people learn “the”, they often put it everywhere: “The life is hard.” In Marathi, आयुष्य stands alone, and in English it does too. This lesson shows you when to leave the word out.",
+  "hook": {
+   "mr": "मला मांजरी आवडतात.",
+   "options": [
+    "I like cats.",
+    "I like the cats."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मला",
+     "मांजरी",
+     "आवडतात"
+    ],
+    "en": [
+     "I",
+     "like",
+     "cats"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2,
+      "key"
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“मांजरी आवडतात” म्हणजे **जगातल्या सगळ्या मांजरी**, कोणत्या ठराविक नाहीत. “The cats” म्हटलं, तर ऐकणारा विचारेल, **“कोणत्या मांजरी?”**"
+  },
+  "can": [
+   {
+    "idea": "general",
+    "mark": "Life",
+    "en": "Speaking in general: nothing",
+    "mr": "सगळ्यांबद्दल बोलताना: काहीच नको"
+   },
+   {
+    "idea": "places",
+    "mark": "to college",
+    "en": "“Go to college”, but “go to the bank”",
+    "mr": "“to college”, पण “to the bank”"
+   }
+  ],
+  "build": {
+   "en": "I go to college by bus, but I walk home because the bank is on the way.",
+   "mr": "मी बसने कॉलेजला जाते, पण घरी चालत येते, कारण बँक वाटेत आहे."
+  }
+ },
+ "ideas": [
+  {
+   "id": "general",
+   "menu": "Speaking in general",
+   "title": "Speaking in general: nothing",
+   "titleMr": "सगळ्यांबद्दल बोलताना: काहीच नको",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "The money can’t buy happiness.",
+     "right": "Money can’t buy happiness.",
+     "why": "**All money, all happiness**: no “the” for either.",
+     "mr": "पैशाने सुख विकत घेता येत नाही."
+    },
+    {
+     "wrong": "I love the music. What about you?",
+     "right": "I love music. What about you?",
+     "why": "You mean **music in general**.",
+     "mr": "मला संगीत खूप आवडतं. तुला?"
+    },
+    {
+     "wrong": "In the today’s world, everyone is busy.",
+     "right": "In today’s world, everyone is busy.",
+     "why": "“Today’s” already says **which world**, so “the” has no work to do.",
+     "mr": "आजच्या जगात सगळेच कामात असतात.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Life isn’t easy.",
+     "mr": "आयुष्य सोपं नसतं."
+    },
+    {
+     "en": "Life isn’t easy in a new city.",
+     "add": "in a new city",
+     "note": "It’s still about **anyone’s life**, so nothing changes.",
+     "mr": "नवीन शहरात आयुष्य सोपं नसतं."
+    },
+    {
+     "en": "Life isn’t easy in a new city, but people are kind and the food is wonderful.",
+     "add": "but people are kind and the food is wonderful",
+     "note": "People **in general**: no “the”. But “the food” is the food in that city, so you know which.",
+     "mr": "नवीन शहरात आयुष्य सोपं नसतं, पण माणसं प्रेमळ आहेत आणि तिथलं जेवण अप्रतिम आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’re writing about education for a college magazine. How do you begin?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "An education changes lives.",
+       "reason": "“An education” is possible for one person’s schooling, but **not for the idea**."
+      },
+      {
+       "text": "The education changes lives.",
+       "reason": "Readers would ask, **“Which education?”**"
+      },
+      {
+       "text": "Education changes lives.",
+       "reason": "It’s about education **in general**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मुलांना गोष्टी आवडतात.",
+     "quoteMr": true,
+     "parts": [
+      "stories",
+      "love",
+      "children"
+     ],
+     "accepted": [
+      "Children love stories."
+     ],
+     "reason": "All children, all stories: **no “the”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The honesty is the best policy.",
+     "accepted": [
+      "Honesty is the best policy."
+     ],
+     "reason": "Honesty **in general** takes nothing. “The best” keeps its “the”, because there’s only one best."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "माणसं बदलतात.",
+     "quoteMr": true,
+     "accepted": [
+      "People change.",
+      "People do change."
+     ],
+     "reason": "People **in general**, so no “the”. It’s a habit of the world, so “change” is short."
+    }
+   ],
+   "model": {
+    "mr": "आयुष्य सोपं नसतं.",
+    "en": "Life isn’t easy.",
+    "notice": "It’s about **life in general**, everyone’s life, so there’s no “the”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आयुष्य",
+      "सोपं",
+      "नसतं"
+     ],
+     "en": [
+      "Life",
+      "isn’t",
+      "easy"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "आयुष्य, प्रेम, पैसा, माणसं: **सगळ्यांबद्दल बोलत असाल**, तर इंग्रजीत मराठीसारखंच, काहीच लावायचं नाही. “The life” म्हटलं, तर **कोणाचं तरी ठराविक आयुष्य** होतं: the life of a farmer.",
+    "en": "For things in general, use **no “the”**: life, love, money, people, music. If you add words that say which one, “the” comes back: **the music in this film**, the people in our office."
+   },
+   "takeaway": [
+    "In general? No “the”. Which ones, exactly? “The”.",
+    "सगळ्यांबद्दल: काहीच नको. ठराविक: the."
+   ]
+  },
+  {
+   "id": "places",
+   "menu": "Places without “the”",
+   "title": "“Go to college”, but “go to the bank”",
+   "titleMr": "“to college”, पण “to the bank”",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "She’s in the bed with a fever.",
+     "right": "She’s in bed with a fever.",
+     "why": "She’s there **to rest**, so there’s no “the”.",
+     "mr": "तिला ताप आलाय, ती झोपून आहे."
+    },
+    {
+     "wrong": "We had the lunch at two.",
+     "right": "We had lunch at two.",
+     "why": "**Meals take nothing**: breakfast, lunch, dinner.",
+     "mr": "आम्ही दोन वाजता जेवलो."
+    },
+    {
+     "wrong": "I’m going to home.",
+     "right": "I’m going home.",
+     "why": "“Home” already has “to” inside it: घरी is one word, and **“home”** is too.",
+     "mr": "मी घरी चाललोय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I go to college by bus.",
+     "mr": "मी बसने कॉलेजला जाते."
+    },
+    {
+     "en": "I go to college by bus, but I walk home.",
+     "add": "but I walk home",
+     "note": "“Home” takes **no “to” and no “the”** after “go”, “come” and “walk”.",
+     "mr": "मी बसने कॉलेजला जाते, पण घरी चालत येते."
+    },
+    {
+     "en": "I go to college by bus, but I walk home because the bank is on the way.",
+     "add": "because the bank is on the way",
+     "note": "“Bank” is one of the places that **keep “the”**.",
+     "mr": "मी बसने कॉलेजला जाते, पण घरी चालत येते, कारण बँक वाटेत आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your sister is ten. It’s eleven on a Monday morning. Where is she?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "She’s at school.",
+       "reason": "She’s there **to study**."
+      },
+      {
+       "text": "She’s at a school.",
+       "reason": "It sounds as if you don’t know **which one**."
+      },
+      {
+       "text": "She’s at the school.",
+       "reason": "This is only the building. **A visitor** might be “at the school”."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "बाबा अजून कामावर आहेत.",
+     "quoteMr": true,
+     "parts": [
+      "still",
+      "my father",
+      "is",
+      "at",
+      "work"
+     ],
+     "accepted": [
+      "My father is still at work."
+     ],
+     "reason": "कामावर is **“at work”**, with no “the”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We went to Goa by the train.",
+     "accepted": [
+      "We went to Goa by train.",
+      "We took the train to Goa.",
+      "We took a train to Goa."
+     ],
+     "reason": "The way you travel takes **nothing** after “by”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी अकरा वाजता झोपायला जातो.",
+     "quoteMr": true,
+     "accepted": [
+      "I go to bed at eleven.",
+      "I go to bed at 11.",
+      "I go to bed at eleven o’clock.",
+      "At eleven, I go to bed.",
+      "At 11, I go to bed.",
+      "At eleven o’clock, I go to bed."
+     ],
+     "reason": "झोपायला जाणं is **“go to bed”**, with no “the”."
+    }
+   ],
+   "model": {
+    "mr": "मी बसने कॉलेजला जाते.",
+    "en": "I go to college by bus.",
+    "notice": "You go there **to study**, so there’s no “the”. The bus is a way to travel, so it takes nothing either."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "बसने",
+      "कॉलेजला",
+      "जाते"
+     ],
+     "en": [
+      "I",
+      "go",
+      "to college",
+      "by bus"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "कॉलेजला, शाळेत, घरी, झोपायला: इथे **जागेपेक्षा तिथलं काम महत्त्वाचं** असतं, म्हणून “the” नको. To college म्हणजे शिकायला. **“To the college” म्हणजे फक्त त्या इमारतीत**.",
+    "en": "When you go for **the usual reason**, there’s no “the”: at school, in bed, at work, go home, by train. With other places, use **“the”**: the bank, the market, the station, the cinema. Meals take nothing: have lunch, after dinner.",
+    "also": [
+     "Most names take nothing: Pune, India, Mount Abu. A few take “the”: **the Taj Mahal, the Ganga, the USA**.",
+     "बहुतेक नावांना काहीच नको. काहींना मात्र “the” लागतं: **the Taj Mahal, the Ganga, the USA**."
+    ]
+   },
+   "takeaway": [
+    "To study, to sleep, to work: no “the”. The bank, the market: with “the”.",
+    "शिकायला, झोपायला, कामाला: “the” नको."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: to the college",
+  "title": "To the college",
+  "art": "cake",
+  "lead": "Omkar has moved to Mumbai to study. His parents call on Sunday.",
+  "story": [
+   "Omkar had been in Mumbai for a month. On Sunday evening, the phone rang, and both his parents were on the line.",
+   "“How’s life there?” asked his mother.",
+   "“Life is fast,” said Omkar. “But people are kind. Yesterday, a man held my bag on the train for half an hour.”",
+   "“And the food?”",
+   "“The food in the hostel is a surprise every day,” he said carefully. “I miss home.”",
+   "His mother was pleased with this answer. She told him about the new neighbours, the price of tomatoes and a wedding in the family.",
+   "Then his father took the phone. He had been a teacher for thirty years, and he listened to small words. “Do you go to college every day?” he asked.",
+   "Omkar thought about it. “I go to the college every day, Baba,” he said.",
+   "There was a pause. “To the college,” said his father.",
+   "“Yes,” said Omkar. “The canteen is excellent.”"
+  ],
+  "gloss": [
+   [
+    "on the line",
+    "फोनवर"
+   ],
+   [
+    "held my bag",
+    "माझी बॅग धरली"
+   ],
+   [
+    "His mother was pleased",
+    "आईला बरं वाटलं"
+   ],
+   [
+    "There was a pause",
+    "क्षणभर शांतता पसरली"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What’s the difference between Omkar’s words and his father’s?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "He goes to the building, not to study.",
+      "reason": "“To **the** college” is only the place. “To college” is for classes."
+     },
+     {
+      "text": "He doesn’t go there at all.",
+      "reason": "He’s there **every day**, in the canteen."
+     },
+     {
+      "text": "He goes to a different college these days.",
+      "reason": "It’s **the same college**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Omkar says, “People are kind.” Which people does he mean?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "the people in his hostel",
+      "reason": "That would be **“the people** in my hostel”."
+     },
+     {
+      "text": "people in the city, in general",
+      "reason": "There’s **no “the”**, so it isn’t a special group."
+     },
+     {
+      "text": "his parents and neighbours",
+      "reason": "They live **somewhere else**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does “The food in the hostel is a surprise every day” really mean?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It’s better than at home.",
+      "reason": "Then he wouldn’t add, **“I miss home.”**"
+     },
+     {
+      "text": "It isn’t very good.",
+      "reason": "He says it **“carefully”**, because he doesn’t want to worry her."
+     },
+     {
+      "text": "It’s free for students.",
+      "reason": "He **doesn’t mention** the price."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "वडिलांनी विचारलं, **“to college”**, म्हणजे शिकायला जातोस का? ओमकार खोटं बोलत नाही. तो फक्त एक शब्द जास्त घालतो: **“to the college”**, म्हणजे कॉलेजच्या इमारतीत. तिथलं कॅन्टीन छान आहे ना!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "miss home",
+    "mr": "घरची आठवण येणं",
+    "pair": "In Marathi, the memory comes to you. In English, you miss home, or a person.",
+    "place": "the lesson",
+    "seen": "I miss home",
+    "example": "I miss my school friends."
+   },
+   {
+    "en": "hold a bag",
+    "mr": "बॅग धरणं",
+    "pair": "धरणं is “hold”. “Catch” is for something that’s moving, such as a ball or a train.",
+    "place": "the lesson",
+    "seen": "held my bag",
+    "example": "Could you hold this for a second?"
+   },
+   {
+    "en": "the price of tomatoes",
+    "mr": "टोमॅटोचा भाव",
+    "pair": "भाव of one thing is its “price”. The “cost of living” is for everything together.",
+    "place": "the lesson",
+    "seen": "the price of tomatoes",
+    "example": "The price of milk has gone up."
+   },
+   {
+    "en": "a wedding in the family",
+    "mr": "घरातलं लग्न",
+    "pair": "A “wedding” is the ceremony. A “marriage” is the life after it.",
+    "place": "the lesson",
+    "seen": "a wedding in the family",
+    "example": "There’s a wedding in the family next week."
+   },
+   {
+    "en": "both my parents",
+    "mr": "माझे आईवडील दोघंही",
+    "pair": "दोघंही comes after in Marathi. In English, “both” comes first.",
+    "place": "the lesson",
+    "seen": "both his parents",
+    "example": "Both my sisters live abroad."
+   },
+   {
+    "en": "be pleased with something",
+    "mr": "-ने बरं वाटणं, समाधान होणं",
+    "pair": "“Pleased” takes “with” for a thing, and “to” before an action: pleased to meet you.",
+    "place": "the lesson",
+    "seen": "was pleased with this answer",
+    "example": "The guide was pleased with our work."
+   },
+   {
+    "en": "how’s life",
+    "mr": "काय म्हणतंय आयुष्य?",
+    "pair": "A warm question for a friend. For someone you don’t know well, “How are you?” is enough.",
+    "place": "the lesson",
+    "seen": "How’s life there",
+    "example": "How’s life in Bengaluru?"
+   },
+   {
+    "en": "take the phone",
+    "mr": "फोन हातात घेणं",
+    "pair": "फोन घेणं can also mean answering it. That’s “answer the phone”.",
+    "place": "the lesson",
+    "seen": "took the phone",
+    "example": "Can you take the phone for a second?"
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला गावाची खूप आठवण येते.",
+    "quoteMr": true,
+    "accepted": [
+     "I miss my village a lot.",
+     "I miss my village very much.",
+     "I miss my village so much.",
+     "I miss my village.",
+     "I miss my hometown a lot.",
+     "I miss my hometown very much.",
+     "I miss my hometown so much.",
+     "I miss my hometown.",
+     "I miss my town a lot.",
+     "I miss my town very much.",
+     "I miss my town so much.",
+     "I miss my town.",
+     "I really miss my village.",
+     "I really miss my hometown.",
+     "I really miss my town."
+    ],
+    "reason": "आठवण येणं is **“miss”**, and “I” does it."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "My both brothers are in Pune.",
+    "accepted": [
+     "Both my brothers are in Pune.",
+     "Both of my brothers are in Pune.",
+     "My brothers are both in Pune."
+    ],
+    "reason": "**“Both”** comes before “my”."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "Your friend throws you an apple. What do you do?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "You hold it.",
+      "reason": "You hold something that’s **already in your hand**."
+     },
+     {
+      "text": "You keep it.",
+      "reason": "“Keep” means that you **don’t give it back**."
+     },
+     {
+      "text": "You catch it.",
+      "reason": "It’s **moving**, so you catch it."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "What you believe",
+  "art": "flag",
+  "lead": "Good speakers can say big things in small sentences. Try it: no “the”, and no fear.",
+  "versions": [
+   {
+    "name": "Big ideas",
+    "task": "Write two sentences about life, people, money, friendship or work in general. Then write one about a place you go to regularly.",
+    "model": [
+     "Friendship needs time, not money.",
+     "People remember how you made them feel.",
+     "I go to college by train, and I do my best thinking there."
+    ]
+   },
+   {
+    "name": "Everyday life",
+    "task": "Write two sentences about food, music, children, rain or traffic in general. Then write one about a place you go to regularly.",
+    "model": [
+     "Tea solves most problems, and coffee solves the rest.",
+     "Children ask better questions than managers.",
+     "I get home at eight, and I have dinner with my grandmother."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "सगळ्यांबद्दल बोलताना “the” नको.",
+    "In general: no “the”."
+   ],
+   [
+    "College, work, home, bed: “the” नको.",
+    "College, work, home and bed: no “the”."
+   ]
+  ],
+  "checks": [
+   "The general sentences have no “the” before life, people or money.",
+   "“Home” has no “to” before it.",
+   "Meals and ways to travel stand alone: “have dinner”, “by train”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The love makes the people do strange things.",
+   "accepted": [
+    "Love makes people do strange things."
+   ],
+   "reason": "Both are **in general**: no “the”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "It’s late, and you’re tired. What do you say?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "I’m going to the bed.",
+     "reason": "This sounds as if you’re **walking towards the furniture**."
+    },
+    {
+     "text": "I’m going to bed.",
+     "reason": "You’re going there **to sleep**."
+    },
+    {
+     "text": "I’m going to a bed.",
+     "reason": "It sounds as if **any bed** will do."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही सात वाजता घरी पोहोचलो आणि मग जेवलो.",
+   "quoteMr": true,
+   "accepted": [
+    "We got home at seven, and then we had dinner.",
+    "We got home at seven, and then we ate.",
+    "We got home at seven, and then we had food.",
+    "We got home at seven, and then we had a meal.",
+    "We got home at seven, and then we ate dinner.",
+    "We got home at 7, and then we had dinner.",
+    "We got home at 7, and then we ate.",
+    "We got home at 7, and then we had food.",
+    "We got home at 7, and then we had a meal.",
+    "We got home at 7, and then we ate dinner.",
+    "We reached home at seven, and then we had dinner.",
+    "We reached home at seven, and then we ate.",
+    "We reached home at seven, and then we had food.",
+    "We reached home at seven, and then we had a meal.",
+    "We reached home at seven, and then we ate dinner.",
+    "We reached home at 7, and then we had dinner.",
+    "We reached home at 7, and then we ate.",
+    "We reached home at 7, and then we had food.",
+    "We reached home at 7, and then we had a meal.",
+    "We reached home at 7, and then we ate dinner.",
+    "We arrived home at seven, and then we had dinner.",
+    "We arrived home at seven, and then we ate.",
+    "We arrived home at seven, and then we had food.",
+    "We arrived home at seven, and then we had a meal.",
+    "We arrived home at seven, and then we ate dinner.",
+    "We arrived home at 7, and then we had dinner.",
+    "We arrived home at 7, and then we ate.",
+    "We arrived home at 7, and then we had food.",
+    "We arrived home at 7, and then we had a meal.",
+    "We arrived home at 7, and then we ate dinner.",
+    "We came home at seven, and then we had dinner.",
+    "We came home at seven, and then we ate.",
+    "We came home at seven, and then we had food.",
+    "We came home at seven, and then we had a meal.",
+    "We came home at seven, and then we ate dinner.",
+    "We came home at 7, and then we had dinner.",
+    "We came home at 7, and then we ate.",
+    "We came home at 7, and then we had food.",
+    "We came home at 7, and then we had a meal.",
+    "We came home at 7, and then we ate dinner.",
+    "We got home at seven and then had dinner.",
+    "We got home at seven and then ate.",
+    "We got home at seven and then ate dinner.",
+    "We got home at seven and then had a meal.",
+    "We got home at 7 and then had dinner.",
+    "We got home at 7 and then ate.",
+    "We got home at 7 and then ate dinner.",
+    "We got home at 7 and then had a meal.",
+    "We reached home at seven and then had dinner.",
+    "We reached home at seven and then ate.",
+    "We reached home at seven and then ate dinner.",
+    "We reached home at seven and then had a meal.",
+    "We reached home at 7 and then had dinner.",
+    "We reached home at 7 and then ate.",
+    "We reached home at 7 and then ate dinner.",
+    "We reached home at 7 and then had a meal.",
+    "We arrived home at seven and then had dinner.",
+    "We arrived home at seven and then ate.",
+    "We arrived home at seven and then ate dinner.",
+    "We arrived home at seven and then had a meal.",
+    "We arrived home at 7 and then had dinner.",
+    "We arrived home at 7 and then ate.",
+    "We arrived home at 7 and then ate dinner.",
+    "We arrived home at 7 and then had a meal.",
+    "We came home at seven and then had dinner.",
+    "We came home at seven and then ate.",
+    "We came home at seven and then ate dinner.",
+    "We came home at seven and then had a meal.",
+    "We came home at 7 and then had dinner.",
+    "We came home at 7 and then ate.",
+    "We came home at 7 and then ate dinner.",
+    "We came home at 7 and then had a meal.",
+    "We got home at seven. Then we had dinner.",
+    "We got home at seven. Then we ate.",
+    "We got home at seven. Then we ate dinner.",
+    "We got home at seven. Then we had a meal.",
+    "We got home at 7. Then we had dinner.",
+    "We got home at 7. Then we ate.",
+    "We got home at 7. Then we ate dinner.",
+    "We got home at 7. Then we had a meal.",
+    "We reached home at seven. Then we had dinner.",
+    "We reached home at seven. Then we ate.",
+    "We reached home at seven. Then we ate dinner.",
+    "We reached home at seven. Then we had a meal.",
+    "We reached home at 7. Then we had dinner.",
+    "We reached home at 7. Then we ate.",
+    "We reached home at 7. Then we ate dinner.",
+    "We reached home at 7. Then we had a meal.",
+    "We arrived home at seven. Then we had dinner.",
+    "We arrived home at seven. Then we ate.",
+    "We arrived home at seven. Then we ate dinner.",
+    "We arrived home at seven. Then we had a meal.",
+    "We arrived home at 7. Then we had dinner.",
+    "We arrived home at 7. Then we ate.",
+    "We arrived home at 7. Then we ate dinner.",
+    "We arrived home at 7. Then we had a meal.",
+    "We came home at seven. Then we had dinner.",
+    "We came home at seven. Then we ate.",
+    "We came home at seven. Then we ate dinner.",
+    "We came home at seven. Then we had a meal.",
+    "We came home at 7. Then we had dinner.",
+    "We came home at 7. Then we ate.",
+    "We came home at 7. Then we ate dinner.",
+    "We came home at 7. Then we had a meal."
+   ],
+   "reason": "“Home” and “dinner” take **nothing** before them."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "There’s the letter for you. It came this morning.",
+   "accepted": [
+    "There’s a letter for you. It came this morning."
+   ],
+   "reason": "From lesson 17: the letter is **new**, so “a letter”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "त्यांनी आपल्याला पाहिलं असणार.",
+   "quoteMr": true,
+   "parts": [
+    "us",
+    "they",
+    "must have",
+    "seen"
+   ],
+   "accepted": [
+    "They must have seen us."
+   ],
+   "reason": "From lesson 15: about the past, **“must have”** and the third form."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "general",
+    "ask": "आयुष्य सोपं नसतं. Why is there no “the” in English?",
+    "answer": "It’s about life in general, not one life: Life isn’t easy.",
+    "mr": "सगळ्यांबद्दल: काहीच नको."
+   },
+   {
+    "id": "r2",
+    "idea": "places",
+    "ask": "What’s the difference between “to college” and “to the college”?",
+    "answer": "“To college” is for studying. “To the college” is only for the building.",
+    "mr": "शिकायला, की फक्त इमारतीत?"
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say घरची आठवण येणं, दोघंही and बॅग धरणं? Use each in a sentence of your own.",
+    "answer": "Miss home, both and hold a bag. For example: “Both my cousins missed home, so I held their bags and they called their mother.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "The patience is important for the teachers.",
+    "accepted": [
+     "Patience is important for teachers."
+    ],
+    "reason": "**In general**: neither needs “the”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला पावसाळ्यात प्रवास करायला आवडतं.",
+    "quoteMr": true,
+    "accepted": [
+     "I like travelling in the monsoon.",
+     "I like travelling in the rainy season.",
+     "I like travelling in the monsoons.",
+     "I like travelling in the rains.",
+     "I like travelling during the monsoon.",
+     "I like travelling during the rainy season.",
+     "I like travelling during the monsoons.",
+     "I like travelling during the rains.",
+     "I love travelling in the monsoon.",
+     "I love travelling in the rainy season.",
+     "I love travelling in the monsoons.",
+     "I love travelling in the rains.",
+     "I love travelling during the monsoon.",
+     "I love travelling during the rainy season.",
+     "I love travelling during the monsoons.",
+     "I love travelling during the rains.",
+     "I enjoy travelling in the monsoon.",
+     "I enjoy travelling in the rainy season.",
+     "I enjoy travelling in the monsoons.",
+     "I enjoy travelling in the rains.",
+     "I enjoy travelling during the monsoon.",
+     "I enjoy travelling during the rainy season.",
+     "I enjoy travelling during the monsoons.",
+     "I enjoy travelling during the rains.",
+     "I like to travel in the monsoon.",
+     "I like to travel in the rainy season.",
+     "I like to travel in the monsoons.",
+     "I like to travel in the rains.",
+     "I like to travel during the monsoon.",
+     "I like to travel during the rainy season.",
+     "I like to travel during the monsoons.",
+     "I like to travel during the rains.",
+     "I love to travel in the monsoon.",
+     "I love to travel in the rainy season.",
+     "I love to travel in the monsoons.",
+     "I love to travel in the rains.",
+     "I love to travel during the monsoon.",
+     "I love to travel during the rainy season.",
+     "I love to travel during the monsoons.",
+     "I love to travel during the rains.",
+     "I like traveling in the monsoon.",
+     "I like traveling in the rainy season.",
+     "I like traveling in the rains.",
+     "I like traveling during the monsoon.",
+     "I like traveling during the rainy season.",
+     "I like traveling during the rains.",
+     "I love traveling in the monsoon.",
+     "I love traveling in the rainy season.",
+     "I love traveling in the rains.",
+     "I love traveling during the monsoon.",
+     "I love traveling during the rainy season.",
+     "I love traveling during the rains.",
+     "I enjoy traveling in the monsoon.",
+     "I enjoy traveling in the rainy season.",
+     "I enjoy traveling in the rains.",
+     "I enjoy traveling during the monsoon.",
+     "I enjoy traveling during the rainy season.",
+     "I enjoy traveling during the rains."
+    ],
+    "reason": "Travelling in general takes nothing. But **“the monsoon”** is the one that you all know."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Which sentence is about your own office, and not about offices in general?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "The coffee here is terrible.",
+      "reason": "**“The coffee here”**: you know exactly which."
+     },
+     {
+      "text": "Coffee keeps people awake.",
+      "reason": "That’s about **all coffee**."
+     },
+     {
+      "text": "Meetings make people hungry.",
+      "reason": "That’s about **all meetings**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तो अजून हॉस्पिटलमध्ये आहे, पण बरा आहे.",
+    "quoteMr": true,
+    "parts": [
+     "he’s fine",
+     "still",
+     "in",
+     "he’s",
+     "hospital",
+     "but"
+    ],
+    "accepted": [
+     "He’s still in hospital, but he’s fine."
+    ],
+    "reason": "In British English, a patient is **“in hospital”**, with no “the”."
+   }
+  ]
+ }
+}

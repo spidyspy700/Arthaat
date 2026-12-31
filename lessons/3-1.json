@@ -1,0 +1,1008 @@
+{
+ "id": "3-1",
+ "chapter": 3,
+ "title": "Asking and offering",
+ "titleMr": "विचारणं आणि मदत देऊ करणं",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "moving",
+  "lead": "In Marathi, the ending does the polite work: कराल का, करू का. English puts it at the front, in one small word. Choose that word well, and people say yes more often.",
+  "hook": {
+   "mr": "चहा करू का?",
+   "options": [
+    "Shall I make some tea?",
+    "Do I make some tea?"
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "चहा",
+     "करू",
+     "का?"
+    ],
+    "en": [
+     "Shall",
+     "I make",
+     "some tea?"
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      "key"
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "pick": 0
+   },
+   "why": "“करू का” म्हणजे **मी तयार आहे, तुम्ही सांगा**. इंग्रजीत हे **“Shall I”** ने विचारतात. “Do I” ने रोजच्या सवयीबद्दल विचारल्यासारखं वाटतं."
+  },
+  "can": [
+   {
+    "idea": "could",
+    "mark": "Could you",
+    "en": "Asking for help: “Could you”",
+    "mr": "मदत मागताना: “Could you”"
+   },
+   {
+    "idea": "shall",
+    "mark": "Shall I",
+    "en": "“Can I” is for me, “Shall I” is for you",
+    "mr": "माझ्यासाठी “Can I”, तुमच्यासाठी “Shall I”"
+   }
+  ],
+  "build": {
+   "en": "Shall I open the door for you, or can you manage?",
+   "mr": "मी तुमच्यासाठी दार उघडू का, की तुम्हाला जमेल?"
+  }
+ },
+ "ideas": [
+  {
+   "id": "could",
+   "menu": "Asking for help",
+   "title": "Asking for help: “Could you”",
+   "titleMr": "मदत मागताना: “Could you”",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "Please you help me with this bag.",
+     "right": "Could you help me with this bag, please?",
+     "why": "“Please” alone doesn’t make a question. **“Could you”** does, and “please” can go at the end.",
+     "mr": "मला या बॅगेसाठी मदत कराल का?"
+    },
+    {
+     "wrong": "Would you mind to close the door?",
+     "right": "Would you mind closing the door?",
+     "why": "After “mind”, **“-ing”**.",
+     "mr": "दार बंद कराल का?"
+    },
+    {
+     "wrong": "Kindly do the needful.",
+     "right": "Could you please send me the signed copy by Friday?",
+     "why": "Many offices write this, but it leaves people guessing. **Ask for the exact thing**, and say when.",
+     "mr": "कृपया सही केलेली प्रत शुक्रवारपर्यंत पाठवाल का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Could you help me for a minute?",
+     "mr": "मला मिनिटभर मदत कराल का?"
+    },
+    {
+     "en": "Could you help me with this for a minute?",
+     "add": "with this",
+     "note": "“Help” takes the person, and then **“with”** and the thing.",
+     "mr": "मला यात मिनिटभर मदत कराल का?"
+    },
+    {
+     "en": "Could you help me with this for a minute, or would tomorrow be better?",
+     "add": "or would tomorrow be better",
+     "note": "You give a **second choice**. That’s real politeness, because it’s easy to say no.",
+     "mr": "मला यात मिनिटभर मदत कराल का, की उद्या चालेल?"
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You don’t know the woman beside you on the train. You’d like her to watch your bag. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "Watch my bag for a minute, OK?",
+       "reason": "It’s fine with your brother, but too direct for **someone new**."
+      },
+      {
+       "text": "You’ll watch my bag for a minute?",
+       "reason": "This **tells** her. It doesn’t ask."
+      },
+      {
+       "text": "Could you watch my bag for a minute?",
+       "reason": "She’s **a stranger**, and it’s a favour: “Could you”."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "जरा हळू बोलाल का?",
+     "quoteMr": true,
+     "parts": [
+      "speak",
+      "more slowly",
+      "you",
+      "could",
+      "a little"
+     ],
+     "accepted": [
+      "Could you speak a little more slowly?"
+     ],
+     "reason": "बोलाल का is **“Could you speak”**, and “please” can join in anywhere."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Would you mind to wait outside?",
+     "accepted": [
+      "Would you mind waiting outside?",
+      "Could you wait outside?",
+      "Would you wait outside?"
+     ],
+     "reason": "After “mind”, **“-ing”: “waiting”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला मीराचा नंबर पाठवाल का?",
+     "quoteMr": true,
+     "accepted": [
+      "Could you please send me Meera’s number?",
+      "Could you please send me Meera’s phone number?",
+      "Could you send me Meera’s number?",
+      "Could you send me Meera’s phone number?",
+      "Can you please send me Meera’s number?",
+      "Can you please send me Meera’s phone number?",
+      "Can you send me Meera’s number?",
+      "Can you send me Meera’s phone number?",
+      "Would you please send me Meera’s number?",
+      "Would you please send me Meera’s phone number?",
+      "Would you send me Meera’s number?",
+      "Would you send me Meera’s phone number?",
+      "Will you please send me Meera’s number?",
+      "Will you please send me Meera’s phone number?",
+      "Will you send me Meera’s number?",
+      "Will you send me Meera’s phone number?",
+      "Could you please send Meera’s number to me?",
+      "Could you please send Meera’s phone number to me?",
+      "Could you send Meera’s number to me?",
+      "Could you send Meera’s phone number to me?",
+      "Can you please send Meera’s number to me?",
+      "Can you please send Meera’s phone number to me?",
+      "Can you send Meera’s number to me?",
+      "Can you send Meera’s phone number to me?",
+      "Would you please send Meera’s number to me?",
+      "Would you please send Meera’s phone number to me?",
+      "Would you send Meera’s number to me?",
+      "Would you send Meera’s phone number to me?",
+      "Will you please send Meera’s number to me?",
+      "Will you please send Meera’s phone number to me?",
+      "Will you send Meera’s number to me?",
+      "Will you send Meera’s phone number to me?",
+      "Could you send me Meera’s number, please?",
+      "Could you send me Meera’s phone number, please?",
+      "Can you send me Meera’s number, please?",
+      "Can you send me Meera’s phone number, please?",
+      "Would you mind sending me Meera’s number?",
+      "Would you mind sending me Meera’s phone number?",
+      "Could you please share Meera’s number with me?",
+      "Could you please share Meera’s phone number with me?",
+      "Could you share Meera’s number with me?",
+      "Could you share Meera’s phone number with me?",
+      "Can you please share Meera’s number with me?",
+      "Can you please share Meera’s phone number with me?",
+      "Can you share Meera’s number with me?",
+      "Can you share Meera’s phone number with me?",
+      "Would you please share Meera’s number with me?",
+      "Would you please share Meera’s phone number with me?",
+      "Would you share Meera’s number with me?",
+      "Would you share Meera’s phone number with me?",
+      "Will you please share Meera’s number with me?",
+      "Will you please share Meera’s phone number with me?",
+      "Will you share Meera’s number with me?",
+      "Will you share Meera’s phone number with me?"
+     ],
+     "reason": "पाठवाल का is **“Could you send”**. The person comes first: “send me”."
+    }
+   ],
+   "model": {
+    "mr": "मला मिनिटभर मदत कराल का?",
+    "en": "Could you help me for a minute?",
+    "notice": "कराल makes the Marathi soft. In English, **“could”** does that work, and it comes **first**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "मिनिटभर",
+      "मदत",
+      "कराल का?"
+     ],
+     "en": [
+      "Could",
+      "you help",
+      "me",
+      "for a minute?"
+     ],
+     "pairs": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“करतोस का” आणि “कराल का” यांत फरक आहे ना? तोच फरक **“can you” आणि “could you”** मध्ये आहे. “Could” इथे भूतकाळ नाही, तो **नम्रपणा** आहे.",
+    "en": "“Can you” is fine with friends. **“Could you”** gives the other person more room, so it suits people you don’t know well, and big favours. “Would you mind” is softer still, and it takes **“-ing”**: Would you mind waiting?",
+    "also": [
+     "To say yes to “Would you mind waiting?”, you say **“Not at all”**. “Yes” would mean that you do mind!",
+     "“Would you mind?” ला होकार द्यायचा असेल, तर **“Not at all”** म्हणा. “Yes” म्हणजे माझी हरकत आहे!"
+    ]
+   },
+   "takeaway": [
+    "कराल का? “Could you” goes first.",
+    "कराल का? आधी “Could you”."
+   ]
+  },
+  {
+   "id": "shall",
+   "menu": "For me, or for you",
+   "title": "“Can I” is for me, “Shall I” is for you",
+   "titleMr": "माझ्यासाठी “Can I”, तुमच्यासाठी “Shall I”",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I sit here?",
+     "right": "Can I sit here?",
+     "why": "A question for permission needs **“Can I”** at the front.",
+     "mr": "मी इथे बसू का?"
+    },
+    {
+     "wrong": "Shall I borrow your pen?",
+     "right": "Can I borrow your pen?",
+     "why": "The pen is **for you**, so you’re asking: “Can I”.",
+     "mr": "तुझं पेन घेऊ का?"
+    },
+    {
+     "wrong": "Can I help you? You look angry.",
+     "right": "Is there anything I can do to help?",
+     "why": "“Can I help you?” is what shops say. With an unhappy person, it can even sound **cold**.",
+     "mr": "मी काही मदत करू शकतो का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Shall I open the door?",
+     "mr": "मी दार उघडू का?"
+    },
+    {
+     "en": "Shall I open the door for you?",
+     "add": "for you",
+     "note": "“For you” makes the offer **very clear**.",
+     "mr": "मी तुमच्यासाठी दार उघडू का?"
+    },
+    {
+     "en": "Shall I open the door for you, or can you manage?",
+     "add": "or can you manage",
+     "note": "“Manage” is जमेल. You offer, but you **let them choose**.",
+     "mr": "मी तुमच्यासाठी दार उघडू का, की तुम्हाला जमेल?"
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your grandmother has two heavy bags, and you want to take one. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Do I carry one of those?",
+       "reason": "“Do I” asks about **a habit**."
+      },
+      {
+       "text": "Shall I carry one of those?",
+       "reason": "It’s **for her**, so you offer with “Shall I”."
+      },
+      {
+       "text": "May I carry one of those?",
+       "reason": "This asks for **permission**, as if you wanted the bag."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी उद्या परत फोन करू का?",
+     "quoteMr": true,
+     "parts": [
+      "tomorrow",
+      "again",
+      "shall",
+      "call",
+      "I"
+     ],
+     "accepted": [
+      "Shall I call again tomorrow?",
+      "Shall I call tomorrow again?"
+     ],
+     "reason": "You’re **offering**: “Shall I”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "May I get you a glass of water? You look tired.",
+     "accepted": [
+      "Shall I get you a glass of water? You look tired.",
+      "Can I get you a glass of water? You look tired.",
+      "Would you like a glass of water? You look tired."
+     ],
+     "reason": "It’s **for them**, so offer it: “Shall I”. “Can I get you” is also common for food and drink."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी तुझा चार्जर वापरू का?",
+     "quoteMr": true,
+     "accepted": [
+      "Can I use your charger?",
+      "Can I use your charger, please?",
+      "Can I use your charger please?",
+      "Could I use your charger?",
+      "Could I use your charger, please?",
+      "Could I use your charger please?",
+      "May I use your charger?",
+      "May I use your charger, please?",
+      "May I use your charger please?",
+      "Is it OK if I use your charger?",
+      "Is it all right if I use your charger?",
+      "Is it okay if I use your charger?",
+      "Do you mind if I use your charger?",
+      "Would you mind if I used your charger?"
+     ],
+     "reason": "It’s **for you**, so ask: “Can I” or “Could I”."
+    }
+   ],
+   "model": {
+    "mr": "मी दार उघडू का?",
+    "en": "Shall I open the door?",
+    "notice": "उघडू का has two meanings. Here **you’re offering**, so it’s **“Shall I”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "दार",
+      "उघडू",
+      "का?"
+     ],
+     "en": [
+      "Shall",
+      "I open",
+      "the door?"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0,
+       "key"
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“उघडू का” चे दोन अर्थ होतात. **मला हवंय, परवानगी द्या**: “Can I open it?” आणि **तुमच्यासाठी करू का?**: “Shall I open it?” मराठीत ऐकणारा समजून घेतो. इंग्रजीत **तुम्हाला निवडावं लागतं**.",
+    "en": "If it’s for you, ask with **“Can I”**, “Could I” or, very politely, “May I”. If it’s for them, offer with **“Shall I”**. “Do you want me to open it?” is a friendly way to offer the same thing."
+   },
+   "takeaway": [
+    "For me: “Can I sit here?” For you: “Shall I help?”",
+    "माझ्यासाठी: “Can I”. तुमच्यासाठी: “Shall I”."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: five minutes",
+  "title": "Five minutes",
+  "art": "clip",
+  "lead": "Sunday morning, one small favour, and a flat on the fourth floor.",
+  "story": [
+   "“Could you help me for five minutes?” Omkar asked his friends. “I’m moving on Sunday, and there’s one small cupboard.”",
+   "Rohan and Aisha said yes at once, because he had asked so nicely.",
+   "On Sunday, they found the small cupboard. It was standing next to a big cupboard, a sofa, a washing machine and eleven boxes of books. “Would you mind taking the books first?” said Omkar. The lift was out of order.",
+   "At twelve, Aisha offered to help in the kitchen. “Shall I put these plates away?” she asked. It was the first time she had sat down in three hours, and washing plates sounded like a holiday.",
+   "At four, the last box was upstairs. All three of them were lying on the floor, because the sofa was full of boxes.",
+   "“Can I ask you one more thing?” said Omkar.",
+   "Nobody moved. “You can ask,” said Rohan to the ceiling.",
+   "“Could somebody get up and open the window?”",
+   "There was a long, friendly silence. “Would tomorrow be better?” said Aisha."
+  ],
+  "gloss": [
+   [
+    "because he had asked so nicely",
+    "त्याने इतकं छान विचारलं होतं म्हणून"
+   ],
+   [
+    "The lift was out of order",
+    "लिफ्ट बंद होती"
+   ],
+   [
+    "sounded like a holiday",
+    "सुट्टीसारखं वाटलं"
+   ],
+   [
+    "There was a long, friendly silence",
+    "सगळे बराच वेळ शांत राहिले, पण प्रेमाने"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why did Rohan and Aisha say yes so quickly?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Omkar offered them a holiday.",
+      "reason": "“A holiday” is how **washing plates** felt later."
+     },
+     {
+      "text": "Omkar made the favour sound small.",
+      "reason": "**“Five minutes”** and “one small cupboard”, with a soft “could you”."
+     },
+     {
+      "text": "They wanted to see the new flat.",
+      "reason": "The story **doesn’t say** that."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Aisha says, “Shall I put these plates away?” What is she doing?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "asking for permission",
+      "reason": "That would be **“Can I”** or “May I”."
+     },
+     {
+      "text": "offering to help",
+      "reason": "“Shall I” is **for the other person**."
+     },
+     {
+      "text": "asking about a habit",
+      "reason": "That would be **“Do you”**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does Aisha mean by “Would tomorrow be better?”",
+    "correct": 0,
+    "options": [
+     {
+      "text": "She isn’t going to get up now.",
+      "reason": "It’s **a very polite no**."
+     },
+     {
+      "text": "She thinks that the window is broken.",
+      "reason": "They’re simply **too tired**."
+     },
+     {
+      "text": "She’s free tomorrow morning.",
+      "reason": "Nobody asked **about her plans**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "ओमकारने अख्खा दिवस गोड बोलून सगळ्यांकडून कामं करून घेतली. शेवटी आयेशा त्याच्याच **नम्र इंग्रजीत नाही म्हणते**: “Would tomorrow be better?” ती चिडलीये, पण **वाक्य मात्र अगदी सभ्य आहे**!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "out of order",
+    "mr": "बंद पडलेलं",
+    "pair": "बंद can mean closed or not working. A machine is “out of order”. A shop is “closed”.",
+    "place": "the lesson",
+    "seen": "out of order",
+    "example": "The ATM is out of order."
+   },
+   {
+    "en": "put something away",
+    "mr": "जागेवर ठेवणं",
+    "pair": "ठेवणं is “put”, and जागेवर becomes “away”: back in its own place.",
+    "place": "the lesson",
+    "seen": "put these plates away",
+    "example": "Please put your shoes away."
+   },
+   {
+    "en": "the first time",
+    "mr": "पहिल्यांदा",
+    "pair": "पहिल्यांदा is one word. In English, “it’s the first time” is followed by “have” or “had”.",
+    "place": "the lesson",
+    "seen": "the first time she had",
+    "example": "It’s the first time I’ve seen snow."
+   },
+   {
+    "en": "offer to help",
+    "mr": "मदत करायला तयार होणं",
+    "pair": "“Offer” takes “to” and the action.",
+    "place": "the lesson",
+    "seen": "offered to help",
+    "example": "He offered to drive."
+   },
+   {
+    "en": "lie on the floor",
+    "mr": "जमिनीवर पडून राहणं",
+    "pair": "पडणं is “fall”, but पडून राहणं is “lie”. The “-ing” form is “lying”.",
+    "place": "the lesson",
+    "seen": "lying on the floor",
+    "example": "Stop lying on the sofa and help me."
+   },
+   {
+    "en": "ask nicely",
+    "mr": "छान विचारणं",
+    "pair": "“Nicely” tells us how somebody asked, so it has “-ly”.",
+    "place": "the lesson",
+    "seen": "asked so nicely",
+    "example": "If you ask nicely, she’ll say yes."
+   },
+   {
+    "en": "one more thing",
+    "mr": "अजून एक गोष्ट",
+    "pair": "अजून एक is “one more”. You can also say “another thing”.",
+    "place": "the lesson",
+    "seen": "one more thing",
+    "example": "One more thing: bring your charger."
+   },
+   {
+    "en": "full of",
+    "mr": "-ने भरलेलं",
+    "pair": "-ने leads us to “full with”. In English, it’s “full of”.",
+    "place": "the lesson",
+    "seen": "full of boxes",
+    "example": "The train was full of students."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "The bag was full with books.",
+    "accepted": [
+     "The bag was full of books."
+    ],
+    "reason": "-ने भरलेलं is **“full of”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Your office printer isn’t working. What do you write on it?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Out of order",
+      "reason": "A machine that doesn’t work is **“out of order”**."
+     },
+     {
+      "text": "Out of work",
+      "reason": "A person without a job is **“out of work”**."
+     },
+     {
+      "text": "Closed",
+      "reason": "A shop or a bank is **“closed”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "कृपया कप जागेवर ठेव.",
+    "quoteMr": true,
+    "accepted": [
+     "Please put the cup away.",
+     "Please put the cups away.",
+     "Please put away the cup.",
+     "Please put away the cups.",
+     "Put the cup away, please.",
+     "Put the cups away, please.",
+     "Could you put the cup away, please?",
+     "Could you put the cups away, please?",
+     "Can you put the cup away, please?",
+     "Can you put the cups away, please?",
+     "Could you please put the cup away?",
+     "Could you please put the cups away?",
+     "Can you please put the cup away?",
+     "Can you please put the cups away?"
+    ],
+    "reason": "जागेवर ठेवणं is **“put away”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "One favour, one offer",
+  "art": "clip",
+  "lead": "Think of two people: one who can help you, and one whom you can help.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Ask a senior or a teacher for one small favour, in one sentence. Then offer something to a friend.",
+    "model": [
+     "Could you look at my first page when you have ten minutes, or would next week be better?",
+     "Shall I bring my notes tomorrow?"
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Ask a colleague for one small favour, in one sentence. Then offer something to someone in your team.",
+    "model": [
+     "Would you mind checking these figures before lunch?",
+     "Shall I call the client, so that you can finish the slides?"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "मागताना: Could you.",
+    "The favour: “Could you” or “Would you mind” and “-ing”."
+   ],
+   [
+    "देऊ करताना: Shall I.",
+    "The offer: “Shall I”."
+   ]
+  ],
+  "checks": [
+   "The favour says exactly what you want.",
+   "After “Would you mind”, there’s an “-ing”.",
+   "The offer begins with “Shall I”, because it’s for them."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Would you mind to speak louder?",
+   "accepted": [
+    "Would you mind speaking louder?",
+    "Would you mind speaking a little louder?",
+    "Could you speak louder?",
+    "Would you speak louder?"
+   ],
+   "reason": "After “mind”, **“-ing”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The person next to you is cold, and the window is open. What do you say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "Shall I close the window?",
+     "reason": "It’s **for them**, so you offer."
+    },
+    {
+     "text": "Do I close the window?",
+     "reason": "This asks about **a habit**, not about now."
+    },
+    {
+     "text": "Would I close the window?",
+     "reason": "“Would I” asks **what you would do** in some other situation."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी इथे गाडी लावू का?",
+   "quoteMr": true,
+   "accepted": [
+    "Can I park here?",
+    "Can I park my car here?",
+    "Can I park the car here?",
+    "Could I park here?",
+    "Could I park my car here?",
+    "Could I park the car here?",
+    "May I park here?",
+    "May I park my car here?",
+    "May I park the car here?",
+    "Is it OK if I park here?",
+    "Is it OK if I park my car here?",
+    "Is it all right if I park here?",
+    "Is it all right if I park my car here?",
+    "Is it okay if I park here?",
+    "Is it okay if I park my car here?",
+    "Is it OK to park here?",
+    "Is it all right to park here?",
+    "Is it okay to park here?"
+   ],
+   "reason": "It’s **for you**, so you ask for permission: “Can I park here?”"
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "When I was a boy, we use to play cricket here.",
+   "accepted": [
+    "When I was a boy, we used to play cricket here.",
+    "When I was a boy, we would play cricket here.",
+    "When I was a boy, we played cricket here."
+   ],
+   "reason": "From lesson 11: **“used to”**, with its “d”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तू किती वेळापासून थांबलायस?",
+   "quoteMr": true,
+   "parts": [
+    "been",
+    "have",
+    "waiting",
+    "how long",
+    "you"
+   ],
+   "accepted": [
+    "How long have you been waiting?"
+   ],
+   "reason": "From lesson 8: the whole time until now is **“have you been waiting”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "could",
+    "ask": "मला मदत कराल का? Which word makes the English soft, and where does it go?",
+    "answer": "“Could”, and it goes first: Could you help me?",
+    "mr": "“कराल” म्हणजे “could”."
+   },
+   {
+    "id": "r2",
+    "idea": "shall",
+    "ask": "मी दार उघडू का? When is it “Can I”, and when is it “Shall I”?",
+    "answer": "“Can I” when it’s for me. “Shall I” when it’s for you.",
+    "mr": "माझ्यासाठी: Can I. तुमच्यासाठी: Shall I."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say बंद पडलेलं, जागेवर ठेवणं and अजून एक गोष्ट? Use each in a sentence of your own.",
+    "answer": "Out of order, put away and one more thing. For example: “The lift is out of order. One more thing: could you put the ladder away?”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी तुमच्यासाठी टॅक्सी बोलावू का?",
+    "quoteMr": true,
+    "accepted": [
+     "Shall I call a taxi for you?",
+     "Shall I call a taxi?",
+     "Shall I call a cab for you?",
+     "Shall I call a cab?",
+     "Shall I call you a taxi for you?",
+     "Shall I call you a taxi?",
+     "Shall I call you a cab for you?",
+     "Shall I call you a cab?",
+     "Shall I get a taxi for you?",
+     "Shall I get a taxi?",
+     "Shall I get a cab for you?",
+     "Shall I get a cab?",
+     "Shall I get you a taxi for you?",
+     "Shall I get you a taxi?",
+     "Shall I get you a cab for you?",
+     "Shall I get you a cab?",
+     "Shall I book a taxi for you?",
+     "Shall I book a taxi?",
+     "Shall I book a cab for you?",
+     "Shall I book a cab?",
+     "Shall I book you a taxi for you?",
+     "Shall I book you a taxi?",
+     "Shall I book you a cab for you?",
+     "Shall I book you a cab?",
+     "Do you want me to call a taxi for you?",
+     "Do you want me to call a taxi?",
+     "Do you want me to call a cab for you?",
+     "Do you want me to call a cab?",
+     "Do you want me to call you a taxi for you?",
+     "Do you want me to call you a taxi?",
+     "Do you want me to call you a cab for you?",
+     "Do you want me to call you a cab?",
+     "Do you want me to get a taxi for you?",
+     "Do you want me to get a taxi?",
+     "Do you want me to get a cab for you?",
+     "Do you want me to get a cab?",
+     "Do you want me to get you a taxi for you?",
+     "Do you want me to get you a taxi?",
+     "Do you want me to get you a cab for you?",
+     "Do you want me to get you a cab?",
+     "Do you want me to book a taxi for you?",
+     "Do you want me to book a taxi?",
+     "Do you want me to book a cab for you?",
+     "Do you want me to book a cab?",
+     "Do you want me to book you a taxi for you?",
+     "Do you want me to book you a taxi?",
+     "Do you want me to book you a cab for you?",
+     "Do you want me to book you a cab?",
+     "Should I call a taxi for you?",
+     "Should I call a taxi?",
+     "Should I call a cab for you?",
+     "Should I call a cab?",
+     "Should I call you a taxi for you?",
+     "Should I call you a taxi?",
+     "Should I call you a cab for you?",
+     "Should I call you a cab?",
+     "Should I get a taxi for you?",
+     "Should I get a taxi?",
+     "Should I get a cab for you?",
+     "Should I get a cab?",
+     "Should I get you a taxi for you?",
+     "Should I get you a taxi?",
+     "Should I get you a cab for you?",
+     "Should I get you a cab?",
+     "Should I book a taxi for you?",
+     "Should I book a taxi?",
+     "Should I book a cab for you?",
+     "Should I book a cab?",
+     "Should I book you a taxi for you?",
+     "Should I book you a taxi?",
+     "Should I book you a cab for you?",
+     "Should I book you a cab?",
+     "Would you like me to call a taxi for you?",
+     "Would you like me to call a taxi?",
+     "Would you like me to call a cab for you?",
+     "Would you like me to call a cab?",
+     "Would you like me to call you a taxi for you?",
+     "Would you like me to call you a taxi?",
+     "Would you like me to call you a cab for you?",
+     "Would you like me to call you a cab?",
+     "Would you like me to get a taxi for you?",
+     "Would you like me to get a taxi?",
+     "Would you like me to get a cab for you?",
+     "Would you like me to get a cab?",
+     "Would you like me to get you a taxi for you?",
+     "Would you like me to get you a taxi?",
+     "Would you like me to get you a cab for you?",
+     "Would you like me to get you a cab?",
+     "Would you like me to book a taxi for you?",
+     "Would you like me to book a taxi?",
+     "Would you like me to book a cab for you?",
+     "Would you like me to book a cab?",
+     "Would you like me to book you a taxi for you?",
+     "Would you like me to book you a taxi?",
+     "Would you like me to book you a cab for you?",
+     "Would you like me to book you a cab?",
+     "Can I call you a taxi?",
+     "Can I call you a cab?",
+     "Can I get you a taxi?",
+     "Can I get you a cab?",
+     "Can I book you a taxi?",
+     "Can I book you a cab?"
+    ],
+    "reason": "तुमच्यासाठी shows that you’re **offering**: “Shall I”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "You can please repeat the last part?",
+    "accepted": [
+     "Could you please repeat the last part?",
+     "Can you please repeat the last part?",
+     "Could you repeat the last part, please?",
+     "Can you repeat the last part, please?",
+     "Could you repeat the last part?"
+    ],
+    "reason": "In a question, **“could”** goes before “you”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Someone asks, “Would you mind moving your bag?” You’re happy to do it. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Yes, of course.",
+      "reason": "This says that **you do mind**. People will understand, but it’s confusing."
+     },
+     {
+      "text": "Not at all.",
+      "reason": "“Mind” is about **objecting**, so “not at all” means “I’m happy to”."
+     },
+     {
+      "text": "Yes, I’d mind.",
+      "reason": "Now you’ve **refused**!"
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तुझी छत्री घेऊ का?",
+    "quoteMr": true,
+    "parts": [
+     "umbrella",
+     "I",
+     "your",
+     "can",
+     "borrow"
+    ],
+    "accepted": [
+     "Can I borrow your umbrella?"
+    ],
+    "reason": "It’s **for you**, so “Can I”. You’ll give it back, so “borrow”."
+   }
+  ]
+ }
+}

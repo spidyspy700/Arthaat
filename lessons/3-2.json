@@ -1,0 +1,1042 @@
+{
+ "id": "3-2",
+ "chapter": 3,
+ "title": "Advice, rules and “don’t have to”",
+ "titleMr": "हवं, लागेल आणि गरज नाही",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "clinic",
+  "lead": "घ्यायला हवी, भरावा लागेल, गरज नाही: Marathi says these with three different endings. English says them with three small words. If you mix them up, advice can sound like an order.",
+  "hook": {
+   "mr": "उद्या यायची गरज नाही.",
+   "options": [
+    "You must not come tomorrow.",
+    "You don’t have to come tomorrow."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "उद्या",
+     "यायची",
+     "गरज नाही"
+    ],
+    "en": [
+     "You",
+     "don’t have to",
+     "come",
+     "tomorrow"
+    ],
+    "pairs": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "“गरज नाही” म्हणजे आलात तरी चालेल, नाही आलात तरी चालेल. **“Must not” म्हणजे येऊच नका!** एका शब्दाने मदत करणारं वाक्य मनाई होतं."
+  },
+  "can": [
+   {
+    "idea": "should",
+    "mark": "should",
+    "en": "Good advice: “should”",
+    "mr": "चांगला सल्ला: “should”"
+   },
+   {
+    "idea": "haveto",
+    "mark": "have to",
+    "en": "No choice: “have to”",
+    "mr": "पर्याय नाही: “have to”"
+   },
+   {
+    "idea": "noneed",
+    "mark": "don’t have to",
+    "en": "“Don’t have to” or “mustn’t”",
+    "mr": "गरज नाही, की करूच नको?"
+   }
+  ],
+  "build": {
+   "en": "You don’t have to pay today, but you mustn’t lose this receipt.",
+   "mr": "तुला आज पैसे द्यायची गरज नाही, पण ही पावती हरवू नकोस."
+  }
+ },
+ "ideas": [
+  {
+   "id": "should",
+   "menu": "Good advice",
+   "title": "Good advice: “should”",
+   "titleMr": "चांगला सल्ला: “should”",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "You should to drink more water.",
+     "right": "You should drink more water.",
+     "why": "After “should”, there’s **no “to”**.",
+     "mr": "तू जास्त पाणी प्यायला हवंस."
+    },
+    {
+     "wrong": "He shoulds call his mother.",
+     "right": "He should call his mother.",
+     "why": "“Should” **never takes an “s”**, and neither does the action after it.",
+     "mr": "त्याने आईला फोन करायला हवा."
+    },
+    {
+     "wrong": "You should must try this restaurant!",
+     "right": "You really should try this restaurant!",
+     "why": "**One of them is enough**. To make it stronger, add “really”.",
+     "mr": "तू हे हॉटेल नक्की करून बघ!",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "You should rest.",
+     "mr": "तू विश्रांती घ्यायला हवीस."
+    },
+    {
+     "en": "You should rest for a day or two.",
+     "add": "for a day or two",
+     "note": "दोन-एक दिवस: “a day or two” sounds **less strict** than “two days”.",
+     "mr": "तू एक-दोन दिवस विश्रांती घ्यायला हवीस."
+    },
+    {
+     "en": "I think you should rest for a day or two.",
+     "add": "I think",
+     "note": "“I think” turns advice into **an opinion**, so it’s easier to accept.",
+     "mr": "मला वाटतं, तू एक-दोन दिवस विश्रांती घ्यायला हवीस."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Your friend works until midnight every day and looks ill. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I think you should slow down.",
+       "reason": "It’s **advice**, and “I think” makes it kind."
+      },
+      {
+       "text": "I think you should slowing down.",
+       "reason": "After “should”, the **short form**: “slow”."
+      },
+      {
+       "text": "I think you should to slow down.",
+       "reason": "After “should”, **no “to”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तिने त्यांची माफी मागायला हवी.",
+     "quoteMr": true,
+     "parts": [
+      "should",
+      "apologise",
+      "to them",
+      "she"
+     ],
+     "accepted": [
+      "She should apologise to them."
+     ],
+     "reason": "मागायला हवी is **“should”**. And माफी मागणं is one word: “apologise”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "He should to see a dentist.",
+     "accepted": [
+      "He should see a dentist.",
+      "He ought to see a dentist."
+     ],
+     "reason": "**No “to”** after “should”. “Ought to” does have one."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तू तिला खरं सांगायला हवंस.",
+     "quoteMr": true,
+     "accepted": [
+      "You should tell her the truth.",
+      "I think you should tell her the truth.",
+      "You ought to tell her the truth."
+     ],
+     "reason": "सांगायला हवं is **“should tell”**, and the person comes straight after “tell”."
+    }
+   ],
+   "model": {
+    "mr": "तू विश्रांती घ्यायला हवीस.",
+    "en": "You should rest.",
+    "notice": "It’s **advice**. The person can still say no."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तू",
+      "विश्रांती घ्यायला",
+      "हवीस"
+     ],
+     "en": [
+      "You",
+      "should",
+      "rest"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“घ्यायला हवी” म्हणजे **माझ्या मते हे चांगलं आहे**, पण निर्णय तुझा आहे. इंग्रजीत त्यासाठी “should”. त्याच्या नंतर क्रिया **साध्या रूपात** येते: should rest, “should to rest” नाही.",
+    "en": "Use **“should”** for advice and for what you think is right. After it comes the **short form**, with no “to”. To sound softer, begin with “I think” or “Maybe”."
+   },
+   "takeaway": [
+    "घ्यायला हवी? Should rest.",
+    "सल्ला? “should”, आणि मग साधी क्रिया."
+   ]
+  },
+  {
+   "id": "haveto",
+   "menu": "No choice",
+   "title": "No choice: “have to”",
+   "titleMr": "पर्याय नाही: “have to”",
+   "art": "paper",
+   "avoid": [
+    {
+     "wrong": "I must to go now.",
+     "right": "I must go now.",
+     "why": "After “must”, **no “to”**. After “have”, there is one: “have to go”.",
+     "mr": "मला आता जायलाच हवं."
+    },
+    {
+     "wrong": "She have to work on Sundays.",
+     "right": "She has to work on Sundays.",
+     "why": "One person: **“has to”**, as in lesson 5.",
+     "mr": "तिला रविवारी काम करावं लागतं."
+    },
+    {
+     "wrong": "I had to went home early.",
+     "right": "I had to go home early.",
+     "why": "“Had” already shows the past, so the action stays **short: “go”**.",
+     "mr": "मला लवकर घरी जावं लागलं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We’ll have to fill in the form today.",
+     "mr": "आपल्याला आज फॉर्म भरावा लागेल."
+    },
+    {
+     "en": "We’ll have to fill in the form today because the office is closed tomorrow.",
+     "add": "because the office is closed tomorrow",
+     "note": "The reason shows **why there’s no choice**.",
+     "mr": "आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे."
+    },
+    {
+     "en": "We’ll have to fill in the form today because the office is closed tomorrow and Friday is the last day.",
+     "add": "and Friday is the last day",
+     "note": "**One rule, two reasons**. Each is a full little sentence.",
+     "mr": "आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे आणि शुक्रवार शेवटचा दिवस आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "The last bus leaves at nine, and it’s ten to nine. What do you tell your friends?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I have to go now.",
+       "reason": "**The bus decides**, not you."
+      },
+      {
+       "text": "I’m have to go now.",
+       "reason": "“I’m” can’t stand beside **“have”**."
+      },
+      {
+       "text": "I have going now.",
+       "reason": "After “have to”, the **short form: “go”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आम्हाला दोन तास थांबावं लागलं.",
+     "quoteMr": true,
+     "parts": [
+      "had to",
+      "for two hours",
+      "wait",
+      "we"
+     ],
+     "accepted": [
+      "We had to wait for two hours.",
+      "For two hours, we had to wait."
+     ],
+     "reason": "लागलं is the past: **“had to wait”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "My sister have to leave at five tomorrow.",
+     "accepted": [
+      "My sister has to leave at five tomorrow.",
+      "My sister will have to leave at five tomorrow."
+     ],
+     "reason": "One person: **“has to”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला उद्या लवकर उठावं लागेल.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ll have to get up early tomorrow.",
+      "I’ll have to wake up early tomorrow.",
+      "I will have to get up early tomorrow.",
+      "I will have to wake up early tomorrow.",
+      "Tomorrow, I’ll have to get up early.",
+      "Tomorrow, I’ll have to wake up early.",
+      "I have to get up early tomorrow.",
+      "I have to wake up early tomorrow.",
+      "I’ve got to get up early tomorrow.",
+      "I’ve got to wake up early tomorrow."
+     ],
+     "reason": "लागेल is **“will have to”**. “I have to” also works for tomorrow."
+    }
+   ],
+   "model": {
+    "mr": "आपल्याला आज फॉर्म भरावा लागेल.",
+    "en": "We’ll have to fill in the form today.",
+    "notice": "लागेल: somebody else made the rule, so **there’s no choice**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आपल्याला",
+      "आज",
+      "फॉर्म",
+      "भरावा",
+      "लागेल"
+     ],
+     "en": [
+      "We’ll",
+      "have to",
+      "fill in",
+      "the form",
+      "today"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“भरायला हवा” हा सल्ला आहे, पण **“भरावा लागेल” म्हणजे पर्याय नाही**. इंग्रजीत त्यासाठी “have to”. पुढची गोष्ट असेल तर “will have to”, आणि मागची असेल तर **“had to”**: भरावा लागला.",
+    "en": "Use **“have to”** when the situation or a rule decides. “Must” is as strong, but it usually sounds like a notice, or like the speaker’s own order: You must wear a helmet. The past of both is **“had to”**."
+   },
+   "takeaway": [
+    "लागेल? “Will have to”. लागलं? “Had to”.",
+    "लागेल: will have to. लागलं: had to."
+   ]
+  },
+  {
+   "id": "noneed",
+   "menu": "Free to choose, or not allowed",
+   "title": "“Don’t have to” or “mustn’t”",
+   "titleMr": "गरज नाही, की करूच नको?",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "You haven’t to bring anything.",
+     "right": "You don’t have to bring anything.",
+     "why": "“Have to” makes its “no” with **“don’t”**, like any other action.",
+     "mr": "काही आणायची गरज नाही."
+    },
+    {
+     "wrong": "He don’t have to know.",
+     "right": "He doesn’t have to know.",
+     "why": "One person: **“doesn’t”**. Then “have” loses its “s”.",
+     "mr": "त्याला कळायची गरज नाही."
+    },
+    {
+     "wrong": "You must not worry, everything is fine.",
+     "right": "You don’t need to worry. Everything’s fine.",
+     "why": "“Must not” sounds like **a rule against worrying**. “Don’t worry” is friendly too.",
+     "mr": "काळजी करायची गरज नाही, सगळं ठीक आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "You don’t have to pay.",
+     "mr": "तुला पैसे द्यायची गरज नाही."
+    },
+    {
+     "en": "You don’t have to pay today.",
+     "add": "today",
+     "note": "It’s free of pressure **for now**. The time comes last.",
+     "mr": "तुला आज पैसे द्यायची गरज नाही."
+    },
+    {
+     "en": "You don’t have to pay today, but you mustn’t lose this receipt.",
+     "add": "but you mustn’t lose this receipt",
+     "note": "First **freedom**, and then **a clear “don’t”**.",
+     "mr": "तुला आज पैसे द्यायची गरज नाही, पण ही पावती हरवू नकोस."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "The museum is free on Sundays. What do you tell a visitor?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "You mustn’t buy a ticket.",
+       "reason": "This says that buying one is **not allowed**."
+      },
+      {
+       "text": "You haven’t to buy a ticket.",
+       "reason": "“Have to” needs **“don’t”**."
+      },
+      {
+       "text": "You don’t have to buy a ticket.",
+       "reason": "There’s **no need**, because it’s free."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तुला आत्ताच ठरवायची गरज नाही.",
+     "quoteMr": true,
+     "parts": [
+      "don’t have to",
+      "right now",
+      "you",
+      "decide"
+     ],
+     "accepted": [
+      "You don’t have to decide right now."
+     ],
+     "reason": "गरज नाही gives **freedom**: “don’t have to”."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "You don’t have to smoke here. It’s a hospital.",
+     "accepted": [
+      "You mustn’t smoke here. It’s a hospital.",
+      "You must not smoke here. It’s a hospital.",
+      "You can’t smoke here. It’s a hospital.",
+      "You aren’t allowed to smoke here. It’s a hospital."
+     ],
+     "reason": "In a hospital, it’s **not allowed**: “mustn’t” or “can’t”."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "सोमवारी यायची गरज नाही. सुट्टी आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "You don’t have to come on Monday. It’s a holiday.",
+      "You don’t need to come on Monday. It’s a holiday.",
+      "You needn’t come on Monday. It’s a holiday.",
+      "You don’t have to come on Monday, it’s a holiday.",
+      "You don’t need to come on Monday, it’s a holiday.",
+      "You don’t have to come on Monday because it’s a holiday.",
+      "You don’t need to come on Monday because it’s a holiday.",
+      "There’s no need to come on Monday. It’s a holiday."
+     ],
+     "reason": "गरज नाही is **“don’t have to”**. And from lesson 2, the day is “it”."
+    }
+   ],
+   "model": {
+    "mr": "तुला पैसे द्यायची गरज नाही.",
+    "en": "You don’t have to pay.",
+    "notice": "गरज नाही: it isn’t needed, but you **may** if you like."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तुला",
+      "पैसे द्यायची",
+      "गरज",
+      "नाही"
+     ],
+     "en": [
+      "You",
+      "don’t have to",
+      "pay"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“गरज नाही” आणि “करू नकोस” यांत खूप फरक आहे: **गरज नाही म्हणजे “don’t have to”**, आणि **अजिबात करू नकोस म्हणजे “mustn’t”**. “Must” आणि “have to” जवळचे आहेत, पण “not” लागलं की ते **एकदम वेगळे** होतात.",
+    "en": "**“Don’t have to”** gives freedom: You don’t have to dress up. **“Mustn’t”** takes it away: You mustn’t touch that wire. “You needn’t come” is another way to say that there’s no need."
+   },
+   "takeaway": [
+    "गरज नाही: “don’t have to”. करूच नको: “mustn’t”.",
+    "गरज नाही: don’t have to. मनाई: mustn’t."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: one laddoo a week",
+  "title": "One laddoo a week",
+  "art": "cake",
+  "lead": "Mr Kulkarni is a careful man, and he likes clear rules.",
+  "story": [
+   "Mr Kulkarni had filled in a form with forty questions, and now the doctor was reading it. “You should walk every day,” she said.",
+   "“I walk every day,” said Mr Kulkarni.",
+   "“Very good. Where do you go?”",
+   "“To the sweet shop.”",
+   "The doctor put down her pen. “Mr Kulkarni, you have to take these tablets every morning, and you mustn’t skip breakfast. You should sleep for seven hours. And you should eat fewer sweets.”",
+   "Mr Kulkarni looked so sad that she felt sorry for him. “You don’t have to give them up completely,” she added. “You can have one laddoo a week.”",
+   "He sat up straight. This was a rule, and he respected rules. “Which day, doctor?”",
+   "“You don’t have to fix the day.”",
+   "“And the size?” he asked. “Do I have to decide that here?”",
+   "The doctor looked at him for a moment. “A normal laddoo, Mr Kulkarni.”",
+   "The next week, he came in with a large box, and put it on her desk with great care. Inside, there was one laddoo. It was as big as a coconut.",
+   "“My wife made it,” he said proudly. “She says it’s normal in her family.”"
+  ],
+  "gloss": [
+   [
+    "you mustn’t skip breakfast",
+    "नाश्ता चुकवायचा नाही"
+   ],
+   [
+    "give them up completely",
+    "पूर्ण सोडून देणं"
+   ],
+   [
+    "with great care",
+    "अगदी जपून"
+   ],
+   [
+    "as big as a coconut",
+    "नारळाएवढा"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Which one can Mr Kulkarni choose for himself?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "the day for his laddoo",
+      "reason": "“You **don’t have to** fix the day.”"
+     },
+     {
+      "text": "whether to take the tablets",
+      "reason": "“You **have to** take these tablets.”"
+     },
+     {
+      "text": "whether to skip breakfast",
+      "reason": "“You **mustn’t** skip breakfast.”"
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why does he ask about the size?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He’s worried about the price of laddoos.",
+      "reason": "Nobody **mentions money**."
+     },
+     {
+      "text": "He’s looking for a gap in the rule.",
+      "reason": "One laddoo is the rule, but **nobody said how big**."
+     },
+     {
+      "text": "He wants to lose weight.",
+      "reason": "Then he **wouldn’t bring** a laddoo like a coconut."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "“You should eat fewer sweets.” How strong is this?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It’s good advice.",
+      "reason": "“Should” is **advice**, and he treats it like that."
+     },
+     {
+      "text": "It’s a strict rule.",
+      "reason": "That would be **“must”** or “have to”."
+     },
+     {
+      "text": "It’s an offer of help.",
+      "reason": "That would be **“Shall I”**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "डॉक्टरांचा नियम: आठवड्यात **एकच लाडू**. कुलकर्णी नियम मोडत नाहीत. ते फक्त **नारळाएवढा एक लाडू** घेऊन येतात! नियम पाळला, पण त्याचा अर्थ मात्र आपल्या सोयीने लावला."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "fill in a form",
+    "mr": "फॉर्म भरणं",
+    "pair": "भरणं is “fill” for a bucket, and “fill in” for a form. In America, it’s “fill out”.",
+    "place": "the lesson",
+    "seen": "filled in a form",
+    "example": "Please fill in this form."
+   },
+   {
+    "en": "skip breakfast",
+    "mr": "नाश्ता न करणं, चुकवणं",
+    "pair": "“Skip” means that you leave something out on purpose. You can skip a class too.",
+    "place": "the lesson",
+    "seen": "skip breakfast",
+    "example": "Don’t skip lunch."
+   },
+   {
+    "en": "give something up",
+    "mr": "सोडून देणं",
+    "pair": "सोडणं is “leave” for a place, but “give up” for a habit.",
+    "place": "the lesson",
+    "seen": "give them up",
+    "example": "He gave up smoking last year."
+   },
+   {
+    "en": "feel sorry for someone",
+    "mr": "-बद्दल वाईट वाटणं",
+    "pair": "वाईट वाटणं becomes “feel sorry”, with “for” and the person.",
+    "place": "the lesson",
+    "seen": "she felt sorry for him",
+    "example": "I feel sorry for his neighbours."
+   },
+   {
+    "en": "take a tablet",
+    "mr": "गोळी घेणं",
+    "pair": "घेणं is “take” for medicine, but “have” for tea and food.",
+    "place": "the lesson",
+    "seen": "take these tablets",
+    "example": "Take this tablet after dinner."
+   },
+   {
+    "en": "fewer sweets",
+    "mr": "कमी गोड",
+    "pair": "कमी is “fewer” for things you can count, and “less” for things you can’t: fewer sweets, less sugar.",
+    "place": "the lesson",
+    "seen": "fewer sweets",
+    "example": "We need fewer meetings."
+   },
+   {
+    "en": "as big as",
+    "mr": "-एवढा मोठा",
+    "pair": "-एवढा becomes “as big as”, with “as” on both sides.",
+    "place": "the lesson",
+    "seen": "as big as a coconut",
+    "example": "Their kitchen is as big as our flat."
+   },
+   {
+    "en": "put down a pen",
+    "mr": "पेन खाली ठेवणं",
+    "pair": "खाली is one small word here: “down”.",
+    "place": "the lesson",
+    "seen": "put down her pen",
+    "example": "Put down your phone and listen."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "त्याने साखर सोडून दिलीये.",
+    "quoteMr": true,
+    "accepted": [
+     "He has given up sugar.",
+     "He’s given up sugar.",
+     "He has given sugar up.",
+     "He has stopped eating sugar.",
+     "He has stopped taking sugar.",
+     "He has stopped having sugar."
+    ],
+    "reason": "सोडून देणं is **“give up”** for a habit. दिलीये is the result now, so “has given up”."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Which sentence is correct?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "My room is as big as a lift.",
+      "reason": "**“As” goes on both sides** of “big”."
+     },
+     {
+      "text": "My room is big as like a lift.",
+      "reason": "Use the pair **“as big as”**."
+     },
+     {
+      "text": "My room is as big like a small lift.",
+      "reason": "After “as big”, it’s **“as”**, not “like”."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "There are less cars on Sundays.",
+    "accepted": [
+     "There are fewer cars on Sundays."
+    ],
+    "reason": "You can **count** cars, so “fewer”."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Advice and rules",
+  "art": "bubble",
+  "lead": "You explain rules more often than you think: to a new student, a guest or a younger cousin.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "A junior is starting at your college. Write three short sentences: one piece of advice, one thing they have to do, and one thing they don’t have to do.",
+    "model": [
+     "You should make friends with the librarian in the first week.",
+     "You have to submit your photo by Friday.",
+     "You don’t have to buy every book on the list, whatever they tell you."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "A new colleague joins on Monday. Write three short sentences: one piece of advice, one thing they have to do, and one thing they don’t have to do.",
+    "model": [
+     "You should have lunch with the team on your first day.",
+     "You have to wear your badge in the building.",
+     "You don’t have to laugh at the manager’s jokes, but it helps."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "सल्ला: should.",
+    "Advice: “should”."
+   ],
+   [
+    "पर्याय नाही: have to.",
+    "No choice: “have to”."
+   ],
+   [
+    "गरज नाही: don’t have to.",
+    "Freedom: “don’t have to”."
+   ]
+  ],
+  "checks": [
+   "After “should”, there’s no “to”.",
+   "“Has to” goes with he, she or one person.",
+   "You’ve used “don’t have to” for something that’s free, not for something that’s forbidden."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "You should to back up your files every week.",
+   "accepted": [
+    "You should back up your files every week.",
+    "You ought to back up your files every week."
+   ],
+   "reason": "After “should”, **no “to”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "There’s a dangerous wire on the floor. What do you tell a child?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "You mustn’t touch that.",
+     "reason": "It’s **not allowed**, because it’s dangerous."
+    },
+    {
+     "text": "You haven’t to touch that.",
+     "reason": "This isn’t how “have to” makes its **“no”**."
+    },
+    {
+     "text": "You don’t have to touch that.",
+     "reason": "This only says that there’s **no need**. The child might still try."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्हाला शेवटी टॅक्सी करावी लागली.",
+   "quoteMr": true,
+   "accepted": [
+    "In the end, we had to take a taxi.",
+    "In the end, we had to take a cab.",
+    "In the end, we had to get a taxi.",
+    "In the end, we had to get a cab.",
+    "In the end, we had to hire a taxi.",
+    "In the end, we had to hire a cab.",
+    "In the end, we had to book a taxi.",
+    "In the end, we had to book a cab.",
+    "In the end, we had to call a taxi.",
+    "In the end, we had to call a cab.",
+    "We had to take a taxi in the end.",
+    "We had to take a cab in the end.",
+    "We had to get a taxi in the end.",
+    "We had to get a cab in the end.",
+    "We had to hire a taxi in the end.",
+    "We had to hire a cab in the end.",
+    "We had to book a taxi in the end.",
+    "We had to book a cab in the end.",
+    "We had to call a taxi in the end.",
+    "We had to call a cab in the end.",
+    "Finally, we had to take a taxi.",
+    "Finally, we had to take a cab.",
+    "Finally, we had to get a taxi.",
+    "Finally, we had to get a cab.",
+    "Finally, we had to hire a taxi.",
+    "Finally, we had to hire a cab.",
+    "Finally, we had to book a taxi.",
+    "Finally, we had to book a cab.",
+    "Finally, we had to call a taxi.",
+    "Finally, we had to call a cab.",
+    "At last, we had to take a taxi.",
+    "At last, we had to take a cab.",
+    "At last, we had to get a taxi.",
+    "At last, we had to get a cab.",
+    "We finally had to take a taxi.",
+    "We finally had to take a cab.",
+    "We finally had to get a taxi.",
+    "We finally had to get a cab.",
+    "We finally had to hire a taxi.",
+    "We finally had to hire a cab.",
+    "We finally had to book a taxi.",
+    "We finally had to book a cab.",
+    "We finally had to call a taxi.",
+    "We finally had to call a cab."
+   ],
+   "reason": "करावी लागली is **“had to”**, and then the short form."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Would you mind to wait for five minutes?",
+   "accepted": [
+    "Would you mind waiting for five minutes?",
+    "Could you wait for five minutes?",
+    "Would you wait for five minutes?",
+    "Would you mind waiting five minutes?"
+   ],
+   "reason": "From lesson 13: after “mind”, **“-ing”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी तिथे गेलो, तेव्हा ती फोनवर बोलत होती.",
+   "quoteMr": true,
+   "parts": [
+    "on the phone",
+    "she",
+    "was talking",
+    "when I got there"
+   ],
+   "accepted": [
+    "When I got there, she was talking on the phone.",
+    "She was talking on the phone when I got there."
+   ],
+   "reason": "From lesson 11: talking is **the scene**, so “was talking”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "should",
+    "ask": "तू विश्रांती घ्यायला हवीस. Is it advice or a rule? How do you say it?",
+    "answer": "It’s advice: You should rest. There’s no “to” after “should”.",
+    "mr": "सल्ला: should."
+   },
+   {
+    "id": "r2",
+    "idea": "haveto",
+    "ask": "What are भरावा लागेल and भरावा लागला in English?",
+    "answer": "Will have to fill in, and had to fill in.",
+    "mr": "पर्याय नाही: have to, had to."
+   },
+   {
+    "id": "r3",
+    "idea": "noneed",
+    "ask": "What’s the difference between “You don’t have to come” and “You mustn’t come”?",
+    "answer": "The first gives freedom: come if you like. The second forbids it.",
+    "mr": "गरज नाही, आणि येऊच नको."
+   },
+   {
+    "id": "r4",
+    "idea": "words",
+    "ask": "Which word partners say सोडून देणं, फॉर्म भरणं and -बद्दल वाईट वाटणं? Use each in a sentence of your own.",
+    "answer": "Give up, fill in a form and feel sorry for. For example: “I felt sorry for him. He filled in the form four times, and then he gave up.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She doesn’t has to pay for the ticket.",
+    "accepted": [
+     "She doesn’t have to pay for the ticket.",
+     "She does not have to pay for the ticket.",
+     "She needn’t pay for the ticket."
+    ],
+    "reason": "After “doesn’t”, it’s **“have”**: the “s” is used up."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तुम्ही हेल्मेट घालायलाच हवं.",
+    "quoteMr": true,
+    "accepted": [
+     "You must wear a helmet.",
+     "You have to wear a helmet.",
+     "You’ve got to wear a helmet.",
+     "You must wear your helmet.",
+     "You have to wear your helmet."
+    ],
+    "reason": "घालायलाच, with -च, leaves **no choice**: “must” or “have to”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your friend brought a gift, though you’d said no gifts. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "You mustn’t do that!",
+      "reason": "This sounds like **a warning**."
+     },
+     {
+      "text": "You didn’t have to do that!",
+      "reason": "There was **no need**, and you’re touched. It’s a warm “thank you”."
+     },
+     {
+      "text": "You hadn’t to do that!",
+      "reason": "“Have to” makes its past “no” with **“didn’t”**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तुला त्याची मदत घ्यावी लागेल.",
+    "quoteMr": true,
+    "parts": [
+     "him",
+     "ask",
+     "will",
+     "you",
+     "have to",
+     "for help"
+    ],
+    "accepted": [
+     "You will have to ask him for help."
+    ],
+    "reason": "लागेल is **“will have to”**."
+   }
+  ]
+ }
+}

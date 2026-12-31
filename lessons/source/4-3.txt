@@ -1,0 +1,128 @@
+title Few, a few, much, many | थोडे, फारच थोडे, खूप
+scene hall
+lead थोडे लोक आले, and फारच थोडे लोक आले: you can hear the disappointment in the second one. English puts all that disappointment into one missing letter.
+hook चहात थोडीशी साखर घाल. | *Put a little sugar in the tea. | Put little sugar in the tea.
+hookloom चहात;थोडीशी;साखर;घाल > Put;a little;sugar;in the tea > 0-3 1-1! 2-2 3-0 ^1
+hookwhy "A little" म्हणजे **थोडी, पण आहे**. "Little" एकटा आला, की **जवळजवळ नाहीच** असा अर्थ होतो. साखर हवी असेल, तर "a" विसरू नका!
+
+= few | "A few" is some. "Few" is almost none. | "a few": थोडे. "few": नाहीच म्हणा. | few | badge | Some, or almost none
+m काल थोडे लोक आले. आज फारच थोडे आले. | Yesterday, a few people came. Today, few people came. | "A few" sounds **content**. "Few" sounds **sad**.
+l काल;थोडे लोक;आले;आज;फारच थोडे;आले > Yesterday;a few people;came;Today;few people;came > 0-0 1-1 2-2 3-3 4-4! 5-5 ^4
+u "थोडे" म्हटलं, की **काहीतरी आहे** असं वाटतं. "फारच थोडे" म्हटलं, की **पुरेसे नाहीत** असं वाटतं. इंग्रजीत हा फरक **"a" दाखवतं**: a few म्हणजे थोडे, few म्हणजे फारच थोडे.
+v **"A few"** counts what's there, and **"few"** counts what's missing. For things you can't count, use "a little" and "little": a little time, little hope. In speech, "not many" is more common than "few".
+k A few friends: good. Few friends: sad. | "a few": थोडे आहेत. "few": फारच थोडे.
+g Yesterday, a few people came. Today, few people came because of the rain. | because of the rain | "Because of" takes **a thing**, not a sentence: because of the rain. | काल थोडे लोक आले. आज पावसामुळे फारच थोडे आले.
+g Yesterday, a few people came. Today, few people came because of the rain, but quite a few watched it online. | but quite a few watched it online | **"Quite a few" means many!** It's बरेच, not थोडे. | काल थोडे लोक आले. आज पावसामुळे फारच थोडे आले, पण बऱ्याच जणांनी ऑनलाईन पाहिलं.
+x I have a few money left. | I have a little money left. | You can't count money as "one money, two moneys", so it's **"a little"**. | माझ्याकडे थोडे पैसे उरलेत.
+x Only few people know this. | Only a few people know this. | With "only", you need **"a few"**. | हे फक्त थोड्याच लोकांना माहीत आहे.
+X I have few questions. | I have a few questions. | People say this at the end of every talk. Without "a", it means that you have **almost none**. | माझे काही प्रश्न आहेत.
+c You're new in the city, but you aren't lonely. What do you tell your mother?
+* I have a few friends here. | There are **some**, and that's good news.
+- I have few friends here. | This means "almost none", and **she'll worry**.
+- I have a little friends here. | You can count friends, so **"few"**, not "little".
+a माझ्याकडे थोडा वेळ आहे. | I ; have ; a little ; time. | Time can't be counted here, and you **have some**: "a little".
+f I've got little time before my train, so let's have some tea. | I've got a little time before my train, so let's have some tea. // I've got some time before my train, so let's have some tea. | There's **enough for tea**, so "a little".
+s मी काही दिवसांनी फोन करतो. | I'll [call/call you/phone/phone you/ring you] in a few days. // I'll [call/call you/phone/phone you/ring you] after a few days. // In a few days, I'll [call/call you/phone/phone you]. | काही दिवस is **"a few days"**, and from now, English says "in".
+no I'll call you after few days. | I'll call you in little days.
+
+= much | "Much" and "many", and a friend for both | किती मोजता येतं? | much time | clip | Can you count it?
+m आपल्याकडे फार वेळ नाही. | We don't have much time. | You can't count time as "one time, two times" here, so it's **"much"**.
+l आपल्याकडे;फार;वेळ;नाही > We;don't have;much;time > 0-0 1-2! 2-3 3-1 ^2
+u मराठीत "फार" सगळ्यालाच चालतं: फार लोक, फार वेळ. इंग्रजीत **मोजता येणाऱ्या गोष्टींना "many"**: many people. **मोजता न येणाऱ्यांना "much"**: much time, much work, much traffic.
+v **"Many"** goes with things you count, and **"much"** with things you don't. Use them mainly in questions and with "not". In an ordinary positive sentence, **"a lot of"** works for both: a lot of people, a lot of work.
+k People: many. Time: much. Not sure? "A lot of". | मोजता येतं? many. येत नाही? much. दोन्हीला: a lot of.
+g We don't have much time to answer all the questions. | to answer all the questions | "Time" is followed by **"to"** and the action. | सगळ्या प्रश्नांची उत्तरं द्यायला आपल्याकडे फार वेळ नाही.
+g We don't have much time to answer all the questions, because so many people have sent one. | because so many people have sent one | You **can** count people, so "many". "So many" is इतके. | सगळ्या प्रश्नांची उत्तरं द्यायला आपल्याकडे फार वेळ नाही, कारण इतक्या लोकांनी प्रश्न पाठवलेत.
+x How many money do you need? | How much money do you need? | You count rupees, but **not "money"**: "how much". | तुला किती पैसे हवेत?
+x She gave me many advices. | She gave me a lot of advice. | "Advice" has **no "s"**, and so do "information", "furniture" and "homework". | तिने मला खूप सल्ले दिले.
+X There were too much people in the bus. | There were too many people on the bus. | People can be counted: **"too many"**. And you're "on" a bus. | बसमध्ये खूपच गर्दी होती.
+c You're helping your cousin to pack. What do you ask?
+* How many bags do you have? | You can **count** bags.
+- How much bags do you have? | "Much" is for things you **can't count**.
+- How many luggage do you have? | "Luggage" can't be counted: **"how much luggage"**.
+a आज रस्त्यावर फार ट्रॅफिक नाहीये. | There ; isn't ; much ; traffic ; today. | You can count cars, but **not "traffic"**: "much".
+f He doesn't have many experience, but he learns fast. | He doesn't have much experience, but he learns fast. // He does not have much experience, but he learns fast. | On a CV, "experience" **can't be counted**: "much experience".
+s तुला किती माहिती हवीये? | How much information do you [need/want/require]? | माहिती is **"information"**, which can't be counted.
+no How many information do you need? | How many informations do you want?
+
++ read | The poet and the chairs | mic | A rainy evening, a great poet and a small audience.
+p The poet Dinkar Sathe was reading his new poems on Saturday, and there were two hundred chairs in the hall.
+p A few people came at six. By half past six, quite a few had remembered something important at home. The poems were long, and the poet had a lot of them.
+p At eight, there were four people left. At nine, there was one. He was an old man in the last row, and he hadn't moved for two hours.
+p The poet was touched. He put down his papers and walked through the empty hall. "My friend," he said, "few people understand poetry today. I have read a little of my work to thousands, but tonight I have read all of it to you."
+p "Thank you, sir," said the old man, and he stood up.
+p "Did you have any questions?"
+p "Just one," said the old man, and he took out a large key. "Do you have many more? I have to lock the hall, and there are two hundred chairs to put away."
+gl quite a few | बरेच जण
+gl the last row | शेवटची रांग
+gl The poet was touched | कवी भारावून गेले
+gl a little of my work | माझं थोडंसं लेखन
+c "Quite a few had remembered something important at home." What does it mean?
+* Many people left early. | **"Quite a few"** is बरेच, and the reasons at home were excuses.
+- One or two people left. | "Quite a few" is **more than a few**.
+- Nobody left before eight. | They left **by half past six**.
+c The poet says, "Few people understand poetry today." How does he feel?
+* a little sad about it | **"Few"** means almost nobody.
+- quite happy about it | Then he'd say **"A few people** understand poetry."
+- not interested in it | He has **written a lot** of it.
+c Why did the old man stay until the end?
+* It was his job to lock up. | He has **the key**, and he's waiting for the chairs.
+- He loved every poem. | His only question is **"Do you have many more?"**
+- He was fast asleep in his chair. | He answers **at once**.
+j कवींना वाटतं, शेवटपर्यंत थांबलेला एकच **खरा रसिक** आहे. तो प्रश्न विचारतो: "Do you have many more?" आणि मग कळतं, तो **हॉल बंद करायला थांबलाय**! ज्याला आपण कौतुक समजलो, ते काम निघालं.
+
++ words
+w quite a few | बरेच | It looks like थोडे, but it means बरेच. English is having a joke with you. | quite a few had remembered | Quite a few shops were open.
+w be touched | भारावून जाणं | स्पर्श is a touch on the hand. In English, a kind word can touch you too. | The poet was touched | I was touched by your letter.
+w the last row | शेवटची रांग | रांग is a "row" for chairs, and a "queue" for people who are waiting. | the last row | We sat in the last row.
+w half past six | साडेसहा | साडे has no single word in English. You say "half past" and the hour before. | half past six | The film starts at half past nine.
+w take out a key | किल्ली बाहेर काढणं | काढणं is "take out" when something comes out of a pocket or a bag. | took out a large key | She took out her notebook.
+w have a lot of work | खूप काम असणं | In Marathi, work "is". In English, you have it. "Works" is only for books and paintings. | had a lot of them | I have a lot of work this week.
+w stand up | उभं राहणं | उभा राहिला is "stood up". "Was standing" is उभा होता. | he stood up | Everyone stood up when she came in.
+w lock up | कुलूप लावून बंद करणं | कुलूप लावणं is one word: "lock". "Lock up" means the whole building. | lock the hall | Don't forget to lock the door.
+c It's 7.30. What time is it?
+* half past seven | साडेसात is **"half past seven"**.
+- half past eight | In some languages, yes. In English, that's **8.30**.
+- half to eight | "To" goes with **"a quarter"** or minutes: a quarter to eight.
+s तिने बॅगेतून एक पत्र बाहेर काढलं. | She took a letter out of her bag. // She took out a letter from her bag. // She took a letter from her bag. // She pulled a letter out of her bag. | बाहेर काढणं is **"take out"**, and the letter is new: "a letter".
+no She removed a letter from her bag. | She took out letter from bag.
+f I have many works to finish today. | I have a lot of work to finish today. // I have a lot of work to do today. // I have lots of work to finish today. | "Work" **can't be counted**: "a lot of work".
+
++ write | How much, how many | clip | Numbers tell people the facts. These small words tell them how you feel about the facts.
+t College | Describe an event or a class in three sentences. Use "a few" or "few", and "much" or "many".
+y Few students came to the first lecture, because nobody had told them about it.
+y There weren't many chairs, so that was lucky.
+y A few of us stayed to ask questions.
+t Work | Describe a meeting, a trip or a project in three sentences. Use "a few" or "few", and "much" or "many".
+y We had a few good ideas and very little time.
+y There wasn't much discussion, because everyone was hungry.
+y Quite a few problems disappeared after lunch.
+n थोडे, पण आहेत: a few, a little. | Some: "a few" or "a little".
+n फारच थोडे: few, little. | Almost none: "few" or "little".
+n मोजता येतं: many. येत नाही: much. | You can count it: "many". You can't: "much".
+h "A few" and "few" say what you really feel.
+h "Much" isn't beside anything you can count.
+h "Advice", "information" and "work" have no "s".
+
++ test
+f There's only little milk in the fridge. | There's only a little milk in the fridge. // There is only a little milk in the fridge. | With "only", it's **"a little"**.
+c You want to encourage a shy speaker after a talk. What do you say?
+* You made a few good points. | There were **some**, and they were good.
+- You made few good points. | This says that there were **almost none**!
+- You made a little good points. | You can count points: **"a few"**.
+s किती लोक येणार आहेत? | How many people [are coming/will come/will be coming/are going to come]? // How many people will be there? | People can be **counted**: "how many".
+no How much people are coming? | How many peoples are coming?
+f The patience is what you need for this job. | Patience is what you need for this job. // You need patience for this job. | From lesson 18: patience **in general** takes no "the".
+a माझा भाऊ पोलीस अधिकारी आहे. | My brother ; is ; a ; police officer. | From lesson 17: a job takes **"a"**.
++ revision
+r few | What's the difference between "A few people came" and "Few people came"? | "A few" means some, and that's fine. "Few" means almost none, and that's a pity. | थोडे, आणि फारच थोडे.
+r much | When do you use "much", and when "many"? What works for both in a positive sentence? | "Much" for what you can't count, and "many" for what you can. "A lot of" works for both. | मोजता येतं? many. नाही? much.
+r words | Which word partners say साडेसहा, बरेच and भारावून जाणं? Use each in a sentence of your own. | Half past six, quite a few and be touched. For example: "Quite a few friends came at half past six in the morning to say goodbye. I was touched." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f He gave me few minutes to think, and that was enough. | He gave me a few minutes to think, and that was enough. | It was **enough**, so "a few".
+s माझ्याकडे फार पैसे नाहीत. | I don't have much money. // I don't have a lot of money. // I haven't got much money. // I do not have much money. | Money **can't be counted**: "much money".
+no I don't have many money. | I don't have too many moneys.
+c Your guest looks thirsty. What do you offer?
+* Would you like a little more tea? | Some **more**, in a friendly way.
+- Would you like little more tea? | Without "a", it means **almost none**.
+- Would you like a few more tea? | You can't count tea, only **cups of tea**.
+a या शहरात बरीच छान हॉटेलं आहेत. | There ; are ; quite a few ; good ; restaurants ; in this city. | बरीच is **"quite a few"**. For eating, English says "restaurant".

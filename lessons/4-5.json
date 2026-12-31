@@ -1,0 +1,450 @@
+{
+ "id": "4-5",
+ "kind": "test",
+ "chapter": 4,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "exhibition",
+  "lead": "Aisha and Omkar have built a machine for the science exhibition. People keep asking about it. Can you help them explain?",
+  "parts": [
+   [
+    "Ten questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "10 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही एक मशीन बनवलंय. मशीन पाणी साफ करतं.",
+   "quoteMr": true,
+   "accepted": [
+    "We’ve made a machine. The machine cleans water.",
+    "We’ve made a machine. The machine purifies water.",
+    "We’ve built a machine. The machine cleans water.",
+    "We’ve built a machine. The machine purifies water.",
+    "We have made a machine. The machine cleans water.",
+    "We have made a machine. The machine purifies water.",
+    "We have built a machine. The machine cleans water.",
+    "We have built a machine. The machine purifies water.",
+    "We’ve made a machine. It cleans water.",
+    "We’ve made a machine. It purifies water.",
+    "We’ve built a machine. It cleans water.",
+    "We’ve built a machine. It purifies water.",
+    "We have made a machine. It cleans water.",
+    "We have made a machine. It purifies water.",
+    "We have built a machine. It cleans water.",
+    "We have built a machine. It purifies water.",
+    "We’ve made a machine that cleans water.",
+    "We’ve made a machine that purifies water.",
+    "We’ve built a machine that cleans water.",
+    "We’ve built a machine that purifies water.",
+    "We have made a machine that cleans water.",
+    "We have made a machine that purifies water.",
+    "We have built a machine that cleans water.",
+    "We have built a machine that purifies water."
+   ],
+   "reason": "New first: **“a machine”**. Then you both know it: “the machine” or “it”.",
+   "checks": [
+    "4-1",
+    "known"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "My mother is nurse, and she gave us the idea.",
+   "accepted": [
+    "My mother is a nurse, and she gave us the idea."
+   ],
+   "reason": "A job takes **“a”**.",
+   "checks": [
+    "4-1",
+    "job"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "स्वच्छ पाणी आयुष्य बदलतं.",
+   "quoteMr": true,
+   "accepted": [
+    "Clean water changes lives.",
+    "Clean water changes life.",
+    "Clean water changes people’s lives.",
+    "Clean water can change lives.",
+    "Clean water can change life.",
+    "Clean water can change people’s lives."
+   ],
+   "reason": "Water and life **in general**: no “the”.",
+   "checks": [
+    "4-2",
+    "general"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "choose",
+   "ask": "A visitor asks whether they built it during term. What does Omkar say?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "We worked on it after a college every day.",
+     "reason": "It sounds as if they don’t know **which college**."
+    },
+    {
+     "text": "We worked on it after college every day.",
+     "reason": "After **classes**, so there’s no “the”."
+    },
+    {
+     "text": "We worked on it after the college every day.",
+     "reason": "“The college” is only **the building**."
+    }
+   ],
+   "checks": [
+    "4-2",
+    "places"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "सुरुवातीला फारच थोड्या लोकांचा विश्वास बसला.",
+   "quoteMr": true,
+   "accepted": [
+    "At first, few people believed us.",
+    "At first, few people believed it.",
+    "At first, few people believed in it.",
+    "At first, few people believed in us.",
+    "In the beginning, few people believed us.",
+    "In the beginning, few people believed it.",
+    "In the beginning, few people believed in it.",
+    "In the beginning, few people believed in us.",
+    "Few people believed us at first.",
+    "Few people believed it at first.",
+    "Few people believed in it at first.",
+    "Few people believed in us at first.",
+    "At first, very few people believed us.",
+    "At first, very few people believed it.",
+    "At first, very few people believed in it.",
+    "At first, very few people believed in us.",
+    "Very few people believed us at first.",
+    "Very few people believed it at first.",
+    "Very few people believed in it at first.",
+    "Very few people believed in us at first.",
+    "In the beginning, very few people believed us.",
+    "In the beginning, very few people believed it.",
+    "In the beginning, very few people believed in it.",
+    "In the beginning, very few people believed in us."
+   ],
+   "reason": "Almost nobody: **“few”**, with no “a”.",
+   "checks": [
+    "4-3",
+    "few"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "ते फार वीज वापरत नाही.",
+   "quoteMr": true,
+   "accepted": [
+    "It doesn’t use much electricity.",
+    "It doesn’t use much power.",
+    "It does not use much electricity.",
+    "It does not use much power.",
+    "It doesn’t use a lot of electricity.",
+    "It doesn’t use a lot of power.",
+    "It uses very little electricity.",
+    "It uses very little power."
+   ],
+   "reason": "You can’t count electricity: **“much”**.",
+   "checks": [
+    "4-3",
+    "much"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Each of these three pipes have a different job.",
+   "accepted": [
+    "Each of these three pipes has a different job."
+   ],
+   "reason": "The main word is **“each”**: “has”.",
+   "checks": [
+    "4-4",
+    "each"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "choose",
+   "ask": "Omkar reads out his notes. Which line is correct?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "A number of villages without clean water is falling.",
+     "reason": "“A number of” means several, and **villages don’t fall**."
+    },
+    {
+     "text": "The number of villages without clean water are falling.",
+     "reason": "“Villages” is near, but it **doesn’t decide**."
+    },
+    {
+     "text": "The number of villages without clean water is falling.",
+     "reason": "**“The number”** is one figure: “is”."
+    }
+   ],
+   "checks": [
+    "4-4",
+    "number"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "बऱ्याच लोकांनी फोटो काढले.",
+   "quoteMr": true,
+   "accepted": [
+    "Quite a few people took photos.",
+    "Quite a few people took pictures.",
+    "Quite a few people took photographs.",
+    "A number of people took photos.",
+    "A number of people took pictures.",
+    "A number of people took photographs.",
+    "Many people took photos.",
+    "Many people took pictures.",
+    "Many people took photographs.",
+    "A lot of people took photos.",
+    "A lot of people took pictures.",
+    "A lot of people took photographs.",
+    "Several people took photos.",
+    "Several people took pictures.",
+    "Several people took photographs."
+   ],
+   "reason": "बरेच is **“quite a few”**, “a number of” or “a lot of”. And फोटो काढणं is “take”.",
+   "checks": [
+    "4-3",
+    "words"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आजोबांनी आमचं काम गांभीर्याने घेतलं.",
+   "quoteMr": true,
+   "accepted": [
+    "My grandfather took our work seriously.",
+    "My grandpa took our work seriously.",
+    "Our grandfather took our work seriously.",
+    "Our grandpa took our work seriously.",
+    "Grandfather took our work seriously.",
+    "Grandpa took our work seriously.",
+    "My grandfather took our work very seriously.",
+    "My grandpa took our work very seriously.",
+    "Our grandfather took our work very seriously.",
+    "Our grandpa took our work very seriously.",
+    "Grandfather took our work very seriously.",
+    "Grandpa took our work very seriously."
+   ],
+   "reason": "गांभीर्याने घेणं is **“take seriously”**, with “-ly”.",
+   "checks": [
+    "4-4",
+    "words"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Ten questions: the machine",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ]
+  },
+  {
+   "id": "questions-2",
+   "title": "Ten questions: the visitors",
+   "questions": [
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10"
+   ]
+  }
+ ],
+ "title": "Test: a, an, the and quantities",
+ "titleMr": "चाचणी: a, an, the, थोडे, खूप",
+ "write": {
+  "menu": "A real task",
+  "title": "Explain it to someone new",
+  "art": "lens",
+  "lead": "You know your project so well that you forget how new it is to others. This is where “a” and “the” do their best work.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "Describe your project, your work or a hobby to someone who knows nothing about it, in 60 to 80 words. Introduce each new thing, and then say something about it.",
+    "model": [
+     "We’ve built a small machine that cleans river water. The machine has three pipes and a filter. The filter is made of sand and coconut shells, so it costs very little.",
+     "Each of the pipes has a different job. The first one catches leaves, and the second one catches mud. The last one is the clever one, because it uses sunlight.",
+     "It doesn’t need much electricity, and anyone can repair it in a few minutes."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी एका वाक्यात: हे काय आहे?",
+    "First, one sentence: what is it?"
+   ],
+   [
+    "नवीन गोष्ट: a. तीच परत: the.",
+    "Each new thing with “a”, and then “the”."
+   ],
+   [
+    "किती, किती वेळ, किती खर्च.",
+    "How many, how long, how much."
+   ],
+   [
+    "शेवटी: ते का महत्त्वाचं आहे.",
+    "Last: why it matters."
+   ]
+  ],
+  "checks": [
+   "Everything new comes in with “a”, “an” or a number.",
+   "The second time, it has “the”.",
+   "General words, such as “sunlight” or “electricity”, stand alone.",
+   "“Each” goes with “has” or “is”.",
+   "Your grandmother could read it, and tell someone else."
+  ]
+ },
+ "later": [
+  "q1",
+  "q5",
+  "q9"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "थोडेच लोक आले.",
+    "plain": "Only a few people came.",
+    "ask": "You’re writing a report on an event for your manager. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "The number of visitors was lower than we had hoped.",
+      "fits": "you’re writing a report"
+     },
+     {
+      "kind": "witty",
+      "text": "There were so few people that we learnt all their names.",
+      "fits": "you’re telling a friend about it"
+     }
+    ],
+    "why": "**“lower than we had hoped”** म्हणजे वाईट बातमी, पण शांतपणे. दुसऱ्यात “so few... that” ने **परिणाम दाखवला**: इतके कमी, की सगळ्यांची नावं पाठ झाली."
+   },
+   {
+    "id": "way2",
+    "mr": "मला स्वयंपाक येत नाही.",
+    "plain": "I can’t cook.",
+    "ask": "Your new flatmates are deciding who does what, and everyone is joking. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "I’m not much of a cook, but I’m happy to wash up.",
+      "fits": "you want to be useful"
+     },
+     {
+      "kind": "witty",
+      "text": "I make a very good glass of water.",
+      "fits": "the mood is light"
+     }
+    ],
+    "why": "“Not much of a cook” म्हणजे **फारसा चांगला नाही**: नम्र आणि नैसर्गिक. विनोदात **“very good” ने अपेक्षा वाढवली**, आणि शेवटी निघालं फक्त पाणी!"
+   },
+   {
+    "id": "way3",
+    "mr": "हे खूप महाग आहे.",
+    "plain": "This is very expensive.",
+    "ask": "You like the shop, and you hope for a better price. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "It’s lovely, but it’s a little more than I wanted to spend.",
+      "fits": "you want to keep talking about the price"
+     },
+     {
+      "kind": "witty",
+      "text": "It’s a lovely shirt. Does it come with a job?",
+      "fits": "you and the shopkeeper are already joking"
+     }
+    ],
+    "why": "**“a little more than”** मुळे नकार सौम्य होतो, आणि बोलणं चालू राहतं. विनोदात “किंमत जास्त आहे” असं **म्हटलंच नाही**: इतकी महाग, की सोबत नोकरीही हवी!"
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "मला गाडी चालवता येते, पण फारशी चांगली नाही.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "I can drive, but not very well.",
+    "polished": "I can drive, but I still need a little practice.",
+    "witty": "I drive so carefully that people on foot wave at me as they go past."
+   },
+   "note": "Yours can be different and just as good. “A little practice” is honest, and it sounds hopeful.",
+   "takeaway": [
+    "Laugh at yourself first. It’s the safest joke there is.",
+    "आधी स्वतःवर हसा. तो सगळ्यात सुरक्षित विनोद आहे."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can introduce anything to anyone, and say how much and how many. You’re ready for chapter 5: describing and comparing.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

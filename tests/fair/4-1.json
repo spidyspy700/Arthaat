@@ -1,0 +1,36 @@
+{
+ "a4": [
+  [],
+  [
+   "I saw one movie yesterday. Ending was nice.",
+   "I saw the film yesterday. A ending was nice."
+  ]
+ ],
+ "b4": [
+  [],
+  [
+   "She is professor at an university.",
+   "She’s a professor at an university."
+  ]
+ ],
+ "w3": [
+  [],
+  [
+   "Their office is in fifth floor.",
+   "Their office is at the fifth floor."
+  ]
+ ],
+ "t3": [
+  [],
+  [
+   "Her father is doctor, and her mother is actress."
+  ]
+ ],
+ "f2": [
+  [],
+  [
+   "One dog is outside. It is very big.",
+   "There is dog outside. It’s very big."
+  ]
+ ]
+}

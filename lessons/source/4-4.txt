@@ -1,0 +1,127 @@
+title "Is" or "are" | "is" की "are"
+scene gate
+lead In a short sentence, nobody mixes up "is" and "are". In a long one, the main word gets lost, and even newspapers slip. This lesson teaches you to find it.
+hook त्या मुलांपैकी एक माझा भाऊ आहे. | *One of those boys is my brother. | One of those boys are my brother.
+hookloom त्या मुलांपैकी;एक;माझा भाऊ;आहे > One;of those boys;is;my brother > 0-1 1-0 2-3 3-2! ^2
+hookwhy वाक्यात "boys" जवळ आहे, म्हणून "are" म्हणावंसं वाटतं. पण बोलतोय **एकाबद्दल**. मुख्य शब्द **"one"** आहे, म्हणून "is".
+
+= each | Each, every, one of: always one | प्रत्येक आणि पैकी एक: नेहमी एकच | has | ticket | Find the main word
+m प्रत्येक विद्यार्थ्याकडे पास आहे. | Each of the students has a pass. | There are many students, but the main word is **"each"**: one at a time.
+l प्रत्येक;विद्यार्थ्याकडे;पास;आहे > Each;of the students;has;a pass > 0-0 1-1 2-3 3-2! ^2
+u मराठीतही "प्रत्येक विद्यार्थी **आला**" म्हणतो, "आले" नाही. इंग्रजीतही तेच: each, every, everyone, one of **हे सगळे एकवचनी**. मधल्या "students" कडे बघू नका.
+v **"Each", "every", "everyone", "nobody" and "one of"** all take "is", "has" or "does". The words after "of" don't decide, so cover them with your finger: Each (of the students) has a pass.
+k Each has. Everyone is. One of them does. | प्रत्येक, सगळेजण, पैकी एक: एकवचन.
+g Each of the students at the gate has a pass. | at the gate | It goes **right after "students"**, because it says which students. "Each" still decides. | गेटवरच्या प्रत्येक विद्यार्थ्याकडे पास आहे.
+g Each of the students at the gate has a pass, but nobody has a photo on it. | but nobody has a photo on it | "Nobody" is **one** too, so "has". And one "no" is enough. | गेटवरच्या प्रत्येक विद्यार्थ्याकडे पास आहे, पण कोणाच्याही पासवर फोटो नाही.
+x Everyone in my family like music. | Everyone in my family likes music. | "Everyone" is **one**, so "likes". | माझ्या घरात सगळ्यांना संगीत आवडतं.
+x Every students have a locker. | Every student has a locker. | After "every", the thing is **one** too: "student". | प्रत्येक विद्यार्थ्याला लॉकर आहे.
+X One of my friend is in Canada. | One of my friends is in Canada. | You choose one **out of many**, so "friends". But "is" still belongs to "one". | माझा एक मित्र कॅनडात आहे.
+c Two of your three keys work. The third doesn't. What do you say?
+* One of the keys doesn't work. | The main word is **"one"**, so "doesn't".
+- One of the keys don't work. | "Keys" is near, but it **doesn't decide**.
+- One of the key doesn't work. | One out of several: **"keys"**.
+a सगळे तयार आहेत का? | Is ; everyone ; ready? | सगळे is many in Marathi, but **"everyone" is one** in English.
+f Each of these books have a story behind it. | Each of these books has a story behind it. | The main word is **"each"**, so "has".
+s माझी एक मैत्रीण सिनेमात काम करते. | One of my friends works in [films/the film industry/movies/cinema]. // A friend of mine works in [films/the film industry/movies/cinema]. // One of my friends [acts/works as an actor/works as an actress] in films. // A friend of mine acts in films. | "One of my **friends**", but **"works"**, because it's one person.
+no One of my friend works in films. | One of my friends work in films.
+
+= number | "A number of" and "the number of" | बरेचसे, की संख्या? | is | clip | Many people, or one number
+m विद्यार्थ्यांची संख्या वाढतेय. | The number of students is growing. | It's about **the number**, and that's one thing: "is".
+l विद्यार्थ्यांची;संख्या;वाढतेय > The number;of students;is growing > 0-1 1-0 2-2! ^2
+u "संख्या वाढतेय" हे एकवचन आहे, आणि इंग्रजीतही **"the number is"**. पण **"a number of students"** म्हणजे बरेच विद्यार्थी, म्हणून तिथे **"are"**. "A" आणि "the" मुळे सगळा अर्थ बदलतो.
+v **"The number of"** talks about a figure: The number is 40. **"A number of"** means "several", so it takes "are". **"News"** and "maths" look like many but are one, and "people" and "police" are the other way round.
+k The number is. A number of people are. | संख्या: is. बरेचसे: are.
+g The number of students is growing, so a number of them are still waiting outside. | so a number of them are still waiting outside | **"A number of them"** means several people, so "are". | विद्यार्थ्यांची संख्या वाढतेय, त्यामुळे त्यांच्यापैकी बरेच अजून बाहेर थांबलेत.
+g The number of students is growing every year, so a number of them are still waiting outside. | every year | The time stands next to **the fact it belongs to**. | विद्यार्थ्यांची संख्या दर वर्षी वाढतेय, त्यामुळे त्यांच्यापैकी बरेच अजून बाहेर थांबलेत.
+x The news are good. | The news is good. | It ends in "s", but it's **one thing**. | बातमी चांगली आहे.
+x The police is looking for him. | The police are looking for him. | In Marathi too: पोलीस त्याला **शोधताहेत**. "The police" are many. | पोलीस त्याला शोधताहेत.
+X The list of names are on the door. | The list of names is on the door. | You see "names", and "are" slips out. The main word is **"list"**, and there's only one. | नावांची यादी दारावर आहे.
+c You're reading out a report. Which line is correct?
+* The price of vegetables has gone up. | The main word is **"price"**, and it's one.
+- The price of vegetables have gone up. | "Vegetables" is near, but it **doesn't decide**.
+- The price of vegetable have gone up. | Two slips: **"vegetables"** and "has".
+a बरेच लोक अजून कामावर आहेत. | A number of ; people ; are ; still ; at work. | "A number of" means **several**, so "are".
+f The number of cars on our roads are growing. | The number of cars on our roads is growing. | It's about **the number**, one figure: "is".
+s या पिशवीतली फळं ताजी आहेत, पण पिशवी जुनी आहे. | The fruit in this bag is fresh, but the bag is old. // The fruits in this bag are fresh, but the bag is old. // The fruit in the bag is fresh, but the bag is old. | "Fruit" is usually one thing in English, like "food": **"the fruit is"**. "The fruits are" is fine for different kinds.
+no The fruits in this bag is fresh, but the bag is old.
+
++ read | Good morning, Isha | badge | On the first day of the college festival, one guard stands between the crowd and the music.
+p Each of the students had to show a pass at the gate, and Pawar Kaka took his work seriously. He had a list, a pen and a chair that he never used.
+p There was one problem. The number of passes was fifty, and the number of friends was not.
+p At five, a girl showed him her pass. The good news is that she was the real one. "Isha Kale," he read. "Good morning, Isha." It was evening, but he liked to be polite.
+p Ten minutes later, another girl came with a pass. "Isha Kale," he read. "Good morning, Isha."
+p Soon, a number of people had shown him the same name. Everyone was very friendly, and nobody looked him in the eye.
+p Then a tall boy with a beard arrived. Pawar Kaka studied the pass for a long time, and then he studied the beard. "Isha Kale," he said slowly.
+p "Good morning, Kaka," said the boy in a deep voice.
+p "Good morning, Isha," said Pawar Kaka, and he opened the gate. "Tell your mother that one of us is getting old."
+gl took his work seriously | काम मनापासून करायचे
+gl nobody looked him in the eye | कोणीच नजरेला नजर देत नव्हतं
+gl a tall boy with a beard | दाढीवाला उंच मुलगा
+gl in a deep voice | खोल आवाजात
+c "The number of passes was fifty, and the number of friends was not." What was happening?
+* More people came than passes. | Some students were **sharing** one pass.
+- Fifty friends came with passes. | The number of friends was **not** fifty.
+- Nobody had brought a pass. | Each of them **showed one**.
+c Why is it "a number of people **had** shown", but "The number of passes **was** fifty"?
+* The first means "several people". | "A number of" is **many**. "The number" is **one figure**.
+- The first is about the past. | **Both** are about the past.
+- The first is a mistake in the story. | Both are **correct**.
+c Does Pawar Kaka believe that the boy is Isha?
+* No, but he lets him in. | His last line shows that he **knows very well**.
+- Yes, because he can't read. | He **reads the name** every time.
+- Yes, because he's very old. | He says it as **a joke**.
+j दाढीवाला मुलगा "इशा" म्हणून येतो. पवार काका त्याला पकडत नाहीत. ते म्हणतात, **"one of us is getting old"**, म्हणजे आपल्यापैकी एक जण म्हातारा होतोय! **सरळ आरोप न करता सांगितलं**, की मला सगळं कळलंय.
+
++ words
+w take something seriously | मनापासून घेणं, गांभीर्याने घेणं | It has "-ly", because it says how you take it: seriously. | took his work seriously | She takes her music seriously.
+w look someone in the eye | नजरेला नजर देणं | In Marathi, you give a look. In English, you look the person "in the eye". | looked him in the eye | Look me in the eye and say that again.
+w a boy with a beard | दाढीवाला मुलगा | -वाला is often "with": a man with a beard, a house with a garden. | a tall boy with a beard | Who's the woman with the red bag?
+w in a deep voice | खोल आवाजात | आवाजात is "in a voice", with "a" and the kind of voice before it. | in a deep voice | He answered in a low voice.
+w show someone a pass | -ला पास दाखवणं | The person comes first, with no "to": show him a pass. | showed him her pass | Could you show me the photos?
+w get old | म्हातारं होणं | होणं is often "get": get old, get tired, get ready. | is getting old | It's getting late.
+w the news is | बातमी आहे | बातम्या can be many. In English, "news" is always one: some good news, a piece of news. | The good news is | The news is on at nine.
+w a problem with | -मध्ये अडचण | A thing has a problem "with" it. A person has one "with" you. | There was one problem | There's a problem with my ticket.
+s लाल पिशवीवाली बाई कोण आहे? | Who is the [woman/lady] with the red bag? // Who's the [woman/lady] with the red bag? // Who is that [woman/lady] with the red bag? // Who's that [woman/lady] with the red bag? | -वाली is **"with"**, and it's "the", because you can both see her.
+no Who is the red bag lady wali? | Who is the woman having red bag?
+f These news are very old. | This news is very old. // The news is very old. // That's very old news. | "News" is **one thing**: "this news is".
+c It's nearly midnight. What do you say to your guests?
+* It's getting late. | होणं is **"get"**: उशीर होतोय.
+- It's becoming to late. | "Becoming late" isn't natural, and **"to"** doesn't belong here.
+- Late is happening. | This is उशीर होतोय, **word for word**.
+
++ write | People and numbers | clip | Reports, news and family gossip are full of these sentences. The longer they get, the more the main word matters.
+t College | Write one sentence with "Each of" or "One of", and one with "The number of" or "A number of", about your college or your class.
+y One of my teachers knows the name of every student since 1998.
+y The number of people in the canteen is always higher than the number in the library.
+t Work | Write one sentence with "Each of" or "One of", and one with "The number of" or "A number of", about your work or your town.
+y Each of our branches has its own way of making tea.
+y A number of customers have asked for the old packet, because it was easier to open.
+n आधी मुख्य शब्द शोधा. | First, find the main word.
+n each, one of, everyone, the number: एकवचन. | "Each", "one of", "everyone" and "the number" take "is" or "has".
+n a number of: अनेकवचन. | "A number of" takes "are" or "have".
+h You've covered the words after "of" and checked the rest.
+h After "one of", the thing has an "s".
+h "News" goes with "is", and "people" goes with "are".
+
++ test
+f One of the windows are broken. | One of the windows is broken. | The main word is **"one"**: "is".
+c Your team finished everything on time. What do you write to your manager?
+* Everyone has worked very hard. | "Everyone" is **one**, so "has".
+- Everyone have worked very hard. | It feels like many, but English treats it as **one**.
+- Everyones has worked very hard. | "Everyone" **never takes an "s"**.
+s प्रत्येक खोलीला एक खिडकी आहे. | Every room has a window. // Each room has a window. // Every room has one window. // Each of the rooms has a window. // There's a window in every room. // There is a window in every room. // There's a window in each room. | प्रत्येक is **one**: "room" and "has".
+no Every rooms have a window. | To every room there is a window.
+f I need few minutes to get ready. | I need a few minutes to get ready. | From lesson 19: some, not almost none, so **"a few"**.
+a शाळा सकाळी सात वाजता सुरू होते. | School ; starts ; at ; seven ; in the morning. | From lesson 18: school **for classes** has no "the".
++ revision
+r each | प्रत्येक विद्यार्थ्याकडे पास आहे. Why is it "has", when there are so many students? | The main word is "each", and it's one: Each of the students has a pass. | मुख्य शब्द: each.
+r number | What's the difference between "a number of" and "the number of"? | "A number of" means several: they are. "The number of" is one figure: it is. | बरेचसे: are. संख्या: is.
+r words | Which word partners say गांभीर्याने घेणं, दाढीवाला and नजरेला नजर देणं? Use each in a sentence of your own. | Take seriously, with a beard and look in the eye. For example: "The man with the beard looked me in the eye. Nobody had ever taken my samosas so seriously." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f The quality of these mangoes are excellent. | The quality of these mangoes is excellent. // These mangoes are excellent. | The main word is **"quality"**: "is".
+s कोणालाच उत्तर माहीत नाही. | Nobody knows the answer. // No one knows the answer. // None of us knows the answer. // None of them knows the answer. | कोणालाच... नाही is one word: **"nobody"**, and it's one, so "knows".
+no Nobody know the answer. | Nobody doesn't know the answer.
+c You read this in a newspaper. Which headline is correct?
+* A number of trains are late today. | "A number of" means **several**: "are".
+- A number of trains is late today. | "Is" goes with **"the number"**.
+- The number of trains are late today. | A number can't be **late**.
+a त्यापैकी एक पुस्तक माझं आहे. | One ; of ; those ; books ; is ; mine. | The main word is **"one"**: "is".

@@ -31,6 +31,17 @@ export const lessons = [
   { id: '2-4', title: 'Since and for' },
   { id: '2-5', title: 'Which happened first' },
   { id: '2-6', title: 'The future' },
+  { id: '2-7', title: 'Telling a story' },
+  { id: '2-8', title: 'Test: tenses' },
+  { id: '3-1', title: 'Asking and offering' },
+  { id: '3-2', title: 'Advice, rules and “don’t have to”' },
+  { id: '3-3', title: 'How sure are you?' },
+  { id: '3-4', title: 'Test: can, should, must' },
+  { id: '4-1', title: '“A” or “the”' },
+  { id: '4-2', title: 'When there’s no “the”' },
+  { id: '4-3', title: 'Few, a few, much, many' },
+  { id: '4-4', title: '“Is” or “are”' },
+  { id: '4-5', title: 'Test: a, an, the and quantities' },
 ];
 // People see one number: the lesson's place in the whole course, 1 to 60. Chapters have names only.
 const before = (chapter) => chapters.slice(0, chapter).reduce((sum, [, count]) => sum + count, 0);

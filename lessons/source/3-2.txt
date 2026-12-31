@@ -1,0 +1,154 @@
+title Advice, rules and "don't have to" | हवं, लागेल आणि गरज नाही
+scene clinic
+lead घ्यायला हवी, भरावा लागेल, गरज नाही: Marathi says these with three different endings. English says them with three small words. If you mix them up, advice can sound like an order.
+hook उद्या यायची गरज नाही. | *You don't have to come tomorrow. | You must not come tomorrow.
+hookloom उद्या;यायची;गरज नाही > You;don't have to;come;tomorrow > 0-3 1-2 2-1! ^1
+hookwhy "गरज नाही" म्हणजे आलात तरी चालेल, नाही आलात तरी चालेल. **"Must not" म्हणजे येऊच नका!** एका शब्दाने मदत करणारं वाक्य मनाई होतं.
+
+= should | Good advice: "should" | चांगला सल्ला: "should" | should | bubble | Good advice
+m तू विश्रांती घ्यायला हवीस. | You should rest. | It's **advice**. The person can still say no.
+l तू;विश्रांती घ्यायला;हवीस > You;should;rest > 0-0 1-2 2-1! ^1
+u "घ्यायला हवी" म्हणजे **माझ्या मते हे चांगलं आहे**, पण निर्णय तुझा आहे. इंग्रजीत त्यासाठी "should". त्याच्या नंतर क्रिया **साध्या रूपात** येते: should rest, "should to rest" नाही.
+v Use **"should"** for advice and for what you think is right. After it comes the **short form**, with no "to". To sound softer, begin with "I think" or "Maybe".
+k घ्यायला हवी? Should rest. | सल्ला? "should", आणि मग साधी क्रिया.
+g You should rest for a day or two. | for a day or two | दोन-एक दिवस: "a day or two" sounds **less strict** than "two days". | तू एक-दोन दिवस विश्रांती घ्यायला हवीस.
+g I think you should rest for a day or two. | I think | "I think" turns advice into **an opinion**, so it's easier to accept. | मला वाटतं, तू एक-दोन दिवस विश्रांती घ्यायला हवीस.
+x You should to drink more water. | You should drink more water. | After "should", there's **no "to"**. | तू जास्त पाणी प्यायला हवंस.
+x He shoulds call his mother. | He should call his mother. | "Should" **never takes an "s"**, and neither does the action after it. | त्याने आईला फोन करायला हवा.
+X You should must try this restaurant! | You really should try this restaurant! | **One of them is enough**. To make it stronger, add "really". | तू हे हॉटेल नक्की करून बघ!
+c Your friend works until midnight every day and looks ill. What do you say?
+* I think you should slow down. | It's **advice**, and "I think" makes it kind.
+- I think you should to slow down. | After "should", **no "to"**.
+- I think you should slowing down. | After "should", the **short form**: "slow".
+a तिने त्यांची माफी मागायला हवी. | She ; should ; apologise ; to them. | मागायला हवी is **"should"**. And माफी मागणं is one word: "apologise".
+f He should to see a dentist. | He should see a dentist. // He ought to see a dentist. | **No "to"** after "should". "Ought to" does have one.
+s तू तिला खरं सांगायला हवंस. | You should tell her the truth. // I think you should tell her the truth. // You ought to tell her the truth. | सांगायला हवं is **"should tell"**, and the person comes straight after "tell".
+no You should to tell her the truth. | You should say her the truth.
+
+= haveto | No choice: "have to" | पर्याय नाही: "have to" | have to | paper | No choice
+m आपल्याला आज फॉर्म भरावा लागेल. | We'll have to fill in the form today. | लागेल: somebody else made the rule, so **there's no choice**.
+l आपल्याला;आज;फॉर्म;भरावा;लागेल > We'll;have to;fill in;the form;today > 0-0 1-4 2-3 3-2 4-1! ^1
+u "भरायला हवा" हा सल्ला आहे, पण **"भरावा लागेल" म्हणजे पर्याय नाही**. इंग्रजीत त्यासाठी "have to". पुढची गोष्ट असेल तर "will have to", आणि मागची असेल तर **"had to"**: भरावा लागला.
+v Use **"have to"** when the situation or a rule decides. "Must" is as strong, but it usually sounds like a notice, or like the speaker's own order: You must wear a helmet. The past of both is **"had to"**.
+k लागेल? "Will have to". लागलं? "Had to". | लागेल: will have to. लागलं: had to.
+g We'll have to fill in the form today because the office is closed tomorrow. | because the office is closed tomorrow | The reason shows **why there's no choice**. | आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे.
+g We'll have to fill in the form today because the office is closed tomorrow and Friday is the last day. | and Friday is the last day | **One rule, two reasons**. Each is a full little sentence. | आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे आणि शुक्रवार शेवटचा दिवस आहे.
+x I must to go now. | I must go now. | After "must", **no "to"**. After "have", there is one: "have to go". | मला आता जायलाच हवं.
+x She have to work on Sundays. | She has to work on Sundays. | One person: **"has to"**, as in lesson 5. | तिला रविवारी काम करावं लागतं.
+X I had to went home early. | I had to go home early. | "Had" already shows the past, so the action stays **short: "go"**. | मला लवकर घरी जावं लागलं.
+c The last bus leaves at nine, and it's ten to nine. What do you tell your friends?
+* I have to go now. | **The bus decides**, not you.
+- I have going now. | After "have to", the **short form: "go"**.
+- I'm have to go now. | "I'm" can't stand beside **"have"**.
+a आम्हाला दोन तास थांबावं लागलं. | We ; had to ; wait ; for two hours. | लागलं is the past: **"had to wait"**. | For two hours, we had to wait.
+f My sister have to leave at five tomorrow. | My sister has to leave at five tomorrow. // My sister will have to leave at five tomorrow. | One person: **"has to"**.
+s मला उद्या लवकर उठावं लागेल. | I'll have to [get up/wake up] early tomorrow. // I will have to [get up/wake up] early tomorrow. // Tomorrow, I'll have to [get up/wake up] early. // I have to [get up/wake up] early tomorrow. // I've got to [get up/wake up] early tomorrow. | लागेल is **"will have to"**. "I have to" also works for tomorrow.
+no I'll must get up early tomorrow. | I will have get up early tomorrow.
+
+= noneed | "Don't have to" or "mustn't" | गरज नाही, की करूच नको? | don't have to | badge | Free to choose, or not allowed
+m तुला पैसे द्यायची गरज नाही. | You don't have to pay. | गरज नाही: it isn't needed, but you **may** if you like.
+l तुला;पैसे द्यायची;गरज;नाही > You;don't have to;pay > 0-0 1-2 2-1! 3-1 ^1
+u "गरज नाही" आणि "करू नकोस" यांत खूप फरक आहे: **गरज नाही म्हणजे "don't have to"**, आणि **अजिबात करू नकोस म्हणजे "mustn't"**. "Must" आणि "have to" जवळचे आहेत, पण "not" लागलं की ते **एकदम वेगळे** होतात.
+v **"Don't have to"** gives freedom: You don't have to dress up. **"Mustn't"** takes it away: You mustn't touch that wire. "You needn't come" is another way to say that there's no need.
+k गरज नाही: "don't have to". करूच नको: "mustn't". | गरज नाही: don't have to. मनाई: mustn't.
+g You don't have to pay today. | today | It's free of pressure **for now**. The time comes last. | तुला आज पैसे द्यायची गरज नाही.
+g You don't have to pay today, but you mustn't lose this receipt. | but you mustn't lose this receipt | First **freedom**, and then **a clear "don't"**. | तुला आज पैसे द्यायची गरज नाही, पण ही पावती हरवू नकोस.
+x You haven't to bring anything. | You don't have to bring anything. | "Have to" makes its "no" with **"don't"**, like any other action. | काही आणायची गरज नाही.
+x He don't have to know. | He doesn't have to know. | One person: **"doesn't"**. Then "have" loses its "s". | त्याला कळायची गरज नाही.
+X You must not worry, everything is fine. | You don't need to worry. Everything's fine. | "Must not" sounds like **a rule against worrying**. "Don't worry" is friendly too. | काळजी करायची गरज नाही, सगळं ठीक आहे.
+c The museum is free on Sundays. What do you tell a visitor?
+* You don't have to buy a ticket. | There's **no need**, because it's free.
+- You mustn't buy a ticket. | This says that buying one is **not allowed**.
+- You haven't to buy a ticket. | "Have to" needs **"don't"**.
+a तुला आत्ताच ठरवायची गरज नाही. | You ; don't have to ; decide ; right now. | गरज नाही gives **freedom**: "don't have to".
+f You don't have to smoke here. It's a hospital. | You mustn't smoke here. It's a hospital. // You must not smoke here. It's a hospital. // You can't smoke here. It's a hospital. // You aren't allowed to smoke here. It's a hospital. | In a hospital, it's **not allowed**: "mustn't" or "can't".
+s सोमवारी यायची गरज नाही. सुट्टी आहे. | You don't [have/need] to come on Monday. It's a holiday. // You needn't come on Monday. It's a holiday. // You don't [have/need] to come on Monday, it's a holiday. // You don't [have/need] to come on Monday because it's a holiday. // There's no need to come on Monday. It's a holiday. | गरज नाही is **"don't have to"**. And from lesson 2, the day is "it".
+no You mustn't come on Monday. It's a holiday. | You haven't to come on Monday. It's a holiday.
+
++ read | One laddoo a week | cake | Mr Kulkarni is a careful man, and he likes clear rules.
+p Mr Kulkarni had filled in a form with forty questions, and now the doctor was reading it. "You should walk every day," she said.
+p "I walk every day," said Mr Kulkarni.
+p "Very good. Where do you go?"
+p "To the sweet shop."
+p The doctor put down her pen. "Mr Kulkarni, you have to take these tablets every morning, and you mustn't skip breakfast. You should sleep for seven hours. And you should eat fewer sweets."
+p Mr Kulkarni looked so sad that she felt sorry for him. "You don't have to give them up completely," she added. "You can have one laddoo a week."
+p He sat up straight. This was a rule, and he respected rules. "Which day, doctor?"
+p "You don't have to fix the day."
+p "And the size?" he asked. "Do I have to decide that here?"
+p The doctor looked at him for a moment. "A normal laddoo, Mr Kulkarni."
+p The next week, he came in with a large box, and put it on her desk with great care. Inside, there was one laddoo. It was as big as a coconut.
+p "My wife made it," he said proudly. "She says it's normal in her family."
+gl you mustn't skip breakfast | नाश्ता चुकवायचा नाही
+gl give them up completely | पूर्ण सोडून देणं
+gl with great care | अगदी जपून
+gl as big as a coconut | नारळाएवढा
+c Which one can Mr Kulkarni choose for himself?
+* the day for his laddoo | "You **don't have to** fix the day."
+- whether to take the tablets | "You **have to** take these tablets."
+- whether to skip breakfast | "You **mustn't** skip breakfast."
+c Why does he ask about the size?
+* He's looking for a gap in the rule. | One laddoo is the rule, but **nobody said how big**.
+- He wants to lose weight. | Then he **wouldn't bring** a laddoo like a coconut.
+- He's worried about the price of laddoos. | Nobody **mentions money**.
+c "You should eat fewer sweets." How strong is this?
+* It's good advice. | "Should" is **advice**, and he treats it like that.
+- It's a strict rule. | That would be **"must"** or "have to".
+- It's an offer of help. | That would be **"Shall I"**.
+j डॉक्टरांचा नियम: आठवड्यात **एकच लाडू**. कुलकर्णी नियम मोडत नाहीत. ते फक्त **नारळाएवढा एक लाडू** घेऊन येतात! नियम पाळला, पण त्याचा अर्थ मात्र आपल्या सोयीने लावला.
+
++ words
+w fill in a form | फॉर्म भरणं | भरणं is "fill" for a bucket, and "fill in" for a form. In America, it's "fill out". | filled in a form | Please fill in this form.
+w skip breakfast | नाश्ता न करणं, चुकवणं | "Skip" means that you leave something out on purpose. You can skip a class too. | skip breakfast | Don't skip lunch.
+w give something up | सोडून देणं | सोडणं is "leave" for a place, but "give up" for a habit. | give them up | He gave up smoking last year.
+w feel sorry for someone | -बद्दल वाईट वाटणं | वाईट वाटणं becomes "feel sorry", with "for" and the person. | she felt sorry for him | I feel sorry for his neighbours.
+w take a tablet | गोळी घेणं | घेणं is "take" for medicine, but "have" for tea and food. | take these tablets | Take this tablet after dinner.
+w fewer sweets | कमी गोड | कमी is "fewer" for things you can count, and "less" for things you can't: fewer sweets, less sugar. | fewer sweets | We need fewer meetings.
+w as big as | -एवढा मोठा | -एवढा becomes "as big as", with "as" on both sides. | as big as a coconut | Their kitchen is as big as our flat.
+w put down a pen | पेन खाली ठेवणं | खाली is one small word here: "down". | put down her pen | Put down your phone and listen.
+s त्याने साखर सोडून दिलीये. | He has given up sugar. // He's given up sugar. // He has given sugar up. // He has stopped [eating/taking/having] sugar. | सोडून देणं is **"give up"** for a habit. दिलीये is the result now, so "has given up".
+no He has left sugar. | He has give up sugar.
+c Which sentence is correct?
+* My room is as big as a lift. | **"As" goes on both sides** of "big".
+- My room is as big like a small lift. | After "as big", it's **"as"**, not "like".
+- My room is big as like a lift. | Use the pair **"as big as"**.
+f There are less cars on Sundays. | There are fewer cars on Sundays. | You can **count** cars, so "fewer".
+
++ write | Advice and rules | bubble | You explain rules more often than you think: to a new student, a guest or a younger cousin.
+t College | A junior is starting at your college. Write three short sentences: one piece of advice, one thing they have to do, and one thing they don't have to do.
+y You should make friends with the librarian in the first week.
+y You have to submit your photo by Friday.
+y You don't have to buy every book on the list, whatever they tell you.
+t Work | A new colleague joins on Monday. Write three short sentences: one piece of advice, one thing they have to do, and one thing they don't have to do.
+y You should have lunch with the team on your first day.
+y You have to wear your badge in the building.
+y You don't have to laugh at the manager's jokes, but it helps.
+n सल्ला: should. | Advice: "should".
+n पर्याय नाही: have to. | No choice: "have to".
+n गरज नाही: don't have to. | Freedom: "don't have to".
+h After "should", there's no "to".
+h "Has to" goes with he, she or one person.
+h You've used "don't have to" for something that's free, not for something that's forbidden.
+
++ test
+f You should to back up your files every week. | You should back up your files every week. // You ought to back up your files every week. | After "should", **no "to"**.
+c There's a dangerous wire on the floor. What do you tell a child?
+* You mustn't touch that. | It's **not allowed**, because it's dangerous.
+- You don't have to touch that. | This only says that there's **no need**. The child might still try.
+- You haven't to touch that. | This isn't how "have to" makes its **"no"**.
+s आम्हाला शेवटी टॅक्सी करावी लागली. | In the end, we had to [take/get/hire/book/call] a [taxi/cab]. // We had to [take/get/hire/book/call] a [taxi/cab] in the end. // Finally, we had to [take/get/hire/book/call] a [taxi/cab]. // At last, we had to [take/get] a [taxi/cab]. // We finally had to [take/get/hire/book/call] a [taxi/cab]. | करावी लागली is **"had to"**, and then the short form.
+no In the end, we must take a taxi. | In the end, we had to took a taxi.
+f Would you mind to wait for five minutes? | Would you mind waiting for five minutes? // Could you wait for five minutes? // Would you wait for five minutes? // Would you mind waiting five minutes? | From lesson 13: after "mind", **"-ing"**.
+a मी तिथे गेलो, तेव्हा ती फोनवर बोलत होती. | When I got there, ; she ; was talking ; on the phone. | From lesson 11: talking is **the scene**, so "was talking". | She was talking on the phone when I got there.
++ revision
+r should | तू विश्रांती घ्यायला हवीस. Is it advice or a rule? How do you say it? | It's advice: You should rest. There's no "to" after "should". | सल्ला: should.
+r haveto | What are भरावा लागेल and भरावा लागला in English? | Will have to fill in, and had to fill in. | पर्याय नाही: have to, had to.
+r noneed | What's the difference between "You don't have to come" and "You mustn't come"? | The first gives freedom: come if you like. The second forbids it. | गरज नाही, आणि येऊच नको.
+r words | Which word partners say सोडून देणं, फॉर्म भरणं and -बद्दल वाईट वाटणं? Use each in a sentence of your own. | Give up, fill in a form and feel sorry for. For example: "I felt sorry for him. He filled in the form four times, and then he gave up." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f She doesn't has to pay for the ticket. | She doesn't have to pay for the ticket. // She does not have to pay for the ticket. // She needn't pay for the ticket. | After "doesn't", it's **"have"**: the "s" is used up.
+s तुम्ही हेल्मेट घालायलाच हवं. | You must wear a helmet. // You have to wear a helmet. // You've got to wear a helmet. // You must wear your helmet. // You have to wear your helmet. | घालायलाच, with -च, leaves **no choice**: "must" or "have to".
+no You must to wear a helmet. | You should to wear a helmet.
+c Your friend brought a gift, though you'd said no gifts. What do you say?
+* You didn't have to do that! | There was **no need**, and you're touched. It's a warm "thank you".
+- You mustn't do that! | This sounds like **a warning**.
+- You hadn't to do that! | "Have to" makes its past "no" with **"didn't"**.
+a तुला त्याची मदत घ्यावी लागेल. | You ; will ; have to ; ask ; him ; for help. | लागेल is **"will have to"**.

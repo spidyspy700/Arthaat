@@ -1,0 +1,820 @@
+{
+ "id": "4-4",
+ "chapter": 4,
+ "title": "“Is” or “are”",
+ "titleMr": "“is” की “are”",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "gate",
+  "lead": "In a short sentence, nobody mixes up “is” and “are”. In a long one, the main word gets lost, and even newspapers slip. This lesson teaches you to find it.",
+  "hook": {
+   "mr": "त्या मुलांपैकी एक माझा भाऊ आहे.",
+   "options": [
+    "One of those boys is my brother.",
+    "One of those boys are my brother."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "त्या मुलांपैकी",
+     "एक",
+     "माझा भाऊ",
+     "आहे"
+    ],
+    "en": [
+     "One",
+     "of those boys",
+     "is",
+     "my brother"
+    ],
+    "pairs": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2,
+      "key"
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "वाक्यात “boys” जवळ आहे, म्हणून “are” म्हणावंसं वाटतं. पण बोलतोय **एकाबद्दल**. मुख्य शब्द **“one”** आहे, म्हणून “is”."
+  },
+  "can": [
+   {
+    "idea": "each",
+    "mark": "has",
+    "en": "Each, every, one of: always one",
+    "mr": "प्रत्येक आणि पैकी एक: नेहमी एकच"
+   },
+   {
+    "idea": "number",
+    "mark": "is",
+    "en": "“A number of” and “the number of”",
+    "mr": "बरेचसे, की संख्या?"
+   }
+  ],
+  "build": {
+   "en": "The number of students is growing every year, so a number of them are still waiting outside.",
+   "mr": "विद्यार्थ्यांची संख्या दर वर्षी वाढतेय, त्यामुळे त्यांच्यापैकी बरेच अजून बाहेर थांबलेत."
+  }
+ },
+ "ideas": [
+  {
+   "id": "each",
+   "menu": "Find the main word",
+   "title": "Each, every, one of: always one",
+   "titleMr": "प्रत्येक आणि पैकी एक: नेहमी एकच",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "Everyone in my family like music.",
+     "right": "Everyone in my family likes music.",
+     "why": "“Everyone” is **one**, so “likes”.",
+     "mr": "माझ्या घरात सगळ्यांना संगीत आवडतं."
+    },
+    {
+     "wrong": "Every students have a locker.",
+     "right": "Every student has a locker.",
+     "why": "After “every”, the thing is **one** too: “student”.",
+     "mr": "प्रत्येक विद्यार्थ्याला लॉकर आहे."
+    },
+    {
+     "wrong": "One of my friend is in Canada.",
+     "right": "One of my friends is in Canada.",
+     "why": "You choose one **out of many**, so “friends”. But “is” still belongs to “one”.",
+     "mr": "माझा एक मित्र कॅनडात आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Each of the students has a pass.",
+     "mr": "प्रत्येक विद्यार्थ्याकडे पास आहे."
+    },
+    {
+     "en": "Each of the students at the gate has a pass.",
+     "add": "at the gate",
+     "note": "It goes **right after “students”**, because it says which students. “Each” still decides.",
+     "mr": "गेटवरच्या प्रत्येक विद्यार्थ्याकडे पास आहे."
+    },
+    {
+     "en": "Each of the students at the gate has a pass, but nobody has a photo on it.",
+     "add": "but nobody has a photo on it",
+     "note": "“Nobody” is **one** too, so “has”. And one “no” is enough.",
+     "mr": "गेटवरच्या प्रत्येक विद्यार्थ्याकडे पास आहे, पण कोणाच्याही पासवर फोटो नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Two of your three keys work. The third doesn’t. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "One of the keys doesn’t work.",
+       "reason": "The main word is **“one”**, so “doesn’t”."
+      },
+      {
+       "text": "One of the keys don’t work.",
+       "reason": "“Keys” is near, but it **doesn’t decide**."
+      },
+      {
+       "text": "One of the key doesn’t work.",
+       "reason": "One out of several: **“keys”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "सगळे तयार आहेत का?",
+     "quoteMr": true,
+     "parts": [
+      "ready",
+      "is",
+      "everyone"
+     ],
+     "accepted": [
+      "Is everyone ready?"
+     ],
+     "reason": "सगळे is many in Marathi, but **“everyone” is one** in English."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Each of these books have a story behind it.",
+     "accepted": [
+      "Each of these books has a story behind it."
+     ],
+     "reason": "The main word is **“each”**, so “has”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "माझी एक मैत्रीण सिनेमात काम करते.",
+     "quoteMr": true,
+     "accepted": [
+      "One of my friends works in films.",
+      "One of my friends works in the film industry.",
+      "One of my friends works in movies.",
+      "One of my friends works in cinema.",
+      "A friend of mine works in films.",
+      "A friend of mine works in the film industry.",
+      "A friend of mine works in movies.",
+      "A friend of mine works in cinema.",
+      "One of my friends acts in films.",
+      "One of my friends works as an actor in films.",
+      "One of my friends works as an actress in films.",
+      "A friend of mine acts in films."
+     ],
+     "reason": "“One of my **friends**“, but **“works”**, because it’s one person."
+    }
+   ],
+   "model": {
+    "mr": "प्रत्येक विद्यार्थ्याकडे पास आहे.",
+    "en": "Each of the students has a pass.",
+    "notice": "There are many students, but the main word is **“each”**: one at a time."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "प्रत्येक",
+      "विद्यार्थ्याकडे",
+      "पास",
+      "आहे"
+     ],
+     "en": [
+      "Each",
+      "of the students",
+      "has",
+      "a pass"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2,
+       "key"
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीतही “प्रत्येक विद्यार्थी **आला**“ म्हणतो, “आले” नाही. इंग्रजीतही तेच: each, every, everyone, one of **हे सगळे एकवचनी**. मधल्या “students” कडे बघू नका.",
+    "en": "**“Each”, “every”, “everyone”, “nobody” and “one of”** all take “is”, “has” or “does”. The words after “of” don’t decide, so cover them with your finger: Each (of the students) has a pass."
+   },
+   "takeaway": [
+    "Each has. Everyone is. One of them does.",
+    "प्रत्येक, सगळेजण, पैकी एक: एकवचन."
+   ]
+  },
+  {
+   "id": "number",
+   "menu": "Many people, or one number",
+   "title": "“A number of” and “the number of”",
+   "titleMr": "बरेचसे, की संख्या?",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "The news are good.",
+     "right": "The news is good.",
+     "why": "It ends in “s”, but it’s **one thing**.",
+     "mr": "बातमी चांगली आहे."
+    },
+    {
+     "wrong": "The police is looking for him.",
+     "right": "The police are looking for him.",
+     "why": "In Marathi too: पोलीस त्याला **शोधताहेत**. “The police” are many.",
+     "mr": "पोलीस त्याला शोधताहेत."
+    },
+    {
+     "wrong": "The list of names are on the door.",
+     "right": "The list of names is on the door.",
+     "why": "You see “names”, and “are” slips out. The main word is **“list”**, and there’s only one.",
+     "mr": "नावांची यादी दारावर आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The number of students is growing.",
+     "mr": "विद्यार्थ्यांची संख्या वाढतेय."
+    },
+    {
+     "en": "The number of students is growing, so a number of them are still waiting outside.",
+     "add": "so a number of them are still waiting outside",
+     "note": "**“A number of them”** means several people, so “are”.",
+     "mr": "विद्यार्थ्यांची संख्या वाढतेय, त्यामुळे त्यांच्यापैकी बरेच अजून बाहेर थांबलेत."
+    },
+    {
+     "en": "The number of students is growing every year, so a number of them are still waiting outside.",
+     "add": "every year",
+     "note": "The time stands next to **the fact it belongs to**.",
+     "mr": "विद्यार्थ्यांची संख्या दर वर्षी वाढतेय, त्यामुळे त्यांच्यापैकी बरेच अजून बाहेर थांबलेत."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You’re reading out a report. Which line is correct?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "The price of vegetables have gone up.",
+       "reason": "“Vegetables” is near, but it **doesn’t decide**."
+      },
+      {
+       "text": "The price of vegetables has gone up.",
+       "reason": "The main word is **“price”**, and it’s one."
+      },
+      {
+       "text": "The price of vegetable have gone up.",
+       "reason": "Two slips: **“vegetables”** and “has”."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "बरेच लोक अजून कामावर आहेत.",
+     "quoteMr": true,
+     "parts": [
+      "still",
+      "at work",
+      "a number of",
+      "are",
+      "people"
+     ],
+     "accepted": [
+      "A number of people are still at work."
+     ],
+     "reason": "“A number of” means **several**, so “are”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The number of cars on our roads are growing.",
+     "accepted": [
+      "The number of cars on our roads is growing."
+     ],
+     "reason": "It’s about **the number**, one figure: “is”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "या पिशवीतली फळं ताजी आहेत, पण पिशवी जुनी आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "The fruit in this bag is fresh, but the bag is old.",
+      "The fruits in this bag are fresh, but the bag is old.",
+      "The fruit in the bag is fresh, but the bag is old."
+     ],
+     "reason": "“Fruit” is usually one thing in English, like “food”: **“the fruit is”**. “The fruits are” is fine for different kinds."
+    }
+   ],
+   "model": {
+    "mr": "विद्यार्थ्यांची संख्या वाढतेय.",
+    "en": "The number of students is growing.",
+    "notice": "It’s about **the number**, and that’s one thing: “is”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "विद्यार्थ्यांची",
+      "संख्या",
+      "वाढतेय"
+     ],
+     "en": [
+      "The number",
+      "of students",
+      "is growing"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2,
+       "key"
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "“संख्या वाढतेय” हे एकवचन आहे, आणि इंग्रजीतही **“the number is”**. पण **“a number of students”** म्हणजे बरेच विद्यार्थी, म्हणून तिथे **“are”**. “A” आणि “the” मुळे सगळा अर्थ बदलतो.",
+    "en": "**“The number of”** talks about a figure: The number is 40. **“A number of”** means “several”, so it takes “are”. **“News”** and “maths” look like many but are one, and “people” and “police” are the other way round."
+   },
+   "takeaway": [
+    "The number is. A number of people are.",
+    "संख्या: is. बरेचसे: are."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: good morning, Isha",
+  "title": "Good morning, Isha",
+  "art": "badge",
+  "lead": "On the first day of the college festival, one guard stands between the crowd and the music.",
+  "story": [
+   "Each of the students had to show a pass at the gate, and Pawar Kaka took his work seriously. He had a list, a pen and a chair that he never used.",
+   "There was one problem. The number of passes was fifty, and the number of friends was not.",
+   "At five, a girl showed him her pass. The good news is that she was the real one. “Isha Kale,” he read. “Good morning, Isha.” It was evening, but he liked to be polite.",
+   "Ten minutes later, another girl came with a pass. “Isha Kale,” he read. “Good morning, Isha.”",
+   "Soon, a number of people had shown him the same name. Everyone was very friendly, and nobody looked him in the eye.",
+   "Then a tall boy with a beard arrived. Pawar Kaka studied the pass for a long time, and then he studied the beard. “Isha Kale,” he said slowly.",
+   "“Good morning, Kaka,” said the boy in a deep voice.",
+   "“Good morning, Isha,” said Pawar Kaka, and he opened the gate. “Tell your mother that one of us is getting old.”"
+  ],
+  "gloss": [
+   [
+    "took his work seriously",
+    "काम मनापासून करायचे"
+   ],
+   [
+    "nobody looked him in the eye",
+    "कोणीच नजरेला नजर देत नव्हतं"
+   ],
+   [
+    "a tall boy with a beard",
+    "दाढीवाला उंच मुलगा"
+   ],
+   [
+    "in a deep voice",
+    "खोल आवाजात"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "“The number of passes was fifty, and the number of friends was not.” What was happening?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Fifty friends came with passes.",
+      "reason": "The number of friends was **not** fifty."
+     },
+     {
+      "text": "More people came than passes.",
+      "reason": "Some students were **sharing** one pass."
+     },
+     {
+      "text": "Nobody had brought a pass.",
+      "reason": "Each of them **showed one**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why is it “a number of people **had** shown”, but “The number of passes **was** fifty”?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The first is a mistake in the story.",
+      "reason": "Both are **correct**."
+     },
+     {
+      "text": "The first means “several people”.",
+      "reason": "“A number of” is **many**. “The number” is **one figure**."
+     },
+     {
+      "text": "The first is about the past.",
+      "reason": "**Both** are about the past."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Does Pawar Kaka believe that the boy is Isha?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "No, but he lets him in.",
+      "reason": "His last line shows that he **knows very well**."
+     },
+     {
+      "text": "Yes, because he can’t read.",
+      "reason": "He **reads the name** every time."
+     },
+     {
+      "text": "Yes, because he’s very old.",
+      "reason": "He says it as **a joke**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "दाढीवाला मुलगा “इशा” म्हणून येतो. पवार काका त्याला पकडत नाहीत. ते म्हणतात, **“one of us is getting old”**, म्हणजे आपल्यापैकी एक जण म्हातारा होतोय! **सरळ आरोप न करता सांगितलं**, की मला सगळं कळलंय."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "take something seriously",
+    "mr": "मनापासून घेणं, गांभीर्याने घेणं",
+    "pair": "It has “-ly”, because it says how you take it: seriously.",
+    "place": "the lesson",
+    "seen": "took his work seriously",
+    "example": "She takes her music seriously."
+   },
+   {
+    "en": "look someone in the eye",
+    "mr": "नजरेला नजर देणं",
+    "pair": "In Marathi, you give a look. In English, you look the person “in the eye”.",
+    "place": "the lesson",
+    "seen": "looked him in the eye",
+    "example": "Look me in the eye and say that again."
+   },
+   {
+    "en": "a boy with a beard",
+    "mr": "दाढीवाला मुलगा",
+    "pair": "-वाला is often “with”: a man with a beard, a house with a garden.",
+    "place": "the lesson",
+    "seen": "a tall boy with a beard",
+    "example": "Who’s the woman with the red bag?"
+   },
+   {
+    "en": "in a deep voice",
+    "mr": "खोल आवाजात",
+    "pair": "आवाजात is “in a voice”, with “a” and the kind of voice before it.",
+    "place": "the lesson",
+    "seen": "in a deep voice",
+    "example": "He answered in a low voice."
+   },
+   {
+    "en": "show someone a pass",
+    "mr": "-ला पास दाखवणं",
+    "pair": "The person comes first, with no “to”: show him a pass.",
+    "place": "the lesson",
+    "seen": "showed him her pass",
+    "example": "Could you show me the photos?"
+   },
+   {
+    "en": "get old",
+    "mr": "म्हातारं होणं",
+    "pair": "होणं is often “get”: get old, get tired, get ready.",
+    "place": "the lesson",
+    "seen": "is getting old",
+    "example": "It’s getting late."
+   },
+   {
+    "en": "the news is",
+    "mr": "बातमी आहे",
+    "pair": "बातम्या can be many. In English, “news” is always one: some good news, a piece of news.",
+    "place": "the lesson",
+    "seen": "The good news is",
+    "example": "The news is on at nine."
+   },
+   {
+    "en": "a problem with",
+    "mr": "-मध्ये अडचण",
+    "pair": "A thing has a problem “with” it. A person has one “with” you.",
+    "place": "the lesson",
+    "seen": "There was one problem",
+    "example": "There’s a problem with my ticket."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "लाल पिशवीवाली बाई कोण आहे?",
+    "quoteMr": true,
+    "accepted": [
+     "Who is the woman with the red bag?",
+     "Who is the lady with the red bag?",
+     "Who’s the woman with the red bag?",
+     "Who’s the lady with the red bag?",
+     "Who is that woman with the red bag?",
+     "Who is that lady with the red bag?",
+     "Who’s that woman with the red bag?",
+     "Who’s that lady with the red bag?"
+    ],
+    "reason": "-वाली is **“with”**, and it’s “the”, because you can both see her."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "These news are very old.",
+    "accepted": [
+     "This news is very old.",
+     "The news is very old.",
+     "That’s very old news."
+    ],
+    "reason": "“News” is **one thing**: “this news is”."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "It’s nearly midnight. What do you say to your guests?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "Late is happening.",
+      "reason": "This is उशीर होतोय, **word for word**."
+     },
+     {
+      "text": "It’s becoming to late.",
+      "reason": "“Becoming late” isn’t natural, and **“to”** doesn’t belong here."
+     },
+     {
+      "text": "It’s getting late.",
+      "reason": "होणं is **“get”**: उशीर होतोय."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "People and numbers",
+  "art": "clip",
+  "lead": "Reports, news and family gossip are full of these sentences. The longer they get, the more the main word matters.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write one sentence with “Each of” or “One of”, and one with “The number of” or “A number of”, about your college or your class.",
+    "model": [
+     "One of my teachers knows the name of every student since 1998.",
+     "The number of people in the canteen is always higher than the number in the library."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write one sentence with “Each of” or “One of”, and one with “The number of” or “A number of”, about your work or your town.",
+    "model": [
+     "Each of our branches has its own way of making tea.",
+     "A number of customers have asked for the old packet, because it was easier to open."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी मुख्य शब्द शोधा.",
+    "First, find the main word."
+   ],
+   [
+    "each, one of, everyone, the number: एकवचन.",
+    "“Each”, “one of”, “everyone” and “the number” take “is” or “has”."
+   ],
+   [
+    "a number of: अनेकवचन.",
+    "“A number of” takes “are” or “have”."
+   ]
+  ],
+  "checks": [
+   "You’ve covered the words after “of” and checked the rest.",
+   "After “one of”, the thing has an “s”.",
+   "“News” goes with “is”, and “people” goes with “are”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "One of the windows are broken.",
+   "accepted": [
+    "One of the windows is broken."
+   ],
+   "reason": "The main word is **“one”**: “is”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Your team finished everything on time. What do you write to your manager?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "Everyone have worked very hard.",
+     "reason": "It feels like many, but English treats it as **one**."
+    },
+    {
+     "text": "Everyone has worked very hard.",
+     "reason": "“Everyone” is **one**, so “has”."
+    },
+    {
+     "text": "Everyones has worked very hard.",
+     "reason": "“Everyone” **never takes an “s”**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "प्रत्येक खोलीला एक खिडकी आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "Every room has a window.",
+    "Each room has a window.",
+    "Every room has one window.",
+    "Each of the rooms has a window.",
+    "There’s a window in every room.",
+    "There is a window in every room.",
+    "There’s a window in each room."
+   ],
+   "reason": "प्रत्येक is **one**: “room” and “has”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I need few minutes to get ready.",
+   "accepted": [
+    "I need a few minutes to get ready."
+   ],
+   "reason": "From lesson 19: some, not almost none, so **“a few”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "शाळा सकाळी सात वाजता सुरू होते.",
+   "quoteMr": true,
+   "parts": [
+    "starts",
+    "in the morning",
+    "seven",
+    "school",
+    "at"
+   ],
+   "accepted": [
+    "School starts at seven in the morning."
+   ],
+   "reason": "From lesson 18: school **for classes** has no “the”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "each",
+    "ask": "प्रत्येक विद्यार्थ्याकडे पास आहे. Why is it “has”, when there are so many students?",
+    "answer": "The main word is “each”, and it’s one: Each of the students has a pass.",
+    "mr": "मुख्य शब्द: each."
+   },
+   {
+    "id": "r2",
+    "idea": "number",
+    "ask": "What’s the difference between “a number of” and “the number of”?",
+    "answer": "“A number of” means several: they are. “The number of” is one figure: it is.",
+    "mr": "बरेचसे: are. संख्या: is."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say गांभीर्याने घेणं, दाढीवाला and नजरेला नजर देणं? Use each in a sentence of your own.",
+    "answer": "Take seriously, with a beard and look in the eye. For example: “The man with the beard looked me in the eye. Nobody had ever taken my samosas so seriously.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "The quality of these mangoes are excellent.",
+    "accepted": [
+     "The quality of these mangoes is excellent.",
+     "These mangoes are excellent."
+    ],
+    "reason": "The main word is **“quality”**: “is”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "कोणालाच उत्तर माहीत नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "Nobody knows the answer.",
+     "No one knows the answer.",
+     "None of us knows the answer.",
+     "None of them knows the answer."
+    ],
+    "reason": "कोणालाच... नाही is one word: **“nobody”**, and it’s one, so “knows”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You read this in a newspaper. Which headline is correct?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "A number of trains is late today.",
+      "reason": "“Is” goes with **“the number”**."
+     },
+     {
+      "text": "The number of trains are late today.",
+      "reason": "A number can’t be **late**."
+     },
+     {
+      "text": "A number of trains are late today.",
+      "reason": "“A number of” means **several**: “are”."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "त्यापैकी एक पुस्तक माझं आहे.",
+    "quoteMr": true,
+    "parts": [
+     "of",
+     "is",
+     "mine",
+     "those",
+     "books",
+     "one"
+    ],
+    "accepted": [
+     "One of those books is mine."
+    ],
+    "reason": "The main word is **“one”**: “is”."
+   }
+  ]
+ }
+}

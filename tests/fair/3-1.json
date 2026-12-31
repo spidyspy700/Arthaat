@@ -1,0 +1,41 @@
+{
+ "a4": [
+  [
+   "Could you send me Meera’s number, please?"
+  ],
+  [
+   "Please you send me Meera’s number.",
+   "Could you to send me Meera’s number?"
+  ]
+ ],
+ "b4": [
+  [
+   "Could I use your charger?"
+  ],
+  [
+   "Shall I use your charger?",
+   "I use your charger?"
+  ]
+ ],
+ "w3": [
+  [],
+  [
+   "Please keep the cup on place.",
+   "Please put the cup."
+  ]
+ ],
+ "t3": [
+  [],
+  [
+   "Shall I park here?",
+   "I park here?"
+  ]
+ ],
+ "f1": [
+  [],
+  [
+   "Do I call a taxi for you?",
+   "I call a taxi for you?"
+  ]
+ ]
+}

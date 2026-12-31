@@ -30,3 +30,19 @@ One line, one thing. The first word says what it is; ` | ` separates its fields.
 
 A chapter test starts with `kind test`: `screen` (title, lead), questions each followed by `@ lesson step`, `write` (title, drawing, lead, task with “60 to 80 words”), `y`, `n`, `h`,
 three `way` (Marathi, plain, question, `polished` or `witty`) with `wp`, `ww` (line, when) and `wy`, `own` (Marathi, plain, polished, witty, note, takeaway in both languages), `later` (three question ids), `ready`.
+
+## What the checks usually catch
+
+- `u` and `v`: at most three sentences each. `also` needs a `**mark**`, like every explanation over 60 characters.
+- The right option is at most one word longer than the longest wrong one.
+- The first `g` is the model plus its added part, so a model of two sentences grows at its end.
+- The words in a `w` line's fourth field must be in the story, exactly. The hook's sentences appear nowhere else in the lesson.
+- No word partner is used twice in the course: `grep -h "^w " lessons/source/*.txt | cut -d'|' -f1`, and look in `lessons/1-*.json` too.
+- `later` in a chapter test: three questions of the kind `s`.
+- A chapter test needs one question for each step of its chapter; `@ 4-3 words` is allowed too.
+
+## Choices already made
+
+- Everyday people: Rohan, Aisha, Meera, Sagar, Omkar, Tanvi, Nikhil, Isha, Aaji. British spelling. No long dashes. The joke in the story comes from the grammar point itself.
+- The first question of a story is never harder than the story. The last two test questions, and one or more in revision, come from earlier lessons ("From lesson 18: ...", counted 1 to 60).
+- Openings still free (`js/scenes.js`): lecture and phoneshop for chapter 5; trek, office, budget, bookshop, cricket for 6; postman, repair, whiteboard for 7; balcony, picnic, photo, farm, verandah, market, interview for 8; rehearsal, signboard, press for 9; inbox, corridor, tiffin, application, posting for 10; panel, roundtable, videocall, numbers, conference and paar or shala for 11; neighbours, sweets, carrom for 12; serial, radio for 13; tailor, mehfil for 14.
