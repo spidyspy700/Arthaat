@@ -45,4 +45,4 @@ three `way` (Marathi, plain, question, `polished` or `witty`) with `wp`, `ww` (l
 
 - Everyday people: Rohan, Aisha, Meera, Sagar, Omkar, Tanvi, Nikhil, Isha, Aaji. British spelling. No long dashes. The joke in the story comes from the grammar point itself.
 - The first question of a story is never harder than the story. The last two test questions, and one or more in revision, come from earlier lessons ("From lesson 18: ...", counted 1 to 60).
-- Openings still free (`js/scenes.js`): postman, repair, whiteboard for chapter 7; balcony, picnic, photo, farm, verandah, market, missed for 8; rehearsal, signboard, press for 9; inbox, corridor, tiffin, application, posting for 10; panel, roundtable, videocall, numbers, conference, waiting for 11; neighbours, sweets, carrom for 12; serial, radio for 13; tailor, mehfil for 14.
+- Openings still free (`js/scenes.js`): rehearsal, signboard, press for chapter 9; rehearsal, signboard, press for 9; inbox, corridor, tiffin, application, posting for 10; panel, roundtable, videocall, numbers, conference, waiting for 11; neighbours, sweets, carrom for 12; serial, radio for 13; tailor, mehfil for 14.
