@@ -1,0 +1,82 @@
+/* Lesson 1.1: only what the approved look (day-1.css) doesn't have yet. */
+
+.steps a { min-height: 44px; }
+aside h2 span { margin-left: 6px; color: var(--quiet); font: 400 14.5px/1.4 var(--teach); }
+.chapters li { grid-template-columns: 26px 1fr auto; gap: 4px; }
+.chapters .is-now { color: var(--ink); font-weight: 600; }
+.section + .lead { margin-top: 6px; }
+.section + .examples { margin-top: 8px; }
+
+/* understanding comes in Marathi first */
+.explain--mr [lang="mr"] { font-size: 20px; }
+
+.avoid { display: grid; margin-top: 6px; }
+.avoid li { display: grid; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.avoid__line { display: grid; grid-template-columns: 58px 1fr; align-items: baseline; font: 400 21px/1.4 var(--book); }
+.avoid__line b { font: 600 15px/1.4 var(--teach); }
+.avoid__line--no b { color: var(--bad); }
+.avoid__line--yes b { color: var(--good); }
+.avoid__line--no span { color: var(--quiet); }
+.avoid__why { margin-top: 4px; }
+.avoid [lang="mr"] { font-size: 18px; line-height: 1.7; }
+.avoid__tag { justify-self: start; margin-bottom: 4px; padding: 1px 10px 2px; background: var(--tint); font-size: 15px; }
+
+.tiles { display: grid; gap: 10px; margin-top: 12px; }
+.tiles__line { display: flex; flex-wrap: wrap; gap: 8px; min-height: 61px; padding: 8px 0; border-bottom: 1.5px solid var(--control); }
+.tiles__bank { display: flex; flex-wrap: wrap; gap: 8px; min-height: 46px; }
+.tiles button:not(.button) { min-height: 44px; padding: 5px 14px; border: 1px solid var(--control); border-radius: 5px; background: var(--paper); font: 400 20px/1.35 var(--book); }
+.tiles button:not(.button):hover { background: var(--wash); }
+.tiles__line button:not(.button) { border-color: var(--ink); background: var(--wash); }
+.tiles .button { justify-self: start; }
+.answer .link { justify-self: start; padding: 0; }
+.answer [lang="mr"] { font-size: 18px; line-height: 1.7; }
+
+.recall .button { margin-top: 10px; }
+.pair { display: flex; flex-wrap: wrap; gap: 10px; }
+.notice { margin-top: 18px; padding: 10px 16px; background: var(--wash); }
+.end { margin-top: 28px; }
+
+.meanings { display: grid; gap: 4px 44px; margin: 6px 0 0; }
+.meanings div { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: baseline; }
+.meanings dt { font: 400 19px/1.5 var(--book); }
+.meanings dd { margin: 0; font-size: 18px; line-height: 1.7; }
+details { max-width: 760px; margin-top: 30px; }
+summary { min-height: 44px; padding: 9px 0; font-weight: 600; cursor: pointer; }
+
+.task { max-width: 62ch; margin-top: 16px; font-size: 18px; }
+.plan { display: grid; gap: 10px; margin-top: 8px; }
+.plan li { display: grid; grid-template-columns: 30px 1fr; align-items: baseline; }
+.plan b { font-weight: 600; }
+.plan [lang="mr"] { font-size: 18px; line-height: 1.6; }
+.plan--big { gap: 18px; margin-top: 24px; }
+.plan--big li { grid-template-columns: 38px 1fr; }
+.plan--big p:first-child { font: 400 23px/1.4 var(--book); }
+.plan--big + .section + .gloss + .button { margin-top: 18px; }
+.write textarea { min-height: 260px; }
+.letter { display: grid; gap: 12px; max-width: 62ch; padding: 18px 20px; border: 1px solid var(--line); background: #fff; font: 400 18.5px/1.6 var(--book); white-space: pre-line; }
+.letter p:first-child { font-weight: 600; font-family: var(--teach); font-size: 16px; }
+.checks { display: grid; gap: 2px; margin-top: 14px; }
+.checks h2 { font-size: 17px; font-weight: 600; }
+.checks label { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: center; min-height: 44px; cursor: pointer; }
+.checks input { width: 20px; height: 20px; margin: 0; accent-color: var(--ink); }
+
+.answers { display: grid; gap: 24px; margin-top: 22px; padding: 18px 0; border-block: 1px solid var(--line); }
+.answers > div { display: grid; gap: 8px; align-content: start; justify-items: start; }
+.note { color: var(--quiet); font-size: 16px; }
+.spoken { font: 400 20px/1.55 var(--book); }
+.record { display: grid; gap: 12px; justify-items: start; margin-top: 12px; }
+.record [data-on] { background: var(--ink); color: #fff; }
+.record audio { width: min(100%, 420px); }
+
+@container (min-width: 660px) {
+  .explain--mr { grid-template-columns: 1.15fr 1fr; }
+  .meanings { grid-template-columns: 1fr 1fr; }
+  .answers { grid-template-columns: 1fr 1.25fr; gap: 44px; }
+  .avoid li { max-width: 760px; }
+}
+
+/* the Marathi meaning is part of the lesson, not a footnote */
+.examples [lang="mr"] { font-size: 18.5px; }
+.chapters li { align-items: baseline; }
+.answers .hear { grid-area: auto; }
+.head + .ask, .lead + .ask, .notice + .ask { margin-top: 30px; }

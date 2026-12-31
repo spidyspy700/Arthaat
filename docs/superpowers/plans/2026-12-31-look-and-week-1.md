@@ -12,6 +12,9 @@
 
 ← Back to [project notes](../../../NOTES.md)
 
+> **Out of date since 2026-12-31.** Tasks 1-3 are done and stay valid. Do not build Tasks 4-9: the course changed from days
+> to chapters. A new plan for Chapter 1 follows the user's trial of lesson 1.1.
+
 > **Revised 2026-12-31** after the user approved the second look: English-first, advanced level, threads between the
 > two languages.
 

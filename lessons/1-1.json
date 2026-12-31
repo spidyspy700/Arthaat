@@ -1,0 +1,186 @@
+{
+  "id": "1-1",
+  "chapter": 1,
+  "title": "Place decides meaning",
+  "test": [
+    { "id": "t1", "type": "choose", "ask": "Which sentence can go into a formal email as it is?", "correct": 1, "options": [
+      { "text": "I finished the report and sent to Meera.", "reason": "Sent what? English needs “it” after “sent”." },
+      { "text": "I finished the report and sent it to Meera.", "reason": "The doer, the action and the thing are all there." },
+      { "text": "Finished the report and sent it to Meera.", "reason": "This is fine in a chat. A formal email needs “I”." }] },
+    { "id": "t2", "type": "choose", "ask": "Which word order sounds natural?", "correct": 0, "options": [
+      { "text": "She explained the problem clearly.", "reason": "The action and its object stay together. “Clearly” comes after them." },
+      { "text": "She explained clearly the problem.", "reason": "“Clearly” separates the action from the problem." }] },
+    { "id": "t3", "type": "type", "ask": "Fix the mistake", "quote": "Can you tell me what is the last date?", "accepted": ["Can you tell me what the last date is?", "Can you tell me the last date?"], "reason": "The question is already in “Can you tell me”. After that, use the normal order: the last date is." },
+    { "id": "t4", "type": "type", "ask": "Say this in English", "quote": "मला तिचा नंबर आठवत नाही.", "quoteMr": true, "accepted": ["I don't remember her number.", "I can't remember her number.", "I can't recall her number.", "I don't recall her number."], "reason": "मला becomes “I” here, because you are the one who can’t remember." },
+    { "id": "t5", "type": "choose", "ask": "Which one is correct?", "correct": 0, "options": [
+      { "text": "The list of holidays is on the notice board.", "reason": "The list is on the board. “Holidays” only tells you which list." },
+      { "text": "The list of holidays are on the notice board.", "reason": "“Are” has followed the nearest word. Ask what is on the board: the list." }] }
+  ],
+  "ideas": [
+    {
+      "id": "place", "menu": "Who did it?", "title": "Move the names, and the winner changes", "art": "cup",
+      "lead": "Riya and Kabir played the final. Read these four sentences and notice who wins.",
+      "see": [
+        ["Riya beat Kabir.", "Riya won.", "रियाने कबीरला हरवलं."],
+        ["Kabir beat Riya.", "The same three words, but now Kabir won.", "कबीरने रियाला हरवलं."],
+        ["Riya was beaten by Kabir.", "Riya comes first, but Kabir won. “Was beaten by” tells you.", "रियाला कबीरने हरवलं."],
+        ["Did Riya beat Kabir?", "Only “did” moves to the front. Riya is still before “beat”.", "रियाने कबीरला हरवलं का?"]
+      ],
+      "understand": {
+        "loom": { "mr": ["कबीरला", "रियाने", "हरवलं"], "en": ["Riya", "beat", "Kabir"], "pairs": [[1, 0, "key"], [2, 1], [0, 2]], "pick": 0 },
+        "mr": "मराठीत “-ने” आणि “-ला” सांगतात, कोणी हरवलं आणि कोणाला हरवलं. म्हणून “रियाने कबीरला” म्हणा किंवा “कबीरला रियाने” म्हणा, जिंकली रियाच. इंग्रजीत -ने आणि -ला नाहीत. तिथे हे काम जागा करते: जो आधी, तो करणारा.",
+        "en": "In English, the place before the action belongs to the doer. To put someone else there, change the action too: “beat” becomes “was beaten by”. That’s how English does what Marathi does by simply moving a word."
+      },
+      "avoid": [
+        { "wrong": "Please check carefully the draft.", "right": "Please check the draft carefully.", "why": "Nothing comes between the action and the thing. “Carefully” goes after both.", "mr": "मसुदा नीट तपासा." },
+        { "wrong": "She yesterday submitted the project.", "right": "She submitted the project yesterday.", "why": "In Marathi, काल sits comfortably in the middle. In English, time goes to the end, or to the very beginning.", "mr": "तिने काल प्रोजेक्ट जमा केला." },
+        { "wrong": "Could you tell me where is the lab?", "right": "Could you tell me where the lab is?", "why": "“Could you tell me” is already the question. The part after it goes back to the normal order.", "mr": "लॅब कुठे आहे, सांगाल का?", "fluent": true }
+      ],
+      "try": [
+        { "id": "a1", "type": "arrange", "ask": "Put this in English", "quote": "कबीरला रियाने मदत केली.", "quoteMr": true, "parts": ["Kabir", "helped", "Riya"], "accepted": ["Riya helped Kabir."], "reason": "कबीरला comes first in Marathi, but रियाने tells you who helped. In English, Riya must come first." },
+        { "id": "a2", "type": "arrange", "ask": "Build a polite request", "parts": ["carefully", "by Friday", "the draft", "please read"], "accepted": ["Please read the draft carefully by Friday.", "By Friday please read the draft carefully."], "reason": "Action, thing, how, when: read + the draft + carefully + by Friday." },
+        { "id": "a3", "type": "type", "ask": "Fix the mistake", "quote": "Do you know where is the seminar hall?", "accepted": ["Do you know where the seminar hall is?"], "reason": "“Do you know” asks the question. After “where”, use the normal order: the seminar hall is." },
+        { "id": "a4", "type": "choose", "ask": "Your email is about the printer, and you don’t want to name who broke it. What do you write?", "correct": 1, "options": [
+          { "text": "The printer damaged yesterday.", "reason": "This says that the printer damaged something. We’re still waiting to hear what." },
+          { "text": "The printer was damaged yesterday.", "reason": "The printer comes first, and “was damaged” shows that it didn’t do the damage." },
+          { "text": "Yesterday damaged the printer.", "reason": "Now “yesterday” is the doer. It was a bad day, but not that bad." }] }
+      ]
+    },
+    {
+      "id": "nobody-missing", "menu": "Leave nobody out", "title": "English doesn’t like an empty place", "art": "umbrella",
+      "lead": "In each sentence, English uses a word that Marathi leaves out or treats differently. Look for it.",
+      "see": [
+        ["It’s raining.", "“It” isn’t a person or a thing. It only fills the doer’s place.", "पाऊस पडतोय."],
+        ["I’m late.", "Marathi says that lateness happened to me. English makes me the subject.", "मला उशीर झाला."],
+        ["I like this song.", "In Marathi, the song pleases me. In English, I do the liking.", "मला हे गाणं आवडतं."],
+        ["I finished the report and sent it to Meera.", "Marathi doesn’t repeat the report. English does, with “it”.", "मी रिपोर्ट पूर्ण केला आणि मीराला पाठवला."]
+      ],
+      "understand": {
+        "loom": { "mr": ["मला", "तिचं नाव", "आठवत", "नाही"], "en": ["I", "can’t", "remember", "her name"], "pairs": [[0, 0, "key"], [3, 1], [2, 2], [1, 3]], "pick": 0 },
+        "mr": "“मला आठवत नाही”, “मला उशीर झाला”, “मला आवडतं”: अशा वाक्यांत मराठी “मला” म्हणते, पण इंग्रजी बहुतेक वेळा “I” म्हणते. आणि “मीराला पाठवला” म्हटलं की रिपोर्टच पाठवला, हे “पाठवला” वरून कळतं. इंग्रजीत “sent” वरून काहीच कळत नाही, म्हणून “it” लागतंच.",
+        "en": "Marathi verbs carry clues, so you can leave words out: पाठवला already points to the report. The English word “sent” gives no such clue. So fill both places: who does it, before the action, and what it’s done to, after the action."
+      },
+      "avoid": [
+        { "wrong": "Is difficult to explain.", "right": "It’s difficult to explain.", "why": "A statement needs something before “is”, even if it’s only “it”.", "mr": "समजावणं अवघड आहे." },
+        { "wrong": "“Did you like the movie?” “Yes, I liked.”", "right": "“Did you like the movie?” “Yes, I liked it.”", "why": "आवडला is complete in Marathi. “Liked” isn’t complete in English. “Yes, I did” is also right.", "mr": "“सिनेमा आवडला का?” “हो, आवडला.”" },
+        { "wrong": "I’ve attached the form. Please sign and send to HR.", "right": "I’ve attached the form. Please sign it and send it to HR.", "why": "Many good writers miss this one in emails. Each action needs its own “it”.", "mr": "मी फॉर्म जोडला आहे. कृपया सही करून एचआरला पाठवा.", "fluent": true }
+      ],
+      "heard": {
+        "lead": "Now that you know the full sentence, you can hear what’s missing. In serials, friends drop the first word or two. Say these to friends, but don’t write them in an email.",
+        "rows": [
+          ["Sounds good.", "That sounds good.", "छान वाटतंय. चालेल."],
+          ["You coming?", "Are you coming?", "येतोयस का?"],
+          ["Told you.", "I told you.", "सांगितलं होतं ना!"]
+        ]
+      },
+      "try": [
+        { "id": "b1", "type": "type", "ask": "Fix the second sentence. Write both.", "quote": "The seminar was excellent. I really enjoyed.", "accepted": ["The seminar was excellent. I really enjoyed it.", "The seminar was excellent. I really enjoyed myself.", "I really enjoyed it."], "reason": "Enjoyed what? “Enjoy” always needs something after it." },
+        { "id": "b2", "type": "type", "ask": "Say this in English", "quote": "मला हा प्रश्न समजला नाही.", "quoteMr": true, "accepted": ["I didn't understand this question.", "I didn't understand the question.", "I don't understand this question.", "I don't understand the question.", "I haven't understood this question.", "I haven't understood the question."], "reason": "मला becomes “I”, and the question goes after the action." },
+        { "id": "b3", "type": "arrange", "ask": "Build one sentence", "parts": ["hard", "to choose", "is", "between two good offers", "it"], "accepted": ["It is hard to choose between two good offers."], "reason": "“It” holds the doer’s place, and the long part can wait until the end. Good writers do this all the time." },
+        { "id": "b4", "type": "choose", "ask": "Your manager asks, “Did you send the invoice?” What do you reply?", "correct": 2, "options": [
+          { "text": "Yes, I sent.", "reason": "The place after “sent” is empty. Sent what?" },
+          { "text": "Yes, sent to the client this morning.", "reason": "Fine in a chat with a teammate, but it still leaves out both “I” and “it”." },
+          { "text": "Yes, I sent it to the client this morning.", "reason": "Doer, action, thing, to whom, when. Nothing is missing." }] }
+      ]
+    },
+    {
+      "id": "close", "menu": "Keep them close", "title": "Don’t keep your reader waiting for the action", "art": "clip",
+      "lead": "This is where good speakers become advanced ones. All four sentences are correct. Which one makes you work hardest?",
+      "see": [
+        ["The report is ready.", "“Report” and “is ready” are together. Easy.", "रिपोर्ट तयार आहे."],
+        ["The report on water quality is ready.", "Three words come between them. Still easy.", "पाण्याच्या गुणवत्तेचा रिपोर्ट तयार आहे."],
+        ["The report that the team we hired last month to test the water in three villages prepared is ready.", "Fifteen words come between them. By “is ready”, you’ve forgotten the report.", "तीन गावांतलं पाणी तपासायला गेल्या महिन्यात नेमलेल्या टीमने तयार केलेला रिपोर्ट तयार आहे."],
+        ["The report is ready: the team we hired last month has tested the water in all three villages.", "Long, detailed and easy. The news comes first.", "रिपोर्ट तयार आहे. गेल्या महिन्यात नेमलेल्या टीमने तिन्ही गावांतलं पाणी तपासलं आहे."]
+      ],
+      "understand": {
+        "loom": { "mr": ["टीमने", "रिपोर्ट", "वेळेवर", "पाठवला"], "en": ["The team", "sent", "the report", "on time"], "pairs": [[0, 0], [3, 1, "key"], [1, 2], [2, 3]], "pick": 1 },
+        "mr": "मराठीत क्रियापद शेवटी येतं, म्हणून आपल्याला शेवटपर्यंत थांबायची सवय असते. इंग्रजी वाचणाऱ्याला ती सवय नसते. कोणी, हे कळलं की लगेच त्याला काय केलं, ते हवं असतं. म्हणून मुख्य गोष्ट आधी सांगा आणि तपशील नंतर.",
+        "en": "Follow the thick thread: the last word in Marathi becomes the second part in English. A complex sentence isn’t one that makes the reader wait. It’s one that gives the main point early, then adds to it."
+      },
+      "avoid": [
+        { "wrong": "The list of selected students are on the website.", "right": "The list of selected students is on the website.", "why": "What is on the website? The list. “Students” is only standing nearer.", "mr": "निवडलेल्या विद्यार्थ्यांची यादी वेबसाइटवर आहे." },
+        { "wrong": "One of my friends work in Nagpur.", "right": "One of my friends works in Nagpur.", "why": "Only one friend works there, so the action follows “one”, not “friends”.", "mr": "माझा एक मित्र नागपूरला काम करतो." },
+        { "wrong": "The reason for the delay in the delivery of the parts that we ordered in June is a strike.", "right": "The parts we ordered in June are late because of a strike.", "why": "The first one is correct, but heavy. Find the real news (the parts are late) and start there.", "mr": "जूनमध्ये मागवलेले पार्ट्स संपामुळे उशिरा येणार आहेत.", "fluent": true, "labels": ["Heavy", "Clear"] }
+      ],
+      "try": [
+        { "id": "c1", "type": "choose", "ask": "Complete the sentence: The quality of these samples ___ good.", "correct": 0, "options": [
+          { "text": "is", "reason": "The quality is good. “Samples” only tells you whose quality." },
+          { "text": "are", "reason": "“Samples” is nearer, but the sentence is about the quality." }] },
+        { "id": "c2", "type": "type", "ask": "Fix the mistake", "quote": "One of the lifts are not working.", "accepted": ["One of the lifts is not working.", "One of the lifts isn't working."], "reason": "Only one lift has the problem, so use “is”." },
+        { "id": "c3", "type": "type", "ask": "Say this in English. Start with “The list”.", "quote": "निवडलेल्या उमेदवारांची यादी उद्या जाहीर होईल.", "quoteMr": true, "accepted": ["The list of selected candidates will be announced tomorrow.", "The list of the selected candidates will be announced tomorrow.", "The list of selected candidates will be published tomorrow.", "The list of selected candidates will be released tomorrow.", "The list of selected candidates will be declared tomorrow.", "The list of selected candidates will be out tomorrow.", "The list of shortlisted candidates will be announced tomorrow."], "reason": "Start with the list, say which list, then give the action. Tomorrow goes at the end." },
+        { "id": "c4", "type": "choose", "ask": "You’re updating a busy professor. Which line works best?", "correct": 1, "options": [
+          { "text": "The presentation that the seniors who organised last year’s fest asked us to prepare for the sponsors is complete.", "reason": "Correct, but the professor has to wait until the last word for the news." },
+          { "text": "The sponsors’ presentation is complete. We prepared it at the request of the seniors who organised last year’s fest.", "reason": "The news comes in the first five words. The detail follows for anyone who wants it." },
+          { "text": "Complete is the presentation for the sponsors.", "reason": "The news is early, but the order is wrong. It sounds like poetry." }] }
+      ]
+    }
+  ],
+  "read": {
+    "menu": "Read: the cake", "title": "The wrong cake", "art": "cake",
+    "lead": "As you read, look for the doer and the action in each long sentence. Skip what’s between them the first time.",
+    "story": [
+      "Rohan had been in his first job for four days when he was asked to announce the result of the office cricket final. He was tired, he was in a hurry, and he translated straight from Marathi: “Accounts team Sales team defeated yesterday.”",
+      "In his head, the sentence was perfectly clear. In Marathi, it would have been. But Leena from HR, who hadn’t seen the match, read the first name, noticed the word “defeated”, and ordered a cake.",
+      "The cake arrived at four o’clock. It said, “Well played, Accounts!”",
+      "The Accounts team, who had lost by ninety runs, looked at it for a long time. Then their captain, a man known for checking every bill twice, picked up the knife and said that it would be rude to question the paperwork.",
+      "Isha from the content team sat down beside Rohan. “In Marathi, one little -ला would have saved you,” she said. “In English, all you have is the order.”",
+      "Rohan sent a correction: “The Sales team defeated the Accounts team yesterday.” It was clear, it was correct, and it was far too late. There was no cake left."
+    ],
+    "gloss": [["defeated", "हरवलं"], ["known for", "एखाद्या गोष्टीसाठी ओळखला जाणारा"], ["paperwork", "कागदपत्रं"], ["far too late", "फारच उशीर"]],
+    "ask": [
+      { "id": "d1", "type": "choose", "ask": "What did Rohan want to say?", "correct": 0, "options": [
+        { "text": "The Sales team won.", "reason": "He was thinking: अकाउंट्स टीमला सेल्स टीमने काल हरवलं. The -ला and -ने were lost on the way." },
+        { "text": "The Accounts team won.", "reason": "That’s what Leena understood, because “Accounts” came first." },
+        { "text": "The match was a draw.", "reason": "Nobody drew. Accounts lost by ninety runs." }] },
+      { "id": "d2", "type": "choose", "ask": "“The Accounts team, who had lost by ninety runs, looked at it for a long time.” What’s the main action?", "correct": 1, "options": [
+        { "text": "had lost", "reason": "This is inside the commas, so it’s extra information." },
+        { "text": "looked", "reason": "Take out the part between the commas: The Accounts team looked at it. This trick works on most long sentences." }] },
+      { "id": "d3", "type": "choose", "ask": "What does the captain really mean?", "correct": 2, "options": [
+        { "text": "He believes that his team won.", "reason": "They lost by ninety runs. He knows." },
+        { "text": "He wants Leena to check the papers.", "reason": "He wants the opposite. If she checks, there’s no cake." },
+        { "text": "He knows it’s a mistake, and he wants the cake anyway.", "reason": "He hides a greedy idea behind polite, serious words. That’s the joke." }] }
+    ],
+    "jokeMr": "हा माणूस प्रत्येक बिल दोनदा तपासतो. पण फुकटचा केक समोर आल्यावर म्हणतो, “कागदपत्रांवर शंका घेणं बरं दिसत नाही.” गंभीर चेहऱ्याने केलेल्या अशा विनोदाला इंग्रजीत “deadpan” म्हणतात. हसू न येता बोललं, की जास्त हसू येतं."
+  },
+  "write": {
+    "menu": "Write an email", "title": "Ask for more time, without a long apology", "art": "envelope",
+    "lead": "Choose your situation. Write 4 to 6 sentences.",
+    "versions": [
+      { "name": "College", "task": "Your survey report is due on Monday. The last forty answers reached you only yesterday, and they change the result. Ask Professor Kulkarni for two more days.",
+        "model": ["Subject: Request to submit the survey report on Wednesday", "Dear Professor Kulkarni,", "Could I submit my survey report on Wednesday instead of Monday? The last forty answers, which came from the Satara campus, reached me only yesterday, and I’d like to include them because they change the main result.", "The introduction and the method are complete. I’ve attached them so that you can see how far I’ve got.", "Thank you for considering this.", "Regards,\nTanvi"] },
+      { "name": "Work", "task": "You promised Meera, your manager, a sales summary on Wednesday. One branch corrected its figures today, so you need until Thursday morning. Tell her.",
+        "model": ["Subject: Sales summary: Thursday morning instead of Wednesday", "Hi Meera,", "I’ll send you the sales summary on Thursday morning instead of Wednesday. The Nashik branch, whose figures we need for the comparison, corrected them only today, and I’d like to check them before you present them.", "The other four branches are complete. I’ve attached their summary in case you need it sooner.", "If this affects your meeting, please let me know and I’ll find another way.", "Thanks,\nRohan"] }
+    ],
+    "plan": [["आधी काय हवंय ते सांगा.", "First, what you need."], ["मग कारण, एकाच वाक्यात.", "Then the reason, in one complex sentence."], ["मग काय तयार आहे ते दाखवा.", "Then, what’s already done."]],
+    "checks": ["My request or news is in the first sentence.", "Every action has a doer before it.", "I used “it” or “them” where Marathi would leave the word out.", "In my longest sentence, the doer and the action are close together."]
+  },
+  "speak": {
+    "menu": "Speak: your project", "title": "“Tell us about a project you worked on”", "art": "mic",
+    "lead": "Interviewers and viva panels both ask this. Listen to two answers, then record your own in under a minute.",
+    "plain": ["Correct, but flat", "I did a project on water. It was a group project. We did a survey of three villages. It was a good experience and I learned many things."],
+    "polished": ["Clear and memorable", "In my final year, four of us studied the drinking water in three villages near Satara. We tested sixty samples, and the results surprised us: the cleanest well was the one that nobody used. The village has now reopened it."],
+    "mr": "दुसऱ्या उत्तरात अवघड शब्द एकही नाही. फरक तपशिलाचा आहे: किती जण, कुठे, काय सापडलं, आणि पुढे काय झालं. “Good experience” कुणीही म्हणू शकतं. विहिरीची गोष्ट फक्त तुम्हीच सांगू शकता.",
+    "plan": [["कोणी, काय, कुठे?", "Who did what, and where?"], ["काय सापडलं?", "What did you find, or what surprised you?"], ["पुढे काय झालं?", "What changed because of it?"]],
+    "checks": ["I said who did what in my first sentence.", "I gave at least one number or name.", "I paused after each sentence instead of saying “and… and…”.", "I ended on a result, not on “it was a good experience”."]
+  },
+  "revision": {
+    "summary": [
+      ["The doer comes before the action.", "आधी करणारा, मग क्रिया."],
+      ["Fill every place, even if it’s only with “it”.", "जागा रिकामी ठेवू नका."],
+      ["Keep the doer and the action close, with the news first.", "मुख्य गोष्ट आधी, तपशील नंतर."]
+    ],
+    "recall": [
+      { "id": "r1", "idea": "place", "ask": "In Marathi, -ने and -ला tell you who did it. What does that job in English?", "answer": "The place in the sentence. The doer comes before the action: “Riya beat Kabir” means that Riya won.", "mr": "जागा. जो क्रियेच्या आधी, तो करणारा." },
+      { "id": "r2", "idea": "nobody-missing", "ask": "What’s missing in “Please sign and send to HR”, and why does it sound complete to us?", "answer": "“It”, twice: please sign it and send it to HR. Marathi leaves the word out because the meaning is already clear.", "mr": "“सही करून पाठवा” मराठीत पूर्ण वाटतं. इंग्रजीत “it” लागतं." },
+      { "id": "r3", "idea": "close", "ask": "How do you make a long sentence easy to read?", "answer": "Keep the doer and the action together, give the news first, and add the details after it.", "mr": "मुख्य गोष्ट आधी, तपशील नंतर." }
+    ],
+    "fresh": [
+      { "id": "f1", "type": "arrange", "ask": "Put this in English", "quote": "तन्वीला मेहेरने बोलावलं.", "quoteMr": true, "parts": ["Tanvi", "invited", "Meher"], "accepted": ["Meher invited Tanvi."], "reason": "मेहेरने tells you who did the inviting, so Meher comes first." },
+      { "id": "f2", "type": "type", "ask": "Fix the mistake", "quote": "Do you know when does the library open?", "accepted": ["Do you know when the library opens?"], "reason": "“Do you know” is the question. After “when”, use the normal order, and “does” disappears: the library opens." },
+      { "id": "f3", "type": "type", "ask": "Fix the mistake", "quote": "I printed the form and submitted at the office.", "accepted": ["I printed the form and submitted it at the office."], "reason": "Submitted what? Fill the place with “it”." },
+      { "id": "f4", "type": "choose", "ask": "Complete the sentence: The price of these books ___ gone up.", "correct": 0, "options": [
+        { "text": "has", "reason": "The price has gone up. “Books” is only standing nearer." },
+        { "text": "have", "reason": "Ask what has gone up: the price. There’s only one." }] }
+    ]
+  }
+}

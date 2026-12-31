@@ -3,12 +3,13 @@
 ← Back to [area](../CLAUDE.md) · Index: [PROJECTS.md](../../docs/PROJECTS.md)
 
 ## Goal
-A free website that takes Marathi speakers from good English to precise, polished and witty English, in
-two 30-day parts, 30 minutes a day. The site is in English with Marathi meanings. The user is the first learner.
+A free website that takes Marathi speakers between their final year and first job from shaky basics to clear, precise and,
+in time, witty English. Eleven chapters, 60 portions of 30 minutes. In English, with Marathi for understanding.
 
 ## Status (2026-12-31)
-The user rejected the first look: too basic and too much Marathi. New sample screens and a new Part 1
-syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
+The theme is approved ("I loved the theme"): do not redesign it. The course is now planned as chapters, with
+revision, reading, writing, speaking and listening. The first complete lesson (1.1) is ready for the user to try.
+Work is on branch `week-1`.
 
 ## Decisions
 - 2026-12-31 — Two 30-day parts: basics, then corporate English, style and humour — chosen by the user
@@ -37,14 +38,21 @@ syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
   Tint = ochre-orange. Serif for the language studied, system sans for the teacher. The drawings are ours: never
   use Balbharati's artwork, logo or name on the site.
 
+- 2026-12-31 — The "a, an, the" preview confused the user; the earlier sample with four similar sentences together was
+  easy. Every idea now goes See, Understand, Avoid, Try. Rule after examples; one thing to change at a time.
+- 2026-12-31 — Chapters in a logical order replace the two 30-day parts, and strong basics are IN (this reverses "No
+  basic grammar" above) — user's decision; a study of Marathi-speaking MBA students in Pune supports it.
+- 2026-12-31 — Main learner: final year to first job, any field. Revision opens first on the next visit. The course
+  must teach complex emails, sophisticated speech, better reading, and following serials and songs.
+
 ## Next steps
-**Resume here:** PAUSED by the user (Tasks 1-3 of the plan are done). Get their yes on the rebuilt Day 1 preview
-(`mockups/day-1.html`), then change the plan's Tasks 5-8 to this page shape (two steps per idea: change the
-sentence, then examples and a question), and start Task 4.
+**Resume here:** the user tries lesson 1.1 (`mockups/lesson.html`, content in `lessons/1-1.json`). Then fix what they
+found, write a new plan for Chapter 1 as a working site (the old plan's Tasks 4-9 are out of date), and find 3-5
+people to try it. Open question: who records natural speech for the listening parts.
 
 ## Files
-- [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and 60-day syllabus
-- [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — nine tasks, with three stops for the user
+- [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the eleven chapters
+- [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — OUT OF DATE after Task 3; kept for Tasks 1-3
 
 ## Open notes from the user
 - 2026-12-31 — The user's own sentences were only an example. Keep the course aimed at making good speakers
