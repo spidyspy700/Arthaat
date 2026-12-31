@@ -17,8 +17,11 @@ with ample portions that explain meanings in Marathi. The user is the first lear
 - improve corporate communication
 - by the end, sound funny and sophisticated
 
-It should be an online page that anyone can open. It suits Marathi speakers who already manage everyday
-English; complete beginners are not the audience.
+It should be an online page that anyone can open.
+
+**Audience** *(user, 2026-12-31)*: office workers, and students starting college, who want to sharpen their
+English. Marathi is there for a stronger understanding of the concepts. Examples should come from both
+office and college life. Complete beginners are not the audience.
 
 ## 2. Goals, limits and what would make it fail
 
@@ -182,6 +185,9 @@ day is skipped. An exercise leaves the list after it is answered correctly on al
 - **Marathi, in ample portions** *(user, 2026-12-31)*: everyday spoken Marathi in Devanagari, visible
   without tapping. Use it for the meaning of important examples, for differences that Marathi makes
   clearer, for hard words, and for the point of a joke. About a quarter of each lesson *(my call)*.
+- **Mistakes to target first**, seen in real writing by the first learner: missing small words (a, the, what,
+  a verb), sentences joined with only a comma, lists that change structure halfway, near-miss phrases
+  (such as "gear up on"), Indian English (such as "a software"), and filler words.
 - **Level:** upper-intermediate to advanced. Never explain what a noun or verb is, or drill simple tenses.
   Every lesson must contain something a good speaker often gets wrong or has not noticed.
 - **English:** Indian and British spelling (organise, colour).

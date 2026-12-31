@@ -26,5 +26,7 @@ section 6), then revise the plan's Tasks 5-8 and start Task 2.
 - [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — nine tasks, with three stops for the user
 
 ## Open notes from the user
+- 2026-12-31 — For office workers and students starting college. The amount and use of Marathi in the second
+  sample is right.
 - 2026-12-31 — Grammar lessons must be detailed, so the site is not a waste of time. Lesson rules in the plan
   changed to match: 8-12 rule screens with reasons, exceptions and common mistakes.
