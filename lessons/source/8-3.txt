@@ -1,4 +1,4 @@
-title If it happens | झालं तर
+title Conditionals: if it happens | झालं तर
 scene farm
 lead पाऊस पडला, तर आम्ही येणार नाही. Marathi uses पडला, a past form, for something that may happen tomorrow. English uses the simplest form it has. Many people reach for "will" here, and it doesn't belong.
 hook तू आलीस, तर मला आनंद होईल. | *I'll be happy if you come. | I'll be happy if you will come.

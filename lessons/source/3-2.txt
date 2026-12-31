@@ -1,4 +1,4 @@
-title Advice, rules and "don't have to" | हवं, लागेल आणि गरज नाही
+title Should, have to, don't have to | हवं, लागेल आणि गरज नाही
 scene clinic
 order new
 lead At the clinic, the doctor says that you're fine. One visit was enough. How would the doctor say it?

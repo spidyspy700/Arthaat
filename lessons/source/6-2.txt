@@ -1,4 +1,4 @@
-title With a small word, or without | -वर, -ची, -ला: सोबत काय येतं?
+title Verbs and prepositions: "wait for", "discuss" | -वर, -ची, -ला: सोबत काय येतं?
 scene budget
 lead बजेटवर चर्चा, मीराची वाट, हवामानावर अवलंबून: every Marathi action brings its own ending. English actions bring their own small words too, and some very common ones bring nothing at all.
 hook मी तिला लग्नाबद्दल विचारलं. | *I asked her about the wedding. | I asked to her about the wedding.

@@ -1,4 +1,4 @@
-title He said, she asked | ती म्हणाली, त्याने विचारलं
+title Reported speech: he said, she asked | ती म्हणाली, त्याने विचारलं
 scene balcony
 lead Marathi can repeat somebody's exact words: ती म्हणाली, "मी येते." English can too, but in ordinary talk it does something else. It moves the words one step into the past.
 hook तो म्हणाला, "मला भूक लागलीये." | *He said that he was hungry. | He told that he was hungry.

@@ -10,9 +10,9 @@
   "lead": "Tanvi has a project to submit on Friday, a cold, and a very patient professor. Can you help her find the right words?",
   "parts": [
    [
-    "Ten questions",
+    "Eleven questions",
     "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
-    "10 min"
+    "11 min"
    ],
    [
     "A real task",
@@ -344,6 +344,22 @@
    "id": "q9",
    "type": "type",
    "ask": "Correct this sentence",
+   "quote": "With a high fever, she could finished two chapters last night.",
+   "accepted": [
+    "With a high fever, she was able to finish two chapters last night.",
+    "With a high fever, she managed to finish two chapters last night.",
+    "With a high fever, she finished two chapters last night."
+   ],
+   "reason": "It was hard, and **she did it once**: “was able to” or “managed to”.",
+   "checks": [
+    "3-1",
+    "able"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "type",
+   "ask": "Correct this sentence",
    "quote": "The printer is out of the order.",
    "accepted": [
     "The printer is out of order.",
@@ -356,7 +372,7 @@
    ]
   },
   {
-   "id": "q10",
+   "id": "q11",
    "type": "type",
    "ask": "Say this in English",
    "quote": "मी चहा सोडून दिलाय.",
@@ -378,7 +394,7 @@
  "screens": [
   {
    "id": "questions",
-   "title": "Ten questions: a cold and a deadline",
+   "title": "Eleven questions: a cold and a deadline",
    "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
    "questions": [
     "q1",
@@ -390,13 +406,14 @@
   },
   {
    "id": "questions-2",
-   "title": "Ten questions: Friday morning",
+   "title": "Eleven questions: Friday morning",
    "questions": [
     "q6",
     "q7",
     "q8",
     "q9",
-    "q10"
+    "q10",
+    "q11"
    ]
   }
  ],

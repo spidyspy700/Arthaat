@@ -1,4 +1,4 @@
-title When it doesn't matter who | कोणी केलं, ते महत्त्वाचं नसतं तेव्हा
+title Passive voice: when it doesn't matter who | कोणी केलं, ते महत्त्वाचं नसतं तेव्हा
 scene repair
 lead पाठवला गेला, and करून घेतला: Marathi can hide the person who did the work, or show that you asked somebody else to do it. English can do both, and each has its own pattern.
 hook मी केस कापले. | *I had my hair cut. | I cut my own hair.

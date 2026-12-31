@@ -1,4 +1,4 @@
-title "Is" or "are" | "is" की "are"
+title Subject and verb: "is" or "are" | "is" की "are"?
 scene gate
 order new
 lead Some boys are showing their passes at the college gate, and your brother is with them. How would you point him out to a friend?

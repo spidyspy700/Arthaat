@@ -1,4 +1,4 @@
-title Few, a few, much, many | थोडे, फारच थोडे, खूप
+title Quantities: few, a few, much, many | थोडे, फारच थोडे, खूप
 scene hall
 order new
 lead The talk had more empty chairs than people, but at least there's tea. You'd like some sugar in yours, just not too much. How would you say it?

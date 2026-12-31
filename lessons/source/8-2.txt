@@ -1,4 +1,4 @@
-title Who, which, whose | जी, जो, ज्याची
+title Relative clauses: who, which, whose | जी, जो, ज्याची
 scene photo
 lead जी मुलगी आली, ती माझी मैत्रीण आहे. Marathi needs two words for this, जी and ती. English needs one, and sometimes none at all. With this pattern, two short sentences become one good one.
 hook मी घेतलेलं पुस्तक हरवलं. | *I lost the book I had bought. | I lost the book which I had bought it.

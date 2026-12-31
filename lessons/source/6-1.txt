@@ -1,4 +1,4 @@
-title In, on, at | वेळ आणि जागा
+title Prepositions: in, on, at | वेळ आणि जागा
 scene office
 lead Marathi adds one small ending: सोमवारी, नऊ वाजता, गेटवर. English chooses between three small words. There's one simple picture behind all of them, and it works for time and for place.
 hook माझा वाढदिवस जूनमध्ये असतो. | *My birthday is in June. | My birthday is on June.

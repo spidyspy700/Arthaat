@@ -1,4 +1,4 @@
-title Because, although | कारण, तरी
+title Conjunctions: because, so, although, but | कारण, म्हणून, तरी, पण
 scene picnic
 lead Marathi often joins two thoughts with a pair of words: कारण... म्हणून, जरी... तरी. English uses only one of the pair. This lesson shows you which one to keep, and where to put it.
 hook जरी तो श्रीमंत असला, तरी साधा राहतो. | *Although he's rich, he lives simply. | Although he's rich, but he lives simply.

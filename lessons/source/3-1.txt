@@ -1,10 +1,30 @@
-title Asking and offering | विचारणं आणि मदत देऊ करणं
+title Can and could: ability, requests, offers | जमणं, विचारणं आणि मदत देऊ करणं
 scene moving
 order new
 lead Your friends have been carrying boxes into a new flat all morning. They look tired, and you'd like to make tea for them. How would you say it?
 hook चहा करू का? | *Shall I make some tea? | Do I make some tea?
 hookloom चहा;करू;का? > Shall;I make;some tea? > 0-2 1-1 2-0! 1-0 ^0
 hookwhy "करू का" म्हणजे **मी तयार आहे, तुम्ही सांगा**. इंग्रजीत हे **"Shall I"** ने विचारतात. "Do I" ने रोजच्या सवयीबद्दल विचारल्यासारखं वाटतं.
+
+= able | Ability: “can”, “could”, “was able to” | जमतं, जमायचं, जमलं | was able to | flag | What you can do
+m मला शेवटची ट्रेन पकडता आली. | I was able to catch the last train.
+l मला;शेवटची ट्रेन;पकडता आली > I;was able to;catch;the last train > 0-0 1-3 2-1! 2-2 ^1
+u मराठीत "येणं" चं रूप बदललं, की पुरतं: पोहता येतं, पोहता यायचं, पकडता आली. इंग्रजीत आत्तासाठी "can", आणि पूर्वीच्या क्षमतेसाठी "could". पण **एका प्रसंगात जमलं**, हे सांगताना **"was able to"** लागतं.
+v Now, it's "can"; for a skill that you had in the past, it's **"could"**: I could swim when I was six. For one success on one day, use **"was able to"** or "managed to". For "no", "couldn't" works every time.
+k Now: can. A skill in the past: could. One success: was able to. | आत्ता: can. पूर्वी यायचं: could. एकदा जमलं: was able to.
+g I was able to catch the last train because it was ten minutes late. | because it was ten minutes late | **"Ten minutes"** goes before "late", with nothing in between. | मला शेवटची ट्रेन पकडता आली, कारण ती दहा मिनिटं उशिरा आली.
+g I was able to catch the last train because it was ten minutes late, but I couldn't find a seat. | but I couldn't find a seat | For "no", **"couldn't"** is fine, even for one evening. | मला शेवटची ट्रेन पकडता आली, कारण ती दहा मिनिटं उशिरा आली, पण मला जागा मिळाली नाही.
+x I can able to read this letter. | I can read this letter. | "Can" and "able to" **both mean येतं**. One is enough. | मला हे पत्र वाचता येतं.
+x I will can join you after six. | I will be able to join you after six. | "Will" and "can" don't stand together. After "will", it's **"be able to"**. | मला सहानंतर तुमच्यासोबत येता येईल.
+X I could finish the report last night, so I'm free today. | I managed to finish the report last night, so I'm free today. | "I could finish" says only that it was **possible**. It doesn't say that you did it. | काल रात्री मला रिपोर्ट संपवता आला, म्हणून आज मी मोकळा आहे.
+c The lift was broken, but your new fridge is upstairs now. What do you tell your mother?
+* We were able to get it upstairs. | **One success**, on one day: "were able to".
+- We could get it upstairs. | This says that it was possible, not that **you did it**.
+- We could able to get it upstairs. | "Could" and "able to" **don't go together**.
+a माझ्या आजोबांना पाच भाषा बोलता यायच्या. | My grandfather ; could speak ; five ; languages. | A skill that he had **in the past**: "could".
+f I couldn't came to your party. | I couldn't come to your party. // I could not come to your party. // I wasn't able to come to your party. | After "couldn't", the **short form: "come"**.
+s मला तिचा पत्ता शोधता आला. | I was able to find her address. // I managed to find her address. | It worked, **on one occasion**: "was able to" or "managed to".
+no I could found her address. | I can able to find her address.
 
 = could | Asking for help: "Could you" | मदत मागताना: "Could you" | Could you | bubble | Asking for help
 m मला मिनिटभर मदत कराल का? | Could you help me for a minute?
@@ -127,6 +147,7 @@ no Shall I park here? | I park here?
 f When I was a boy, we use to play cricket here. | When I was a boy, we used to play cricket here. // When I was a boy, we would play cricket here. // When I was a boy, we played cricket here. | From lesson 7: **"used to"**, with its "d".
 a तू किती वेळापासून थांबलायस? | How long ; have ; you ; been ; waiting? | From lesson 9: the whole time until now is **"have you been waiting"**.
 + revision
+r able | मला शेवटची ट्रेन पकडता आली. Why not "I could catch the last train"? | It happened once, and you succeeded: I was able to catch it. "Could" is for a skill, or for what was possible. | एकदा जमलं: was able to.
 r could | मला मदत कराल का? Which word makes the English soft, and where does it go? | "Could", and it goes first: Could you help me? | "कराल" म्हणजे "could".
 r shall | मी दार उघडू का? When is it "Can I", and when is it "Shall I"? | "Can I" when it's for me. "Shall I" when it's for you. | माझ्यासाठी: Can I. तुमच्यासाठी: Shall I.
 r words | Which word partners say बंद पडलेलं, जागेवर ठेवणं and अजून एक गोष्ट? Use each in a sentence of your own. | Out of order, put away and one more thing. For example: "The lift is out of order. One more thing: could you put the ladder away?" | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.

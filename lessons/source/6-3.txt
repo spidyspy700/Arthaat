@@ -1,4 +1,4 @@
-title To do, or doing | वाचायला, की वाचणं?
+title Verb patterns: "to do" or "doing" | वाचायला, की वाचणं?
 scene trek
 lead Marathi says वाचायला आवडतं and वाचायचं ठरवलं, and nobody has to think. In English, the first action decides the shape of the second one, and sometimes the shape changes the whole meaning.
 hook तिने माझी बॅग उचलायची तयारी दाखवली. | *She offered to carry my bag. | She offered carrying my bag.

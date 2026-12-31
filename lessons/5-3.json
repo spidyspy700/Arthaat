@@ -10,9 +10,9 @@
   "lead": "Isha wants one good novel for a long train journey. The bookseller has read everything, and he has opinions. Can you help them talk?",
   "parts": [
    [
-    "Six questions",
+    "Eight questions",
     "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
-    "6 min"
+    "8 min"
    ],
    [
     "A real task",
@@ -172,12 +172,105 @@
     "5-2",
     "words"
    ]
+  },
+  {
+   "id": "q7",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "ही या दुकानातली सगळ्यात जाड कादंबरी आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "This is the thickest novel in this shop.",
+    "This is the thickest novel in this bookshop.",
+    "This is the thickest novel in this store.",
+    "This is the thickest novel in this bookstore.",
+    "This is the thickest novel in the shop.",
+    "This is the thickest novel in the bookshop.",
+    "This is the thickest novel in the store.",
+    "This is the thickest novel in the bookstore.",
+    "This is the fattest novel in this shop.",
+    "This is the fattest novel in this bookshop.",
+    "This is the fattest novel in this store.",
+    "This is the fattest novel in this bookstore.",
+    "This is the fattest novel in the shop.",
+    "This is the fattest novel in the bookshop.",
+    "This is the fattest novel in the store.",
+    "This is the fattest novel in the bookstore.",
+    "This is the biggest novel in this shop.",
+    "This is the biggest novel in this bookshop.",
+    "This is the biggest novel in this store.",
+    "This is the biggest novel in this bookstore.",
+    "This is the biggest novel in the shop.",
+    "This is the biggest novel in the bookshop.",
+    "This is the biggest novel in the store.",
+    "This is the biggest novel in the bookstore.",
+    "This is the longest novel in this shop.",
+    "This is the longest novel in this bookshop.",
+    "This is the longest novel in this store.",
+    "This is the longest novel in this bookstore.",
+    "This is the longest novel in the shop.",
+    "This is the longest novel in the bookshop.",
+    "This is the longest novel in the store.",
+    "This is the longest novel in the bookstore.",
+    "It’s the thickest novel in this shop.",
+    "It’s the thickest novel in this bookshop.",
+    "It’s the thickest novel in this store.",
+    "It’s the thickest novel in this bookstore.",
+    "It’s the thickest novel in the shop.",
+    "It’s the thickest novel in the bookshop.",
+    "It’s the thickest novel in the store.",
+    "It’s the thickest novel in the bookstore.",
+    "It’s the fattest novel in this shop.",
+    "It’s the fattest novel in this bookshop.",
+    "It’s the fattest novel in this store.",
+    "It’s the fattest novel in this bookstore.",
+    "It’s the fattest novel in the shop.",
+    "It’s the fattest novel in the bookshop.",
+    "It’s the fattest novel in the store.",
+    "It’s the fattest novel in the bookstore.",
+    "It’s the biggest novel in this shop.",
+    "It’s the biggest novel in this bookshop.",
+    "It’s the biggest novel in this store.",
+    "It’s the biggest novel in this bookstore.",
+    "It’s the biggest novel in the shop.",
+    "It’s the biggest novel in the bookshop.",
+    "It’s the biggest novel in the store.",
+    "It’s the biggest novel in the bookstore.",
+    "It’s the longest novel in this shop.",
+    "It’s the longest novel in this bookshop.",
+    "It’s the longest novel in this store.",
+    "It’s the longest novel in this bookstore.",
+    "It’s the longest novel in the shop.",
+    "It’s the longest novel in the bookshop.",
+    "It’s the longest novel in the store.",
+    "It’s the longest novel in the bookstore."
+   ],
+   "reason": "The top one: **“the thickest”**. A place takes “in”.",
+   "checks": [
+    "5-2",
+    "best"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "My bag isn’t enough big for two novels.",
+   "accepted": [
+    "My bag isn’t big enough for two novels.",
+    "My bag is not big enough for two novels."
+   ],
+   "reason": "“Enough” goes **after “big”**.",
+   "checks": [
+    "5-2",
+    "enough"
+   ]
   }
  ],
  "screens": [
   {
    "id": "questions",
-   "title": "Six questions: which book?",
+   "title": "Eight questions: which book?",
    "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
    "questions": [
     "q1",
@@ -185,7 +278,9 @@
     "q3",
     "q4",
     "q5",
-    "q6"
+    "q6",
+    "q7",
+    "q8"
    ]
   }
  ],

@@ -2,7 +2,7 @@ kind test
 title Test: can, should, must | चाचणी: करू शकतो, हवं, असणार
 scene cabin
 lead Tanvi has a project to submit on Friday, a cold, and a very patient professor. Can you help her find the right words?
-screen Ten questions: a cold and a deadline | Say each one aloud first, and then write it. The reason comes after your answer.
+screen Eleven questions: a cold and a deadline | Say each one aloud first, and then write it. The reason comes after your answer.
 s मॅडम, दोन मिनिटं वेळ आहे का? जरा मदत कराल का? | Madam, do you have two minutes? Could you help me? // Ma'am, do you have two minutes? Could you help me? // Do you have two minutes, [madam/ma'am]? Could you help me? // [Madam/Ma'am], do you have [two/a couple of] minutes? [Could/Would/Can] you [please/] help me [a little/a bit/with something/please/]? // [Madam/Ma'am], have you got two minutes? Could you help me? | Time is something you "have". And कराल का is **"Could you"**.
 no Madam, are you having two minutes? Could you help me?
 @ 3-1 could
@@ -19,7 +19,7 @@ f She must to submit the project by Friday. | She must submit the project by Fri
 s प्रिंट काढायची गरज नाही. तू ईमेल करू शकतेस. | You don't [have/need] to print it. You can email it. // You don't [have/need] to print it out. You can email it. // You don't [have/need] to take a [print/printout]. You can email it. // You needn't print it. You can email it. // There's no need to print it. You can email it. // You don't [have/need] to print it, you can email it. // You don't [have/need] to print it. You can send it by email. | गरज नाही gives **freedom**: "don't have to".
 no You mustn't print it. You can email it.
 @ 3-2 noneed
-screen Ten questions: Friday morning
+screen Eleven questions: Friday morning
 s ती लायब्ररीत असेल कदाचित. | She [might/may/could] be [in/at] the library. // Maybe she's [in/at] the library. // Perhaps she's [in/at] the library. // Maybe she is [in/at] the library. // Perhaps she is [in/at] the library. | Only a guess: **"might be"**.
 no She maybe in the library.
 @ 3-3 sure
@@ -28,6 +28,8 @@ f Her lamp is still on. She must worked all night. | Her lamp is still on. She m
 s मी लवकर सुरुवात करायला हवी होती. | I should have started [earlier/early/sooner]. // I should have begun [earlier/early/sooner]. // I should've started [earlier/early/sooner]. // I should have made an early start. | हवी होती: it's **too late now**, so "should have started".
 no I should had started earlier. | I should start earlier.
 @ 3-3 shouldhave
+f With a high fever, she could finished two chapters last night. | With a high fever, she was able to finish two chapters last night. // With a high fever, she managed to finish two chapters last night. // With a high fever, she finished two chapters last night. | It was hard, and **she did it once**: "was able to" or "managed to".
+@ 3-1 able
 f The printer is out of the order. | The printer is out of order. // The printer isn't working. | बंद पडलेलं is **"out of order"**, with no "the".
 @ 3-1 words
 s मी चहा सोडून दिलाय. | I've given up tea. // I have given up tea. // I've given tea up. // I've stopped drinking tea. // I have stopped drinking tea. | सोडून देणं is **"give up"** for a habit, and दिलाय is the result now.

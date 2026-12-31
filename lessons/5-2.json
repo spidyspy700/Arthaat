@@ -2,8 +2,8 @@
  "id": "5-2",
  "chapter": 5,
  "compareFirst": true,
- "title": "Comparing",
- "titleMr": "तुलना",
+ "title": "Comparatives and superlatives",
+ "titleMr": "तुलना: -पेक्षा, सगळ्यात, पुरेसं",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "phoneshop",
@@ -51,6 +51,18 @@
     "mark": "cheaper than",
     "en": "One against another: “-er” or “more”",
     "mr": "एक दुसऱ्यापेक्षा: “-er” किंवा “more”"
+   },
+   {
+    "idea": "best",
+    "mark": "the oldest",
+    "en": "The top one: “the oldest”, “the most beautiful”",
+    "mr": "सगळ्यात जुना, सगळ्यात सुंदर"
+   },
+   {
+    "idea": "enough",
+    "mark": "too heavy",
+    "en": "“Too heavy”, “light enough”",
+    "mr": "जास्तच जड, पुरेशी हलकी"
    },
    {
     "idea": "the",
@@ -237,6 +249,338 @@
    ]
   },
   {
+   "id": "best",
+   "menu": "The top one",
+   "title": "The top one: “the oldest”, “the most beautiful”",
+   "titleMr": "सगळ्यात जुना, सगळ्यात सुंदर",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "She is the most tallest girl in the class.",
+     "right": "She is the tallest girl in the class.",
+     "why": "“Tallest” **already means** सगळ्यात उंच, so “most” has nothing to do.",
+     "mr": "ती वर्गातली सगळ्यात उंच मुलगी आहे."
+    },
+    {
+     "wrong": "This is best café of the city.",
+     "right": "This is the best café in the city.",
+     "why": "There’s only one, so **“the”**. And a place takes “in”.",
+     "mr": "हे शहरातलं सगळ्यात चांगलं कॅफे आहे."
+    },
+    {
+     "wrong": "It’s one of the best film I’ve seen.",
+     "right": "It’s one of the best films I’ve seen.",
+     "why": "One out of **many films**, so “films”.",
+     "mr": "मी पाहिलेल्या सगळ्यात चांगल्या सिनेमांपैकी तो एक आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "This is the oldest house in our lane.",
+     "mr": "हा आमच्या गल्लीतला सगळ्यात जुना वाडा आहे."
+    },
+    {
+     "en": "This is the oldest house in our lane, and it has the most beautiful door.",
+     "add": "and it has the most beautiful door",
+     "note": "“Beautiful” is long, so it takes **“most”**.",
+     "mr": "हा आमच्या गल्लीतला सगळ्यात जुना वाडा आहे, आणि त्याचा दरवाजा सगळ्यात सुंदर आहे."
+    },
+    {
+     "en": "This is the oldest house in our lane, and it has the most beautiful door I have ever seen.",
+     "add": "I have ever seen",
+     "note": "Up to now, so **“have”** and “ever”, as in lesson 8.",
+     "mr": "हा आमच्या गल्लीतला सगळ्यात जुना वाडा आहे, आणि मी आजवर पाहिलेला सगळ्यात सुंदर दरवाजा त्याचाच आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You tried three recipes. Your aunt’s took ten minutes, and the others took an hour. How do you describe hers?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "It’s the most easiest of the three.",
+       "reason": "**“Most” and “-est”** don’t go together."
+      },
+      {
+       "text": "It’s the easier of the three.",
+       "reason": "“Easier” compares **two**. Here there are three."
+      },
+      {
+       "text": "It’s the easiest of the three.",
+       "reason": "Out of three, the top one: **“-est”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "हा वर्षातला सगळ्यात गरम महिना आहे.",
+     "quoteMr": true,
+     "parts": [
+      "month",
+      "the hottest",
+      "is",
+      "this",
+      "of the year"
+     ],
+     "accepted": [
+      "This is the hottest month of the year."
+     ],
+     "reason": "“Hot” is short, so **“the hottest”**. A stretch of time takes “of”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Monday was the worse day of my week.",
+     "accepted": [
+      "Monday was the worst day of my week."
+     ],
+     "reason": "Bad, worse, **worst**: the top one has its own form."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "हे दुकानातलं सगळ्यात महाग घड्याळ आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "This is the most expensive watch in the shop.",
+      "This is the most expensive watch in the store.",
+      "This is the most expensive clock in the shop.",
+      "This is the most expensive clock in the store.",
+      "It’s the most expensive watch in the shop.",
+      "It’s the most expensive watch in the store.",
+      "It’s the most expensive clock in the shop.",
+      "It’s the most expensive clock in the store.",
+      "This is the costliest watch in the shop.",
+      "This is the costliest watch in the store.",
+      "This is the costliest clock in the shop.",
+      "This is the costliest clock in the store.",
+      "It’s the costliest watch in the shop.",
+      "It’s the costliest watch in the store.",
+      "It’s the costliest clock in the shop.",
+      "It’s the costliest clock in the store."
+     ],
+     "reason": "“Expensive” is long, so **“the most expensive”**. A place takes “in”."
+    }
+   ],
+   "model": {
+    "mr": "हा आमच्या गल्लीतला सगळ्यात जुना वाडा आहे.",
+    "en": "This is the oldest house in our lane."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "हा",
+      "आमच्या गल्लीतला",
+      "सगळ्यात जुना",
+      "वाडा",
+      "आहे"
+     ],
+     "en": [
+      "This",
+      "is",
+      "the oldest",
+      "house",
+      "in our lane"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “सगळ्यात” लावलं, की पुरतं: **जुना तसाच राहतो**. इंग्रजीत शब्द बदलतो, “old” चं “oldest” होतं. आणि आधी **“the”** येतं, कारण सगळ्यात जुना एकच असतो.",
+    "en": "Short words take **“-est”**, longer ones take **“most”**, and “the” comes first: the oldest, the most beautiful. A place takes **“in”**: the oldest in our lane. A number takes “of”: the best of the three."
+   },
+   "takeaway": [
+    "The top one: the oldest, the most beautiful. In a place: “in”. Out of a number: “of”.",
+    "सगळ्यात...: the oldest, the most beautiful. जागा असेल तर “in”, संख्या असेल तर “of”."
+   ]
+  },
+  {
+   "id": "enough",
+   "menu": "Too, or enough",
+   "title": "“Too heavy”, “light enough”",
+   "titleMr": "जास्तच जड, पुरेशी हलकी",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "The tea is too hot that I can’t drink it.",
+     "right": "The tea is too hot to drink.",
+     "why": "“Too hot” **already says** that you can’t drink it.",
+     "mr": "चहा इतका गरम आहे, की पिता येत नाही."
+    },
+    {
+     "wrong": "He isn’t enough old to drive.",
+     "right": "He isn’t old enough to drive.",
+     "why": "“Enough” goes **after “old”**.",
+     "mr": "गाडी चालवण्याइतका तो मोठा नाही."
+    },
+    {
+     "wrong": "The food was too good!",
+     "right": "The food was so good!",
+     "why": "Friends say this for fun. In careful English, “too” means **a problem**, so say “so good” or “very good”.",
+     "mr": "जेवण फारच छान होतं!",
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
+    }
+   ],
+   "grow": [
+    {
+     "en": "This bag is too heavy for me to lift.",
+     "mr": "ही बॅग इतकी जड आहे, की मला उचलता येत नाही."
+    },
+    {
+     "en": "This bag is too heavy for me to lift, but the red one is light enough.",
+     "add": "but the red one is light enough",
+     "note": "“Enough” comes **after “light”**.",
+     "mr": "ही बॅग इतकी जड आहे, की मला उचलता येत नाही, पण लाल बॅग पुरेशी हलकी आहे."
+    },
+    {
+     "en": "This bag is too heavy for me to lift, but the red one is light enough for a child to carry.",
+     "add": "for a child to carry",
+     "note": "After “enough”, say **for whom, and to do what**.",
+     "mr": "ही बॅग इतकी जड आहे, की मला उचलता येत नाही, पण लाल बॅग लहान मुलालाही उचलता येईल इतकी हलकी आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "Your new sofa won’t go through the door. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "It’s too much wide for the door.",
+       "reason": "“Too much” goes with **a thing**: too much noise."
+      },
+      {
+       "text": "It’s too wide for the door.",
+       "reason": "More than the door allows, so there’s **a problem**: “too”."
+      },
+      {
+       "text": "It’s enough wide for the door.",
+       "reason": "“Enough” goes after “wide”, and it would mean that **it fits**."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आपल्याकडे पुरेसा वेळ आहे का?",
+     "quoteMr": true,
+     "parts": [
+      "have",
+      "enough",
+      "do we",
+      "time"
+     ],
+     "accepted": [
+      "Do we have enough time?"
+     ],
+     "reason": "“Time” is a thing, so “enough” comes **before it**."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "It’s too late for call her now.",
+     "accepted": [
+      "It’s too late to call her now."
+     ],
+     "reason": "After “too late”, use **“to” and the action**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ती मतदान करण्याइतकी मोठी आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "She is old enough to vote.",
+      "She’s big enough to vote.",
+      "She’s grown up enough to vote."
+     ],
+     "reason": "“Enough” comes **after “old”**, and then “to vote”."
+    }
+   ],
+   "model": {
+    "mr": "ही बॅग इतकी जड आहे, की मला उचलता येत नाही.",
+    "en": "This bag is too heavy for me to lift."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "ही बॅग",
+      "इतकी जड आहे",
+      "मला",
+      "उचलता येत नाही"
+     ],
+     "en": [
+      "This bag",
+      "is too heavy",
+      "for me",
+      "to lift"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत “इतकी जड, की उचलता येत नाही” असं दोन भागांत सांगावं लागतं. इंग्रजीत **“too”** मध्येच “म्हणून जमत नाही” हा अर्थ येतो. म्हणून पुढे **“not” लागत नाही**.",
+    "en": "“Too” means more than you want, so there’s **a problem**; “very” only makes a word stronger. “Enough” means as much as you need. It comes **after** a describing word and before a thing: big enough, enough money."
+   },
+   "takeaway": [
+    "More than you want: too heavy to lift. As much as you need: light enough to lift.",
+    "नको इतकं: too heavy to lift. पुरेसं: light enough to lift."
+   ]
+  },
+  {
    "id": "the",
    "menu": "जितकं... तितकं...",
    "title": "“The earlier, the better”",
@@ -287,7 +631,7 @@
    ],
    "try": [
     {
-     "id": "b1",
+     "id": "g1",
      "type": "choose",
      "ask": "Your guest asks how much chilli you’d like in the curry. You love it hot. What do you say?",
      "correct": 0,
@@ -297,28 +641,28 @@
        "reason": "जितकं तिखट, तितकं बरं."
       },
       {
-       "text": "The more hot, the more good.",
-       "reason": "Short words take “-er”, and good becomes **“better”**."
-      },
-      {
        "text": "The hot, the better.",
        "reason": "Both words must **compare**: “hotter”."
+      },
+      {
+       "text": "The more hot, the more good.",
+       "reason": "Short words take “-er”, and good becomes **“better”**."
       }
      ]
     },
     {
-     "id": "b2",
+     "id": "g2",
      "type": "arrange",
      "ask": "Put this in English",
      "quote": "जितकं जास्त वाचशील, तितकं सोपं जाईल.",
      "quoteMr": true,
      "parts": [
-      "gets",
-      "it",
-      "the more",
-      "read",
       "the easier",
-      "you"
+      "it",
+      "you",
+      "the more",
+      "gets",
+      "read"
      ],
      "accepted": [
       "The more you read, the easier it gets."
@@ -326,7 +670,7 @@
      "reason": "**“The more”** first, and then “the easier”."
     },
     {
-     "id": "b3",
+     "id": "g3",
      "type": "type",
      "ask": "Correct this sentence",
      "quote": "The more older he gets, the funnier he is.",
@@ -337,7 +681,7 @@
      "reason": "**“More” and “-er”** don’t go together, here either."
     },
     {
-     "id": "b4",
+     "id": "g4",
      "type": "type",
      "ask": "Say this in English",
      "quote": "जितकी मोठी टीम, तितक्या जास्त मीटिंग.",
@@ -799,13 +1143,27 @@
    },
    {
     "id": "r2",
+    "idea": "best",
+    "ask": "How do you say सगळ्यात जुना and सगळ्यात सुंदर?",
+    "answer": "The oldest, the most beautiful. Short words take “-est”, and long ones take “most”.",
+    "mr": "आधी “the”, मग “-est” किंवा “most”."
+   },
+   {
+    "id": "r3",
+    "idea": "enough",
+    "ask": "Your tea burns your tongue. Say it with “too”. Then say when you can drink it, with “enough”.",
+    "answer": "It’s too hot to drink. Soon, it’ll be cool enough to drink.",
+    "mr": "नको इतकं: too. पुरेसं: enough."
+   },
+   {
+    "id": "r4",
     "idea": "the",
     "ask": "How do you say जितकं लवकर, तितकं बरं?",
     "answer": "The earlier, the better.",
     "mr": "जितकं... तितकं... : the..., the..."
    },
    {
-    "id": "r3",
+    "id": "r5",
     "idea": "words",
     "ask": "Which word partners say आवाज खाली करणं, टिकणं and हसून? Use each in a sentence of your own.",
     "answer": "Lower your voice, last and with a smile. For example: “The speech lasted an hour. ‘It’s nearly over,’ she said with a smile, and lowered her voice.”",

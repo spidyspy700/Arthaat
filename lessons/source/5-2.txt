@@ -1,4 +1,4 @@
-title Comparing | तुलना
+title Comparatives and superlatives | तुलना: -पेक्षा, सगळ्यात, पुरेसं
 scene phoneshop
 order new
 lead In a phone shop, the one you like is on the top shelf. You can't reach it, but your sister can. How would you say why?
@@ -26,6 +26,46 @@ a हे पुस्तक सिनेमापेक्षा जास्त
 f Pune's weather is better than Mumbai. | Pune's weather is better than Mumbai's. // The weather in Pune is better than the weather in Mumbai. // The weather in Pune is better than in Mumbai. // Pune's weather is better than Mumbai's weather. // Pune has better weather than Mumbai. | You're comparing weather with **weather**: "than Mumbai's".
 s आजचा पेपर कालच्या पेपरपेक्षा सोपा होता. | Today's [paper/exam] was easier than yesterday's. // Today's [paper/exam] was easier than yesterday's [paper/exam]. // The [paper/exam] today was easier than yesterday's. // Today's [paper/exam] was easier than the one yesterday. | सोपा becomes **"easier"**, and कालचा is "yesterday's".
 no Today's paper was more easier than yesterday's. | Today's paper was easy than yesterday's.
+
+= best | The top one: “the oldest”, “the most beautiful” | सगळ्यात जुना, सगळ्यात सुंदर | the oldest | flag | The top one
+m हा आमच्या गल्लीतला सगळ्यात जुना वाडा आहे. | This is the oldest house in our lane.
+l हा;आमच्या गल्लीतला;सगळ्यात जुना;वाडा;आहे > This;is;the oldest;house;in our lane > 0-0 1-4 2-2! 3-3 4-1 ^2
+u मराठीत "सगळ्यात" लावलं, की पुरतं: **जुना तसाच राहतो**. इंग्रजीत शब्द बदलतो, "old" चं "oldest" होतं. आणि आधी **"the"** येतं, कारण सगळ्यात जुना एकच असतो.
+v Short words take **"-est"**, longer ones take **"most"**, and "the" comes first: the oldest, the most beautiful. A place takes **"in"**: the oldest in our lane. A number takes "of": the best of the three.
+k The top one: the oldest, the most beautiful. In a place: "in". Out of a number: "of". | सगळ्यात...: the oldest, the most beautiful. जागा असेल तर "in", संख्या असेल तर "of".
+g This is the oldest house in our lane, and it has the most beautiful door. | and it has the most beautiful door | "Beautiful" is long, so it takes **"most"**. | हा आमच्या गल्लीतला सगळ्यात जुना वाडा आहे, आणि त्याचा दरवाजा सगळ्यात सुंदर आहे.
+g This is the oldest house in our lane, and it has the most beautiful door I have ever seen. | I have ever seen | Up to now, so **"have"** and "ever", as in lesson 8. | हा आमच्या गल्लीतला सगळ्यात जुना वाडा आहे, आणि मी आजवर पाहिलेला सगळ्यात सुंदर दरवाजा त्याचाच आहे.
+x She is the most tallest girl in the class. | She is the tallest girl in the class. | "Tallest" **already means** सगळ्यात उंच, so "most" has nothing to do. | ती वर्गातली सगळ्यात उंच मुलगी आहे.
+x This is best café of the city. | This is the best café in the city. | There's only one, so **"the"**. And a place takes "in". | हे शहरातलं सगळ्यात चांगलं कॅफे आहे.
+X It's one of the best film I've seen. | It's one of the best films I've seen. | One out of **many films**, so "films". | मी पाहिलेल्या सगळ्यात चांगल्या सिनेमांपैकी तो एक आहे.
+c You tried three recipes. Your aunt's took ten minutes, and the others took an hour. How do you describe hers?
+* It's the easiest of the three. | Out of three, the top one: **"-est"**.
+- It's the most easiest of the three. | **"Most" and "-est"** don't go together.
+- It's the easier of the three. | "Easier" compares **two**. Here there are three.
+a हा वर्षातला सगळ्यात गरम महिना आहे. | This ; is ; the hottest ; month ; of the year. | "Hot" is short, so **"the hottest"**. A stretch of time takes "of".
+f Monday was the worse day of my week. | Monday was the worst day of my week. | Bad, worse, **worst**: the top one has its own form.
+s हे दुकानातलं सगळ्यात महाग घड्याळ आहे. | [This is/It's] the most expensive [watch/clock] in the [shop/store]. // [This is/It's] the costliest [watch/clock] in the [shop/store]. | "Expensive" is long, so **"the most expensive"**. A place takes "in".
+no This is the expensivest watch in the shop. | This is the most expensive watch of the shop.
+
+= enough | “Too heavy”, “light enough” | जास्तच जड, पुरेशी हलकी | too heavy | clip | Too, or enough
+m ही बॅग इतकी जड आहे, की मला उचलता येत नाही. | This bag is too heavy for me to lift.
+l ही बॅग;इतकी जड आहे;मला;उचलता येत नाही > This bag;is too heavy;for me;to lift > 0-0 1-1! 2-2 3-3 ^1
+u मराठीत "इतकी जड, की उचलता येत नाही" असं दोन भागांत सांगावं लागतं. इंग्रजीत **"too"** मध्येच "म्हणून जमत नाही" हा अर्थ येतो. म्हणून पुढे **"not" लागत नाही**.
+v "Too" means more than you want, so there's **a problem**; "very" only makes a word stronger. "Enough" means as much as you need. It comes **after** a describing word and before a thing: big enough, enough money.
+k More than you want: too heavy to lift. As much as you need: light enough to lift. | नको इतकं: too heavy to lift. पुरेसं: light enough to lift.
+g This bag is too heavy for me to lift, but the red one is light enough. | but the red one is light enough | "Enough" comes **after "light"**. | ही बॅग इतकी जड आहे, की मला उचलता येत नाही, पण लाल बॅग पुरेशी हलकी आहे.
+g This bag is too heavy for me to lift, but the red one is light enough for a child to carry. | for a child to carry | After "enough", say **for whom, and to do what**. | ही बॅग इतकी जड आहे, की मला उचलता येत नाही, पण लाल बॅग लहान मुलालाही उचलता येईल इतकी हलकी आहे.
+x The tea is too hot that I can't drink it. | The tea is too hot to drink. | "Too hot" **already says** that you can't drink it. | चहा इतका गरम आहे, की पिता येत नाही.
+x He isn't enough old to drive. | He isn't old enough to drive. | "Enough" goes **after "old"**. | गाडी चालवण्याइतका तो मोठा नाही.
+X The food was too good! | The food was so good! | Friends say this for fun. In careful English, "too" means **a problem**, so say "so good" or "very good". | जेवण फारच छान होतं! | better
+c Your new sofa won't go through the door. What do you say?
+* It's too wide for the door. | More than the door allows, so there's **a problem**: "too".
+- It's too much wide for the door. | "Too much" goes with **a thing**: too much noise.
+- It's enough wide for the door. | "Enough" goes after "wide", and it would mean that **it fits**.
+a आपल्याकडे पुरेसा वेळ आहे का? | Do we ; have ; enough ; time? | "Time" is a thing, so "enough" comes **before it**.
+f It's too late for call her now. | It's too late to call her now. | After "too late", use **"to" and the action**.
+s ती मतदान करण्याइतकी मोठी आहे. | She is old enough to vote. // She's [big/grown up] enough to vote. | "Enough" comes **after "old"**, and then "to vote".
+no She is enough old to vote.
 
 = the | "The earlier, the better" | जितकं... तितकं... | the better | clip | जितकं... तितकं...
 m जितकं लवकर, तितकं बरं. | The earlier, the better.
@@ -129,6 +169,8 @@ f I'm interesting in both jobs. | I'm interested in both jobs. | From lesson 22:
 a दरवाजे सात वाजता उघडतात. | The doors ; open ; at ; seven ; every day. | From lesson 6: a habit takes **the short form**. | Every day, the doors open at seven.
 + revision
 r than | How do you compare with a short word and with a long one? Which word do you add for फारच? | Cheaper than, more expensive than. For फारच, "much" or "far". | "-er" किंवा "more", दोन्ही नाही.
+r best | How do you say सगळ्यात जुना and सगळ्यात सुंदर? | The oldest, the most beautiful. Short words take "-est", and long ones take "most". | आधी "the", मग "-est" किंवा "most".
+r enough | Your tea burns your tongue. Say it with "too". Then say when you can drink it, with "enough". | It's too hot to drink. Soon, it'll be cool enough to drink. | नको इतकं: too. पुरेसं: enough.
 r the | How do you say जितकं लवकर, तितकं बरं? | The earlier, the better. | जितकं... तितकं... : the..., the...
 r words | Which word partners say आवाज खाली करणं, टिकणं and हसून? Use each in a sentence of your own. | Lower your voice, last and with a smile. For example: "The speech lasted an hour. ‘It's nearly over,’ she said with a smile, and lowered her voice." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
 f My results are more bad than last year. | My results are worse than last year. // My results are worse than last year's. // My results are worse than they were last year. | Bad, **worse**, worst: it has its own form.

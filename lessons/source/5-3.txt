@@ -2,7 +2,7 @@ kind test
 title Test: describing and comparing | चाचणी: वर्णन आणि तुलना
 scene bookshop
 lead Isha wants one good novel for a long train journey. The bookseller has read everything, and he has opinions. Can you help them talk?
-screen Six questions: which book? | Say each one aloud first, and then write it. The reason comes after your answer.
+screen Eight questions: which book? | Say each one aloud first, and then write it. The reason comes after your answer.
 s मला इतिहासात रस आहे, पण जाड पुस्तकं वाचून मी थकते. | I'm interested in history, but [thick/big/long/fat] books make me tired. // I'm interested in history, but I get tired reading [thick/big/long/fat] books. // I'm interested in history, but I get tired of reading [thick/big/long/fat] books. // I am interested in history, but [thick/big/long/fat] books make me tired. // I'm interested in history, but reading [thick/big/long/fat] books makes me tired. // I'm interested in history, but [thick/big/long/fat] books tire me. | She **has the feelings**: "interested" and "tired".
 no I'm interesting in history, but thick books make me tiring.
 @ 5-1 feel
@@ -22,6 +22,11 @@ no She turned the last page without look up.
 s प्रवास अख्खा दिवस चालला. | The journey lasted [a/the] whole day. // The journey lasted all day. // The journey took [a/the] whole day. // The trip lasted [a/the] whole day. // The trip lasted all day. // The journey went on all day. | चालला about time is **"lasted"**, and अख्खा दिवस is "a whole day" or "all day".
 no The journey walked whole day. | The journey lasted whole day.
 @ 5-2 words
+s ही या दुकानातली सगळ्यात जाड कादंबरी आहे. | This is the [thickest/fattest/biggest/longest] novel in [this/the] [shop/bookshop/store/bookstore]. // It's the [thickest/fattest/biggest/longest] novel in [this/the] [shop/bookshop/store/bookstore]. | The top one: **"the thickest"**. A place takes "in".
+no This is the most thick novel of this shop.
+@ 5-2 best
+f My bag isn't enough big for two novels. | My bag isn't big enough for two novels. // My bag is not big enough for two novels. | "Enough" goes **after "big"**.
+@ 5-2 enough
 write Recommend one of two | lens | "Which one should I take?" A good answer is honest about both, and still chooses. | A friend is choosing between two courses, two phones or two cities. Write to them in 60 to 80 words: compare the two, recommend one, and say why.
 y Hi Isha,
 y I've lived in both cities, so here's my honest opinion. Pune is much cheaper than Bengaluru, and the traffic is slightly less frightening. Bengaluru has more jobs, but the rents are higher, and it takes longer to get anywhere.
