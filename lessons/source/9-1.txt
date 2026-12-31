@@ -1,0 +1,127 @@
+title Stress the right part | "च" इंग्रजीत कुठे जातो?
+scene rehearsal
+lead The show is on Saturday. The group has four new drums and no time to practise. In Marathi you'd say वेळच हवाय, and one small च would carry the whole point. What carries it in English?
+contrast ईशानेच हे गाणं लिहिलं. | Isha wrote this song. | It was Isha who wrote this song. | पहिलं वाक्य माहिती देतं. दुसरं सांगतं, की दुसऱ्या कोणी नाही, तर ईशानेच. "च" चा जोर वाक्याच्या मांडणीत आलाय.
+hook मला ह्याचीच भीती होती. | *This is what I was afraid of. | I was afraid of this only.
+hookloom मला;ह्याचीच;भीती होती > This;is what;I;was afraid of > 0-2 1-0! 1-1 2-3 ^0
+hookwhy "च" साठी शेवटी "only" जोडावंसं वाटतं, पण **"only" म्हणजे फक्त**. इंग्रजीत जोर शब्दाने नाही, तर **जागेने** येतो.
+
+= what | "What we need is": the point comes last | "What we need is": महत्त्वाचं शेवटी | What we need | cards | The point comes last
+m आम्हाला वेळच हवा आहे. | What we need is time. | The listener waits for one word, and **"time"** arrives last.
+l आम्हाला;वेळच;हवा आहे > What we need;is;time > 0-0 1-2! 2-0 2-1 ^2
+u मराठीत "च" कोणत्याही शब्दाला चिकटतो. इंग्रजीत तसा शब्द नाही, म्हणून **वाक्याची मांडणी बदलते**. "What we need is" ऐकल्यावर माणूस क्षणभर थांबतो, आणि **नेमका शब्द शेवटी** येतो.
+v Start with **"What we need is"**, and finish with the one thing that matters. For a person, use **"It was Isha who"**. Save both for your main point, because if everything is stressed, nothing is.
+k What we need is time. | "च" चा शब्द शेवटी.
+g What we need is not more drums but time. | not more drums but | First what it **isn't**, then what it is. | आम्हाला अजून ढोल नाही, वेळच हवा आहे.
+g What we need is not more drums but time to practise together. | to practise together | Time **for what**? | आम्हाला अजून ढोल नाही, एकत्र सराव करायला वेळच हवा आहे.
+x I want rest only. | What I want is rest. | At the end, "only" means **फक्त**, as if rest were a small thing. | मला विश्रांतीच हवी आहे.
+x What I like it is the music. | What I like is the music. | "What" already stands for the thing, so **"it"** goes. | मला संगीतच आवडतं.
+X He only told me about it. | He told me about it himself. | त्यानेच सांगितलं is **"himself"**. "He only told me" says that he told nobody else. | त्यानेच मला त्याबद्दल सांगितलं.
+c Everyone is thanking Rohan for the song. Isha chose it. What do you say?
+* It was Isha who chose it. | **"It was Isha who"** does the work of ईशानेच.
+- Isha only has chosen the song. | This sounds as if she did **nothing else**.
+a मला शांतताच हवी आहे. | What ; I ; want ; is ; some quiet. | The quiet comes **last**, where people notice it.
+f What she said it was true. | What she said was true. | "What she said" is **the subject** already.
+s मला हा रंगच आवडला. | What I liked was [the/this] [colour/color]. // It was [the/this] [colour/color] that I liked. // What I [like/love] is [the/this] [colour/color]. // It's [the/this] [colour/color] that I [like/love/liked]. | Put **the colour** last, after "What I liked was".
+no I liked this colour only.
+
+= only | "Only then can we": the words turn round | "Only then can we": क्रम उलटा होतो | Only then | flag | After "only then"
+m तेव्हाच आपण चांगल्या कार्यक्रमाचं वचन देऊ शकतो. | Only then can we promise a good show. | "We can" has become **"can we"**, and yet it isn't a question.
+l तेव्हाच;आपण;चांगल्या कार्यक्रमाचं;वचन देऊ शकतो > Only then;can;we;promise;a good show > 0-0! 1-2 2-4 3-1 3-3 ^0
+u "तेव्हाच" किंवा "कधीच नाही" वाक्याच्या सुरुवातीला आलं, की इंग्रजीत पुढचे दोन शब्द **जागा बदलतात**: "we can" चं **"can we"** होतं. हा प्रश्न नाही, हा जोर आहे.
+v After **"Only then"**, "Never" or "Not once" at the front, use the word order of a question. It's strong, so keep it for a speech, a good story or the last line of an email. In the middle of a sentence, nothing turns: We can **only then** promise a good show.
+k Only then can we. Never have I. | सुरुवातीला "तेव्हाच" आला, की क्रम उलटा.
+g Only then can we promise a good show on Saturday. | on Saturday | The day goes **at the end**. | तेव्हाच आपण शनिवारी चांगल्या कार्यक्रमाचं वचन देऊ शकतो.
+g Only then can we promise a good show on Saturday, and not just a loud one. | and not just a loud one | "One" stands for **the show**. | तेव्हाच आपण शनिवारी चांगल्या कार्यक्रमाचं वचन देऊ शकतो, नुसत्या मोठ्या आवाजाचं नाही.
+x Only then we can relax. | Only then can we relax. | "Only then" is in front, so **"can we"**. | तेव्हाच आपण निवांत होऊ शकतो.
+x Never I have seen such a crowd. | Never have I seen such a crowd. | "Never" in front turns it to **"have I"**. | इतकी गर्दी मी कधीच पाहिली नाही.
+X Only after the show we ate. | Only after the show did we eat. | A plain past needs **"did"**, as a question does. | कार्यक्रमानंतरच आम्ही जेवलो.
+c You're telling a friend about a wonderful dinner. Which line is right?
+* Never have I eaten so well. | **"Have I"**, because "never" is in front.
+- Never I have eaten so well. | The two words haven't **turned** yet.
+a तेव्हाच मला सत्य कळलं. | Only then ; did ; I ; learn ; the truth. | A plain past brings in **"did"**.
+f Not once she said thank you. | Not once did she say thank you. | "Not once" is in front, so **"did she say"**.
+s तेव्हाच दार उघडलं. | Only then did the door open. // Only then was the door opened. // It was only then that the door opened. | "Only then", and then **"did"**.
+no Only then the door opened.
+
++ read | What Ms Pinto loved | bubble | Sagar's group plays its new song for the music teacher. She's a kind woman, and she chooses her words.
+p The new song lasted eleven minutes. When it was over, Sagar looked at Ms Pinto and waited.
+p "What I loved," she said slowly, "was the beginning."
+p Sagar smiled at the others. "What about the middle?"
+p "What I loved," said Ms Pinto again, very gently, "was the beginning."
+p "And the drums?" asked Omkar, who had played the drums.
+p "Never have I heard drums like those," said Ms Pinto.
+p Omkar thanked her warmly. It was only on the bus home that he began to wonder.
+p The next day, they played it for her again. This time, they stopped after one minute. Ms Pinto stood up and clapped for them until her hands hurt.
+p "Now that," she said, "is what I call a song."
+gl very gently | अगदी हळुवारपणे
+gl thanked her warmly | मनापासून आभार मानले
+gl until her hands hurt | हात दुखेपर्यंत
+c What did Ms Pinto think of the middle?
+* She didn't enjoy it. | She only ever names **the beginning**.
+- She hadn't heard it. | She heard **all eleven minutes**.
+c Why did Omkar begin to wonder?
+* It may not have been praise. | "Drums like those" can be very good or **very bad**.
+- It was said about another drummer. | He had **played** them himself.
+c Why did they stop after one minute?
+* They kept the part she loved. | What she loved was **the beginning**, so that's all they played.
+- They had forgotten the other parts. | They'd played all of it **the day before**.
+j मॅडमना फक्त **सुरुवातच आवडली**, पण त्या ते सरळ सांगत नाहीत. दुसऱ्या दिवशी मुलं फक्त सुरुवातच वाजवतात, आणि **तेवढ्यावरच टाळ्या** मिळतात!
+
++ words | Say each one in a sentence about a show, a match or a film you've seen.
+w last eleven minutes | अकरा मिनिटं चालणं | A film "lasts" two hours. Batteries and friendships last too. | lasted eleven minutes | How long does the film last?
+w be over | संपणं | "It's over" is for a film, a match or a lecture. | When it was over | Call me when the match is over.
+w what about | -चं काय? | It brings in the next thing without a full question. | What about the middle | I'm ready. What about you?
+w smile at someone | कोणाकडे बघून हसणं | You smile **at** a person. If you laugh at them, it hurts. | smiled at the others | She smiled at the baby.
+w play the drums | ढोल वाजवणं | An instrument takes "the": play the tabla. A game doesn't: play cricket. | played the drums | He plays the flute beautifully.
+w begin to wonder | शंका यायला लागणं | You start asking yourself a question. | began to wonder | I'm beginning to wonder where he is.
+w clap for someone | कोणासाठी टाळ्या वाजवणं | टाळ्या are inside the word: just "clap". | clapped for them | Everyone clapped for the cook.
+w what I call | ह्याला म्हणतात | A warm way to say that something is the real thing. | is what I call a song | Now that's what I call tea.
+c Your sister plays an instrument. What do you tell people?
+* She plays the violin. | An instrument takes **"the"**.
+- She plays violin game. | A violin **isn't a game**.
+f He smiled to me and waved. | He smiled at me and waved. | The partner of "smile" is **"at"**.
+s सिनेमा तीन तास चालला. | The [film/movie] lasted [three/3] hours. // The [film/movie] lasted for [three/3] hours. // The [film/movie] went on for [three/3] hours. | चालणं for time is **"last"**.
+no The film walked three hours. | The film ran since three hours.
+
++ write | One thing that matters | flag | Somebody asks what your group needs. Give them one thing, and make it impossible to miss.
+t College | Your event is two weeks away. Write two or three sentences to the person who can help. Use "What we need is" and "Only then".
+y The posters are ready, and so are the volunteers. What we need is a room where we can practise after six. Only then can we promise you a show that starts on time.
+t Work | Your team is behind. Write two or three sentences to the person who can help. Use "What we need is" and "Only then".
+y Everyone is working hard, and nobody is asking for more people. What we need is a final list by Monday. Only then can we give the customer a date.
+n आधी काय आहे, ते सांगा. | Say what you already have.
+n मग एकच गोष्ट: What we need is. | Name one need, and put it last.
+n शेवटी परिणाम: Only then can we. | End with the result.
+h Is there only one stressed point?
+h Do the words turn round after "Only then"?
+h Would a busy person remember what you need?
+
++ speak | What do you need most? | The principal stops you in the corridor and asks how the show is coming along. You have one breath. Tell her what you need.
+sp Straight to it | What we need is the hall on Friday evening.
+sq With the result | We've got the songs and the singers. What we need is the hall on Friday evening. Only then can we check the sound.
+sm पहिल्या उत्तरात गरज लगेच कळते. दुसऱ्यात आधी काय जमलंय ते येतं, त्यामुळे मागणी तक्रारीसारखी वाटत नाही.
+n काय तयार आहे? | One line on what's ready.
+n नेमकं काय हवंय? | Pause before the last word.
+h Did you pause just before the thing you need?
+h Did you ask for one thing, not three?
+
++ test
+f What I need it is a holiday. | What I need is a holiday. | "What" has already taken the place of **"it"**.
+c The lights came back at nine. You ate after that. Which line is right?
+* Only then did we eat. | A plain past needs **"did"**.
+- Only then we ate. | "Only then" is in front, so the words must **turn**.
+s मीराच मला भेटायला आली. | It was Meera who came to [meet/see/visit] me. // It was Meera who visited me. // It was Meera that came to [meet/see] me. | मीराच is **"It was Meera who"**.
+no Meera only came to meet me. | Only Meera she came to see me.
+f She enjoys to sing in the morning. | She enjoys singing in the morning. | From lesson 27: after "enjoy", it's **"-ing"**.
+a काल वेळ असता, तर आम्ही थांबलो असतो. | If ; we'd ; had ; time, ; we ; would have ; stayed. | From lesson 36: it's over, so go **two steps back**. | We would have stayed if we'd had time.
++ revision
+r what | How does English say वेळच हवा आहे, without a word for च? | What we need is time. The point goes last. | "च" चा शब्द शेवटी.
+r only | What happens to the words after "Only then" and "Never"? | They turn, as in a question: Only then can we. | क्रम उलटा, पण प्रश्न नाही.
+r words | How do you say संपणं, and ढोल वाजवणं? | Be over, and play the drums. | दोन्ही वापरून एक वाक्य मोठ्याने म्हणा.
+f Never he has missed a class. | Never has he missed a class. // He has never missed a class. | "Never" in front, so **"has he"**.
+s आपल्याला उत्तरच हवं आहे. | What we [need/want] is an answer. // What we [need/want] is the answer. // It's an answer that we [need/want]. | The answer goes **last**.
+no We want answer only.
+c Somebody thinks you told Aaji the secret. Rohan did. What do you say?
+* It was Rohan who told her. | **"It was Rohan who"** is रोहननेच.
+- Rohan only has told to her. | "Only" isn't **च**, and "told" takes no "to".
+a तेव्हाच पाऊस थांबला. | Only then ; did ; the rain ; stop. | **"Did"**, and then the short form.

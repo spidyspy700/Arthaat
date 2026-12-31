@@ -1,0 +1,848 @@
+{
+ "id": "9-1",
+ "chapter": 9,
+ "title": "Stress the right part",
+ "titleMr": "“च” इंग्रजीत कुठे जातो?",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "rehearsal",
+  "lead": "The show is on Saturday. The group has four new drums and no time to practise. In Marathi you’d say वेळच हवाय, and one small च would carry the whole point. What carries it in English?",
+  "contrast": [
+   "ईशानेच हे गाणं लिहिलं.",
+   "Isha wrote this song.",
+   "It was Isha who wrote this song.",
+   "पहिलं वाक्य माहिती देतं. दुसरं सांगतं, की दुसऱ्या कोणी नाही, तर ईशानेच. “च” चा जोर वाक्याच्या मांडणीत आलाय."
+  ],
+  "hook": {
+   "mr": "मला ह्याचीच भीती होती.",
+   "options": [
+    "This is what I was afraid of.",
+    "I was afraid of this only."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मला",
+     "ह्याचीच",
+     "भीती होती"
+    ],
+    "en": [
+     "This",
+     "is what",
+     "I",
+     "was afraid of"
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0,
+      "key"
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "pick": 0
+   },
+   "why": "“च” साठी शेवटी “only” जोडावंसं वाटतं, पण **“only” म्हणजे फक्त**. इंग्रजीत जोर शब्दाने नाही, तर **जागेने** येतो."
+  },
+  "can": [
+   {
+    "idea": "what",
+    "mark": "What we need",
+    "en": "“What we need is”: the point comes last",
+    "mr": "“What we need is”: महत्त्वाचं शेवटी"
+   },
+   {
+    "idea": "only",
+    "mark": "Only then",
+    "en": "“Only then can we”: the words turn round",
+    "mr": "“Only then can we”: क्रम उलटा होतो"
+   }
+  ],
+  "build": {
+   "en": "Only then can we promise a good show on Saturday, and not just a loud one.",
+   "mr": "तेव्हाच आपण शनिवारी चांगल्या कार्यक्रमाचं वचन देऊ शकतो, नुसत्या मोठ्या आवाजाचं नाही."
+  }
+ },
+ "ideas": [
+  {
+   "id": "what",
+   "menu": "The point comes last",
+   "title": "“What we need is”: the point comes last",
+   "titleMr": "“What we need is”: महत्त्वाचं शेवटी",
+   "art": "cards",
+   "avoid": [
+    {
+     "wrong": "I want rest only.",
+     "right": "What I want is rest.",
+     "why": "At the end, “only” means **फक्त**, as if rest were a small thing.",
+     "mr": "मला विश्रांतीच हवी आहे."
+    },
+    {
+     "wrong": "What I like it is the music.",
+     "right": "What I like is the music.",
+     "why": "“What” already stands for the thing, so **“it”** goes.",
+     "mr": "मला संगीतच आवडतं."
+    },
+    {
+     "wrong": "He only told me about it.",
+     "right": "He told me about it himself.",
+     "why": "त्यानेच सांगितलं is **“himself”**. “He only told me” says that he told nobody else.",
+     "mr": "त्यानेच मला त्याबद्दल सांगितलं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "What we need is time.",
+     "mr": "आम्हाला वेळच हवा आहे."
+    },
+    {
+     "en": "What we need is not more drums but time.",
+     "add": "not more drums but",
+     "note": "First what it **isn’t**, then what it is.",
+     "mr": "आम्हाला अजून ढोल नाही, वेळच हवा आहे."
+    },
+    {
+     "en": "What we need is not more drums but time to practise together.",
+     "add": "to practise together",
+     "note": "Time **for what**?",
+     "mr": "आम्हाला अजून ढोल नाही, एकत्र सराव करायला वेळच हवा आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Everyone is thanking Rohan for the song. Isha chose it. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "It was Isha who chose it.",
+       "reason": "**“It was Isha who”** does the work of ईशानेच."
+      },
+      {
+       "text": "Isha only has chosen the song.",
+       "reason": "This sounds as if she did **nothing else**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला शांतताच हवी आहे.",
+     "quoteMr": true,
+     "parts": [
+      "some quiet",
+      "want",
+      "is",
+      "what",
+      "I"
+     ],
+     "accepted": [
+      "What I want is some quiet."
+     ],
+     "reason": "The quiet comes **last**, where people notice it."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "What she said it was true.",
+     "accepted": [
+      "What she said was true."
+     ],
+     "reason": "“What she said” is **the subject** already."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला हा रंगच आवडला.",
+     "quoteMr": true,
+     "accepted": [
+      "What I liked was the colour.",
+      "What I liked was the color.",
+      "What I liked was this colour.",
+      "What I liked was this color.",
+      "It was the colour that I liked.",
+      "It was the color that I liked.",
+      "It was this colour that I liked.",
+      "It was this color that I liked.",
+      "What I like is the colour.",
+      "What I like is the color.",
+      "What I like is this colour.",
+      "What I like is this color.",
+      "What I love is the colour.",
+      "What I love is the color.",
+      "What I love is this colour.",
+      "What I love is this color.",
+      "It’s the colour that I like.",
+      "It’s the colour that I love.",
+      "It’s the colour that I liked.",
+      "It’s the color that I like.",
+      "It’s the color that I love.",
+      "It’s the color that I liked.",
+      "It’s this colour that I like.",
+      "It’s this colour that I love.",
+      "It’s this colour that I liked.",
+      "It’s this color that I like.",
+      "It’s this color that I love.",
+      "It’s this color that I liked."
+     ],
+     "reason": "Put **the colour** last, after “What I liked was”."
+    }
+   ],
+   "model": {
+    "mr": "आम्हाला वेळच हवा आहे.",
+    "en": "What we need is time.",
+    "notice": "The listener waits for one word, and **“time”** arrives last."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्हाला",
+      "वेळच",
+      "हवा आहे"
+     ],
+     "en": [
+      "What we need",
+      "is",
+      "time"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “च” कोणत्याही शब्दाला चिकटतो. इंग्रजीत तसा शब्द नाही, म्हणून **वाक्याची मांडणी बदलते**. “What we need is” ऐकल्यावर माणूस क्षणभर थांबतो, आणि **नेमका शब्द शेवटी** येतो.",
+    "en": "Start with **“What we need is”**, and finish with the one thing that matters. For a person, use **“It was Isha who”**. Save both for your main point, because if everything is stressed, nothing is."
+   },
+   "takeaway": [
+    "What we need is time.",
+    "“च” चा शब्द शेवटी."
+   ]
+  },
+  {
+   "id": "only",
+   "menu": "After “only then”",
+   "title": "“Only then can we”: the words turn round",
+   "titleMr": "“Only then can we”: क्रम उलटा होतो",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "Only then we can relax.",
+     "right": "Only then can we relax.",
+     "why": "“Only then” is in front, so **“can we”**.",
+     "mr": "तेव्हाच आपण निवांत होऊ शकतो."
+    },
+    {
+     "wrong": "Never I have seen such a crowd.",
+     "right": "Never have I seen such a crowd.",
+     "why": "“Never” in front turns it to **“have I”**.",
+     "mr": "इतकी गर्दी मी कधीच पाहिली नाही."
+    },
+    {
+     "wrong": "Only after the show we ate.",
+     "right": "Only after the show did we eat.",
+     "why": "A plain past needs **“did”**, as a question does.",
+     "mr": "कार्यक्रमानंतरच आम्ही जेवलो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Only then can we promise a good show.",
+     "mr": "तेव्हाच आपण चांगल्या कार्यक्रमाचं वचन देऊ शकतो."
+    },
+    {
+     "en": "Only then can we promise a good show on Saturday.",
+     "add": "on Saturday",
+     "note": "The day goes **at the end**.",
+     "mr": "तेव्हाच आपण शनिवारी चांगल्या कार्यक्रमाचं वचन देऊ शकतो."
+    },
+    {
+     "en": "Only then can we promise a good show on Saturday, and not just a loud one.",
+     "add": "and not just a loud one",
+     "note": "“One” stands for **the show**.",
+     "mr": "तेव्हाच आपण शनिवारी चांगल्या कार्यक्रमाचं वचन देऊ शकतो, नुसत्या मोठ्या आवाजाचं नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You’re telling a friend about a wonderful dinner. Which line is right?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Never have I eaten so well.",
+       "reason": "**“Have I”**, because “never” is in front."
+      },
+      {
+       "text": "Never I have eaten so well.",
+       "reason": "The two words haven’t **turned** yet."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तेव्हाच मला सत्य कळलं.",
+     "quoteMr": true,
+     "parts": [
+      "did",
+      "I",
+      "only then",
+      "learn",
+      "the truth"
+     ],
+     "accepted": [
+      "Only then did I learn the truth."
+     ],
+     "reason": "A plain past brings in **“did”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Not once she said thank you.",
+     "accepted": [
+      "Not once did she say thank you."
+     ],
+     "reason": "“Not once” is in front, so **“did she say”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तेव्हाच दार उघडलं.",
+     "quoteMr": true,
+     "accepted": [
+      "Only then did the door open.",
+      "Only then was the door opened.",
+      "It was only then that the door opened."
+     ],
+     "reason": "“Only then”, and then **“did”**."
+    }
+   ],
+   "model": {
+    "mr": "तेव्हाच आपण चांगल्या कार्यक्रमाचं वचन देऊ शकतो.",
+    "en": "Only then can we promise a good show.",
+    "notice": "“We can” has become **“can we”**, and yet it isn’t a question."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तेव्हाच",
+      "आपण",
+      "चांगल्या कार्यक्रमाचं",
+      "वचन देऊ शकतो"
+     ],
+     "en": [
+      "Only then",
+      "can",
+      "we",
+      "promise",
+      "a good show"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“तेव्हाच” किंवा “कधीच नाही” वाक्याच्या सुरुवातीला आलं, की इंग्रजीत पुढचे दोन शब्द **जागा बदलतात**: “we can” चं **“can we”** होतं. हा प्रश्न नाही, हा जोर आहे.",
+    "en": "After **“Only then”**, “Never” or “Not once” at the front, use the word order of a question. It’s strong, so keep it for a speech, a good story or the last line of an email. In the middle of a sentence, nothing turns: We can **only then** promise a good show."
+   },
+   "takeaway": [
+    "Only then can we. Never have I.",
+    "सुरुवातीला “तेव्हाच” आला, की क्रम उलटा."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: what Ms Pinto loved",
+  "title": "What Ms Pinto loved",
+  "art": "bubble",
+  "lead": "Sagar’s group plays its new song for the music teacher. She’s a kind woman, and she chooses her words.",
+  "story": [
+   "The new song lasted eleven minutes. When it was over, Sagar looked at Ms Pinto and waited.",
+   "“What I loved,” she said slowly, “was the beginning.”",
+   "Sagar smiled at the others. “What about the middle?”",
+   "“What I loved,” said Ms Pinto again, very gently, “was the beginning.”",
+   "“And the drums?” asked Omkar, who had played the drums.",
+   "“Never have I heard drums like those,” said Ms Pinto.",
+   "Omkar thanked her warmly. It was only on the bus home that he began to wonder.",
+   "The next day, they played it for her again. This time, they stopped after one minute. Ms Pinto stood up and clapped for them until her hands hurt.",
+   "“Now that,” she said, “is what I call a song.”"
+  ],
+  "gloss": [
+   [
+    "very gently",
+    "अगदी हळुवारपणे"
+   ],
+   [
+    "thanked her warmly",
+    "मनापासून आभार मानले"
+   ],
+   [
+    "until her hands hurt",
+    "हात दुखेपर्यंत"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What did Ms Pinto think of the middle?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "She didn’t enjoy it.",
+      "reason": "She only ever names **the beginning**."
+     },
+     {
+      "text": "She hadn’t heard it.",
+      "reason": "She heard **all eleven minutes**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why did Omkar begin to wonder?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It may not have been praise.",
+      "reason": "“Drums like those” can be very good or **very bad**."
+     },
+     {
+      "text": "It was said about another drummer.",
+      "reason": "He had **played** them himself."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why did they stop after one minute?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "They kept the part she loved.",
+      "reason": "What she loved was **the beginning**, so that’s all they played."
+     },
+     {
+      "text": "They had forgotten the other parts.",
+      "reason": "They’d played all of it **the day before**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "मॅडमना फक्त **सुरुवातच आवडली**, पण त्या ते सरळ सांगत नाहीत. दुसऱ्या दिवशी मुलं फक्त सुरुवातच वाजवतात, आणि **तेवढ्यावरच टाळ्या** मिळतात!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Say each one in a sentence about a show, a match or a film you’ve seen.",
+  "list": [
+   {
+    "en": "last eleven minutes",
+    "mr": "अकरा मिनिटं चालणं",
+    "pair": "A film “lasts” two hours. Batteries and friendships last too.",
+    "place": "the lesson",
+    "seen": "lasted eleven minutes",
+    "example": "How long does the film last?"
+   },
+   {
+    "en": "be over",
+    "mr": "संपणं",
+    "pair": "“It’s over” is for a film, a match or a lecture.",
+    "place": "the lesson",
+    "seen": "When it was over",
+    "example": "Call me when the match is over."
+   },
+   {
+    "en": "what about",
+    "mr": "-चं काय?",
+    "pair": "It brings in the next thing without a full question.",
+    "place": "the lesson",
+    "seen": "What about the middle",
+    "example": "I’m ready. What about you?"
+   },
+   {
+    "en": "smile at someone",
+    "mr": "कोणाकडे बघून हसणं",
+    "pair": "You smile **at** a person. If you laugh at them, it hurts.",
+    "place": "the lesson",
+    "seen": "smiled at the others",
+    "example": "She smiled at the baby."
+   },
+   {
+    "en": "play the drums",
+    "mr": "ढोल वाजवणं",
+    "pair": "An instrument takes “the”: play the tabla. A game doesn’t: play cricket.",
+    "place": "the lesson",
+    "seen": "played the drums",
+    "example": "He plays the flute beautifully."
+   },
+   {
+    "en": "begin to wonder",
+    "mr": "शंका यायला लागणं",
+    "pair": "You start asking yourself a question.",
+    "place": "the lesson",
+    "seen": "began to wonder",
+    "example": "I’m beginning to wonder where he is."
+   },
+   {
+    "en": "clap for someone",
+    "mr": "कोणासाठी टाळ्या वाजवणं",
+    "pair": "टाळ्या are inside the word: just “clap”.",
+    "place": "the lesson",
+    "seen": "clapped for them",
+    "example": "Everyone clapped for the cook."
+   },
+   {
+    "en": "what I call",
+    "mr": "ह्याला म्हणतात",
+    "pair": "A warm way to say that something is the real thing.",
+    "place": "the lesson",
+    "seen": "is what I call a song",
+    "example": "Now that’s what I call tea."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "Your sister plays an instrument. What do you tell people?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She plays violin game.",
+      "reason": "A violin **isn’t a game**."
+     },
+     {
+      "text": "She plays the violin.",
+      "reason": "An instrument takes **“the”**."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He smiled to me and waved.",
+    "accepted": [
+     "He smiled at me and waved."
+    ],
+    "reason": "The partner of “smile” is **“at”**."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "सिनेमा तीन तास चालला.",
+    "quoteMr": true,
+    "accepted": [
+     "The film lasted three hours.",
+     "The film lasted 3 hours.",
+     "The movie lasted three hours.",
+     "The movie lasted 3 hours.",
+     "The film lasted for three hours.",
+     "The film lasted for 3 hours.",
+     "The movie lasted for three hours.",
+     "The movie lasted for 3 hours.",
+     "The film went on for three hours.",
+     "The film went on for 3 hours.",
+     "The movie went on for three hours.",
+     "The movie went on for 3 hours."
+    ],
+    "reason": "चालणं for time is **“last”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "One thing that matters",
+  "art": "flag",
+  "lead": "Somebody asks what your group needs. Give them one thing, and make it impossible to miss.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Your event is two weeks away. Write two or three sentences to the person who can help. Use “What we need is” and “Only then”.",
+    "model": [
+     "The posters are ready, and so are the volunteers. What we need is a room where we can practise after six. Only then can we promise you a show that starts on time."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Your team is behind. Write two or three sentences to the person who can help. Use “What we need is” and “Only then”.",
+    "model": [
+     "Everyone is working hard, and nobody is asking for more people. What we need is a final list by Monday. Only then can we give the customer a date."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी काय आहे, ते सांगा.",
+    "Say what you already have."
+   ],
+   [
+    "मग एकच गोष्ट: What we need is.",
+    "Name one need, and put it last."
+   ],
+   [
+    "शेवटी परिणाम: Only then can we.",
+    "End with the result."
+   ]
+  ],
+  "checks": [
+   "Is there only one stressed point?",
+   "Do the words turn round after “Only then”?",
+   "Would a busy person remember what you need?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "What do you need most?",
+  "art": "mic",
+  "lead": "The principal stops you in the corridor and asks how the show is coming along. You have one breath. Tell her what you need.",
+  "plan": [
+   [
+    "काय तयार आहे?",
+    "One line on what’s ready."
+   ],
+   [
+    "नेमकं काय हवंय?",
+    "Pause before the last word."
+   ]
+  ],
+  "checks": [
+   "Did you pause just before the thing you need?",
+   "Did you ask for one thing, not three?"
+  ],
+  "plain": [
+   "Straight to it",
+   "What we need is the hall on Friday evening."
+  ],
+  "polished": [
+   "With the result",
+   "We’ve got the songs and the singers. What we need is the hall on Friday evening. Only then can we check the sound."
+  ],
+  "mr": "पहिल्या उत्तरात गरज लगेच कळते. दुसऱ्यात आधी काय जमलंय ते येतं, त्यामुळे मागणी तक्रारीसारखी वाटत नाही."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "What I need it is a holiday.",
+   "accepted": [
+    "What I need is a holiday."
+   ],
+   "reason": "“What” has already taken the place of **“it”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The lights came back at nine. You ate after that. Which line is right?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "Only then did we eat.",
+     "reason": "A plain past needs **“did”**."
+    },
+    {
+     "text": "Only then we ate.",
+     "reason": "“Only then” is in front, so the words must **turn**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मीराच मला भेटायला आली.",
+   "quoteMr": true,
+   "accepted": [
+    "It was Meera who came to meet me.",
+    "It was Meera who came to see me.",
+    "It was Meera who came to visit me.",
+    "It was Meera who visited me.",
+    "It was Meera that came to meet me.",
+    "It was Meera that came to see me."
+   ],
+   "reason": "मीराच is **“It was Meera who”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She enjoys to sing in the morning.",
+   "accepted": [
+    "She enjoys singing in the morning."
+   ],
+   "reason": "From lesson 27: after “enjoy”, it’s **“-ing”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "काल वेळ असता, तर आम्ही थांबलो असतो.",
+   "quoteMr": true,
+   "parts": [
+    "had",
+    "if",
+    "time",
+    "we",
+    "would have",
+    "stayed",
+    "we’d"
+   ],
+   "accepted": [
+    "If we’d had time, we would have stayed.",
+    "We would have stayed if we’d had time."
+   ],
+   "reason": "From lesson 36: it’s over, so go **two steps back**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "what",
+    "ask": "How does English say वेळच हवा आहे, without a word for च?",
+    "answer": "What we need is time. The point goes last.",
+    "mr": "“च” चा शब्द शेवटी."
+   },
+   {
+    "id": "r2",
+    "idea": "only",
+    "ask": "What happens to the words after “Only then” and “Never”?",
+    "answer": "They turn, as in a question: Only then can we.",
+    "mr": "क्रम उलटा, पण प्रश्न नाही."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say संपणं, and ढोल वाजवणं?",
+    "answer": "Be over, and play the drums.",
+    "mr": "दोन्ही वापरून एक वाक्य मोठ्याने म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Never he has missed a class.",
+    "accepted": [
+     "Never has he missed a class.",
+     "He has never missed a class."
+    ],
+    "reason": "“Never” in front, so **“has he”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आपल्याला उत्तरच हवं आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "What we need is an answer.",
+     "What we want is an answer.",
+     "What we need is the answer.",
+     "What we want is the answer.",
+     "It’s an answer that we need.",
+     "It’s an answer that we want."
+    ],
+    "reason": "The answer goes **last**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Somebody thinks you told Aaji the secret. Rohan did. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Rohan only has told to her.",
+      "reason": "“Only” isn’t **च**, and “told” takes no “to”."
+     },
+     {
+      "text": "It was Rohan who told her.",
+      "reason": "**“It was Rohan who”** is रोहननेच."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तेव्हाच पाऊस थांबला.",
+    "quoteMr": true,
+    "parts": [
+     "the rain",
+     "only then",
+     "did",
+     "stop"
+    ],
+    "accepted": [
+     "Only then did the rain stop."
+    ],
+    "reason": "**“Did”**, and then the short form."
+   }
+  ]
+ }
+}

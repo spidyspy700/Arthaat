@@ -1,0 +1,54 @@
+kind test
+title Test: emphasis and punctuation | चाचणी: जोर आणि विरामचिन्हं
+scene press
+lead Tanvi edits the college magazine, and it goes to print tonight. Every page has one line that isn't quite right yet. Can you sit with her for a while?
+screen Seven lines before midnight | Say each one aloud first, and then write it. The reason comes after your answer.
+s आपल्याला चांगला फोटोच हवा आहे. | What we need is a [good/better/nice] [photo/picture/photograph]. // What we want is a [good/better/nice] [photo/picture/photograph]. // It's a [good/better/nice] [photo/picture/photograph] that we need. | The photo goes **last**, after "What we need is".
+no We need a good photo only.
+@ 9-1 what
+s तेव्हाच आपण छापू शकतो. | Only then can we print. // Only then can we print [it/this/the magazine]. // It's only then that we can print. | "Only then" is in front, so **"can we"**.
+no Only then we can print.
+@ 9-1 only
+c Two poets won prizes. Two didn't. Which line is right?
+* The poets who won prizes are smiling. | No commas: **only those two**.
+- The poets, who won prizes, are smiling. | With commas, **all four** won.
+@ 9-2 extra
+f Although the story was long, but nobody stopped reading. | Although the story was long, nobody stopped reading. // The story was long, but nobody stopped reading. // Even though the story was long, nobody stopped reading. | A comma and **one** joining word are enough.
+@ 9-2 join
+s मासिकाचं नाव मोठं आहे. | The magazine's [name/title] is [long/big]. // The [name/title] of the magazine is [long/big]. | मासिकाचं is **"the magazine's"**.
+no The magazines name is long. | The magazine name's is long.
+@ 9-2 owner
+s संपादकाने शेवटची ओळ वगळली. | The editor left out the last line. // The editor left the last line out. // The editor omitted the last line. // The editor has left out the last line. | वगळणं is **"leave out"**.
+no The editor left the last line behind.
+@ 9-2 words
+c The printing takes two hours. What does Tanvi ask next?
+* When will it be over? | संपणं is **"be over"**.
+- When will it be finish? | After "be", it's **"finished"** or "over".
+@ 9-1 words
+write Wake this paragraph up | paper | Here's a paragraph for the magazine: "Our library is a good place. It opens at eight. It has many books. It is quiet. People should come there. It is the quiet that is good for exams." Somewhere in there is a point. Find it. | Rewrite the paragraph in 60 to 80 words, so that its main point stands out. Use one "What" sentence, and join some of the short ones.
+y Our library has nine thousand books, but that isn't why people come. What they come for is the quiet.
+y The doors open at eight, and by half past, the window seats are gone. Nobody talks; even the fan, which is older than most of us, has learnt to whisper.
+y If you have an exam next week, bring your notes and leave your phone in your bag. Only then will you hear yourself think.
+n मुद्दा शोधा: कोणती एक गोष्ट लक्षात राहावी? | Find the point: what should people remember?
+n तो "What" ने पुढे आणा. | Bring it forward with a "What" sentence.
+n लहान वाक्यं जोडा. | Join the short sentences that belong together.
+n शेवट लक्षात राहील असा. | Leave them with a good last line.
+h Can a friend tell you the main point after one reading?
+h Only one or two sentences carry extra stress.
+h No comma stands alone between two full sentences.
+h Every "its" and "it's" is the one you meant.
+way मला झोपच हवी आहे. | I need sleep. | A colleague invites you to a late film after a hard week. Which line fits? | polished
+wp That sounds lovely, but what I need tonight is sleep. | you like them and want to be asked again
+ww What I need is eight hours of sleep, and I need them before midnight. | it's half past eleven, and your friends are still ordering
+wy पहिल्यात आधी **"sounds lovely"** येतं, त्यामुळे नकारही गोड वाटतो. दुसऱ्यात साडेअकरा वाजलेत, आणि बारापर्यंत **आठ तासांची झोप** हवी आहे. हिशोबच जमत नाही!
+way त्याने कधीच माफी मागितली नाही. | He never apologised. | You're telling cousins about the uncle who sat on the wedding cake. Which line fits? | witty
+wp Not once did he say that he was sorry. | you're serious, and you want it to be felt
+ww He never apologised. He just asked whether there was any more. | everyone is laughing already
+wy **"Not once did he"** गंभीर आहे, आणि तो जोर नेमका बसतो. दुसऱ्यात काका केकवर बसतात, माफी मागत नाहीत, आणि वर **अजून केक आहे का** विचारतात.
+way ही चूक महागात पडली. | It was an expensive mistake. | You're writing a report after a printing error. Which line fits? | polished
+wp One missing comma cost us four hundred copies; we now read every page twice. | people want to know what you've changed
+ww It was a small comma, but it had rich tastes. | the bill is paid, and the team can laugh now
+wy पहिल्या वाक्यात अर्धविरामानंतर लगेच **उपाय** येतो. दुसऱ्यात स्वल्पविराम एखाद्या **श्रीमंत आवडीनिवडीच्या माणसासारखा** वागतो: छोटा, पण खर्चिक.
+own मला ह्या घराची शांतताच आवडते. | I like the quiet in this house. | What I love about this house is the quiet. | What I love about this house is the quiet, so please go home. | Yours can be different and just as good. "What I love about" works for people, places and food. | Put the thing you love last, and pause before it. | आवडती गोष्ट शेवटी ठेवा, आणि तिच्याआधी क्षणभर थांबा.
+later q1 q2 q5
+ready That's the whole grammar half. You can put the weight where you want it, and your marks do their work. You're ready for chapter 10: emails and writing.

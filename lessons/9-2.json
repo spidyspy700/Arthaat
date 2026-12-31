@@ -1,0 +1,1002 @@
+{
+ "id": "9-2",
+ "chapter": 9,
+ "title": "Commas and other marks",
+ "titleMr": "छोटी चिन्हं, मोठा फरक",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "signboard",
+  "lead": "A painter charges ten rupees for every letter and every mark. Which marks would you pay for? Some of them change the whole meaning, as one restaurant is about to find out.",
+  "hook": {
+   "mr": "आजी, चला जेवूया.",
+   "options": [
+    "Let’s eat Aaji.",
+    "Let’s eat, Aaji."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "आजी",
+     "चला जेवूया"
+    ],
+    "en": [
+     "Let’s eat",
+     "Aaji"
+    ],
+    "pairs": [
+     [
+      0,
+      1,
+      "key"
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "एका स्वल्पविरामाने आजी वाचते. कोणाला हाक मारली, तर नावाआधी **स्वल्पविराम हवाच**, नाहीतर आजीच **जेवणाचा पदार्थ** होते!"
+  },
+  "can": [
+   {
+    "idea": "extra",
+    "mark": "who came late",
+    "en": "Commas say “this is extra”",
+    "mr": "स्वल्पविराम म्हणजे “ही जास्तीची माहिती”"
+   },
+   {
+    "idea": "join",
+    "mark": "small; the letters",
+    "en": "A comma can’t join two sentences",
+    "mr": "एकटा स्वल्पविराम दोन वाक्यं जोडत नाही"
+   },
+   {
+    "idea": "owner",
+    "mark": "The shop’s name",
+    "en": "’s shows the owner, never “many”",
+    "mr": "’s म्हणजे चा, ची, चे. अनेकवचन नाही"
+   }
+  ],
+  "build": {
+   "en": "The shop’s name has changed twice, but its customers still use the old one.",
+   "mr": "दुकानाचं नाव दोनदा बदललंय, पण त्याचे ग्राहक अजून जुनंच नाव वापरतात."
+  }
+ },
+ "ideas": [
+  {
+   "id": "extra",
+   "menu": "Is it extra?",
+   "title": "Commas say “this is extra”",
+   "titleMr": "स्वल्पविराम म्हणजे “ही जास्तीची माहिती”",
+   "art": "paper",
+   "avoid": [
+    {
+     "wrong": "My neighbour, Mr Rao paints signs.",
+     "right": "My neighbour, Mr Rao, paints signs.",
+     "why": "An extra name needs a comma on **both sides**.",
+     "mr": "माझे शेजारी, राव काका, पाट्या रंगवतात."
+    },
+    {
+     "wrong": "Thank you Doctor.",
+     "right": "Thank you, Doctor.",
+     "why": "When you speak **to** someone, put a comma before the name.",
+     "mr": "धन्यवाद, डॉक्टर."
+    },
+    {
+     "wrong": "The man, who painted this sign, is my uncle.",
+     "right": "The man who painted this sign is my uncle.",
+     "why": "Which man? **The one who painted it**. That isn’t extra.",
+     "mr": "ही पाटी रंगवणारा माणूस माझा काका आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The students who came late missed the test.",
+     "mr": "उशिरा आलेल्या मुलांची परीक्षा हुकली."
+    },
+    {
+     "en": "The students who came late yesterday missed the test.",
+     "add": "yesterday",
+     "note": "It belongs to **“came late”**.",
+     "mr": "काल उशिरा आलेल्या मुलांची परीक्षा हुकली."
+    },
+    {
+     "en": "The students who came late yesterday missed the test, but their teacher, who came even later, gave them another.",
+     "add": "but their teacher, who came even later, gave them another",
+     "note": "They have **one teacher**, so it’s extra: two commas.",
+     "mr": "काल उशिरा आलेल्या मुलांची परीक्षा हुकली, पण त्यांचे शिक्षक, जे त्याहूनही उशिरा आले, त्यांनी दुसरी परीक्षा घेतली."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Only some of the shops were closed. Which line says so?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "The shops, which were closed, had no lights.",
+       "reason": "With commas, **all** the shops were closed."
+      },
+      {
+       "text": "The shops that were closed had no lights.",
+       "reason": "No commas: **only those shops**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "ज्या दुकानात आपण गेलो, ते बंद झालं.",
+     "quoteMr": true,
+     "parts": [
+      "has closed",
+      "that",
+      "visited",
+      "we",
+      "the shop"
+     ],
+     "accepted": [
+      "The shop that we visited has closed."
+     ],
+     "reason": "It tells us **which shop**, so there’s no comma."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "My mother, that is a painter, hates blue.",
+     "accepted": [
+      "My mother, who is a painter, hates blue."
+     ],
+     "reason": "Between commas, a person takes **“who”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "माझा भाऊ, जो पुण्यात राहतो, चित्रकार आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "My brother, who lives in Pune, is an artist.",
+      "My brother, who lives in Pune, is a painter.",
+      "My brother, who is living in Pune, is an artist.",
+      "My brother, who is living in Pune, is a painter.",
+      "My brother, who stays in Pune, is an artist.",
+      "My brother, who stays in Pune, is a painter."
+     ],
+     "reason": "Extra information goes in the middle, with **two commas**."
+    }
+   ],
+   "model": {
+    "mr": "उशिरा आलेल्या मुलांची परीक्षा हुकली.",
+    "en": "The students who came late missed the test.",
+    "notice": "No commas, so only **some** of them were late."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "उशिरा आलेल्या",
+      "मुलांची",
+      "परीक्षा",
+      "हुकली"
+     ],
+     "en": [
+      "The students",
+      "who came late",
+      "missed",
+      "the test"
+     ],
+     "pairs": [
+      [
+       0,
+       1,
+       "key"
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“who came late” कोणती मुलं ते सांगतं, म्हणून **स्वल्पविराम नाही**. स्वल्पविराम घातले, तर ती फक्त जास्तीची माहिती होते, आणि अर्थ बदलतो: **सगळीच मुलं** उशिरा आली!",
+    "en": "Commas work like brackets: the words inside are extra, and you can **lift them out**. “The students, who came late, missed the test” says that **every student** was late. Extra words need two commas, one on each side."
+   },
+   "takeaway": [
+    "Which ones? No commas. Just extra? Two commas.",
+    "कोणते ते सांगायचं: स्वल्पविराम नाही. जास्तीची माहिती: दोन स्वल्पविराम."
+   ]
+  },
+  {
+   "id": "join",
+   "menu": "Two full sentences",
+   "title": "A comma can’t join two sentences",
+   "titleMr": "एकटा स्वल्पविराम दोन वाक्यं जोडत नाही",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "It was hot, we sat inside.",
+     "right": "It was hot, so we sat inside.",
+     "why": "Two full sentences need **a joining word**.",
+     "mr": "गरम होतं, म्हणून आम्ही आत बसलो."
+    },
+    {
+     "wrong": "We need: paint and brushes.",
+     "right": "We need paint and brushes.",
+     "why": "A colon comes after **a full sentence**: We need two things: paint and brushes.",
+     "mr": "आपल्याला रंग आणि ब्रश हवेत."
+    },
+    {
+     "wrong": "The shop was shut, however we waited.",
+     "right": "The shop was shut; however, we waited.",
+     "why": "“However” isn’t “but”. It needs **a stronger mark** before it.",
+     "mr": "दुकान बंद होतं; तरीही आम्ही थांबलो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The sign is small; the letters are huge.",
+     "mr": "पाटी लहान आहे; अक्षरं मोठी आहेत."
+    },
+    {
+     "en": "The sign is small; the letters, however, are huge.",
+     "add": ", however,",
+     "note": "“However” is extra, so it gets **two commas**.",
+     "mr": "पाटी लहान आहे; अक्षरं मात्र मोठी आहेत."
+    },
+    {
+     "en": "The sign is small; the letters, however, are huge, so people can read them from the bridge.",
+     "add": "so people can read them from the bridge",
+     "note": "**“So”** is a joining word. A comma is enough before it.",
+     "mr": "पाटी लहान आहे; अक्षरं मात्र मोठी आहेत, त्यामुळे ती पुलावरूनही वाचता येतात."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You’re putting a note on a painted bench. Which is correct?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "The paint is wet. Please don’t sit here.",
+       "reason": "Two sentences, and **a full stop** between them."
+      },
+      {
+       "text": "The paint is wet, please don’t sit here.",
+       "reason": "A comma alone **can’t join** them."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला तीन गोष्टी हव्यात: रंग, ब्रश आणि चहा.",
+     "quoteMr": true,
+     "parts": [
+      "three things:",
+      "paint",
+      "tea",
+      "and",
+      "brushes",
+      "I need"
+     ],
+     "accepted": [
+      "I need three things: paint, brushes and tea."
+     ],
+     "reason": "The **colon** opens the list."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Although the sign was small, but everyone read it.",
+     "accepted": [
+      "Although the sign was small, everyone read it.",
+      "The sign was small, but everyone read it."
+     ],
+     "reason": "From lesson 33: **one** joining word is enough."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "दुकान बंद होतं, म्हणून आम्ही परत आलो.",
+     "quoteMr": true,
+     "accepted": [
+      "The shop was closed, so we came back.",
+      "The shop was closed, so we came home.",
+      "The shop was closed, so we went back.",
+      "The shop was closed, so we went home.",
+      "The shop was shut, so we came back.",
+      "The shop was shut, so we came home.",
+      "The shop was shut, so we went back.",
+      "The shop was shut, so we went home.",
+      "The shop was closed, so we returned.",
+      "The shop was shut, so we returned.",
+      "The shop was closed, and so we came back.",
+      "The shop was closed, and so we went back.",
+      "The shop was shut, and so we came back.",
+      "The shop was shut, and so we went back."
+     ],
+     "reason": "**“So”** joins the two, with a comma before it."
+    }
+   ],
+   "model": {
+    "mr": "पाटी लहान आहे; अक्षरं मोठी आहेत.",
+    "en": "The sign is small; the letters are huge.",
+    "notice": "Two full sentences, one thought: a **semicolon** holds them together."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "पाटी",
+      "लहान आहे",
+      "अक्षरं",
+      "मोठी आहेत"
+     ],
+     "en": [
+      "The sign",
+      "is small",
+      "the letters",
+      "are huge"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मेसेज लिहिताना आपण स्वल्पविराम देत वाक्यांमागून वाक्यं जोडतो. इंग्रजीत दोन पूर्ण वाक्यांमध्ये **एकटा स्वल्पविराम पुरत नाही**. तिथे पूर्णविराम, अर्धविराम किंवा **“but”, “so” सारखा शब्द** हवा.",
+    "en": "A **semicolon (;)** joins two sentences that belong together, and a **colon (:)** tells the reader that something is coming: a list, a reason or a surprise. “However” can’t join on its own, so it needs a full stop or a semicolon before it and a comma after it."
+   },
+   "takeaway": [
+    "Full stop, semicolon, or a joining word.",
+    "दोन पूर्ण वाक्यं? नुसता स्वल्पविराम नको."
+   ]
+  },
+  {
+   "id": "owner",
+   "menu": "Whose is it?",
+   "title": "’s shows the owner, never “many”",
+   "titleMr": "’s म्हणजे चा, ची, चे. अनेकवचन नाही",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "Fresh tomato’s sold here.",
+     "right": "Fresh tomatoes sold here.",
+     "why": "They’re many, and they **own nothing**.",
+     "mr": "इथे ताजे टोमॅटो मिळतील."
+    },
+    {
+     "wrong": "The dog hurt it’s leg.",
+     "right": "The dog hurt its leg.",
+     "why": "“It’s leg” would be **“it is leg”**.",
+     "mr": "कुत्र्याच्या पायाला लागलं."
+    },
+    {
+     "wrong": "Mens’ shirts are upstairs.",
+     "right": "Men’s shirts are upstairs.",
+     "why": "“Men” is already many, so the mark comes **before the s**.",
+     "mr": "पुरुषांचे शर्ट वरच्या मजल्यावर आहेत.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The shop’s name has changed.",
+     "mr": "दुकानाचं नाव बदललंय."
+    },
+    {
+     "en": "The shop’s name has changed twice.",
+     "add": "twice",
+     "note": "दोनदा goes **at the end**.",
+     "mr": "दुकानाचं नाव दोनदा बदललंय."
+    },
+    {
+     "en": "The shop’s name has changed twice, but its customers still use the old one.",
+     "add": "but its customers still use the old one",
+     "note": "त्याचे customers: **“its”**, with no mark.",
+     "mr": "दुकानाचं नाव दोनदा बदललंय, पण त्याचे ग्राहक अजून जुनंच नाव वापरतात."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "Forty students share one room. What goes on the door?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "The Students’ Room",
+       "reason": "Many owners: the mark comes **after the s**."
+      },
+      {
+       "text": "The Student’s Room",
+       "reason": "This room belongs to **one** lucky student."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "माझ्या बहिणीचं दुकान आज उघडं आहे.",
+     "quoteMr": true,
+     "parts": [
+      "today",
+      "shop",
+      "is open",
+      "my sister’s"
+     ],
+     "accepted": [
+      "My sister’s shop is open today."
+     ],
+     "reason": "बहिणीचं is **“sister’s”**."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The cat is washing it’s face.",
+     "accepted": [
+      "The cat is washing its face.",
+      "The cat’s washing its face."
+     ],
+     "reason": "त्याचं is **“its”**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मित्राची सायकल चोरीला गेली.",
+     "quoteMr": true,
+     "accepted": [
+      "My friend’s bicycle was stolen.",
+      "My friend’s bicycle has been stolen.",
+      "My friend’s bicycle got stolen.",
+      "My friend’s bike was stolen.",
+      "My friend’s bike has been stolen.",
+      "My friend’s bike got stolen.",
+      "My friend’s cycle was stolen.",
+      "My friend’s cycle has been stolen.",
+      "My friend’s cycle got stolen.",
+      "Someone stole my friend’s bicycle.",
+      "Someone stole my friend’s bike.",
+      "Someone stole my friend’s cycle.",
+      "Somebody stole my friend’s bicycle.",
+      "Somebody stole my friend’s bike.",
+      "Somebody stole my friend’s cycle."
+     ],
+     "reason": "मित्राची is **“my friend’s”**."
+    }
+   ],
+   "model": {
+    "mr": "दुकानाचं नाव बदललंय.",
+    "en": "The shop’s name has changed.",
+    "notice": "चं is **’s**: the name belongs to the shop."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "दुकानाचं",
+      "नाव",
+      "बदललंय"
+     ],
+     "en": [
+      "The shop’s",
+      "name",
+      "has changed"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "**चा, ची, चे** म्हणजे इंग्रजीत ’s: the shop’s name. एकापेक्षा जास्त वस्तू सांगायच्या असतील, तर मात्र हे चिन्ह नको: टोमॅटो म्हणजे **“tomatoes”**.",
+    "en": "The mark shows an owner or missing letters, and **never “more than one”**. When many people own something, it goes after the s: the **students’ room**. “Its” is the odd one out: “its name” is त्याचं नाव, and “it’s” is always “it is” or “it has”."
+   },
+   "takeaway": [
+    "The shop’s name. Its name. It’s new.",
+    "its: त्याचं. it’s: it is."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: ten rupees for a comma",
+  "title": "Ten rupees for a comma",
+  "art": "cards",
+  "lead": "Nikhil is opening a restaurant. His uncle will cook, and his money is running low.",
+  "story": [
+   "Nikhil was opening a small restaurant, and he wanted a friendly sign for the older men in the lane. “Come and eat, Uncle,” he told the painter.",
+   "“Fifteen letters and a comma,” said the painter. “Ten rupees each.”",
+   "“Each?” Nikhil counted his money. “Then leave out the comma.”",
+   "By morning, the sign was up: COME AND EAT UNCLE. A crowd stood in front of the shop, taking photos. Nikhil’s real uncle, who had been cooking since five, came out in his white apron to see what the noise was about.",
+   "Everyone looked at the sign. Then everyone looked at Uncle.",
+   "The restaurant was full that day, and it was full for the rest of the week. On Sunday, Nikhil felt guilty. He took ten rupees out of the box and called the painter.",
+   "“Keep your ten rupees,” said Uncle. “Nobody will ever queue for a comma.” He looked at the crowd again. “But the knives stay with me.”"
+  ],
+  "gloss": [
+   [
+    "leave out the comma",
+    "स्वल्पविराम वगळा"
+   ],
+   [
+    "apron",
+    "स्वयंपाक करताना बांधायचं वस्त्र"
+   ],
+   [
+    "felt guilty",
+    "अपराधी वाटलं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What did Nikhil want the sign to say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "the name of the cook inside",
+      "reason": "The cook is his uncle **by chance**."
+     },
+     {
+      "text": "a friendly welcome to older men",
+      "reason": "With the comma, he’s **speaking to** Uncle."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why did everyone look at Uncle?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The sign had his photo on it.",
+      "reason": "It had **only letters**."
+     },
+     {
+      "text": "The sign put him on the menu.",
+      "reason": "Without the comma, Uncle is **the food**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why does Uncle keep the knives?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "The sign still says “eat Uncle”.",
+      "reason": "The comma isn’t coming, so he’s **being careful**."
+     },
+     {
+      "text": "The knives are for the painter.",
+      "reason": "He says they stay **with him**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "निखिलने **दहा रुपये वाचवले**, आणि काकाच मेन्यूवर आले! गर्दी वाढली, म्हणून काका स्वल्पविराम नको म्हणतात. पण **सुऱ्या मात्र स्वतःकडे ठेवतात**, कोण जाणे!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Look at the signs on your street today. Which of these could you use there?",
+  "list": [
+   {
+    "en": "open a restaurant",
+    "mr": "हॉटेल सुरू करणं",
+    "pair": "सुरू करणं for a business is “open” or “start”.",
+    "place": "the lesson",
+    "seen": "opening a small restaurant",
+    "example": "They’ve opened a clinic nearby."
+   },
+   {
+    "en": "leave out",
+    "mr": "वगळणं",
+    "pair": "You leave out a word, a name or the onions.",
+    "place": "the lesson",
+    "seen": "leave out the comma",
+    "example": "Please leave out the sugar."
+   },
+   {
+    "en": "in front of",
+    "mr": "-समोर",
+    "pair": "“Opposite” is across the road. “In front of” is right there.",
+    "place": "the lesson",
+    "seen": "stood in front of the shop",
+    "example": "Don’t park in front of the gate."
+   },
+   {
+    "en": "what the noise is about",
+    "mr": "आवाज कशाचा आहे",
+    "pair": "“About” says what lies behind a noise, a call or a quarrel.",
+    "place": "the lesson",
+    "seen": "what the noise was about",
+    "example": "What was the call about?"
+   },
+   {
+    "en": "the rest of the week",
+    "mr": "उरलेला आठवडा",
+    "pair": "उरलेला is “the rest of”.",
+    "place": "the lesson",
+    "seen": "the rest of the week",
+    "example": "I read the rest of the book at home."
+   },
+   {
+    "en": "feel guilty",
+    "mr": "अपराधी वाटणं",
+    "pair": "From lesson 22: after “feel”, a describing word.",
+    "place": "the lesson",
+    "seen": "felt guilty",
+    "example": "I feel guilty about the cake."
+   },
+   {
+    "en": "take money out of",
+    "mr": "-मधून पैसे काढणं",
+    "pair": "-मधून is “out of”.",
+    "place": "the lesson",
+    "seen": "took ten rupees out of the box",
+    "example": "She took a letter out of her bag."
+   },
+   {
+    "en": "queue for",
+    "mr": "-साठी रांग लावणं",
+    "pair": "The queue is inside the word: “queue for tickets”.",
+    "place": "the lesson",
+    "seen": "queue for a comma",
+    "example": "We queued for an hour."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He stood in front the shop.",
+    "accepted": [
+     "He stood in front of the shop."
+    ],
+    "reason": "-समोर is **“in front of”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You don’t want onions in your dosa. What do you ask?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Could you leave behind the onions?",
+      "reason": "This is for things you **forget** on a bus."
+     },
+     {
+      "text": "Could you leave out the onions?",
+      "reason": "वगळणं is **“leave out”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी उरलेले पैसे वाचवले.",
+    "quoteMr": true,
+    "accepted": [
+     "I saved the rest of the money.",
+     "I saved the remaining money."
+    ],
+    "reason": "उरलेले is **“the rest of”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "A notice that nobody misreads",
+  "art": "paper",
+  "lead": "A notice has no face and no voice. The marks do that work.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write a short notice about a lost water bottle. Say what it looks like, where it was, and how to reach you. Use a colon and one ’s.",
+    "model": [
+     "Lost: a blue steel bottle with a dent in its side. I left it on the second floor, outside the teachers’ room, on Monday. If you’ve found it, please call Meera. It’s old, but it’s my sister’s, and she has noticed."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write a short notice about the lift. Say what’s wrong, when it’ll be fixed, and what people can do. Use a colon and a semicolon.",
+    "model": [
+     "The lift isn’t working; an engineer is coming at two. Until then, please use the stairs near the main gate. Two things will help: patience and comfortable shoes."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "काय झालं?",
+    "Say what it’s about in the first few words."
+   ],
+   [
+    "कुठे, कधी?",
+    "Give the place and the time."
+   ],
+   [
+    "वाचणाऱ्याने काय करायचं?",
+    "Say what the reader should do."
+   ]
+  ],
+  "checks": [
+   "Is there a full stop, a semicolon or a joining word between full sentences?",
+   "Is every “it’s” really “it is” or “it has”?",
+   "Could anyone read it the wrong way? Read it aloud once."
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Let them hear the comma",
+  "art": "mic",
+  "lead": "Nobody can see a comma when you speak. They hear a pause. Tell a friend about the person who cooks best in your family, with one extra detail in the middle.",
+  "plan": [
+   [
+    "कोण? मध्ये एक माहिती.",
+    "Name the person, pause, and add the detail."
+   ],
+   [
+    "काय खास?",
+    "Come back to the main point."
+   ]
+  ],
+  "checks": [
+   "Did you pause on both sides of the detail?",
+   "Would the sentence still make sense without it?"
+  ],
+  "plain": [
+   "One pause",
+   "My aunt makes the best fish curry, and she never writes anything down."
+  ],
+  "polished": [
+   "Two pauses",
+   "My aunt, who learnt from a fisherman, makes the best fish curry in Ratnagiri, and she never writes anything down."
+  ],
+  "mr": "दुसऱ्या उत्तरात मधली माहिती दोन थांब्यांमध्ये येते. आवाज किंचित खाली आणा, आणि मग मूळ वाक्याकडे परत या."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The company changed it’s name.",
+   "accepted": [
+    "The company changed its name.",
+    "The company has changed its name."
+   ],
+   "reason": "त्याचं is **“its”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Which message is correct?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "It’s late. Let’s go home.",
+     "reason": "Two sentences, and **a full stop**."
+    },
+    {
+     "text": "Its late, let’s go home.",
+     "reason": "“Its” is त्याचं, and the comma **can’t join** them."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "माझी मैत्रीण, जी डॉक्टर आहे, इथेच राहते.",
+   "quoteMr": true,
+   "accepted": [
+    "My friend, who is a doctor, lives here.",
+    "My friend, who is a doctor, lives right here.",
+    "My friend, who is a doctor, lives nearby.",
+    "My friend, who is a doctor, lives very near here.",
+    "My friend, who’s a doctor, lives here.",
+    "My friend, who’s a doctor, lives right here.",
+    "My friend, who’s a doctor, lives nearby."
+   ],
+   "reason": "The extra part sits between **two commas**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The notice was wrote by a student.",
+   "accepted": [
+    "The notice was written by a student.",
+    "A student wrote the notice."
+   ],
+   "reason": "From lesson 30: after “was”, **the third form**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मला वेळच हवा आहे.",
+   "quoteMr": true,
+   "parts": [
+    "I",
+    "what",
+    "is",
+    "need",
+    "time"
+   ],
+   "accepted": [
+    "What I need is time."
+   ],
+   "reason": "From lesson 40: the point goes **last**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "extra",
+    "ask": "“My brother, who lives in Pune” and “my brother who lives in Pune”. Which one says that you have several brothers?",
+    "answer": "The one without commas. It tells us which brother.",
+    "mr": "स्वल्पविराम नाही: कोणता ते सांगतो."
+   },
+   {
+    "id": "r2",
+    "idea": "join",
+    "ask": "What can go between two full sentences?",
+    "answer": "A full stop, a semicolon, or a comma with a joining word.",
+    "mr": "नुसता स्वल्पविराम नको."
+   },
+   {
+    "id": "r3",
+    "idea": "owner",
+    "ask": "When do you write “its”, and when “it’s”?",
+    "answer": "“Its” is त्याचं. “It’s” is “it is” or “it has”.",
+    "mr": "its: त्याचं. it’s: it is."
+   },
+   {
+    "id": "r4",
+    "idea": "words",
+    "ask": "How do you say वगळणं and -साठी रांग लावणं?",
+    "answer": "Leave out, and queue for.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "The bird has built it’s nest here.",
+    "accepted": [
+     "The bird has built its nest here."
+    ],
+    "reason": "**“Its”** nest: त्याचं घरटं."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आजीचा चष्मा सोफ्यावर आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "Aaji’s glasses are on the sofa.",
+     "Aaji’s glasses are on the couch.",
+     "Aaji’s spectacles are on the sofa.",
+     "Aaji’s spectacles are on the couch.",
+     "Aaji’s specs are on the sofa.",
+     "Aaji’s specs are on the couch.",
+     "Grandma’s glasses are on the sofa.",
+     "Grandma’s glasses are on the couch.",
+     "Grandma’s spectacles are on the sofa.",
+     "Grandma’s spectacles are on the couch.",
+     "Grandma’s specs are on the sofa.",
+     "Grandma’s specs are on the couch.",
+     "Grandmother’s glasses are on the sofa.",
+     "Grandmother’s glasses are on the couch.",
+     "Grandmother’s spectacles are on the sofa.",
+     "Grandmother’s spectacles are on the couch.",
+     "Grandmother’s specs are on the sofa.",
+     "Grandmother’s specs are on the couch.",
+     "My grandmother’s glasses are on the sofa.",
+     "My grandmother’s glasses are on the couch.",
+     "My grandmother’s spectacles are on the sofa.",
+     "My grandmother’s spectacles are on the couch.",
+     "My grandmother’s specs are on the sofa.",
+     "My grandmother’s specs are on the couch.",
+     "Granny’s glasses are on the sofa.",
+     "Granny’s glasses are on the couch.",
+     "Granny’s spectacles are on the sofa.",
+     "Granny’s spectacles are on the couch.",
+     "Granny’s specs are on the sofa.",
+     "Granny’s specs are on the couch."
+    ],
+    "reason": "आजीचा is **“Aaji’s”**, and glasses are many."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You’re calling your father to dinner by message. Which one is safe?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Time to eat, Baba.",
+      "reason": "The comma shows that you’re **calling him**."
+     },
+     {
+      "text": "Time to eat Baba.",
+      "reason": "Baba has become **the dinner**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "माझा शेजारी, जो शिक्षक आहे, लवकर उठतो.",
+    "quoteMr": true,
+    "parts": [
+     "early",
+     "who",
+     "is a teacher",
+     "my neighbour",
+     "gets up"
+    ],
+    "accepted": [
+     "My neighbour, who is a teacher, gets up early."
+    ],
+    "reason": "Extra information, with **two commas**."
+   }
+  ]
+ }
+}

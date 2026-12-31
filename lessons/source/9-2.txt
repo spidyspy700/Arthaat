@@ -1,0 +1,144 @@
+title Commas and other marks | छोटी चिन्हं, मोठा फरक
+scene signboard
+lead A painter charges ten rupees for every letter and every mark. Which marks would you pay for? Some of them change the whole meaning, as one restaurant is about to find out.
+hook आजी, चला जेवूया. | *Let's eat, Aaji. | Let's eat Aaji.
+hookloom आजी;चला जेवूया > Let's eat;Aaji > 0-1! 1-0 ^1
+hookwhy एका स्वल्पविरामाने आजी वाचते. कोणाला हाक मारली, तर नावाआधी **स्वल्पविराम हवाच**, नाहीतर आजीच **जेवणाचा पदार्थ** होते!
+
+= extra | Commas say "this is extra" | स्वल्पविराम म्हणजे "ही जास्तीची माहिती" | who came late | paper | Is it extra?
+m उशिरा आलेल्या मुलांची परीक्षा हुकली. | The students who came late missed the test. | No commas, so only **some** of them were late.
+l उशिरा आलेल्या;मुलांची;परीक्षा;हुकली > The students;who came late;missed;the test > 0-1! 1-0 2-3 3-2 ^1
+u "who came late" कोणती मुलं ते सांगतं, म्हणून **स्वल्पविराम नाही**. स्वल्पविराम घातले, तर ती फक्त जास्तीची माहिती होते, आणि अर्थ बदलतो: **सगळीच मुलं** उशिरा आली!
+v Commas work like brackets: the words inside are extra, and you can **lift them out**. "The students, who came late, missed the test" says that **every student** was late. Extra words need two commas, one on each side.
+k Which ones? No commas. Just extra? Two commas. | कोणते ते सांगायचं: स्वल्पविराम नाही. जास्तीची माहिती: दोन स्वल्पविराम.
+g The students who came late yesterday missed the test. | yesterday | It belongs to **"came late"**. | काल उशिरा आलेल्या मुलांची परीक्षा हुकली.
+g The students who came late yesterday missed the test, but their teacher, who came even later, gave them another. | but their teacher, who came even later, gave them another | They have **one teacher**, so it's extra: two commas. | काल उशिरा आलेल्या मुलांची परीक्षा हुकली, पण त्यांचे शिक्षक, जे त्याहूनही उशिरा आले, त्यांनी दुसरी परीक्षा घेतली.
+x My neighbour, Mr Rao paints signs. | My neighbour, Mr Rao, paints signs. | An extra name needs a comma on **both sides**. | माझे शेजारी, राव काका, पाट्या रंगवतात.
+x Thank you Doctor. | Thank you, Doctor. | When you speak **to** someone, put a comma before the name. | धन्यवाद, डॉक्टर.
+X The man, who painted this sign, is my uncle. | The man who painted this sign is my uncle. | Which man? **The one who painted it**. That isn't extra. | ही पाटी रंगवणारा माणूस माझा काका आहे.
+c Only some of the shops were closed. Which line says so?
+* The shops that were closed had no lights. | No commas: **only those shops**.
+- The shops, which were closed, had no lights. | With commas, **all** the shops were closed.
+a ज्या दुकानात आपण गेलो, ते बंद झालं. | The shop ; that ; we ; visited ; has closed. | It tells us **which shop**, so there's no comma.
+f My mother, that is a painter, hates blue. | My mother, who is a painter, hates blue. | Between commas, a person takes **"who"**.
+s माझा भाऊ, जो पुण्यात राहतो, चित्रकार आहे. | My brother, who lives in Pune, is [an artist/a painter]. // My brother, who [is living/stays] in Pune, is [an artist/a painter]. | Extra information goes in the middle, with **two commas**.
+no My brother, he lives in Pune, is a painter. | My brother, that lives in Pune, is a painter.
+
+= join | A comma can't join two sentences | एकटा स्वल्पविराम दोन वाक्यं जोडत नाही | small; the letters | clip | Two full sentences
+m पाटी लहान आहे; अक्षरं मोठी आहेत. | The sign is small; the letters are huge. | Two full sentences, one thought: a **semicolon** holds them together.
+l पाटी;लहान आहे;अक्षरं;मोठी आहेत > The sign;is small;the letters;are huge > 0-0 1-1! 2-2 3-3 ^1
+u मेसेज लिहिताना आपण स्वल्पविराम देत वाक्यांमागून वाक्यं जोडतो. इंग्रजीत दोन पूर्ण वाक्यांमध्ये **एकटा स्वल्पविराम पुरत नाही**. तिथे पूर्णविराम, अर्धविराम किंवा **"but", "so" सारखा शब्द** हवा.
+v A **semicolon (;)** joins two sentences that belong together, and a **colon (:)** tells the reader that something is coming: a list, a reason or a surprise. "However" can't join on its own, so it needs a full stop or a semicolon before it and a comma after it.
+k Full stop, semicolon, or a joining word. | दोन पूर्ण वाक्यं? नुसता स्वल्पविराम नको.
+g The sign is small; the letters, however, are huge. | , however, | "However" is extra, so it gets **two commas**. | पाटी लहान आहे; अक्षरं मात्र मोठी आहेत.
+g The sign is small; the letters, however, are huge, so people can read them from the bridge. | so people can read them from the bridge | **"So"** is a joining word. A comma is enough before it. | पाटी लहान आहे; अक्षरं मात्र मोठी आहेत, त्यामुळे ती पुलावरूनही वाचता येतात.
+x It was hot, we sat inside. | It was hot, so we sat inside. | Two full sentences need **a joining word**. | गरम होतं, म्हणून आम्ही आत बसलो.
+x We need: paint and brushes. | We need paint and brushes. | A colon comes after **a full sentence**: We need two things: paint and brushes. | आपल्याला रंग आणि ब्रश हवेत.
+X The shop was shut, however we waited. | The shop was shut; however, we waited. | "However" isn't "but". It needs **a stronger mark** before it. | दुकान बंद होतं; तरीही आम्ही थांबलो.
+c You're putting a note on a painted bench. Which is correct?
+* The paint is wet. Please don't sit here. | Two sentences, and **a full stop** between them.
+- The paint is wet, please don't sit here. | A comma alone **can't join** them.
+a मला तीन गोष्टी हव्यात: रंग, ब्रश आणि चहा. | I need ; three things: ; paint, ; brushes ; and ; tea. | The **colon** opens the list.
+f Although the sign was small, but everyone read it. | Although the sign was small, everyone read it. // The sign was small, but everyone read it. | From lesson 33: **one** joining word is enough.
+s दुकान बंद होतं, म्हणून आम्ही परत आलो. | The shop was [closed/shut], so we [came/went] [back/home]. // The shop was [closed/shut], so we returned. // The shop was [closed/shut], and so we [came/went] back. | **"So"** joins the two, with a comma before it.
+no The shop was closed, we came back.
+
+= owner | 's shows the owner, never "many" | 's म्हणजे चा, ची, चे. अनेकवचन नाही | The shop's name | badge | Whose is it?
+m दुकानाचं नाव बदललंय. | The shop's name has changed. | चं is **'s**: the name belongs to the shop.
+l दुकानाचं;नाव;बदललंय > The shop's;name;has changed > 0-0! 1-1 2-2 ^0
+u **चा, ची, चे** म्हणजे इंग्रजीत 's: the shop's name. एकापेक्षा जास्त वस्तू सांगायच्या असतील, तर मात्र हे चिन्ह नको: टोमॅटो म्हणजे **"tomatoes"**.
+v The mark shows an owner or missing letters, and **never "more than one"**. When many people own something, it goes after the s: the **students' room**. "Its" is the odd one out: "its name" is त्याचं नाव, and "it's" is always "it is" or "it has".
+k The shop's name. Its name. It's new. | its: त्याचं. it's: it is.
+g The shop's name has changed twice. | twice | दोनदा goes **at the end**. | दुकानाचं नाव दोनदा बदललंय.
+g The shop's name has changed twice, but its customers still use the old one. | but its customers still use the old one | त्याचे customers: **"its"**, with no mark. | दुकानाचं नाव दोनदा बदललंय, पण त्याचे ग्राहक अजून जुनंच नाव वापरतात.
+x Fresh tomato's sold here. | Fresh tomatoes sold here. | They're many, and they **own nothing**. | इथे ताजे टोमॅटो मिळतील.
+x The dog hurt it's leg. | The dog hurt its leg. | "It's leg" would be **"it is leg"**. | कुत्र्याच्या पायाला लागलं.
+X Mens' shirts are upstairs. | Men's shirts are upstairs. | "Men" is already many, so the mark comes **before the s**. | पुरुषांचे शर्ट वरच्या मजल्यावर आहेत.
+c Forty students share one room. What goes on the door?
+* The Students' Room | Many owners: the mark comes **after the s**.
+- The Student's Room | This room belongs to **one** lucky student.
+a माझ्या बहिणीचं दुकान आज उघडं आहे. | My sister's ; shop ; is open ; today. | बहिणीचं is **"sister's"**.
+f The cat is washing it's face. | The cat is washing its face. // The cat's washing its face. | त्याचं is **"its"**.
+s मित्राची सायकल चोरीला गेली. | My friend's [bicycle/bike/cycle] [was/has been/got] stolen. // Someone stole my friend's [bicycle/bike/cycle]. // Somebody stole my friend's [bicycle/bike/cycle]. | मित्राची is **"my friend's"**.
+no The bicycle of my friend stole. | My friends's bicycle was stolen.
+
++ read | Ten rupees for a comma | cards | Nikhil is opening a restaurant. His uncle will cook, and his money is running low.
+p Nikhil was opening a small restaurant, and he wanted a friendly sign for the older men in the lane. "Come and eat, Uncle," he told the painter.
+p "Fifteen letters and a comma," said the painter. "Ten rupees each."
+p "Each?" Nikhil counted his money. "Then leave out the comma."
+p By morning, the sign was up: COME AND EAT UNCLE. A crowd stood in front of the shop, taking photos. Nikhil's real uncle, who had been cooking since five, came out in his white apron to see what the noise was about.
+p Everyone looked at the sign. Then everyone looked at Uncle.
+p The restaurant was full that day, and it was full for the rest of the week. On Sunday, Nikhil felt guilty. He took ten rupees out of the box and called the painter.
+p "Keep your ten rupees," said Uncle. "Nobody will ever queue for a comma." He looked at the crowd again. "But the knives stay with me."
+gl leave out the comma | स्वल्पविराम वगळा
+gl apron | स्वयंपाक करताना बांधायचं वस्त्र
+gl felt guilty | अपराधी वाटलं
+c What did Nikhil want the sign to say?
+* a friendly welcome to older men | With the comma, he's **speaking to** Uncle.
+- the name of the cook inside | The cook is his uncle **by chance**.
+c Why did everyone look at Uncle?
+* The sign put him on the menu. | Without the comma, Uncle is **the food**.
+- The sign had his photo on it. | It had **only letters**.
+c Why does Uncle keep the knives?
+* The sign still says "eat Uncle". | The comma isn't coming, so he's **being careful**.
+- The knives are for the painter. | He says they stay **with him**.
+j निखिलने **दहा रुपये वाचवले**, आणि काकाच मेन्यूवर आले! गर्दी वाढली, म्हणून काका स्वल्पविराम नको म्हणतात. पण **सुऱ्या मात्र स्वतःकडे ठेवतात**, कोण जाणे!
+
++ words | Look at the signs on your street today. Which of these could you use there?
+w open a restaurant | हॉटेल सुरू करणं | सुरू करणं for a business is "open" or "start". | opening a small restaurant | They've opened a clinic nearby.
+w leave out | वगळणं | You leave out a word, a name or the onions. | leave out the comma | Please leave out the sugar.
+w in front of | -समोर | "Opposite" is across the road. "In front of" is right there. | stood in front of the shop | Don't park in front of the gate.
+w what the noise is about | आवाज कशाचा आहे | "About" says what lies behind a noise, a call or a quarrel. | what the noise was about | What was the call about?
+w the rest of the week | उरलेला आठवडा | उरलेला is "the rest of". | the rest of the week | I read the rest of the book at home.
+w feel guilty | अपराधी वाटणं | From lesson 22: after "feel", a describing word. | felt guilty | I feel guilty about the cake.
+w take money out of | -मधून पैसे काढणं | -मधून is "out of". | took ten rupees out of the box | She took a letter out of her bag.
+w queue for | -साठी रांग लावणं | The queue is inside the word: "queue for tickets". | queue for a comma | We queued for an hour.
+f He stood in front the shop. | He stood in front of the shop. | -समोर is **"in front of"**.
+c You don't want onions in your dosa. What do you ask?
+* Could you leave out the onions? | वगळणं is **"leave out"**.
+- Could you leave behind the onions? | This is for things you **forget** on a bus.
+s मी उरलेले पैसे वाचवले. | I saved the rest of the money. // I saved the remaining money. | उरलेले is **"the rest of"**.
+no I saved the rest money. | I saved balance money.
+
++ write | A notice that nobody misreads | paper | A notice has no face and no voice. The marks do that work.
+t College | Write a short notice about a lost water bottle. Say what it looks like, where it was, and how to reach you. Use a colon and one 's.
+y Lost: a blue steel bottle with a dent in its side. I left it on the second floor, outside the teachers' room, on Monday. If you've found it, please call Meera. It's old, but it's my sister's, and she has noticed.
+t Work | Write a short notice about the lift. Say what's wrong, when it'll be fixed, and what people can do. Use a colon and a semicolon.
+y The lift isn't working; an engineer is coming at two. Until then, please use the stairs near the main gate. Two things will help: patience and comfortable shoes.
+n काय झालं? | Say what it's about in the first few words.
+n कुठे, कधी? | Give the place and the time.
+n वाचणाऱ्याने काय करायचं? | Say what the reader should do.
+h Is there a full stop, a semicolon or a joining word between full sentences?
+h Is every "it's" really "it is" or "it has"?
+h Could anyone read it the wrong way? Read it aloud once.
+
++ speak | Let them hear the comma | Nobody can see a comma when you speak. They hear a pause. Tell a friend about the person who cooks best in your family, with one extra detail in the middle.
+sp One pause | My aunt makes the best fish curry, and she never writes anything down.
+sq Two pauses | My aunt, who learnt from a fisherman, makes the best fish curry in Ratnagiri, and she never writes anything down.
+sm दुसऱ्या उत्तरात मधली माहिती दोन थांब्यांमध्ये येते. आवाज किंचित खाली आणा, आणि मग मूळ वाक्याकडे परत या.
+n कोण? मध्ये एक माहिती. | Name the person, pause, and add the detail.
+n काय खास? | Come back to the main point.
+h Did you pause on both sides of the detail?
+h Would the sentence still make sense without it?
+
++ test | Three from today, and two from earlier lessons.
+f The company changed it's name. | The company changed its name. // The company has changed its name. | त्याचं is **"its"**.
+c Which message is correct?
+* It's late. Let's go home. | Two sentences, and **a full stop**.
+- Its late, let's go home. | "Its" is त्याचं, and the comma **can't join** them.
+s माझी मैत्रीण, जी डॉक्टर आहे, इथेच राहते. | My friend, who is a doctor, lives [here/right here/nearby/very near here]. // My friend, who's a doctor, lives [here/right here/nearby]. | The extra part sits between **two commas**.
+no My friend, she is a doctor, lives here.
+f The notice was wrote by a student. | The notice was written by a student. // A student wrote the notice. | From lesson 30: after "was", **the third form**.
+a मला वेळच हवा आहे. | What ; I ; need ; is ; time. | From lesson 40: the point goes **last**.
++ revision
+r extra | "My brother, who lives in Pune" and "my brother who lives in Pune". Which one says that you have several brothers? | The one without commas. It tells us which brother. | स्वल्पविराम नाही: कोणता ते सांगतो.
+r join | What can go between two full sentences? | A full stop, a semicolon, or a comma with a joining word. | नुसता स्वल्पविराम नको.
+r owner | When do you write "its", and when "it's"? | "Its" is त्याचं. "It's" is "it is" or "it has". | its: त्याचं. it's: it is.
+r words | How do you say वगळणं and -साठी रांग लावणं? | Leave out, and queue for. | दोन्ही वापरून एक वाक्य म्हणा.
+f The bird has built it's nest here. | The bird has built its nest here. | **"Its"** nest: त्याचं घरटं.
+s आजीचा चष्मा सोफ्यावर आहे. | Aaji's [glasses/spectacles/specs] are on the [sofa/couch]. // [Grandma's/Grandmother's/My grandmother's/Granny's] [glasses/spectacles/specs] are on the [sofa/couch]. | आजीचा is **"Aaji's"**, and glasses are many.
+no Aaji's glasses is on the sofa. | Aajis glasses is on the sofa.
+c You're calling your father to dinner by message. Which one is safe?
+* Time to eat, Baba. | The comma shows that you're **calling him**.
+- Time to eat Baba. | Baba has become **the dinner**.
+a माझा शेजारी, जो शिक्षक आहे, लवकर उठतो. | My neighbour, ; who ; is a teacher, ; gets up ; early. | Extra information, with **two commas**.
