@@ -234,7 +234,7 @@ function writing(w) {
     const model = el('div', now.model[0].startsWith('Subject') ? 'letter' : 'letter letter--plain'); now.model.forEach((t) => model.append(el('p', '', t)));
     after.replaceChildren(el('h2', '', 'One example'), model, checklist(w.checks));
   };
-  box.append(...(w.versions.length > 1 ? [pick] : []), task, section('आधी विचार करा', 'Plan it'), planList(w.plan), section('आता लिहा', 'Write it'), form, after);
+  box.append(...(w.versions.length > 1 ? [pick] : []), task, spread([section('आता लिहा', 'Write it'), form], [section('आधी विचार करा', 'Plan it'), planList(w.plan)], true), after);
   use(now);
   return box;
 }
@@ -307,7 +307,7 @@ const lessonSteps = isTest ? testSteps() : [
   { id: 'goal', page: 'goal', scene: lesson.goal.scene, label: 'What you’ll learn', title: `${number}. ${lesson.title}`, titleMr: lesson.titleMr, lead: lesson.goal.lead, last: true, body: goalPage },
   ...ideas.flatMap((idea) => [
     { id: idea.id, page: idea.id, art: idea.art, label: 'Learn', title: idea.title, titleMr: idea.titleMr, body: () => [
-      model(idea), section('समजून घ्या', 'Understand'), threads(idea.understand.loom), explain(idea.understand), takeaway(idea.takeaway),
+      model(idea), spread([section('समजून घ्या', 'Understand'), threads(idea.understand.loom)], [explain(idea.understand), takeaway(idea.takeaway)]),
       section('वाक्य वाढवा', 'Grow the sentence'), grow(idea.grow)] },
     { id: `${idea.id}-in-use`, page: idea.id, last: true, label: 'Practise', title: idea.menu, body: () => [
       section('फरक पहा', 'Compare'), mistakes(idea.avoid),
@@ -374,6 +374,12 @@ function grow(rows) {
   box.append(list, say, cover);
   return box;
 }
+// Grouped like a news page: the main piece, and beside it what explains it. On a phone they follow each other in the order they're read.
+function spread(main, side, sideFirst = false) {
+  const box = el('div', sideFirst ? 'spread spread--turned' : 'spread'), a = el('div', 'spread__main'), b = el('div', 'spread__side');
+  a.append(...main); b.append(...side); box.append(...(sideFirst ? [b, a] : [a, b]));
+  return box;
+}
 function threads(spec) { const box = loom(spec); redraw = box.redraw; return box; }
 function explain({ en, mr, also }) { // also: one exception worth knowing, in English and Marathi
   const both = el('div', 'explain explain--mr');
@@ -389,7 +395,7 @@ function reading() {
   more.append(el('summary', '', 'Where’s the joke? Answer the questions first.'), joke);
   const listen = [];
   if (sounds?.story && sounds.storyText === lesson.read.story.join('\n')) { const b = button('Listen to the story', 'button', () => play(b, sounds.story)); b.dataset.name = 'Listen to the story'; const row = el('div', 'storyplay'); row.append(b); listen.push(row); }
-  return [...listen, story, section('शब्दार्थ व टिपा', 'Meanings and notes'), gloss, section('प्रश्न व स्वाध्याय', 'Exercises'), ...lesson.read.ask.map((q) => question(q)), more];
+  return [...listen, spread([story], [section('शब्दार्थ व टिपा', 'Meanings and notes'), gloss]), section('प्रश्न व स्वाध्याय', 'Exercises'), ...lesson.read.ask.map((q) => question(q)), more];
 }
 function wordsPage() {
   const list = el('ol', 'words8');

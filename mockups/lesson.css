@@ -216,3 +216,27 @@ main .hour [lang="mr"], p.lead[lang="mr"] { font-size: 18px; line-height: 1.7; }
 .next__what { margin-bottom: 12px; font: 400 21px/1.35 var(--book); }
 .next__else { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 12px; }
 .next__else .link { padding: 0; color: var(--quiet); }
+
+/* ---------- grouped like a news page: the main piece, and beside it what explains it ---------- */
+@container (min-width: 860px) {
+  main { max-width: 1080px; }
+  .spread { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: start; margin-top: 36px; }
+  .spread__main { padding-right: 34px; }
+  .spread__side { position: sticky; top: 20px; padding-left: 34px; border-left: 1.5px solid var(--ink); }
+  .spread--turned .spread__side { order: 2; }
+  .spread .section { margin-top: 0; }
+  .spread__side .explain, .spread__side .meanings { grid-template-columns: 1fr; margin-top: 0; }
+  .spread__side .explain { gap: 12px; }
+  .spread__side .explain [lang="mr"] { font-size: 18.5px; }
+  .spread__side .meanings { margin-top: 12px; gap: 12px; }
+  .spread__side .meanings div { display: block; }
+  .spread__side .takeaway { margin-top: 22px; }
+  .spread__side .takeaway p { font-size: 20px; }
+  .spread__side .takeaway p[lang="mr"] { font-size: 17.5px; }
+  .spread .story { margin-top: 0; font-size: 21px; }
+  /* a longer sentence needs the whole width, so what explains it goes underneath */
+  .spread:has(.loom--four) { display: block; }
+  .spread:has(.loom--four) .spread__main { padding: 0; }
+  .spread:has(.loom--four) .spread__side { position: static; display: grid; grid-template-columns: 1.3fr 1fr; gap: 34px; align-items: start; margin-top: 18px; padding: 0; border: 0; }
+  .spread:has(.loom--four) .takeaway { margin-top: 4px; }
+}

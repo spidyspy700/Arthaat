@@ -84,13 +84,20 @@ Work is on branch `week-1`.
   story introduction, a "fill in / fill up the form" question that tested the wrong thing. For every lesson, add good and bad
   answers to `tests/fair-answers.test.js`; the tests also fail when a story has changed since it was recorded.
 
+- 2026-12-31 — **Start page is a story, not a lesson** *(user: it built no curiosity, taught too soon and gave confusing options)*. New visitors scroll through one day (`js/story.js` words, `js/film.js` drawing):
+  a needle pulls one thread, and at four stops a Marathi thought becomes witty, persuasive, warm or memorable English. The user's example, yogioneverest.pages.dev, gave the idea of a scrolling story only; never copy it.
+  Returning learners skip it and see their next lesson; `/#story` shows it again. Then: how it works, milestones, all lessons folded away, questions folded away.
+- 2026-12-31 — **One button per screen.** It says what comes next; anything else is a quiet link. Endings name the next lesson and the next milestone.
+- 2026-12-31 — **Grouped like a news page** *(user, "only if it really helps")*: on wide screens `spread()` puts the reason beside the threads, meanings beside the story and the plan beside the writing box. Not used for
+  exercises, word lists or phones, where one column is easier to follow.
+
 ## Next steps
 **Done:** lessons 1.1 "Word order", 1.2 "It" and "there" and 1.3 "Questions" follow the approved [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md);
 the tests check its pattern for every lesson.
 
 **Read line by line (rule 11):** the start page, 1.1, 1.2 and 1.3 (2026-12-31).
 
-**Resume here:** the chapter 1 test (lesson 4) is built: `lessons/1-4.json` (`kind: "test"`), screens in `js/chapter-test.js`, its own checks in `tests/chapter-tests.test.js`. Next: put this version online if the user says yes, then the outline of lesson 5 (Tenses).
+**Resume here:** the chapter 1 test (lesson 4) is built: `lessons/1-4.json` (`kind: "test"`), screens in `js/chapter-test.js`, its own checks in `tests/chapter-tests.test.js`. The new start page and grouped lesson pages are done. Next: put this version online if the user says yes, then the outline of lesson 5 (Tenses), best in a fresh chat.
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 
