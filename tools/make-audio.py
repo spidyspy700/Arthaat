@@ -29,10 +29,12 @@ def key(text, voice=""):
 def lines(lesson):
     """(language, text) for everything with a Listen button."""
     for idea in lesson["ideas"]:
+        yield "en", idea["model"]["en"]
+        yield "mr", idea["model"]["mr"]
         for en, _, mr in idea["see"] + idea.get("heard", {}).get("rows", []):
             yield "en", en
             yield "mr", mr
-    for name in ("plain", "polished"):
+    for name in ("plain", "polished") if "speak" in lesson else ():
         yield "en", lesson["speak"][name][1]
     for word in lesson["words"]["list"]:
         yield "en", word["example"]

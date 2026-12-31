@@ -42,7 +42,7 @@ in Pune (first language and school medium Marathi), only 19.9% of answers used "
 ## 2. Goals, limits and what would make it fail
 
 **Goals**
-- Twelve chapters in a logical order, from the sentence to wit, in 60 portions of about 30 minutes.
+- Fourteen chapters, grammar first and then situations, in 60 portions of about 30 minutes.
 - A strong base, at this learner's level: the simple rule is a short reminder, and the time goes to where Marathi still
   misleads, how the rule works in long sentences, and what fluent speakers miss.
 - 8 useful words in every lesson, brought back in revision.
@@ -74,14 +74,14 @@ in Pune (first language and school medium Marathi), only 19.9% of answers used "
 
 ## 4. What the learner does
 
-**Starter page** *(user, 2026-12-31)*: says what the tool is, before any lesson. "Your English is good. Marathi can make it
-excellent." The same thought in Marathi, good English and advanced English; why Marathi; who it's for; the half hour; the
-twelve chapters; an honest note on what 30 hours can do. Its button follows the learner: start, continue or revise.
+**Starter page** *(user, 2026-12-31)*: "Advanced English, explained in Marathi." It says what the course does and never rates the
+reader's English, not even as "good" *(user: the first version made people feel their English was weak)*. One thought said two
+ways, direct and polished; why Marathi; who it's for; the half hour; the fourteen chapters. Its button follows the learner.
 
 **First visit.** A short welcome, then a few writing prompts. The answers are saved and shown beside new answers
 at the end, so progress is visible *(my call)*.
 
-**Contents page (अनुक्रमणिका).** Twelve chapters. The current one shows its lessons and today's portion. A learner can
+**Contents page (अनुक्रमणिका).** Fourteen chapters. The current one shows its lessons and today's portion. A learner can
 do more than one portion a day, or take longer than 60 days.
 
 **A portion of about 30 minutes**
@@ -89,12 +89,13 @@ do more than one portion a day, or take longer than 60 days.
 | Time | Step | What happens |
 |---|---|---|
 | 5 min | उजळणी, Revision | From the second visit on. See "Revision" below |
-| 2 min | Quick test | 5 questions. All correct: offer to skip the ideas |
-| 13 min | Two or three ideas | Each in four steps, below |
+| 2 min | What you'll learn | The lesson's two or three points, each with one short sentence |
+| 13 min | Two or three steps | One for each part: learn it, then practise it |
 | 5 min | Read, and 8 words | A short story, email or conversation, with questions. Then the lesson's 8 words, with exercises |
 | 5 min | Write or speak | They alternate. Lesson 1.1 has both, so the user can judge both |
 
-**Every idea has four steps** *(agreed 2026-12-31, after the "a, an, the" preview confused the user)*
+**Every idea has four steps** *(agreed 2026-12-31, after the "a, an, the" preview confused the user; since then the model
+sentence and the reason come first, and more examples follow: see section 7)*
 1. **See:** 3-4 similar sentences together, each with its meaning and Marathi. They sit at the learner's level: a short one
    may open the set, but at least two are sentences a middle-level speaker could get wrong.
 2. **Understand (समजून घ्या):** why, in Marathi and English, with the threads as one still picture.
@@ -157,22 +158,27 @@ Sagar (commerce), Isha (literature, now in a content team), Meher (writing a mas
 
 ## 6. Syllabus
 
-Each chapter uses the ones before it. The last portion of each chapter is its test and real-life task.
+**Grammar first, then situations** *(user, 2026-12-31: "develop there grammar first with our tool then the use it in
+situaltions")*. Chapters 1-9 are grammar (42 portions) and 10-14 are situations (18). Each chapter uses only what came before
+it. Every grammar lesson has one topic and clear takeaways, and ends with the learner's own sentences, so the grammar gets
+used at once. The last portion of a chapter is its test. Names and counts live in `js/course.js`.
 
 | Chapter | Portions | Lessons |
 |---|---|---|
-| 1. The sentence | 4 | Place decides meaning · Questions inside sentences, and "there is" · Building a sentence outwards · Test |
-| 2. Time | 7 | Habit, now and states; used to, would · Finished time or not · "Have been doing", since, for, from · Ordering past events · The future in four ways · Tense in a story and a report · Test |
-| 3. Certainty | 4 | can, may, might · must have, might have, should have · Tact, blame and "I wish" · Test |
-| 4. Which one, how many | 5 | a, an, the · No article · few, a few, much, many · is or are · Test |
-| 5. Describing and comparing | 3 | bored or boring, and where adjectives and adverbs go · "far better than", "the more..., the more..." · Test |
-| 6. Words that go together | 5 | Verbs and adjectives with a preposition, or none · Prepositions of time and place · Phrasal verbs · to do or doing · Test |
-| 7. Complex sentences | 7 | How clauses join: although, despite, whereas · who, which, that, whose · Conditions · Mixed conditions · "Having reviewed..." · Reported speech · Test |
-| 8. Emphasis and control | 5 | "What matters is...", "Not only did..." · The passive, and "have it done" · Parallel structure · Commas, semicolons, colons, dashes · Test |
-| 9. Paragraphs | 4 | One idea, one paragraph · Linking without "moreover" · Arguing and editing · Test |
-| 10. Tone | 5 | Formal, neutral, casual · Asking and reminding · Bad news and apologies · Disagreeing · Test |
-| 11. College to office | 6 | Emails to professors and managers · Statements of purpose and cover letters · Interviews and vivas · Meetings and seminars · Explaining numbers · Test |
-| 12. Style and wit | 5 | Exact words and cutting · Rhythm and strong endings · Understatement and comparison · Wordplay and a funny story · Final test and the first writing prompts again |
+| 1. Sentences and questions | 4 | Word order · "It" and "there", and when English repeats "it" · Questions, and questions inside sentences · Test |
+| 2. Tenses | 8 | Habit and now; used to · Sent or have sent · "Have been doing", since, for · Was doing, had done · The future in four ways · States: know, have, want · Tenses in a story and a report · Test |
+| 3. Can, should, must, might | 4 | Permission and ability · Advice and duty · How sure you are; must have, should have, "I wish" · Test |
+| 4. A, an, the and quantities | 5 | a, an, the · No article · few, a few, much, many · is or are · Test |
+| 5. Describing and comparing | 3 | bored or boring, adjectives and adverbs · "far better than", "the more..., the more..." · Test |
+| 6. Prepositions and verb patterns | 5 | in, on, at · Verbs and adjectives with a preposition, or none · to do or doing · Phrasal verbs · Test |
+| 7. Passive and reported speech | 3 | The passive, and "have it done" · She said that... · Test |
+| 8. Joining sentences | 7 | because, although, whereas · who, which, that, whose · Real conditions · Imagined conditions · "Having reviewed..." · Lists that match · Test |
+| 9. Emphasis and punctuation | 3 | "What matters is...", "Not only did..." · Commas, semicolons, colons, dashes · Test |
+| 10. Emails and writing | 5 | Clear updates and requests · Emails to professors and managers · One idea, one paragraph · Statements of purpose and cover letters · Real task |
+| 11. Interviews, meetings and calls | 6 | "Tell me about yourself" · Harder interview questions · Meetings and seminars · Phone and video calls · Explaining numbers · Real task |
+| 12. Tone | 3 | Asking and reminding · Refusing and bad news · Disagreeing |
+| 13. Following serials and songs | 2 | What fast speech does to words · Idioms and song lyrics (our own lines, never real ones) |
+| 14. Style and humour | 2 | Exact words, rhythm and understatement · A funny story, and the first writing prompts again |
 
 Changed on 2026-12-31 with the user's yes, after comparing the chapters with *English Grammar in Use* (supplementary
 exercises, 5th ed.), *Advanced Grammar in Use* (3rd ed.) and Fergusson College's first-year English course: chapter 5 is
@@ -195,9 +201,24 @@ aren't tests.
   a tool: understanding in their own language, to become advanced speakers. Write "you already...", "start using", "small slips
   worth fixing"; never "learn the basics", "common mistakes you make" or "don't worry". Explain slips by how the two
   languages differ, never by what the learner lacks.
-- **Every lesson follows upgraded lesson 1.1** *(user's yes, 2026-12-31)*: sentences a middle-level reader has to think about, each
-  explained by its Marathi twin, natural college and first-job situations, and 8 words met in the lesson's own texts.
-- **Every idea says why it matters** in one line (कशासाठी?), before the examples.
+- **How a lesson teaches** *(rethought 2026-12-31: a real learner found the first version confusing; the length was fine, but
+  the aim, the examples and the names were unclear)*. Lesson 1.1, "Word order", is the pattern for grammar lessons:
+  1. **One grammar topic per lesson**, with a plain name, in English and Marathi.
+  2. **The first page shows everything the lesson teaches**: two or three points, each with one short sentence.
+  3. **Each point is one step.** One model sentence, the reason in Marathi with the thread picture, a takeaway box, more
+     examples, comparisons, then practice from easy to hard. The rule comes before any question.
+  4. **One set of examples about the same thing, changing one part at a time** ("Rohan checked the report", then "...last
+     night", then "always checks..."). Never open with a puzzle or two look-alike sentences.
+  5. **The learner writes a few sentences of their own**, one for each point. Five questions close the lesson.
+  6. Anything outside the topic goes to another lesson.
+  Situation lessons (10-14) start with a finished email or answer whose parts are numbered; `lessons/drafts/clear-update.json`
+  is a complete draft of one.
+  Why: explicit teaching beats leaving rules to be guessed ([Norris and Ortega, 2000](https://www.deepdyve.com/lp/wiley/does-type-of-instruction-make-a-difference-substantive-findings-from-a-9dzVAhpcHv/), with
+  debate about how it was measured); comparing with the mother tongue beat two other methods in
+  [Laufer and Girsai, 2008](https://cris.haifa.ac.il/en/publications/form-focused-instruction-in-second-language-vocabulary-learning-a/) (vocabulary; one study); show the whole task first
+  ([Merrill](https://en.wikipedia.org/wiki/First_Principles_of_Instruction)); small steps with models
+  ([Rosenshine](https://en.wikipedia.org/wiki/Barak_Rosenshine)); cut extras and mark what matters ([Mayer](https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf)).
+- **Every step ends its explanation with a takeaway** in one line, in English and Marathi (लक्षात ठेवा).
 - **Main language:** English, for the whole site: buttons, headings, explanations and instructions
   *(user, 2026-12-31)*.
 - **Marathi, in ample portions** *(user, 2026-12-31)*: everyday spoken Marathi in Devanagari, visible

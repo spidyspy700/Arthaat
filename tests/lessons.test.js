@@ -49,6 +49,26 @@ for (const [file, lesson] of lessons) {
     }
   });
 
+  test(`${file}: opens by showing what each step teaches, in the same order`, () => {
+    const { goal, ideas, title, titleMr } = lesson;
+    assert.ok(title && titleMr && goal.lead);
+    assert.deepEqual(goal.can.map((c) => c.idea), ideas.map((i) => i.id));
+    goal.can.forEach((c, i) => {
+      assert.ok(c.en && c.mr, c.idea);
+      assert.ok(ideas[i].model.en.includes(c.mark), c.mark);
+    });
+  });
+
+  test(`${file}: every step has one model sentence, threads that show the same sentence, and a takeaway`, () => {
+    const letters = (text) => text.toLowerCase().replace(/[^\p{L}\p{M}\s]/gu, '').split(/\s+/);
+    for (const { id, titleMr, model, understand, takeaway } of lesson.ideas) {
+      assert.ok(titleMr && model.mr && model.notice, id);
+      assert.equal(takeaway?.filter(Boolean).length, 2, id);
+      for (const word of understand.loom.en.flatMap(letters)) assert.ok(letters(model.en).includes(word), `${id}: ${word}`);
+      for (const word of understand.loom.mr.flatMap(letters)) assert.ok(letters(model.mr).includes(word), `${id}: ${word}`);
+    }
+  });
+
   test(`${file}: revision never repeats a sentence from the lesson`, () => {
     const seen = new Set([...lesson.test, ...lesson.ideas.flatMap((i) => i.try), ...lesson.words.ask].flatMap((x) => [x.quote, x.ask, ...(x.accepted ?? [])]));
     for (const x of lesson.revision.fresh) for (const text of [x.quote, ...(x.accepted ?? [])]) assert.ok(!text || !seen.has(text), `${x.id}: ${text}`);
@@ -64,15 +84,12 @@ for (const [file, lesson] of lessons) {
     assert.ok(lesson.revision.recall.some((r) => r.idea === 'words'));
   });
 
-  test(`${file}: every idea says why it matters`, () => {
-    for (const idea of lesson.ideas) assert.ok(idea.why, idea.id);
-  });
-
   test(`${file}: every Listen button has a recording`, () => {
     const home = new URL(`../audio/${lesson.id}/`, import.meta.url);
     const index = JSON.parse(readFileSync(new URL('index.json', home), 'utf8'));
     const rows = lesson.ideas.flatMap((i) => [...i.see, ...(i.heard?.rows ?? [])]);
-    const texts = [...rows.flatMap(([en, , mr]) => [en, mr]), lesson.speak.plain[1], lesson.speak.polished[1], ...lesson.words.list.map((w) => w.example)];
+    const models = lesson.ideas.flatMap((i) => [i.model.en, i.model.mr]);
+    const texts = [...models, ...rows.flatMap(([en, , mr]) => [en, mr]), ...(lesson.speak ? [lesson.speak.plain[1], lesson.speak.polished[1]] : []), ...lesson.words.list.map((w) => w.example)];
     for (const text of texts) assert.ok(index.lines[text] && existsSync(new URL(index.lines[text], home)), text);
     assert.ok(existsSync(new URL(index.story, home)));
   });

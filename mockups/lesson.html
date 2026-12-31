@@ -15,7 +15,7 @@
 // Shows any lesson: lesson.html?lesson=1-2. The words live in lessons/*.json; marking and revision dates use the app's real code.
 import { mark } from '../js/marking.js';
 import { addDays, addDispute, localDate, recordAnswer } from '../js/progress.js';
-import { chapters, lessonNumber, lessons } from '../js/course.js';
+import { chapters, halves, lessonNumber, lessons } from '../js/course.js';
 import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { $, button, el, inMr, loom, section, toMr } from '../js/ui.js';
 
@@ -50,6 +50,7 @@ let redraw = null;
 /* ---------- our own drawings, in the two inks ---------- */
 const wash = '<path class="w" d="M26 82C16 44 58 18 106 24s94 2 98 42-24 56-84 56S36 120 26 82Z"/>';
 const art = {
+  flag: '<path class="p l" d="M58 24h92v84H58Z"/><path class="s" d="M70 38h68v18H70Z"/><path class="l" d="M70 38h68v18H70ZM70 72h68M70 84h68M70 96h40"/>',
   bubble: '<path class="p l" d="M46 24h92v52H84l-16 16V76H46Z"/><path class="s" d="M104 60h66v36h-10v14l-15-14h-41Z"/><path class="l" d="M104 60h66v36h-10v14l-15-14h-41ZM60 40h62M60 54h32M118 78h38"/>',
   fork: '<path class="l" d="M108 118V28"/><path class="p l" d="M108 28h48l14 12-14 12h-48Z"/><path class="s" d="M108 62H60L46 74l14 12h48Z"/><path class="l" d="M108 62H60L46 74l14 12h48ZM122 40h26M68 74h26M88 118h40"/>',
   lens: '<path class="p l" d="M58 22h74v92H58Z"/><path class="l" d="M72 40h46M72 54h28M72 68h20M72 96h34"/><circle class="s" cx="128" cy="70" r="22"/><circle class="l" cx="128" cy="70" r="22"/><path class="l" d="m144 86 20 22M128 60v13M128 80v1"/>',
@@ -226,7 +227,7 @@ function checklist(items) {
 }
 
 function writing(w) {
-  const box = el('div'), pick = el('fieldset', 'dial'), row = el('div'), task = el('p', 'task'), form = el('form', 'write'), area = el('textarea'), check = el('button', 'button', 'Compare with a model email'), after = el('div', 'answer');
+  const box = el('div'), pick = el('fieldset', 'dial'), row = el('div'), task = el('p', 'task'), form = el('form', 'write'), area = el('textarea'), check = el('button', 'button', 'See an example'), after = el('div', 'answer');
   let now = w.versions[0];
   const use = (v) => {
     now = v; task.textContent = v.task; after.replaceChildren();
@@ -235,13 +236,13 @@ function writing(w) {
   };
   pick.append(el('legend', '', 'Your situation'), row);
   w.versions.forEach((v) => row.append(button(v.name, '', () => use(v))));
-  area.setAttribute('aria-label', 'Your email'); area.rows = 9; area.lang = 'en';
+  area.setAttribute('aria-label', 'Your sentences'); area.rows = 6; area.lang = 'en';
   area.oninput = () => { check.disabled = !area.value.trim(); store.drafts[now.name] = area.value; save(); };
   form.append(area, check);
   form.onsubmit = (event) => {
     event.preventDefault();
-    const model = el('div', 'letter'); now.model.forEach((t) => model.append(el('p', '', t)));
-    after.replaceChildren(el('h2', '', 'One good email'), model, checklist(w.checks));
+    const model = el('div', now.model[0].startsWith('Subject') ? 'letter' : 'letter letter--plain'); now.model.forEach((t) => model.append(el('p', '', t)));
+    after.replaceChildren(el('h2', '', 'One example'), model, checklist(w.checks));
   };
   box.append(pick, task, section('आधी विचार करा', 'Plan it'), planList(w.plan), section('आता लिहा', 'Write it'), form, after);
   use(now);
@@ -284,45 +285,53 @@ function speaking(s) {
 }
 
 /* ---------- the pages ---------- */
-const label = { test: 'Before you start', see: 'See and understand', use: 'Avoid and try' };
 const pages = [
-  { id: 'test', menu: 'Quick test' }, ...ideas.map(({ id, menu }) => ({ id, menu })),
-  { id: 'read', menu: lesson.read.menu }, { id: 'words', menu: lesson.words.menu }, { id: 'write', menu: lesson.write.menu }, { id: 'speak', menu: lesson.speak.menu }, { id: 'minute', menu: 'In one minute' },
+  { id: 'goal', menu: lesson.goal.menu }, ...ideas.map(({ id, menu }) => ({ id, menu })),
+  { id: 'read', menu: lesson.read.menu }, { id: 'words', menu: lesson.words.menu }, { id: 'write', menu: lesson.write.menu }, ...(lesson.speak ? [{ id: 'speak', menu: lesson.speak.menu }] : []), { id: 'check', menu: 'Check yourself' }, { id: 'minute', menu: 'In one minute' },
 ];
 const lessonSteps = [
-  { id: 'test', page: 'test', label: label.test, title: 'Five quick questions', lead: 'Get all five and you can skip straight to the reading.', last: true, body: quickTest },
+  { id: 'goal', page: 'goal', art: lesson.goal.art, label: 'What you’ll learn', title: lesson.title, titleMr: lesson.titleMr, lead: lesson.goal.lead, last: true, body: goalPage },
   ...ideas.flatMap((idea, i) => [
-    { id: idea.id, page: idea.id, art: idea.art, label: `Idea ${i + 1} of ${ideas.length}: see and understand`, title: idea.title, lead: idea.lead, why: idea.why, body: () => [
-      examples(idea.see), section('समजून घ्या', 'Understand'), threads(idea.understand.loom), explain(idea.understand)] },
-    { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Idea ${i + 1} of ${ideas.length}: avoid and try`, title: 'Small slips worth fixing', body: () => [
-      section('टाळा', 'Avoid'), mistakes(idea.avoid),
+    { id: idea.id, page: idea.id, art: idea.art, label: `Step ${i + 1} of ${ideas.length}: learn it`, title: idea.title, titleMr: idea.titleMr, body: () => [
+      model(idea), section('समजून घ्या', 'Understand'), threads(idea.understand.loom), explain(idea.understand), takeaway(idea.takeaway),
+      section('आणखी उदाहरणं', 'More examples'), examples(idea.see)] },
+    { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Step ${i + 1} of ${ideas.length}: practise it`, title: `Practise: ${idea.menu.charAt(0).toLowerCase()}${idea.menu.slice(1)}`, body: () => [
+      section('फरक पहा', 'Compare'), mistakes(idea.avoid),
       ...(idea.heard ? [section('ऐका', 'In serials, you’ll hear'), el('p', 'lead', idea.heard.lead), examples(idea.heard.rows)] : []),
       section('करून पहा', 'Try'), ...idea.try.map((q) => question(q))] },
   ]),
   { ...lesson.read, id: 'read', page: 'read', label: 'Read', last: true, body: reading },
   { ...lesson.words, id: 'words', page: 'words', label: 'Words', last: true, body: wordsPage },
   { ...lesson.write, id: 'write', page: 'write', label: 'Write', last: true, body: () => [writing(lesson.write)] },
-  { ...lesson.speak, id: 'speak', page: 'speak', label: 'Speak', last: true, body: () => [speaking(lesson.speak)] },
+  ...(lesson.speak ? [{ ...lesson.speak, id: 'speak', page: 'speak', label: 'Speak', last: true, body: () => [speaking(lesson.speak)] }] : []),
+  { id: 'check', page: 'check', label: 'Check yourself', title: 'Five quick questions', lead: 'One look back at the three things you’ve learned.', last: true, body: () => lesson.test.map((q) => question(q)) },
   { id: 'minute', page: 'minute', label: 'In one minute', title: 'The whole lesson in three lines', last: true, body: oneMinute },
 ];
 const revisionSteps = [
   { id: 'revision', label: 'Revision 1 of 3', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map((r) => recall(r))] },
-  { id: 'revision-fresh', label: 'Revision 2 of 3', title: 'The same ideas in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
-  { id: 'revision-mistakes', label: 'Revision 3 of 3', title: 'Your own mistakes, once more', lead: 'From this lesson and the ones before it.', body: oldMistakes },
+  { id: 'revision-fresh', label: 'Revision 2 of 3', title: 'The same three things in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
+  { id: 'revision-mistakes', label: 'Revision 3 of 3', title: 'A few questions from earlier', lead: 'These are the ones worth a second look.', body: oldMistakes },
 ];
 
-function quickTest() {
-  let asked = 0, right = 0;
-  const note = el('div', 'answer');
-  const after = (good) => {
-    asked += 1; right += good;
-    if (asked < lesson.test.length) return;
-    note.append(el('p', 'sign', `${right} of ${asked} right`));
-    note.append(el('p', '', right === asked ? 'You know this well. You can go straight to the reading, or do the ideas anyway: they go further than the test.' : 'The ideas that follow explain each of these.'));
-    if (right === asked) note.append(button('Skip to the reading', 'button', () => { location.hash = 'read'; }));
-  };
-  return [...lesson.test.map((q) => question(q, { after })), note];
+// What the lesson teaches, on one page: each point with its own sentence.
+const marked = (text, mark) => { const p = el('p', 'goal__en'), at = text.indexOf(mark); p.append(text.slice(0, at), el('mark', '', mark), text.slice(at + mark.length)); return p; };
+function goalPage() {
+  const list = el('ol', 'goal');
+  lesson.goal.can.forEach((c, i) => {
+    const li = el('li'), t = el('div'), m = ideas[i].model;
+    t.append(el('h2', '', c.en), inMr('p', 'goal__what', c.mr), marked(m.en, c.mark), inMr('p', 'goal__mr', m.mr));
+    li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li);
+  });
+  return [section('या धड्यात', 'What you’ll take away'), list];
 }
+function model({ model: m }) {
+  const box = el('div', 'model'), hears = el('div', 'model__hears');
+  if (canHear(m.en)) hears.append(hear(m.en));
+  if (canHear(m.mr)) hears.append(hear(m.mr, 'मराठी'));
+  box.append(inMr('p', 'model__mr', m.mr), el('p', 'model__en', m.en), hears, el('p', '', m.notice));
+  return box;
+}
+function takeaway([en, mr]) { const box = el('div', 'takeaway'), h = inMr('h2', '', 'लक्षात ठेवा'), note = el('span', '', 'Take away'); note.lang = 'en'; h.append(note); box.append(h, el('p', '', en), inMr('p', '', mr)); return box; }
 function threads(spec) { const box = loom(spec); redraw = box.redraw; return box; }
 function explain({ en, mr }) { const both = el('div', 'explain explain--mr'); both.append(inMr('p', '', mr), el('p', '', en)); return both; }
 function reading() {
@@ -345,11 +354,11 @@ function wordsPage() {
   }
   return [list, section('करून पहा', 'Try'), ...lesson.words.ask.map((q) => question(q))];
 }
-function summary() { const list = el('ol', 'plan plan--big'); revision.summary.forEach(([en, mr], i) => { const li = el('li'), t = el('div'); t.append(el('p', '', en), inMr('p', '', mr)); li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li); }); return list; }
+function summary() { const list = el('ol', 'plan plan--big'); ideas.map((idea) => idea.takeaway).forEach(([en, mr], i) => { const li = el('li'), t = el('div'); t.append(el('p', '', en), inMr('p', '', mr)); li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li); }); return list; }
 const plural = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
 function oneMinute() {
   const n = store.progress.mistakes.length, box = el('div', 'gloss');
-  box.append(el('p', '', `When you come back tomorrow, the site opens with 5 minutes of revision: the three ideas and the new words from memory, ${revision.fresh.length} new sentences, and ${n ? plural(n, 'question') + ' you got wrong today' : 'nothing from today’s mistakes, because you haven’t made any'}. Mistakes come back after 1 day, then 3 days, then 7.`));
+  box.append(el('p', '', `When you come back tomorrow, the site opens with 5 minutes of revision: the three things and the new words from memory, ${revision.fresh.length} new sentences, and ${n ? plural(n, 'question') + ' you got wrong today' : 'nothing from today’s mistakes, because you haven’t made any'}. Mistakes come back after 1 day, then 3 days, then 7.`));
   const go = button('Try tomorrow’s revision now', 'button', () => { finishLesson(); location.hash = 'revision'; });
   return [summary(), section('उजळणी', 'Revision'), box, go];
 }
@@ -372,11 +381,11 @@ function show(id) {
   if (!revising) { store.spot = s.id; save(); }
   main.replaceChildren(); redraw = null;
   bar(s.label, (at + 1) / (steps.length + 1), at ? steps[at - 1].id : null);
-  if (revising && !at) $('.top', main).append(button('Skip for now', 'link', () => { location.hash = store.spot ?? 'test'; }));
+  if (revising && !at) $('.top', main).append(button('Skip for now', 'link', () => { location.hash = store.spot ?? 'goal'; }));
   drawPane(revising ? 'revision' : s.page);
   main.append(heading(s, steps));
+  if (s.titleMr) main.append(inMr('p', 'title-mr', s.titleMr));
   if (s.lead) main.append(el('p', 'lead', s.lead));
-  if (s.why) { const why = el('p', 'why'), mr = el('b', '', 'कशासाठी?'); mr.lang = 'mr'; why.append(mr, ` ${s.why}`); main.append(why); }
   main.append(...s.body());
   const row = el('div', 'next');
   row.append(button(next ? 'Continue' : 'Finish', 'button', () => {
@@ -418,7 +427,10 @@ function drawPane(current) {
   });
   const li = el('li'), a = el('a'); a.href = '#revision'; if (current === 'revision') a.setAttribute('aria-current', 'step');
   a.append(el('i'), el('span', '', '5-minute revision')); li.append(a); rev.append(li);
-  chapters.forEach(([title, parts], i) => { const row = el('li', i + 1 === lesson.chapter ? 'is-now' : ''); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${parts} parts`)); book.append(row);
+  chapters.forEach(([title, parts], i) => {
+    const half = halves.find(([, , from]) => from === i + 1);
+    if (half) book.append(el('li', 'half', half[0]));
+    const row = el('li', i + 1 === lesson.chapter ? 'is-now' : ''); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${parts} parts`)); book.append(row);
     for (const l of lessons.filter((x) => x.id.startsWith(`${i + 1}-`))) {
       const li = el('li', 'part'), a = el('a', '', `${lessonNumber(l.id)}. ${l.title}`); a.href = `?lesson=${l.id}`;
       if (l.id === here) a.setAttribute('aria-current', 'page');
@@ -449,19 +461,19 @@ function finished() {
   ending(`Lesson ${number} is done`, after ? `Lesson ${lessonNumber(after.id)}, “${after.title}”, is ready. You can start it now, or come back tomorrow: the site will open with your revision first.` : 'Come back tomorrow and the site will open with your revision. The next lesson isn’t written yet.',
     ...(after ? [button(`Go to lesson ${lessonNumber(after.id)}`, 'button', () => open(after.id))] : []),
     button('Try tomorrow’s revision now', 'button', () => { location.hash = 'revision'; }),
-    button('Start this lesson again', 'button', () => { Object.assign(store, blank(today)); save(); location.hash = 'test'; }));
+    button('Start this lesson again', 'button', () => { Object.assign(store, blank(today)); save(); location.hash = 'goal'; }));
 }
 function revised() {
   const left = Object.values(everyone()).flatMap((p) => p.mistakes), early = Boolean(rehearsal), next = nextUp(ids, stores, today);
   ending('Revision done', left.length ? `${plural(left.length, 'question')} will come back on ${left.length === 1 ? 'its' : 'their'} next day.` + (early ? ' This was a rehearsal, so tomorrow you’ll still get the real one.' : '') : 'You have no old mistakes left.',
-    ...(!early && ['start', 'continue'].includes(next.kind) ? [button(`Go to lesson ${lessonNumber(next.id)}`, 'button', () => (next.id === here ? (location.hash = store.spot ?? 'test') : open(next.id)))] : []),
+    ...(!early && ['start', 'continue'].includes(next.kind) ? [button(`Go to lesson ${lessonNumber(next.id)}`, 'button', () => (next.id === here ? (location.hash = store.spot ?? 'goal') : open(next.id)))] : []),
     button('Back to the lesson', 'button', () => { location.hash = 'minute'; }));
   rehearsal = null;
 }
 
 function start() {
   const next = nextUp(ids, stores, today), revise = { revise: 'revision', mistakes: 'revision-mistakes' }[next.kind];
-  return location.hash.slice(1) || (next.id === here && revise) || (store.spot ?? 'test');
+  return location.hash.slice(1) || (next.id === here && revise) || (store.spot ?? 'goal');
 }
 addEventListener('hashchange', () => { show(location.hash.slice(1) || start()); scrollTo(0, 0); main.focus({ preventScroll: true }); });
 addEventListener('resize', () => redraw?.());

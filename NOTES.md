@@ -4,7 +4,7 @@
 
 ## Goal
 A free website that takes Marathi speakers who already know English, but aren't advanced yet, to clear, precise and, in time,
-witty English. For the years between final year and first job. Twelve chapters, 60 portions of 30 minutes. In English, with Marathi for understanding.
+witty English. For the years between final year and first job. Fourteen chapters, grammar first and then situations, 60 portions of 30 minutes. In English, with Marathi for understanding.
 
 ## Status (2026-12-31)
 The theme is approved ("I loved the theme"): do not redesign it. The course is now planned as chapters, with
@@ -66,20 +66,23 @@ Work is on branch `week-1`.
   English. Names and odd words get their sounds in `NAMES` in `make-audio.py`. This replaces "Sanjay reads both" above.
 - 2026-12-31 — One page shows every lesson (`mockups/lesson.html?lesson=1-2`). `js/shelf.js` decides what comes next: one revision
   a day, of the lesson finished last, with due mistakes from all lessons; then the first unfinished lesson.
+- 2026-12-31 — Rethink after a test with one real person: lessons were confusing (aim, examples and names, not length). New
+  pattern in the design, section 7: a finished example first, plain names, one pattern per step, questions last. The opening
+  page no longer rates the reader's English.
+- 2026-12-31 — Grammar first, in a logical order, then situations (user's decision; replaces the twelve chapters). Chapters 1-9
+  grammar, 10-14 situations. Each grammar lesson has clear takeaways and examples that change one part at a time. Lesson 1.1
+  is now "Word order"; the email version is kept as `lessons/drafts/clear-update.json` for chapter 10.
 
 ## Next steps
-**Waiting for the user:** how Emma's English and Sanjay's Marathi sound to them (the checker measures words and pauses, not
-how natural a reading feels), and what they think of lesson 1.2.
+**Waiting for the user:** whether lesson 1.1, "Word order", is clear, best tested with the same person who found the first
+version confusing. Also how Emma's English and Sanjay's Marathi sound.
 
-**STOPPED 2026-12-31:** the user tested the lessons with one person, who found them difficult to follow and confusing. Rethink how
-a lesson teaches, with the user, before writing or recording anything else. Lesson 1.2 has no recordings yet.
-
-**After the rethink:** lesson 1.3 of Chapter 1, in the same shape as `lessons/1-2.json`, then the chapter test. For a new lesson: write
-the file, add it to `lessons` in `js/course.js`, run `make-audio.py <id> --sounds` and read the pronunciations, record, check.
-Then 3-5 people to try it. The old plan's Tasks 4-9 are out of date. Open question: who records natural speech for listening.
+**Resume here, after their yes:** lesson 1.2, "It" and "there", on the same pattern (`lessons/drafts/1-2.json`, about questions,
+has material for 1.3). New lesson: write the file, add it to `lessons` in `js/course.js`, `make-audio.py <id> --sounds`, record,
+check. Open: who records natural speech.
 
 ## Files
-- [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the twelve chapters
+- [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the chapters
 - [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — OUT OF DATE after Task 3; kept for Tasks 1-3
 - `tools/make-audio.py 1-1` records new or changed lines, English with Emma and Marathi through `tools/sanjay.py`;
   `tools/check-audio.py 1-1` writes down what each one says and flags pauses with no punctuation. Run commands are at the top of each file. Output: `audio/1-1/`

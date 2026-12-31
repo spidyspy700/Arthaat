@@ -14,7 +14,7 @@ export function section(mr, en) {
 
 // The threads between the two languages. Call box.redraw() once it is on the page, and when the page changes width.
 export function loom(spec) {
-  const box = el('div', 'loom'), up = inMr('div', 'loom__row'), low = el('div', 'loom__row loom__row--en');
+  const box = el('div', Math.max(spec.mr.length, spec.en.length) > 3 ? 'loom loom--four' : 'loom'), up = inMr('div', 'loom__row'), low = el('div', 'loom__row loom__row--en');
   spec.mr.forEach((w) => up.append(el('span', '', w)));
   spec.en.forEach((w, i) => low.append(el('span', i === spec.pick ? 'loom__pick' : '', w)));
   box.append(up, el('div', 'loom__gap'), low);

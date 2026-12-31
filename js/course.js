@@ -1,22 +1,26 @@
-// The twelve chapters: name, number of half-hour parts, and what they let a learner do.
+// The course: grammar first, in an order where each chapter uses only what came before it; then situations that use it all.
+// Each chapter: name, number of half-hour parts, what people take away, and the name in Marathi.
 export const chapters = [
-  ['The sentence', 4, 'Build long sentences that never lose the reader.'],
-  ['Time', 7, 'Say what happened, what’s happening and what has been going on, exactly.'],
-  ['Certainty', 4, 'Sound sure when you’re sure, and careful when you’re not.'],
-  ['Which one, how many', 5, 'Get “a”, “the” and “few” right without stopping to think.'],
-  ['Describing and comparing', 3, 'Compare two offers, two designs or two results clearly.'],
-  ['Words that go together', 5, 'Choose the pairs that sound natural, not translated.'],
-  ['Complex sentences', 7, 'Put a reason, a condition and a contrast into one clear sentence.'],
-  ['Emphasis and control', 5, 'Make the important part of a sentence stand out.'],
-  ['Paragraphs', 4, 'Write a page that people read to the end.'],
-  ['Tone', 5, 'Refuse, remind, apologise and disagree without losing goodwill.'],
-  ['College to office', 6, 'Handle interviews, vivas, meetings and difficult emails.'],
-  ['Style and wit', 5, 'Be exact, be brief and, when the moment is right, be funny.'],
+  ['Sentences and questions', 4, 'Where each word goes, “it” and “there”, and how to ask.', 'वाक्य आणि प्रश्न'],
+  ['Tenses', 8, 'Past, present and future, and how to choose between them.', 'काळ'],
+  ['Can, should, must, might', 4, 'Permission, advice, duty, and how sure you are.', 'शक्यता, सल्ला आणि बंधन'],
+  ['A, an, the and quantities', 5, '“A” or “the”, “few” or “a few”, “much” or “many”.', 'कोणतं आणि किती'],
+  ['Describing and comparing', 3, 'Adjectives, adverbs, and “better than”.', 'वर्णन आणि तुलना'],
+  ['Prepositions and verb patterns', 5, '“In”, “on” and “at”, “to do” or “doing”, and phrasal verbs.', 'शब्दयोगी अव्ययं आणि क्रियापदांच्या जोड्या'],
+  ['Passive and reported speech', 3, '“It was sent”, and “she said that…”.', 'कर्मणी प्रयोग आणि अप्रत्यक्ष कथन'],
+  ['Joining sentences', 7, '“Because”, “although”, “who”, “which” and “if”.', 'जोडवाक्यं'],
+  ['Emphasis and punctuation', 3, 'Stress the right part, and put commas where they help.', 'भर आणि विरामचिन्हं'],
+  ['Emails and writing', 5, 'Emails, applications and reports that people read to the end.', 'ईमेल आणि लेखन'],
+  ['Interviews, meetings and calls', 6, 'Answer, ask, explain and present with ease.', 'इंटरव्ह्यू, मीटिंग आणि कॉल'],
+  ['Tone', 3, 'Refuse, remind and disagree without losing goodwill.', 'योग्य सूर'],
+  ['Following serials and songs', 2, 'Hear what fast, everyday English does to words.', 'सीरियल आणि गाणी'],
+  ['Style and humour', 2, 'Be brief, be exact and, when the moment is right, be funny.', 'शैली आणि विनोद'],
 ];
+// The two halves of the course: name, Marathi name, first chapter.
+export const halves = [['First, grammar', 'आधी व्याकरण', 1], ['Then, situations', 'मग प्रत्यक्ष वापर', 10]];
 
-// The lessons that are written, in order. An id is chapter-part.
+// The lessons that are ready, in order. An id is chapter-part. Drafts wait in lessons/drafts/.
 export const lessons = [
-  { id: '1-1', title: 'Place decides meaning' },
-  { id: '1-2', title: 'Questions inside sentences' },
+  { id: '1-1', title: 'Word order' },
 ];
 export const lessonNumber = (id) => id.split('-')[1];
