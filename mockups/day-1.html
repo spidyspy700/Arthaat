@@ -9,7 +9,7 @@
 <body>
 <button id="menu" type="button" aria-expanded="false" aria-controls="lessons"><b></b><span>All lessons</span></button>
 <aside id="lessons" aria-label="Lessons"></aside>
-<div class="page"><div class="themes" role="group" aria-label="Colour theme"></div><main tabindex="-1"></main></div>
+<div class="page"><main tabindex="-1"></main></div>
 <script type="module">
 // Preview of Day 1. Answers are checked by the app's real marking code; nothing is saved.
 import { mark } from '../js/marking.js';
@@ -160,6 +160,17 @@ const main = $('main'), pane = $('aside'), menu = $('#menu');
 const done = new Set();
 const later = [['Day 2', 'Articles with ideas, places and job titles'], ['Day 3', '“I’ve done” or “I did”?'], ['Day 4', 'Verbs that need no preposition'], ['Day 5', 'Indian English that confuses people abroad'], ['Day 6', 'Tricky subjects: is or are?'], ['Day 7', 'Review and test']];
 let redraw = null;
+const digits = '१२३४५६७८९', letters = ['अ', 'आ', 'इ', 'ई'];
+
+/* Our own drawings, in the two inks: a loose wash (w), line (l) and a little solid tint (s) */
+const wash = '<path class="w" d="M26 82C16 44 58 18 106 24s94 2 98 42-24 56-84 56S36 120 26 82Z"/>';
+const art = {
+  listener: '<path class="p l" d="M50 34h90l7 54H43Z"/><path class="l" d="M58 42h74l5 38H52ZM68 54h32M67 62h48M66 70h24"/><path class="p l" d="M43 88h104l13 15c2 3 0 6-4 6H34c-4 0-6-3-4-6Z"/><path class="l" d="M60 96h70M80 103h30"/><path class="s" d="M172 80h27l-4 29h-19Z"/><path class="l" d="m168 68 6 41h22l6-41ZM179 76l2 28M186 76v28M193 76l-2 28M180 58c-4-5 4-8 0-15M191 58c-4-5 4-8 0-15M14 110h14M206 110h10"/>',
+  only: '<path class="l" d="m84 32 26-18 26 18M110 14V9"/><path class="p l" d="M58 32h104v88H58Z"/><path class="s" d="M68 42h84v19H68Z"/><path class="l" d="M68 42h84v19H68ZM68 67h84v19H68ZM68 92h84v19H68ZM80 52h46M80 77h58M80 102h38"/>',
+  general: '<path class="p l" d="M70 112c-14-34 2-60 38-60s52 26 38 60Z"/><path class="s" d="M66 92c0 8 1 14 4 20h76c3-6 4-12 4-20Z"/><path class="l" d="M70 112c-14-34 2-60 38-60s52 26 38 60ZM87 55c4-13 38-13 42 0M143 82c14-2 16-18 28-23l7 7c-12 7-13 28-32 32M78 60C58 42 70 14 108 14s50 28 30 46M181 50c-5-6 5-9 0-17"/><circle class="p l" cx="108" cy="40" r="4.5"/><path class="p l" d="m28 82 5 30h18l5-30Z"/><path class="l" d="M31 92h22"/>',
+  few: '<path class="p l" d="M78 36h64v7c12 6 15 14 15 25v38c0 8-4 13-13 13H76c-9 0-13-5-13-13V68c0-11 3-19 15-25Z"/><path class="s" d="M80 106a12 12 0 1 1 24 0 12 12 0 1 1-24 0ZM106 106a12 12 0 1 1 24 0 12 12 0 1 1-24 0Z"/><path class="l" d="M80 106a12 12 0 1 1 24 0 12 12 0 1 1-24 0ZM106 106a12 12 0 1 1 24 0 12 12 0 1 1-24 0ZM88 102h.1M95 109h.1M96 101h.1M114 103h.1M121 108h.1M74 72c0-8 2-12 8-16"/><path class="p l" d="M74 22h72v14H74Z"/><path class="l" d="M84 22v14M96 22v14M110 22v14M124 22v14M136 22v14"/>',
+  story: '<path class="p l" d="M38 44h104v70H38Z"/><path class="l" d="m38 44 52 40 52-40M38 114l38-41M142 114l-38-41"/><circle class="s" cx="154" cy="66" r="23"/><circle class="l" cx="154" cy="66" r="23"/><path class="l" d="M142 60c2-6 6-9 11-10"/><path class="l b" d="m171 84 21 23"/>',
+};
 
 /* The threads between the two languages */
 function loom(spec) {
@@ -254,13 +265,13 @@ function question(q) {
   const answer = el('div', 'answer'); answer.setAttribute('role', 'status');
   if (q.type === 'choose') {
     const list = el('div', 'options');
-    q.options.forEach(([text, reason], i) => list.append(button(text, '', () => {
+    q.options.forEach(([text, reason], i) => { const pick = button('', '', () => {
       const right = i === q.correct;
       [...list.children].forEach((b, k) => { b.disabled = true; if (k === q.correct) b.classList.add('is-right'); });
       if (!right) list.children[i].classList.add('is-wrong');
       answer.append(el('p', `sign sign--${right ? 'good' : 'bad'}`, right ? 'Correct' : 'Not quite'), el('p', '', reason));
       if (!right) answer.append(el('p', '', `“${q.options[q.correct][0]}” ${q.options[q.correct][1]}`));
-    })));
+    }); pick.append(inMr('span', '', `${letters[i]})`), el('span', '', text)); list.append(pick); });
     box.append(list, answer);
     return box;
   }
@@ -326,24 +337,40 @@ function show(id) {
   main.replaceChildren(); redraw = null;
   top(s.label, at);
   drawPane(s.page);
-  const h = el('h1');
-  if (s.titleMr) { const [before, after] = s.title.split(s.titleMr); h.append(before, inMr('span', '', s.titleMr), after); } else h.textContent = s.title;
-  main.append(h);
+  main.append(heading(s, at));
   if (s.lead) main.append(el('p', 'lead', s.lead));
   if (s.bench) { const b = stage(s.bench); main.append(b.box); b.draw(); }
   if (s.saw) {
-    const both = el('div', 'explain'), a = el('div'), b = el('div');
-    a.append(el('h2', '', 'What changed?'), el('p', '', s.saw)); b.append(inMr('h2', '', 'मराठीत समजून घ्या'), inMr('p', '', s.mr));
-    both.append(a, b); main.append(both);
+    const both = el('div', 'explain');
+    both.append(el('p', '', s.saw), inMr('p', '', s.mr));
+    main.append(section('टिपा', 'Notes'), both);
   }
   if (s.examples) main.append(examples(s.examples));
   if (s.email) main.append(emailTask(s));
   if (s.story) { const story = el('div', 'story'); s.story.forEach((t) => story.append(el('p', '', t))); main.append(story); }
-  if (s.asideMr) { const a = el('div', 'mean'); a.append(inMr('h2', '', s.asideMr[0]), inMr('p', '', s.asideMr[1])); main.append(a); }
+  if (s.asideMr) { const a = el('div', 'gloss'); a.append(inMr('p', '', s.asideMr[1])); main.append(section('टिपा', 'Where’s the joke?'), a); }
+  if (s.ask) main.append(section('स्वाध्याय', 'Exercises'));
   s.ask?.forEach((q) => main.append(question(q)));
   const row = el('div', 'next');
   row.append(button(next ? 'Continue' : 'Finish', 'button', () => { if (s.last) done.add(s.page); if (next) location.hash = next.id; else finish(); }));
   main.append(row);
+}
+
+function heading(s, at) {
+  const box = el('div', 'head'), h = el('h1'), text = el('span'), first = steps.findIndex((x) => x.page === s.page) === at;
+  if (s.titleMr) { const [before, after] = s.title.split(s.titleMr); text.append(before, inMr('span', '', s.titleMr), after); } else text.textContent = s.title;
+  if (first) { box.classList.add('head--box'); h.append(inMr('span', '', `${digits[pages.findIndex((p) => p.id === s.page)]}.`)); }
+  h.append(text);
+  if (first && art[s.page]) box.insertAdjacentHTML('beforeend', `<svg class="art" viewBox="0 0 220 128" aria-hidden="true">${wash}${art[s.page]}</svg>`);
+  box.append(h);
+  return box;
+}
+
+function section(mr, en) {
+  const row = el('div', 'section'), h = inMr('h2', '', mr), note = el('span', '', en), stars = el('i', '', '*'.repeat(90));
+  note.lang = 'en'; stars.setAttribute('aria-hidden', 'true');
+  h.append(note); row.append(h, stars);
+  return row;
 }
 
 function top(label, at) {
@@ -357,17 +384,18 @@ function top(label, at) {
 function drawPane(current) {
   const at = pages.findIndex((p) => p.id === current), list = el('ol', 'steps'), rest = el('ul', 'later');
   pages.forEach((p, i) => {
-    const li = el('li', [done.has(p.id) && 'is-done', i > 0 && done.has(pages[i - 1].id) && (done.has(p.id) || i === at) && 'is-reached'].filter(Boolean).join(' ')), a = el('a');
+    const li = el('li'), a = el('a');
     a.href = `#${p.id}`;
     if (i === at) a.setAttribute('aria-current', 'step');
-    a.innerHTML = `<svg viewBox="0 0 19 19" aria-hidden="true"><circle cx="9.5" cy="9.5" r="8"/>${done.has(p.id) ? '<path d="m5.6 9.8 2.7 2.7 5-5.4"/>' : ''}</svg>`;
     const name = el('span', '', p.menu);
     if (done.has(p.id)) name.append(el('span', 'unseen', ' (done)'));
-    a.append(name); li.append(a); list.append(li);
+    a.append(inMr('i', '', `${digits[i]}.`), name);
+    if (done.has(p.id)) a.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="m2 7.6 3.4 3.4L12 3.4"/></svg>');
+    li.append(a); list.append(li);
   });
   later.forEach(([day, title]) => { const li = el('li'); li.append(el('span', '', day), el('span', '', title)); rest.append(li); });
   const scrolled = pane.scrollTop;
-  pane.replaceChildren(el('p', 'name', 'Roj English'), el('p', '', 'Day 1 of 60'), el('h2', '', 'Today: a, an, the or nothing?'), list, el('h2', '', 'Later this week'), rest);
+  pane.replaceChildren(el('p', 'name', 'Roj English'), el('p', '', 'Day 1 of 60: a, an, the or nothing?'), inMr('h2', '', 'अनुक्रमणिका'), list, el('h2', '', 'Later this week'), rest);
   pane.scrollTop = scrolled;
   $('b', menu).textContent = at < 0 ? 'Day 1: finished' : `Day 1: step ${at + 1} of ${pages.length}`;
   openPane(false);
@@ -392,22 +420,6 @@ function finish() {
 }
 
 addEventListener('hashchange', () => { show(location.hash.slice(1)); scrollTo(0, 0); main.focus({ preventScroll: true }); });
-/* Preview only: try the colour themes */
-const themes = [['hapus', 'Hapus mango'], ['warli', 'Warli wall'], ['evening', 'Evening']], bar = $('.themes');
-function setTheme(name) {
-  document.documentElement.dataset.theme = name;
-  try { sessionStorage.setItem('preview-theme', name); } catch { /* the choice just isn't kept */ }
-  [...bar.children].forEach((b) => b.dataset.name && b.setAttribute('aria-pressed', b.dataset.name === name));
-}
-bar.append(el('span', '', 'Compare colours:'));
-for (const [name, label] of themes) {
-  const b = button('', '', () => setTheme(name)), swatch = el('i');
-  swatch.dataset.theme = name; b.dataset.name = name; b.append(swatch, label); bar.append(b);
-}
-let saved;
-try { saved = sessionStorage.getItem('preview-theme'); } catch { /* start with the first */ }
-setTheme(themes.some(([name]) => name === saved) ? saved : 'hapus');
-
 addEventListener('resize', () => redraw?.());
 show(location.hash.slice(1));
 document.fonts.ready.then(() => redraw?.());

@@ -1,290 +1,203 @@
 /* Roj English, Day 1 preview.
-   One strong colour owns one big area: the ground under the sentence you are working on.
-   Everything else is quiet. Marathi always has its own colour. Three themes to choose from;
-   the one that is chosen stays and the others go. */
+   Set like a lesson in an old Marathi school reader, for grown-ups. Those books were printed in two inks:
+   a warm brown-black, and one soft tint brushed loosely behind the drawings. So is this page.
+   Serif = the language being studied. System sans = the teacher talking. */
 
-/* Hapus mango: the sentence sits on ripe mango orange; the ink is mango-leaf green. */
-:root, [data-theme="hapus"] {
-  --paper: #f8faf6;
-  --surface: #ffffff;
-  --ink: #12352a;
-  --ink-soft: #4d6259;
-  --line: #d6dfd8;
-  --control: #7f9489;
-  --marathi: #9c1250;
-  --marathi-wash: #fbeaf1;
-  --stage: #ffa733;
-  --on-stage: #12352a;
-  --on-stage-soft: #3f3a1c;
-  --on-stage-marathi: #860a40;
-  --stage-control: #7a5410;
-  --thread: #7a5410;
-  --thread-key: #a01252;
-  --tile: #ffffff;
-  --on-tile: #12352a;
-  --pick: #12352a;
-  --on-pick: #ffffff;
-  --progress: #d47000;
-  --here: #fff0d9;
-  --action: #12352a;
-  --on-action: #ffffff;
-  --good: #1b6e3a;
-  --good-wash: #e3f3e6;
-  --good-mark: #c9e8d0;
-  --on-good-mark: #14532b;
+@font-face { font-family: "Tiro Latin"; src: url("../fonts/tiro-latin.woff") format("woff"); font-display: swap; }
+@font-face { font-family: "Noto Serif Deva"; src: url("../fonts/noto-serif-devanagari.woff") format("woff"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --paper: #fbfaf7;
+  --index: #f4f2ed;
+  --ink: #2a2420;
+  --quiet: #665d55;
+  --line: #e2ddd4;
+  --control: #8f867c;
+  --thread: #8f867c;
+  /* the second ink */
+  --wash: #faf0df;
+  --tint: #f4d7a8;
+  --spot: #c9771a;
+  --spot-text: #8f4a0c;
+  --good: #2b7549;
+  --good-wash: #e9f2eb;
   --bad: #b3261e;
-  --bad-wash: #fdebe9;
-  --bad-mark: #f8cfcb;
-  --on-bad-mark: #8a1a14;
-}
-
-/* Warli wall: a geru wall, with the threads drawn on it in pale lines and one spot of turmeric. */
-[data-theme="warli"] {
-  --paper: #faf9f9;
-  --surface: #ffffff;
-  --ink: #33190f;
-  --ink-soft: #6b5850;
-  --line: #e4dcd8;
-  --control: #9b8880;
-  --marathi: #a63a0c;
-  --marathi-wash: #fcede5;
-  --stage: #b3400e;
-  --on-stage: #ffffff;
-  --on-stage-soft: #ffe9dc;
-  --on-stage-marathi: #ffe6a0;
-  --stage-control: #ffd9c4;
-  --thread: #ffd9c4;
-  --thread-key: #ffc93c;
-  --tile: #ffc93c;
-  --on-tile: #33190f;
-  --pick: #ffffff;
-  --on-pick: #33190f;
-  --progress: #b3400e;
-  --here: #fcede5;
-  --action: #33190f;
-  --on-action: #ffffff;
-  --good: #1b6e3a;
-  --good-wash: #e3f3e6;
-  --good-mark: #c9e8d0;
-  --on-good-mark: #14532b;
-  --bad: #a80f45;
-  --bad-wash: #fdeaf0;
-  --bad-mark: #f8cbd9;
-  --on-bad-mark: #7d0a33;
-}
-
-/* Evening: the navy from the earlier look, with one orange light in it. */
-[data-theme="evening"] {
-  --paper: #f5f8fd;
-  --surface: #ffffff;
-  --ink: #1d2b72;
-  --ink-soft: #4c5787;
-  --line: #d5def0;
-  --control: #8490bd;
-  --marathi: #a01558;
-  --marathi-wash: #fbe9f2;
-  --stage: #1b2766;
-  --on-stage: #ffffff;
-  --on-stage-soft: #c9d2f5;
-  --on-stage-marathi: #ffb0cd;
-  --stage-control: #8d9be0;
-  --thread: #7f8fd6;
-  --thread-key: #ff8f2e;
-  --tile: #ff8f2e;
-  --on-tile: #161f52;
-  --pick: #ffffff;
-  --on-pick: #1b2766;
-  --progress: #e8720c;
-  --here: #ffeedd;
-  --action: #1d2b72;
-  --on-action: #ffffff;
-  --good: #17694a;
-  --good-wash: #e2f4ea;
-  --good-mark: #c6e8d5;
-  --on-good-mark: #0f5038;
-  --bad: #ac1f2d;
-  --bad-wash: #fdebec;
-  --bad-mark: #f6c6cb;
-  --on-bad-mark: #8a1522;
+  --bad-wash: #f9eae7;
+  --book: "Tiro Latin", "Noto Serif Deva", Georgia, serif;
+  --teach: system-ui, "Segoe UI", "Noto Sans Devanagari", "Nirmala UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font: 400 17px/1.6 system-ui, "Segoe UI", "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", sans-serif;
-}
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.65 var(--teach); }
 h1, h2, h3, p, ul, ol, blockquote, fieldset { margin: 0; padding: 0; border: 0; }
 ul, ol { list-style: none; }
 button, select, input, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
-:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-[lang="mr"] { color: var(--marathi); }
-
-/* Where you are in the course: the day's steps on one thread, then the rest of the week */
-#menu { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 2; width: 100%; min-height: 52px; padding: 6px 16px; border: 0; border-bottom: 2px solid var(--line); background: var(--surface); text-align: left; }
-#menu span { text-decoration: underline; text-underline-offset: 4px; }
-aside { display: none; padding: 20px 16px 28px; background: var(--surface); border-bottom: 2px solid var(--line); }
-aside.is-open { display: block; }
-aside p.name { color: var(--ink); font-size: 21px; font-weight: 700; line-height: 1.3; }
-aside h2 { margin-top: 14px; font-size: 16px; }
-aside p:not(.name) { color: var(--ink-soft); font-size: 15px; line-height: 1.45; }
-.steps { margin: 10px 0 0 -6px; isolation: isolate; }
-.steps li { position: relative; }
-.steps li + li::before { content: ""; position: absolute; left: 14px; top: -50%; height: 100%; width: 3px; background: var(--line); z-index: 1; }
-.steps li.is-reached::before { background: var(--progress); }
-.steps a { display: grid; grid-template-columns: 19px 1fr; gap: 10px; align-items: center; min-height: 46px; padding: 5px 8px 5px 6px; border-radius: 8px; color: var(--ink); font-size: 15.5px; line-height: 1.3; text-decoration: none; }
-.steps a:hover { text-decoration: underline; text-underline-offset: 3px; }
-.steps svg { position: relative; z-index: 2; width: 19px; height: 19px; fill: var(--surface); stroke: var(--control); stroke-width: 3; }
-.steps .is-done svg { fill: var(--progress); stroke: var(--progress); }
-.steps .is-done svg path { fill: none; stroke: var(--surface); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.steps [aria-current] { background: var(--here); font-weight: 700; }
-.steps [aria-current] svg circle { stroke: var(--progress); }
-.later { margin-top: 6px; }
-.later li { display: grid; grid-template-columns: 50px 1fr; padding: 6px 0; color: var(--ink-soft); font-size: 15px; line-height: 1.4; }
+:focus-visible { outline: 2px solid var(--spot-text); outline-offset: 3px; }
+[lang="mr"] { font-family: "Noto Serif Deva", serif; }
 .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
+/* The contents page of the book, always open beside the lesson */
+#menu { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 2; width: 100%; min-height: 50px; padding: 6px 18px; border: 0; border-bottom: 1px solid var(--line); background: var(--index); text-align: left; }
+#menu b { font-weight: 600; }
+#menu span { text-decoration: underline; text-underline-offset: 4px; }
+aside { display: none; padding: 22px 18px 30px; border-bottom: 1px solid var(--line); background: var(--index); }
+aside.is-open { display: block; }
+aside .name { font: 400 26px/1.2 var(--book); }
+aside p:not(.name) { color: var(--quiet); font-size: 15px; }
+aside h2 { margin: 22px 0 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 15.5px; font-weight: 600; }
+aside h2[lang="mr"] { font-size: 18px; }
+.steps a { display: grid; grid-template-columns: 24px 1fr 16px; gap: 6px; align-items: baseline; min-height: 40px; padding: 8px 8px 7px; margin: 0 -8px; border-radius: 4px; color: inherit; font-size: 15.5px; line-height: 1.4; text-decoration: none; }
+.steps a:hover { background: #eae6de; }
+.steps [aria-current], .steps [aria-current]:hover { background: var(--tint); font-weight: 600; }
+.steps i { font-style: normal; }
+.steps svg { align-self: center; width: 14px; height: 14px; fill: none; stroke: var(--spot-text); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.later li { display: grid; grid-template-columns: 52px 1fr; padding: 6px 0; color: var(--quiet); font-size: 15px; line-height: 1.4; }
+
 @media (min-width: 600px) {
-  body { display: grid; grid-template-columns: clamp(204px, 24vw, 290px) minmax(0, 1fr); }
+  body { display: grid; grid-template-columns: clamp(204px, 24vw, 292px) minmax(0, 1fr); }
   #menu { display: none; }
-  aside { display: block; position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 24px 12px 28px 16px; border: 0; border-right: 2px solid var(--line); }
+  aside { display: block; position: sticky; top: 0; height: 100vh; overflow-y: auto; border: 0; border-right: 1px solid var(--line); scrollbar-width: thin; }
 }
 
 .page { container-type: inline-size; min-width: 0; }
-main { max-width: 1000px; margin: 0 auto; padding: 14px 16px 40px; }
+main { max-width: 940px; margin: 0 auto; padding: 14px 18px 48px; }
 main:focus { outline: 0; }
-
-/* Where you are */
-.top { display: flex; justify-content: space-between; align-items: center; min-height: 44px; }
+.top { display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: var(--quiet); font-size: 15px; }
 .link { min-height: 44px; padding: 0 4px; border: 0; background: none; text-decoration: underline; text-underline-offset: 4px; }
-.bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
-.bar i { display: block; height: 100%; background: var(--progress); }
+.bar { height: 3px; background: var(--line); }
+.bar i { display: block; height: 100%; background: var(--spot); }
 
-h1 { margin-top: 22px; font-size: 28px; line-height: 1.32; font-weight: 700; text-wrap: balance; }
-h2 { font-size: 19px; line-height: 1.45; font-weight: 700; }
-.lead { max-width: 62ch; margin-top: 10px; }
+/* Lesson title: a number and a name in a tinted box, with a drawing in two inks */
+.head { display: grid; gap: 14px; margin-top: 22px; }
+.art { width: 132px; height: auto; overflow: visible; }
+.art .w { fill: var(--tint); opacity: .75; }
+.art .s { fill: #e9ae5c; }
+.art .p { fill: var(--paper); }
+.art .l { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.art .b { stroke-width: 5; }
+h1 { font: 400 29px/1.28 var(--book); text-wrap: balance; }
+h1 [lang="mr"] { font-weight: 500; font-size: .94em; }
+.head--box h1 { display: grid; grid-template-columns: auto 1fr; gap: .45em; justify-self: start; padding: 12px 18px 13px; border: 1px solid var(--tint); background: var(--wash); }
+.lead { max-width: 62ch; margin-top: 14px; }
 
-/* The stage: situation, sentence, your word, what it did */
-/* The coloured ground: every sentence you work on sits on it */
-.stage__ground, .quote, .email { border-radius: 14px; background: var(--stage); color: var(--on-stage); }
-.stage__ground :focus-visible, .email :focus-visible { outline-color: var(--on-stage); }
-.stage__ground [lang="mr"], .quote[lang="mr"] { color: var(--on-stage-marathi); }
-.stage { margin-top: 24px; }
-.stage__ground { padding: 18px 16px 20px; }
-.dial legend { padding: 0; margin-bottom: 6px; color: var(--on-stage-soft); font-size: 15px; }
+/* The sentence, and what you can change in it */
+.stage { margin-top: 22px; }
+.stage__ground { padding: 18px 0 20px; border-block: 1px solid var(--line); }
+.dial legend { padding: 0; margin-bottom: 6px; color: var(--quiet); font-size: 15px; }
 .dial div { display: flex; flex-wrap: wrap; gap: 8px; }
-.dial button { min-height: 44px; padding: 6px 16px; border: 2px solid var(--stage-control); border-radius: 22px; background: transparent; line-height: 1.35; text-align: left; }
-.dial button[aria-pressed="true"] { border-color: var(--pick); background: var(--pick); color: var(--on-pick); }
+.dial button { min-height: 44px; padding: 6px 14px; border: 1px solid var(--control); border-radius: 5px; background: none; font-size: 16px; line-height: 1.35; text-align: left; }
+.dial button:hover { background: var(--wash); }
+.dial button[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: var(--wash); font-weight: 600; }
+.dial--word { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.dial--word legend { float: left; margin: 0; }
+.dial--word button { min-width: 56px; font: 400 20px/1.3 var(--book); text-align: center; }
+.dial--word button[aria-pressed="true"] { background: var(--tint); font-weight: 400; }
 
-.loom { position: relative; margin: 22px 0 14px; }
-.loom__row { display: flex; justify-content: space-between; gap: 6px; white-space: nowrap; font-size: clamp(17px, 5cqi, 38px); font-weight: 600; line-height: 1.5; }
-.loom__gap { height: clamp(62px, 13cqi, 124px); }
+.loom { position: relative; margin: 20px 0 16px; }
+.loom__row { display: flex; justify-content: space-between; gap: 6px; white-space: nowrap; font: 400 clamp(17px, 5.1cqi, 38px)/1.5 var(--book); }
+.loom__row[lang="mr"] { font-weight: 500; font-size: clamp(16px, 4.7cqi, 34px); }
+.loom__gap { height: clamp(58px, 12cqi, 104px); }
 .loom svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
-.loom path { fill: none; stroke: var(--thread); stroke-width: 2; stroke-linecap: round; }
-.loom path.is-key { stroke: var(--thread-key); stroke-width: 6; }
-.loom__pick { margin: 0 -.05em; padding: 0 .3em; border-radius: .25em; background: var(--tile); color: var(--on-tile); }
-.loom__pick--none { border: 2px dashed var(--stage-control); background: none; color: var(--on-stage-soft); font-size: .62em; font-weight: 400; line-height: 2; align-self: center; }
-.line { margin: 34px 0 26px; font-size: clamp(25px, 5.4cqi, 46px); font-weight: 700; line-height: 1.35; text-wrap: balance; }
-.line mark { padding: 0 .22em; border-radius: .22em; background: var(--tile); color: var(--on-tile); }
+.loom path { fill: none; stroke: var(--thread); stroke-width: 1.5; stroke-linecap: round; }
+.loom path.is-key { stroke: var(--spot); stroke-width: 3.5; }
+/* the tint is printed a little off its word, as it was in the books */
+.loom__pick, .line mark { position: relative; isolation: isolate; padding: 0 .16em; background: none; color: inherit; }
+.loom__pick::before, .line mark::before { content: ""; position: absolute; z-index: -1; inset: .1em -.12em -.02em .02em; border-radius: 46% 54% 38% 62% / 58% 44% 56% 42%; background: var(--tint); }
+.loom__pick--none { color: var(--quiet); font: italic 400 .62em/2.4 var(--teach); align-self: center; }
+.line { margin: 26px 0 22px; font: 400 clamp(26px, 5.4cqi, 44px)/1.35 var(--book); text-wrap: balance; }
 @media (prefers-reduced-motion: no-preference) {
   .loom path { stroke-dasharray: 1; animation: draw .5s ease-out both; }
   @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 }
+.people { display: flex; align-items: flex-end; gap: 9px; margin-top: 16px; }
+.people svg { width: 26px; height: 37px; overflow: visible; fill: var(--ink); stroke: var(--ink); stroke-width: 1.6; }
+.people .is-out { fill: none; stroke: var(--control); stroke-dasharray: 4 3; }
 
-/* Your word sits right under the sentence, on the same tile */
-.dial--word { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
-.dial--word legend { float: left; margin: 0; }
-.dial--word button { min-width: 60px; border-radius: 8px; font-size: 19px; font-weight: 600; text-align: center; }
-.dial--word button[aria-pressed="true"] { border-color: var(--tile); background: var(--tile); color: var(--on-tile); }
-
-.effect { display: grid; gap: 14px; margin-top: 24px; }
-.reply { position: relative; padding: 16px 20px 18px; border-radius: 18px 18px 18px 4px; background: var(--surface); border: 2px solid var(--line); }
-.reply p:first-child, .mean p:first-child { font-size: 15px; color: var(--ink-soft); }
-.reply blockquote { font-size: 21px; font-weight: 600; line-height: 1.4; }
-.reply .sign, .reply .plain { margin-top: 6px; }
-.mean { padding: 16px 20px 18px; border-radius: 10px; background: var(--marathi-wash); }
-.mean [lang="mr"] { font-size: 19px; line-height: 1.6; }
-.sign { font-weight: 700; }
+.effect { display: grid; gap: 16px; padding: 18px 0 0; }
+.reply p:first-child, .mean p:first-child { color: var(--quiet); font-size: 15px; }
+.reply blockquote { font: 400 23px/1.4 var(--book); }
+.sign { margin-top: 4px; font-weight: 600; }
 .sign--good { color: var(--good); }
 .sign--bad { color: var(--bad); }
+.plain { margin-top: 4px; }
+.mean [lang="mr"] { font-size: 21px; font-weight: 500; line-height: 1.6; }
 
-.people { display: flex; align-items: flex-end; gap: 10px; margin-top: 18px; }
-.people svg { width: 30px; height: 42px; overflow: visible; fill: var(--on-stage); stroke: var(--on-stage); stroke-width: 2; }
-.people .is-out { fill: none; stroke-dasharray: 4 3; }
+/* टिपा and स्वाध्याय, with the row of stars */
+.section { display: flex; align-items: baseline; gap: 10px; margin-top: 38px; }
+.section h2 { font-size: 20px; font-weight: 600; line-height: 1.5; }
+.section h2 span { margin-left: 6px; color: var(--quiet); font: 400 15px/1.5 var(--teach); }
+.section i { flex: 1; height: 1.1em; overflow: hidden; color: var(--spot); font: 400 16px/1.5 var(--book); letter-spacing: .42em; word-break: break-all; opacity: .7; }
+.explain { display: grid; gap: 14px; margin-top: 6px; }
+.explain [lang="mr"] { font-size: 18.5px; line-height: 1.8; }
 
-.explain { display: grid; gap: 20px; margin-top: 30px; }
-.explain [lang="mr"] { font-size: 18px; line-height: 1.7; }
-
-/* Examples */
-.examples { margin-top: 18px; border-top: 1px solid var(--line); }
+.examples { margin-top: 20px; border-top: 1px solid var(--line); }
 .examples li { display: grid; grid-template-columns: 1fr auto; gap: 0 14px; align-items: center; padding: 15px 0; border-bottom: 1px solid var(--line); }
-.examples .en { font-size: 19px; font-weight: 600; line-height: 1.45; }
-.examples .note { grid-column: 1; }
-.examples [lang="mr"] { grid-column: 1; font-size: 18px; }
-.hear { grid-column: 2; grid-row: 1 / span 3; min-width: 68px; min-height: 44px; padding: 0 12px; border: 2px solid var(--control); border-radius: 22px; background: var(--surface); font-size: 15px; }
+.examples .en { font: 400 21px/1.4 var(--book); }
+.examples .note { grid-column: 1; color: var(--quiet); font-size: 16px; }
+.examples [lang="mr"] { grid-column: 1; font-size: 17px; line-height: 1.7; }
+.hear { grid-column: 2; grid-row: 1 / span 3; min-width: 66px; min-height: 44px; padding: 0 12px; border: 1px solid var(--control); border-radius: 5px; background: none; font-size: 15px; }
+.hear:hover { background: var(--wash); }
 
-/* Questions */
-.ask { margin-top: 30px; }
-.ask + .ask { padding-top: 28px; border-top: 1px solid var(--line); }
-.quote { margin-top: 12px; padding: 16px 20px; font-size: 22px; font-weight: 600; line-height: 1.5; }
-.options { display: grid; gap: 10px; margin-top: 14px; }
-.options button { min-height: 54px; padding: 11px 16px; border: 2px solid var(--control); border-radius: 8px; background: var(--surface); font-size: 18px; line-height: 1.45; text-align: left; }
-.options button:hover:enabled { border-color: var(--ink); }
+/* Exercises */
+.ask { margin-top: 14px; }
+.ask + .ask { margin-top: 30px; }
+.ask h2 { font-size: 17px; font-weight: 600; line-height: 1.5; }
+.quote { margin-top: 4px; font: 400 23px/1.45 var(--book); }
+.quote[lang="mr"] { font: 500 21px/1.6 "Noto Serif Deva", serif; }
+.options { display: grid; margin-top: 10px; border-top: 1px solid var(--line); }
+.options button { display: grid; grid-template-columns: 34px 1fr; align-items: baseline; min-height: 54px; padding: 11px 10px; border: 0; border-bottom: 1px solid var(--line); background: none; font: 400 20px/1.45 var(--book); text-align: left; }
+.options button:hover:enabled { background: var(--wash); }
 .options button:disabled { cursor: default; color: inherit; }
-.options .is-right { border-color: var(--good); background: var(--good-wash); }
-.options .is-wrong { border-color: var(--bad); background: var(--bad-wash); }
-.write { display: grid; gap: 10px; margin-top: 14px; }
-.write input, .write textarea { width: 100%; min-height: 56px; padding: 12px 14px; border: 2px solid var(--control); border-radius: 8px; background: var(--surface); font-size: 19px; }
-.write textarea { min-height: 150px; line-height: 1.5; resize: vertical; }
-.button { min-height: 54px; padding: 10px 28px; border: 2px solid var(--action); border-radius: 10px; background: var(--surface); color: var(--ink); font-size: 18px; font-weight: 700; }
-.button:disabled { border-color: var(--line); background: transparent; color: var(--ink-soft); cursor: default; }
-.answer { display: grid; gap: 8px; margin-top: 14px; }
+.options .is-right { background: var(--good-wash); box-shadow: inset 3px 0 var(--good); }
+.options .is-wrong { background: var(--bad-wash); box-shadow: inset 3px 0 var(--bad); }
+.write { display: grid; gap: 10px; margin-top: 12px; }
+.write input, .write textarea { width: 100%; min-height: 52px; padding: 10px 14px; border: 1px solid var(--control); border-radius: 5px; background: #fff; font: 400 20px/1.45 var(--book); }
+.write textarea { min-height: 160px; resize: vertical; }
+.button { min-height: 50px; padding: 9px 24px; border: 1px solid var(--ink); border-radius: 6px; background: none; font-weight: 600; }
+.button:hover:enabled { background: var(--wash); }
+.button:disabled { border-color: var(--line); color: var(--quiet); cursor: default; }
+.answer { display: grid; gap: 7px; margin-top: 14px; }
 .answer:empty { display: none; }
-.answer .words { font-size: 20px; }
-.answer .words span { color: var(--ink-soft); font-size: 15px; }
-.answer del { padding: 0 .2em; border-radius: 3px; background: var(--bad-mark); color: var(--on-bad-mark); font-weight: 700; text-decoration-thickness: 1px; }
-.answer ins { padding: 0 .2em; border-radius: 3px; background: var(--good-mark); color: var(--on-good-mark); font-weight: 700; text-decoration: none; }
+.answer .words { font: 400 21px/1.5 var(--book); }
+.answer .words span { color: var(--quiet); font: 400 15px/1.5 var(--teach); }
+.answer del { padding: 0 .18em; background: #f4d3cd; color: #861a13; text-decoration-thickness: 1px; }
+.answer ins { padding: 0 .18em; background: #cfe5d6; color: #17502f; text-decoration: none; }
 .answer ul { display: grid; gap: 4px; padding-left: 20px; list-style: disc; }
 
-.email { margin-top: 24px; padding: 18px 20px; font-size: 20px; line-height: 2.5; }
-.email select { min-height: 44px; margin: 0 2px; padding: 2px 6px; border: 2px solid var(--surface); border-radius: 8px; background: var(--surface); color: var(--ink); font-weight: 600; }
+.email { margin-top: 22px; padding: 16px 0; border-block: 1px solid var(--line); font: 400 21px/2.5 var(--book); }
+.email select { min-height: 44px; margin: 0 2px; padding: 2px 6px; border: 1px solid var(--control); border-radius: 5px; background: var(--wash); }
 .email select.is-right { border-color: var(--good); background: var(--good-wash); }
 .email select.is-wrong { border-color: var(--bad); background: var(--bad-wash); }
-.email + .button { margin-top: 16px; }
+.email + .button { margin-top: 18px; }
 
-.story { display: grid; gap: 14px; max-width: 60ch; margin-top: 18px; font-size: 19px; line-height: 1.65; }
-.story + .mean { margin-top: 24px; max-width: 760px; }
-.mean h2 { font-size: 17px; }
+.story { display: grid; gap: 14px; max-width: 58ch; margin-top: 20px; font: 400 20px/1.65 var(--book); }
+.gloss { max-width: 760px; margin-top: 6px; }
+.gloss [lang="mr"] { font-size: 17.5px; line-height: 1.8; }
 
-.next { margin-top: 34px; }
-.next .button { width: 100%; background: var(--action); color: var(--on-action); }
-.next .button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.next { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); }
+.next .button { width: 100%; background: var(--ink); color: #fff; }
+.next .button:hover { background: #000; }
 
-@container (min-width: 680px) {
-  main { padding: 26px 40px 64px; }
-  h1 { margin-top: 34px; font-size: 42px; line-height: 1.2; max-width: 20ch; }
-  .lead { font-size: 19px; }
-  .stage { margin-top: 32px; }
-  .stage__ground { padding: 26px 32px 28px; }
-  .loom { margin: 30px 0 22px; }
-  .effect { grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: start; }
-  .reply blockquote { font-size: 25px; }
-  .explain { grid-template-columns: 1.3fr 1fr; gap: 20px; }
-  .explain > * { padding-right: 20px; }
-  .examples { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+@container (min-width: 660px) {
+  main { padding: 26px 44px 72px; }
+  .head { grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end; margin-top: 30px; }
+  .art { grid-column: 2; grid-row: 1; width: 190px; }
+  h1 { font-size: 38px; line-height: 1.22; }
+  .head--box h1 { padding: 16px 26px 18px 22px; align-self: center; }
+  .lead { font-size: 18.5px; margin-top: 20px; }
+  .stage__ground { padding: 24px 0 26px; }
+  .loom { margin: 26px 0 22px; }
+  .effect, .explain { grid-template-columns: 1.25fr 1fr; gap: 44px; }
+  .reply blockquote { font-size: 27px; }
+  .mean [lang="mr"] { font-size: 23px; }
+  .examples { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; }
   .examples li { align-content: start; }
   .write { grid-template-columns: 1fr auto; }
   .write textarea { grid-column: 1 / -1; }
   .write textarea + .button { justify-self: start; }
   .ask { max-width: 760px; }
-  .email { padding: 24px 32px; font-size: 22px; }
-  .next .button { width: auto; min-width: 240px; }
+  .email { font-size: 23px; }
+  .next .button { width: auto; min-width: 220px; }
 }
-
-/* Preview only: lets you compare the themes */
-.themes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 10px 16px; border-bottom: 1px solid var(--line); background: var(--surface); font-size: 15px; }
-.themes button { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 14px 4px 8px; border: 2px solid var(--line); border-radius: 8px; background: none; }
-.themes button[aria-pressed="true"] { border-color: var(--ink); font-weight: 700; }
-.themes i { width: 26px; height: 26px; border-radius: 5px; background: linear-gradient(90deg, var(--stage) 0 50%, var(--ink) 50% 75%, var(--marathi) 75%); }
