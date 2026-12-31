@@ -1,6 +1,6 @@
 # Chapter 1 test (outline)
 
-← [Lesson plan](2026-12-31-lesson-plan.md) · **Status:** waiting for the user's yes (Part 3 added 2026-12-31, after the user said three ways belong after a set of lessons). Nothing is built yet.
+← [Lesson plan](2026-12-31-lesson-plan.md) · **Status:** approved and built 2026-12-31 as `lessons/1-4.json`. Two small changes: the example message is a little shorter, to keep to its own 80 words, and the reason under each question is new.
 
 **What it's for:** to show learners which steps they can use without help, and which are worth another look. Not a mark or a level.
 **The small world:** Rohan, Aisha and their friends are planning a weekend in Alibag.

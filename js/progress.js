@@ -25,6 +25,12 @@ export function recordAnswer(state, id, correct, { review, today }) {
   return { ...state, mistakes: [...others, { id, step, due: addDays(today, WAITS[step]) }] };
 }
 
+// Asks something once more on a chosen day, even if it was right. A missed one is already coming back on its own days.
+export function comeBack(state, ids, due) {
+  const waiting = new Set(state.mistakes.map((item) => item.id));
+  return { ...state, mistakes: [...state.mistakes, ...ids.filter((id) => !waiting.has(id)).map((id) => ({ id, step: WAITS.length - 1, due }))] };
+}
+
 export function dueMistakes(state, today, limit = 6) {
   return state.mistakes
     .filter((item) => item.due <= today)

@@ -15,7 +15,8 @@
 // Shows any lesson: lesson.html?lesson=1-2. The words live in lessons/*.json; marking and revision dates use the app's real code.
 import { drawing, scene } from '../js/art.js';
 import { mark } from '../js/marking.js';
-import { addDays, addDispute, localDate, recordAnswer } from '../js/progress.js';
+import { nextSteps, ownTurn, threeWays } from '../js/chapter-test.js';
+import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/progress.js';
 import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
 import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
@@ -24,7 +25,7 @@ const ids = lessons.map((l) => l.id), today = localDate(), tomorrow = addDays(to
 const asked = new URLSearchParams(location.search).get('lesson'), here = ids.includes(asked) ? asked : ids[0];
 const load = async (id) => (await fetch(`../lessons/${id}.json`)).json();
 const lesson = await load(here), number = lessonNumber(here);
-const { ideas, revision } = lesson;
+const { ideas = [], revision = { recall: [], fresh: [] } } = lesson, isTest = lesson.kind === 'test'; // a chapter ends with a test
 document.title = `Arthaat: ${lesson.title}`;
 
 /* ---------- what the learner has done, lesson by lesson ---------- */
@@ -38,9 +39,9 @@ const progress = (id = here) => everyone()[id];
 const keep = (state, id = here) => { if (rehearsal) rehearsal[id] = state; else { stores[id].progress = state; save(id); } };
 const revisionDay = () => (rehearsal ? tomorrow : today);
 // Old mistakes can come from any lesson, so keep every lesson that has some at hand.
-const exercises = (l) => [...l.test, ...l.ideas.flatMap((i) => i.try), ...l.read.ask, ...l.words.ask, ...l.revision.fresh, ...l.revision.recall];
+const exercises = (l) => l.questions ?? [...l.test, ...l.ideas.flatMap((i) => i.try), ...l.read.ask, ...l.words.ask, ...l.revision.fresh, ...l.revision.recall];
 const known = new Map([[here, lesson]]);
-await Promise.all(ids.filter((id) => id !== here && stores[id].progress.mistakes.length).map(async (id) => { try { known.set(id, await load(id)); } catch { /* offline: leave its mistakes for another day */ } }));
+await Promise.all(ids.filter((id) => id !== here && (stores[id].progress.mistakes.length || (isTest && id.startsWith(`${lesson.chapter}-`)))).map(async (id) => { try { known.set(id, await load(id)); } catch { /* offline: leave its mistakes for another day */ } }));
 const find = ({ lesson: from, id }) => { const l = known.get(from); return l && exercises(l).find((x) => x.id === id); };
 
 /* ---------- small helpers ---------- */
@@ -114,6 +115,7 @@ function question(q, { review = false, from = here, after = () => {} } = {}) {
   const box = el('section', 'ask'), answer = el('div', 'answer');
   let first = true;
   const record = (correct) => { if (!first) return; first = false; keep(recordAnswer(progress(from), q.id, correct, { review, today: revisionDay() }), from); after(correct); };
+  record.accept = () => after(true); // “Mine is also correct”
   answer.setAttribute('role', 'status');
   box.append(el('h2', '', q.ask));
   if (q.quote) box.append(q.quoteMr ? inMr('p', 'quote', q.quote) : el('p', 'quote', q.quote));
@@ -179,6 +181,7 @@ function typed(q, answer, record, from) {
     if (!r.correct) answer.append(button('Mine is also correct', 'link', () => {
       const p = progress(from);
       keep(addDispute({ ...p, mistakes: p.mistakes.filter((m) => m.id !== q.id) }, q.id, mine, revisionDay()), from);
+      record.accept();
       answer.replaceChildren(el('p', 'sign sign--good', 'Counted as correct'), el('p', '', 'It won’t come back in your revision.'));
     }));
   };
@@ -214,22 +217,23 @@ function checklist(items) {
 function writing(w) {
   const box = el('div'), pick = el('fieldset', 'dial'), row = el('div'), task = el('p', 'task'), form = el('form', 'write'), area = el('textarea'), check = el('button', 'button', 'See an example'), after = el('div', 'answer');
   let now = w.versions[0];
+  const count = el('p', 'note'), tell = () => { const n = area.value.split(/\s+/).filter(Boolean).length; count.textContent = n ? plural(n, 'word') : ''; };
   const use = (v) => {
     now = v; task.textContent = v.task; after.replaceChildren();
-    area.value = store.drafts[v.name] ?? ''; check.disabled = !area.value.trim();
+    area.value = store.drafts[v.name] ?? ''; check.disabled = !area.value.trim(); if (isTest) tell();
     [...row.children].forEach((b) => b.setAttribute('aria-pressed', b.textContent === v.name));
   };
   pick.append(el('legend', '', 'Your situation'), row);
   w.versions.forEach((v) => row.append(button(v.name, '', () => use(v))));
   area.setAttribute('aria-label', 'Your sentences'); area.rows = 6; area.lang = 'en';
-  area.oninput = () => { check.disabled = !area.value.trim(); store.drafts[now.name] = area.value; save(); };
-  form.append(area, check);
+  area.oninput = () => { check.disabled = !area.value.trim(); store.drafts[now.name] = area.value; save(); if (isTest) tell(); };
+  form.append(area, ...(isTest ? [count] : []), check);
   form.onsubmit = (event) => {
     event.preventDefault();
     const model = el('div', now.model[0].startsWith('Subject') ? 'letter' : 'letter letter--plain'); now.model.forEach((t) => model.append(el('p', '', t)));
     after.replaceChildren(el('h2', '', 'One example'), model, checklist(w.checks));
   };
-  box.append(pick, task, section('आधी विचार करा', 'Plan it'), planList(w.plan), section('आता लिहा', 'Write it'), form, after);
+  box.append(...(w.versions.length > 1 ? [pick] : []), task, section('आधी विचार करा', 'Plan it'), planList(w.plan), section('आता लिहा', 'Write it'), form, after);
   use(now);
   return box;
 }
@@ -270,11 +274,35 @@ function speaking(s) {
 }
 
 /* ---------- the pages ---------- */
-const pages = [
+const pages = isTest ? [
+  { id: 'goal', menu: lesson.goal.menu }, { id: 'questions', menu: 'Ten questions' }, { id: 'write', menu: lesson.write.menu }, { id: 'ways', menu: lesson.ways.menu }, { id: 'result', menu: lesson.result.menu },
+] : [
   { id: 'goal', menu: lesson.goal.menu }, ...ideas.map(({ id, menu }) => ({ id, menu })),
   { id: 'read', menu: lesson.read.menu }, { id: 'words', menu: lesson.words.menu }, { id: 'write', menu: lesson.write.menu }, ...(lesson.speak ? [{ id: 'speak', menu: lesson.speak.menu }] : []), { id: 'check', menu: 'Check yourself' }, { id: 'minute', menu: 'In one minute' },
 ];
-const lessonSteps = [
+// The chapter test: ten questions, a real message, one thought three ways, and what to do next.
+const asQuestion = (id) => question(lesson.questions.find((q) => q.id === id), { after: (correct) => { (store.results ??= {})[id] = correct; save(); } });
+const testSteps = () => [
+  { id: 'goal', page: 'goal', scene: lesson.goal.scene, label: 'Before you start', title: `${number}. ${lesson.title}`, titleMr: lesson.titleMr, lead: lesson.goal.lead, last: true, body: testGoal },
+  ...lesson.screens.map((s, i) => ({ id: s.id, page: 'questions', art: 'clip', label: 'Say it', title: s.title, lead: s.lead, last: i === lesson.screens.length - 1, body: () => s.questions.map(asQuestion) })),
+  { ...lesson.write, id: 'write', page: 'write', label: 'Write', last: true, body: () => [writing(lesson.write)] },
+  { id: 'ways', page: 'ways', art: lesson.ways.art, label: 'Choose', title: lesson.ways.title, lead: lesson.ways.lead, body: () => lesson.ways.list.map(threeWays) },
+  { id: 'own', page: 'ways', label: 'Your turn', title: lesson.ways.own.title, lead: lesson.ways.own.lead, last: true, body: () => [ownTurn(lesson.ways.own, store.drafts, save), takeaway(lesson.ways.own.takeaway)] },
+  { id: 'result', page: 'result', art: 'flag', label: 'What to do next', title: lesson.result.title, last: true, body: testResult },
+];
+function testGoal() {
+  const list = el('ol', 'hour'), early = el('p', 'notice', lesson.goal.early);
+  for (const [en, mr, time] of lesson.goal.parts) { const li = el('li'), t = el('div'); t.append(el('p', 'hour__what', en), inMr('p', '', mr)); li.append(el('b', '', time), t); list.append(li); }
+  return [inMr('p', 'lead', lesson.goal.mr), section('यात काय आहे', 'What’s in it'), list, early];
+}
+function testResult() {
+  const chapter = [...known.values()].filter((l) => l.chapter === lesson.chapter && !l.kind), names = {}, order = [];
+  for (const l of chapter.sort((a, b) => a.id.localeCompare(b.id))) for (const [id, title] of [...l.ideas.map((i) => [i.id, i.title]), ['words', l.words.title]]) { order.push(`${l.id}#${id}`); names[order.at(-1)] = title; }
+  const back = el('div', 'gloss'), n = store.progress.mistakes.filter((m) => m.due <= tomorrow).length;
+  back.append(el('p', '', `${n ? `${plural(n, 'question')} will come back tomorrow. ` : ''}In a week, three of the Marathi thoughts will come back too. If you can still say them in English, the skill is yours.`));
+  return [...nextSteps(lesson, store.results, { names, order }), section('उजळणी', 'Revision'), back];
+}
+const lessonSteps = isTest ? testSteps() : [
   { id: 'goal', page: 'goal', scene: lesson.goal.scene, label: 'What you’ll learn', title: `${number}. ${lesson.title}`, titleMr: lesson.titleMr, lead: lesson.goal.lead, last: true, body: goalPage },
   ...ideas.flatMap((idea) => [
     { id: idea.id, page: idea.id, art: idea.art, label: 'Learn', title: idea.title, titleMr: idea.titleMr, body: () => [
@@ -292,10 +320,11 @@ const lessonSteps = [
   { id: 'check', page: 'check', label: 'Check yourself', title: 'Five quick questions', lead: lesson.testLead ?? 'One look back at the three things you’ve learned.', last: true, body: () => lesson.test.map((q) => question(q)) },
   { id: 'minute', page: 'minute', label: 'In one minute', title: 'The whole lesson in three lines', last: true, body: oneMinute },
 ];
-const revisionSteps = [
+const oldOnes = { id: 'revision-mistakes', label: 'Revision', title: 'A few questions from earlier', lead: 'Some you missed, and some are back to see whether you still know them.', body: oldMistakes };
+const revisionSteps = isTest ? [oldOnes] : [
   { id: 'revision', label: 'Revision', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map((r) => recall(r))] },
   { id: 'revision-fresh', label: 'Revision', title: 'The same three things in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
-  { id: 'revision-mistakes', label: 'Revision', title: 'A few questions from earlier', lead: 'You missed these the first time. Try them again.', body: oldMistakes },
+  oldOnes,
 ];
 
 // What the lesson teaches, on one page: each point with its own sentence.
@@ -384,13 +413,20 @@ function oldMistakes() {
   if (!due.length) return [el('p', 'lead', 'There’s nothing to revise today. Questions you miss will come back here, a day or more later.')];
   return due.map(([from, q]) => (q.answer ? recall(q, from) : question(q, { review: true, from })));
 }
-function finishLesson() { if (!store.finishedOn) { store.finishedOn = today; } if (!store.done.includes('minute')) store.done.push('minute'); save(); }
+const lastPage = pages.at(-1).id;
+function finishLesson() {
+  if (!store.finishedOn && isTest) { store.skipRevision = true; store.progress = comeBack(store.progress, lesson.later, addDays(today, 7)); }
+  store.finishedOn ??= today;
+  if (!store.done.includes(lastPage)) store.done.push(lastPage);
+  save();
+}
 
 /* ---------- showing a step ---------- */
 function show(id) {
   stopRecording(); hush();
   if (id === 'finished') return finished();
   if (id === 'revised') return revised();
+  if (isTest && id === 'revision') id = 'revision-mistakes';
   const revising = revisionSteps.some((s) => s.id === id), steps = revising ? revisionSteps : lessonSteps;
   if (!revising) rehearsal = null;
   else if (!rehearsal && id !== 'revision-mistakes' && (!store.finishedOn || store.finishedOn === today)) rehearsal = structuredClone(everyone());
@@ -483,6 +519,10 @@ function ending(title, lead, ...rows) {
 const open = (id, hash = '') => { location.href = `?lesson=${id}${hash}`; };
 function finished() {
   const after = lessons[ids.indexOf(here) + 1];
+  if (isTest) return ending('You’ve reached the end of the chapter', after ? `The next chapter is “${chapters[lesson.chapter][0]}”. You can start it now, or come back tomorrow.` : `The next chapter is “${chapters[lesson.chapter][0]}”. It’s being written, and it will appear on the start page when it’s ready.`,
+    ...(after ? [button(`Go to lesson ${lessonNumber(after.id)}`, 'button', () => open(after.id))] : []),
+    button('Back to the start page', 'button', () => { location.href = '../'; }),
+    button('Take the test again', 'button', () => { Object.assign(store, blank(today), { results: {}, skipRevision: false }); save(); location.hash = 'goal'; }));
   ending(`Lesson ${number} is done`, after ? `Lesson ${lessonNumber(after.id)}, “${after.title}”, is ready. You can start it now, or come back tomorrow: the site will open with your revision first.` : 'Come back tomorrow and the site will open with your revision. The next lesson isn’t written yet.',
     ...(after ? [button(`Go to lesson ${lessonNumber(after.id)}`, 'button', () => open(after.id))] : []),
     button('Try tomorrow’s revision now', 'button', () => { location.hash = 'revision'; }),
@@ -492,7 +532,7 @@ function revised() {
   const left = Object.values(everyone()).flatMap((p) => p.mistakes), early = Boolean(rehearsal), next = nextUp(ids, stores, today);
   ending('Revision done', left.length ? `${plural(left.length, 'question')} will come back on ${left.length === 1 ? 'its' : 'their'} next day.` + (early ? ' This was a rehearsal, so tomorrow you’ll still get the real one.' : '') : 'You have no old mistakes left.',
     ...(!early && ['start', 'continue'].includes(next.kind) ? [button(`Go to lesson ${lessonNumber(next.id)}`, 'button', () => (next.id === here ? (location.hash = store.spot ?? 'goal') : open(next.id)))] : []),
-    button('Back to the lesson', 'button', () => { location.hash = 'minute'; }));
+    button('Back to the lesson', 'button', () => { location.hash = lastPage; }));
   rehearsal = null;
 }
 

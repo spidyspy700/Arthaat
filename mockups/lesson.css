@@ -183,3 +183,31 @@ aside a.name { display: block; margin: -22px -18px 12px; padding: 18px 18px 16px
   .head--scene { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 30px; align-items: center; }
   .head--scene .scene { grid-column: 2; grid-row: 1; }
 }
+
+/* ---------- the chapter test ---------- */
+main .hour { margin-top: 6px; border-top: 0; }
+main .hour li { display: grid; grid-template-columns: 74px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+main .hour b { font: 400 19px/1.4 var(--book); }
+.hour__what { font-weight: 600; }
+main .hour [lang="mr"], p.lead[lang="mr"] { font-size: 18px; line-height: 1.7; }
+.ways { max-width: 760px; margin-top: 30px; }
+.ways + .ways { margin-top: 46px; padding-top: 34px; border-top: 1px solid var(--line); }
+.ways__mr { font: 500 26px/1.5 "Noto Serif Deva", serif; }
+.ways__rest:empty { display: none; }
+.ways__list { display: grid; margin-top: 12px; }
+.way { padding: 10px 0 12px; border-bottom: 1px solid var(--line); }
+.way:last-child { border-bottom: 0; }
+.way__kind { justify-self: start; display: inline-block; padding: 1px 10px 2px; background: var(--tint); font: 600 15.5px/1.6 "Noto Serif Deva", serif; }
+.way__kind span { font: 400 14.5px/1.5 var(--teach); }
+.way__line { margin-top: 5px; font: 400 22px/1.4 var(--book); }
+.ways__ask { margin-top: 14px; font-size: 17px; font-weight: 600; line-height: 1.5; }
+.ways .answer .ways__list { margin: 0; }
+.own form { display: grid; gap: 16px; justify-items: start; margin-top: 14px; }
+.own__row { display: grid; gap: 6px; justify-items: start; width: 100%; }
+.own__row input { width: 100%; min-height: 52px; padding: 10px 14px; border: 1px solid var(--control); border-radius: 5px; background: #fff; font: 400 20px/1.45 var(--book); }
+.verdicts { max-width: 760px; margin-top: 14px; }
+.verdict { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 20px; min-height: 52px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.verdict a { padding: 6px 0; color: inherit; text-underline-offset: 4px; text-decoration-color: var(--control); }
+.verdict span { font-size: 15.5px; color: var(--quiet); }
+.verdict--yes span { color: var(--good); font-weight: 600; }
+.verdict--look span { padding: 1px 10px 2px; background: var(--tint); color: var(--ink); font-weight: 600; }

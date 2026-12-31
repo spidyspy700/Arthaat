@@ -43,11 +43,21 @@ const fair = {
     f4: [['Please let me know if you are free on Friday.'], ['Please let me know you are free on Friday.', 'Please let me know whether are you free on Friday.']],
     f5: [['We are waiting for the results.'], ['We are waiting the results.', 'We are seeing the way of the results.']],
   },
+  '1-4': {
+    q1: [['There is an old fort near the beach.', 'There’s an old fort close to the beach', 'Near the beach, there’s an old fort.', 'There’s an ancient fort by the beach.'], ['An old fort is there near the beach.', 'One old fort is near the beach.', 'It’s an old fort near the beach.', 'There has an old fort near the beach.']],
+    q2: [['I will book the rooms before Friday', 'Before Friday, I’ll book the rooms.'], ['I’ll book before Friday the rooms.']],
+    q3: [['Could you please tell me how far the hotel is from the beach?', 'Can you tell me how far the hotel is from the beach', 'Could you tell me how far away the hotel is from the beach?', 'Could you tell me how far the beach is from the hotel?'], ['Could you tell me how far is the hotel from the beach?', 'Could you tell me how far does the hotel is from the beach?']],
+    q4: [['It’s hard to drive in the rain, so it’s better to go by bus.', 'It is difficult to drive in rain so it is better to take the bus', 'Driving in the rain is difficult, so it’s better to go by bus.', 'It’s difficult to drive a car in the rain, so it’s better to travel by bus.'], ['Is difficult to drive in the rain, so it’s better to go by bus.', 'It’s difficult to drive in the rain, so better to go by bus.', 'To drive in the rain difficult, so it’s better to go by bus.']],
+    q6: [['Meera found two good hotels and sent me them.', 'Meera found two good hotels, and she sent them to me.'], ['Meera found two good hotels and sent it to me.']],
+    q7: [['We’ve already booked the bus tickets.', 'We already booked the bus tickets.', 'We have booked the bus tickets already.', 'We’ve already bought our bus tickets.', 'We have already booked the tickets for the bus.'], ['We have booked already the bus tickets.', 'We already the bus tickets booked.', 'We have already remove the bus tickets.']],
+    q9: [['Two friends of mine chose the hotel.', 'My two friends chose the hotel.', 'Two of my friends have chosen a hotel.', 'Two of my friends picked the hotel.'], ['The hotel two of my friends chose.', 'Two of my friend chose the hotel.', 'Two of my friends choosed the hotel.']],
+    q10: [['When you leave, let me know.', 'Please let me know when you leave.', 'Let me know as soon as you leave.', 'Let me know once you’ve left.', 'Tell me when you leave.'], ['Let me know when you will leave.', 'Let know me when you leave.', 'Leave and me let know.']],
+  },
 };
 
 for (const [id, cases] of Object.entries(fair)) {
   const l = JSON.parse(await readFile(`lessons/${id}.json`, 'utf8'));
-  const all = [...l.test, ...l.ideas.flatMap((i) => i.try), ...l.read.ask, ...l.words.ask, ...l.revision.fresh];
+  const all = l.questions ?? [...l.test, ...l.ideas.flatMap((i) => i.try), ...l.read.ask, ...l.words.ask, ...l.revision.fresh];
   test(`${id}: good answers pass and wrong ones don't`, () => {
     const problems = [];
     for (const [key, [good, bad]] of Object.entries(cases)) {

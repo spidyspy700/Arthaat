@@ -24,6 +24,7 @@ export const lessons = [
   { id: '1-1', title: 'Word order' },
   { id: '1-2', title: '“It” and “there”' },
   { id: '1-3', title: 'Questions' },
+  { id: '1-4', title: 'Test: sentences and questions' },
 ];
 // People see one number: the lesson's place in the whole course, 1 to 60. Chapters have names only.
 const before = (chapter) => chapters.slice(0, chapter).reduce((sum, [, count]) => sum + count, 0);

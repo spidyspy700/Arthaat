@@ -86,3 +86,11 @@ test('the state passed in is never changed', () => {
   addDispute(s, 'd01-p01', 'mine', '2027-01-01');
   assert.equal(JSON.stringify(s), before);
 });
+
+test('questions can be asked once more on a chosen day: right ends it, wrong starts the usual waits', () => {
+  const missed = progress.recordAnswer(progress.newState('2027-01-01'), 'q4', false, { review: false, today: '2027-01-01' });
+  const s = progress.comeBack(missed, ['q4', 'q9'], '2027-01-08');
+  assert.deepEqual(s.mistakes, [{ id: 'q4', step: 0, due: '2027-01-02' }, { id: 'q9', step: 2, due: '2027-01-08' }]); // a missed one keeps its own days
+  assert.deepEqual(progress.recordAnswer(s, 'q9', true, { review: true, today: '2027-01-08' }).mistakes.map((m) => m.id), ['q4']);
+  assert.deepEqual(progress.recordAnswer(s, 'q9', false, { review: true, today: '2027-01-08' }).mistakes.at(-1), { id: 'q9', step: 0, due: '2027-01-09' });
+});

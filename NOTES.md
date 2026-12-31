@@ -90,7 +90,7 @@ the tests check its pattern for every lesson.
 
 **Read line by line (rule 11):** the start page, 1.1, 1.2 and 1.3 (2026-12-31).
 
-**Resume here:** the [outline of the chapter 1 test](docs/superpowers/specs/outline-1-4-test.md) waits for the user's yes; build it only then.
+**Resume here:** the chapter 1 test (lesson 4) is built: `lessons/1-4.json` (`kind: "test"`), screens in `js/chapter-test.js`, its own checks in `tests/chapter-tests.test.js`. Next: put this version online if the user says yes, then the outline of lesson 5 (Tenses).
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 

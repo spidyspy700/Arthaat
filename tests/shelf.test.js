@@ -73,3 +73,9 @@ test('saved work is read back; damaged or blocked storage starts empty', () => {
   assert.deepEqual(readStore({ getItem: () => { throw new Error('blocked'); } }, '1-1', today).done, []);
   assert.deepEqual(readStore({ getItem: () => 'null' }, '1-1', today).progress.mistakes, []);
 });
+
+test('a chapter test has no revision of its own: only its questions come back, on their day', () => {
+  const over = { finishedOn: '2027-01-09', skipRevision: true };
+  assert.deepEqual(nextUp(ids, shelf(store(over)), today), { kind: 'start', id: '1-2' });
+  assert.deepEqual(nextUp(ids, shelf(store(over, [{ id: 'q4', step: 2, due: today }])), today), { kind: 'mistakes', id: '1-1' });
+});

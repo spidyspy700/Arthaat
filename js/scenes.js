@@ -41,6 +41,8 @@ const leaves = (spots) => `<path class="k" d="${spots.map(([x, y], i) => `M${x} 
 const bubble = (x, y, text, flip) => `<path class="p l" d="M${x} ${y}h34v26h-${flip ? 8 : 20}l${flip ? 2 : -8} 9-${flip ? 11 : 1}-9h-${flip ? 17 : 5}Z"/><text x="${x + 17}" y="${y + 19.5}">${text}</text>`;
 const board = (x, y, w, text) => `<path class="l" d="M${x + 10} ${y + 22}v52M${x + w - 10} ${y + 22}v52"/><path class="s l" d="M${x} ${y}h${w}v25h-${w}Z"/><text x="${x + w / 2}" y="${y + 18.5}">${text}</text>`;
 
+const palm = (x, y, lean) => `<path class="p l" d="M${x} ${y}c${lean * 0.2}-40 ${lean * 0.5}-80 ${lean}-112l7 2c${-lean * 0.4} 34 ${-lean * 0.6} 74 ${-lean * 0.7} 110Z"/><path class="h" d="${range(8, (i) => `M${x + 1 + lean * (0.05 + i * 0.1)} ${y - 12 - i * 12}l7 2`)}"/><path class="s l" d="M${x + lean + 3} ${y - 111}c-14-16-32-16-44-2 16-4 30-2 44 2ZM${x + lean + 3} ${y - 111}c14-16 32-16 44-2-16-4-30-2-44 2ZM${x + lean + 3} ${y - 111}c-6-18-20-28-34-26 12 6 24 14 34 26ZM${x + lean + 3} ${y - 111}c6-18 20-28 34-26-12 6-24 14-34 26ZM${x + lean + 3} ${y - 111}c-18-4-32 4-36 20 12-10 24-16 36-20ZM${x + lean + 3} ${y - 111}c18-4 32 4 36 20-12-10-24-16-36-20Z"/><circle class="k" cx="${x + lean}" cy="${y - 106}" r="4"/><circle class="k" cx="${x + lean + 8}" cy="${y - 106}" r="4"/>`;
+
 export const scenes = {
   // The start page: talk under the village tree. Marathi goes in, English comes out.
   paar: { box: '0 14 640 244', name: 'Two people talk over a book on the platform round an old tree, with hills, a fort and a bus behind them', body: `${brush(26, 34, 590, 9, 18)}${birds(520, 40)}${hills(180)}${fort(340, 101)}
@@ -69,6 +71,17 @@ export const scenes = {
     <path class="l" d="M566 196V40h38"/><circle class="p l" cx="604" cy="58" r="17"/><path class="l" d="M604 47v22"/>
     ${at(472, 196, `${limb('M-2-46L-12-26L-26-14', 7, 'k')}${limb('M3-46L16-28L14-3', 7, 'k')}<path class="k" d="M10-3h8l5 3H10ZM-32-16l6-5 4 7-6 3Z"/><g transform="rotate(8 0 -46)"><path class="s l" d="M-9-74c-10 0-12 6-12 16 0 8 1 13 4 13h9Z"/><path class="p l" d="M-7-74c5-3 11-2 14 1 2 9 2 19 1 30H-9c-1-11-1-22 2-31Z"/><path class="h" d="M0-74v29M5-60l-2 6"/>${heads.short}${limb('M0-67L10-54L23-62', 4.5, 'p')}</g>`, 1.12, true)}
     ${at(418, 196, people.aaji('M-1-65L8-56L16-70'), 1.04)}` },
+
+  // The chapter 1 test: a weekend in Alibag, with the fort in the sea.
+  alibag: { box: '0 0 640 214', name: 'Three friends arrive at a beach with palm trees, a boat and a fort in the sea', body: `${brush(40, 34, 560, 8, 17)}${birds(300, 38)}
+    <path class="l" d="M0 128H640"/><path class="p l" d="M330 128c6-12 18-16 30-16h150c14 0 26 6 32 16Z"/>
+    <path class="p l" d="M352 112V82h8v6h8v-6h8v6h8v-6h8v30ZM392 112V92h7v5h8v-5h8v5h8v-5h8v5h8v-5h8v5h8v-5h7v20ZM462 112V78h8v6h8v-6h8v6h8v-6h8v34Z"/><path class="k" d="M420 112v-8c0-8 14-8 14 0v8Z"/><path class="l" d="M482 78V52"/><path class="s l" d="M482 52l16 5-16 6Z"/><path class="h" d="M360 98h14M378 104h10M470 94h12M486 102h10M340 122h40M400 120h50M470 122h48"/>
+    <path class="h" d="M212 142q8-6 16 0t16 0M290 150q8-6 16 0t16 0M372 142q8-6 16 0t16 0M456 152q8-6 16 0t16 0M540 142q8-6 16 0t16 0M250 162q8-6 16 0t16 0M590 158q8-6 16 0t16 0"/>
+    <path class="p l" d="M560 140h58l-10 13h-38Z"/><path class="l" d="M588 140V88"/><path class="s l" d="M591 90l24 42h-24Z"/><path class="t l" d="M585 98l-18 34h18Z"/>
+    <path class="p l" d="M0 180c70-14 150-16 230-10 130 8 270 4 410-4v30H0Z"/><path class="h" d="${range(22, (i) => `M${14 + i * 29} ${184 + (i % 3) * 7}h${3 + (i % 3) * 5}`)}"/>
+    ${palm(56, 186, 26)}${palm(112, 182, -20)}
+    ${at(196, 192, people.student('M-1-66L10-62L22-74'), 1.12)}${at(256, 194, people.girl('M-1-66L7-53L16-46'), 1.08)}<path class="t l" d="M266 156h20v16h-20Z"/><path class="l" d="M270 156c0-7 12-7 12 0"/>
+    ${at(314, 194, people.student('M-1-66L4-50L16-48'), 1.1, true)}` },
 
   // Questions: asking the way at a tea stall.
   tapri: { box: '0 0 640 214', name: 'A traveller asks the way at a roadside tea stall', body: `${brush(46, 36, 548, 8, 17)}${birds(60, 44)}${ground(196)}

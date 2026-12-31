@@ -81,3 +81,4 @@ html { overflow-x: clip; }
   .open .open__scene { grid-area: 3 / 1; align-self: end; margin-top: 26px; }
   .open .plate { grid-area: 1 / 2 / 4 / 3; }
 }
+.plainlink { color: inherit; text-underline-offset: 4px; }

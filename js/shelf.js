@@ -9,10 +9,11 @@ export function readStore(storage, id, today) {
 }
 
 // One revision a day: the lesson finished last, or else old mistakes that are due. Then the first unfinished lesson.
+// A chapter test sets skipRevision: it has no revision of its own, only questions that come back.
 const revised = (s) => s.revisedOn && s.revisedOn > s.finishedOn; // going over mistakes before finishing doesn't count
 export function nextUp(ids, stores, today) {
   if (!ids.some((id) => stores[id].revisedOn === today)) {
-    const waiting = ids.filter((id) => stores[id].finishedOn && stores[id].finishedOn < today && !revised(stores[id]));
+    const waiting = ids.filter((id) => stores[id].finishedOn && stores[id].finishedOn < today && !revised(stores[id]) && !stores[id].skipRevision);
     const last = waiting.reduce((best, id) => (!best || stores[id].finishedOn >= stores[best].finishedOn ? id : best), null);
     if (last) return { kind: 'revise', id: last };
     const due = ids.find((id) => dueMistakes(stores[id].progress, today).length);
