@@ -1,12 +1,13 @@
 {
  "id": "2-6",
  "chapter": 2,
+ "compareFirst": true,
  "title": "The future",
  "titleMr": "पुढची गोष्ट",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "busstand",
-  "lead": "Marathi can use जातो, जातोय or जाणार for tomorrow. English also has several ways, and each one tells the listener something extra: is it already arranged, or did you decide just now?",
+  "lead": "You’re at the bus stand with a friend whose hands are full of bags. Their phone rings. How would you offer to answer it?",
   "hook": {
    "mr": "फोन वाजतोय. मी घेतो!",
    "options": [
@@ -191,8 +192,7 @@
    ],
    "model": {
     "mr": "मी उद्या मुंबईला जातोय.",
-    "en": "I’m going to Mumbai tomorrow.",
-    "notice": "The ticket is booked. It’s **arranged**, so **“I’m going”** works for tomorrow too."
+    "en": "I’m going to Mumbai tomorrow."
    },
    "understand": {
     "loom": {
@@ -237,8 +237,8 @@
     ]
    },
    "takeaway": [
-    "Ticket booked, people told? I’m going tomorrow.",
-    "ठरलंय? “I’m going tomorrow”, जसं “जातोय”."
+    "Already arranged? Say “I’m going”, even for tomorrow.",
+    "आधीच ठरलंय? उद्यासाठीही “I’m going”, जसं “जातोय”."
    ]
   },
   {
@@ -418,8 +418,7 @@
    ],
    "model": {
     "mr": "थांबा, मी मदत करतो.",
-    "en": "Wait, I’ll help.",
-    "notice": "You decided **this very second**, because you saw the need: **“I’ll”**."
+    "en": "Wait, I’ll help."
    },
    "understand": {
     "loom": {
@@ -455,7 +454,7 @@
      ],
      "pick": 1
     },
-    "mr": "“मी मदत करतो” हे रोजच्या सवयीलाही चालतं आणि आत्ताच्या निर्णयालाही. इंग्रजीत **आत्ता ठरवलेली गोष्ट**, मदतीची तयारी किंवा वचन असेल, तर **“I’ll” लागतं**. “I help” म्हटलं, की रोजची सवय वाटते.",
+    "mr": "“मी मदत करतो” हे रोजच्या सवयीलाही चालतं, आणि आत्ताच्या निर्णयालाही. इंग्रजीत “I help” म्हटलं, की **रोजची सवय** वाटते. म्हणून आत्ताच्या निर्णयाला वेगळा शब्द आहे.",
     "en": "Use **“I’ll”** for a decision you make **as you speak**, for an offer and for a promise: I’ll carry that, I’ll call you tonight. “Will” is also for what you believe about the future: it’ll be fine. For “no”, it’s **“won’t”**."
    },
    "takeaway": [

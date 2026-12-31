@@ -1,17 +1,18 @@
 title Telling a story | गोष्ट सांगताना
 scene terrace
-lead राहायचो, जायचो, जेवत होतो: Marathi has lovely forms for telling a story. English has a match for each of them. With these two, your stories will hold people.
+order new
+lead On the terrace in the evening, someone asks about your school days. You swam every day then, but not now. How would you say it?
 hook मी रोज पोहायला जायचो. | *I used to go swimming every day. | I was going swimming every day.
 hookloom मी;रोज;पोहायला;जायचो > I;used to go;swimming;every day > 0-0 1-3 2-2 3-1! ^1
 hookwhy "जायचो" म्हणजे **पूर्वी सवय होती, आता नाही**. इंग्रजीत हे काम **"used to"** करतं. "I was going" म्हणजे त्या वेळी जात होतो, इतकंच.
 
 = usedto | True then, not now: "used to" | पूर्वी, आता नाही: "used to" | used to live | flag | True then, not now
-m पूर्वी आम्ही इथे राहायचो. | We used to live here. | "Used to" says two things at once: **it was true then, and it isn't now**.
+m पूर्वी आम्ही इथे राहायचो. | We used to live here.
 l पूर्वी;आम्ही;इथे;राहायचो > We;used to live;here > 0-1 1-0 2-2 3-1! ^1
-u राहायचो, जायचो, खेळायचो: अशा रूपातून **जुनी सवय** कळते. इंग्रजीत क्रियेच्या आधी **"used to"** लावायचं, आणि क्रिया साध्या रूपात: used to live. माणूस कोणीही असो, "used to" बदलत नाही.
+u राहायचो, जायचो, खेळायचो: मराठीत क्रियेचं रूपच सांगतं, की ही **जुनी सवय** आहे. इंग्रजीत त्यासाठी क्रियेच्या आधी वेगळे शब्द येतात: used to live. माणूस कोणीही असो, "used to" बदलत नाही.
 v Use **"used to"** for an old habit or an old fact that has changed. Once your listener knows that you're in the past, **"would"** can carry the habit on: she would tell us stories. For something that happened only once, use the simple past.
 also "I'm used to it" is a different thing: **I'm comfortable with it now**. "I'm used to the noise." | "I'm used to it" वेगळं आहे. त्याचा अर्थ **मला त्याची सवय झालीये**.
-k राहायचो, जायचो? Used to live, used to go. | राहायचो, जायचो? "used to live", "used to go".
+k An old habit that's over? Used to, and the short form: used to live. | जुनी सवय, आता नाही? "used to" आणि साधं रूप: used to live.
 g We used to live here, and every summer my grandmother would tell us stories. | and every summer my grandmother would tell us stories | We're already in the past, so **"would"** can carry on the habit, like सांगायची. | पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गोष्टी सांगायची.
 g We used to live here, and every summer my grandmother would tell us stories on the terrace. | on the terrace | The place comes **last**. It gives your listener a picture. | पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गच्चीवर गोष्टी सांगायची.
 x I am used to play the flute as a child. | I used to play the flute as a child. | "Am used to" means that **you're comfortable with it now**. For an old habit, there's no "am". | मी लहानपणी बासरी वाजवायचो.
@@ -28,9 +29,9 @@ ok When I was a child, I used to fight a lot.
 no I was fighting a lot as a child. | I use to fight a lot as a child.
 
 = story | Going on, when something happened | चालू होतं, तेवढ्यात काहीतरी झालं | were having dinner | cards | The scene, and the event
-m आम्ही जेवत होतो, तेवढ्यात दिवे गेले. | We were having dinner when the lights went out. | Dinner is **the scene**: "were having". The lights are **the event**: "went out".
+m आम्ही जेवत होतो, तेवढ्यात दिवे गेले. | We were having dinner when the lights went out.
 l आम्ही;जेवत होतो;तेवढ्यात;दिवे;गेले > We;were having dinner;when;the lights;went out > 0-0 1-1! 2-2 3-3 4-4 ^1
-u गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, पाऊस पडत होता, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. इंग्रजीतही तसंच: "were having" हे चित्र, "went out" ही घटना.
+u गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. मराठी आणि इंग्रजी, दोन्हींत त्यांची रूपं वेगळी असतात.
 v Paint the scene with **"was" or "were" and "-ing"**: it was raining, we were having dinner. Then let things happen in the **simple past**: the lights went out, someone knocked. "When" brings in the event.
 k The scene: "was raining". The event: "went out". | चित्र: was raining. घटना: went out.
 g We were having dinner when the lights went out, and somebody screamed. | and somebody screamed | **A second event**, so the simple past again. | आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं.

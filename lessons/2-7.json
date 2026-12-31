@@ -1,12 +1,13 @@
 {
  "id": "2-7",
  "chapter": 2,
+ "compareFirst": true,
  "title": "Telling a story",
  "titleMr": "गोष्ट सांगताना",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "terrace",
-  "lead": "राहायचो, जायचो, जेवत होतो: Marathi has lovely forms for telling a story. English has a match for each of them. With these two, your stories will hold people.",
+  "lead": "On the terrace in the evening, someone asks about your school days. You swam every day then, but not now. How would you say it?",
   "hook": {
    "mr": "मी रोज पोहायला जायचो.",
    "options": [
@@ -213,8 +214,7 @@
    ],
    "model": {
     "mr": "पूर्वी आम्ही इथे राहायचो.",
-    "en": "We used to live here.",
-    "notice": "“Used to” says two things at once: **it was true then, and it isn’t now**."
+    "en": "We used to live here."
    },
    "understand": {
     "loom": {
@@ -250,7 +250,7 @@
      ],
      "pick": 1
     },
-    "mr": "राहायचो, जायचो, खेळायचो: अशा रूपातून **जुनी सवय** कळते. इंग्रजीत क्रियेच्या आधी **“used to”** लावायचं, आणि क्रिया साध्या रूपात: used to live. माणूस कोणीही असो, “used to” बदलत नाही.",
+    "mr": "राहायचो, जायचो, खेळायचो: मराठीत क्रियेचं रूपच सांगतं, की ही **जुनी सवय** आहे. इंग्रजीत त्यासाठी क्रियेच्या आधी वेगळे शब्द येतात: used to live. माणूस कोणीही असो, “used to” बदलत नाही.",
     "en": "Use **“used to”** for an old habit or an old fact that has changed. Once your listener knows that you’re in the past, **“would”** can carry the habit on: she would tell us stories. For something that happened only once, use the simple past.",
     "also": [
      "“I’m used to it” is a different thing: **I’m comfortable with it now**. “I’m used to the noise.”",
@@ -258,8 +258,8 @@
     ]
    },
    "takeaway": [
-    "राहायचो, जायचो? Used to live, used to go.",
-    "राहायचो, जायचो? “used to live”, “used to go”."
+    "An old habit that’s over? Used to, and the short form: used to live.",
+    "जुनी सवय, आता नाही? “used to” आणि साधं रूप: used to live."
    ]
   },
   {
@@ -396,8 +396,7 @@
    ],
    "model": {
     "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले.",
-    "en": "We were having dinner when the lights went out.",
-    "notice": "Dinner is **the scene**: “were having”. The lights are **the event**: “went out”."
+    "en": "We were having dinner when the lights went out."
    },
    "understand": {
     "loom": {
@@ -440,7 +439,7 @@
      ],
      "pick": 1
     },
-    "mr": "गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, पाऊस पडत होता, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. इंग्रजीतही तसंच: “were having” हे चित्र, “went out” ही घटना.",
+    "mr": "गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. मराठी आणि इंग्रजी, दोन्हींत त्यांची रूपं वेगळी असतात.",
     "en": "Paint the scene with **“was” or “were” and “-ing”**: it was raining, we were having dinner. Then let things happen in the **simple past**: the lights went out, someone knocked. “When” brings in the event."
    },
    "takeaway": [

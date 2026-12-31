@@ -1,13 +1,13 @@
 title Since and for | सुरुवात की कालावधी?
 scene lane
-lead A new neighbour asks, "How long have you lived here?" You could give the year you moved in or the number of years. Say it both ways.
-contrast तुम्ही इथे कधीपासून राहताय? | I've lived here since March. | I've lived here for three months. | आता जून आहे. मार्च ही सुरुवात आहे. मार्च ते जून हा तीन महिन्यांचा कालावधी. मराठीत दोन्हीकडे “पासून” येतं.
+order new
+lead A new neighbour asks how long you've lived here. It's June, and you moved in at the start of March. How would you say it?
 hook आम्ही इथे तीन महिन्यांपासून राहतोय. | *We've lived here for three months. | We've lived here since three months.
 hookloom आम्ही;इथे;तीन महिन्यांपासून;राहतोय > We've;lived;here;for three months > 0-0 1-2 2-3! 3-1 ^3
 hookwhy तीन महिने हा **कालावधी** आहे, म्हणून “for three months”. सुरुवातीचा महिना सांगायचा तर **“since March”**.
 
 = still | Started before, still going on | आधी सुरू झालं, अजून चालू | have been living | flag | Still going on
-m आम्ही तीन वर्षांपासून पुण्यात राहतोय. | We have been living in Pune for three years. | It **started three years ago**, and it's **still true**. So "have been", and then "-ing".
+m आम्ही तीन वर्षांपासून पुण्यात राहतोय. | We have been living in Pune for three years.
 l आम्ही;तीन वर्षांपासून;पुण्यात;राहतोय > We;have been living;in Pune;for three years > 0-0 1-3 2-2 3-1! ^1
 u "राहतोय" एकटं असेल, तर "are living". पण "तीन वर्षांपासून" आलं, की इंग्रजीत **भूतकाळ आणि वर्तमान दोन्ही जोडावे लागतात**: have been living. मराठीत हे काम **-पासून एकटाच करतो**.
 v Use **"have been living"** to draw attention to the ongoing activity. **"Have lived"** also works here. Both can describe a home you still live in.
@@ -28,11 +28,11 @@ ok I have been learning German for six months and I am enjoying it.
 no I'm learning German since six months, and I'm enjoying it. | I have been learning German since six months, and I'm enjoying it.
 
 = sincefor | "Since" a point, "for" a length | "since" सुरुवात, "for" कालावधी | since | ticket | "Since" or "for"
-m मी मीराला शाळेपासून ओळखतो. | I have known Meera since school. | School is **when it began**, so **"since"**. "Know" takes no "-ing", so it's "have known".
+m मी मीराला शाळेपासून ओळखतो. | I have known Meera since school.
 l मी;मीराला;शाळेपासून;ओळखतो > I;have known;Meera;since school > 0-0 1-2 2-3! 3-1 ^3
-u -पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. सुरुवात सांगितली, तर "since": since Monday, since school. कालावधी सांगितला, तर "for": for two days, for ten years.
+u -पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. इंग्रजीत त्यासाठी दोन वेगळे शब्द आहेत: "since school", "for ten years".
 v Ask yourself: is it **a point or a length**? A point on the calendar takes **"since"**: since 2019, since Monday, since I was ten. A length of time takes **"for"**: for a week, for ages.
-k Since Monday. For two days. | सोमवारपासून: since. दोन दिवसांपासून: for.
+k The start: since Monday. The length: for two days. | सुरुवात सांगितली: since Monday. कालावधी सांगितला: for two days.
 g I have known Meera since school, and we have been friends for fifteen years. | and we have been friends for fifteen years | School is **a point**. Fifteen years is **a length**. | मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत.
 g I have known Meera since school, and we have been friends for fifteen years, but she still doesn't remember my birthday. | but she still doesn't remember my birthday | "Remember" is in the mind, so **no "-ing"**, as in lesson 6. | मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही.
 x I've been here since two hours. | I've been here for two hours. | Two hours is **a length**, so **"for"**. | मी दोन तासांपासून इथे आहे.

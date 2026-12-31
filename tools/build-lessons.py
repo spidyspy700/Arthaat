@@ -126,6 +126,8 @@ def lesson(s):
         try:
             if k == 'title':
                 d['title'], d['titleMr'] = g
+            elif k == 'order':  # order new: understand, compare, the rule once; then use it (docs/WRITING-LESSONS.md)
+                d['compareFirst'] = f[0] == 'new'
             elif k == 'scene':
                 goal['scene'] = f[0]
             elif k == 'lead' and part == 'goal':
@@ -148,7 +150,7 @@ def lesson(s):
                 ideas.append(here)
                 q_home, prefix = here['try'], 'abcdefgh'[len(ideas) - 1] if len(ideas) < 4 else 'g'
             elif k == 'm':
-                here['model'] = {'mr': g[0], 'en': g[1], 'notice': g[2]}
+                here['model'] = {'mr': g[0], 'en': g[1], **({'notice': g[2]} if len(g) > 2 else {})}
                 here['grow'].append({'en': g[1], 'mr': g[0]})
             elif k == 'l':
                 here['understand'] = {'loom': loom(s, n, g)}
@@ -228,7 +230,7 @@ def lesson(s):
     goal['can'] = [{'idea': i['id'], 'mark': i.pop('_mark'), 'en': i['title'], 'mr': i['titleMr']} for i in ideas]
     best = ideas[-1]['grow'][-1]
     goal['build'] = {'en': best['en'], 'mr': best['mr']}
-    order = ['id', 'chapter', 'title', 'titleMr', 'goal', 'ideas', 'read', 'words', 'write', 'speak', 'testLead', 'test', 'revision']
+    order = ['id', 'chapter', 'compareFirst', 'title', 'titleMr', 'goal', 'ideas', 'read', 'words', 'write', 'speak', 'testLead', 'test', 'revision']
     d['ideas'] = ideas
     return {k: d[k] for k in order if k in d}
 

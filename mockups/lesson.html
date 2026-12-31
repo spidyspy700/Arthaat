@@ -328,7 +328,7 @@ function testResult() {
   back.append(el('p', '', `${n ? `${plural(n, 'question')} will come back tomorrow. ` : ''}In a week, three of the Marathi thoughts will come back too. If you can still say them in English, the skill is yours.`));
   return [...nextSteps(lesson, store.results, { names, order }), section('उजळणी', 'Revision'), back];
 }
-// The new order, in chapter 1 so far. Page 1 is for understanding: the thought, why, wrong and right, and then the rule, said once. Page 2 is for using it.
+// The new order, for lessons marked compareFirst. Page 1 is for understanding: the thought, why, wrong and right, and then the rule, said once. Page 2 is for using it.
 const understandThenUse = (idea) => [
   { id: idea.id, page: idea.id, art: idea.art, label: 'Understand', title: idea.title, titleMr: idea.titleMr, body: () => [
     model(idea), section('असं का?', 'Why'), spread([threads(idea.understand.loom)], [explainInMarathi(idea.understand)]),
@@ -443,7 +443,7 @@ function explain({ en, mr, also }) { // also: one exception worth knowing, in En
 function exception({ also }) { // after the rule, because it only makes sense once the rule is known
   if (!also) return [];
   const box = el('div', 'explain explain--mr'); box.append(inMr('p', '', also[1]), el('p', '', also[0]));
-  return [section('एक अपवाद', 'One exception'), box];
+  return [section('हेही लक्षात घ्या', 'Good to know'), box];
 }
 function explainInMarathi({ en, mr }) {
   const both = el('div', 'explain explain--mr'), more = el('details', 'margin-note');

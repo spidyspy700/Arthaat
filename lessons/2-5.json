@@ -1,12 +1,13 @@
 {
  "id": "2-5",
  "chapter": 2,
+ "compareFirst": true,
  "title": "Which happened first",
  "titleMr": "आधी काय घडलं?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "cinema",
-  "lead": "When two things happened in the past, Marathi marks the earlier one with होता, होती or होतं. English marks it too, with one small word: “had”. Without it, your listener may get the order wrong.",
+  "lead": "You ran all the way to the station, and the platform was empty. A friend asks what happened. How would you say it?",
   "hook": {
    "mr": "मी स्टेशनवर पोहोचलो, तेव्हा ट्रेन गेली होती.",
    "options": [
@@ -80,7 +81,7 @@
     {
      "wrong": "When I reached home, everyone ate dinner.",
      "right": "When I reached home, everyone had eaten dinner.",
-     "why": "The first one says that they ate **after you came**. “Had” says that you **missed it**.",
+     "why": "This says that they ate **after you came**. With “had”, you **missed it**.",
      "mr": "मी घरी पोहोचलो, तेव्हा सगळ्यांचं जेवण झालं होतं."
     },
     {
@@ -227,8 +228,7 @@
    ],
    "model": {
     "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता.",
-    "en": "The film had started when we arrived.",
-    "notice": "Two past things. The film came **first**, so it takes **“had”**."
+    "en": "The film had started when we arrived."
    },
    "understand": {
     "loom": {
@@ -265,7 +265,7 @@
      ],
      "pick": 1
     },
-    "mr": "“झाला होता” मधलं “होता” सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम “had” करतं: had started, had left. नंतर घडलेली गोष्ट **साध्या भूतकाळातच** राहते: we arrived.",
+    "mr": "“झाला होता” मधलं “होता” सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम “had” करतं: had started. नंतरची गोष्ट **साधीच** राहते: we arrived.",
     "en": "Put **“had”** before the earlier action, and use the third form after it: had started, had gone, had seen. The later action stays in the **simple past**: arrived, called. In speech, “had” becomes **’d**: they’d left."
    },
    "takeaway": [
@@ -289,13 +289,13 @@
     {
      "wrong": "By the time she will come, we’ll finish.",
      "right": "By the time she comes, we’ll have finished.",
-     "why": "After “by the time”, there’s **no “will”**. The same is true after “when”.",
+     "why": "After “by the time”, there’s **no “will”**. We’ll be done before she comes, so “we’ll have finished”.",
      "mr": "ती येईपर्यंत आमचं झालेलं असेल."
     },
     {
      "wrong": "By the time we reached, the food was over.",
      "right": "By the time we got there, the food had run out.",
-     "why": "People do say it. But “reach” needs **a place after it**, and food that’s all eaten has **“run out”**.",
+     "why": "“Reach” needs **a place after it**, and food that’s all eaten has **“run out”**.",
      "mr": "आम्ही पोहोचेपर्यंत जेवण संपलं होतं.",
      "fluent": true
     }
@@ -419,8 +419,7 @@
    ],
    "model": {
     "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती.",
-    "en": "By the time we arrived, the train had left.",
-    "notice": "-पर्यंत becomes **“by the time”**, and it often brings **“had”** with it."
+    "en": "By the time we arrived, the train had left."
    },
    "understand": {
     "loom": {
@@ -462,7 +461,7 @@
      ],
      "pick": 0
     },
-    "mr": "“पोहोचेपर्यंत” हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: “by the time” आणि “we arrived”. तोपर्यंत जे **आधीच घडून गेलं होतं**, त्याला “had” लागतं.",
+    "mr": "“पोहोचेपर्यंत” हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: “by the time” आणि “we arrived”. “सुटली होती” मधल्या “होती” साठी “had” येतं.",
     "en": "“By the time” means that something was **finished before that moment**. After it comes a full sentence, in the simple past: by the time she called, by the time I woke up. “Until” is different: it’s for something that **continued up to that moment**."
    },
    "takeaway": [

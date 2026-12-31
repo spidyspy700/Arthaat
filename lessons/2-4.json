@@ -1,18 +1,13 @@
 {
  "id": "2-4",
  "chapter": 2,
+ "compareFirst": true,
  "title": "Since and for",
  "titleMr": "सुरुवात की कालावधी?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "lane",
-  "lead": "A new neighbour asks, “How long have you lived here?” You could give the year you moved in or the number of years. Say it both ways.",
-  "contrast": [
-   "तुम्ही इथे कधीपासून राहताय?",
-   "I’ve lived here since March.",
-   "I’ve lived here for three months.",
-   "आता जून आहे. मार्च ही सुरुवात आहे. मार्च ते जून हा तीन महिन्यांचा कालावधी. मराठीत दोन्हीकडे “पासून” येतं."
-  ],
+  "lead": "A new neighbour asks how long you’ve lived here. It’s June, and you moved in at the start of March. How would you say it?",
   "hook": {
    "mr": "आम्ही इथे तीन महिन्यांपासून राहतोय.",
    "options": [
@@ -202,8 +197,7 @@
    ],
    "model": {
     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय.",
-    "en": "We have been living in Pune for three years.",
-    "notice": "It **started three years ago**, and it’s **still true**. So “have been”, and then “-ing”."
+    "en": "We have been living in Pune for three years."
    },
    "understand": {
     "loom": {
@@ -385,8 +379,7 @@
    ],
    "model": {
     "mr": "मी मीराला शाळेपासून ओळखतो.",
-    "en": "I have known Meera since school.",
-    "notice": "School is **when it began**, so **“since”**. “Know” takes no “-ing”, so it’s “have known”."
+    "en": "I have known Meera since school."
    },
    "understand": {
     "loom": {
@@ -423,12 +416,12 @@
      ],
      "pick": 3
     },
-    "mr": "-पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. सुरुवात सांगितली, तर “since”: since Monday, since school. कालावधी सांगितला, तर “for”: for two days, for ten years.",
+    "mr": "-पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. इंग्रजीत त्यासाठी दोन वेगळे शब्द आहेत: “since school”, “for ten years”.",
     "en": "Ask yourself: is it **a point or a length**? A point on the calendar takes **“since”**: since 2019, since Monday, since I was ten. A length of time takes **“for”**: for a week, for ages."
    },
    "takeaway": [
-    "Since Monday. For two days.",
-    "सोमवारपासून: since. दोन दिवसांपासून: for."
+    "The start: since Monday. The length: for two days.",
+    "सुरुवात सांगितली: since Monday. कालावधी सांगितला: for two days."
    ]
   }
  ],

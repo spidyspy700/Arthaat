@@ -1,12 +1,13 @@
 {
  "id": "2-1",
  "chapter": 2,
+ "compareFirst": true,
  "title": "Every day, or now",
  "titleMr": "रोज, की आत्ता",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "lift",
-  "lead": "Marathi often uses the same word for a daily habit and for this very moment. English uses two different forms, and the listener hears the difference at once.",
+  "lead": "You’re talking to a friend at work, and your lift is here. You have to go. How would you say it?",
   "hook": {
    "mr": "मी निघतो. नंतर बोलू.",
    "options": [
@@ -211,8 +212,7 @@
    ],
    "model": {
     "mr": "आम्ही रोज ट्रेनने जातो.",
-    "en": "We go by train every day.",
-    "notice": "This is a habit, so the action is in its **short form: “go”**."
+    "en": "We go by train every day."
    },
    "understand": {
     "loom": {
@@ -249,7 +249,7 @@
      ],
      "pick": 1
     },
-    "mr": "“जातो” इथे आत्ताची गोष्ट सांगत नाही, तर **रोजची सवय** सांगतो. इंग्रजीत सवयीसाठी क्रियापदाचं साधं रूप येतं: we go, they work. “He”, “she” किंवा एका व्यक्तीचं नाव असेल, तर **“s” लागतो**: she goes.",
+    "mr": "मराठीत “जातो” हे रोजच्या सवयीलाही चालतं, आणि कधीकधी आत्ताच्या गोष्टीलाही. इंग्रजीत **“go” फक्त सवय सांगतो**. “He”, “she” किंवा एका व्यक्तीचं नाव असेल, तर **“s” लागतो**: she goes.",
     "en": "Use the short form for **habits, routines and facts**. After “he”, “she”, “it” or one person’s name, add an “s”: **she goes**, Sagar works. “Usually”, “often” and “every day” are signs of a habit."
    },
    "takeaway": [
@@ -378,8 +378,7 @@
    ],
    "model": {
     "mr": "या आठवड्यात आम्ही बसने जातोय.",
-    "en": "We’re going by bus this week.",
-    "notice": "“This week” means **just for now**, so it’s **“are” and “going”** together."
+    "en": "We’re going by bus this week."
    },
    "understand": {
     "loom": {
@@ -416,12 +415,12 @@
      ],
      "pick": 1
     },
-    "mr": "“जातोय” म्हणजे “जात आहोत”: गोष्ट **आत्ता किंवा सध्यापुरती** चालू आहे. इंग्रजीतही दोन भाग लागतात: “are” आणि “going”. दोन्हींपैकी **एकही गाळायचा नाही**.",
+    "mr": "“जातोय” म्हणजे “जात आहोत”: त्यातही दोन भाग आहेत. इंग्रजीतही तसंच: **“आहोत” म्हणजे “are”**, आणि “जात” म्हणजे “going”.",
     "en": "Use “am”, “is” or “are” with **“-ing”** for something happening now, or **only for now**. Marathi does the same with जात आहोत. In quick Marathi, जातो can do this job too, but in English “go” can’t."
    },
    "takeaway": [
     "Now, or just for a while? Use both parts: are going.",
-    "आत्ता किंवा सध्यापुरतं? दोन्ही भाग: are going."
+    "आत्ता किंवा सध्यापुरतं? दोन्ही भाग हवेत: are going."
    ]
   }
  ],

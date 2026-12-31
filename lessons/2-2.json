@@ -1,12 +1,13 @@
 {
  "id": "2-2",
  "chapter": 2,
+ "compareFirst": true,
  "title": "Know, have, want",
  "titleMr": "माहीत असणं, असणं, हवं असणं",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "kitchen",
-  "lead": "मला कळतंय, मला आठवतंय, मला हवंय: in Marathi, these sound like things that are going on right now. English doesn’t treat them as actions at all, so they never take “-ing”.",
+  "lead": "In the kitchen, somebody mentions a cousin’s new husband. You know the face, but not the name. How would you say it?",
   "hook": {
    "mr": "मला त्याचं नाव आठवत नाहीये.",
    "options": [
@@ -177,8 +178,7 @@
    ],
    "model": {
     "mr": "मला समजतंय.",
-    "en": "I understand.",
-    "notice": "It’s happening now, but **“understand” stays as it is**."
+    "en": "I understand."
    },
    "understand": {
     "loom": {
@@ -203,7 +203,7 @@
      ],
      "pick": 1
     },
-    "mr": "समजणं, माहीत असणं, हवं असणं, आठवणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. मराठीत “समजतंय” म्हणता येतं. इंग्रजीत अशा शब्दांना “-ing” लागत नाही, **आत्ताची गोष्ट असली तरी**.",
+    "mr": "समजणं, माहीत असणं, हवं असणं, आठवणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. मराठीत तरीही “समजतंय” म्हणता येतं, इंग्रजीत नाही.",
     "en": "You can’t stop and start understanding, the way you stop and start eating. So “know”, “understand”, “want”, “need”, “believe”, “remember” and “like” **keep their short form**, even for this very moment.",
     "also": [
      "“Think” can be both. An opinion: **“I think”** it’s good. An activity: wait, **“I’m thinking”**.",
@@ -237,7 +237,7 @@
     {
      "wrong": "Are you having any questions?",
      "right": "Do you have any questions?",
-     "why": "Even teachers and managers say this. Questions are **something you have**, not something you do.",
+     "why": "Questions are **something you have**, not something you do.",
      "mr": "तुमचे काही प्रश्न आहेत का?",
      "fluent": true
     }
@@ -339,8 +339,7 @@
    ],
    "model": {
     "mr": "माझ्याकडे दोन तिकिटं आहेत.",
-    "en": "I have two tickets.",
-    "notice": "In Marathi, the tickets are “near you”. In English, **you have them**."
+    "en": "I have two tickets."
    },
    "understand": {
     "loom": {
@@ -371,7 +370,7 @@
      ],
      "pick": 1
     },
-    "mr": "मराठीत “माझ्याकडे आहेत”, म्हणजे वाक्य तिकिटांबद्दल असतं. इंग्रजीत वाक्य **माझ्यापासून सुरू होतं**: “I have”. ही मालकी आहे, कृती नाही, म्हणून **“I’m having two tickets” होत नाही**.",
+    "mr": "मराठीत “माझ्याकडे आहेत”, म्हणजे वाक्य तिकिटांबद्दल असतं. इंग्रजीत वाक्य **माझ्यापासून सुरू होतं**: “I have”.",
     "en": "Use **“have”** for things you own, people in your family, time, and problems: I have two sisters, we have ten minutes. “Having” is only for **things you do**: having lunch, having a good time."
    },
    "takeaway": [

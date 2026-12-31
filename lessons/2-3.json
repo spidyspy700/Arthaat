@@ -1,12 +1,13 @@
 {
  "id": "2-3",
  "chapter": 2,
+ "compareFirst": true,
  "title": "Sent, or have sent",
  "titleMr": "“पाठवला”, की “पाठवला आहे”",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "latework",
-  "lead": "You already make this choice in Marathi: पाठवला or पाठवला आहे. English makes it too, with one strict rule about time. This lesson gives you that rule.",
+  "lead": "It’s late, and your manager asks whether you’ve spoken to the client. You rang her yesterday. How would you say it?",
   "hook": {
    "mr": "मी तिला कालच फोन केलाय.",
    "options": [
@@ -370,8 +371,7 @@
    ],
    "model": {
     "mr": "मी तो काल पाठवला.",
-    "en": "I sent it yesterday.",
-    "notice": "“Yesterday” is **over**, so it’s simply **“sent”**."
+    "en": "I sent it yesterday."
    },
    "understand": {
     "loom": {
@@ -408,7 +408,7 @@
      ],
      "pick": 1
     },
-    "mr": "काल, गेल्या आठवड्यात, सकाळी नऊला: ही **वेळ संपलेली आहे**. अशी वेळ सांगितली, की इंग्रजीत साधा भूतकाळ येतो: sent, called, met. मराठीत “काल पाठवलाय” चालतं, इंग्रजीत **“have sent yesterday” चालत नाही**.",
+    "mr": "“काल” म्हणजे **संपलेली वेळ**. मराठीत तिच्यासोबत “पाठवला” आणि “पाठवलाय” दोन्ही चालतं. इंग्रजीत फक्त पहिलं चालतं: “sent”.",
     "en": "Name a time that’s finished, and use the **simple past**: sent, called, went. “Yesterday”, “last week”, “in 2019”, “at nine” and “two days ago” all do this. “When” in a question does it too: **When did you send it?**"
    },
    "takeaway": [
@@ -541,8 +541,7 @@
    ],
    "model": {
     "mr": "मी रिपोर्ट पाठवला आहे.",
-    "en": "I have sent the report.",
-    "notice": "No time, only **the result: it’s with you now**. “Have” does the work of आहे."
+    "en": "I have sent the report."
    },
    "understand": {
     "loom": {

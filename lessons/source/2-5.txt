@@ -1,19 +1,20 @@
 title Which happened first | आधी काय घडलं?
 scene cinema
-lead When two things happened in the past, Marathi marks the earlier one with होता, होती or होतं. English marks it too, with one small word: "had". Without it, your listener may get the order wrong.
+order new
+lead You ran all the way to the station, and the platform was empty. A friend asks what happened. How would you say it?
 hook मी स्टेशनवर पोहोचलो, तेव्हा ट्रेन गेली होती. | *When I got to the station, the train had left. | When I got to the station, the train left.
 hookloom मी पोहोचलो;तेव्हा;ट्रेन;गेली होती > When;I got;the train;had left > 0-1 1-0 2-2 3-3! ^3
 hookwhy "गेली" आणि "गेली होती" यांत फरक आहे ना? इंग्रजीतही तोच आहे. "The train left" म्हणजे तुम्ही पोहोचलात आणि **मग ती गेली**, तुमच्या डोळ्यांसमोर. "Had left" म्हणजे ती **आधीच गेली होती**.
 
 = had | The earlier one takes "had" | आधी घडलेल्याला "had" | had started | ticket | The earlier one
-m आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता. | The film had started when we arrived. | Two past things. The film came **first**, so it takes **"had"**.
+m आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता. | The film had started when we arrived.
 l आम्ही पोहोचलो;तेव्हा;सिनेमा;सुरू झाला होता > The film;had started;when;we arrived > 0-3 1-2 2-0 3-1! ^1
-u "झाला होता" मधलं "होता" सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम "had" करतं: had started, had left. नंतर घडलेली गोष्ट **साध्या भूतकाळातच** राहते: we arrived.
+u "झाला होता" मधलं "होता" सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम "had" करतं: had started. नंतरची गोष्ट **साधीच** राहते: we arrived.
 v Put **"had"** before the earlier action, and use the third form after it: had started, had gone, had seen. The later action stays in the **simple past**: arrived, called. In speech, "had" becomes **'d**: they'd left.
 k Two past things? The earlier one takes "had", like झाला होता. | आधी घडलं? "had", जसं "झाला होता".
 g The film had started when we arrived, and all the good seats had gone. | and all the good seats had gone | The seats went **before you arrived** too, so "had" again. | आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या.
 g The film had already started when we arrived, and all the good seats had gone. | already | "Already" goes **after "had"**, just as it goes after "have" in lesson 1. | आम्ही पोहोचलो, तेव्हा सिनेमा आधीच सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या.
-x When I reached home, everyone ate dinner. | When I reached home, everyone had eaten dinner. | The first one says that they ate **after you came**. "Had" says that you **missed it**. | मी घरी पोहोचलो, तेव्हा सगळ्यांचं जेवण झालं होतं.
+x When I reached home, everyone ate dinner. | When I reached home, everyone had eaten dinner. | This says that they ate **after you came**. With "had", you **missed it**. | मी घरी पोहोचलो, तेव्हा सगळ्यांचं जेवण झालं होतं.
 x She was tired because she had work all night. | She was tired because she had worked all night. | After "had", the action takes its **third form: "worked"**. | ती थकली होती, कारण तिने रात्रभर काम केलं होतं.
 X I had gone to Nashik yesterday. | I went to Nashik yesterday. | गेलो होतो leads us to "had". But there's **only one past thing** here, so the simple past is enough. | मी काल नाशिकला गेलो होतो.
 c You called Aisha at ten, but she didn't answer. She was asleep by nine. What do you say later?
@@ -27,16 +28,16 @@ ok When I called, she'd left home.
 no She left home when I called. | When I called, she has left home.
 
 = bythetime | "By the time": it was already done | "तोपर्यंत": आधीच झालं होतं | By the time | train | By the time
-m आम्ही पोहोचेपर्यंत गाडी सुटली होती. | By the time we arrived, the train had left. | -पर्यंत becomes **"by the time"**, and it often brings **"had"** with it.
+m आम्ही पोहोचेपर्यंत गाडी सुटली होती. | By the time we arrived, the train had left.
 l आम्ही;पोहोचेपर्यंत;गाडी;सुटली होती > By the time;we;arrived;the train;had left > 0-1 1-0! 1-2 2-3 3-4 ^0
-u "पोहोचेपर्यंत" हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: "by the time" आणि "we arrived". तोपर्यंत जे **आधीच घडून गेलं होतं**, त्याला "had" लागतं.
+u "पोहोचेपर्यंत" हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: "by the time" आणि "we arrived". "सुटली होती" मधल्या "होती" साठी "had" येतं.
 v "By the time" means that something was **finished before that moment**. After it comes a full sentence, in the simple past: by the time she called, by the time I woke up. "Until" is different: it's for something that **continued up to that moment**.
 k By the time + simple past, and then "had". | "-पर्यंत": by the time, आणि मग "had".
 g By the time we arrived, the train had left, and the next one was at midnight. | and the next one was at midnight | This only tells us **a fact about that night**, so "was" is enough. | आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती.
 g By the time we arrived, the train had left, and the next one was at midnight, so we had missed the most important part of the wedding. | so we had missed the most important part of the wedding | When you reached the wedding, the best part was **already over**: "had missed". | आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती, त्यामुळे लग्नातला सगळ्यात महत्त्वाचा भाग आमचा हुकला होता.
 x Till I woke up, everyone had left. | By the time I woke up, everyone had left. | "Till" is for something that **goes on**. They were **already gone**, so "by the time". | मी उठेपर्यंत सगळे निघून गेले होते.
-x By the time she will come, we'll finish. | By the time she comes, we'll have finished. | After "by the time", there's **no "will"**. The same is true after "when". | ती येईपर्यंत आमचं झालेलं असेल.
-X By the time we reached, the food was over. | By the time we got there, the food had run out. | People do say it. But "reach" needs **a place after it**, and food that's all eaten has **"run out"**. | आम्ही पोहोचेपर्यंत जेवण संपलं होतं.
+x By the time she will come, we'll finish. | By the time she comes, we'll have finished. | After "by the time", there's **no "will"**. We'll be done before she comes, so "we'll have finished". | ती येईपर्यंत आमचं झालेलं असेल.
+X By the time we reached, the food was over. | By the time we got there, the food had run out. | "Reach" needs **a place after it**, and food that's all eaten has **"run out"**. | आम्ही पोहोचेपर्यंत जेवण संपलं होतं.
 c You arrived at ten. The shops closed at nine. What do you tell your sister?
 * By the time I arrived, the shops had closed. | They closed **before you came**: "had closed".
 - Until I arrived, the shops had closed. | "Until" is for something that **continued**, such as waiting.

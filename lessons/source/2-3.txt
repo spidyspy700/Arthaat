@@ -1,14 +1,15 @@
 title Sent, or have sent | "पाठवला", की "पाठवला आहे"
 scene latework
-lead You already make this choice in Marathi: पाठवला or पाठवला आहे. English makes it too, with one strict rule about time. This lesson gives you that rule.
+order new
+lead It's late, and your manager asks whether you've spoken to the client. You rang her yesterday. How would you say it?
 hook मी तिला कालच फोन केलाय. | *I called her yesterday. | I have called her yesterday.
 hookloom मी;तिला;कालच;फोन केलाय > I;called;her;yesterday > 0-0 1-2 2-3 3-1! ^1
 hookwhy मराठीत "कालच फोन केलाय" हे अगदी नैसर्गिक आहे. इंग्रजीत मात्र "yesterday" सारखी **संपलेली वेळ** सांगितली, की "have called" चालत नाही. वेळ सांगितली, तर **"I called"**.
 
 = when | You say when: "sent" | कधी ते सांगितलं: "sent" | sent | envelope | Saying when
-m मी तो काल पाठवला. | I sent it yesterday. | "Yesterday" is **over**, so it's simply **"sent"**.
+m मी तो काल पाठवला. | I sent it yesterday.
 l मी;तो;काल;पाठवला > I;sent;it;yesterday > 0-0 1-2 2-3 3-1! ^1
-u काल, गेल्या आठवड्यात, सकाळी नऊला: ही **वेळ संपलेली आहे**. अशी वेळ सांगितली, की इंग्रजीत साधा भूतकाळ येतो: sent, called, met. मराठीत "काल पाठवलाय" चालतं, इंग्रजीत **"have sent yesterday" चालत नाही**.
+u "काल" म्हणजे **संपलेली वेळ**. मराठीत तिच्यासोबत "पाठवला" आणि "पाठवलाय" दोन्ही चालतं. इंग्रजीत फक्त पहिलं चालतं: "sent".
 v Name a time that's finished, and use the **simple past**: sent, called, went. "Yesterday", "last week", "in 2019", "at nine" and "two days ago" all do this. "When" in a question does it too: **When did you send it?**
 k Yesterday, last week, at nine? Simple past: sent. | काल, गेल्या आठवड्यात, नऊला? साधा भूतकाळ: sent.
 g I sent it to Meera yesterday. | to Meera | Who it went to comes **before the time**, as in lesson 1. | मी तो काल मीराला पाठवला.
@@ -27,7 +28,7 @@ s मी परवा डॉक्टरांना भेटलो. त्य�
 no I have seen the doctor the day before yesterday. He told me to rest.
 
 = result | It matters now: "have sent" | आत्ता महत्त्वाचं: "have sent" | have sent | clip | It matters now
-m मी रिपोर्ट पाठवला आहे. | I have sent the report. | No time, only **the result: it's with you now**. "Have" does the work of आहे.
+m मी रिपोर्ट पाठवला आहे. | I have sent the report.
 l मी;रिपोर्ट;पाठवला;आहे > I;have;sent;the report > 0-0 1-3 2-2 3-1! ^1
 u "पाठवला आहे" म्हणजे काम झालं, आणि **त्याचा परिणाम आत्ता आहे**. ह्या "आहे" चं काम इंग्रजीत **"have" करतं**: I have sent. कधी पाठवला, हे इथे सांगितलेलं नाही.
 v Use **"have"** or "has" when you **don't say when**, and it matters now: I've sent it, so please check. "Already", "just", "yet" and "ever" often come with it. In speech, "I have" becomes **"I've"**.

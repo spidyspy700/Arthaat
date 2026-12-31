@@ -1,14 +1,15 @@
 title Every day, or now | रोज, की आत्ता
 scene lift
-lead Marathi often uses the same word for a daily habit and for this very moment. English uses two different forms, and the listener hears the difference at once.
+order new
+lead You're talking to a friend at work, and your lift is here. You have to go. How would you say it?
 hook मी निघतो. नंतर बोलू. | *I'm leaving. Let's talk later. | I leave. Let's talk later.
 hookloom मी;निघतो > I'm;leaving > 0-0 1-1! ^1
 hookwhy मराठीत "मी रोज आठला निघतो" आणि "मी निघतो, नंतर बोलू" या दोन्हींत शब्द एकच: निघतो. इंग्रजीत मात्र आत्ता घडत असेल, तर **"I'm leaving"**. "I leave" ऐकलं, की **रोजची सवय** वाटते.
 
 = habit | Every day: "go" | रोजची गोष्ट: "go" | go | train | Every day
-m आम्ही रोज ट्रेनने जातो. | We go by train every day. | This is a habit, so the action is in its **short form: "go"**.
+m आम्ही रोज ट्रेनने जातो. | We go by train every day.
 l आम्ही;रोज;ट्रेनने;जातो > We;go;by train;every day > 0-0 1-3 2-2 3-1! ^1
-u "जातो" इथे आत्ताची गोष्ट सांगत नाही, तर **रोजची सवय** सांगतो. इंग्रजीत सवयीसाठी क्रियापदाचं साधं रूप येतं: we go, they work. "He", "she" किंवा एका व्यक्तीचं नाव असेल, तर **"s" लागतो**: she goes.
+u मराठीत "जातो" हे रोजच्या सवयीलाही चालतं, आणि कधीकधी आत्ताच्या गोष्टीलाही. इंग्रजीत **"go" फक्त सवय सांगतो**. "He", "she" किंवा एका व्यक्तीचं नाव असेल, तर **"s" लागतो**: she goes.
 v Use the short form for **habits, routines and facts**. After "he", "she", "it" or one person's name, add an "s": **she goes**, Sagar works. "Usually", "often" and "every day" are signs of a habit.
 k A habit? Use the short form: we go, she goes. | रोजची सवय? साधं रूप: we go, she goes.
 g We go by train every day, but Sagar takes the bus. | but Sagar takes the bus | Sagar is one person, so **"take" becomes "takes"**. | आम्ही रोज ट्रेनने जातो, पण सागर बसने जातो.
@@ -29,11 +30,11 @@ ok Our library opens at 9 but the canteen opens at 10
 no Our library is opening at nine, but the canteen is opening at ten. | Our library open at nine, but the canteen open at ten.
 
 = now | Now, or just for now: "are going" | आत्ता, किंवा सध्या: "are going" | going | ticket | Now, or for now
-m या आठवड्यात आम्ही बसने जातोय. | We're going by bus this week. | "This week" means **just for now**, so it's **"are" and "going"** together.
+m या आठवड्यात आम्ही बसने जातोय. | We're going by bus this week.
 l या आठवड्यात;आम्ही;बसने;जातोय > We're;going;by bus;this week > 0-3 1-0 2-2 3-1! ^1
-u "जातोय" म्हणजे "जात आहोत": गोष्ट **आत्ता किंवा सध्यापुरती** चालू आहे. इंग्रजीतही दोन भाग लागतात: "are" आणि "going". दोन्हींपैकी **एकही गाळायचा नाही**.
+u "जातोय" म्हणजे "जात आहोत": त्यातही दोन भाग आहेत. इंग्रजीतही तसंच: **"आहोत" म्हणजे "are"**, आणि "जात" म्हणजे "going".
 v Use "am", "is" or "are" with **"-ing"** for something happening now, or **only for now**. Marathi does the same with जात आहोत. In quick Marathi, जातो can do this job too, but in English "go" can't.
-k Now, or just for a while? Use both parts: are going. | आत्ता किंवा सध्यापुरतं? दोन्ही भाग: are going.
+k Now, or just for a while? Use both parts: are going. | आत्ता किंवा सध्यापुरतं? दोन्ही भाग हवेत: are going.
 g We're going by bus this week because the trains are running late. | because the trains are running late | The trains are late **these days, not always**, so "are running". | ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात आम्ही बसने जातोय.
 g We usually go by train, but we're going by bus this week because the trains are running late. | We usually go by train, but | The first half is **the habit**. The second half is **just for now**. | आम्ही सहसा ट्रेनने जातो, पण ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात बसने जातोय.
 x Wait, I look for my keys. | Wait, I'm looking for my keys. | It's happening **at this moment**. | थांब, मी किल्ल्या शोधतोय.

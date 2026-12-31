@@ -1,17 +1,18 @@
 title The future | पुढची गोष्ट
 scene busstand
-lead Marathi can use जातो, जातोय or जाणार for tomorrow. English also has several ways, and each one tells the listener something extra: is it already arranged, or did you decide just now?
+order new
+lead You're at the bus stand with a friend whose hands are full of bags. Their phone rings. How would you offer to answer it?
 hook फोन वाजतोय. मी घेतो! | *The phone's ringing. I'll get it! | The phone's ringing. I get it!
 hookloom फोन वाजतोय;मी;घेतो > The phone's ringing;I'll;get it > 0-0 1-1 2-2! 2-1! ^1
 hookwhy मराठीत "घेतो" म्हटलं, की पुरेसं आहे. इंग्रजीत हे आत्ताच ठरवलं, हे **"I'll" मुळे कळतं**. नुसतं "I get it" म्हणजे **"मला समजलं"**!
 
 = arranged | Already arranged: "I'm going" | आधीच ठरलेलं: "I'm going" | I'm going | ticket | Already arranged
-m मी उद्या मुंबईला जातोय. | I'm going to Mumbai tomorrow. | The ticket is booked. It's **arranged**, so **"I'm going"** works for tomorrow too.
+m मी उद्या मुंबईला जातोय. | I'm going to Mumbai tomorrow.
 l मी;उद्या;मुंबईला;जातोय > I'm;going;to Mumbai;tomorrow > 0-0 1-3 2-2 3-1! ^1
 u "उद्या जातोय" म्हणजे गोष्ट **आधीच ठरलेली आहे**: तिकीट काढलंय, कोणाला सांगितलंय. इंग्रजीतही तसंच: "I'm going tomorrow". इथे मराठी आणि इंग्रजी **अगदी एकसारखं** चालतं.
 v Use "am", "is" or "are" with "-ing" and **a time in the future** when the thing is **already arranged**: I'm meeting her on Monday. If you only intend to do it, say **"I'm going to"**: I'm going to learn to swim this year.
 also Timetables use the short form: the train **leaves at six** tomorrow. The railway decided it, not you. | वेळापत्रकासाठी साधं रूप: the train **leaves at six** tomorrow.
-k Ticket booked, people told? I'm going tomorrow. | ठरलंय? "I'm going tomorrow", जसं "जातोय".
+k Already arranged? Say "I'm going", even for tomorrow. | आधीच ठरलंय? उद्यासाठीही "I'm going", जसं "जातोय".
 g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch. | and I'm meeting my cousin for lunch | You've **fixed it with your cousin**, so "I'm meeting". | मी उद्या मुंबईला जातोय, आणि बहिणीला जेवायला भेटतोय.
 g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch before my interview at three. | before my interview at three | The exact time comes **last**, as in lesson 1. | मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय.
 x I will going to Pune on Friday. | I'm going to Pune on Friday. | "Will" and "going" are **two different ways**. Don't mix them. | मी शुक्रवारी पुण्याला जातोय.
@@ -27,9 +28,9 @@ s मी सोमवारी डॉक्टरांना भेटतोय
 no I see the doctor on Monday. | I will seeing the doctor on Monday.
 
 = decided | Decided right now: "I'll" | आत्ताच ठरवलं: "I'll" | I'll help | badge | Decided right now
-m थांबा, मी मदत करतो. | Wait, I'll help. | You decided **this very second**, because you saw the need: **"I'll"**.
+m थांबा, मी मदत करतो. | Wait, I'll help.
 l थांबा;मी;मदत करतो > Wait;I'll;help > 0-0 1-1! 2-2 2-1! ^1
-u "मी मदत करतो" हे रोजच्या सवयीलाही चालतं आणि आत्ताच्या निर्णयालाही. इंग्रजीत **आत्ता ठरवलेली गोष्ट**, मदतीची तयारी किंवा वचन असेल, तर **"I'll" लागतं**. "I help" म्हटलं, की रोजची सवय वाटते.
+u "मी मदत करतो" हे रोजच्या सवयीलाही चालतं, आणि आत्ताच्या निर्णयालाही. इंग्रजीत "I help" म्हटलं, की **रोजची सवय** वाटते. म्हणून आत्ताच्या निर्णयाला वेगळा शब्द आहे.
 v Use **"I'll"** for a decision you make **as you speak**, for an offer and for a promise: I'll carry that, I'll call you tonight. "Will" is also for what you believe about the future: it'll be fine. For "no", it's **"won't"**.
 k Offering, promising, deciding right now? I'll. | आत्ताच ठरवलं? मदत? वचन? "I'll".
 g Wait, I'll help you with those bags. | you with those bags | "Help" takes **the person** first, and then **"with"** and the thing. | थांबा, मी तुम्हाला त्या बॅगांसाठी मदत करतो.
