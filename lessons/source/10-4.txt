@@ -1,5 +1,6 @@
 title Cover letters and applications | अर्जासोबतचं पत्र
 scene application
+order new
 lead Two hundred people have written "I am hardworking". One has written about a printer. Which letter would you still remember at lunch?
 hook मला या कामात रस आहे. | *I'm interested in this job. | I'm interested to this job.
 hookloom मला;या कामात;रस आहे > I'm;interested;in;this job > 0-0 1-3 1-2! 2-1 ^2
@@ -16,11 +17,11 @@ b Yours sincerely,
 b Tanvi More
 
 = proof | Show what you did, not what you are | "मी मेहनती आहे" नको, काय केलं ते सांगा | I ran | badge | What you've done
-m मी कॉलेजचं हेल्प डेस्क चालवलं. | I ran the college help desk. | चालवणं for a shop, a desk or a club is **"run"**.
+m मी कॉलेजचं हेल्प डेस्क चालवलं. | I ran the college help desk.
 l मी;कॉलेजचं;हेल्प डेस्क;चालवलं > I;ran;the college;help desk > 0-0 1-2 2-3 3-1! ^1
 u "मी मेहनती आहे" हे कोणीही लिहू शकतं. **काय केलं** ते लिहिलं, की वाचणारा स्वतःच म्हणतो, हा माणूस मेहनती दिसतो. एक काम आणि **एक आकडा** पुरतो.
 v Swap each describing word for **an action**: ran, built, taught, repaired. Then add **a number** or a result. A statement of purpose for a university works the same way, only longer: one thing that happened, what you learnt from it, and what you want to study next.
-k Not "I am hardworking" but "I ran the help desk". | गुण नको, काम सांगा.
+k Write what you did, not what you are: I ran the help desk. | "मी असा आहे" नको, काय केलं ते लिहा: I ran the help desk.
 g I ran the college help desk for a year. | for a year | It's over, so **"ran"**, with no "have". | मी वर्षभर कॉलेजचं हेल्प डेस्क चालवलं.
 g I ran the college help desk for a year and cut the waiting time from an hour to ten minutes. | and cut the waiting time from an hour to ten minutes | **From** here **to** there: a result that people can see. | मी वर्षभर कॉलेजचं हेल्प डेस्क चालवलं, आणि थांबायचा वेळ एका तासावरून दहा मिनिटांवर आणला.
 x I am having two years of experience. | I have two years of experience. | From lesson 6: you **have** it, all the time. | मला दोन वर्षांचा अनुभव आहे.
@@ -35,11 +36,11 @@ s मी पाच मुलांना पोहायला शिकवल�
 no I learnt five children to swim. | I teached five children to swim.
 
 = fit | Say why it's this place | हेच ठिकाण का? | What draws me here | lens | Why them
-m शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय. | What draws me here is your work with schools. | The reason comes **last**, as in lesson 40.
+m शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय. | What draws me here is your work with schools.
 l शाळांसोबतचं;तुमचं काम;मला;इथे;घेऊन आलंय > What draws;me;here is;your work;with schools > 0-4 1-3! 2-1 3-2 4-0 ^3
 u नाव बदलून तेच पत्र दहा ठिकाणी पाठवता येत असेल, तर ते पत्र **कोणासाठीच नाही**. **एक तरी वाक्य** असं हवं, जे फक्त याच ठिकाणाबद्दल आहे.
 v Look for one thing that they do, and that **you care about**. Praise such as "your great company" fits everybody, so it reaches nobody. **"What draws me here is"** promises a real reason, and then you have to give one.
-k One line that fits only them. | एक वाक्य, फक्त त्यांच्यासाठी.
+k Write one line that fits only this place: What draws me here is your work with schools. | फक्त याच ठिकाणाला लागू होईल, असं एक वाक्य लिहा.
 g What draws me here is your work with schools in small towns. | in small towns | The more exact you are, the more they **believe** you. | छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय.
 g What draws me here is your work with schools in small towns, because I went to one myself. | because I went to one myself | "One" is **a school** in a small town. | छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय, कारण मी स्वतः तशाच एका शाळेत शिकलो.
 x I am interested to join your team. | I am interested in joining your team. | After "in", it's **"joining"**. | मला तुमच्या टीममध्ये यायला आवडेल.

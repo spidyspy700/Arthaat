@@ -1,12 +1,13 @@
 {
  "id": "8-3",
  "chapter": 8,
+ "compareFirst": true,
  "title": "Conditionals: if it happens",
  "titleMr": "झालं तर",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "farm",
-  "lead": "पाऊस पडला, तर आम्ही येणार नाही. Marathi uses पडला, a past form, for something that may happen tomorrow. English uses the simplest form it has. Many people reach for “will” here, and it doesn’t belong.",
+  "lead": "The rain has turned your uncle’s farm green, and he’s having people over on Sunday. You’d love your friend to be there too. How would you say it?",
   "hook": {
    "mr": "तू आलीस, तर मला आनंद होईल.",
    "options": [
@@ -215,8 +216,7 @@
    ],
    "model": {
     "mr": "पाऊस पडला, तर आम्ही येणार नाही.",
-    "en": "If it rains, we won’t come.",
-    "notice": "पडला becomes **“rains”**, and येणार नाही becomes “won’t come”."
+    "en": "If it rains, we won’t come."
    },
    "understand": {
     "loom": {
@@ -257,8 +257,8 @@
     "en": "In the “if” half, use **the short form**, though you mean the future. In the other half, use **“will”**, “can”, “should” or an order: If you see her, tell her to call. When something is always true, both halves are short: If you heat ice, it melts."
    },
    "takeaway": [
-    "If it rains, we won’t come. One “will”, not two.",
-    "“if” च्या भागात “will” नको."
+    "After “if”, the short form. “Will” goes in the other half: If it rains, we won’t come.",
+    "“if” नंतर साधं रूप. “will” दुसऱ्या भागात: If it rains, we won’t come."
    ]
   },
   {
@@ -283,7 +283,7 @@
     {
      "wrong": "Unless and until you apologise, she won’t talk to you.",
      "right": "She won’t talk to you until you apologise.",
-     "why": "“Unless and until” is heard in many offices, but **one of them is enough**.",
+     "why": "“Unless” and “until” both do the job here, so **one of them is enough**.",
      "mr": "तू माफी मागेपर्यंत ती तुझ्याशी बोलणार नाही.",
      "fluent": true
     }
@@ -384,8 +384,7 @@
    ],
    "model": {
     "mr": "तू सांगितल्याशिवाय मला कळणार नाही.",
-    "en": "I won’t know unless you tell me.",
-    "notice": "सांगितल्याशिवाय is **“unless you tell me”**. There’s no second “not”."
+    "en": "I won’t know unless you tell me."
    },
    "understand": {
     "loom": {
@@ -430,8 +429,8 @@
     "en": "**“Unless”** means “if not”, and it takes the short form, just like “if”. **“In case”** is for being ready now for something that may come later: Take an umbrella in case it rains. “As long as” sets a friendly condition: You can stay as long as you like cats."
    },
    "takeaway": [
-    "Unless you tell me: if you don’t tell me.",
-    "unless: “if ... not”. अजून “not” नको."
+    "“Unless” means “if not”, so don’t add another “not”: I won’t know unless you tell me.",
+    "“unless” मध्ये “not” आधीच आहे, अजून एक नको: I won’t know unless you tell me."
    ]
   }
  ],

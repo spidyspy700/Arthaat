@@ -1,6 +1,7 @@
 {
  "id": "12-1",
  "chapter": 12,
+ "compareFirst": true,
  "title": "Asking and reminding",
  "titleMr": "आठवण करून देताना",
  "goal": {
@@ -214,8 +215,7 @@
    ],
    "model": {
     "mr": "तुम्हाला तो फॉर्म वाचायला जमलं का?",
-    "en": "Have you had a chance to read the form?",
-    "notice": "It asks whether there was **time**, not why it isn’t done."
+    "en": "Have you had a chance to read the form?"
    },
    "understand": {
     "loom": {
@@ -256,8 +256,8 @@
     "en": "This line blames the week, and **not the person**, so it’s easy to answer honestly. **“Remember”** happens in your own head. If someone else does it for you, they **remind** you."
    },
    "takeaway": [
-    "Have you had a chance to?",
-    "“झालं का नाही” नको, “जमलं का”."
+    "Ask whether there was time, not why it isn’t done: Have you had a chance to read it?",
+    "“का झालं नाही” नको, “वेळ मिळाला का” विचारा: Have you had a chance to read it?"
    ]
   },
   {
@@ -373,8 +373,7 @@
    ],
    "model": {
     "mr": "मला त्या शुक्रवारपर्यंत खरंच हव्यात.",
-    "en": "I do need them by Friday.",
-    "notice": "One small **“do”**, and nobody thinks that it’s only a wish."
+    "en": "I do need them by Friday."
    },
    "understand": {
     "loom": {
@@ -421,8 +420,8 @@
     "en": "In an ordinary sentence, “do” is silent. Bring it back, say it a little louder, and it means **खरंच**: I do need it, she does know. It takes the ending from the action: **“she does need”**."
    },
    "takeaway": [
-    "I do need it. She does know.",
-    "खरंच म्हणजे do, does, did."
+    "Put “do”, “does” or “did” before the action: I do need it. It’s firm, and still polite.",
+    "क्रियेच्या आधी do, does किंवा did: I do need it. ठाम, तरी नम्र."
    ]
   }
  ],

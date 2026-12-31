@@ -1,16 +1,17 @@
 title Conditionals: if it happens | झालं तर
 scene farm
-lead पाऊस पडला, तर आम्ही येणार नाही. Marathi uses पडला, a past form, for something that may happen tomorrow. English uses the simplest form it has. Many people reach for "will" here, and it doesn't belong.
+order new
+lead The rain has turned your uncle's farm green, and he's having people over on Sunday. You'd love your friend to be there too. How would you say it?
 hook तू आलीस, तर मला आनंद होईल. | *I'll be happy if you come. | I'll be happy if you will come.
 hookloom तू आलीस;तर;मला;आनंद होईल > I'll be;happy;if;you come > 0-3! 1-2 2-0 3-1 ^3
 hookwhy "आलीस" हे भूतकाळासारखं दिसतं, पण गोष्ट पुढची आहे. इंग्रजीतही "if" च्या नंतर **"will" नको**, साधं रूप पुरतं: **"if you come"**.
 
 = if | If it rains, we won't come | "if" च्या नंतर "will" नको | If it rains | flag | It may happen
-m पाऊस पडला, तर आम्ही येणार नाही. | If it rains, we won't come. | पडला becomes **"rains"**, and येणार नाही becomes "won't come".
+m पाऊस पडला, तर आम्ही येणार नाही. | If it rains, we won't come.
 l पाऊस पडला;तर;आम्ही;येणार नाही > If;it rains;we;won't come > 0-1! 1-0 2-2 3-3 ^1
 u "तर" वाक्याच्या मध्ये येतो, आणि "if" **सुरुवातीला**. अट असलेल्या भागात साधं रूप: it rains. परिणामाच्या भागात **"will" किंवा "won't"**: we won't come.
 v In the "if" half, use **the short form**, though you mean the future. In the other half, use **"will"**, "can", "should" or an order: If you see her, tell her to call. When something is always true, both halves are short: If you heat ice, it melts.
-k If it rains, we won't come. One "will", not two. | "if" च्या भागात "will" नको.
+k After "if", the short form. "Will" goes in the other half: If it rains, we won't come. | "if" नंतर साधं रूप. "will" दुसऱ्या भागात: If it rains, we won't come.
 g If it rains tomorrow, we won't come. | tomorrow | The future time is there, and the action **still stays short**. | उद्या पाऊस पडला, तर आम्ही येणार नाही.
 g If it rains tomorrow, we won't come, but we can meet on Sunday if you're free. | but we can meet on Sunday if you're free | "If" can go **in the middle** too. Then there's no comma before it. | उद्या पाऊस पडला, तर आम्ही येणार नाही, पण तू मोकळा असलास तर रविवारी भेटू शकतो.
 x If you will study, you will pass. | If you study, you will pass. | "Will" belongs in **one half only**. | अभ्यास केलास, तर पास होशील.
@@ -26,16 +27,16 @@ s वेळ मिळाला, तर मी तुला मदत करे�
 no If I will get time, I'll help you. | If I got time, I help you.
 
 = unless | "Unless" and "in case" | नाहीतर, आणि असू दे | unless | bubble | Only if, and just in case
-m तू सांगितल्याशिवाय मला कळणार नाही. | I won't know unless you tell me. | सांगितल्याशिवाय is **"unless you tell me"**. There's no second "not".
+m तू सांगितल्याशिवाय मला कळणार नाही. | I won't know unless you tell me.
 l तू;सांगितल्याशिवाय;मला;कळणार नाही > I;won't know;unless;you tell me > 0-3 1-2! 1-3 2-0 3-1 ^2
 u "-ल्याशिवाय" म्हणजे **"तसं झालं नाही, तर"**. इंग्रजीत हे सगळं "unless" या एका शब्दात आहे. त्याच्या आत **"not" आधीच आहे**, म्हणून अजून एक नको.
 v **"Unless"** means "if not", and it takes the short form, just like "if". **"In case"** is for being ready now for something that may come later: Take an umbrella in case it rains. "As long as" sets a friendly condition: You can stay as long as you like cats.
-k Unless you tell me: if you don't tell me. | unless: "if ... not". अजून "not" नको.
+k "Unless" means "if not", so don't add another "not": I won't know unless you tell me. | "unless" मध्ये "not" आधीच आहे, अजून एक नको: I won't know unless you tell me.
 g I won't know unless you tell me what you need. | what you need | From lesson 3, **the plain order**: "what you need". | तुला काय हवंय ते सांगितल्याशिवाय मला कळणार नाही.
 g I won't know unless you tell me what you need, so write it down in case I forget. | so write it down in case I forget | "In case" is **विसरलो तर, म्हणून आधीच**. | तुला काय हवंय ते सांगितल्याशिवाय मला कळणार नाही, म्हणून लिहून ठेव, मी विसरलो तर असू दे.
 x Unless you don't hurry, we'll be late. | Unless you hurry, we'll be late. | "Unless" has the **"not" inside it**. | तू घाई केली नाहीस, तर उशीर होईल.
 x Take some water in case you will get thirsty. | Take some water in case you get thirsty. | After "in case", **no "will"**. | तहान लागली तर असू दे, थोडं पाणी घे.
-X Unless and until you apologise, she won't talk to you. | She won't talk to you until you apologise. | "Unless and until" is heard in many offices, but **one of them is enough**. | तू माफी मागेपर्यंत ती तुझ्याशी बोलणार नाही.
+X Unless and until you apologise, she won't talk to you. | She won't talk to you until you apologise. | "Unless" and "until" both do the job here, so **one of them is enough**. | तू माफी मागेपर्यंत ती तुझ्याशी बोलणार नाही.
 c Your mother gives you a torch for the trek. Why?
 * She gives it in case it gets dark. | She's getting ready **now** for something that may happen.
 - She gives it unless it gets dark. | This says that in the dark, you **don't get it**!

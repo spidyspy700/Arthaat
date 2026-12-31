@@ -1,6 +1,7 @@
 {
  "id": "11-3",
  "chapter": 11,
+ "compareFirst": true,
  "title": "Speaking in a meeting",
  "titleMr": "मीटिंगमध्ये बोलताना",
  "goal": {
@@ -213,8 +214,7 @@
    ],
    "model": {
     "mr": "मी इथे काही सांगू का?",
-    "en": "Could I add something here?",
-    "notice": "“Add” says that you’re **building**, not breaking in."
+    "en": "Could I add something here?"
    },
    "understand": {
     "loom": {
@@ -259,8 +259,8 @@
     "en": "The first line is only a **door**. “Sorry to jump in” works too. Say it as soon as the speaker breathes, and the room will **wait for you** while you find your words."
    },
    "takeaway": [
-    "A short line first, and then your point.",
-    "आधी छोटं वाक्य, मग मुद्दा."
+    "Get in with a short line, and then make your point: Could I add something here?",
+    "आधी छोटं वाक्य, मग मुद्दा: Could I add something here?"
    ]
   },
   {
@@ -376,8 +376,7 @@
    ],
    "model": {
     "mr": "मीराने म्हटल्याप्रमाणे, वेळ कमी आहे.",
-    "en": "As Meera said, we’re short of time.",
-    "notice": "-प्रमाणे is **“as”**, and no “told” follows it."
+    "en": "As Meera said, we’re short of time."
    },
    "understand": {
     "loom": {
@@ -417,8 +416,8 @@
     "en": "Start with a name, agree with one part, and then add **your own step**. “As Meera said” and “I like Omkar’s idea, and” make people listen. Your own view needs **“I think”**, because “according to” is only for other people."
    },
    "takeaway": [
-    "As Meera said, and then your point.",
-    "आधी नाव, मग आपला मुद्दा."
+    "Name the person first, and then add your point: As Meera said, we’re short of time.",
+    "आधी त्या व्यक्तीचं नाव, मग आपला मुद्दा: As Meera said."
    ]
   }
  ],

@@ -1,16 +1,17 @@
 title Reported speech: he said, she asked | ती म्हणाली, त्याने विचारलं
 scene balcony
-lead Marathi can repeat somebody's exact words: ती म्हणाली, "मी येते." English can too, but in ordinary talk it does something else. It moves the words one step into the past.
+order new
+lead From her balcony, your neighbour asks why her son came to your kitchen. You tell her what he said. How would you say it?
 hook तो म्हणाला, "मला भूक लागलीये." | *He said that he was hungry. | He told that he was hungry.
 hookloom तो;म्हणाला;मला भूक लागलीये > He;said;that he was hungry > 0-0 1-1! 2-2 ^1
 hookwhy म्हणाला म्हणजे "said", आणि सांगितलं म्हणजे "told". **"Told" ला माणूस लागतोच**: He told **me** that he was hungry. कोणाला सांगितलं ते नसेल, तर **"said"**.
 
 = said | "She said that she was coming" | ती म्हणाली, "मी येते." | was coming | bubble | Passing on a message
-m ती म्हणाली, "मी येतेय." | She said that she was coming. | मी becomes **"she"**, and येतेय moves back: **"was coming"**.
+m ती म्हणाली, "मी येतेय." | She said that she was coming.
 l ती;म्हणाली;मी;येतेय > She;said;that she;was coming > 0-0 1-1 2-2 3-3! ^3
 u मराठीत तिचे शब्द **जसेच्या तसे** ठेवता येतात: "मी येतेय." इंग्रजीत दोन गोष्टी बदलतात: "मी" ची **"she"** होते, आणि काळ **एक पाऊल मागे** जातो: is चं was, will चं would.
 v When you pass on somebody's words, step back once: is becomes "was", have becomes "had", will becomes "would", and can becomes "could". If it's still true, you may leave it: She said that she lives in Pune. "Said" stands alone, and **"told" needs a person**: She told me.
-k She said that she was... She told me that she was... | is: was. will: would. "told" ला माणूस हवाच.
+k Passing on someone's words? Step back once: is becomes was, will becomes would. "Told" needs a person: she told me. | दुसऱ्याचं बोलणं सांगताय? काळ एक पाऊल मागे: is चं was, will चं would. "told" ला माणूस हवाच: she told me.
 g She said that she was coming, but she would be a little late. | but she would be a little late | Her words were "I'll be late", so **"will" becomes "would"**. | ती म्हणाली, की ती येतेय, पण तिला थोडा उशीर होईल.
 g She said that she was coming, but she would be a little late because she had missed the bus. | because she had missed the bus | She said, "I've missed the bus." **"Have" becomes "had"**. | ती म्हणाली, की ती येतेय, पण तिला थोडा उशीर होईल, कारण तिची बस चुकली.
 x He said me that he was busy. | He told me that he was busy. | With a person, it's **"told"**. | तो मला म्हणाला, की तो कामात आहे.
@@ -26,11 +27,11 @@ s तो म्हणाला, "मी उद्या फोन करेन."
 no He told that he would call the next day. | He said that he will calls tomorrow.
 
 = asked | "He asked when it was" and "She told me to wait" | विचारलं, आणि करायला सांगितलं | asked me whether | clip | Questions and orders
-m त्याने मला विचारलं, "तू येतोस का?" | He asked me whether I was coming. | का becomes **"whether"**, and the question turns into a plain sentence.
+m त्याने मला विचारलं, "तू येतोस का?" | He asked me whether I was coming.
 l त्याने;मला;विचारलं;तू येतोस;का? > He;asked;me;whether;I was coming > 0-0 1-2 2-1 3-4 4-3! ^3
 u लेसन ३ आठवतो का? दुसऱ्याचा प्रश्न सांगताना इंग्रजीत **साधा क्रम** येतो: "when it was", "when was it" नाही. आणि हो-नाहीचा प्रश्न असेल, तर **"का" साठी "whether"** किंवा "if".
 v A question inside your sentence loses its **"do" and its question mark**: He asked where I lived. An order becomes **"to"** and the short form: She told me **to wait**. For "don't", it's "not to": She told me not to worry.
-k He asked where I lived. She told me to wait. | प्रश्न: साधा क्रम. आज्ञा: told me to.
+k A question takes the plain order: he asked where I lived. An order takes "to": she told me to wait. | प्रश्न: साधा क्रम, he asked where I lived. आज्ञा: "to", she told me to wait.
 g He asked me whether I was coming to the wedding. | to the wedding | The place comes **after the action**. | त्याने मला विचारलं, की मी लग्नाला येतोय का.
 g He asked me whether I was coming to the wedding, and told me to bring my own umbrella. | and told me to bring my own umbrella | His words were "Bring your own umbrella." An order becomes **"told me to"**. | त्याने मला विचारलं, की मी लग्नाला येतोय का, आणि स्वतःची छत्री आणायला सांगितली.
 x She asked me where did I work. | She asked me where I worked. | It isn't a question now, so there's **no "did"**. | तिने मला विचारलं, की मी कुठे काम करतो.

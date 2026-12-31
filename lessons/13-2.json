@@ -1,6 +1,7 @@
 {
  "id": "13-2",
  "chapter": 13,
+ "compareFirst": true,
  "title": "Idioms and song lines",
  "titleMr": "वाक्प्रचार आणि गाण्याच्या ओळी",
  "goal": {
@@ -206,8 +207,7 @@
    ],
    "model": {
     "mr": "माझ्या पोटात कावळे ओरडतायत.",
-    "en": "I could eat a horse.",
-    "notice": "Nobody is cooking a horse, and **nobody has crows** inside."
+    "en": "I could eat a horse."
    },
    "understand": {
     "loom": {
@@ -247,8 +247,8 @@
     "en": "Look at **the moment** before the words. If people are waiting for lunch and someone mentions a horse, it’s about hunger. An idiom is also **frozen**: you can’t change its words, its “a” or its “the”."
    },
    "takeaway": [
-    "Look at the moment, and then at the picture.",
-    "आधी प्रसंग बघा, मग शब्द."
+    "Don’t carry an idiom across word by word. Find the English picture: I could eat a horse.",
+    "वाक्प्रचार शब्दाला शब्द नेऊ नका. इंग्रजीतलं चित्र शोधा: I could eat a horse."
    ],
    "heard": {
     "lead": "Three pictures that you’ll meet in serials.",
@@ -426,8 +426,8 @@
     "en": "A song has to fit **the tune**, so it drops words, swaps them and says “no” twice. It isn’t bad English, it’s song English. Turn each line back into **plain English** in your head, and the meaning walks out."
    },
    "takeaway": [
-    "Sing it as they sing it. Write it in plain English.",
-    "गाणं गाण्यासारखं, लिहिणं लिहिण्यासारखं."
+    "Sing it as they sing it, and write it in plain English.",
+    "गाताना गाण्यासारखं, लिहिताना साध्या इंग्रजीत."
    ],
    "heard": {
     "lead": "You’ll hear these sung. Here’s what they say.",

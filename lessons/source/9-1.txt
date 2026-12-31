@@ -1,17 +1,18 @@
 title Emphasis: stress the right part | "च" इंग्रजीत कुठे जातो?
 scene rehearsal
-lead The show is on Saturday. The group has four new drums and no time to practise. In Marathi you'd say वेळच हवाय, and one small च would carry the whole point. What carries it in English?
+order new
+lead The show is tomorrow, and in the middle of the rehearsal, the biggest drum has split. You've been expecting it all week. How would you say it?
 contrast ईशानेच हे गाणं लिहिलं. | Isha wrote this song. | It was Isha who wrote this song. | पहिलं वाक्य माहिती देतं. दुसरं सांगतं, की दुसऱ्या कोणी नाही, तर ईशानेच. "च" चा जोर वाक्याच्या मांडणीत आलाय.
 hook मला ह्याचीच भीती होती. | *This is what I was afraid of. | I was afraid of this only.
 hookloom मला;ह्याचीच;भीती होती > This;is what;I;was afraid of > 0-2 1-0! 1-1 2-3 ^0
 hookwhy "च" साठी शेवटी "only" जोडावंसं वाटतं, पण **"only" म्हणजे फक्त**. इंग्रजीत जोर शब्दाने नाही, तर **जागेने** येतो.
 
 = what | "What we need is": the point comes last | "What we need is": महत्त्वाचं शेवटी | What we need | cards | The point comes last
-m आम्हाला वेळच हवा आहे. | What we need is time. | The listener waits for one word, and **"time"** arrives last.
+m आम्हाला वेळच हवा आहे. | What we need is time.
 l आम्हाला;वेळच;हवा आहे > What we need;is;time > 0-0 1-2! 2-0 2-1 ^2
 u मराठीत "च" कोणत्याही शब्दाला चिकटतो. इंग्रजीत तसा शब्द नाही, म्हणून **वाक्याची मांडणी बदलते**. "What we need is" ऐकल्यावर माणूस क्षणभर थांबतो, आणि **नेमका शब्द शेवटी** येतो.
 v Start with **"What we need is"**, and finish with the one thing that matters. For a person, use **"It was Isha who"**. Save both for your main point, because if everything is stressed, nothing is.
-k What we need is time. | "च" चा शब्द शेवटी.
+k Put the point last: What we need is time. For a person: It was Isha who helped. | महत्त्वाचं शेवटी: What we need is time. माणसासाठी: It was Isha who helped.
 g What we need is not more drums but time. | not more drums but | First what it **isn't**, then what it is. | आम्हाला अजून ढोल नाही, वेळच हवा आहे.
 g What we need is not more drums but time to practise together. | to practise together | Time **for what**? | आम्हाला अजून ढोल नाही, एकत्र सराव करायला वेळच हवा आहे.
 x I want rest only. | What I want is rest. | At the end, "only" means **फक्त**, as if rest were a small thing. | मला विश्रांतीच हवी आहे.
@@ -26,11 +27,11 @@ s मला हा रंगच आवडला. | What I liked was [the/this] [
 no I liked this colour only.
 
 = only | "Only then can we": the words turn round | "Only then can we": क्रम उलटा होतो | Only then | flag | After "only then"
-m तेव्हाच आपण चांगल्या कार्यक्रमाचं वचन देऊ शकतो. | Only then can we promise a good show. | "We can" has become **"can we"**, and yet it isn't a question.
+m तेव्हाच आपण चांगल्या कार्यक्रमाचं वचन देऊ शकतो. | Only then can we promise a good show.
 l तेव्हाच;आपण;चांगल्या कार्यक्रमाचं;वचन देऊ शकतो > Only then;can;we;promise;a good show > 0-0! 1-2 2-4 3-1 3-3 ^0
 u "तेव्हाच" किंवा "कधीच नाही" वाक्याच्या सुरुवातीला आलं, की इंग्रजीत पुढचे दोन शब्द **जागा बदलतात**: "we can" चं **"can we"** होतं. हा प्रश्न नाही, हा जोर आहे.
 v After **"Only then"**, "Never" or "Not once" at the front, use the word order of a question. It's strong, so keep it for a speech, a good story or the last line of an email. In the middle of a sentence, nothing turns: We can **only then** promise a good show.
-k Only then can we. Never have I. | सुरुवातीला "तेव्हाच" आला, की क्रम उलटा.
+k "Only then" or "never" at the front? Turn the next two words round: can we, have I. | सुरुवातीला "Only then" किंवा "Never"? पुढचे दोन शब्द उलटे: can we, have I.
 g Only then can we promise a good show on Saturday. | on Saturday | The day goes **at the end**. | तेव्हाच आपण शनिवारी चांगल्या कार्यक्रमाचं वचन देऊ शकतो.
 g Only then can we promise a good show on Saturday, and not just a loud one. | and not just a loud one | "One" stands for **the show**. | तेव्हाच आपण शनिवारी चांगल्या कार्यक्रमाचं वचन देऊ शकतो, नुसत्या मोठ्या आवाजाचं नाही.
 x Only then we can relax. | Only then can we relax. | "Only then" is in front, so **"can we"**. | तेव्हाच आपण निवांत होऊ शकतो.

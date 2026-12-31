@@ -1,12 +1,13 @@
 {
  "id": "9-1",
  "chapter": 9,
+ "compareFirst": true,
  "title": "Emphasis: stress the right part",
  "titleMr": "“च” इंग्रजीत कुठे जातो?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "rehearsal",
-  "lead": "The show is on Saturday. The group has four new drums and no time to practise. In Marathi you’d say वेळच हवाय, and one small च would carry the whole point. What carries it in English?",
+  "lead": "The show is tomorrow, and in the middle of the rehearsal, the biggest drum has split. You’ve been expecting it all week. How would you say it?",
   "contrast": [
    "ईशानेच हे गाणं लिहिलं.",
    "Isha wrote this song.",
@@ -206,8 +207,7 @@
    ],
    "model": {
     "mr": "आम्हाला वेळच हवा आहे.",
-    "en": "What we need is time.",
-    "notice": "The listener waits for one word, and **“time”** arrives last."
+    "en": "What we need is time."
    },
    "understand": {
     "loom": {
@@ -246,8 +246,8 @@
     "en": "Start with **“What we need is”**, and finish with the one thing that matters. For a person, use **“It was Isha who”**. Save both for your main point, because if everything is stressed, nothing is."
    },
    "takeaway": [
-    "What we need is time.",
-    "“च” चा शब्द शेवटी."
+    "Put the point last: What we need is time. For a person: It was Isha who helped.",
+    "महत्त्वाचं शेवटी: What we need is time. माणसासाठी: It was Isha who helped."
    ]
   },
   {
@@ -356,8 +356,7 @@
    ],
    "model": {
     "mr": "तेव्हाच आपण चांगल्या कार्यक्रमाचं वचन देऊ शकतो.",
-    "en": "Only then can we promise a good show.",
-    "notice": "“We can” has become **“can we”**, and yet it isn’t a question."
+    "en": "Only then can we promise a good show."
    },
    "understand": {
     "loom": {
@@ -403,8 +402,8 @@
     "en": "After **“Only then”**, “Never” or “Not once” at the front, use the word order of a question. It’s strong, so keep it for a speech, a good story or the last line of an email. In the middle of a sentence, nothing turns: We can **only then** promise a good show."
    },
    "takeaway": [
-    "Only then can we. Never have I.",
-    "सुरुवातीला “तेव्हाच” आला, की क्रम उलटा."
+    "“Only then” or “never” at the front? Turn the next two words round: can we, have I.",
+    "सुरुवातीला “Only then” किंवा “Never”? पुढचे दोन शब्द उलटे: can we, have I."
    ]
   }
  ],

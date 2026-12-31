@@ -1,12 +1,13 @@
 {
  "id": "6-4",
  "chapter": 6,
+ "compareFirst": true,
  "title": "Phrasal verbs: two words, one meaning",
  "titleMr": "दोन शब्द, एक अर्थ",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "cricket",
-  "lead": "पुढे ढकलणं, शोधून काढणं, सोडून देणं: Marathi loves to build one meaning from two words. English does the same with “put off”, “find out” and “give up”, and it’s the everyday language of serials, songs and offices.",
+  "lead": "The sky is black, and somebody still wants to play cricket. You look round at your friends and ask whose plan this was. How would you say it?",
   "hook": {
    "mr": "ही कल्पना कोणी सुचवली?",
    "options": [
@@ -227,8 +228,7 @@
    ],
    "model": {
     "mr": "त्यांनी मॅच पुढे ढकलली.",
-    "en": "They put off the match.",
-    "notice": "“Put” is ठेवणं. But **“put off”** is पुढे ढकलणं, just as ढकलणं alone isn’t about dates."
+    "en": "They put off the match."
    },
    "understand": {
     "loom": {
@@ -263,8 +263,8 @@
     "en": "Learn each pair **as one word**: put off (delay), call off (cancel), find out (learn a fact), turn up (arrive), carry on (continue). In a formal letter, the single word is often better: “The match has been postponed.” In speech, it’s the pair."
    },
    "takeaway": [
-    "Put off: delay. Call off: cancel. Find out: discover.",
-    "put off: पुढे ढकलणं. call off: रद्द करणं. find out: शोधून काढणं."
+    "The small word makes a new meaning. Put off: delay. Call off: cancel. Find out: learn a fact.",
+    "छोट्या शब्दाने नवीन अर्थ होतो. put off: पुढे ढकलणं. call off: रद्द करणं. find out: माहिती मिळवणं."
    ]
   },
   {
@@ -422,8 +422,7 @@
    ],
    "model": {
     "mr": "त्यांनी ती पुढे ढकलली.",
-    "en": "They put it off.",
-    "notice": "“The match” can go at the end. **“It” can’t**. It jumps into the middle."
+    "en": "They put it off."
    },
    "understand": {
     "loom": {
@@ -463,8 +462,8 @@
     "en": "With “it”, “them”, “him”, “her”, “me” or “us”, split the pair: **turn it off, pick her up, write them down**. Some pairs never split, because their small word belongs to the thing: **look for it, wait for him, look after them**."
    },
    "takeaway": [
-    "Turn off the fan. Turn it off.",
-    "the fan: शेवटी किंवा मध्ये. it: फक्त मध्ये."
+    "The full name can go in two places: put the match off, put off the match. “It” goes only in the middle: put it off.",
+    "पूर्ण नाव दोन्हीकडे चालतं: put the match off, put off the match. “it” फक्त मध्ये: put it off."
    ]
   }
  ],

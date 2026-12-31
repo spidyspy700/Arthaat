@@ -10,9 +10,9 @@
   "lead": "Sagar missed the residents’ meeting, and now everybody is telling him what happened. Can you help them pass it on?",
   "parts": [
    [
-    "Six questions",
+    "Seven questions",
     "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
-    "6 min"
+    "7 min"
    ],
    [
     "A real task",
@@ -71,6 +71,23 @@
    "id": "q3",
    "type": "type",
    "ask": "Say this in English",
+   "quote": "पाण्याची टाकी साफ केली जातेय.",
+   "quoteMr": true,
+   "accepted": [
+    "The water tank is being cleaned.",
+    "They’re cleaning the water tank.",
+    "They are cleaning the water tank."
+   ],
+   "reason": "The work is **going on**: “is being cleaned”.",
+   "checks": [
+    "7-1",
+    "anytense"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "type",
+   "ask": "Say this in English",
    "quote": "अध्यक्ष म्हणाले, “आपल्याकडे पुरेसे पैसे नाहीत.”",
    "quoteMr": true,
    "accepted": [
@@ -118,7 +135,7 @@
    ]
   },
   {
-   "id": "q4",
+   "id": "q5",
    "type": "choose",
    "ask": "Someone’s words were, “Why is the lift always broken?” How do you pass it on?",
    "correct": 0,
@@ -142,7 +159,7 @@
    ]
   },
   {
-   "id": "q5",
+   "id": "q6",
    "type": "type",
    "ask": "Say this in English",
    "quote": "दोन खुर्च्या गायब होत्या.",
@@ -159,7 +176,7 @@
    ]
   },
   {
-   "id": "q6",
+   "id": "q7",
    "type": "type",
    "ask": "Say this in English",
    "quote": "सगळे तक्रारी ऐकून कंटाळले होते.",
@@ -192,7 +209,7 @@
  "screens": [
   {
    "id": "questions",
-   "title": "Six questions: what happened?",
+   "title": "Seven questions: what happened?",
    "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
    "questions": [
     "q1",
@@ -200,7 +217,8 @@
     "q3",
     "q4",
     "q5",
-    "q6"
+    "q6",
+    "q7"
    ]
   }
  ],

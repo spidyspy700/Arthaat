@@ -1,6 +1,7 @@
 {
  "id": "10-3",
  "chapter": 10,
+ "compareFirst": true,
  "title": "One idea, one paragraph",
  "titleMr": "एक परिच्छेद, एक मुद्दा",
  "goal": {
@@ -258,8 +259,7 @@
    ],
    "model": {
     "mr": "घरी राहण्याचा एक मोठा फायदा आहे.",
-    "en": "Living at home has one big advantage.",
-    "notice": "The reader now knows what the paragraph is about: **one** advantage."
+    "en": "Living at home has one big advantage."
    },
    "understand": {
     "loom": {
@@ -422,8 +422,7 @@
    ],
    "model": {
     "mr": "त्यामुळे रोज दोन तास वाचतात.",
-    "en": "This saves two hours a day.",
-    "notice": "“This” is **the whole sentence** that came before."
+    "en": "This saves two hours a day."
    },
    "understand": {
     "loom": {
@@ -464,8 +463,8 @@
     "en": "**“This”** points back to what you’ve just said. **“As a result”** and “for example” tell the reader what’s coming. One or two of them in a paragraph are enough, because good ideas in the right order hold hands by themselves."
    },
    "takeaway": [
-    "This, as a result, for example.",
-    "This: मागचं. As a result: त्याचा परिणाम."
+    "“This” points back, “as a result” brings what follows, and “for example” shows it.",
+    "This: मागचं वाक्य. As a result: परिणाम. For example: उदाहरण."
    ]
   }
  ],

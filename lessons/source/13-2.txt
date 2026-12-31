@@ -1,5 +1,6 @@
 title Idioms and song lines | वाक्प्रचार आणि गाण्याच्या ओळी
 scene radio
+order new
 lead You know every word in the line, and the line still makes no sense. That's when you should smile. Somebody is painting a picture, not giving you information.
 hook मला खूप भूक लागलीये. | *I'm starving. | I'm feeling too much hunger.
 hookloom मला;खूप भूक;लागलीये > I'm;starving > 0-0 1-1! 2-1 ^1
@@ -12,11 +13,11 @@ b Been walking since the last bus, | "I've been walking". The front has dropped 
 b ain't nobody home but the key. | "There's nobody home." Two noes here still make one no.
 
 = idiom | The picture isn't the meaning | चित्र वेगळं, अर्थ वेगळा | eat a horse | lens | Idioms are pictures
-m माझ्या पोटात कावळे ओरडतायत. | I could eat a horse. | Nobody is cooking a horse, and **nobody has crows** inside.
+m माझ्या पोटात कावळे ओरडतायत. | I could eat a horse.
 l माझ्या;पोटात;कावळे;ओरडतायत > I;could eat;a horse > 0-0 1-1 2-2! 3-1 ^2
 u आपल्या पोटात **कावळे ओरडतात**, आणि त्यांना **घोडा खावासा** वाटतो. चित्र वेगळं, भूक तीच! म्हणून वाक्प्रचार शब्दाला शब्द नेऊ नका, त्या जागी त्यांचं चित्र शोधा.
 v Look at **the moment** before the words. If people are waiting for lunch and someone mentions a horse, it's about hunger. An idiom is also **frozen**: you can't change its words, its "a" or its "the".
-k Look at the moment, and then at the picture. | आधी प्रसंग बघा, मग शब्द.
+k Don't carry an idiom across word by word. Find the English picture: I could eat a horse. | वाक्प्रचार शब्दाला शब्द नेऊ नका. इंग्रजीतलं चित्र शोधा: I could eat a horse.
 g I could eat a horse after that climb. | after that climb | Now even a stranger can **guess** the meaning. | तो डोंगर चढल्यावर माझ्या पोटात कावळे ओरडतायत.
 g I could eat a horse after that climb, so let's not wait for the photographer. | so let's not wait for the photographer | The idiom is the joke, and the rest is **plain English**. | तो डोंगर चढल्यावर माझ्या पोटात कावळे ओरडतायत, म्हणून फोटोग्राफरसाठी थांबायला नको.
 x It costed an arm and a leg. | It cost an arm and a leg. | Cost, cost, **cost**: it never changes. | त्याला भरमसाट पैसे पडले.
@@ -39,7 +40,7 @@ m चंद्र माझ्यासाठी थांबत नाही. |
 l चंद्र;माझ्यासाठी;थांबत नाही > The moon;doesn't;wait;for me > 0-0 1-3 2-2 2-1! ^1
 u मराठी गाण्यातही चालीसाठी "नाही" चं **"ना"** होतं, आणि शब्द मागेपुढे होतात. इंग्रजी गाण्यात "doesn't" चं **"don't"**, "isn't" चं "ain't" होतं. गाताना मजा घ्या, लिहिताना सरळ लिहा.
 v A song has to fit **the tune**, so it drops words, swaps them and says "no" twice. It isn't bad English, it's song English. Turn each line back into **plain English** in your head, and the meaning walks out.
-k Sing it as they sing it. Write it in plain English. | गाणं गाण्यासारखं, लिहिणं लिहिण्यासारखं.
+k Sing it as they sing it, and write it in plain English. | गाताना गाण्यासारखं, लिहिताना साध्या इंग्रजीत.
 g The moon doesn't wait for me when I miss the train. | when I miss the train | Add a plain reason, and a song becomes **a story**. | माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही.
 g The moon doesn't wait for me when I miss the train, but the tea seller does. | but the tea seller does | "Does" stands for **"waits"**. | माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही, पण चहावाला थांबतो.
 x I don't have no umbrella. | I don't have an umbrella. | In plain English, **one no** is enough. | माझ्याकडे छत्री नाही.

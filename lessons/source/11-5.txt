@@ -1,5 +1,6 @@
 title Explaining numbers | आकडे समजावून सांगताना
 scene numbers
+order new
 lead "Growth was 48.7 per cent in the second quarter." Did anyone smile? Did anyone sit up? A number does nothing until somebody can see it. Let's make them see it.
 hook किंमत दहा टक्क्यांनी वाढली. | *The price rose by ten per cent. | The price raised with ten per cent.
 hookloom किंमत;दहा टक्क्यांनी;वाढली > The price;rose;by ten per cent > 0-0 1-2 2-1! ^1
@@ -13,11 +14,11 @@ b What this means is simple: the tea hasn't changed, but the gate has. | Say wha
 b I'd like to try a second stall near the library. | And what you want next. | 10-2
 
 = change | From forty to sixty, by twenty | चाळीसवरून साठवर, वीसने | rose | flag | Up, down, by how much
-m विक्री चाळीसवरून साठवर गेली. | Sales rose from forty to sixty. | -वरून is **"from"**, and -वर is "to".
+m विक्री चाळीसवरून साठवर गेली. | Sales rose from forty to sixty.
 l विक्री;चाळीसवरून;साठवर;गेली > Sales;rose;from forty;to sixty > 0-0 1-2 2-3 3-1! ^1
 u चाळीसवरून साठवर म्हणजे **from forty to sixty**. फरक सांगायचा असेल, तर वीसने, म्हणजे **by** twenty. एक छोटा शब्द चुकला, तर **आकडाच बदलतो**: "rose to twenty" म्हणजे घसरली!
 v **"To"** gives the place where it stopped, and **"by"** gives the size of the change. Things rise, fall, go up and come down by themselves. If somebody does it on purpose, they **raise** or cut it: They raised the rent.
-k Rose to sixty. Rose by twenty. | to: कुठे पोहोचलं. by: किती फरक.
+k "To" is where it arrived, and "by" is the difference: rose to sixty, rose by twenty. | to: कुठे पोहोचलं, rose to sixty. by: किती फरक, rose by twenty.
 g Sales rose from forty to sixty a day. | a day | दिवसाला is **"a day"**. | विक्री दिवसाला चाळीसवरून साठवर गेली.
 g Sales rose from forty to sixty a day after we moved the stall. | after we moved the stall | Now the number has **a reason**. | आम्ही टपरी हलवल्यानंतर विक्री दिवसाला चाळीसवरून साठवर गेली.
 x The rent has rose. | The rent has risen. | Rise, rose, **risen**. | भाडं वाढलंय.
@@ -32,11 +33,11 @@ s किंमत वीस रुपयांनी कमी झाली. | T
 no The price became less with twenty rupees. | The price fell to twenty rupees.
 
 = people | Turn the number into people | आकड्याला चेहरा द्या | in three | lens | A number that people can see
-m दर तीनपैकी एक जण चालत येतो. | One person in three walks here. | You can **see** three people, and one of them is walking.
+m दर तीनपैकी एक जण चालत येतो. | One person in three walks here.
 l दर;तीनपैकी;एक जण;चालत येतो > One person;in three;walks here > 0-1 1-1! 2-0 3-2 ^1
 u "३३.३ टक्के" ऐकून डोळ्यांसमोर काहीच येत नाही. **"तीनपैकी एक"** म्हटलं, की तीन माणसं दिसतात. इंग्रजीत **"one in three"**, आणि क्रिया एकट्या माणसाची: walks.
 v Round your numbers when you speak: **nearly half**, just over a third, about one in ten. Then finish with what it means, using **"so"** or "which means that". The exact figure can stay on the slide.
-k One in three. Nearly half. Which means that. | आकडा, चित्र, अर्थ.
+k Give them something to see: one in three, nearly half. Then say what it means. | डोळ्यांसमोर येईल असं सांगा: one in three, nearly half. मग त्याचा अर्थ सांगा.
 g About one person in three walks here. | About | साधारण is **"about"**, right before the number. | साधारण दर तीनपैकी एक जण चालत येतो.
 g About one person in three walks here, so we don't need such a big car park. | so we don't need such a big car park | **"So"** turns a number into a decision. | साधारण दर तीनपैकी एक जण चालत येतो, म्हणून आपल्याला एवढ्या मोठ्या पार्किंगची गरज नाही.
 x One person in ten walk to work. | One person in ten walks to work. | Only **one** person is walking. | दहापैकी एक जण चालत कामाला जातो.

@@ -1,5 +1,6 @@
 title Say it in fewer words | कमी शब्दांत सांगा
 scene tailor
+order new
 lead A good tailor doesn't add cloth. He cuts, until the coat fits. What could you cut from the last thing you wrote?
 hook आपण पुढच्या आठवड्यात परत भेटू. | *Let's meet again next week. | Let's again meet back in the next week.
 hookloom आपण;पुढच्या आठवड्यात;परत;भेटू > Let's;meet;again;next week > 0-0 1-3 2-2! 3-1 ^2
@@ -12,11 +13,11 @@ b The plumber has promised to finish on time. | "Promised" does the work of "has
 b We've believed him before. | Four words: a warning and a smile. | 2-4
 
 = cut | Take the packing off | वेष्टण काढून टाका | because of | clip | Cutting the packing
-m पावसामुळे आम्हाला उशीर झाला. | We're late because of the rain. | -मुळे is one small ending. **"Because of"** is nearly as small.
+m पावसामुळे आम्हाला उशीर झाला. | We're late because of the rain.
 l पावसामुळे;आम्हाला;उशीर झाला > We're;late;because of;the rain > 0-2! 0-3 1-0 2-1 ^2
 u मराठीत **"-मुळे"** एवढंच पुरतं. इंग्रजीत काहीजण "due to the fact that it was raining" लिहितात, आणि वाटतं, हे भारी आहे. ते भारी नसतं, फक्त **वेष्टण** असतं.
 v Some phrases are only **packing**. "In order to" is "to", "at this point in time" is "now", and "in spite of the fact that" is "although". Open the packing, and keep **what's inside**.
-k In order to: to. At this point in time: now. | वेष्टण काढा, वस्तू ठेवा.
+k Keep the smallest words that do the job: "in order to" is "to", "at this point in time" is "now". | वेष्टण काढा, वस्तू ठेवा: in order to म्हणजे to, at this point in time म्हणजे now.
 g We're late because of the rain and one very slow cow. | and one very slow cow | Fewer words leave room for **a better detail**. | पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला.
 g We're late because of the rain and one very slow cow, so please start without us. | so please start without us | The news, the reason and the request: **nothing else**. | पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला, म्हणून आमच्याशिवाय सुरुवात करा.
 x I returned back on Monday. | I returned on Monday. | "Return" already means **परत येणं**. | मी सोमवारी परत आलो.
@@ -31,11 +32,11 @@ s ट्रॅफिकमुळे आम्हाला उशीर झाल
 no We were late because the traffic. | Due to the traffic reason we are late.
 
 = exact | One exact word, not "very" | "खूप" नको, नेमका शब्द | exhausted | lens | The exact word
-m संध्याकाळपर्यंत आम्ही पार थकलो होतो. | We were exhausted by evening. | पार थकणं is **one word**.
+m संध्याकाळपर्यंत आम्ही पार थकलो होतो. | We were exhausted by evening.
 l संध्याकाळपर्यंत;आम्ही;पार थकलो;होतो > We;were;exhausted;by evening > 0-3 1-0 2-2! 3-1 ^2
 u आपण "खूप खाल्लं" म्हणत नाही, **"फस्त केलं"** म्हणतो, आणि चित्र उभं राहतं. इंग्रजीतही "very tired" च्या जागी **"exhausted"** आला, की तेच होतं. नेमका शब्द "खूप" पेक्षा जास्त बोलतो.
 v "Very" often props up a word that's **too weak**. Very tired is exhausted, very angry is furious, very funny is hilarious. These are already at the top, so they take **"absolutely"**, and never "very".
-k Very tired: exhausted. Very angry: furious. Very cold: freezing. | खूप + शब्द? एक नेमका शब्द शोधा.
+k Before you write "very", look for one exact word: very tired is exhausted, very angry is furious. | "very" लिहिण्याआधी एक नेमका शब्द शोधा: very tired म्हणजे exhausted, very angry म्हणजे furious.
 g We were exhausted by evening, but nobody wanted to go home. | but nobody wanted to go home | The exact word makes this part **stronger**. | संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं.
 g We were exhausted by evening, but nobody wanted to go home, because the jalebis had just arrived. | because the jalebis had just arrived | "Jalebis", and not "food": **the exact thing**. | संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं, कारण जिलब्या नुकत्याच आल्या होत्या.
 x I was very exhausted. | I was absolutely exhausted. | It's at the top already, so **"absolutely"**. | मी अगदी पार थकलो होतो.

@@ -1,12 +1,13 @@
 {
  "id": "9-2",
  "chapter": 9,
+ "compareFirst": true,
  "title": "Punctuation: commas and other marks",
  "titleMr": "छोटी चिन्हं, मोठा फरक",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "signboard",
-  "lead": "A painter charges ten rupees for every letter and every mark. Which marks would you pay for? Some of them change the whole meaning, as one restaurant is about to find out.",
+  "lead": "A painter is finishing a cheerful sign for a restaurant. It shows a grandchild calling a grandmother to the table. How should he write it?",
   "hook": {
    "mr": "आजी, चला जेवूया.",
    "options": [
@@ -173,8 +174,7 @@
    ],
    "model": {
     "mr": "उशिरा आलेल्या मुलांची परीक्षा हुकली.",
-    "en": "The students who came late missed the test.",
-    "notice": "No commas, so only **some** of them were late."
+    "en": "The students who came late missed the test."
    },
    "understand": {
     "loom": {
@@ -215,7 +215,7 @@
     "en": "Commas work like brackets: the words inside are extra, and you can **lift them out**. “The students, who came late, missed the test” says that **every student** was late. Extra words need two commas, one on each side."
    },
    "takeaway": [
-    "Which ones? No commas. Just extra? Two commas.",
+    "Do the words tell us which one? No commas. Are they only extra? Two commas.",
     "कोणते ते सांगायचं: स्वल्पविराम नाही. जास्तीची माहिती: दोन स्वल्पविराम."
    ]
   },
@@ -338,8 +338,7 @@
    ],
    "model": {
     "mr": "पाटी लहान आहे; अक्षरं मोठी आहेत.",
-    "en": "The sign is small; the letters are huge.",
-    "notice": "Two full sentences, one thought: a **semicolon** holds them together."
+    "en": "The sign is small; the letters are huge."
    },
    "understand": {
     "loom": {
@@ -380,8 +379,8 @@
     "en": "A **semicolon (;)** joins two sentences that belong together, and a **colon (:)** tells the reader that something is coming: a list, a reason or a surprise. “However” can’t join on its own, so it needs a full stop or a semicolon before it and a comma after it."
    },
    "takeaway": [
-    "Full stop, semicolon, or a joining word.",
-    "दोन पूर्ण वाक्यं? नुसता स्वल्पविराम नको."
+    "Two full sentences need more than a comma: a full stop, a semicolon, or a word like “so”.",
+    "दोन पूर्ण वाक्यांमध्ये नुसता स्वल्पविराम पुरत नाही: पूर्णविराम, अर्धविराम किंवा “so” सारखा शब्द."
    ]
   },
   {
@@ -502,8 +501,7 @@
    ],
    "model": {
     "mr": "दुकानाचं नाव बदललंय.",
-    "en": "The shop’s name has changed.",
-    "notice": "चं is **’s**: the name belongs to the shop."
+    "en": "The shop’s name has changed."
    },
    "understand": {
     "loom": {
@@ -538,8 +536,8 @@
     "en": "The mark shows an owner or missing letters, and **never “more than one”**. When many people own something, it goes after the s: the **students’ room**. “Its” is the odd one out: “its name” is त्याचं नाव, and “it’s” is always “it is” or “it has”."
    },
    "takeaway": [
-    "The shop’s name. Its name. It’s new.",
-    "its: त्याचं. it’s: it is."
+    "An owner takes ’s: the shop’s name. “Many” doesn’t: tomatoes. And “its” has no mark: its name.",
+    "मालकीसाठी ’s: the shop’s name. अनेकवचनाला नाही: tomatoes. “its” लाही नाही: its name."
    ]
   }
  ],

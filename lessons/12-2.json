@@ -1,6 +1,7 @@
 {
  "id": "12-2",
  "chapter": 12,
+ "compareFirst": true,
  "title": "Refusing and giving bad news",
  "titleMr": "नाही म्हणताना",
  "goal": {
@@ -255,8 +256,7 @@
    ],
    "model": {
     "mr": "मला आवडलं असतं, पण या आठवड्यात जमणार नाही.",
-    "en": "I’d love to, but I can’t this week.",
-    "notice": "It’s **a real no**, and nobody is hurt."
+    "en": "I’d love to, but I can’t this week."
    },
    "understand": {
     "loom": {
@@ -303,8 +303,8 @@
     "en": "**Three steps**: something warm, a clear no, and one thing that you **can** do. One honest reason is enough. Five reasons sound like a story, and people start to look for the hole in it."
    },
    "takeaway": [
-    "I’d love to, but I can’t. What I can do is this.",
-    "आपुलकी, नकार, पर्याय."
+    "Warmth, a clear no, and what you can do instead: I’d love to, but I can’t.",
+    "आपुलकी, स्पष्ट नकार, आणि काय जमेल ते: I’d love to, but I can’t."
    ]
   },
   {
@@ -423,8 +423,7 @@
    ],
    "model": {
     "mr": "सहल रद्द झालीये.",
-    "en": "The trip has been cancelled.",
-    "notice": "Nobody is blamed, because **nobody is named**."
+    "en": "The trip has been cancelled."
    },
    "understand": {
     "loom": {
@@ -459,8 +458,8 @@
     "en": "Say it in **the first or second line**. “I’m afraid” makes the landing soft, and **what happens next** is what they’ll ask. If it was your own doing, begin with “I”."
    },
    "takeaway": [
-    "It has been cancelled. But: I made a mistake.",
-    "कोणाची चूक नाही: has been. आपली चूक: I."
+    "Nobody’s fault: it has been cancelled. Your own mistake: say “I”.",
+    "कोणाची चूक नाही: it has been cancelled. आपली चूक: “I” म्हणा."
    ]
   }
  ],

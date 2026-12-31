@@ -10,9 +10,9 @@
   "lead": "Meera is back from her interview, and everyone on the verandah wants to hear about it. Short sentences won’t be enough. Can you help her to join them?",
   "parts": [
    [
-    "Twelve questions",
+    "Thirteen questions",
     "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
-    "12 min"
+    "13 min"
    ],
    [
     "A real task",
@@ -530,6 +530,30 @@
    "id": "q9",
    "type": "type",
    "ask": "Say this in English",
+   "quote": "मी जास्त तयारी केली असती, तर किती बरं झालं असतं!",
+   "quoteMr": true,
+   "accepted": [
+    "I wish I’d prepared more.",
+    "I wish I’d prepared better.",
+    "I wish I’d done more preparation.",
+    "I wish I had prepared more.",
+    "I wish I had prepared better.",
+    "I wish I had done more preparation.",
+    "If only I’d prepared more.",
+    "If only I’d prepared better.",
+    "If only I had prepared more.",
+    "If only I had prepared better."
+   ],
+   "reason": "The interview is over, so **two steps back**: “had prepared”.",
+   "checks": [
+    "8-4",
+    "wish"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "type",
+   "ask": "Say this in English",
    "quote": "प्रश्न ऐकून ती हसली.",
    "quoteMr": true,
    "accepted": [
@@ -557,7 +581,7 @@
    ]
   },
   {
-   "id": "q10",
+   "id": "q11",
    "type": "type",
    "ask": "Correct this sentence",
    "quote": "Waiting in the corridor, my phone rang.",
@@ -577,7 +601,7 @@
    ]
   },
   {
-   "id": "q11",
+   "id": "q12",
    "type": "type",
    "ask": "Say this in English",
    "quote": "ऑफिस मोठं, शांत आणि स्वच्छ होतं.",
@@ -609,7 +633,7 @@
    ]
   },
   {
-   "id": "q12",
+   "id": "q13",
    "type": "choose",
    "ask": "They asked Meera about languages. She’s good at two. What did she tell them?",
    "correct": 2,
@@ -649,7 +673,7 @@
   },
   {
    "id": "questions-2",
-   "title": "Six questions: over the second cup",
+   "title": "Seven questions: over the second cup",
    "lead": "Everybody has advice now.",
    "questions": [
     "q7",
@@ -657,7 +681,8 @@
     "q9",
     "q10",
     "q11",
-    "q12"
+    "q12",
+    "q13"
    ]
   }
  ],

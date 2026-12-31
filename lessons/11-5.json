@@ -1,6 +1,7 @@
 {
  "id": "11-5",
  "chapter": 11,
+ "compareFirst": true,
  "title": "Explaining numbers",
  "titleMr": "आकडे समजावून सांगताना",
  "goal": {
@@ -222,8 +223,7 @@
    ],
    "model": {
     "mr": "विक्री चाळीसवरून साठवर गेली.",
-    "en": "Sales rose from forty to sixty.",
-    "notice": "-वरून is **“from”**, and -वर is “to”."
+    "en": "Sales rose from forty to sixty."
    },
    "understand": {
     "loom": {
@@ -264,8 +264,8 @@
     "en": "**“To”** gives the place where it stopped, and **“by”** gives the size of the change. Things rise, fall, go up and come down by themselves. If somebody does it on purpose, they **raise** or cut it: They raised the rent."
    },
    "takeaway": [
-    "Rose to sixty. Rose by twenty.",
-    "to: कुठे पोहोचलं. by: किती फरक."
+    "“To” is where it arrived, and “by” is the difference: rose to sixty, rose by twenty.",
+    "to: कुठे पोहोचलं, rose to sixty. by: किती फरक, rose by twenty."
    ]
   },
   {
@@ -387,8 +387,7 @@
    ],
    "model": {
     "mr": "दर तीनपैकी एक जण चालत येतो.",
-    "en": "One person in three walks here.",
-    "notice": "You can **see** three people, and one of them is walking."
+    "en": "One person in three walks here."
    },
    "understand": {
     "loom": {
@@ -428,8 +427,8 @@
     "en": "Round your numbers when you speak: **nearly half**, just over a third, about one in ten. Then finish with what it means, using **“so”** or “which means that”. The exact figure can stay on the slide."
    },
    "takeaway": [
-    "One in three. Nearly half. Which means that.",
-    "आकडा, चित्र, अर्थ."
+    "Give them something to see: one in three, nearly half. Then say what it means.",
+    "डोळ्यांसमोर येईल असं सांगा: one in three, nearly half. मग त्याचा अर्थ सांगा."
    ]
   }
  ],

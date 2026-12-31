@@ -1,16 +1,17 @@
 title Punctuation: commas and other marks | छोटी चिन्हं, मोठा फरक
 scene signboard
-lead A painter charges ten rupees for every letter and every mark. Which marks would you pay for? Some of them change the whole meaning, as one restaurant is about to find out.
+order new
+lead A painter is finishing a cheerful sign for a restaurant. It shows a grandchild calling a grandmother to the table. How should he write it?
 hook आजी, चला जेवूया. | *Let's eat, Aaji. | Let's eat Aaji.
 hookloom आजी;चला जेवूया > Let's eat;Aaji > 0-1! 1-0 ^1
 hookwhy एका स्वल्पविरामाने आजी वाचते. कोणाला हाक मारली, तर नावाआधी **स्वल्पविराम हवाच**, नाहीतर आजीच **जेवणाचा पदार्थ** होते!
 
 = extra | Commas say "this is extra" | स्वल्पविराम म्हणजे "ही जास्तीची माहिती" | who came late | paper | Is it extra?
-m उशिरा आलेल्या मुलांची परीक्षा हुकली. | The students who came late missed the test. | No commas, so only **some** of them were late.
+m उशिरा आलेल्या मुलांची परीक्षा हुकली. | The students who came late missed the test.
 l उशिरा आलेल्या;मुलांची;परीक्षा;हुकली > The students;who came late;missed;the test > 0-1! 1-0 2-3 3-2 ^1
 u "who came late" कोणती मुलं ते सांगतं, म्हणून **स्वल्पविराम नाही**. स्वल्पविराम घातले, तर ती फक्त जास्तीची माहिती होते, आणि अर्थ बदलतो: **सगळीच मुलं** उशिरा आली!
 v Commas work like brackets: the words inside are extra, and you can **lift them out**. "The students, who came late, missed the test" says that **every student** was late. Extra words need two commas, one on each side.
-k Which ones? No commas. Just extra? Two commas. | कोणते ते सांगायचं: स्वल्पविराम नाही. जास्तीची माहिती: दोन स्वल्पविराम.
+k Do the words tell us which one? No commas. Are they only extra? Two commas. | कोणते ते सांगायचं: स्वल्पविराम नाही. जास्तीची माहिती: दोन स्वल्पविराम.
 g The students who came late yesterday missed the test. | yesterday | It belongs to **"came late"**. | काल उशिरा आलेल्या मुलांची परीक्षा हुकली.
 g The students who came late yesterday missed the test, but their teacher, who came even later, gave them another. | but their teacher, who came even later, gave them another | They have **one teacher**, so it's extra: two commas. | काल उशिरा आलेल्या मुलांची परीक्षा हुकली, पण त्यांचे शिक्षक, जे त्याहूनही उशिरा आले, त्यांनी दुसरी परीक्षा घेतली.
 x My neighbour, Mr Rao paints signs. | My neighbour, Mr Rao, paints signs. | An extra name needs a comma on **both sides**. | माझे शेजारी, राव काका, पाट्या रंगवतात.
@@ -25,11 +26,11 @@ s माझा भाऊ, जो पुण्यात राहतो, चि�
 no My brother, he lives in Pune, is a painter. | My brother, that lives in Pune, is a painter.
 
 = join | A comma can't join two sentences | एकटा स्वल्पविराम दोन वाक्यं जोडत नाही | small; the letters | clip | Two full sentences
-m पाटी लहान आहे; अक्षरं मोठी आहेत. | The sign is small; the letters are huge. | Two full sentences, one thought: a **semicolon** holds them together.
+m पाटी लहान आहे; अक्षरं मोठी आहेत. | The sign is small; the letters are huge.
 l पाटी;लहान आहे;अक्षरं;मोठी आहेत > The sign;is small;the letters;are huge > 0-0 1-1! 2-2 3-3 ^1
 u मेसेज लिहिताना आपण स्वल्पविराम देत वाक्यांमागून वाक्यं जोडतो. इंग्रजीत दोन पूर्ण वाक्यांमध्ये **एकटा स्वल्पविराम पुरत नाही**. तिथे पूर्णविराम, अर्धविराम किंवा **"but", "so" सारखा शब्द** हवा.
 v A **semicolon (;)** joins two sentences that belong together, and a **colon (:)** tells the reader that something is coming: a list, a reason or a surprise. "However" can't join on its own, so it needs a full stop or a semicolon before it and a comma after it.
-k Full stop, semicolon, or a joining word. | दोन पूर्ण वाक्यं? नुसता स्वल्पविराम नको.
+k Two full sentences need more than a comma: a full stop, a semicolon, or a word like "so". | दोन पूर्ण वाक्यांमध्ये नुसता स्वल्पविराम पुरत नाही: पूर्णविराम, अर्धविराम किंवा "so" सारखा शब्द.
 g The sign is small; the letters, however, are huge. | , however, | "However" is extra, so it gets **two commas**. | पाटी लहान आहे; अक्षरं मात्र मोठी आहेत.
 g The sign is small; the letters, however, are huge, so people can read them from the bridge. | so people can read them from the bridge | **"So"** is a joining word. A comma is enough before it. | पाटी लहान आहे; अक्षरं मात्र मोठी आहेत, त्यामुळे ती पुलावरूनही वाचता येतात.
 x It was hot, we sat inside. | It was hot, so we sat inside. | Two full sentences need **a joining word**. | गरम होतं, म्हणून आम्ही आत बसलो.
@@ -44,11 +45,11 @@ s दुकान बंद होतं, म्हणून आम्ही प
 no The shop was closed, we came back.
 
 = owner | 's shows the owner, never "many" | 's म्हणजे चा, ची, चे. अनेकवचन नाही | The shop's name | badge | Whose is it?
-m दुकानाचं नाव बदललंय. | The shop's name has changed. | चं is **'s**: the name belongs to the shop.
+m दुकानाचं नाव बदललंय. | The shop's name has changed.
 l दुकानाचं;नाव;बदललंय > The shop's;name;has changed > 0-0! 1-1 2-2 ^0
 u **चा, ची, चे** म्हणजे इंग्रजीत 's: the shop's name. एकापेक्षा जास्त वस्तू सांगायच्या असतील, तर मात्र हे चिन्ह नको: टोमॅटो म्हणजे **"tomatoes"**.
 v The mark shows an owner or missing letters, and **never "more than one"**. When many people own something, it goes after the s: the **students' room**. "Its" is the odd one out: "its name" is त्याचं नाव, and "it's" is always "it is" or "it has".
-k The shop's name. Its name. It's new. | its: त्याचं. it's: it is.
+k An owner takes 's: the shop's name. "Many" doesn't: tomatoes. And "its" has no mark: its name. | मालकीसाठी 's: the shop's name. अनेकवचनाला नाही: tomatoes. "its" लाही नाही: its name.
 g The shop's name has changed twice. | twice | दोनदा goes **at the end**. | दुकानाचं नाव दोनदा बदललंय.
 g The shop's name has changed twice, but its customers still use the old one. | but its customers still use the old one | त्याचे customers: **"its"**, with no mark. | दुकानाचं नाव दोनदा बदललंय, पण त्याचे ग्राहक अजून जुनंच नाव वापरतात.
 x Fresh tomato's sold here. | Fresh tomatoes sold here. | They're many, and they **own nothing**. | इथे ताजे टोमॅटो मिळतील.

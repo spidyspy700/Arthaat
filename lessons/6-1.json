@@ -1,12 +1,13 @@
 {
  "id": "6-1",
  "chapter": 6,
+ "compareFirst": true,
  "title": "Prepositions: in, on, at",
  "titleMr": "वेळ आणि जागा",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "office",
-  "lead": "Marathi adds one small ending: सोमवारी, नऊ वाजता, गेटवर. English chooses between three small words. There’s one simple picture behind all of them, and it works for time and for place.",
+  "lead": "You’re early for an interview, and you start chatting with someone outside the office. Their birthday was last week, and they ask about yours. How would you say it?",
   "hook": {
    "mr": "माझा वाढदिवस जूनमध्ये असतो.",
    "options": [
@@ -198,8 +199,7 @@
    ],
    "model": {
     "mr": "इंटरव्ह्यू सोमवारी नऊ वाजता आहे.",
-    "en": "The interview is at nine on Monday.",
-    "notice": "Marathi says the day first. English usually goes **from small to big**: the hour, and then the day."
+    "en": "The interview is at nine on Monday."
    },
    "understand": {
     "loom": {
@@ -244,8 +244,8 @@
     ]
    },
    "takeaway": [
-    "At nine, on Monday, in June.",
-    "at nine, on Monday, in June: बिंदू, दिवस, महिना."
+    "An exact time: at nine. A day: on Monday. Anything longer: in June.",
+    "नेमकी वेळ: at nine. दिवस: on Monday. त्याहून मोठं काहीही: in June."
    ]
   },
   {
@@ -373,8 +373,7 @@
    ],
    "model": {
     "mr": "मी गेटवर थांबलोय.",
-    "en": "I’m waiting at the gate.",
-    "notice": "गेटवर, but you aren’t **on top of the gate**! It’s a meeting point, so “at”."
+    "en": "I’m waiting at the gate."
    },
    "understand": {
     "loom": {
@@ -409,8 +408,8 @@
     "en": "On the same map, **“at”** is a point where you meet: at the door, at the station. **“On”** is a surface or a line: on the wall, on the second floor, on MG Road. **“In”** has something around it: in the kitchen, in Pune."
    },
    "takeaway": [
-    "A meeting point: at. A surface: on. Inside: in.",
-    "ठिकाण: at. पृष्ठभाग: on. आत: in."
+    "A meeting point: at the gate. A surface: on the wall. Inside something: in the box.",
+    "भेटायचं ठिकाण: at the gate. पृष्ठभाग: on the wall. आत: in the box."
    ]
   }
  ],

@@ -1,5 +1,6 @@
 title Writing to a professor or a manager | मोठ्यांना ईमेल लिहिताना
 scene corridor
+order new
 lead Sagar needs a reference letter. The person who can write it taught him a year ago, along with three hundred others. How does he ask for a big favour in a small email?
 hook तुम्हाला वेळ आहे का, असं विचारायचं होतं. | *I was wondering if you had time. | I was wondering if do you have time.
 hookloom तुम्हाला;वेळ आहे;का;असं विचारायचं होतं > I was wondering;if;you;had time > 0-2 1-3 2-1 3-0! ^0
@@ -20,7 +21,7 @@ m तुम्ही मला एक पत्र लिहून द्या�
 l तुम्ही;मला;एक पत्र;लिहून द्याल;का > I was wondering if;you;could write;me;a letter > 0-1 1-3 2-4 3-2 4-0! ^0
 u मराठीत "तुम्ही" म्हटलं, की आदर आलाच. इंग्रजीत "you" एकच आहे, म्हणून आदर **क्रियापदातून** दाखवतात: "can" पेक्षा "could" नम्र, आणि मोठ्या विनंतीसाठी **"I was wondering if"**.
 v "Was" isn't about the past here. It steps back a little, so that the other person has **room to say no**. Match the words to the size of the favour: **"Could you"** for a small one, "I was wondering if you could" for a big one.
-k Small favour: Could you? Big favour: I was wondering if you could. | जेवढी मोठी विनंती, तेवढं हळुवार वाक्य.
+k A small favour: "Could you". A big one: "I was wondering if you could". | छोटी विनंती: "Could you". मोठी विनंती: "I was wondering if you could".
 g I was wondering if you could write me a letter by 20 June. | by 20 June | From lesson 43: **"by"** for a last date. | तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?
 g I was wondering if you could write me a letter by 20 June for the course I'm applying for. | for the course I'm applying for | "Apply" keeps its partner, **"for"**, even at the end. | मी अर्ज करतोय त्या कोर्ससाठी तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?
 x I was wondering if could you help me. | I was wondering if you could help me. | After "if", **the plain order**. | तुम्ही मला मदत कराल का?
@@ -35,11 +36,11 @@ s तुम्ही माझा अर्ज तपासाल का? | I wa
 no I was wondering if could you check my application.
 
 = time | Asking for time: name the new date | मुदत मागताना नवी तारीख सांगा | two more days | clip | Asking for more time
-m मला अजून दोन दिवस मिळतील का? | Could I have two more days? | The number comes first: **"two more"**.
+m मला अजून दोन दिवस मिळतील का? | Could I have two more days?
 l मला;अजून;दोन;दिवस;मिळतील का > Could;I;have;two;more;days > 0-1 1-4! 2-3 3-5 4-0 4-2 ^4
 u मराठीत "अजून दोन", इंग्रजीत **"two more"**. मुदत मागताना कारणांची मोठी यादी नको. **किती झालं, किती बाकी आणि नवी तारीख**, एवढं पुरेसं असतं.
 v "Some more time" makes the reader do the thinking. **Name the day**, and they can say yes in one word. One honest reason is enough, and it can go after **"because"** or "as".
-k Two more days. Not "more two". | आकडा आधी, "more" नंतर.
+k Say how much is done, and name the new date: Could I have two more days? | किती झालं ते सांगा, आणि नवी तारीख द्या: Could I have two more days?
 g Could I have two more days to finish the last section? | to finish the last section | Time **for what**? | शेवटचा भाग पूर्ण करायला मला अजून दोन दिवस मिळतील का?
 g Could I have two more days to finish the last section, which still needs a table? | which still needs a table | It shows how **little** is left. | शेवटचा भाग, ज्यात अजून एक तक्ता बाकी आहे, तो पूर्ण करायला मला अजून दोन दिवस मिळतील का?
 x I need more two days. | I need two more days. | **The number** comes first. | मला अजून दोन दिवस हवेत.

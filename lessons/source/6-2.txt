@@ -1,21 +1,22 @@
 title Verbs and prepositions: "wait for", "discuss" | -वर, -ची, -ला: सोबत काय येतं?
 scene budget
-lead बजेटवर चर्चा, मीराची वाट, हवामानावर अवलंबून: every Marathi action brings its own ending. English actions bring their own small words too, and some very common ones bring nothing at all.
+order new
+lead At a budget meeting, a friend whispers that Meera is getting married. "Did you ask her about it?" they want to know. You did. How would you say it?
 hook मी तिला लग्नाबद्दल विचारलं. | *I asked her about the wedding. | I asked to her about the wedding.
 hookloom मी;तिला;लग्नाबद्दल;विचारलं > I;asked;her;about the wedding > 0-0 1-2! 2-3 3-1 ^2
 hookwhy "तिला" मधला "-ला" आपल्याला "to" लावायला लावतो. पण **"ask" ला "to" लागत नाही**: ask her, ask me. "-ला" मराठीत लागतो, इंग्रजीत नेहमी नाही.
 
 = none | Discuss it, enter it, call them: nothing in between | discuss, enter, call: मध्ये काहीच नको | discussed the budget | clip | Nothing in between
-m आम्ही बजेटवर चर्चा केली. | We discussed the budget. | "Discuss" already has -वर **inside it**, so nothing comes between.
+m आम्ही बजेटवर चर्चा केली. | We discussed the budget.
 l आम्ही;बजेटवर;चर्चा केली > We;discussed;the budget > 0-0 1-2! 2-1 ^2
 u मराठीत बजेटवर चर्चा, खोलीत प्रवेश, त्याला फोन, त्याच्याशी लग्न. इंग्रजीत ह्या चारही क्रियांना **काहीच लागत नाही**: discuss the plan, enter the room, call him, marry him.
 v Some actions go straight to their thing: **discuss, enter, reach, call, ask, answer, marry, tell**. "Talk", on the other hand, does need "about", and "a discussion about the budget" needs it too, because that's a thing and not an action.
-k Discuss it, enter it, reach it, marry them. No small word. | discuss, enter, reach, call, marry: मध्ये काहीच नको.
+k Some actions go straight to the person or thing: discuss the plan, enter the room, call him, marry her. | काही क्रियांनंतर मध्ये काहीच नको: discuss the plan, enter the room, call him, marry her.
 g We discussed the budget for two hours. | for two hours | The **length of time** comes last, with "for". | आम्ही बजेटवर दोन तास चर्चा केली.
 g We discussed the budget for two hours, but we didn't reach a decision. | but we didn't reach a decision | निर्णयापर्यंत पोहोचणं is **"reach a decision"**, with nothing in between. | आम्ही बजेटवर दोन तास चर्चा केली, पण निर्णय झाला नाही.
 x She entered into the room. | She entered the room. | "Enter" **already means** "go into". | ती खोलीत आली.
 x He married with his classmate. | He married his classmate. | -शी लग्न leads us to "with". But it's **"marry someone"**, or "get married to someone". | त्याने वर्गमैत्रिणीशी लग्न केलं.
-X Let's discuss about the plan tomorrow. | Let's discuss the plan tomorrow. | You'll hear this in every office. It's **"discuss the plan"**, or "talk about the plan". | उद्या प्लॅनवर चर्चा करू.
+X Let's discuss about the plan tomorrow. | Let's discuss the plan tomorrow. | "Discuss" means "talk about", so **"about" is already inside it**. | उद्या प्लॅनवर चर्चा करू.
 c You've just got home from a long journey. What do you message your parents?
 * I've reached home safely. | "Reach" goes **straight to the place**.
 - I've reached to home safely. | "Reach" already has **"to" inside it**.
@@ -26,11 +27,11 @@ s आपण या विषयावर सोमवारी चर्चा �
 no We'll discuss on this topic on Monday. | Let's discuss about this on Monday.
 
 = pair | Wait for, listen to, depend on: learn the pair | जोडीनेच शिका | waiting for | ticket | Learn the pair
-m आम्ही मीराची वाट बघतोय. | We're waiting for Meera. | मीराची becomes **"for Meera"**. "Wait" and "for" always travel together.
+m आम्ही मीराची वाट बघतोय. | We're waiting for Meera.
 l आम्ही;मीराची;वाट बघतोय > We're;waiting;for Meera > 0-0 1-2! 2-1 ^2
 u शब्दश: भाषांतर इथे चालत नाही: मीराची वाट म्हणजे wait for, गाणी ऐकणं म्हणजे listen to, हवामानावर अवलंबून म्हणजे depend on. कारण शोधू नका. **जोडीच लक्षात ठेवा**, जशी मराठीत आपोआप ठेवता.
 v Learn the action and its small word **as one word**: wait for, listen to, look at, depend on, agree with, belong to, pay for, apologise for. Qualities have partners too: **good at, afraid of, famous for, married to**. If an action follows, it takes "-ing".
-k Wait for, listen to, depend on, good at. | wait for, listen to, depend on, good at: जोडी तोडू नका.
+k Learn the action with its small word: wait for, listen to, depend on, good at. | क्रिया आणि तिचा छोटा शब्द, जोडीनेच शिका: wait for, listen to, depend on, good at.
 g We're waiting for Meera because she's good at numbers. | because she's good at numbers | आकड्यांत हुशार is **"good at numbers"**, never "good in". | आम्ही मीराची वाट बघतोय, कारण ती आकड्यांत हुशार आहे.
 g We're waiting for Meera because she's good at numbers, and the whole plan depends on hers. | and the whole plan depends on hers | -वर अवलंबून is **"depend on"**. "Hers" is "her numbers". | आम्ही मीराची वाट बघतोय, कारण ती आकड्यांत हुशार आहे, आणि सगळा प्लॅन तिच्या आकड्यांवर अवलंबून आहे.
 x I'm listening music. | I'm listening to music. | "Listen" and **"to"** always come together. | मी गाणी ऐकतोय.

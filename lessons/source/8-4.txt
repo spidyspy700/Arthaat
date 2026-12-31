@@ -1,21 +1,22 @@
 title Conditionals: if it had happened, and "I wish" | झालं असतं तर
 scene missed
-lead असता, असती, असतं: these small words carry everything that didn't happen. Marathi uses the same ones for today and for yesterday. English keeps the two apart, and that's the whole lesson.
+order new
+lead A friend missed the bus and shouted at the conductor about it. Now they're sorry, and they ask what you would do. How would you say it?
 hook मी तुझ्या जागी असतो, तर माफी मागितली असती. | *If I were you, I'd apologise. | If I was at your place, I will apologise.
 hookloom मी;तुझ्या जागी असतो;तर;माफी मागितली असती > If;I;were you;I'd apologise > 0-1 1-2! 2-0 3-3 ^2
 hookwhy "तुझ्या जागी" साठी इंग्रजीत जागा लागतच नाही: **"if I were you"**. आणि ही फक्त कल्पना आहे, हे दाखवायला "am" च्या ऐवजी **"were"** येतो.
 
 = now | "If I had a car": it isn't true now | गाडी असती, तर: आत्ता खरं नाही | had | train | Imagining now
-m माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं. | If I had a car, I'd drive you home. | You have no car **now**. "Had" tells everyone that you're only imagining one.
+m माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं. | If I had a car, I'd drive you home.
 l माझ्याकडे;गाडी;असती;तर;मी तुला घरी सोडलं असतं > If;I;had;a car;I'd drive you home > 0-1 1-3 2-2! 3-0 4-4 ^2
 u "असती" म्हणजे **खरं तर नाहीये**. इंग्रजीत हे दाखवायला काळ **एक पाऊल मागे** जातो: have चं "had", आणि will चं "would". गोष्ट मात्र आत्ताचीच आहे, फक्त कल्पनेतली.
 v This step back isn't about time but about **distance from the truth**: "If I had" means "I don't have". After "if", use the past form, and in the other half, **"would"**, "could" or "might". With "be", careful speakers say **"were"** for everybody: if I were you, if she were here.
-k If I had, I would. But I don't. | असती: had. सोडलं असतं: would.
+k Imagining now? "If" and the past form, and then "would": If I had a car, I'd drive you home. | आत्ताची कल्पना? "if" आणि had, मग would: If I had a car, I'd drive you home.
 g If I had a car, I'd drive you home every day. | every day | It goes with **"drive"**, at the end. | माझ्याकडे गाडी असती, तर मी तुला रोज घरी सोडलं असतं.
 g If I had a car, I'd drive you home every day, and we could stop for tea on the way. | and we could stop for tea on the way | "Can" steps back as well: **"could"**. | माझ्याकडे गाडी असती, तर मी तुला रोज घरी सोडलं असतं, आणि आपण वाटेत चहाला थांबलो असतो.
 x If I would have money, I would buy it. | If I had money, I would buy it. | पैसे असते is **"had money"**. "Would" stays in the other half. | माझ्याकडे पैसे असते, तर मी ते घेतलं असतं.
 x If I am the captain, I would change the team. | If I were the captain, I would change the team. | You aren't the captain, so **"were"**. | मी कॅप्टन असतो, तर टीम बदलली असती.
-X I wish I have more time. | I wish I had more time. | "I wish" is about something that **isn't true**, so it steps back too. | माझ्याकडे अजून वेळ असता, तर बरं झालं असतं.
+X If I was you, I'd take the train. | If I were you, I'd take the train. | "If I was" is common in speech. In careful English, "be" becomes **"were"** for everybody. | मी तुझ्या जागी असतो, तर ट्रेनने गेलो असतो. | better
 c Your friend has been offered a job and can't decide. What do you say?
 * If I were you, I'd take it. | It's imagined, so **"were"**, and then "I'd".
 - If I am you, I'll take it. | You can't really **be** your friend.
@@ -26,16 +27,16 @@ s माझं घर मोठं असतं, तर मी कुत्र�
 no If my house will be big, I would keep a dog. | If I would have a big house, I'd keep a dog.
 
 = past | "If we'd had time": it's too late now | वेळ असता, तर: आता उशीर झाला | would have come | clip | Looking back
-m काल वेळ असता, तर आम्ही आलो असतो. | If we'd had time yesterday, we would have come. | Yesterday is over. One step back isn't enough, so English takes **two**.
+m काल वेळ असता, तर आम्ही आलो असतो. | If we'd had time yesterday, we would have come.
 l काल;वेळ;असता;तर;आम्ही;आलो असतो > If;we'd had;time;yesterday;we;would have come > 0-3 1-2 2-1 3-0 4-4 5-5! ^5
 u मराठीत "असता" आजसाठीही चालतो, आणि कालसाठीही. इंग्रजीत कालसाठी **अजून एक पाऊल मागे** जावं लागतं: had चं "had had", आणि would come चं **"would have come"**. म्हणून आधी स्वतःला विचारा, की गोष्ट आत्ताची आहे, की होऊन गेलेली.
 v For a past that can't be changed, use **"had" and the third form** after "if", and **"would have" and the third form** in the other half. In speech, "had" and "would" both shrink to 'd: If we'd known, we'd have waited. If the result is still true today, end with a plain "would": If I'd slept well, I wouldn't be so tired now.
-k If we'd had time, we would have come. But we didn't. | होऊन गेलं: had + तिसरं रूप, would have + तिसरं रूप.
+k Too late now? "If" and "had", and then "would have": If we'd had time, we would have come. | होऊन गेलं? "if" आणि had, मग would have: If we'd had time, we would have come.
 g If we'd had time yesterday, we would have come to the party. | to the party | The place comes **after the action**. | काल वेळ असता, तर आम्ही पार्टीला आलो असतो.
 g If we'd had time yesterday, we would have come to the party, and you wouldn't be so angry with us now. | and you wouldn't be so angry with us now | The party is over, but the anger is **still here**: "wouldn't be". | काल वेळ असता, तर आम्ही पार्टीला आलो असतो, आणि तू आत्ता आमच्यावर इतका चिडला नसतास.
 x If I would have known, I would have helped you. | If I had known, I would have helped you. | "Would have" belongs in **one half only**. | मला माहीत असतं, तर मी तुला मदत केली असती.
 x If you had told me, I would come yesterday. | If you had told me, I would have come yesterday. | Yesterday is over, so **"would have come"**. | तू सांगितलं असतंस, तर मी काल आलो असतो.
-X I should of called you. | I should have called you. | "Should've" **sounds like** "should of", so people all over the world write it this way. | मी तुला फोन करायला हवा होता.
+X I should of called you. | I should have called you. | "Should've" **sounds like** "should of", but the word is always "have". | मी तुला फोन करायला हवा होता.
 c The bus left one minute before you got there. What do you say?
 * If I'd run, I would have caught it. | It's over, so **two steps back** in both halves.
 - If I ran, I would catch it. | This is about **now**, and the bus has gone.
@@ -44,6 +45,27 @@ a तू फोन केला असतास, तर मी थांबल�
 f If I saw you yesterday, I would have said hello. | If I had seen you yesterday, I would have said hello. // If I'd seen you yesterday, I would have said hello. // If I'd seen you yesterday, I'd have said hello. // I would have said hello if I had seen you yesterday. // I would have said hello if I'd seen you yesterday. | Yesterday is over, so **"had seen"**.
 s पाऊस पडला नसता, तर आम्ही जिंकलो असतो. | If it [hadn't/had not] rained, we [would have/would've/could have] won. // If it [hadn't/had not] rained, we'd have won. // We [would have/would've/could have] won if it [hadn't/had not] rained. | पडला नसता is **"hadn't rained"**.
 no If it didn't rain, we would win. | If it wouldn't have rained, we would have won.
+
+= wish | “I wish I could swim” | असतं, तर किती बरं झालं असतं! | could swim | bubble | “I wish”
+m मला पोहता येत असतं, तर किती बरं झालं असतं! | I wish I could swim.
+l मला;पोहता येत असतं;किती बरं झालं असतं > I wish;I;could swim > 0-1 1-2! 2-0 ^2
+u मराठीत "असतं, तर किती बरं झालं असतं" असे दोन भाग लागतात. इंग्रजीत दुसऱ्या भागाचं काम **"I wish"** करतं, आणि ते सुरुवातीला येतं. "येत असतं" म्हणजे **खरं तर येत नाही**, म्हणून "can" चं "could" होतं.
+v Step back, just as you do after "if". For now, take **one step**: I wish I had a garden. For something that's over, take **two steps**: I wish I'd taken that job.
+also With more feeling, say **"if only"**: if only I'd known! | मनापासून वाटत असेल, तर **"if only"**: if only I'd known!
+k About now: I wish I knew. About the past: I wish I'd known. | आत्ताबद्दल: I wish I knew. होऊन गेल्याबद्दल: I wish I'd known.
+g I wish I could swim because the water looks lovely. | because the water looks lovely | The water is **real**, so there's no step back: "looks". | मला पोहता येत असतं, तर किती बरं झालं असतं, कारण पाणी खूप छान दिसतंय.
+g I wish I could swim because the water looks lovely, and I've already told everyone that I can. | and I've already told everyone that I can | You really did tell them, so **"have told"**. And now you have a problem. | मला पोहता येत असतं, तर किती बरं झालं असतं, कारण पाणी खूप छान दिसतंय, आणि मी सगळ्यांना आधीच सांगितलंय, की मला येतं.
+x I wish I can come with you. | I wish I could come with you. | You can't come, so step back: **"could"**. | मला तुमच्यासोबत येता आलं असतं, तर किती बरं झालं असतं!
+x I wish I didn't said that. | I wish I hadn't said that. | It's already said, so take **two steps back**: "hadn't said". | मी ते बोललो नसतो, तर बरं झालं असतं.
+X I wish I have more time. | I wish I had more time. | "I wish" is about something that **isn't true**, so it steps back too. | माझ्याकडे अजून वेळ असता, तर किती बरं झालं असतं!
+c You didn't book on Monday, and now there are no tickets left. What do you say?
+* I wish I'd booked them on Monday. | Monday is over, so **"had booked"**.
+- I wish I've booked them on Monday. | "I wish" never takes **"have"** like this.
+- I wish I book them on Monday. | It needs **a step back**. And Monday is over, so two steps.
+a आजी इथे असती, तर किती बरं झालं असतं! | I wish ; Aaji ; were ; here. | She isn't here, so step back: **"were"**. You'll hear "was" too.
+f I wish I know his number. | I wish I knew his number. | You don't know it, so **"knew"**.
+s माझ्याकडे मोठं घर असतं, तर किती बरं झालं असतं! | I wish I had a [bigger/big/larger/large] [house/home/flat/place]. // If only I had a [bigger/big/larger/large] [house/home/flat/place]. | You don't have one, so step back: **"I had"**.
+no I wish I have a big house.
 
 + read | The field by the road | ticket | A family in a car, a big hotel, and a story that everybody knows. Almost.
 p Every time they drove past the big hotel on the Pune road, Uncle slowed down and sighed. "If I'd bought that field in 1985," he said, "we'd be rich now. It was only two thousand rupees."
@@ -128,6 +150,7 @@ a आपण बघितलेलं घर विकलं गेलंय. | T
 + revision
 r now | माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं. What do "have" and "will" become? | "Had" and "would": If I had a car, I'd drive you home. | आत्ताची कल्पना: एक पाऊल मागे.
 r past | काल वेळ असता, तर आम्ही आलो असतो. How far back do you go? | Two steps: If we'd had time yesterday, we would have come. | होऊन गेलेली गोष्ट: दोन पावलं मागे.
+r wish | You don't know the answer, and it's a pity. You didn't ask yesterday, and that's a pity too. Say both with "I wish". | I wish I knew the answer. I wish I'd asked yesterday. | आत्ताबद्दल एक पाऊल मागे, होऊन गेल्याबद्दल दोन.
 r words | Which word partners say वेग कमी करणं, नावाचा and कधीतरी? Use each in a sentence of your own. | Slow down, called and one day. For example: "I have a neighbour called Patil, who drives like a rocket. One day, he'll slow down and see his own street." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
 f I wish I can sing like her. | I wish I could sing like her. | After "I wish", it steps back: **"could"**.
 s मला माहीत असतं, तर मी आलो नसतो. | If [I'd/I had] known, I [wouldn't have/would not have] come. // I [wouldn't have/would not have] come if [I'd/I had] known. // If [I'd/I had] known, I'd not have come. | It's over, so **"had known"** and "wouldn't have come".

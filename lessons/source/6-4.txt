@@ -1,16 +1,17 @@
 title Phrasal verbs: two words, one meaning | दोन शब्द, एक अर्थ
 scene cricket
-lead पुढे ढकलणं, शोधून काढणं, सोडून देणं: Marathi loves to build one meaning from two words. English does the same with "put off", "find out" and "give up", and it's the everyday language of serials, songs and offices.
+order new
+lead The sky is black, and somebody still wants to play cricket. You look round at your friends and ask whose plan this was. How would you say it?
 hook ही कल्पना कोणी सुचवली? | *Who came up with this idea? | Who came up this idea?
 hookloom ही कल्पना;कोणी;सुचवली? > Who;came up with;this idea? > 0-2 1-0 2-1! ^1
 hookwhy "Come up" म्हणजे वर येणं. पण **"come up with"** म्हणजे नवीन कल्पना काढणं. शेवटचा छोटा शब्द गेला, की **सगळा अर्थ जातो**.
 
 = meaning | The small word changes the meaning | छोटा शब्द अर्थ बदलतो | put off | cards | Two words, one meaning
-m त्यांनी मॅच पुढे ढकलली. | They put off the match. | "Put" is ठेवणं. But **"put off"** is पुढे ढकलणं, just as ढकलणं alone isn't about dates.
+m त्यांनी मॅच पुढे ढकलली. | They put off the match.
 l त्यांनी;मॅच;पुढे ढकलली > They;put off;the match > 0-0 1-2 2-1! ^1
 u **पुढे ढकलणं** म्हणजे खरंच ढकलणं नाही, आणि **मनावर घेणं** म्हणजे काही हातात घेणं नाही. इंग्रजीतही तसंच: "give" म्हणजे देणं, पण **"give up" म्हणजे सोडून देणं**. म्हणून दोन्ही शब्द मिळून एक शब्द समजा.
 v Learn each pair **as one word**: put off (delay), call off (cancel), find out (learn a fact), turn up (arrive), carry on (continue). In a formal letter, the single word is often better: "The match has been postponed." In speech, it's the pair.
-k Put off: delay. Call off: cancel. Find out: discover. | put off: पुढे ढकलणं. call off: रद्द करणं. find out: शोधून काढणं.
+k The small word makes a new meaning. Put off: delay. Call off: cancel. Find out: learn a fact. | छोट्या शब्दाने नवीन अर्थ होतो. put off: पुढे ढकलणं. call off: रद्द करणं. find out: माहिती मिळवणं.
 g They put off the match because it looked like rain. | because it looked like rain | पाऊस येईल असं दिसत होतं is **"it looked like rain"**. | त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं.
 g They put off the match because it looked like rain and only nine players had turned up. | and only nine players had turned up | "Turn up" is **हजर होणं**, often late or without a plan. | त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं आणि फक्त नऊ खेळाडू आले होते.
 x I find out my keys under the sofa. | I found my keys under the sofa. | You **find a thing**, but you "find out" a fact: I found out his age. | मला सोफ्याखाली किल्ल्या सापडल्या.
@@ -26,11 +27,11 @@ s पाहुणे आले, पण आम्ही काम चालू �
 no The guests came, but we carried work.
 
 = middle | "Put it off": the small ones go in the middle | "it" मध्येच येतो | put it off | clip | Where "it" goes
-m त्यांनी ती पुढे ढकलली. | They put it off. | "The match" can go at the end. **"It" can't**. It jumps into the middle.
+m त्यांनी ती पुढे ढकलली. | They put it off.
 l त्यांनी;ती;पुढे ढकलली > They;put;it;off > 0-0 1-2! 2-1 2-3 ^2
 u पूर्ण नाव असेल, तर दोन्ही चालतं: put off **the match**, put **the match** off. पण "it", "him", "them" असे छोटे शब्द असतील, तर **ते मध्येच बसतात**. "Put off it" असं कधीच म्हणत नाहीत.
 v With "it", "them", "him", "her", "me" or "us", split the pair: **turn it off, pick her up, write them down**. Some pairs never split, because their small word belongs to the thing: **look for it, wait for him, look after them**.
-k Turn off the fan. Turn it off. | the fan: शेवटी किंवा मध्ये. it: फक्त मध्ये.
+k The full name can go in two places: put the match off, put off the match. "It" goes only in the middle: put it off. | पूर्ण नाव दोन्हीकडे चालतं: put the match off, put off the match. "it" फक्त मध्ये: put it off.
 g They put it off until Sunday. | until Sunday | "Until" gives **the new date**. | त्यांनी ती रविवारपर्यंत पुढे ढकलली.
 g They put it off until Sunday, so we'll have to come up with a new plan. | so we'll have to come up with a new plan | "Come up with" has three words, and **it never splits**. | त्यांनी ती रविवारपर्यंत पुढे ढकलली, त्यामुळे आपल्याला नवीन बेत काढावा लागेल.
 x The music is loud. Turn down it, please. | The music is loud. Turn it down, please. | "It" goes **in the middle**. | गाणी मोठ्याने चालू आहेत. आवाज कमी कर ना.

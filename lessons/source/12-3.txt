@@ -1,5 +1,6 @@
 title Disagreeing | असहमत होताना
 scene carrom
+order new
 lead Two people can disagree for an hour and go home friends. Two others can do it for a minute and not speak until Diwali. What did the first two say differently?
 hook मला वाटतं, ते बरोबर नाही. | *I don't think that's right. | I don't think so that is right.
 hookloom मला;वाटतं;ते;बरोबर;नाही > I;don't;think;that's;right > 0-0 1-2 2-3 3-4 4-1! ^1
@@ -12,11 +13,11 @@ b It might rain, too. | "Might" leaves room for him to answer. | 3-3
 b Could we keep the boat for the teachers, and take the children by train? | Another plan, as a question. | 11-3
 
 = point | Take their point first | आधी त्यांचा मुद्दा मान्य करा | I see your point | bubble | Taking their point
-m तुझा मुद्दा कळतो, पण हॉल लहान आहे. | I see your point, but the hall is small. | You "see" a point in English. कळतो, not दिसतो.
+m तुझा मुद्दा कळतो, पण हॉल लहान आहे. | I see your point, but the hall is small.
 l तुझा मुद्दा;कळतो;पण;हॉल;लहान आहे > I see;your point;but;the hall;is small > 0-1 1-0! 2-2 3-3 4-4 ^0
 u "पण" लगेच आलं, की समोरचा ऐकणं थांबवतो. आधी त्याचा **मुद्दा मान्य केला**, की तो तुमचा "पण" ऐकायला तयार होतो. आणि बोलणं **मुद्द्यावर ठेवा**, माणसावर नाही.
 v Show that you've **heard** them before you answer: "I see your point", "That's true", "You're right about the price". Then use **one joining word**, and talk about the hall, the date or the money. "You're wrong" is about a person, and people **defend** themselves.
-k I see your point, but. | आधी त्यांचं, मग आपलं.
+k Accept their point first, and then give yours: I see your point, but the hall is small. | आधी त्यांचा मुद्दा मान्य करा, मग आपला सांगा: I see your point, but.
 g I see your point, but the hall is small for two hundred people. | for two hundred people | A fact is **harder to argue with** than a feeling. | तुझा मुद्दा कळतो, पण दोनशे लोकांसाठी हॉल लहान आहे.
 g I see your point, but the hall is small for two hundred people, so what about the school ground? | so what about the school ground | Don't take a plan away without **giving one back**. | तुझा मुद्दा कळतो, पण दोनशे लोकांसाठी हॉल लहान आहे, तर शाळेचं मैदान कसं वाटतं?
 x It's cheap, but however it's far. | It's cheap, but it's far. | From lesson 33: **one** joining word. | ते स्वस्त आहे, पण लांब आहे.
@@ -31,11 +32,11 @@ s मलाही ते पटत नाही. | I [don't/do not] agree with [
 no Even I don't agree with that. | I also don't agrees.
 
 = think | "I don't think" is softer than "I think it isn't" | नकार पुढे घ्या | don't think | badge | A softer no
-m मला वाटतं, ती चांगली कल्पना नाही. | I don't think it's a good idea. | The "not" has moved forward, next to **"think"**.
+m मला वाटतं, ती चांगली कल्पना नाही. | I don't think it's a good idea.
 l मला;वाटतं;ती;चांगली कल्पना;नाही > I;don't;think;it's;a good idea > 0-0 1-2 2-3 3-4 4-1! ^1
 u **"I don't think"** म्हटलं, की नकार आपल्या विचाराला लागतो, त्यांच्या कल्पनेला नाही. अजून हळुवार करायचं असेल, तर **"might"** आणि **"a bit"**: It might be a bit small.
 v English likes to be careful with a no. "It's bad" becomes "I don't think it's very good", and "It's too small" becomes **"It might be a bit small"**. The words are soft, but everyone **hears the no**.
-k I don't think it's right. It might be a bit small. | नकार "think" ला लावा.
+k Move the "not" to "think": I don't think it's right. | नकार "think" ला लावा: I don't think it's right.
 g I don't think it's a good idea to start at five. | to start at five | It's **one part** of the plan, and not all of it. | मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही.
 g I don't think it's a good idea to start at five, when half the guests are still at work. | when half the guests are still at work | A picture does **the arguing** for you. | मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही, तेव्हा अर्धे पाहुणे अजून कामावर असतात.
 x I don't think so he'll come. | I don't think he'll come. | "So" already means **तसं**. | मला वाटतं, तो येणार नाही.

@@ -1,6 +1,7 @@
 {
  "id": "14-1",
  "chapter": 14,
+ "compareFirst": true,
  "title": "Say it in fewer words",
  "titleMr": "कमी शब्दांत सांगा",
  "goal": {
@@ -216,8 +217,7 @@
    ],
    "model": {
     "mr": "पावसामुळे आम्हाला उशीर झाला.",
-    "en": "We’re late because of the rain.",
-    "notice": "-मुळे is one small ending. **“Because of”** is nearly as small."
+    "en": "We’re late because of the rain."
    },
    "understand": {
     "loom": {
@@ -257,8 +257,8 @@
     "en": "Some phrases are only **packing**. “In order to” is “to”, “at this point in time” is “now”, and “in spite of the fact that” is “although”. Open the packing, and keep **what’s inside**."
    },
    "takeaway": [
-    "In order to: to. At this point in time: now.",
-    "वेष्टण काढा, वस्तू ठेवा."
+    "Keep the smallest words that do the job: “in order to” is “to”, “at this point in time” is “now”.",
+    "वेष्टण काढा, वस्तू ठेवा: in order to म्हणजे to, at this point in time म्हणजे now."
    ]
   },
   {
@@ -374,8 +374,7 @@
    ],
    "model": {
     "mr": "संध्याकाळपर्यंत आम्ही पार थकलो होतो.",
-    "en": "We were exhausted by evening.",
-    "notice": "पार थकणं is **one word**."
+    "en": "We were exhausted by evening."
    },
    "understand": {
     "loom": {
@@ -416,8 +415,8 @@
     "en": "“Very” often props up a word that’s **too weak**. Very tired is exhausted, very angry is furious, very funny is hilarious. These are already at the top, so they take **“absolutely”**, and never “very”."
    },
    "takeaway": [
-    "Very tired: exhausted. Very angry: furious. Very cold: freezing.",
-    "खूप + शब्द? एक नेमका शब्द शोधा."
+    "Before you write “very”, look for one exact word: very tired is exhausted, very angry is furious.",
+    "“very” लिहिण्याआधी एक नेमका शब्द शोधा: very tired म्हणजे exhausted, very angry म्हणजे furious."
    ]
   }
  ],

@@ -1,5 +1,6 @@
 title Speaking in a meeting | मीटिंगमध्ये बोलताना
 scene roundtable
+order new
 lead You have something to say. By the time the sentence is ready, somebody else is speaking. How do you get in without pushing, and what do you say first?
 hook मला एक शंका आहे. | *I have a question. | I have one doubt.
 hookloom मला;एक;शंका;आहे > I;have;a;question > 0-0 1-2 2-3! 3-1 ^3
@@ -12,11 +13,11 @@ b What worries me is the bus. It takes forty people, and sixty have signed up. |
 b Could we hire a second one, or ask some of them to come by train? | Leave them something to decide. | 8-6
 
 = enter | Knock, and then come in | आधी दार वाजवा, मग आत या | add something | badge | Getting in
-m मी इथे काही सांगू का? | Could I add something here? | "Add" says that you're **building**, not breaking in.
+m मी इथे काही सांगू का? | Could I add something here?
 l मी;इथे;काही;सांगू का > Could I;add;something;here > 0-0 1-3 2-2 3-0 3-1! ^1
 u बोलणाऱ्याचं वाक्य संपलं, की लगेच छोटं वाक्य टाका: **"Could I add something here?"** लोक थांबतात, आणि मोठं वाक्य जुळवायला तुम्हाला **दोन सेकंद मिळतात**.
 v The first line is only a **door**. "Sorry to jump in" works too. Say it as soon as the speaker breathes, and the room will **wait for you** while you find your words.
-k A short line first, and then your point. | आधी छोटं वाक्य, मग मुद्दा.
+k Get in with a short line, and then make your point: Could I add something here? | आधी छोटं वाक्य, मग मुद्दा: Could I add something here?
 g Could I add something here before we decide? | before we decide | It says why you can't **wait**. | आपण ठरवण्याआधी मी इथे काही सांगू का?
 g Could I add something here before we decide, since nobody has asked the driver? | since nobody has asked the driver | "Since" is **कारण** here. | आपण ठरवण्याआधी मी इथे काही सांगू का, कारण ड्रायव्हरला कोणी विचारलंच नाही?
 x Let me to say something. | Let me say something. | After "let me", **the short form**. | मला काहीतरी बोलू द्या.
@@ -31,11 +32,11 @@ s मी एक प्रश्न विचारू का? | [Can/Could/May] 
 no Can I ask one doubt?
 
 = build | Build on what somebody said | दुसऱ्याच्या मुद्द्यावर पुढे बांधा | As Meera said | clip | Building on a point
-m मीराने म्हटल्याप्रमाणे, वेळ कमी आहे. | As Meera said, we're short of time. | -प्रमाणे is **"as"**, and no "told" follows it.
+m मीराने म्हटल्याप्रमाणे, वेळ कमी आहे. | As Meera said, we're short of time.
 l मीराने;म्हटल्याप्रमाणे;वेळ;कमी आहे > As Meera said;we're short;of time > 0-0 1-0! 2-2 3-1 ^0
 u दुसऱ्याचं नाव घेतलं, की ती व्यक्ती **तुमच्या बाजूने** होते. "मीराने म्हटल्याप्रमाणे" म्हणजे **"As Meera said"**. त्यानंतर तुमचा मुद्दा आला, की तो एकट्याचा राहत नाही.
 v Start with a name, agree with one part, and then add **your own step**. "As Meera said" and "I like Omkar's idea, and" make people listen. Your own view needs **"I think"**, because "according to" is only for other people.
-k As Meera said, and then your point. | आधी नाव, मग आपला मुद्दा.
+k Name the person first, and then add your point: As Meera said, we're short of time. | आधी त्या व्यक्तीचं नाव, मग आपला मुद्दा: As Meera said.
 g As Meera said, we're short of time, so let's start with the bus. | so let's start with the bus | Now you're **leading**, and nobody has been pushed. | मीराने म्हटल्याप्रमाणे, वेळ कमी आहे, म्हणून बसपासून सुरुवात करूया.
 g As Meera said, we're short of time, so let's start with the bus and leave the food until tomorrow. | and leave the food until tomorrow | "Leave it until" is **ठेवणं**, for a later day. | मीराने म्हटल्याप्रमाणे, वेळ कमी आहे, म्हणून बसपासून सुरुवात करूया, आणि जेवणाचं उद्यावर ठेवूया.
 x I am agree with you. | I agree with you. | "Agree" is an action, so **no "am"**. | मी तुझ्याशी सहमत आहे.

@@ -1,12 +1,13 @@
 {
  "id": "7-2",
  "chapter": 7,
+ "compareFirst": true,
  "title": "Reported speech: he said, she asked",
  "titleMr": "ती म्हणाली, त्याने विचारलं",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "balcony",
-  "lead": "Marathi can repeat somebody’s exact words: ती म्हणाली, “मी येते.” English can too, but in ordinary talk it does something else. It moves the words one step into the past.",
+  "lead": "From her balcony, your neighbour asks why her son came to your kitchen. You tell her what he said. How would you say it?",
   "hook": {
    "mr": "तो म्हणाला, “मला भूक लागलीये.”",
    "options": [
@@ -192,8 +193,7 @@
    ],
    "model": {
     "mr": "ती म्हणाली, “मी येतेय.”",
-    "en": "She said that she was coming.",
-    "notice": "मी becomes **“she”**, and येतेय moves back: **“was coming”**."
+    "en": "She said that she was coming."
    },
    "understand": {
     "loom": {
@@ -234,8 +234,8 @@
     "en": "When you pass on somebody’s words, step back once: is becomes “was”, have becomes “had”, will becomes “would”, and can becomes “could”. If it’s still true, you may leave it: She said that she lives in Pune. “Said” stands alone, and **“told” needs a person**: She told me."
    },
    "takeaway": [
-    "She said that she was... She told me that she was...",
-    "is: was. will: would. “told” ला माणूस हवाच."
+    "Passing on someone’s words? Step back once: is becomes was, will becomes would. “Told” needs a person: she told me.",
+    "दुसऱ्याचं बोलणं सांगताय? काळ एक पाऊल मागे: is चं was, will चं would. “told” ला माणूस हवाच: she told me."
    ]
   },
   {
@@ -352,8 +352,7 @@
    ],
    "model": {
     "mr": "त्याने मला विचारलं, “तू येतोस का?”",
-    "en": "He asked me whether I was coming.",
-    "notice": "का becomes **“whether”**, and the question turns into a plain sentence."
+    "en": "He asked me whether I was coming."
    },
    "understand": {
     "loom": {
@@ -400,8 +399,8 @@
     "en": "A question inside your sentence loses its **“do” and its question mark**: He asked where I lived. An order becomes **“to”** and the short form: She told me **to wait**. For “don’t”, it’s “not to”: She told me not to worry."
    },
    "takeaway": [
-    "He asked where I lived. She told me to wait.",
-    "प्रश्न: साधा क्रम. आज्ञा: told me to."
+    "A question takes the plain order: he asked where I lived. An order takes “to”: she told me to wait.",
+    "प्रश्न: साधा क्रम, he asked where I lived. आज्ञा: “to”, she told me to wait."
    ]
   }
  ],

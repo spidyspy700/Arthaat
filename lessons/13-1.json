@@ -1,6 +1,7 @@
 {
  "id": "13-1",
  "chapter": 13,
+ "compareFirst": true,
  "title": "What fast speech does to words",
  "titleMr": "भरभर बोलताना शब्दांचं काय होतं",
  "goal": {
@@ -255,8 +256,8 @@
     "en": "The words that carry the meaning stay whole: give, call, four. The **small ones** shrink: to, of, him, have, and. So listen for **the strong words**, and let the small ones fall into place."
    },
    "takeaway": [
-    "Lemme is “let me”. Wanna is “want to”. Gotta is “got to”.",
-    "ऐकताना ओळखा, लिहिताना पूर्ण लिहा."
+    "Know them when you hear them, and write them in full: “lemme” is “let me”, “wanna” is “want to”.",
+    "ऐकताना ओळखा, लिहिताना पूर्ण लिहा: lemme म्हणजे let me, wanna म्हणजे want to."
    ],
    "heard": {
     "lead": "Four that come in every episode.",
@@ -434,8 +435,8 @@
     "en": "When one word ends in a consonant and the next begins with a vowel, they **join up**: “pick it up” sounds like “pi-ki-tup”. So the gap that you hear **isn’t always** the gap that you’d write."
    },
    "takeaway": [
-    "Turn it off: tur-ni-toff.",
-    "ऐकलेली जागा आणि लिहिलेली जागा वेगळी असते."
+    "The end of one word joins the start of the next: “turn it off” sounds like “tur-ni-toff”.",
+    "एका शब्दाचा शेवट पुढच्याच्या सुरुवातीला जोडला जातो: turn it off ऐकू येतं tur-ni-toff."
    ],
    "heard": {
     "lead": "Say each one fast, three times, and the gaps will move.",
@@ -600,8 +601,8 @@
     "en": "If a sentence seems to start **in the middle**, it does. Ask yourself who it’s about, and put the front back. It’s friendly, so keep it for **friends**."
    },
    "takeaway": [
-    "Want some tea? Got a minute? See you!",
-    "सुरुवात मनातच जोडा."
+    "When the beginning is obvious, it goes: “Do you want some tea?” becomes “Want some tea?”",
+    "सुरुवात उघड असेल, तर ती गळते: “Want some tea?” ऐकलं, की मनातच “Do you” जोडा."
    ],
    "heard": {
     "lead": "The front is missing. Can you put it back?",

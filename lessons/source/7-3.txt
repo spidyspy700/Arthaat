@@ -2,12 +2,15 @@ kind test
 title Test: passive and reported speech | चाचणी: केलं गेलं, आणि ती म्हणाली
 scene whiteboard
 lead Sagar missed the residents' meeting, and now everybody is telling him what happened. Can you help them pass it on?
-screen Six questions: what happened? | Say each one aloud first, and then write it. The reason comes after your answer.
+screen Seven questions: what happened? | Say each one aloud first, and then write it. The reason comes after your answer.
 s पाण्याची टाकी साफ केली गेली. | The water tank was cleaned. // The water tank has been cleaned. // The tank was cleaned. // The tank has been cleaned. // The water tank got cleaned. | We care about **the tank**, not the cleaner: "was cleaned".
 no The water tank was clean yesterday by them. | The water tank cleaned.
 @ 7-1 passive
 f We're going to have painted the gate next month. | We're going to have the gate painted next month. // We're going to get the gate painted next month. // We're having the gate painted next month. | Somebody will do it for you, so **the gate goes in the middle**.
 @ 7-1 havedone
+s पाण्याची टाकी साफ केली जातेय. | The water tank is being cleaned. // They're cleaning the water tank. // They are cleaning the water tank. | The work is **going on**: "is being cleaned".
+no The water tank is cleaning.
+@ 7-1 anytense
 s अध्यक्ष म्हणाले, "आपल्याकडे पुरेसे पैसे नाहीत." | The [chairman/chairperson/president/chair] said that we [didn't have/don't have] enough money. // The [chairman/chairperson/president/chair] said we [didn't have/don't have] enough money. // The [chairman/chairperson/president/chair] said, "We don't have enough money." // The [chairman/chairperson/president/chair] told us that we [didn't have/don't have] enough money. // The [chairman/chairperson/president/chair] said that there [wasn't/isn't] enough money. | "Don't have" **steps back** to "didn't have". If it's still true, you may keep it.
 no The chairman told that we didn't have enough money. | The chairman said us that we didn't have enough money.
 @ 7-2 said

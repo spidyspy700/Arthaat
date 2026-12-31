@@ -1,6 +1,7 @@
 {
  "id": "11-4",
  "chapter": 11,
+ "compareFirst": true,
  "title": "Phone and video calls",
  "titleMr": "फोन आणि व्हिडिओ कॉल",
  "goal": {
@@ -197,8 +198,7 @@
    ],
    "model": {
     "mr": "तुम्ही पंधरा म्हणालात की पन्नास?",
-    "en": "Did you say fifteen or fifty?",
-    "notice": "You ask for **one word**, not for the whole story again."
+    "en": "Did you say fifteen or fifty?"
    },
    "understand": {
     "loom": {
@@ -245,8 +245,8 @@
     "en": "**“Sorry, I didn’t catch that”** is the polite way to say काय म्हणालात? Even better, ask only for the missing part. At the end, **say it back**: “So that’s Tuesday at four.”"
    },
    "takeaway": [
-    "Did you say fifteen or fifty?",
-    "नेमकं तेवढंच विचारा, आणि मग परत सांगा."
+    "Ask only for the part that you missed: Did you say fifteen or fifty?",
+    "जे ऐकू आलं नाही, तेवढंच विचारा: Did you say fifteen or fifty?"
    ]
   },
   {
@@ -356,8 +356,7 @@
    ],
    "model": {
     "mr": "मी तुम्हाला पाच मिनिटांत परत फोन करतो.",
-    "en": "I’ll call you back in five minutes.",
-    "notice": "From lesson 28: “you” sits **in the middle**."
+    "en": "I’ll call you back in five minutes."
    },
    "understand": {
     "loom": {
@@ -403,8 +402,8 @@
     "en": "To make somebody wait, say **“Could you hold on a second?”** To stop and come back, say **“I’ll call you back”**, and give a time. And to end a call kindly, say that it’s for them: “I’ll let you go.”"
    },
    "takeaway": [
-    "Hold on a second. I’ll call you back in five minutes.",
-    "in five minutes: आत्तापासून पाच मिनिटांनी."
+    "Say when you’ll call back. Counting from now, it’s “in five minutes”, not “after”.",
+    "परत फोन कधी, ते सांगा. आत्तापासून मोजताना “in five minutes”, “after” नाही."
    ]
   }
  ],

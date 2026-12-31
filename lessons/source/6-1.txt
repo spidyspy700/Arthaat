@@ -1,17 +1,18 @@
 title Prepositions: in, on, at | वेळ आणि जागा
 scene office
-lead Marathi adds one small ending: सोमवारी, नऊ वाजता, गेटवर. English chooses between three small words. There's one simple picture behind all of them, and it works for time and for place.
+order new
+lead You're early for an interview, and you start chatting with someone outside the office. Their birthday was last week, and they ask about yours. How would you say it?
 hook माझा वाढदिवस जूनमध्ये असतो. | *My birthday is in June. | My birthday is on June.
 hookloom माझा वाढदिवस;जूनमध्ये;असतो > My birthday;is;in June > 0-0 1-2! 2-1 ^2
 hookwhy जून म्हणजे **तीस दिवसांचा मोठा डबा**, आणि वाढदिवस त्याच्या आत आहे. म्हणून "in". **"On" एका दिवसासाठी** असतो: on 12 June.
 
 = time | An exact time: "at". A day: "on". Longer: "in". | नेमकी वेळ, दिवस, महिना | at nine on Monday | ticket | From exact to wide
-m इंटरव्ह्यू सोमवारी नऊ वाजता आहे. | The interview is at nine on Monday. | Marathi says the day first. English usually goes **from small to big**: the hour, and then the day.
+m इंटरव्ह्यू सोमवारी नऊ वाजता आहे. | The interview is at nine on Monday.
 l इंटरव्ह्यू;सोमवारी;नऊ वाजता;आहे > The interview;is;at nine;on Monday > 0-0 1-3! 2-2 3-1 ^3
 u वेळ हा नकाशा समजा. नेमका बिंदू म्हणजे **"at"**: at nine, एक दिवस म्हणजे **"on"**: on Monday. आणि त्याहून मोठं काहीही म्हणजे **"in"**: in June, in 2027, in the morning.
 v Think of a map that you can zoom. A point is **"at"**, a day is **"on"**, and anything longer is **"in"**. Two small surprises: it's "in the morning", but "at night", and if you name the day, it's "on Monday morning".
 also No small word is needed before "next", "last", "this" and "every": I'll see you **next Monday**. | "next", "last", "this", "every" यांच्या आधी काहीच नको: **next Monday**.
-k At nine, on Monday, in June. | at nine, on Monday, in June: बिंदू, दिवस, महिना.
+k An exact time: at nine. A day: on Monday. Anything longer: in June. | नेमकी वेळ: at nine. दिवस: on Monday. त्याहून मोठं काहीही: in June.
 g The interview is at nine on Monday, so I'll get there on Sunday evening. | so I'll get there on Sunday evening | "Evening" alone takes "in". **With its day, it takes "on"**. | इंटरव्ह्यू सोमवारी नऊ वाजता आहे, म्हणून मी रविवारी संध्याकाळीच पोहोचेन.
 g The interview is at nine on Monday, so I'll get there on Sunday evening because the trains are full in the morning. | because the trains are full in the morning | "Morning" alone, with no day: **"in the morning"**. | इंटरव्ह्यू सोमवारी नऊ वाजता आहे, म्हणून मी रविवारी संध्याकाळीच पोहोचेन, कारण सकाळी ट्रेन भरलेल्या असतात.
 x The exam starts on 10 o'clock. | The exam starts at 10 o'clock. | It's **an exact point**: "at". | परीक्षा दहा वाजता सुरू होते.
@@ -27,11 +28,11 @@ s मीटिंग बुधवारी दुपारी तीन वा�
 no The meeting is on three at Wednesday. | The meeting is in Wednesday afternoon at three.
 
 = place | At the gate, on the wall, in the box | गेटवर, भिंतीवर, डब्यात | at the gate | flag | A point, a surface, a space
-m मी गेटवर थांबलोय. | I'm waiting at the gate. | गेटवर, but you aren't **on top of the gate**! It's a meeting point, so "at".
+m मी गेटवर थांबलोय. | I'm waiting at the gate.
 l मी;गेटवर;थांबलोय > I'm;waiting;at the gate > 0-0 1-2! 2-1 ^2
 u "-वर" नेहमी "on" नसतो. भिंतीवर, टेबलावर: **पृष्ठभाग, म्हणून "on"**. पण गेटवर, स्टेशनवर, स्टॉपवर: **ठिकाण, म्हणून "at"**, आणि आत असेल, तर "in": in the box, in Pune.
 v On the same map, **"at"** is a point where you meet: at the door, at the station. **"On"** is a surface or a line: on the wall, on the second floor, on MG Road. **"In"** has something around it: in the kitchen, in Pune.
-k A meeting point: at. A surface: on. Inside: in. | ठिकाण: at. पृष्ठभाग: on. आत: in.
+k A meeting point: at the gate. A surface: on the wall. Inside something: in the box. | भेटायचं ठिकाण: at the gate. पृष्ठभाग: on the wall. आत: in the box.
 g I'm waiting at the gate of a tall building on Station Road. | of a tall building on Station Road | A road is **a line on the map**: "on Station Road". | मी स्टेशन रोडवरच्या एका उंच इमारतीच्या गेटवर थांबलोय.
 g I'm waiting at the gate of a tall building on Station Road, and your papers are in my bag. | and your papers are in my bag | They're **inside**: "in". Three words, three pictures. | मी स्टेशन रोडवरच्या एका उंच इमारतीच्या गेटवर थांबलोय, आणि तुझी कागदपत्रं माझ्या बॅगेत आहेत.
 x She's on the bus stop. | She's at the bus stop. | "On" would put her **on the roof** of the stop. | ती बस स्टॉपवर आहे.

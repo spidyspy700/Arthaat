@@ -1,12 +1,13 @@
 {
  "id": "8-4",
  "chapter": 8,
+ "compareFirst": true,
  "title": "Conditionals: if it had happened, and “I wish”",
  "titleMr": "झालं असतं तर",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "missed",
-  "lead": "असता, असती, असतं: these small words carry everything that didn’t happen. Marathi uses the same ones for today and for yesterday. English keeps the two apart, and that’s the whole lesson.",
+  "lead": "A friend missed the bus and shouted at the conductor about it. Now they’re sorry, and they ask what you would do. How would you say it?",
   "hook": {
    "mr": "मी तुझ्या जागी असतो, तर माफी मागितली असती.",
    "options": [
@@ -62,11 +63,17 @@
     "mark": "would have come",
     "en": "“If we’d had time”: it’s too late now",
     "mr": "वेळ असता, तर: आता उशीर झाला"
+   },
+   {
+    "idea": "wish",
+    "mark": "could swim",
+    "en": "“I wish I could swim”",
+    "mr": "असतं, तर किती बरं झालं असतं!"
    }
   ],
   "build": {
-   "en": "If we’d had time yesterday, we would have come to the party, and you wouldn’t be so angry with us now.",
-   "mr": "काल वेळ असता, तर आम्ही पार्टीला आलो असतो, आणि तू आत्ता आमच्यावर इतका चिडला नसतास."
+   "en": "I wish I could swim because the water looks lovely, and I’ve already told everyone that I can.",
+   "mr": "मला पोहता येत असतं, तर किती बरं झालं असतं, कारण पाणी खूप छान दिसतंय, आणि मी सगळ्यांना आधीच सांगितलंय, की मला येतं."
   }
  },
  "ideas": [
@@ -90,11 +97,15 @@
      "mr": "मी कॅप्टन असतो, तर टीम बदलली असती."
     },
     {
-     "wrong": "I wish I have more time.",
-     "right": "I wish I had more time.",
-     "why": "“I wish” is about something that **isn’t true**, so it steps back too.",
-     "mr": "माझ्याकडे अजून वेळ असता, तर बरं झालं असतं.",
-     "fluent": true
+     "wrong": "If I was you, I’d take the train.",
+     "right": "If I were you, I’d take the train.",
+     "why": "“If I was” is common in speech. In careful English, “be” becomes **“were”** for everybody.",
+     "mr": "मी तुझ्या जागी असतो, तर ट्रेनने गेलो असतो.",
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -383,8 +394,7 @@
    ],
    "model": {
     "mr": "माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं.",
-    "en": "If I had a car, I’d drive you home.",
-    "notice": "You have no car **now**. “Had” tells everyone that you’re only imagining one."
+    "en": "If I had a car, I’d drive you home."
    },
    "understand": {
     "loom": {
@@ -431,8 +441,8 @@
     "en": "This step back isn’t about time but about **distance from the truth**: “If I had” means “I don’t have”. After “if”, use the past form, and in the other half, **“would”**, “could” or “might”. With “be”, careful speakers say **“were”** for everybody: if I were you, if she were here."
    },
    "takeaway": [
-    "If I had, I would. But I don’t.",
-    "असती: had. सोडलं असतं: would."
+    "Imagining now? “If” and the past form, and then “would”: If I had a car, I’d drive you home.",
+    "आत्ताची कल्पना? “if” आणि had, मग would: If I had a car, I’d drive you home."
    ]
   },
   {
@@ -457,7 +467,7 @@
     {
      "wrong": "I should of called you.",
      "right": "I should have called you.",
-     "why": "“Should’ve” **sounds like** “should of”, so people all over the world write it this way.",
+     "why": "“Should’ve” **sounds like** “should of”, but the word is always “have”.",
      "mr": "मी तुला फोन करायला हवा होता.",
      "fluent": true
     }
@@ -562,8 +572,7 @@
    ],
    "model": {
     "mr": "काल वेळ असता, तर आम्ही आलो असतो.",
-    "en": "If we’d had time yesterday, we would have come.",
-    "notice": "Yesterday is over. One step back isn’t enough, so English takes **two**."
+    "en": "If we’d had time yesterday, we would have come."
    },
    "understand": {
     "loom": {
@@ -616,8 +625,189 @@
     "en": "For a past that can’t be changed, use **“had” and the third form** after “if”, and **“would have” and the third form** in the other half. In speech, “had” and “would” both shrink to ’d: If we’d known, we’d have waited. If the result is still true today, end with a plain “would”: If I’d slept well, I wouldn’t be so tired now."
    },
    "takeaway": [
-    "If we’d had time, we would have come. But we didn’t.",
-    "होऊन गेलं: had + तिसरं रूप, would have + तिसरं रूप."
+    "Too late now? “If” and “had”, and then “would have”: If we’d had time, we would have come.",
+    "होऊन गेलं? “if” आणि had, मग would have: If we’d had time, we would have come."
+   ]
+  },
+  {
+   "id": "wish",
+   "menu": "“I wish”",
+   "title": "“I wish I could swim”",
+   "titleMr": "असतं, तर किती बरं झालं असतं!",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "I wish I can come with you.",
+     "right": "I wish I could come with you.",
+     "why": "You can’t come, so step back: **“could”**.",
+     "mr": "मला तुमच्यासोबत येता आलं असतं, तर किती बरं झालं असतं!"
+    },
+    {
+     "wrong": "I wish I didn’t said that.",
+     "right": "I wish I hadn’t said that.",
+     "why": "It’s already said, so take **two steps back**: “hadn’t said”.",
+     "mr": "मी ते बोललो नसतो, तर बरं झालं असतं."
+    },
+    {
+     "wrong": "I wish I have more time.",
+     "right": "I wish I had more time.",
+     "why": "“I wish” is about something that **isn’t true**, so it steps back too.",
+     "mr": "माझ्याकडे अजून वेळ असता, तर किती बरं झालं असतं!",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I wish I could swim.",
+     "mr": "मला पोहता येत असतं, तर किती बरं झालं असतं!"
+    },
+    {
+     "en": "I wish I could swim because the water looks lovely.",
+     "add": "because the water looks lovely",
+     "note": "The water is **real**, so there’s no step back: “looks”.",
+     "mr": "मला पोहता येत असतं, तर किती बरं झालं असतं, कारण पाणी खूप छान दिसतंय."
+    },
+    {
+     "en": "I wish I could swim because the water looks lovely, and I’ve already told everyone that I can.",
+     "add": "and I’ve already told everyone that I can",
+     "note": "You really did tell them, so **“have told”**. And now you have a problem.",
+     "mr": "मला पोहता येत असतं, तर किती बरं झालं असतं, कारण पाणी खूप छान दिसतंय, आणि मी सगळ्यांना आधीच सांगितलंय, की मला येतं."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "You didn’t book on Monday, and now there are no tickets left. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I wish I book them on Monday.",
+       "reason": "It needs **a step back**. And Monday is over, so two steps."
+      },
+      {
+       "text": "I wish I’ve booked them on Monday.",
+       "reason": "“I wish” never takes **“have”** like this."
+      },
+      {
+       "text": "I wish I’d booked them on Monday.",
+       "reason": "Monday is over, so **“had booked”**."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आजी इथे असती, तर किती बरं झालं असतं!",
+     "quoteMr": true,
+     "parts": [
+      "Aaji",
+      "here",
+      "I wish",
+      "were"
+     ],
+     "accepted": [
+      "I wish Aaji were here."
+     ],
+     "reason": "She isn’t here, so step back: **“were”**. You’ll hear “was” too."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I wish I know his number.",
+     "accepted": [
+      "I wish I knew his number."
+     ],
+     "reason": "You don’t know it, so **“knew”**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "माझ्याकडे मोठं घर असतं, तर किती बरं झालं असतं!",
+     "quoteMr": true,
+     "accepted": [
+      "I wish I had a bigger house.",
+      "I wish I had a bigger home.",
+      "I wish I had a bigger flat.",
+      "I wish I had a bigger place.",
+      "I wish I had a big house.",
+      "I wish I had a big home.",
+      "I wish I had a big flat.",
+      "I wish I had a big place.",
+      "I wish I had a larger house.",
+      "I wish I had a larger home.",
+      "I wish I had a larger flat.",
+      "I wish I had a larger place.",
+      "I wish I had a large house.",
+      "I wish I had a large home.",
+      "I wish I had a large flat.",
+      "I wish I had a large place.",
+      "If only I had a bigger house.",
+      "If only I had a bigger home.",
+      "If only I had a bigger flat.",
+      "If only I had a bigger place.",
+      "If only I had a big house.",
+      "If only I had a big home.",
+      "If only I had a big flat.",
+      "If only I had a big place.",
+      "If only I had a larger house.",
+      "If only I had a larger home.",
+      "If only I had a larger flat.",
+      "If only I had a larger place.",
+      "If only I had a large house.",
+      "If only I had a large home.",
+      "If only I had a large flat.",
+      "If only I had a large place."
+     ],
+     "reason": "You don’t have one, so step back: **“I had”**."
+    }
+   ],
+   "model": {
+    "mr": "मला पोहता येत असतं, तर किती बरं झालं असतं!",
+    "en": "I wish I could swim."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "पोहता येत असतं",
+      "किती बरं झालं असतं"
+     ],
+     "en": [
+      "I wish",
+      "I",
+      "could swim"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “असतं, तर किती बरं झालं असतं” असे दोन भाग लागतात. इंग्रजीत दुसऱ्या भागाचं काम **“I wish”** करतं, आणि ते सुरुवातीला येतं. “येत असतं” म्हणजे **खरं तर येत नाही**, म्हणून “can” चं “could” होतं.",
+    "en": "Step back, just as you do after “if”. For now, take **one step**: I wish I had a garden. For something that’s over, take **two steps**: I wish I’d taken that job.",
+    "also": [
+     "With more feeling, say **“if only”**: if only I’d known!",
+     "मनापासून वाटत असेल, तर **“if only”**: if only I’d known!"
+    ]
+   },
+   "takeaway": [
+    "About now: I wish I knew. About the past: I wish I’d known.",
+    "आत्ताबद्दल: I wish I knew. होऊन गेल्याबद्दल: I wish I’d known."
    ]
   }
  ],
@@ -1037,6 +1227,13 @@
    },
    {
     "id": "r3",
+    "idea": "wish",
+    "ask": "You don’t know the answer, and it’s a pity. You didn’t ask yesterday, and that’s a pity too. Say both with “I wish”.",
+    "answer": "I wish I knew the answer. I wish I’d asked yesterday.",
+    "mr": "आत्ताबद्दल एक पाऊल मागे, होऊन गेल्याबद्दल दोन."
+   },
+   {
+    "id": "r4",
     "idea": "words",
     "ask": "Which word partners say वेग कमी करणं, नावाचा and कधीतरी? Use each in a sentence of your own.",
     "answer": "Slow down, called and one day. For example: “I have a neighbour called Patil, who drives like a rocket. One day, he’ll slow down and see his own street.”",

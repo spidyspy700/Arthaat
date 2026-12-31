@@ -1,6 +1,7 @@
 {
  "id": "11-2",
  "chapter": 11,
+ "compareFirst": true,
  "title": "Harder interview questions",
  "titleMr": "अवघड प्रश्न",
  "goal": {
@@ -216,8 +217,7 @@
    ],
    "model": {
     "mr": "मी आधी सगळ्यांना हो म्हणायचो.",
-    "en": "I used to say yes to everyone.",
-    "notice": "म्हणायचो tells us that it **isn’t true now**."
+    "en": "I used to say yes to everyone."
    },
    "understand": {
     "loom": {
@@ -268,8 +268,8 @@
     "en": "Choose a weakness that’s true, small and **nearly over**. Say **“I used to”**, tell one short story, and finish with what you do now. “I work too hard” isn’t an answer, and they’ve heard it since morning."
    },
    "takeaway": [
-    "I used to, so now I.",
-    "आधी असं होतं, म्हणून आता असं करतो."
+    "Choose a weakness that you’ve worked on: “I used to”, and then “now I”.",
+    "ज्यावर काम केलंय, अशी कमतरता सांगा: आधी “I used to”, मग “now I”."
    ]
   },
   {
@@ -386,8 +386,7 @@
    ],
    "model": {
     "mr": "मी ते अजून वापरलेलं नाही.",
-    "en": "I haven’t used it yet.",
-    "notice": "Without “yet”, the door is shut. **With it**, you’re on your way."
+    "en": "I haven’t used it yet."
    },
    "understand": {
     "loom": {
@@ -428,8 +427,8 @@
     "en": "Say the truth, add **“yet”**, and then give them the nearest thing that you **have** done. If you need time, ask for it: “Let me think for a moment.” A short silence sounds wiser than a quick guess."
    },
    "takeaway": [
-    "Not yet, but.",
-    "अजून नाही, पण."
+    "Haven’t done it? Say “not yet”, and then the nearest thing that you have done.",
+    "केलं नाहीये? “not yet” म्हणा, आणि मग त्याच्या जवळची केलेली गोष्ट सांगा."
    ]
   }
  ],

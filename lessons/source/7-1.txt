@@ -1,17 +1,18 @@
 title Passive voice: when it doesn't matter who | कोणी केलं, ते महत्त्वाचं नसतं तेव्हा
 scene repair
-lead पाठवला गेला, and करून घेतला: Marathi can hide the person who did the work, or show that you asked somebody else to do it. English can do both, and each has its own pattern.
+order new
+lead At the repair shop, the owner hardly recognises you, because you were at the barber's this morning. How would you tell him why you look different?
 hook मी केस कापले. | *I had my hair cut. | I cut my own hair.
 hookloom मी;केस;कापले > I;had;my hair;cut > 0-0 1-2 2-1! 2-3 ^1
 hookwhy "मी केस कापले" म्हटलं, तरी कात्री **न्हाव्याच्या हातात** होती, हे सगळ्यांना कळतं. इंग्रजीत ते सांगावं लागतं: **"had my hair cut"**, म्हणजे कोणाकडून तरी कापून घेतले.
 
 = passive | The thing comes first: "was sent" | गोष्ट आधी: "was sent" | was sent | envelope | The thing comes first
-m रिपोर्ट पाठवला गेला. | The report was sent. | We care about **the report**, and not about who pressed the button.
+m रिपोर्ट पाठवला गेला. | The report was sent.
 l रिपोर्ट;पाठवला;गेला > The report;was;sent > 0-0 1-2 2-1! ^1
 u "पाठवला **गेला**" मधला "गेला" सांगतो, की कोणी पाठवला ते महत्त्वाचं नाही. इंग्रजीत हे काम **"was" करतं**, आणि त्यानंतर **तिसरं रूप**: was sent, was built, was stolen.
-v Use **"is", "was", "has been" or "will be"** with the third form when the doer is unknown, obvious or not important: The road is closed, my bag was stolen. If the doer matters, add "by": It was written **by my grandmother**. If you know who did it, the ordinary sentence is usually better.
+v Use **"is" or "was"** with the third form when the doer is unknown, obvious or not important: The road is closed, my bag was stolen. If the doer matters, add "by": It was written **by my grandmother**. If you know who did it, the ordinary sentence is usually better.
 also "Be born" is always like this: I **was born** in Nagpur. | जन्म झाला नेहमी असाच: I **was born** in Nagpur.
-k पाठवला गेला: was sent. बांधलं गेलं: was built. | "गेला" म्हणजे "was", आणि मग तिसरं रूप.
+k The doer doesn't matter? The thing goes first, and then "was" and the third form: was sent. | कोणी केलं ते महत्त्वाचं नाही? वस्तू आधी, मग "was" आणि तिसरं रूप: was sent.
 g The report was sent on time. | on time | वेळेवर is **"on time"**, and it goes at the end. | रिपोर्ट वेळेवर पाठवला गेला.
 g The report was sent on time, and no mistakes were found. | and no mistakes were found | "Mistakes" are many, so **"were found"**. | रिपोर्ट वेळेवर पाठवला गेला, आणि एकही चूक सापडली नाही.
 x This house was build in 1960. | This house was built in 1960. | After "was", **the third form: "built"**. | हे घर १९६० मध्ये बांधलं गेलं.
@@ -26,12 +27,32 @@ f English speaks in many countries. | English is spoken in many countries. // Pe
 s माझी बॅग चोरीला गेली. | My bag [was/has been/got] stolen. // Someone stole my bag. // Someone has stolen my bag. // Somebody stole my bag. // My bag's been stolen. | You don't know who did it, so **"was stolen"**.
 no My bag was stole. | My bag was robbed.
 
+= anytense | The passive in any tense: “is being repaired” | कोणत्याही काळात: "is being", "has been", "will be" | is being repaired | ticket | In any tense
+m तुमचा लॅपटॉप दुरुस्त होतोय. | Your laptop is being repaired.
+l तुमचा लॅपटॉप;दुरुस्त;होतोय > Your laptop;is being;repaired > 0-0 1-2 2-1! ^1
+u "दुरुस्त होतोय" म्हणजे काम चालू आहे, "दुरुस्त झालाय" म्हणजे संपलं. "दुरुस्त" तसंच राहतं, फक्त पुढचा शब्द बदलतो. इंग्रजीतही तसंच: "repaired" तसंच राहतं, आणि **काळ "be" दाखवतो**: is being, has been, will be.
+v The third form never changes. The tense is in the words before it: it **is being** repaired now, it **has been** repaired, it **will be** repaired tomorrow. After "can", "must" and "should", use "be": it must be repaired.
+k Keep the third form, and change only "be": is being repaired, has been repaired, will be repaired. | तिसरं रूप तसंच, बदलतो फक्त "be": is being, has been, will be.
+g Your laptop is being repaired, and it will be delivered tomorrow. | and it will be delivered tomorrow | Tomorrow: **"will be"**, and the third form. | तुमचा लॅपटॉप दुरुस्त होतोय, आणि तो उद्या घरपोच केला जाईल.
+g Your laptop is being repaired, and it will be delivered tomorrow, but the bill has already been sent. | but the bill has already been sent | That part is done, so **"has been sent"**. Three tenses, and nobody is named. | तुमचा लॅपटॉप दुरुस्त होतोय, आणि तो उद्या घरपोच केला जाईल, पण बिल आधीच पाठवलं गेलंय.
+x The road is repairing. | The road is being repaired. | The road isn't doing the work. It needs **"being"** and the third form. | रस्त्याची दुरुस्ती चालू आहे.
+x Your form has approved. | Your form has been approved. | A form can't approve anything. Without **"been"**, it sounds as if it did. | तुमचा फॉर्म मंजूर झालाय.
+X The form must submit by Friday. | The form must be submitted by Friday. | Somebody submits the form, so it's **"must be submitted"**. | फॉर्म शुक्रवारपर्यंत जमा व्हायला हवा.
+c You ask about your new passport. It's in the printing room at this moment. What does the officer say?
+* It is being printed now. | The work is **going on**: "is being printed".
+- It is printing now. | The passport isn't **printing anything**.
+- It has been printed now. | This says that the work is **finished**.
+a नवीन पूल पुढच्या वर्षी उघडला जाईल. | The new bridge ; will ; be opened ; next year. | Next year: **"will be"**, and the third form. | Next year, the new bridge will be opened.
+f Our train has cancelled. | Our train has been cancelled. // Our train is cancelled. // Our train was cancelled. | The train didn't cancel anything, so **"has been cancelled"**.
+s तुझा फोन चार्ज होतोय. | Your [phone/mobile] is being charged. // Your [phone/mobile] is charging. | Going on now: **"is being charged"**. With a battery, "is charging" is just as common.
+no Your phone is being charge.
+
 = havedone | You asked someone to do it: "had it done" | करून घेतलं: "had it done" | had my laptop repaired | badge | Somebody did it for you
-m मी माझा लॅपटॉप दुरुस्त करून घेतला. | I had my laptop repaired. | **Somebody else** repaired it, and you arranged it. That's करून घेणं.
+m मी माझा लॅपटॉप दुरुस्त करून घेतला. | I had my laptop repaired.
 l मी;माझा लॅपटॉप;दुरुस्त;करून घेतला > I;had;my laptop;repaired > 0-0 1-2 2-3 3-1! ^1
 u दुरुस्त **केला**, आणि दुरुस्त **करून घेतला**: मराठीत दोन वेगळ्या गोष्टी. इंग्रजीत करून घेणं म्हणजे **"have", मग वस्तू, आणि मग तिसरं रूप**: have it done. क्रम बदलला, तर अर्थच बदलतो.
 v The order is everything: **have, the thing, the third form**. "I had my car washed" means that somebody washed it for you, while "I had washed my car" means that you did it yourself, earlier. In friendly speech, **"get it done"** means the same.
-k Have + the thing + done. | करून घेणं: have, वस्तू, तिसरं रूप.
+k Somebody does it for you? Have, the thing, the third form: had my laptop repaired. | दुसऱ्याकडून करून घेतलं? have, वस्तू, तिसरं रूप: had my laptop repaired.
 g I had my laptop repaired last week. | last week | The time comes **last**, as always. | मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला.
 g I had my laptop repaired last week, and it was returned the next day. | and it was returned the next day | By the shop, of course. **It's obvious**, so it isn't said. | मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला, आणि तो दुसऱ्या दिवशी परत मिळाला.
 x I had repaired my shoes by the cobbler. | I had my shoes repaired by the cobbler. | Put **the shoes in the middle**. | मी चांभाराकडून बूट दुरुस्त करून घेतले.
@@ -132,6 +153,7 @@ f She offered helping us with the bags. | She offered to help us with the bags. 
 a त्यांनी ती रद्द केली. | They ; called ; it ; off. | From lesson 28: **"it"** goes in the middle.
 + revision
 r passive | What does the English word for "गेला" do in रिपोर्ट पाठवला गेला? | "Was", and after it the third form: The report was sent. | गेला: was. मग तिसरं रूप.
+r anytense | Take "repaired". Say that the work is going on, that it's finished, and that it's for tomorrow. | It is being repaired. It has been repaired. It will be repaired tomorrow. | "repaired" तसंच, बदलतो फक्त "be".
 r havedone | What's the difference between "I had washed the car" and "I had the car washed"? | In the first, I washed it myself, earlier. In the second, somebody washed it for me. | धुतली होती, आणि धुवून घेतली.
 r words | Which word partners say -चा वास येणं, नीट बघणं and गायब असणं? Use each in a sentence of your own. | Smell of, look closely and be missing. For example: "The kitchen smelt of jaggery. I looked closely, and four laddoos were missing." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
 f The road is closing because a bridge is being built. | The road is closed because a bridge is being built. // The road has been closed because a bridge is being built. | Somebody closed it, and it stays that way: **"is closed"**.

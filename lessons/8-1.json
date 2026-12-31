@@ -1,12 +1,13 @@
 {
  "id": "8-1",
  "chapter": 8,
+ "compareFirst": true,
  "title": "Conjunctions: because, so, although, but",
  "titleMr": "कारण, म्हणून, तरी, पण",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "picnic",
-  "lead": "Marathi often joins two thoughts with a pair of words: कारण... म्हणून, जरी... तरी. English uses only one of the pair. This lesson shows you which one to keep, and where to put it.",
+  "lead": "At a picnic, a friend points at a man who’s eating peanuts out of a newspaper. He owns three factories. How would you describe him?",
   "hook": {
    "mr": "जरी तो श्रीमंत असला, तरी साधा राहतो.",
    "options": [
@@ -91,7 +92,7 @@
     {
      "wrong": "The reason is because we don’t have time.",
      "right": "The reason is that we don’t have time.",
-     "why": "“Reason” and “because” say **the same thing twice**. Many good speakers do it, but in writing, use “that”.",
+     "why": "“Reason” and “because” say **the same thing twice**. After “the reason is”, use “that”.",
      "mr": "कारण असं आहे, की आपल्याकडे वेळ नाही.",
      "fluent": true
     }
@@ -194,8 +195,7 @@
    ],
    "model": {
     "mr": "बस उशिरा आली, म्हणून आम्ही चालत गेलो.",
-    "en": "The bus was late, so we walked.",
-    "notice": "म्हणून is **“so”**, and it stands between the reason and the result."
+    "en": "The bus was late, so we walked."
    },
    "understand": {
     "loom": {
@@ -236,8 +236,8 @@
     "en": "**“So”** brings the result, and it goes in the middle. **“Because”** brings the reason, and it can go in the middle or at the start: Because the bus was late, we walked. In writing, “since” and “as” can do the same work as “because”."
    },
    "takeaway": [
-    "The bus was late, so we walked. Or: Because it was late, we walked.",
-    "because किंवा so. दोन्ही एकत्र नाही."
+    "One reason, one joining word: “because” or “so”, never both.",
+    "एका कारणासाठी एकच शब्द: because किंवा so. दोन्ही एकत्र नाही."
    ]
   },
   {
@@ -374,8 +374,7 @@
    ],
    "model": {
     "mr": "पाऊस होता, तरी सगळे आले.",
-    "en": "Although it was raining, everyone came.",
-    "notice": "तरी sits in the middle. **“Although” goes in front of the first half**."
+    "en": "Although it was raining, everyone came."
    },
    "understand": {
     "loom": {
@@ -410,8 +409,8 @@
     "en": "**“Although”** and “even though” take a full sentence. **“Despite”** takes a thing: despite the rain. “However” suits writing and begins a new sentence, and “whereas” puts two facts side by side."
    },
    "takeaway": [
-    "Although it was raining, everyone came. No “but”.",
-    "“although” आला, की “but” नको."
+    "“Although” or “but”, never both: Although it was raining, everyone came.",
+    "although किंवा but, दोन्ही एकत्र नाही: Although it was raining, everyone came."
    ]
   }
  ],

@@ -1,5 +1,6 @@
 title Harder interview questions | अवघड प्रश्न
 scene waiting
+order new
 lead "What's your biggest weakness?" "Have you ever used this software?" Some questions seem to have no good answer. They do, and it's usually the honest one, said in the right order.
 hook त्याबद्दल मला फारसं माहीत नाही. | *I don't know much about it. | I'm not having much idea about it.
 hookloom त्याबद्दल;मला;फारसं;माहीत नाही > I;don't know;much;about it > 0-3 1-0 2-2 3-1! ^1
@@ -12,11 +13,11 @@ b So now, before I say yes, I ask when it's needed. | What you do about it today
 b I still like to help, but I'm in bed by eleven. | End on your feet. | 10-1
 
 = used | A weakness: before, and now | कमतरता: आधी आणि आता | I used to | badge | Before and now
-m मी आधी सगळ्यांना हो म्हणायचो. | I used to say yes to everyone. | म्हणायचो tells us that it **isn't true now**.
+m मी आधी सगळ्यांना हो म्हणायचो. | I used to say yes to everyone.
 l मी;आधी;सगळ्यांना;हो;म्हणायचो > I;used to;say;yes;to everyone > 0-0 1-1 2-4 3-3 4-1! 4-2 ^1
 u **-चो, -ची, -चे** म्हणजे सवय होती, आता नाही. इंग्रजीत ते **"used to"**. मुलाखतीत हे फार उपयोगी आहे: कमतरता खरी असते, पण **मागे पडलेली** असते.
 v Choose a weakness that's true, small and **nearly over**. Say **"I used to"**, tell one short story, and finish with what you do now. "I work too hard" isn't an answer, and they've heard it since morning.
-k I used to, so now I. | आधी असं होतं, म्हणून आता असं करतो.
+k Choose a weakness that you've worked on: "I used to", and then "now I". | ज्यावर काम केलंय, अशी कमतरता सांगा: आधी "I used to", मग "now I".
 g I used to say yes to everyone, but now I look at my week first. | but now I look at my week first | "But now" **turns** the answer. | मी आधी सगळ्यांना हो म्हणायचो, पण आता मी आधी माझा आठवडा बघतो.
 g I used to say yes to everyone, but now I look at my week first, and nobody has minded. | and nobody has minded | "Mind" is **वाईट वाटणं** here. | मी आधी सगळ्यांना हो म्हणायचो, पण आता मी आधी माझा आठवडा बघतो, आणि कोणाला वाईटही वाटलेलं नाही.
 x I used to working late. | I used to work late. | After "used to", **the short form**. | मी उशिरापर्यंत काम करायचो.
@@ -31,11 +32,11 @@ s मी आधी खूप वेगाने बोलायचो. | I used 
 no I was used to speak very fast. | I use to speaking very fast.
 
 = yet | "Yet" keeps the door open | "yet": दार उघडं ठेवा | yet | flag | Honest, with a next step
-m मी ते अजून वापरलेलं नाही. | I haven't used it yet. | Without "yet", the door is shut. **With it**, you're on your way.
+m मी ते अजून वापरलेलं नाही. | I haven't used it yet.
 l मी;ते;अजून;वापरलेलं नाही > I;haven't used;it;yet > 0-0 1-2 2-3! 3-1 ^3
 u "अजून" या एका शब्दाने वाक्याचा सूर बदलतो: आज नाही, पण उद्या नक्की. इंग्रजीत ते **"yet"**, आणि ते **शेवटी** येतं. त्यानंतर तुम्हाला येणारी सगळ्यात जवळची गोष्ट सांगा.
 v Say the truth, add **"yet"**, and then give them the nearest thing that you **have** done. If you need time, ask for it: "Let me think for a moment." A short silence sounds wiser than a quick guess.
-k Not yet, but. | अजून नाही, पण.
+k Haven't done it? Say "not yet", and then the nearest thing that you have done. | केलं नाहीये? "not yet" म्हणा, आणि मग त्याच्या जवळची केलेली गोष्ट सांगा.
 g I haven't used it yet, but I learnt something similar last year. | but I learnt something similar last year | The **nearest true thing**. | मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी शिकलो.
 g I haven't used it yet, but I learnt something similar last year in about three weeks. | in about three weeks | Now they can **guess** how long this one will take. | मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी साधारण तीन आठवड्यांत शिकलो.
 x I didn't used it yet. | I haven't used it yet. | "Yet" goes with **"haven't"**. | मी ते अजून वापरलं नाही.

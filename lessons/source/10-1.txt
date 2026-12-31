@@ -1,5 +1,6 @@
 title A clear update | थोडक्यात नेमकं सांगा
 scene inbox
+order new
 lead The college festival starts tomorrow. The printer can deliver 80 badges today, but you ordered 100. Meera has to decide whether to open the registration desk at nine.
 hook उरलेले बॅज दुपारी येतील. | *The remaining badges will arrive this afternoon. | The remaining badges will reach this afternoon.
 hookloom उरलेले;बॅज;दुपारी;येतील > The remaining;badges;will arrive;this afternoon > 0-0 1-1 2-3 3-2! ^2
@@ -15,11 +16,11 @@ b Thanks,
 b Isha
 
 = news | Lead with the change | काय बदललं ते आधी सांगा | ready | envelope | What changed?
-m ऐंशी बॅज तयार आहेत. | Eighty badges are ready. | Start with **the number** Meera needs.
+m ऐंशी बॅज तयार आहेत. | Eighty badges are ready.
 l ऐंशी;बॅज;तयार आहेत > Eighty;badges;are ready > 0-0! 1-1 2-2 ^0
 u “प्रिंटरशी बोलणं झालं” यातून **काय ठरलं** ते कळत नाही. वाचणाऱ्याला निर्णय घ्यायला लागणारी माहिती आधी द्या.
 v Start with **what has changed**. If the reader only sees the first line, will they know where things stand?
-k Give the result before the backstory. | काय झालं ते आधी, कसं झालं ते नंतर.
+k What changed goes first, and how it happened comes after: Eighty badges are ready. | काय बदललं ते आधी, कसं झालं ते नंतर: Eighty badges are ready.
 g Eighty badges are ready for collection. | for collection | Can we **pick them up**? | ऐंशी बॅज तयार आहेत, ते घेऊन जाता येतील.
 g Eighty badges are ready for collection, but the other twenty need new clips. | but the other twenty need new clips | Name the **remaining work**. | ऐंशी बॅज घेऊन जाता येतील, पण उरलेल्या वीस बॅजना नव्या क्लिप लावाव्या लागतील.
 x Eighty badge are ready. | Eighty badges are ready. | Use a plural after **eighty**. | ऐंशी बॅज तयार आहेत.
@@ -35,11 +36,11 @@ ok Twenty badges aren't ready yet.
 no Twenty badges is not ready yet.
 
 = reply | Give the reader a deadline | उत्तर कधीपर्यंत हवं ते सांगा | by four | flag | When to reply
-m चारपर्यंत कळवाल का? | Could you let me know by four? | **By four** includes an earlier reply.
+m चारपर्यंत कळवाल का? | Could you let me know by four?
 l चारपर्यंत;कळवाल का > Could you let me know;by four > 0-1! 1-0 ^1
 u मराठीत “चारपर्यंत कळवा” आणि “चारपर्यंत थांबा” या दोन्ही ठिकाणी “पर्यंत” येतं. इंग्रजीत **अंतिम वेळेसाठी by**, तर **तोपर्यंत चालणाऱ्या कृतीसाठी until** वापरा.
 v A reply must arrive **by four**. If you wait **until four**, the waiting continues up to that point.
-k Reply by four. Wait until four. | चारपर्यंत उत्तर द्या. चारपर्यंत थांबा.
+k A deadline: reply by four. Something that goes on: wait until four. | अंतिम वेळ: reply by four. तोपर्यंत चालू: wait until four.
 g Could you let me know by four today? | today | Specify **which day**. | आज चारपर्यंत कळवाल का?
 g Could you let me know by four today whether we can open at nine? | whether we can open at nine | Say **what to decide**. | आपण नऊ वाजता सुरुवात करू शकतो का ते आज चारपर्यंत कळवाल का?
 x Please reply until noon. | Please reply by noon. | You need **one reply**. | दुपारी बारापर्यंत उत्तर द्या.

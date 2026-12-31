@@ -1,12 +1,13 @@
 {
  "id": "8-5",
  "chapter": 8,
+ "compareFirst": true,
  "title": "Participles: “having read it”, “smiling”",
  "titleMr": "वाचून, हसत",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "postman",
-  "lead": "वाचून, हसत, न सांगता: Marathi can tuck a whole action into one word. English can do it too, and it makes your writing sound grown-up. There’s one rule, and when people forget it, the results are very funny.",
+  "lead": "On the road, the postman gave you a letter for your sister. She was at work, and you waited until you got home to tell her. Later, someone asks when you rang. How would you say it?",
   "hook": {
    "mr": "घरी पोहोचल्यावर मी तिला फोन केला.",
    "options": [
@@ -202,8 +203,7 @@
    ],
    "model": {
     "mr": "रिपोर्ट वाचून त्यांनी निर्णय घेतला.",
-    "en": "Having read the report, they made a decision.",
-    "notice": "वाचून says that the reading is **finished**: “having read”."
+    "en": "Having read the report, they made a decision."
    },
    "understand": {
     "loom": {
@@ -244,8 +244,8 @@
     "en": "“Having read” suits writing and careful speech. In ordinary talk, **“after reading”** is more natural. Whoever comes **right after the comma** must be the one who did the reading, so “Having read the report, a decision was made” doesn’t work: a decision can’t read."
    },
    "takeaway": [
-    "Having read it, they decided. After reading it, they decided.",
-    "वाचून: having read. करणारा एकच."
+    "One thing finished, then the next, and the same person does both: Having read the report, they made a decision.",
+    "एक संपलं, मग दुसरं, आणि दोन्ही करणारा एकच: Having read the report, they made a decision."
    ]
   },
   {
@@ -395,8 +395,7 @@
    ],
    "model": {
     "mr": "ती हसत आत आली.",
-    "en": "She came in laughing.",
-    "notice": "हसत is **“laughing”**, and it comes at the end."
+    "en": "She came in laughing."
    },
    "understand": {
     "loom": {
@@ -431,8 +430,8 @@
     "en": "The “-ing” part can end the sentence, or it can open it, with a comma: Smiling, she opened the door. **“While”** can go in front of it: while cooking. न बघता is **“without looking”**, and the old rule still holds: the person after the comma is the one who’s doing it."
    },
    "takeaway": [
-    "She came in laughing. Two things, one person.",
-    "-त: “-ing”. न करता: without + “-ing”."
+    "Two things at once, and one person? The second takes “-ing”: she came in laughing.",
+    "एकाच वेळी दोन गोष्टी, माणूस एकच? दुसऱ्या क्रियेला “-ing”: she came in laughing."
    ]
   }
  ],

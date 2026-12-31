@@ -1,6 +1,7 @@
 {
  "id": "14-2",
  "chapter": 14,
+ "compareFirst": true,
  "title": "Make them laugh",
  "titleMr": "हसवताना",
  "goal": {
@@ -222,8 +223,7 @@
    ],
    "model": {
     "mr": "त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली.",
-    "en": "He packed a tent, a stove and his mother.",
-    "notice": "Two ordinary things, and then **one that isn’t**."
+    "en": "He packed a tent, a stove and his mother."
    },
    "understand": {
     "loom": {
@@ -270,8 +270,8 @@
     "en": "Two things make a pattern, and **the third breaks it**. Put the surprise in the very last words, and then stop. Don’t explain it, and don’t laugh **before they do**."
    },
    "takeaway": [
-    "Ordinary, ordinary, surprise. Then stop.",
-    "साधं, साधं, अनपेक्षित. मग थांबा."
+    "Two ordinary things, and then the surprise. Stop there.",
+    "दोन साध्या गोष्टी, मग अनपेक्षित. तिथेच थांबा."
    ]
   },
   {
@@ -436,8 +436,8 @@
     "en": "Say it calmly, and let **them** see the size of it. The joke is safest when **it’s on you**: your cooking, your singing, your map. Someone’s looks, money or accent is never the joke."
    },
    "takeaway": [
-    "Big trouble, small word. And laugh at yourself first.",
-    "मोठा गोंधळ, छोटा शब्द. आधी स्वतःवर हसा."
+    "The bigger the trouble, the smaller the word: slightly on fire.",
+    "जेवढा मोठा गोंधळ, तेवढा छोटा शब्द: slightly on fire."
    ]
   }
  ],

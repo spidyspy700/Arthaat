@@ -1,6 +1,7 @@
 {
  "id": "10-4",
  "chapter": 10,
+ "compareFirst": true,
  "title": "Cover letters and applications",
  "titleMr": "अर्जासोबतचं पत्र",
  "goal": {
@@ -246,8 +247,7 @@
    ],
    "model": {
     "mr": "मी कॉलेजचं हेल्प डेस्क चालवलं.",
-    "en": "I ran the college help desk.",
-    "notice": "चालवणं for a shop, a desk or a club is **“run”**."
+    "en": "I ran the college help desk."
    },
    "understand": {
     "loom": {
@@ -288,8 +288,8 @@
     "en": "Swap each describing word for **an action**: ran, built, taught, repaired. Then add **a number** or a result. A statement of purpose for a university works the same way, only longer: one thing that happened, what you learnt from it, and what you want to study next."
    },
    "takeaway": [
-    "Not “I am hardworking” but “I ran the help desk”.",
-    "गुण नको, काम सांगा."
+    "Write what you did, not what you are: I ran the help desk.",
+    "“मी असा आहे” नको, काय केलं ते लिहा: I ran the help desk."
    ]
   },
   {
@@ -405,8 +405,7 @@
    ],
    "model": {
     "mr": "शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय.",
-    "en": "What draws me here is your work with schools.",
-    "notice": "The reason comes **last**, as in lesson 40."
+    "en": "What draws me here is your work with schools."
    },
    "understand": {
     "loom": {
@@ -453,8 +452,8 @@
     "en": "Look for one thing that they do, and that **you care about**. Praise such as “your great company” fits everybody, so it reaches nobody. **“What draws me here is”** promises a real reason, and then you have to give one."
    },
    "takeaway": [
-    "One line that fits only them.",
-    "एक वाक्य, फक्त त्यांच्यासाठी."
+    "Write one line that fits only this place: What draws me here is your work with schools.",
+    "फक्त याच ठिकाणाला लागू होईल, असं एक वाक्य लिहा."
    ]
   }
  ],

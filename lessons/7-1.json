@@ -1,12 +1,13 @@
 {
  "id": "7-1",
  "chapter": 7,
+ "compareFirst": true,
  "title": "Passive voice: when it doesn’t matter who",
  "titleMr": "कोणी केलं, ते महत्त्वाचं नसतं तेव्हा",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "repair",
-  "lead": "पाठवला गेला, and करून घेतला: Marathi can hide the person who did the work, or show that you asked somebody else to do it. English can do both, and each has its own pattern.",
+  "lead": "At the repair shop, the owner hardly recognises you, because you were at the barber’s this morning. How would you tell him why you look different?",
   "hook": {
    "mr": "मी केस कापले.",
    "options": [
@@ -55,6 +56,12 @@
     "mark": "was sent",
     "en": "The thing comes first: “was sent”",
     "mr": "गोष्ट आधी: “was sent”"
+   },
+   {
+    "idea": "anytense",
+    "mark": "is being repaired",
+    "en": "The passive in any tense: “is being repaired”",
+    "mr": "कोणत्याही काळात: “is being”, “has been”, “will be”"
    },
    {
     "idea": "havedone",
@@ -184,8 +191,7 @@
    ],
    "model": {
     "mr": "रिपोर्ट पाठवला गेला.",
-    "en": "The report was sent.",
-    "notice": "We care about **the report**, and not about who pressed the button."
+    "en": "The report was sent."
    },
    "understand": {
     "loom": {
@@ -217,15 +223,167 @@
      "pick": 1
     },
     "mr": "“पाठवला **गेला**“ मधला “गेला” सांगतो, की कोणी पाठवला ते महत्त्वाचं नाही. इंग्रजीत हे काम **“was” करतं**, आणि त्यानंतर **तिसरं रूप**: was sent, was built, was stolen.",
-    "en": "Use **“is”, “was”, “has been” or “will be”** with the third form when the doer is unknown, obvious or not important: The road is closed, my bag was stolen. If the doer matters, add “by”: It was written **by my grandmother**. If you know who did it, the ordinary sentence is usually better.",
+    "en": "Use **“is” or “was”** with the third form when the doer is unknown, obvious or not important: The road is closed, my bag was stolen. If the doer matters, add “by”: It was written **by my grandmother**. If you know who did it, the ordinary sentence is usually better.",
     "also": [
      "“Be born” is always like this: I **was born** in Nagpur.",
      "जन्म झाला नेहमी असाच: I **was born** in Nagpur."
     ]
    },
    "takeaway": [
-    "पाठवला गेला: was sent. बांधलं गेलं: was built.",
-    "“गेला” म्हणजे “was”, आणि मग तिसरं रूप."
+    "The doer doesn’t matter? The thing goes first, and then “was” and the third form: was sent.",
+    "कोणी केलं ते महत्त्वाचं नाही? वस्तू आधी, मग “was” आणि तिसरं रूप: was sent."
+   ]
+  },
+  {
+   "id": "anytense",
+   "menu": "In any tense",
+   "title": "The passive in any tense: “is being repaired”",
+   "titleMr": "कोणत्याही काळात: “is being”, “has been”, “will be”",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "The road is repairing.",
+     "right": "The road is being repaired.",
+     "why": "The road isn’t doing the work. It needs **“being”** and the third form.",
+     "mr": "रस्त्याची दुरुस्ती चालू आहे."
+    },
+    {
+     "wrong": "Your form has approved.",
+     "right": "Your form has been approved.",
+     "why": "A form can’t approve anything. Without **“been”**, it sounds as if it did.",
+     "mr": "तुमचा फॉर्म मंजूर झालाय."
+    },
+    {
+     "wrong": "The form must submit by Friday.",
+     "right": "The form must be submitted by Friday.",
+     "why": "Somebody submits the form, so it’s **“must be submitted”**.",
+     "mr": "फॉर्म शुक्रवारपर्यंत जमा व्हायला हवा.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Your laptop is being repaired.",
+     "mr": "तुमचा लॅपटॉप दुरुस्त होतोय."
+    },
+    {
+     "en": "Your laptop is being repaired, and it will be delivered tomorrow.",
+     "add": "and it will be delivered tomorrow",
+     "note": "Tomorrow: **“will be”**, and the third form.",
+     "mr": "तुमचा लॅपटॉप दुरुस्त होतोय, आणि तो उद्या घरपोच केला जाईल."
+    },
+    {
+     "en": "Your laptop is being repaired, and it will be delivered tomorrow, but the bill has already been sent.",
+     "add": "but the bill has already been sent",
+     "note": "That part is done, so **“has been sent”**. Three tenses, and nobody is named.",
+     "mr": "तुमचा लॅपटॉप दुरुस्त होतोय, आणि तो उद्या घरपोच केला जाईल, पण बिल आधीच पाठवलं गेलंय."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You ask about your new passport. It’s in the printing room at this moment. What does the officer say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "It has been printed now.",
+       "reason": "This says that the work is **finished**."
+      },
+      {
+       "text": "It is being printed now.",
+       "reason": "The work is **going on**: “is being printed”."
+      },
+      {
+       "text": "It is printing now.",
+       "reason": "The passport isn’t **printing anything**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "नवीन पूल पुढच्या वर्षी उघडला जाईल.",
+     "quoteMr": true,
+     "parts": [
+      "next year",
+      "be opened",
+      "the new bridge",
+      "will"
+     ],
+     "accepted": [
+      "The new bridge will be opened next year.",
+      "Next year, the new bridge will be opened."
+     ],
+     "reason": "Next year: **“will be”**, and the third form."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Our train has cancelled.",
+     "accepted": [
+      "Our train has been cancelled.",
+      "Our train is cancelled.",
+      "Our train was cancelled."
+     ],
+     "reason": "The train didn’t cancel anything, so **“has been cancelled”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तुझा फोन चार्ज होतोय.",
+     "quoteMr": true,
+     "accepted": [
+      "Your phone is being charged.",
+      "Your mobile is being charged.",
+      "Your phone is charging.",
+      "Your mobile is charging."
+     ],
+     "reason": "Going on now: **“is being charged”**. With a battery, “is charging” is just as common."
+    }
+   ],
+   "model": {
+    "mr": "तुमचा लॅपटॉप दुरुस्त होतोय.",
+    "en": "Your laptop is being repaired."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तुमचा लॅपटॉप",
+      "दुरुस्त",
+      "होतोय"
+     ],
+     "en": [
+      "Your laptop",
+      "is being",
+      "repaired"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“दुरुस्त होतोय” म्हणजे काम चालू आहे, “दुरुस्त झालाय” म्हणजे संपलं. “दुरुस्त” तसंच राहतं, फक्त पुढचा शब्द बदलतो. इंग्रजीतही तसंच: “repaired” तसंच राहतं, आणि **काळ “be” दाखवतो**: is being, has been, will be.",
+    "en": "The third form never changes. The tense is in the words before it: it **is being** repaired now, it **has been** repaired, it **will be** repaired tomorrow. After “can”, “must” and “should”, use “be”: it must be repaired."
+   },
+   "takeaway": [
+    "Keep the third form, and change only “be”: is being repaired, has been repaired, will be repaired.",
+    "तिसरं रूप तसंच, बदलतो फक्त “be”: is being, has been, will be."
    ]
   },
   {
@@ -275,35 +433,35 @@
    ],
    "try": [
     {
-     "id": "b1",
+     "id": "c1",
      "type": "choose",
      "ask": "Your suit is too long, and a tailor is fixing it. What do you say?",
-     "correct": 2,
+     "correct": 1,
      "options": [
       {
        "text": "I’m shortening my suit now.",
        "reason": "This puts **the needle in your hand**."
       },
       {
-       "text": "I’m having shortened my suit.",
-       "reason": "The thing goes **in the middle**: “having my suit shortened”."
-      },
-      {
        "text": "I’m having my suit shortened.",
        "reason": "The tailor does it **for you**."
+      },
+      {
+       "text": "I’m having shortened my suit.",
+       "reason": "The thing goes **in the middle**: “having my suit shortened”."
       }
      ]
     },
     {
-     "id": "b2",
+     "id": "c2",
      "type": "arrange",
      "ask": "Put this in English",
      "quote": "तुझे डोळे तपासून घे.",
      "quoteMr": true,
      "parts": [
       "your eyes",
-      "tested",
-      "get"
+      "get",
+      "tested"
      ],
      "accepted": [
       "Get your eyes tested."
@@ -311,7 +469,7 @@
      "reason": "A doctor will do it, so **“get your eyes tested”**."
     },
     {
-     "id": "b3",
+     "id": "c3",
      "type": "type",
      "ask": "Correct this sentence",
      "quote": "I must have cleaned my jacket before the wedding. The shop is near.",
@@ -322,7 +480,7 @@
      "reason": "The shop will do it: **“have my jacket cleaned”**."
     },
     {
-     "id": "b4",
+     "id": "c4",
      "type": "type",
      "ask": "Say this in English",
      "quote": "आम्ही चाव्या बनवून घेतल्या.",
@@ -346,8 +504,7 @@
    ],
    "model": {
     "mr": "मी माझा लॅपटॉप दुरुस्त करून घेतला.",
-    "en": "I had my laptop repaired.",
-    "notice": "**Somebody else** repaired it, and you arranged it. That’s करून घेणं."
+    "en": "I had my laptop repaired."
    },
    "understand": {
     "loom": {
@@ -388,8 +545,8 @@
     "en": "The order is everything: **have, the thing, the third form**. “I had my car washed” means that somebody washed it for you, while “I had washed my car” means that you did it yourself, earlier. In friendly speech, **“get it done”** means the same."
    },
    "takeaway": [
-    "Have + the thing + done.",
-    "करून घेणं: have, वस्तू, तिसरं रूप."
+    "Somebody does it for you? Have, the thing, the third form: had my laptop repaired.",
+    "दुसऱ्याकडून करून घेतलं? have, वस्तू, तिसरं रूप: had my laptop repaired."
    ]
   }
  ],
@@ -768,13 +925,20 @@
    },
    {
     "id": "r2",
+    "idea": "anytense",
+    "ask": "Take “repaired”. Say that the work is going on, that it’s finished, and that it’s for tomorrow.",
+    "answer": "It is being repaired. It has been repaired. It will be repaired tomorrow.",
+    "mr": "“repaired” तसंच, बदलतो फक्त “be”."
+   },
+   {
+    "id": "r3",
     "idea": "havedone",
     "ask": "What’s the difference between “I had washed the car” and “I had the car washed”?",
     "answer": "In the first, I washed it myself, earlier. In the second, somebody washed it for me.",
     "mr": "धुतली होती, आणि धुवून घेतली."
    },
    {
-    "id": "r3",
+    "id": "r4",
     "idea": "words",
     "ask": "Which word partners say -चा वास येणं, नीट बघणं and गायब असणं? Use each in a sentence of your own.",
     "answer": "Smell of, look closely and be missing. For example: “The kitchen smelt of jaggery. I looked closely, and four laddoos were missing.”",

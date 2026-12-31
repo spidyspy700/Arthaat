@@ -1,6 +1,7 @@
 {
  "id": "10-1",
  "chapter": 10,
+ "compareFirst": true,
  "title": "A clear update",
  "titleMr": "थोडक्यात नेमकं सांगा",
  "goal": {
@@ -213,8 +214,7 @@
    ],
    "model": {
     "mr": "ऐंशी बॅज तयार आहेत.",
-    "en": "Eighty badges are ready.",
-    "notice": "Start with **the number** Meera needs."
+    "en": "Eighty badges are ready."
    },
    "understand": {
     "loom": {
@@ -249,8 +249,8 @@
     "en": "Start with **what has changed**. If the reader only sees the first line, will they know where things stand?"
    },
    "takeaway": [
-    "Give the result before the backstory.",
-    "काय झालं ते आधी, कसं झालं ते नंतर."
+    "What changed goes first, and how it happened comes after: Eighty badges are ready.",
+    "काय बदललं ते आधी, कसं झालं ते नंतर: Eighty badges are ready."
    ]
   },
   {
@@ -363,8 +363,7 @@
    ],
    "model": {
     "mr": "चारपर्यंत कळवाल का?",
-    "en": "Could you let me know by four?",
-    "notice": "**By four** includes an earlier reply."
+    "en": "Could you let me know by four?"
    },
    "understand": {
     "loom": {
@@ -393,8 +392,8 @@
     "en": "A reply must arrive **by four**. If you wait **until four**, the waiting continues up to that point."
    },
    "takeaway": [
-    "Reply by four. Wait until four.",
-    "चारपर्यंत उत्तर द्या. चारपर्यंत थांबा."
+    "A deadline: reply by four. Something that goes on: wait until four.",
+    "अंतिम वेळ: reply by four. तोपर्यंत चालू: wait until four."
    ]
   }
  ],

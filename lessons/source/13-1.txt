@@ -1,5 +1,6 @@
 title What fast speech does to words | भरभर बोलताना शब्दांचं काय होतं
 scene serial
+order new
 lead You read English easily. Then two people on a screen have a chat, and half the words are missing. You didn't miss them. They were never said.
 hook तू काय करणार आहेस? | *What are you going to do? | What you are going to do?
 hookloom तू;काय;करणार आहेस > What;are you;going to do > 0-1 1-0! 2-2 ^0
@@ -17,7 +18,7 @@ m मी त्याला एक फोन करतो. | Let me give him a c
 l मी;त्याला;एक फोन;करतो > Let me;give;him;a call > 0-0! 1-2 2-3 3-1 ^0
 u मराठीतही "काय करतो आहेस" चं **"काय करतोयस"** होतं, आणि कोणी अडखळत नाही. इंग्रजीत "let me" चं **"lemme"**, "want to" चं "wanna" होतं. कान एकदा तयार झाला, की हे नवे शब्द वाटत नाहीत.
 v The words that carry the meaning stay whole: give, call, four. The **small ones** shrink: to, of, him, have, and. So listen for **the strong words**, and let the small ones fall into place.
-k Lemme is "let me". Wanna is "want to". Gotta is "got to". | ऐकताना ओळखा, लिहिताना पूर्ण लिहा.
+k Know them when you hear them, and write them in full: "lemme" is "let me", "wanna" is "want to". | ऐकताना ओळखा, लिहिताना पूर्ण लिहा: lemme म्हणजे let me, wanna म्हणजे want to.
 g Let me give him a call before he leaves. | before he leaves | "Before 'e leaves": the **"h"** goes too. | तो निघायच्या आधी मी त्याला एक फोन करतो.
 g Let me give him a call before he leaves, because I've got to know. | because I've got to know | You'll hear **"I gotta know"**. | तो निघायच्या आधी मी त्याला एक फोन करतो, कारण मला कळायलाच हवं.
 x She wanna go home. | She wants to go home. | "Wanna" is "want to". With "she", it's **"wants to"**. | तिला घरी जायचंय.
@@ -41,7 +42,7 @@ m तू तो बंद करशील का? | Can you turn it off? | Liste
 l तू;तो;बंद करशील का > Can you;turn;it;off > 0-0 1-2! 2-1 2-3 ^2
 u मराठीत सूर्य आणि उदय मिळून **सूर्योदय** होतो. इंग्रजीतही बोलताना अशी **संधी** होते, फक्त ती लिहीत नाहीत. शब्द व्यंजनाने संपला आणि पुढचा स्वराने सुरू झाला, की ते जोडले जातात.
 v When one word ends in a consonant and the next begins with a vowel, they **join up**: "pick it up" sounds like "pi-ki-tup". So the gap that you hear **isn't always** the gap that you'd write.
-k Turn it off: tur-ni-toff. | ऐकलेली जागा आणि लिहिलेली जागा वेगळी असते.
+k The end of one word joins the start of the next: "turn it off" sounds like "tur-ni-toff". | एका शब्दाचा शेवट पुढच्याच्या सुरुवातीला जोडला जातो: turn it off ऐकू येतं tur-ni-toff.
 g Can you turn it off when you go out? | when you go out | "Go out" joins too, with a small **"w"** inside: "go-wout". | तू बाहेर जाताना तो बंद करशील का?
 g Can you turn it off when you go out, and leave it off all night? | and leave it off all night | "Lea-vi-toff": the same **hand-holding** again. | तू बाहेर जाताना तो बंद करशील का, आणि रात्रभर बंदच ठेवशील का?
 x Turn off it, please. | Turn it off, please. | From lesson 28: "it" sits **in the middle**. | तो बंद कर, प्लीज.
@@ -63,7 +64,7 @@ m तुला थोडा चहा हवाय का? | Do you want some te
 l तुला;थोडा चहा;हवाय का > Do you;want;some tea > 0-0! 1-2 2-1 ^0
 u "चहा हवाय" म्हणताना आपणही **"तुला"** गाळतो, कारण समोर एकच माणूस असतो. इंग्रजीतही ओळखीच्या लोकांत **"Do you"**, "Are you", "I" गळून पडतात. बाकीचं वाक्य तसंच राहतं.
 v If a sentence seems to start **in the middle**, it does. Ask yourself who it's about, and put the front back. It's friendly, so keep it for **friends**.
-k Want some tea? Got a minute? See you! | सुरुवात मनातच जोडा.
+k When the beginning is obvious, it goes: "Do you want some tea?" becomes "Want some tea?" | सुरुवात उघड असेल, तर ती गळते: "Want some tea?" ऐकलं, की मनातच "Do you" जोडा.
 g Do you want some tea before we go? | before we go | The end is always there. Only **the front** drops off. | निघायच्या आधी तुला थोडा चहा हवाय का?
 g Do you want some tea before we go, or did you have some on the train? | or did you have some on the train | In the middle, "did you" stays, but it sounds like **"didja"**. | निघायच्या आधी तुला थोडा चहा हवाय का, की ट्रेनमध्ये घेतलास?
 x Want you some tea? | Do you want some tea? | You may drop **"Do you"**, but you can't turn the words round. | तुला थोडा चहा हवाय का?

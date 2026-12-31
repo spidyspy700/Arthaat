@@ -1,5 +1,6 @@
 title "Tell me about yourself" | "स्वतःबद्दल सांगा"
 scene panel
+order new
 lead It's the first question in almost every interview, and it isn't really a question. You have about a minute. Where do you begin: at birth, or this morning?
 hook मी मूळचा नाशिकचा आहे. | *I'm originally from Nashik. | I'm belonging to Nashik.
 hookloom मी;मूळचा;नाशिकचा;आहे > I'm;originally;from Nashik > 0-0 1-1 2-2! 3-0 ^2
@@ -12,11 +13,11 @@ b I found out that most of them lose money on things that nobody buys. | One res
 b I'm hoping to work on the buying side of a larger company, which is why I'm here. | Next: and why this room. | 2-7
 
 = now | Start with now, not with your birth | सुरुवात आत्तापासून, जन्मापासून नाही | I've just finished | flag | Now comes first
-m मी नुकताच एक प्रकल्प पूर्ण केलाय. | I've just finished a project. | नुकताच is **"just"**, right after "I've".
+m मी नुकताच एक प्रकल्प पूर्ण केलाय. | I've just finished a project.
 l मी;नुकताच;एक प्रकल्प;पूर्ण केलाय > I've;just;finished;a project > 0-0 1-1! 2-3 3-2 ^1
 u "स्वतःबद्दल सांगा" ऐकलं, की नाव, गाव आणि घरचे आठवतात. ते सगळं त्यांच्यासमोरच्या कागदावर असतं. त्यांना हवं असतं **आत्ता**, मग थोडं **आधीचं**, आणि शेवटी **पुढचं**.
 v Three steps fit into a minute: **now, before, next**. "Just" goes between "have" and the action, and it says that something is **fresh**. Leave out your name, because they've already called it.
-k Now, before, next. | आत्ता, आधी, पुढे.
+k Tell it in this order: now, before, next. | या क्रमाने सांगा: आत्ता, आधी, पुढे.
 g I've just finished a project on small shops. | on small shops | A project **about what**? | मी नुकताच छोट्या दुकानांवर एक प्रकल्प पूर्ण केलाय.
 g I've just finished a project on small shops, which taught me to ask better questions. | which taught me to ask better questions | What you **got from it** matters more than its title. | मी नुकताच छोट्या दुकानांवर एक प्रकल्प पूर्ण केलाय, ज्यातून मी चांगले प्रश्न विचारायला शिकलो.
 x Myself Rohan. | I'm Rohan. | "Myself" can't **do** anything alone: I made it myself. | मी रोहन.
@@ -31,11 +32,11 @@ s मी नुकतीच एक नवी नोकरी सुरू के
 no I am just starting a new job since. | I have just start a new job.
 
 = next | Say where you're going, and why it's here | पुढे काय, आणि इथेच का | I'm hoping to | lens | What comes next
-m मला शिक्षक व्हायची आशा आहे. | I'm hoping to become a teacher. | "I'm hoping to" is warm, and it doesn't **push**.
+m मला शिक्षक व्हायची आशा आहे. | I'm hoping to become a teacher.
 l मला;शिक्षक;व्हायची;आशा आहे > I'm hoping;to become;a teacher > 0-0 1-2 2-1 3-0! ^0
 u "मला हे हवंय" मित्रांमध्ये चालतं. अनोळखी लोकांसमोर **"I'm hoping to"** किंवा "I'd like to" जास्त शोभतं: इच्छा दिसते, पण हट्ट नाही. त्यानंतर **"which is why"** ने या ठिकाणाशी जोडा.
 v **"I'm hoping to"** and "I'd like to" carry a wish politely. Then tie it to this room with **"which is why"**. If you can't finish that sentence, the panel will notice that too.
-k I'm hoping to, which is why I'm here. | इच्छा, आणि मग "म्हणूनच इथे".
+k Say what you hope to do, and tie it to this place: I'm hoping to, which is why I'm here. | पुढे काय करायचंय ते सांगा, आणि या ठिकाणाशी जोडा: which is why I'm here.
 g I'm hoping to become a teacher in a small town. | in a small town | The place makes it **real**. | मला एका छोट्या गावात शिक्षक व्हायची आशा आहे.
 g I'm hoping to become a teacher in a small town, which is why your training course caught my eye. | which is why your training course caught my eye | "Which" stands for **the whole plan**. | मला एका छोट्या गावात शिक्षक व्हायची आशा आहे, म्हणूनच तुमच्या प्रशिक्षणाकडे माझं लक्ष गेलं.
 x My aim is become a nurse. | My aim is to become a nurse. | An aim looks ahead, so **"to"**. | परिचारिका होणं हे माझं ध्येय आहे.

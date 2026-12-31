@@ -1,5 +1,6 @@
 title Refusing and giving bad news | नाही म्हणताना
 scene sweets
+order new
 lead There are two laddoos on your plate, and six inside you. "One more," says the kindest person in the house. How do you say no to someone you love?
 hook मला यायला आवडलं असतं, पण जमणार नाही. | *I'd love to come, but I can't. | I'd love to come, but I can't able to.
 hookloom मला;यायला आवडलं असतं;पण;जमणार नाही > I'd;love to come;but;I can't > 0-0 1-1 2-2! 3-3 ^2
@@ -13,11 +14,11 @@ b What I can do is taste anything that you cook after the twentieth. | From "I c
 b My brother has judged before, and he'd be delighted to be asked. | She leaves him with an answer. | 7-1
 
 = no | Warm first, and then a clear no | आधी आपुलकी, मग स्पष्ट नाही | I'd love to, but | cake | A warm, clear no
-m मला आवडलं असतं, पण या आठवड्यात जमणार नाही. | I'd love to, but I can't this week. | It's **a real no**, and nobody is hurt.
+m मला आवडलं असतं, पण या आठवड्यात जमणार नाही. | I'd love to, but I can't this week.
 l मला;आवडलं असतं;पण;या आठवड्यात;जमणार नाही > I'd;love to;but;I can't;this week > 0-0 1-1! 2-2 3-4 4-3 ^1
 u आपण "बघतो", "पुढच्या वेळी नक्की" म्हणतो, आणि घरच्यांना त्यातला **नकार कळतो**. इंग्रजीत "I'll try" म्हटलं, तर ते **खरंच वाट बघतात**. म्हणून आधी आपुलकी, आणि मग स्पष्ट "I can't".
 v **Three steps**: something warm, a clear no, and one thing that you **can** do. One honest reason is enough. Five reasons sound like a story, and people start to look for the hole in it.
-k I'd love to, but I can't. What I can do is this. | आपुलकी, नकार, पर्याय.
+k Warmth, a clear no, and what you can do instead: I'd love to, but I can't. | आपुलकी, स्पष्ट नकार, आणि काय जमेल ते: I'd love to, but I can't.
 g I'd love to, but I can't this week, because my parents are here. | because my parents are here | **One** reason, and it's true. | मला आवडलं असतं, पण या आठवड्यात जमणार नाही, कारण माझे आई-बाबा आलेत.
 g I'd love to, but I can't this week, because my parents are here, so how about next Friday? | so how about next Friday | A new day proves that you **meant** the first part. | मला आवडलं असतं, पण या आठवड्यात जमणार नाही, कारण माझे आई-बाबा आलेत, तर पुढच्या शुक्रवारी चालेल का?
 x I will not able to come. | I won't be able to come. | "Able" needs its **"be"**. | मला यायला जमणार नाही.
@@ -32,11 +33,11 @@ s मला मदत करायला आवडलं असतं, पण �
 no I love helping but I am out of station.
 
 = news | Bad news: early, clear, and what happens next | वाईट बातमी: लवकर, स्पष्ट, आणि पुढे काय | has been cancelled | envelope | Giving bad news
-m सहल रद्द झालीये. | The trip has been cancelled. | Nobody is blamed, because **nobody is named**.
+m सहल रद्द झालीये. | The trip has been cancelled.
 l सहल;रद्द;झालीये > The trip;has been;cancelled > 0-0 1-2 2-1! ^1
 u मराठीत "रद्द झाली" म्हणतो, "मी रद्द केली" नाही. इंग्रजीत तेच काम **"has been cancelled"** करतं. पण चूक आपली असेल, तर लपू नका: **"I made a mistake."**
 v Say it in **the first or second line**. "I'm afraid" makes the landing soft, and **what happens next** is what they'll ask. If it was your own doing, begin with "I".
-k It has been cancelled. But: I made a mistake. | कोणाची चूक नाही: has been. आपली चूक: I.
+k Nobody's fault: it has been cancelled. Your own mistake: say "I". | कोणाची चूक नाही: it has been cancelled. आपली चूक: "I" म्हणा.
 g The trip has been cancelled because of the rain. | because of the rain | The reason, in **four words**. | पावसामुळे सहल रद्द झालीये.
 g The trip has been cancelled because of the rain, but you'll have your money back by Monday. | but you'll have your money back by Monday | Now they can **stop worrying**. | पावसामुळे सहल रद्द झालीये, पण तुम्हाला सोमवारपर्यंत पैसे परत मिळतील.
 x The show got cancel. | The show has been cancelled. | From lesson 30: **"been"**, and the third form. | कार्यक्रम रद्द झालाय.

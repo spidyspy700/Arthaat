@@ -1,21 +1,22 @@
 title Conjunctions: because, so, although, but | कारण, म्हणून, तरी, पण
 scene picnic
-lead Marathi often joins two thoughts with a pair of words: कारण... म्हणून, जरी... तरी. English uses only one of the pair. This lesson shows you which one to keep, and where to put it.
+order new
+lead At a picnic, a friend points at a man who's eating peanuts out of a newspaper. He owns three factories. How would you describe him?
 hook जरी तो श्रीमंत असला, तरी साधा राहतो. | *Although he's rich, he lives simply. | Although he's rich, but he lives simply.
 hookloom जरी;तो श्रीमंत असला;तरी;साधा राहतो > Although;he's rich;he lives simply > 0-0! 1-1 2-0 3-2 ^0
 hookwhy मराठीत "जरी" आणि "तरी" **जोडीने येतात**. इंग्रजीत "although" एकटाच दोन्ही कामं करतो. म्हणून त्याच्यासोबत **"but" नको**.
 
 = reason | Because, or so: only one of them | कारण, किंवा म्हणून: एकच | so | clip | One reason, one word
-m बस उशिरा आली, म्हणून आम्ही चालत गेलो. | The bus was late, so we walked. | म्हणून is **"so"**, and it stands between the reason and the result.
+m बस उशिरा आली, म्हणून आम्ही चालत गेलो. | The bus was late, so we walked.
 l बस;उशिरा आली;म्हणून;आम्ही चालत गेलो > The bus;was late;so;we walked > 0-0 1-1 2-2! 3-3 ^2
 u मराठीत "**कारण** बस उशिरा आली, **म्हणून** आम्ही चालत गेलो" असं दोन्ही वापरता येतं. इंग्रजीत **एकच निवडा**: because किंवा so. दोन्ही एकत्र आले, की वाक्य अडखळतं.
 v **"So"** brings the result, and it goes in the middle. **"Because"** brings the reason, and it can go in the middle or at the start: Because the bus was late, we walked. In writing, "since" and "as" can do the same work as "because".
-k The bus was late, so we walked. Or: Because it was late, we walked. | because किंवा so. दोन्ही एकत्र नाही.
+k One reason, one joining word: "because" or "so", never both. | एका कारणासाठी एकच शब्द: because किंवा so. दोन्ही एकत्र नाही.
 g The bus was late, so we walked to the park. | to the park | The place follows **the action**. | बस उशिरा आली, म्हणून आम्ही बागेपर्यंत चालत गेलो.
 g The bus was late, so we walked to the park and arrived just before the rain. | and arrived just before the rain | **The same people** do both, so you needn't say "we" again. | बस उशिरा आली, म्हणून आम्ही बागेपर्यंत चालत गेलो आणि पावसाच्या अगदी आधी पोहोचलो.
 x Because I was ill, so I stayed at home. | Because I was ill, I stayed at home. | One joining word is enough: **"because" or "so"**. | मी आजारी होतो, म्हणून घरीच राहिलो.
 x I'm calling you because of I need help. | I'm calling you because I need help. | Before a full sentence, it's **"because"**. "Because of" takes a thing. | मला मदत हवीये, म्हणून फोन करतोय.
-X The reason is because we don't have time. | The reason is that we don't have time. | "Reason" and "because" say **the same thing twice**. Many good speakers do it, but in writing, use "that". | कारण असं आहे, की आपल्याकडे वेळ नाही.
+X The reason is because we don't have time. | The reason is that we don't have time. | "Reason" and "because" say **the same thing twice**. After "the reason is", use "that". | कारण असं आहे, की आपल्याकडे वेळ नाही.
 c You didn't answer your friend's call. What do you explain?
 * Because I was driving, I didn't answer. | **One joining word**, at the start.
 - Because I was driving, so I didn't answer. | "Because" is there, so **drop the "so"**.
@@ -26,11 +27,11 @@ s मला भूक नाही, कारण मी उशिरा जे�
 no Because I ate late, so I'm not hungry. | I'm not hungry because of I ate late.
 
 = contrast | Although, or but: only one of them | तरी, किंवा पण: एकच | Although | flag | A surprise in one sentence
-m पाऊस होता, तरी सगळे आले. | Although it was raining, everyone came. | तरी sits in the middle. **"Although" goes in front of the first half**.
+m पाऊस होता, तरी सगळे आले. | Although it was raining, everyone came.
 l पाऊस होता;तरी;सगळे आले > Although;it was raining;everyone came > 0-1 1-0! 2-2 ^0
 u "तरी" सांगतो, की **जे अपेक्षित होतं, ते झालं नाही**. इंग्रजीत त्यासाठी "although" पहिल्या भागाच्या आधी जातो, किंवा "but" मध्ये येतो. **दोघांपैकी एकच**, कारण दोघांचं काम तेच आहे.
 v **"Although"** and "even though" take a full sentence. **"Despite"** takes a thing: despite the rain. "However" suits writing and begins a new sentence, and "whereas" puts two facts side by side.
-k Although it was raining, everyone came. No "but". | "although" आला, की "but" नको.
+k "Although" or "but", never both: Although it was raining, everyone came. | although किंवा but, दोन्ही एकत्र नाही: Although it was raining, everyone came.
 g Although it was raining, everyone came to the picnic. | to the picnic | It tells us **where they came**. | पाऊस होता, तरी सगळे पिकनिकला आले.
 g Although it was raining, everyone came to the picnic, whereas last month, in perfect weather, half of them stayed at home. | whereas last month, in perfect weather, half of them stayed at home | "Whereas" is **तर दुसरीकडे**: two facts, side by side. | पाऊस होता, तरी सगळे पिकनिकला आले, तर गेल्या महिन्यात, इतकी छान हवा असताना, अर्धे घरीच बसले होते.
 x Although she was tired but she smiled. | Although she was tired, she smiled. | **"Although" or "but"**. Here "although" is enough. | ती थकली होती, तरी हसली.

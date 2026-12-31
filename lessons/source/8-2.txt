@@ -1,16 +1,17 @@
 title Relative clauses: who, which, whose | जी, जो, ज्याची
 scene photo
-lead जी मुलगी आली, ती माझी मैत्रीण आहे. Marathi needs two words for this, जी and ती. English needs one, and sometimes none at all. With this pattern, two short sentences become one good one.
+order new
+lead At a family wedding, you had a present ready: a book for the couple. Now it isn't in your bag. How would you tell your brother?
 hook मी घेतलेलं पुस्तक हरवलं. | *I lost the book I had bought. | I lost the book which I had bought it.
 hookloom मी घेतलेलं;पुस्तक;हरवलं > I lost;the book;I had bought > 0-2! 1-1 2-0 ^2
 hookwhy "घेतलेलं" पुस्तकाच्या **आधी** येतं. इंग्रजीत तेच **पुस्तकाच्या नंतर** येतं. आणि पुस्तक एकदा सांगून झालं, म्हणून शेवटी परत **"it" नको**.
 
 = who | One word for जी... ती... | "जी... ती..." साठी एकच शब्द | who | lens | Which person, which thing
-m जी मुलगी आली, ती माझी मैत्रीण आहे. | The girl who came is my friend. | जी and ती become one **"who"**, right after "the girl".
+m जी मुलगी आली, ती माझी मैत्रीण आहे. | The girl who came is my friend.
 l जी;मुलगी;आली;ती;माझी मैत्रीण;आहे > The girl;who;came;is;my friend > 0-1! 1-0 2-2 3-1 4-4 5-3 ^1
 u मराठीत जी आणि ती मिळून मुलगी **दोनदा** येते. इंग्रजीत **एकदाच**: the girl who came, म्हणून "she" परत नको. "who came" हा तुकडा तिच्या **अगदी शेजारी** बसतो.
 v Use **"who"** for people and **"which"** for things. In everyday English, **"that"** works for both. If the next word is somebody else, you can drop it completely: the film (that) we saw, the girl (who) I met.
-k The girl who came is my friend. No "she" again. | माणूस: who. वस्तू: which, that.
+k Put "who" or "that" right after the person or thing, and don't say "she" or "it" again. | माणसानंतर लगेच "who", वस्तूनंतर "that" किंवा "which". मग "she" किंवा "it" परत नको.
 g The girl who came with the flowers is my friend. | with the flowers | It belongs to **"came"**, so it stays inside. | जी मुलगी फुलं घेऊन आली, ती माझी मैत्रीण आहे.
 g The girl who came with the flowers is my friend, and the photo that she's holding is mine. | and the photo that she's holding is mine | For a thing, **"that"**. You could also drop it: the photo she's holding. | जी मुलगी फुलं घेऊन आली, ती माझी मैत्रीण आहे, आणि तिच्या हातातला फोटो माझा आहे.
 x The man who he lives upstairs is a singer. | The man who lives upstairs is a singer. | "Who" **is the man** already, so there's no "he". | वर राहणारा माणूस गायक आहे.
@@ -26,11 +27,11 @@ s मी शोधत असलेली किल्ली तुझ्या �
 no The key which I'm looking for it is in your hand! | I'm looking for key is in your hand!
 
 = whose | "Whose" and extra information | ज्याची, आणि जास्तीची माहिती | whose | badge | What belongs to them
-m ज्याची बॅग हरवली, तो माणूस इथे आहे. | The man whose bag was lost is here. | ज्याची is **"whose"**, and the bag comes straight after it.
+m ज्याची बॅग हरवली, तो माणूस इथे आहे. | The man whose bag was lost is here.
 l ज्याची;बॅग हरवली;तो माणूस;इथे आहे > The man;whose;bag was lost;is here > 0-1! 1-2 2-0 3-3 ^1
 u ज्याची, जिचा, ज्यांचे: मराठीत कितीतरी रूपं, इंग्रजीत **एकच: "whose"**. त्याच्यानंतर लगेच वस्तू येते, मध्ये "the" नको: whose bag. ऐकायला **"who's" सारखंच**, पण लिहिताना वेगळं.
 v **"Whose"** shows that something belongs to the person. When your extra words are only a bonus, and we already know who you mean, put **commas** round them: My uncle, who lives in Goa, is a chef. In those, use "who" or "which", never "that".
-k The man whose bag was lost. My uncle, who lives in Goa, ... | ज्याची: whose. जास्तीची माहिती: स्वल्पविरामात.
+k Something of theirs? "Whose", and then the thing: the man whose bag was lost. Only extra information? Put commas round it. | ज्याची, जिचा, ज्यांचे: "whose", आणि लगेच वस्तू. जास्तीची माहिती: दोन स्वल्पविरामांत.
 g The man whose bag was lost is here with the friend. | with the friend | It says **who he's with**. | ज्याची बॅग हरवली, तो माणूस मित्रासोबत इथे आहे.
 g The man whose bag was lost is here with the friend whose notes helped me to pass the exam. | whose notes helped me to pass the exam | "Whose" again, right after **"the friend"**. | ज्याची बॅग हरवली, तो माणूस त्या मित्रासोबत इथे आहे, ज्याच्या नोट्समुळे मी परीक्षेत पास झालो.
 x I have a friend who his father is a pilot. | I have a friend whose father is a pilot. | "Who his" becomes one word: **"whose"**. | माझा एक मित्र आहे, ज्याचे वडील पायलट आहेत.

@@ -1,5 +1,6 @@
 title One idea, one paragraph | एक परिच्छेद, एक मुद्दा
 scene tiffin
+order new
 lead Open a tiffin box, and every dish has a place of its own. Now open the last long thing you wrote. Do the ideas have a place of their own, or is the pickle in the shrikhand?
 hook सकाळी चालण्याने डोकं शांत होतं. | *Walking in the morning clears your head. | Walk in the morning clears your head.
 hookloom सकाळी;चालण्याने;डोकं;शांत होतं > Walking;in the morning;clears;your head > 0-1 1-0! 2-3 3-2 ^0
@@ -13,7 +14,7 @@ b My grandmother reads the meter herself, and nobody argues with her about numbe
 b I may leave one day, but I'll have to take her with me. | Back to the point, with a smile. | 8-1
 
 = point | The first sentence makes the point | पहिलं वाक्यच मुद्दा सांगतं | one big advantage | flag | The point comes first
-m घरी राहण्याचा एक मोठा फायदा आहे. | Living at home has one big advantage. | The reader now knows what the paragraph is about: **one** advantage.
+m घरी राहण्याचा एक मोठा फायदा आहे. | Living at home has one big advantage.
 l घरी राहण्याचा;एक;मोठा;फायदा;आहे > Living at home;has;one;big;advantage > 0-0 1-2! 2-3 3-4 4-1 ^2
 u गोष्ट सांगताना मुद्दा शेवटी आला, तरी मजा येते. इंग्रजी परिच्छेदात मात्र **पहिलं वाक्यच मुद्दा सांगतं**, आणि बाकीची वाक्यं त्याला आधार देतात. दुसरा मुद्दा आला, की **दुसरा परिच्छेद**.
 v Try this: read only the first sentence of each paragraph. If they tell the story **by themselves**, your page is in good order. When an action is the subject, use **"-ing"**: Living at home, walking to work.
@@ -32,11 +33,11 @@ s पुस्तकं वाचल्याने झोप चांगली
 no Read books helps you sleep better.
 
 = link | "This" holds the hand of the last sentence | "This" मागच्या वाक्याचा हात धरतो | This | clip | One sentence leads to the next
-m त्यामुळे रोज दोन तास वाचतात. | This saves two hours a day. | "This" is **the whole sentence** that came before.
+m त्यामुळे रोज दोन तास वाचतात. | This saves two hours a day.
 l त्यामुळे;रोज;दोन तास;वाचतात > This;saves;two hours;a day > 0-0! 1-3 2-2 3-1 ^0
 u "त्यामुळे" मागच्या वाक्याचा हात धरतो आणि पुढे नेतो. इंग्रजीत ते काम बहुतेक वेळा **"This"** करतं. कोणतं "This", ते मागच्या वाक्यातून **लगेच कळलं पाहिजे**.
 v **"This"** points back to what you've just said. **"As a result"** and "for example" tell the reader what's coming. One or two of them in a paragraph are enough, because good ideas in the right order hold hands by themselves.
-k This, as a result, for example. | This: मागचं. As a result: त्याचा परिणाम.
+k "This" points back, "as a result" brings what follows, and "for example" shows it. | This: मागचं वाक्य. As a result: परिणाम. For example: उदाहरण.
 g This saves two hours a day, or ten hours a week. | or ten hours a week | The same fact, in **a bigger number**. | त्यामुळे रोज दोन तास, म्हणजे आठवड्याला दहा तास वाचतात.
 g This saves two hours a day, or ten hours a week, which is enough to learn the guitar badly. | which is enough to learn the guitar badly | "Which" stands for **the ten hours**. | त्यामुळे रोज दोन तास, म्हणजे आठवड्याला दहा तास वाचतात, आणि तेवढ्यात गिटार वाईट वाजवायला नक्कीच शिकता येतं.
 x Due to this reason, we left early. | For this reason, we left early. | With "reason", it's **"for"**. | या कारणामुळे आम्ही लवकर निघालो.

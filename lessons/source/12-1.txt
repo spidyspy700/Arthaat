@@ -1,5 +1,6 @@
 title Asking and reminding | आठवण करून देताना
 scene neighbours
+order new
 lead Your ladder went next door in March. It's June now. How do you ask for it back, and still get asked in for tea?
 hook तुला ते बघायला वेळ मिळाला का? | *Have you had a chance to look at it? | Did you got the time to see it?
 hookloom तुला;ते;बघायला;वेळ मिळाला का > Have you had;a chance;to look;at it > 0-0 1-3 2-2 3-1! ^1
@@ -13,11 +14,11 @@ b But I do need them by Friday, because my grandmother writes every address by h
 b If Friday is difficult, could you tell me today? | An easy way to answer. | 8-3
 
 = chance | A reminder with no blame in it | आरोप नसलेली आठवण | had a chance | clip | A gentle reminder
-m तुम्हाला तो फॉर्म वाचायला जमलं का? | Have you had a chance to read the form? | It asks whether there was **time**, not why it isn't done.
+m तुम्हाला तो फॉर्म वाचायला जमलं का? | Have you had a chance to read the form?
 l तुम्हाला;तो फॉर्म;वाचायला;जमलं का > Have you had;a chance;to read;the form > 0-0 1-3 2-2 3-1! ^1
 u "वाचला का नाही" आणि "वाचायला जमलं का" यांत जो फरक आहे, तोच "Did you read it" आणि **"Have you had a chance to read it"** यांत आहे. काम तेच, पण दुसऱ्यात **समोरच्याचा मान** राहतो.
 v This line blames the week, and **not the person**, so it's easy to answer honestly. **"Remember"** happens in your own head. If someone else does it for you, they **remind** you.
-k Have you had a chance to? | "झालं का नाही" नको, "जमलं का".
+k Ask whether there was time, not why it isn't done: Have you had a chance to read it? | "का झालं नाही" नको, "वेळ मिळाला का" विचारा: Have you had a chance to read it?
 g Have you had a chance to read the form I sent on Monday? | I sent on Monday | It tells them **where to look**. | मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का?
 g Have you had a chance to read the form I sent on Monday, or shall I send it again? | or shall I send it again | Now they can say "yes, please" and **lose nothing**. | मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का, की परत पाठवू?
 x Please remember me to buy milk. | Please remind me to buy milk. | Someone else does it for you: **remind**. | मला दूध आणायची आठवण कर.
@@ -32,11 +33,11 @@ s मला उद्या आठवण कर. | Remind me tomorrow. // Please
 no Remember me tomorrow. | Do remember to me tomorrow.
 
 = firm | "I do need it": firm and still polite | ठाम, पण गोड | do need | flag | Firm and polite
-m मला त्या शुक्रवारपर्यंत खरंच हव्यात. | I do need them by Friday. | One small **"do"**, and nobody thinks that it's only a wish.
+m मला त्या शुक्रवारपर्यंत खरंच हव्यात. | I do need them by Friday.
 l मला;त्या;शुक्रवारपर्यंत;खरंच;हव्यात > I;do;need;them;by Friday > 0-0 1-3 2-4 3-1! 4-2 ^1
 u मराठीत आपण "खरंच" म्हणतो. इंग्रजीत साध्या वाक्यात **"do"** टाकला, की तोच जोर येतो. आवाज चढवायची गरज नाही, **एक शब्द** पुरतो.
 v In an ordinary sentence, "do" is silent. Bring it back, say it a little louder, and it means **खरंच**: I do need it, she does know. It takes the ending from the action: **"she does need"**.
-k I do need it. She does know. | खरंच म्हणजे do, does, did.
+k Put "do", "does" or "did" before the action: I do need it. It's firm, and still polite. | क्रियेच्या आधी do, does किंवा did: I do need it. ठाम, तरी नम्र.
 g I do need them by Friday, because the post is slow this month. | because the post is slow this month | A firm line needs **a fair reason**. | मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे.
 g I do need them by Friday, because the post is slow this month, so please ring me if there's a problem. | so please ring me if there's a problem | Firm, and still **on their side**. | मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे, म्हणून काही अडचण असेल तर मला फोन करा.
 x She do need some rest. | She does need some rest. | With she, he and it: **"does"**. | तिला खरंच विश्रांती हवीये.

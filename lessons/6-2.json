@@ -1,12 +1,13 @@
 {
  "id": "6-2",
  "chapter": 6,
+ "compareFirst": true,
  "title": "Verbs and prepositions: “wait for”, “discuss”",
  "titleMr": "-वर, -ची, -ला: सोबत काय येतं?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "budget",
-  "lead": "बजेटवर चर्चा, मीराची वाट, हवामानावर अवलंबून: every Marathi action brings its own ending. English actions bring their own small words too, and some very common ones bring nothing at all.",
+  "lead": "At a budget meeting, a friend whispers that Meera is getting married. “Did you ask her about it?” they want to know. You did. How would you say it?",
   "hook": {
    "mr": "मी तिला लग्नाबद्दल विचारलं.",
    "options": [
@@ -92,7 +93,7 @@
     {
      "wrong": "Let’s discuss about the plan tomorrow.",
      "right": "Let’s discuss the plan tomorrow.",
-     "why": "You’ll hear this in every office. It’s **“discuss the plan”**, or “talk about the plan”.",
+     "why": "“Discuss” means “talk about”, so **“about” is already inside it**.",
      "mr": "उद्या प्लॅनवर चर्चा करू.",
      "fluent": true
     }
@@ -245,8 +246,7 @@
    ],
    "model": {
     "mr": "आम्ही बजेटवर चर्चा केली.",
-    "en": "We discussed the budget.",
-    "notice": "“Discuss” already has -वर **inside it**, so nothing comes between."
+    "en": "We discussed the budget."
    },
    "understand": {
     "loom": {
@@ -281,8 +281,8 @@
     "en": "Some actions go straight to their thing: **discuss, enter, reach, call, ask, answer, marry, tell**. “Talk”, on the other hand, does need “about”, and “a discussion about the budget” needs it too, because that’s a thing and not an action."
    },
    "takeaway": [
-    "Discuss it, enter it, reach it, marry them. No small word.",
-    "discuss, enter, reach, call, marry: मध्ये काहीच नको."
+    "Some actions go straight to the person or thing: discuss the plan, enter the room, call him, marry her.",
+    "काही क्रियांनंतर मध्ये काहीच नको: discuss the plan, enter the room, call him, marry her."
    ]
   },
   {
@@ -402,8 +402,7 @@
    ],
    "model": {
     "mr": "आम्ही मीराची वाट बघतोय.",
-    "en": "We’re waiting for Meera.",
-    "notice": "मीराची becomes **“for Meera”**. “Wait” and “for” always travel together."
+    "en": "We’re waiting for Meera."
    },
    "understand": {
     "loom": {
@@ -438,8 +437,8 @@
     "en": "Learn the action and its small word **as one word**: wait for, listen to, look at, depend on, agree with, belong to, pay for, apologise for. Qualities have partners too: **good at, afraid of, famous for, married to**. If an action follows, it takes “-ing”."
    },
    "takeaway": [
-    "Wait for, listen to, depend on, good at.",
-    "wait for, listen to, depend on, good at: जोडी तोडू नका."
+    "Learn the action with its small word: wait for, listen to, depend on, good at.",
+    "क्रिया आणि तिचा छोटा शब्द, जोडीनेच शिका: wait for, listen to, depend on, good at."
    ]
   }
  ],

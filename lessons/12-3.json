@@ -1,6 +1,7 @@
 {
  "id": "12-3",
  "chapter": 12,
+ "compareFirst": true,
  "title": "Disagreeing",
  "titleMr": "असहमत होताना",
  "goal": {
@@ -214,8 +215,7 @@
    ],
    "model": {
     "mr": "तुझा मुद्दा कळतो, पण हॉल लहान आहे.",
-    "en": "I see your point, but the hall is small.",
-    "notice": "You “see” a point in English. कळतो, not दिसतो."
+    "en": "I see your point, but the hall is small."
    },
    "understand": {
     "loom": {
@@ -262,8 +262,8 @@
     "en": "Show that you’ve **heard** them before you answer: “I see your point”, “That’s true”, “You’re right about the price”. Then use **one joining word**, and talk about the hall, the date or the money. “You’re wrong” is about a person, and people **defend** themselves."
    },
    "takeaway": [
-    "I see your point, but.",
-    "आधी त्यांचं, मग आपलं."
+    "Accept their point first, and then give yours: I see your point, but the hall is small.",
+    "आधी त्यांचा मुद्दा मान्य करा, मग आपला सांगा: I see your point, but."
    ]
   },
   {
@@ -387,8 +387,7 @@
    ],
    "model": {
     "mr": "मला वाटतं, ती चांगली कल्पना नाही.",
-    "en": "I don’t think it’s a good idea.",
-    "notice": "The “not” has moved forward, next to **“think”**."
+    "en": "I don’t think it’s a good idea."
    },
    "understand": {
     "loom": {
@@ -435,8 +434,8 @@
     "en": "English likes to be careful with a no. “It’s bad” becomes “I don’t think it’s very good”, and “It’s too small” becomes **“It might be a bit small”**. The words are soft, but everyone **hears the no**."
    },
    "takeaway": [
-    "I don’t think it’s right. It might be a bit small.",
-    "नकार “think” ला लावा."
+    "Move the “not” to “think”: I don’t think it’s right.",
+    "नकार “think” ला लावा: I don’t think it’s right."
    ]
   }
  ],

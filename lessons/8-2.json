@@ -1,12 +1,13 @@
 {
  "id": "8-2",
  "chapter": 8,
+ "compareFirst": true,
  "title": "Relative clauses: who, which, whose",
  "titleMr": "जी, जो, ज्याची",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "photo",
-  "lead": "जी मुलगी आली, ती माझी मैत्रीण आहे. Marathi needs two words for this, जी and ती. English needs one, and sometimes none at all. With this pattern, two short sentences become one good one.",
+  "lead": "At a family wedding, you had a present ready: a book for the couple. Now it isn’t in your bag. How would you tell your brother?",
   "hook": {
    "mr": "मी घेतलेलं पुस्तक हरवलं.",
    "options": [
@@ -203,8 +204,7 @@
    ],
    "model": {
     "mr": "जी मुलगी आली, ती माझी मैत्रीण आहे.",
-    "en": "The girl who came is my friend.",
-    "notice": "जी and ती become one **“who”**, right after “the girl”."
+    "en": "The girl who came is my friend."
    },
    "understand": {
     "loom": {
@@ -256,8 +256,8 @@
     "en": "Use **“who”** for people and **“which”** for things. In everyday English, **“that”** works for both. If the next word is somebody else, you can drop it completely: the film (that) we saw, the girl (who) I met."
    },
    "takeaway": [
-    "The girl who came is my friend. No “she” again.",
-    "माणूस: who. वस्तू: which, that."
+    "Put “who” or “that” right after the person or thing, and don’t say “she” or “it” again.",
+    "माणसानंतर लगेच “who”, वस्तूनंतर “that” किंवा “which”. मग “she” किंवा “it” परत नको."
    ]
   },
   {
@@ -375,8 +375,7 @@
    ],
    "model": {
     "mr": "ज्याची बॅग हरवली, तो माणूस इथे आहे.",
-    "en": "The man whose bag was lost is here.",
-    "notice": "ज्याची is **“whose”**, and the bag comes straight after it."
+    "en": "The man whose bag was lost is here."
    },
    "understand": {
     "loom": {
@@ -417,8 +416,8 @@
     "en": "**“Whose”** shows that something belongs to the person. When your extra words are only a bonus, and we already know who you mean, put **commas** round them: My uncle, who lives in Goa, is a chef. In those, use “who” or “which”, never “that”."
    },
    "takeaway": [
-    "The man whose bag was lost. My uncle, who lives in Goa, ...",
-    "ज्याची: whose. जास्तीची माहिती: स्वल्पविरामात."
+    "Something of theirs? “Whose”, and then the thing: the man whose bag was lost. Only extra information? Put commas round it.",
+    "ज्याची, जिचा, ज्यांचे: “whose”, आणि लगेच वस्तू. जास्तीची माहिती: दोन स्वल्पविरामांत."
    ]
   }
  ],

@@ -1,6 +1,7 @@
 {
  "id": "11-1",
  "chapter": 11,
+ "compareFirst": true,
  "title": "“Tell me about yourself”",
  "titleMr": "“स्वतःबद्दल सांगा”",
  "goal": {
@@ -210,8 +211,7 @@
    ],
    "model": {
     "mr": "मी नुकताच एक प्रकल्प पूर्ण केलाय.",
-    "en": "I’ve just finished a project.",
-    "notice": "नुकताच is **“just”**, right after “I’ve”."
+    "en": "I’ve just finished a project."
    },
    "understand": {
     "loom": {
@@ -252,8 +252,8 @@
     "en": "Three steps fit into a minute: **now, before, next**. “Just” goes between “have” and the action, and it says that something is **fresh**. Leave out your name, because they’ve already called it."
    },
    "takeaway": [
-    "Now, before, next.",
-    "आत्ता, आधी, पुढे."
+    "Tell it in this order: now, before, next.",
+    "या क्रमाने सांगा: आत्ता, आधी, पुढे."
    ]
   },
   {
@@ -396,8 +396,7 @@
    ],
    "model": {
     "mr": "मला शिक्षक व्हायची आशा आहे.",
-    "en": "I’m hoping to become a teacher.",
-    "notice": "“I’m hoping to” is warm, and it doesn’t **push**."
+    "en": "I’m hoping to become a teacher."
    },
    "understand": {
     "loom": {
@@ -437,8 +436,8 @@
     "en": "**“I’m hoping to”** and “I’d like to” carry a wish politely. Then tie it to this room with **“which is why”**. If you can’t finish that sentence, the panel will notice that too."
    },
    "takeaway": [
-    "I’m hoping to, which is why I’m here.",
-    "इच्छा, आणि मग “म्हणूनच इथे”."
+    "Say what you hope to do, and tie it to this place: I’m hoping to, which is why I’m here.",
+    "पुढे काय करायचंय ते सांगा, आणि या ठिकाणाशी जोडा: which is why I’m here."
    ]
   }
  ],

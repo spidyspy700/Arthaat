@@ -1,16 +1,17 @@
 title Participles: "having read it", "smiling" | वाचून, हसत
 scene postman
-lead वाचून, हसत, न सांगता: Marathi can tuck a whole action into one word. English can do it too, and it makes your writing sound grown-up. There's one rule, and when people forget it, the results are very funny.
+order new
+lead On the road, the postman gave you a letter for your sister. She was at work, and you waited until you got home to tell her. Later, someone asks when you rang. How would you say it?
 hook घरी पोहोचल्यावर मी तिला फोन केला. | *After reaching home, I called her. | After reached home, I called to her.
 hookloom घरी;पोहोचल्यावर;मी;तिला;फोन केला > After;reaching;home;I;called;her > 0-2 1-0 1-1! 2-3 3-5 4-4 ^1
 hookwhy पोहोचल्यावर हा एक शब्द इंग्रजीत दोन होतो: **"after reaching"**. "After" हा छोटा शब्द आहे, म्हणून लेसन २७ सारखंच, त्याच्यानंतर **"-ing"**.
 
 = having | "Having read it": one thing, and then the next | वाचून: एक संपलं, मग दुसरं | Having read | paper | First this, then that
-m रिपोर्ट वाचून त्यांनी निर्णय घेतला. | Having read the report, they made a decision. | वाचून says that the reading is **finished**: "having read".
+m रिपोर्ट वाचून त्यांनी निर्णय घेतला. | Having read the report, they made a decision.
 l रिपोर्ट;वाचून;त्यांनी;निर्णय घेतला > Having read;the report;they;made a decision > 0-1 1-0! 2-2 3-3 ^0
 u वाचून, जाऊन, करून: पहिली गोष्ट **संपते**, आणि मग दुसरी सुरू होते. इंग्रजीत त्यासाठी **"having" आणि तिसरं रूप**, किंवा सोपं "after reading". दोन्ही गोष्टी करणारा माणूस **एकच हवा**.
 v "Having read" suits writing and careful speech. In ordinary talk, **"after reading"** is more natural. Whoever comes **right after the comma** must be the one who did the reading, so "Having read the report, a decision was made" doesn't work: a decision can't read.
-k Having read it, they decided. After reading it, they decided. | वाचून: having read. करणारा एकच.
+k One thing finished, then the next, and the same person does both: Having read the report, they made a decision. | एक संपलं, मग दुसरं, आणि दोन्ही करणारा एकच: Having read the report, they made a decision.
 g Having read the report twice, they made a decision. | twice | दोनदा is **"twice"**, and it goes after the report. | रिपोर्ट दोनदा वाचून त्यांनी निर्णय घेतला.
 g Having read the report twice, they made a decision, hoping that prices would fall. | hoping that prices would fall | The hope goes on **at the same time** as the decision: "-ing". | रिपोर्ट दोनदा वाचून, किंमती कमी होतील या आशेने त्यांनी निर्णय घेतला.
 x Having finish the work, we went home. | Having finished the work, we went home. | After "having", **the third form**. | काम संपवून आम्ही घरी गेलो.
@@ -26,11 +27,11 @@ s पत्र वाचून तो हसला. | Having read the letter, he
 no After read the letter, he laughed. | Having read the letter, the laugh came.
 
 = while | "She came in laughing": two things at once | हसत आली: एकाच वेळी दोन गोष्टी | laughing | bubble | At the same time
-m ती हसत आत आली. | She came in laughing. | हसत is **"laughing"**, and it comes at the end.
+m ती हसत आत आली. | She came in laughing.
 l ती;हसत;आत आली > She;came in;laughing > 0-0 1-2! 2-1 ^2
 u हसत, बोलत, बघत: "-त" सांगतो, की दोन्ही गोष्टी **एकाच वेळी** चालू आहेत. इंग्रजीत तिथे **"-ing"** येतो, आणि बहुतेक वेळा **शेवटी** बसतो. त्याच्या आधी "by" किंवा "and" नको.
 v The "-ing" part can end the sentence, or it can open it, with a comma: Smiling, she opened the door. **"While"** can go in front of it: while cooking. न बघता is **"without looking"**, and the old rule still holds: the person after the comma is the one who's doing it.
-k She came in laughing. Two things, one person. | -त: "-ing". न करता: without + "-ing".
+k Two things at once, and one person? The second takes "-ing": she came in laughing. | एकाच वेळी दोन गोष्टी, माणूस एकच? दुसऱ्या क्रियेला "-ing": she came in laughing.
 g She came in laughing, holding a wet umbrella. | holding a wet umbrella | A second **"-ing"** for a second thing at the same time. | हातात ओली छत्री घेऊन ती हसत आत आली.
 g She came in laughing, holding a wet umbrella, and sat down without telling us why. | and sat down without telling us why | न सांगता is **"without telling"**. | हातात ओली छत्री घेऊन ती हसत आत आली, आणि का ते न सांगता बसली.
 x He was standing there by holding a bag. | He was standing there holding a bag. | "Holding" is enough, with **no "by"**. | तो पिशवी धरून तिथे उभा होता.

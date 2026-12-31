@@ -21,12 +21,15 @@ no If they will select me, I will go to Mumbai. | If they selected me, I go to M
 @ 8-3 if
 f They won't decide unless they don't see my certificates. | They won't decide unless they see my certificates. // They won't decide if they don't see my certificates. // They won't decide until they see my certificates. | "Unless" has its own **"not"** inside it.
 @ 8-3 unless
-screen Six questions: over the second cup | Everybody has advice now.
+screen Seven questions: over the second cup | Everybody has advice now.
 s मी त्यांच्या जागी असते, तर तुला लगेच घेतलं असतं. | If I were them, [I'd/I would] [hire/take/choose/select/pick] you [at once/immediately/straight away/right away]. // If I were in their place, [I'd/I would] [hire/take/choose/select/pick] you [at once/immediately/straight away/right away]. // [I'd/I would] [hire/take/choose/select/pick] you [at once/immediately/straight away/right away] if I were them. // If I had been them, I would have [hired/taken/chosen/selected/picked] you [at once/immediately/straight away/right away]. // If I had been in their place, I would have [hired/taken/chosen/selected/picked] you [at once/immediately/straight away/right away]. | त्यांच्या जागी is **"if I were them"**.
 no If I am in their place, I will take you immediately. | If I would be them, I would hire you at once.
 @ 8-4 now
 f If I would have left earlier, I would have been calmer. | If I had left earlier, I would have been calmer. // If I'd left earlier, I would have been calmer. // If I'd left earlier, I'd have been calmer. // I would have been calmer if I had left earlier. // I would have been calmer if I'd left earlier. | After "if", **"had left"**.
 @ 8-4 past
+s मी जास्त तयारी केली असती, तर किती बरं झालं असतं! | I wish I'd [prepared more/prepared better/done more preparation]. // I wish I had [prepared more/prepared better/done more preparation]. // If only I'd [prepared more/prepared better]. // If only I had [prepared more/prepared better]. | The interview is over, so **two steps back**: "had prepared".
+no I wish I prepared more.
+@ 8-4 wish
 s प्रश्न ऐकून ती हसली. | Having heard the question, she [laughed/smiled]. // After hearing the question, she [laughed/smiled]. // Hearing the question, she [laughed/smiled]. // On hearing the question, she [laughed/smiled]. // She heard the question and [laughed/smiled]. // She [laughed/smiled] after hearing the question. // When she heard the question, she [laughed/smiled]. // She [laughed/smiled] when she heard the question. | ऐकून is **"having heard"** or "after hearing".
 no After hear the question, she laughed. | Having hear the question, she laughed.
 @ 8-5 having
