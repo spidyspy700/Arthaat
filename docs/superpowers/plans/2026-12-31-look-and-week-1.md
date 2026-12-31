@@ -12,24 +12,24 @@
 
 ← Back to [project notes](../../../NOTES.md)
 
-> **Paused, 2026-12-31.** The user changed the level (advanced, not basic) and the language (English, with ample
-> Marathi). The spec has the new syllabus and language rules. Until this plan is revised, Tasks 1-4 and 9 stand;
-> the content brief, Marathi button labels and `titleMr` / `textMr` fields in Tasks 5-8 are out of date.
+> **Revised 2026-12-31** after the user approved the second look: English-first, advanced level, threads between the
+> two languages.
 
 ## Global Constraints
 
 - No AI features, login, server, payments or framework. No npm dependencies.
 - Works at 360 px wide, by touch and by keyboard.
-- Marathi is everyday spoken Marathi in Devanagari. Give each grammar term in English, with the Marathi term once: noun (नाम).
-- Part 1 is explained fully in Marathi. English uses Indian/British spelling (organise, colour).
-- Situations are adult daily life and office life in Maharashtra. Use invented companies and people, never the user's employer or data.
+- The whole interface is in English. Marathi (everyday spoken, Devanagari) explains meaning, visibly, in about a quarter of each lesson.
+- Upper-intermediate to advanced only. No basic grammar. English uses Indian/British spelling (organise, colour).
+- Threads joining Marathi words to their English partners are the visual signature: on the home page and in every lesson.
+- Situations come from office and college life in Maharashtra. Use invented companies and people, never the user's employer or data.
 - No jokes about religion, caste, gender, looks or region. All content is original.
 - Nothing is published or hosted without the user's explicit yes.
 - Use system fonts, with no font download: `"Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", system-ui, sans-serif`.
 - Dates in saved progress are local dates as `YYYY-MM-DD`, never UTC timestamps.
 - Render lesson text and learner text with `textContent`, never `innerHTML`.
 
-**Not in this plan:** Days 8-60, final tests, the Day 30/60 writing comparison, and public hosting. The home map shows Days 8-60 as "लवकरच" (coming soon).
+**Not in this plan:** Days 8-60, final tests, the Day 30/60 writing comparison, and public hosting. The home map shows Days 8-60 as "Coming soon".
 
 ## Review Focus
 
@@ -51,8 +51,9 @@
 | `js/session.js` | Ordered list of screens for a day; test results (pure) |
 | `js/content.js` | Fetch and cache lesson files |
 | `js/audio.js` | English speech |
+| `js/dom.js`, `js/threads.js` | Small page helpers; the word-joining threads |
 | `js/exercises.js` | Draw an exercise and return the learner's answer |
-| `js/screens/{home,welcome,lesson,test,settings}.js` | One screen each |
+| `js/screens/{home,welcome,lesson,test,settings}.js` | One screen each, as `draw(page, app, params)` |
 | `content/course.json`, `content/day-NN.json`, `content/writing-prompts.json` | Course content |
 | `tools/serve.js`, `tools/check-content.js` | Local server; content checker |
 | `sw.js`, `manifest.webmanifest` | Offline use, home-screen icon |
@@ -64,35 +65,38 @@
 // Exercise. id is "d04-p03": day, then q (quick test) / p (practice) / r (reading) / t (test) + number.
 { id, type: 'arrange'|'gap'|'choose'|'fix'|'join'|'translate', prompt,
   words: [string],                      // arrange only, already shuffled
-  options: [{ text, reasonMr }],        // choose only
+  options: [{ text, reason }],          // choose only
   correct: 0,                           // choose only: index into options
   accepted: [string],                   // every type except choose; first is the best answer
   strict: false,                        // true: capitals and punctuation count
-  reasonMr,                             // one line, 25 words at most
+  reason, mr,                           // English reason; optional Marathi meaning
+  marathi: '',                          // translate only: the sentence to translate
   covers: 4 }                           // test questions only: the day it tests
 
+// Threads: words joined across languages. key = pair to highlight; alone = English words with no Marathi partner.
+Link = { mr: [string], en: [string], pairs: [[mrIndex, enIndex]], key: number | null, alone: [enIndex] }
+
 // Lesson day
-{ day, kind: 'lesson', title, titleMr,
+{ day, kind: 'lesson', title, hero: Link,
   quickTest: [Exercise /* 8 */],
-  rule: [{ part: 'rule'|'why'|'forms'|'exceptions'|'mistakes'|'summary', titleMr,
-           textMr: [string],                              // paragraphs
-           link: { mr: [string], en: [string], pairs: [[0, 0]], key: 1 },  // optional, joined words
-           table: { headMr: [string], rows: [[string]] }, // optional
-           examples: [{ en, mr }],
-           mistakes: [{ wrong, right, whyMr }] } /* 8-12 */],
+  rule: [{ part: 'rule'|'why'|'exceptions'|'mistakes'|'summary', title, text: [string],
+           link: Link,                                   // optional
+           senses: [{ en, note, mr }],                   // optional
+           mistakes: [{ wrong, right, why, mr }],        // optional
+           mr: string } /* 8-12 */],                     // optional "In Marathi" box
   practice: [Exercise /* 12 */],
-  reading: { title, paragraphs: [string], glossary: [{ word, mr }], questions: [Exercise /* 3 */] },
-  writing: { promptMr, model: [string /* 3 */], checklistMr: [string /* 3-4 */] } }
+  reading: { title, paragraphs: [string], mr: { title, text }, questions: [Exercise /* 3 */] },
+  writing: { prompt, model, checklist: [string /* 3-4 */] } }
 
 // Test day
-{ day, kind: 'test', title, titleMr, questions: [Exercise /* 20 */] }
+{ day, kind: 'test', title, questions: [Exercise /* 20 */] }
 
 // Saved progress
 { version: 1, startedOn, writings: { first: [string] },
   days: { '1': { status: 'done'|'skipped', finishedOn, score } },   // score: 0-100 or null
   mistakes: [{ id, step: 0|1|2, due }],
   disputed: [{ id, answer, on }],       // "Mine is also correct", so lessons can be fixed later
-  spot: null | { day, index, dueIds: [string], answers: {}, draft: '' } }
+  spot: null | { day, index, dueIds: [string], answers: { [index]: { value, correct, disputed, recorded } }, draft: '' } }
 ```
 
 ---
@@ -247,21 +251,21 @@ test('choose compares the option index', () => {
 - Consumes: `mark` from Task 2; the data shapes above.
 - Produces:
   - `checkDay(day): string[]`, a list of problems, empty when good; the command line checks every file in `content/` and exits 1 on any problem
-  - `course.json`: `{ readyDays: number[], days: [{ day, title, titleMr } /* 60, titles from spec section 6 */] }`
+  - `course.json`: `{ readyDays: number[], weeks: [{ title, from, to }], days: [{ day, title } /* 60, titles from spec section 6 */] }`
   - `buildScreens(day, dueExercises: Exercise[]): Screen[]`, where `Screen = { step: 'quick'|'rule'|'practice'|'reading'|'writing'|'review'|'test'|'explain', kind: 'exercise'|'rule'|'offer-skip'|'reading'|'writing'|'explain', review: boolean, item }`
   - `quickTestPassed(correctCount: number): boolean`, true from 7
   - `testResult(day, correctById: Record<string, boolean>): { score: number, repeatDays: number[] }`
   - `loadCourse()`, `loadDay(n)`, `loadPrompts()`, and `loadExercises(ids): Promise<Exercise[]>`, which leaves out ids that no longer exist
 
 - [ ] **Step 1: Write the failing tests**
-  - `checkDay` reports one problem for each of: 7 quick questions, 11 practice exercises, a missing `reasonMr`, 7 rule screens, a lesson without each of the parts `why`, `exceptions`, `mistakes` and `summary`, fewer than 4 `mistakes`, fewer than 15 rule examples, a duplicate id, an id with the wrong day, `correct` outside `options`, an option without `reasonMr`, an `arrange` answer that does not use exactly its `words`, a `gap` prompt without `___`, a `fix` prompt that is itself marked correct, and a test question without `covers`.
+  - `checkDay` reports one problem for each of: 7 quick questions, 11 practice exercises, a missing `reason`, 7 rule screens, a lesson without each of the parts `why`, `exceptions`, `mistakes` and `summary`, fewer than 4 `mistakes`, fewer than 15 rule examples, an example without `mr`, fewer than 3 `mr` boxes, no `link` in the rules, a link that points outside its words, a duplicate id, an id with the wrong day, `correct` outside `options`, an option without `reason`, an `arrange` answer that does not use exactly its `words`, a `gap` prompt without `___`, a `fix` prompt that is itself marked correct, and a test question without `covers`.
   - `buildScreens for a lesson`: 8 quick, 1 offer-skip, all rules, due exercises with `review: true`, 12 practice, 1 reading, 3 reading questions, 1 writing, in that order.
   - `buildScreens for a test`: due exercises, 20 questions, 1 explain.
   - `testResult`: 13 of 20 gives `score` 65 and `repeatDays` listing days where at least half of the questions were wrong; if no day qualifies, the day with most mistakes. 14 of 20 gives 70 and `[]`.
   - `loadExercises(['d01-p01', 'd01-p99'])` returns one exercise (stub `fetch`).
 - [ ] **Step 2:** Run `npm test`. Expected: FAIL.
 - [ ] **Step 3:** Implement the four code files. Then `npm test`. Expected: PASS.
-- [ ] **Step 4:** Write `content/writing-prompts.json`, with a Marathi instruction for each of these:
+- [ ] **Step 4:** Write `content/writing-prompts.json` with these prompts:
   1. Introduce yourself and your work.
   2. Describe a recent problem and how it was solved.
   3. Write an email asking a colleague for a report that is late.
@@ -273,24 +277,23 @@ test('choose compares the option index', () => {
 
 #### Content brief for Days 1-6
 
-| Day | Must teach | Mistakes to practise | Reading |
-|---|---|---|---|
-| 1 | Verb after the subject; object after the verb; place, then time, at the end; English needs a subject even when Marathi drops it (जातो → I go) | "I tea drink." "Go to office daily." | Meera's morning before the office |
-| 2 | -s, -es, -ies; child/children, person/people; no plural for information, advice, luggage, furniture; I/me, he/him, she/her; "it" for things, whatever their Marathi gender | "two childs", "informations", "Me and Ravi went", "The table is old. She is brown." | A family packing for a train journey |
-| 3 | am/is/are; have/has for माझ्याकडे आहे; "I am hungry/cold/late" for मला … आहे; there is/are | "I am having two brothers." "To me is hungry." "He have a car." | A new colleague's first day |
-| 4 | a/an by sound (an hour, a university, an MBA); a/an for jobs; first "a", then "the" | "He is engineer." "a hour" "I bought a phone. A phone is good." | Losing and finding an umbrella |
-| 5 | the for shared or only things; nothing for things in general, meals and most names; go home, go to work | "The honesty is important." "I had the lunch." "Sun is hot." | A weekend trip to a fort |
-| 6 | do/does with other verbs; plain verb after does; am/is/are without do; question word first | "He don't know." "Does she works here?" "Where you live?" "Do you are ready?" | A phone call to a bank |
+| Day | Must teach | Reading |
+|---|---|---|
+| 1 | a / an / the: what the listener knows; four ways they can know; one of several or the only one; talking in general; few / a few, little / a little; most / most of the | An intern's "Please find attached file" |
+| 2 | Abstract nouns ("honesty", "the honesty of the reply"); in hospital / in the hospital; job titles ("was made manager"); uncountable feedback, advice, research; names (the UK, the University of Pune) | A résumé with one word too many |
+| 3 | Present perfect or past: result now, finished time, news then details; "I've worked" / "I worked"; been / gone; what each choice implies | A status meeting where one tense causes panic |
+| 4 | discuss, emphasise, request, enter, approach, lack, comprise (no preposition); insist on, comply with, result in / from; explain it to me; suggest doing / that | Two teammates "discuss about" a contract |
+| 5 | do the needful, revert, prepone, out of station, passed out, doubt / question, kindly; which are fine in India, which confuse people elsewhere, and what to say instead | A call with an overseas client |
+| 6 | one of the people who are; neither; a number of / the number of; along with; team is / are; amounts (ten lakh rupees is) | A committee that can't agree, including its verbs |
 
 Rules for every lesson:
-- Practice uses at least four exercise types and at least five typed answers. The first four exercises are `arrange`, `choose` or `gap`.
-- The 8 quick-test questions cover every point in "Must teach", and none is repeated in practice.
-- Reading is 100-150 words, with at least five uses of the day's point.
-- List every reasonable correct answer, including valid articles, tenses and word orders. Rewrite the prompt if there are more than about eight.
-- Do not mark a point before its day. If a sentence before Day 4 needs an article, show it in the prompt or accept every version.
-- **Grammar is taught in full** (user, 2026-12-31: detailed, "not a time-wasting website"). Each lesson has 8-12 rule screens covering all of these: the complete rule, why English works this way, a table of forms or positions, every exception a learner will meet, at least 4 mistakes Marathi speakers make with the reason for each, and a one-screen summary.
-- At least 15 English examples with Marathi meanings in the rule screens of each lesson, from simple to office-level sentences.
-- Rules start from a Marathi sentence and compare it with the English one. No rule screen has more than 120 Marathi words; split longer ones.
+- **Grammar is taught in full** (user, 2026-12-31: detailed, not time-wasting): 8-12 rule screens with the rule, why English works this way, exceptions, at least 4 common mistakes and a summary, and at least 15 examples with Marathi meanings.
+- At least one rule screen uses threads. The home page shows the day's `hero` threads.
+- Every lesson has something a good English speaker has probably not noticed. Nothing explains what a noun is.
+- Practice uses at least four exercise types and at least five typed answers. Nothing from the quick test is repeated.
+- Reading is 100-150 words and genuinely funny or useful.
+- List every reasonable correct answer. Rewrite the prompt if there are more than about eight.
+- Marathi avoids forms that assume the learner's gender where a neutral one is natural.
 
 ### Task 6: Play a lesson
 
@@ -302,17 +305,18 @@ Rules for every lesson:
 - Consumes: everything produced by Tasks 2-5.
 - Produces:
   - `go(screen: 'home'|'welcome'|'lesson'|'test'|'settings', params?)` from `app.js`, and `store`, with `store.state` and `store.update(newState)`, which also saves
-  - `drawExercise(host: HTMLElement, exercise, { savedAnswer, onAnswer(answer), showFeedback: boolean }): void`
+  - `drawExercise(host: HTMLElement, exercise, { saved, onChecked(value, correct), onDispute(), onContinue(), continueLabel }): void`
+  - `drawThreads(link): HTMLElement`, `el(tag, className, text)`, `button(text, className, onClick)`, `ask(message, yes, no): Promise<boolean>`
   - `speechReady(): Promise<boolean>` and `speak(text): void`
 
 - [ ] **Step 1:** Build `drawExercise`. Arrange uses tap-to-add and tap-to-remove word buttons. The Check button is disabled while the answer is empty. Text fields set `autocapitalize="off" autocorrect="off" spellcheck="false" lang="en"`, so the phone does not fix the answer. Enter checks, then continues.
-- [ ] **Step 2:** Build feedback: correct or wrong in words as well as colour, the differences, `reasonMr` (for `choose`, the chosen option's reason and the correct option's), and "माझंही बरोबर आहे" on wrong typed answers.
-- [ ] **Step 3:** Record an answer only when the learner continues, once per question. If they pressed "माझंही बरोबर आहे", record it as correct and call `addDispute`.
+- [ ] **Step 2:** Build feedback: correct or wrong in words as well as colour, the differences, `reason` (for `choose`, the chosen option's reason and the correct option's), `mr`, and "Mine is also correct" on wrong typed answers.
+- [ ] **Step 3:** Record an answer only when the learner continues, once per question. If they pressed "Mine is also correct", record it as correct and call `addDispute`.
 - [ ] **Step 4:** Build `lesson.js` on `buildScreens`. Save the spot after every answer and, while writing, at most once a second. The dueIds are fixed when the day starts. Show the step name and a progress bar.
-- [ ] **Step 5:** The skip offer shows the quick-test score. From 7 of 8 it offers "हा दिवस वगळा" and "तरीही धडा करा"; below 7 it only continues to the lesson.
+- [ ] **Step 5:** The skip offer shows the quick-test score. From 7 of 8 it offers "Skip this day" and "Do the lesson anyway"; below 7 it only continues to the lesson.
 - [ ] **Step 6:** The writing step reveals the model answer and the checklist only after the learner has written something and pressed a button.
 - [ ] **Step 7:** Build `audio.js`: prefer an `en-IN` voice, then `en-GB`, then any `en`. Wait for `voiceschanged` for at most 2 seconds. Hide the audio buttons if there is no English voice.
-- [ ] **Step 8:** Play all of Day 1 in the browser at 360 px. Check: one wrong answer of each type; "माझंही बरोबर आहे"; a reload in the middle of practice and in the middle of writing returns to the same place; keyboard only; no console errors.
+- [ ] **Step 8:** Play all of Day 1 in the browser at 360 px. Check: one wrong answer of each type; "Mine is also correct"; a reload in the middle of practice and in the middle of writing returns to the same place; keyboard only; no console errors.
 - [ ] **Step 9:** Run `npm test`. Expected: PASS. Commit: `play a full lesson`.
 
 ### Task 7: Welcome, home and settings
@@ -324,11 +328,11 @@ Rules for every lesson:
 **Interfaces:**
 - Consumes: `go` and `store` from Task 6; `dayStatus` and `nextDay` from Task 3; `exportText` and `importText` from Task 4.
 
-- [ ] **Step 1:** Welcome: a short Marathi introduction, then the five prompts one at a time. Each can be left empty. Answers are saved to `writings.first`. This screen shows only when there is no saved progress.
-- [ ] **Step 2:** Home: the main button says "आजचा धडा सुरू करा", or "धडा पुढे सुरू करा" when a spot is saved. When `nextDay` is null, it says that this week is complete and more days are coming. The map shows 60 days by status, in words as well as colour; done, skipped and open days can be tapped.
+- [ ] **Step 1:** Welcome: a short introduction, then the five prompts one at a time. Each can be left empty. Answers are saved to `writings.first`. This screen shows only when there is no saved progress.
+- [ ] **Step 2:** Home: today's threads, then a button that says "Start today's lesson", or "Continue Day N" when a spot is saved. When `nextDay` is null, it says that this week is complete and more days are coming. The map shows 60 days by status, in words as well as colour; done, skipped and open days can be tapped.
 - [ ] **Step 3:** Opening another day while a spot is saved asks before discarding that spot.
-- [ ] **Step 4:** Settings: save progress to a file named `roj-english-YYYY-MM-DD.json`; load a file, asking before it replaces current progress; a plain Marathi message for each failure reason; start again, with a confirmation.
-- [ ] **Step 5:** Show the `memory-only` and `damaged` warnings on the home page in plain Marathi.
+- [ ] **Step 4:** Settings: save progress to a file named `roj-english-YYYY-MM-DD.json`; load a file, asking before it replaces current progress; a plain message for each failure reason; start again, with a confirmation.
+- [ ] **Step 5:** Show the `memory-only` and `damaged` warnings on the home page.
 - [ ] **Step 6:** In the browser at 360 px: first visit, finish Day 1, export, start again, import, and confirm Day 1 is done. Import a text file and confirm it is refused and nothing changes.
 - [ ] **Step 7:** Run `npm test`. Expected: PASS. Commit: `add welcome, home and settings`.
 - [ ] **Step 8: STOP.** Ask the user to play Day 1 and check whether the Marathi sounds natural, whether the level is right, and how many minutes it took. Fix Day 1 and add what was learned to the content rules above before writing more lessons.
@@ -344,7 +348,7 @@ Rules for every lesson:
 
 - [ ] **Step 1:** Write Days 2-6 one at a time from the content brief. After each one, run `npm run check` (expected: that day `OK`) and commit it: `add Day N`.
 - [ ] **Step 2:** Write Day 7: 20 new questions, covering Days 1-6 with 3, 3, 3, 4, 4 and 3 questions. Use at least four exercise types.
-- [ ] **Step 3:** Build `test.js`. Due mistakes come first, with normal feedback. The 20 questions give no feedback until the end. The last screen shows the score and every wrong answer with its differences, reason and "माझंही बरोबर आहे", which updates the score. Answers are recorded when the learner leaves this screen.
+- [ ] **Step 3:** Build `test.js`. Due mistakes come first, with normal feedback. The 20 questions give no feedback until the end. The last screen shows the score and every wrong answer with its differences, reason and "Mine is also correct", which updates the score. Answers are recorded when the learner leaves this screen.
 - [ ] **Step 4:** Below 70, suggest `repeatDays` with links. In every case Day 7 counts as done.
 - [ ] **Step 5:** Set `readyDays` to `[1,2,3,4,5,6,7]`. Run `npm test` and `npm run check`. Expected: PASS, and seven days `OK`.
 - [ ] **Step 6:** Read every typed exercise again as a learner and try to write a correct answer that is not listed. Add each one found.
