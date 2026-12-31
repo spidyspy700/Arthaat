@@ -211,3 +211,8 @@ main .hour [lang="mr"], p.lead[lang="mr"] { font-size: 18px; line-height: 1.7; }
 .verdict span { font-size: 15.5px; color: var(--quiet); }
 .verdict--yes span { color: var(--good); font-weight: 600; }
 .verdict--look span { padding: 1px 10px 2px; background: var(--tint); color: var(--ink); font-weight: 600; }
+
+/* one clear way on: what comes next, one button, and quiet links for anything else */
+.next__what { margin-bottom: 12px; font: 400 21px/1.35 var(--book); }
+.next__else { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 12px; }
+.next__else .link { padding: 0; color: var(--quiet); }

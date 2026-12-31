@@ -2,10 +2,10 @@
 // Our own drawings; nothing is traced from a textbook.
 // Classes: l line, h thin hatching, k solid ink, p paper, s strong tint, t pale tint.
 
-const range = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
-const limb = (d, w, cls) => `<path class="limb" stroke-width="${w + 3}" d="${d}"/><path class="limb limb--${cls}" stroke-width="${w}" d="${d}"/>`;
+export const range = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
+export const limb = (d, w, cls) => `<path class="limb" stroke-width="${w + 3}" d="${d}"/><path class="limb limb--${cls}" stroke-width="${w}" d="${d}"/>`;
 const hatch = (x, y, n, step, dx, dy) => `<path class="h" d="${range(n, (i) => `M${x + i * step} ${y + (i % 3) * 2}l${dx} ${dy + (i % 2) * 3}`)}"/>`;
-const at = (x, y, body, scale = 1, flip = false) => `<g transform="translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale})">${body}</g>`;
+export const at = (x, y, body, scale = 1, flip = false) => `<g transform="translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale})">${body}</g>`;
 
 // A dry brush: strokes of different lengths, so that both ends are ragged.
 export const brush = (x, y, w, rows, gap = 17) => `<g class="brush">${range(rows, (i) => {
@@ -15,7 +15,7 @@ export const brush = (x, y, w, rows, gap = 17) => `<g class="brush">${range(rows
 
 /* ---------- people: feet at 0,0, about 100 tall, facing right ---------- */
 const face = '<path class="p l" d="M-5-93C-4-100 6-100 7-92l0 3 3 4-3 1 0 3c0 4-3 5-6 4l0 5-6 0 0-8Z"/>';
-const heads = {
+export const heads = {
   short: `${face}<path class="k" d="M8-92c1-8-5-12-10-10-7 1-9 9-6 17l3 3 1-7 2 0 1-4c4 1 7 0 9 1Z"/>`,
   braid: `${face}<path class="k" d="M8-92c1-8-6-12-11-10-7 2-8 10-6 18l5 3 2-9c3-1 7-1 10-2Z"/><path class="braid" d="M-7-85c-4 9-4 19-1 30"/><path class="s l" d="m-10-55 5 0-2 7Z"/>`,
   bun: `${face}<path class="k" d="M8-93c-1-7-7-9-11-8-6 1-8 8-6 15l4 4 3-9c4-1 7-1 10-2Z"/><circle class="k" cx="-10" cy="-86" r="5"/><path class="h" d="M1-89h7"/><circle class="h" cx="4" cy="-88" r="2.6"/>`,
@@ -28,33 +28,36 @@ export const people = {
   aaji: (arm) => `<path class="k" d="M-8-3h7l4 3h-11ZM3-3h7l4 3H3Z"/><path class="s l" d="M-7-74c5-3 10-2 13 2 3 8 2 15 4 22l5 47H-13l3-46c-1-9 0-19 3-25Z"/><path class="border" d="M-12-7H14"/><path class="h" d="M-6-46l-3 34M0-46v36M5-44l5 34"/><path class="p l" d="M-7-74l9-1 8 20-4 4c-6-6-11-14-13-23Z"/>${heads.bun}<path class="t l" d="M-8-73c-5 8-7 22-5 38l5-2c-1-13 0-24 4-34Z"/>${limb(arm, 4, 'p')}`,
   aajoba: (arm) => `${limb('M-3-30L-5-3', 5, 'p')}${limb('M4-30L6-3', 5, 'p')}${shoes}<path class="p l" d="M-9-48H9l4 32c-3 4-7 2-9-2-3 5-9 6-15 2Z"/><path class="h" d="M-4-44l-3 24M1-44v22M6-44l3 24"/><path class="p l" d="M-7-74c5-3 10-2 13 1 3 9 3 18 3 28H-10c-1-10 0-21 3-29Z"/><path class="k" d="M-7-74c3-2 5-2 7-2l-2 31h-8c-1-10 0-21 3-29ZM7-73l-2 28h4c0-10 0-20-2-28Z"/>${heads.topi}${limb(arm, 4, 'p')}`,
 };
-const seatedStudent = `${limb('M-2-6L24-7L24 21', 7, 'k')}<path class="k" d="M20 20h7l6 4H20Z"/><path class="p l" d="M-7-40c5-3 11-2 14 1 2 11 2 22 1 35H-9c-1-13-1-25 2-36Z"/><path class="h" d="M-4-16l3 9M5-26l-2 8"/><g transform="translate(0 34)">${heads.braid}</g>${limb('M-1-33L5-16L20-20', 4.5, 'p')}`;
+export const seatedStudent = `${limb('M-2-6L24-7L24 21', 7, 'k')}<path class="k" d="M20 20h7l6 4H20Z"/><path class="p l" d="M-7-40c5-3 11-2 14 1 2 11 2 22 1 35H-9c-1-13-1-25 2-36Z"/><path class="h" d="M-4-16l3 9M5-26l-2 8"/><g transform="translate(0 34)">${heads.braid}</g>${limb('M-1-33L5-16L20-20', 4.5, 'p')}`;
 const seatedAaji = `<path class="s l" d="M-7-40c5-3 11-2 14 2 2 10 2 18 3 25l15 1c5 1 6 6 5 31l-15 1-1-17-23-1c-3-15-2-31 2-42Z"/><path class="border" d="M15 15h14"/><path class="h" d="M-5-10l16 3M2-20l2 9M22-6l1 19"/><path class="p l" d="M-7-40l9-1 7 17-4 4c-6-5-10-12-12-20Z"/><path class="k" d="M17 20h8l5 4H17Z"/><g transform="translate(0 34)">${heads.bun}</g>${limb('M-1-33L6-18L22-27', 4, 'p')}`;
 
 /* ---------- places ---------- */
 const hills = (y) => `<path class="p l" d="M0 ${y}c30-6 52-14 70-30l14-22 58-3 12 20c22 14 50 26 84 28 26-10 48-28 60-52l12-20 92-4 14 26c18 24 48 42 84 48 40 6 90 10 140 9"/><path class="h" d="${range(9, (i) => `M${92 + i * 6} ${y - 46 + (i % 3) * 3}l-${10 - i} ${18 + (i % 4) * 4}`)}${range(14, (i) => `M${316 + i * 7} ${y - 76 + (i % 3) * 4}l${i * 1.4 - 9} ${24 + (i % 4) * 5}`)}"/>`;
-const fort = (x, y) => `<path class="p l" d="M${x} ${y}v-13h6v4h6v-4h6v4h8v-10h6v4h6v-4h6v10h8v-4h6v4h6v-4h6v13Z"/><path class="l" d="M${x + 35} ${y - 19}v-19"/><path class="s l" d="M${x + 35} ${y - 38}l15 4-15 6Z"/>`;
-const birds = (x, y) => `<path class="h" d="M${x} ${y}q5-6 9 0q5-6 10 0M${x + 26} ${y - 12}q4-5 7 0q4-5 8 0M${x + 34} ${y + 7}q4-5 7 0q4-5 8 0"/>`;
+export const fort = (x, y) => `<path class="p l" d="M${x} ${y}v-13h6v4h6v-4h6v4h8v-10h6v4h6v-4h6v10h8v-4h6v4h6v-4h6v13Z"/><path class="l" d="M${x + 35} ${y - 19}v-19"/><path class="s l" d="M${x + 35} ${y - 38}l15 4-15 6Z"/>`;
+export const birds = (x, y) => `<path class="h" d="M${x} ${y}q5-6 9 0q5-6 10 0M${x + 26} ${y - 12}q4-5 7 0q4-5 8 0M${x + 34} ${y + 7}q4-5 7 0q4-5 8 0"/>`;
 const ground = (y, w = 640) => `<path class="l" d="M0 ${y}H${w}"/><path class="h" d="${range(26, (i) => `M${8 + i * 25} ${y + 5 + (i % 4) * 4}h${7 + (i % 3) * 7}`)}"/>`;
-const bus = (x, y) => at(x, y, `<path class="p l" d="M0-10v-46c0-6 4-10 10-10H140c8 0 11 4 13 12l5 24v20Z"/><path class="s l" d="M0-34h157l1 4v20H0Z"/><path class="l" d="M0-26h158"/><path class="t l" d="M8-58h22v20H8ZM35-58h22v20H35ZM62-58h22v20H62ZM89-58h22v20H89ZM118-58h21c4 0 6 3 7 7l2 13h-30Z"/><path class="h" d="M12-42l12-14M39-42l12-14M66-42l12-14M93-42l12-14M122-42l12-14M4-70h120M10-70v4M60-70v4M116-70v4"/><circle class="k" cx="30" cy="-10" r="11"/><circle class="p" cx="30" cy="-10" r="4.5"/><circle class="k" cx="124" cy="-10" r="11"/><circle class="p" cx="124" cy="-10" r="4.5"/>`);
+export const bus = (x, y) => at(x, y, `<path class="p l" d="M0-10v-46c0-6 4-10 10-10H140c8 0 11 4 13 12l5 24v20Z"/><path class="s l" d="M0-34h157l1 4v20H0Z"/><path class="l" d="M0-26h158"/><path class="t l" d="M8-58h22v20H8ZM35-58h22v20H35ZM62-58h22v20H62ZM89-58h22v20H89ZM118-58h21c4 0 6 3 7 7l2 13h-30Z"/><path class="h" d="M12-42l12-14M39-42l12-14M66-42l12-14M93-42l12-14M122-42l12-14M4-70h120M10-70v4M60-70v4M116-70v4"/><circle class="k" cx="30" cy="-10" r="11"/><circle class="p" cx="30" cy="-10" r="4.5"/><circle class="k" cx="124" cy="-10" r="11"/><circle class="p" cx="124" cy="-10" r="4.5"/>`);
 const leaves = (spots) => `<path class="k" d="${spots.map(([x, y], i) => `M${x} ${y}q${i % 2 ? 6 : -6}-6 ${i % 2 ? 11 : -11} 0q${i % 2 ? -5 : 5} 5 ${i % 2 ? -11 : 11} 0Z`).join('')}"/>`;
-const bubble = (x, y, text, flip) => `<path class="p l" d="M${x} ${y}h34v26h-${flip ? 8 : 20}l${flip ? 2 : -8} 9-${flip ? 11 : 1}-9h-${flip ? 17 : 5}Z"/><text x="${x + 17}" y="${y + 19.5}">${text}</text>`;
-const board = (x, y, w, text) => `<path class="l" d="M${x + 10} ${y + 22}v52M${x + w - 10} ${y + 22}v52"/><path class="s l" d="M${x} ${y}h${w}v25h-${w}Z"/><text x="${x + w / 2}" y="${y + 18.5}">${text}</text>`;
+export const bubble = (x, y, text, flip) => `<path class="p l" d="M${x} ${y}h34v26h-${flip ? 8 : 20}l${flip ? 2 : -8} 9-${flip ? 11 : 1}-9h-${flip ? 17 : 5}Z"/><text x="${x + 17}" y="${y + 19.5}">${text}</text>`;
+export const board = (x, y, w, text) => `<path class="l" d="M${x + 10} ${y + 22}v52M${x + w - 10} ${y + 22}v52"/><path class="s l" d="M${x} ${y}h${w}v25h-${w}Z"/><text x="${x + w / 2}" y="${y + 18.5}">${text}</text>`;
 
 const palm = (x, y, lean) => `<path class="p l" d="M${x} ${y}c${lean * 0.2}-40 ${lean * 0.5}-80 ${lean}-112l7 2c${-lean * 0.4} 34 ${-lean * 0.6} 74 ${-lean * 0.7} 110Z"/><path class="h" d="${range(8, (i) => `M${x + 1 + lean * (0.05 + i * 0.1)} ${y - 12 - i * 12}l7 2`)}"/><path class="s l" d="M${x + lean + 3} ${y - 111}c-14-16-32-16-44-2 16-4 30-2 44 2ZM${x + lean + 3} ${y - 111}c14-16 32-16 44-2-16-4-30-2-44 2ZM${x + lean + 3} ${y - 111}c-6-18-20-28-34-26 12 6 24 14 34 26ZM${x + lean + 3} ${y - 111}c6-18 20-28 34-26-12 6-24 14-34 26ZM${x + lean + 3} ${y - 111}c-18-4-32 4-36 20 12-10 24-16 36-20ZM${x + lean + 3} ${y - 111}c18-4 32 4 36 20-12-10-24-16-36-20Z"/><circle class="k" cx="${x + lean}" cy="${y - 106}" r="4"/><circle class="k" cx="${x + lean + 8}" cy="${y - 106}" r="4"/>`;
 
-export const scenes = {
-  // The start page: talk under the village tree. Marathi goes in, English comes out.
-  paar: { box: '0 14 640 244', name: 'Two people talk over a book on the platform round an old tree, with hills, a fort and a bus behind them', body: `${brush(26, 34, 590, 9, 18)}${birds(520, 40)}${hills(180)}${fort(340, 101)}
-    <path class="l" d="M640 208c-60-8-120-6-170 4-40 8-70 16-96 28"/>${bus(436, 238)}${ground(240)}
-    <path class="p l" d="M150 212c12-22 14-50 8-82l-20-20 8-5 18 15 6-26 9 0 1 28 22-20 7 6-22 26c-4 32-1 58 12 78Z"/><path class="h" d="M166 204c5-22 7-44 5-68M175 206c0-24 0-46 2-66M185 206c-3-20-4-40-2-58"/>
+// The village tree, with a grandmother and a student talking under it.
+export const paarTree = `<path class="p l" d="M150 212c12-22 14-50 8-82l-20-20 8-5 18 15 6-26 9 0 1 28 22-20 7 6-22 26c-4 32-1 58 12 78Z"/><path class="h" d="M166 204c5-22 7-44 5-68M175 206c0-24 0-46 2-66M185 206c-3-20-4-40-2-58"/>
     <path class="p l" d="M62 118c-22-4-30-26-14-40-8-22 12-38 30-32 6-22 38-28 52-14 14-18 46-18 58 0 20-12 46-2 48 18 22 0 34 22 22 38 14 14 2 34-18 32-10 14-34 14-44 2-14 10-30 8-38-4-12 12-34 12-44 0-14 12-40 14-52 0Z"/>
     <path class="s" d="M70 116c-14-6-16-18-6-28 14 12 40 10 54-2 14 12 36 12 50 0 16 12 40 12 56-2 12 10 24 10 34 4 2 14-8 24-22 22-10 14-34 14-44 2-14 10-30 8-38-4-12 12-34 12-44 0-14 12-32 14-40 8Z"/>
     ${leaves([[80, 64], [100, 48], [126, 40], [150, 30], [176, 34], [204, 38], [226, 50], [240, 70], [58, 92], [84, 104], [118, 108], [146, 112], [204, 112], [232, 104], [252, 96], [72, 78], [196, 58], [118, 62], [166, 52]])}
     <path class="p l" d="M44 212H296c5 0 5 7 0 7H44c-5 0-5-7 0-7ZM50 219h240v22H50Z"/><path class="h" d="M50 230h240M82 219v11M122 219v11M164 219v11M206 219v11M250 219v11M64 230v11M102 230v11M144 230v11M186 230v11M228 230v11M270 230v11"/>
     ${at(104, 212, seatedAaji, 1.2)}${at(256, 212, seatedStudent, 1.2, true)}
     <path class="p l" d="M208 187l12 4 13-5v12l-13 5-12-4Z"/><path class="h" d="M220 191v12M211 191l6 2M223 193l7-3"/>
-    ${bubble(128, 116, 'अ')}${bubble(196, 116, 'A', true)}` },
+    ${bubble(128, 116, 'अ')}${bubble(196, 116, 'A', true)}`;
+
+export const scenes = {
+  // The start page: talk under the village tree. Marathi goes in, English comes out.
+  paar: { box: '0 14 640 244', name: 'Two people talk over a book on the platform round an old tree, with hills, a fort and a bus behind them', body: `${brush(26, 34, 590, 9, 18)}${birds(520, 40)}${hills(180)}${fort(340, 101)}
+    <path class="l" d="M640 208c-60-8-120-6-170 4-40 8-70 16-96 28"/>${bus(436, 238)}${ground(240)}
+    ${paarTree}` },
 
   // Word order: everyone in the queue has a place.
   queue: { box: '0 0 640 214', name: 'Four people wait in a queue for a bus', body: `${brush(40, 40, 560, 8, 17)}${birds(300, 34)}${at(8, 198, bus(0, 0), 1.45)}${ground(196)}

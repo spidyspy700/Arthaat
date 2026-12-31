@@ -16,6 +16,7 @@
 import { drawing, scene } from '../js/art.js';
 import { mark } from '../js/marking.js';
 import { nextSteps, ownTurn, threeWays } from '../js/chapter-test.js';
+import { nextMilestone } from '../js/story.js';
 import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/progress.js';
 import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
 import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
@@ -441,6 +442,7 @@ function show(id) {
   if (s.lead) main.append(el('p', 'lead', s.lead));
   main.append(...s.body());
   const row = el('div', 'next');
+  if (next) row.append(el('p', 'next__what', next.title === s.title || next.page === s.page && next.page !== 'questions' && !isTest ? 'Next: try it yourself' : `Next: ${next.title}`));
   row.append(button(next ? 'Continue' : 'Finish', 'button', () => {
     if (s.last && !store.done.includes(s.page)) { store.done.push(s.page); save(); }
     if (!next && !revising) finishLesson();
@@ -500,8 +502,8 @@ function drawPane(current) {
   });
   const head = (mr, en) => { const h = inMr('h2', '', mr), note = el('span', '', en); note.lang = 'en'; h.append(note); return h; };
   const scrolled = pane.scrollTop;
-  const home = el('a', 'name', 'Arthaat '); home.href = '../'; home.append(inMr('b', '', 'अर्थात'));
-  pane.replaceChildren(home, el('p', '', `Lesson ${number}: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All lessons'), book);
+  const front = el('a', 'name', 'Arthaat '); front.href = '../'; front.append(inMr('b', '', 'अर्थात'));
+  pane.replaceChildren(front, el('p', '', `Lesson ${number}: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All lessons'), book);
   pane.scrollTop = scrolled;
   $('b', menu).textContent = current === 'revision' ? 'Revision' : `Lesson ${number}: ${lesson.title}`;
   openPane(false);
@@ -511,28 +513,36 @@ menu.onclick = () => openPane(!pane.classList.contains('is-open'));
 pane.onclick = (event) => { if (event.target.closest('[aria-current="step"]')) openPane(false); };
 addEventListener('keydown', (event) => { if (event.key === 'Escape' && pane.classList.contains('is-open')) { openPane(false); menu.focus(); } });
 
-function ending(title, lead, ...rows) {
+// One thing to do next, as the only button. Anything else is a quiet link under it.
+const home = ['Back to the start page', () => { location.href = '../'; }];
+function ending(title, lead, [text, go], ...others) {
   main.replaceChildren(); redraw = null; bar('Finished', lessonSteps, lessonSteps.length); drawPane();
   main.append(el('h1', 'end', title), el('p', 'lead', lead));
-  const row = el('div', 'next pair'); row.append(...rows); main.append(row);
+  const row = el('div', 'next'), quiet = el('p', 'next__else');
+  row.append(button(text, 'button', go)); quiet.append(...others.map(([t, act]) => button(t, 'link', act))); row.append(quiet); main.append(row);
 }
 const open = (id, hash = '') => { location.href = `?lesson=${id}${hash}`; };
+// What the lessons ahead lead to, so that people see why the next one is worth it.
+function aim() {
+  const m = nextMilestone(number);
+  return m ? ` By the end of lesson ${m.lesson}, you can ${m.can[0].toLowerCase()}${m.can.slice(1)}.` : '';
+}
 function finished() {
-  const after = lessons[ids.indexOf(here) + 1];
-  if (isTest) return ending('You’ve reached the end of the chapter', after ? `The next chapter is “${chapters[lesson.chapter][0]}”. You can start it now, or come back tomorrow.` : `The next chapter is “${chapters[lesson.chapter][0]}”. It’s being written, and it will appear on the start page when it’s ready.`,
-    ...(after ? [button(`Go to lesson ${lessonNumber(after.id)}`, 'button', () => open(after.id))] : []),
-    button('Back to the start page', 'button', () => { location.href = '../'; }),
-    button('Take the test again', 'button', () => { Object.assign(store, blank(today), { results: {}, skipRevision: false }); save(); location.hash = 'goal'; }));
-  ending(`Lesson ${number} is done`, after ? `Lesson ${lessonNumber(after.id)}, “${after.title}”, is ready. You can start it now, or come back tomorrow: the site will open with your revision first.` : 'Come back tomorrow and the site will open with your revision. The next lesson isn’t written yet.',
-    ...(after ? [button(`Go to lesson ${lessonNumber(after.id)}`, 'button', () => open(after.id))] : []),
-    button('Try tomorrow’s revision now', 'button', () => { location.hash = 'revision'; }),
-    button('Start this lesson again', 'button', () => { Object.assign(store, blank(today)); save(); location.hash = 'goal'; }));
+  const after = lessons[ids.indexOf(here) + 1], onward = after ? [`Go to lesson ${lessonNumber(after.id)}`, () => open(after.id)] : home, rest = after ? [home] : [];
+  const again = (more = {}) => () => { Object.assign(store, blank(today), more); save(); location.hash = 'goal'; };
+  if (isTest) {
+    const chapter = chapters[lesson.chapter][0];
+    return ending('You’ve reached the end of the chapter', (after ? `The next chapter is “${chapter}”.` : `The next chapter is “${chapter}”. It’s being written, and it will appear on the start page when it’s ready.`) + aim(),
+      onward, ...rest, ['Take the test again', again({ results: {}, skipRevision: false })]);
+  }
+  ending(`Lesson ${number} is done`, (after ? `Next is lesson ${lessonNumber(after.id)}: ${after.title}. Go on now, or come back tomorrow for five minutes of revision first.` : 'The next lesson is being written. Come back tomorrow for five minutes of revision.') + aim(),
+    onward, ...rest, ['Do this lesson again', again()]);
 }
 function revised() {
   const left = Object.values(everyone()).flatMap((p) => p.mistakes), early = Boolean(rehearsal), next = nextUp(ids, stores, today);
-  ending('Revision done', left.length ? `${plural(left.length, 'question')} will come back on ${left.length === 1 ? 'its' : 'their'} next day.` + (early ? ' This was a rehearsal, so tomorrow you’ll still get the real one.' : '') : 'You have no old mistakes left.',
-    ...(!early && ['start', 'continue'].includes(next.kind) ? [button(`Go to lesson ${lessonNumber(next.id)}`, 'button', () => (next.id === here ? (location.hash = store.spot ?? 'goal') : open(next.id)))] : []),
-    button('Back to the lesson', 'button', () => { location.hash = lastPage; }));
+  const onward = !early && ['start', 'continue'].includes(next.kind);
+  ending('Revision done', (left.length ? `${plural(left.length, 'question')} will come back on ${left.length === 1 ? 'its' : 'their'} next day.` + (early ? ' This was a rehearsal, so tomorrow you’ll still get the real one.' : '') : 'You have no old mistakes left.') + (onward ? ` Next is lesson ${lessonNumber(next.id)}: ${lessons.find((l) => l.id === next.id).title}.` : ''),
+    onward ? [`Go to lesson ${lessonNumber(next.id)}`, () => (next.id === here ? (location.hash = store.spot ?? 'goal') : open(next.id))] : home, ...(onward ? [home] : []));
   rehearsal = null;
 }
 

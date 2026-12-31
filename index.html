@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="cover">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,96 +10,131 @@
 <link rel="stylesheet" href="mockups/start.css">
 </head>
 <body>
-<div class="page"><main>
-  <header class="mast"><p>Arthaat <b lang="mr">अर्थात</b></p><span>Say exactly what you mean</span></header>
+<header class="mast"><p>Arthaat <b lang="mr">अर्थात</b></p><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a></header>
 
-  <div class="open">
-    <div class="open__scene" id="scene"></div>
+<main id="main">
+  <section class="film" id="film" hidden aria-label="One day, four thoughts">
+    <a class="film__skip" href="#how">Skip the story</a>
+    <div class="hero" id="opening">
+      <h1>English hasn’t met the real you yet.</h1>
+      <div>
+        <p class="hero__mr" lang="mr">मराठीत तुम्ही सहज हसवता, पटवता आणि मन जिंकता. इंग्रजीतही तसंच बोलता आलं तर?</p>
+        <p class="hero__cue">Scroll through one day to see it happen.</p>
+      </div>
+    </div>
+    <div class="hero hero--end" id="ending">
+      <h2>The thoughts were always yours. In 60 lessons, the words can be too.</h2>
+      <div>
+        <p>Arthaat is a free course in advanced English for Marathi speakers.</p>
+        <p><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a></p>
+        <p class="hero__cue" data-where></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="back" id="back" hidden>
+    <div><h1 id="back-title"></h1><p id="back-text"></p><p><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a></p><p class="hero__cue" id="back-aim"></p><p class="hero__cue"><a class="plainlink" href="#story">Watch the opening story again</a></p></div>
+    <div id="back-scene"></div>
+  </section>
+
+  <section class="how" id="how">
+    <h2>You already have the thought. We’ll help you with the words.</h2>
+    <ol id="ways"></ol>
+  </section>
+
+  <section class="path" id="path">
+    <h2 id="path-title">Where 60 lessons can take you</h2>
+    <p class="path__lead">One lesson takes about half an hour. One a day gets you to the end in two months.</p>
+    <ol id="miles"></ol>
+    <details class="fold"><summary>See all 60 lessons</summary><ol class="toc" id="toc"></ol></details>
+  </section>
+
+  <section class="ask-us">
+    <h2>Good to know</h2>
     <div>
-      <h1>What if you could learn advanced English through Marathi?</h1>
-      <p class="lead" lang="mr">इंग्रजीचे नियम इंग्रजीतच वाचले, की पाठ होतात, पण समजतातच असं नाही. तेच आपल्या भाषेत कुणी समजावलं, की सहज कळतात. इथे कारण मराठीत समजून घ्या आणि सराव इंग्रजीत करा. हे एक उदाहरण पहा.</p>
+      <details class="fold"><summary>Who is it for?</summary><p>Anyone who speaks Marathi, already uses English and wants more from it: students, new graduates and people at work, in any field.</p></details>
+      <details class="fold"><summary>Why Marathi?</summary><p lang="mr">विनोद, आदर, टोमणा, आग्रह: मराठीत यांतला फरक तुम्हाला एका शब्दावरून कळतो. इथे तीच जाण इंग्रजीसाठी वापरली आहे.</p></details>
+      <details class="fold"><summary>What does it cost?</summary><p>Nothing. There’s no sign-up either, and your answers stay on your device.</p></details>
+      <details class="fold"><summary>What if I know some of it already?</summary><p>Every chapter ends with a test, and it’s open from the start. If a chapter feels familiar, <a class="plainlink" href="mockups/lesson.html?lesson=1-4">take its test first</a>.</p></details>
+      <details class="fold"><summary>Which lessons are ready?</summary><p id="ready"></p></details>
     </div>
-    <div class="plate" id="plate"></div>
-    <div class="open__go">
-      <p class="go"><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a><a class="link" href="#about">What is Arthaat?</a></p>
-      <p class="small" id="where">Free, with no sign-up.</p>
-    </div>
-  </div>
+  </section>
 
-  <div id="about"></div>
-  <p class="lead pitch" lang="mr">“अर्थात” हा मराठी भाषिकांसाठी तयार केलेला मोफत ऑनलाइन कोर्स आहे. प्रत्येक धड्याची सुरुवात अशाच एका प्रश्नाने होते. आधी तुम्ही उत्तर निवडता, मग कारण मराठीत समजून घेता आणि सराव इंग्रजीत करता. आधी व्याकरणाचा पाया पक्का होतो. मग तेच तुम्ही ईमेल, इंटरव्ह्यू आणि मीटिंगमध्ये वापरता.</p>
-
-  <div id="gain"></div>
-  <p class="lead">Think it in Marathi, and say it well in English. By the end of the course, you’ll be able to:</p>
-  <ul class="gains" id="gains"></ul>
-
-  <div id="hour"></div>
-  <ol class="hour">
-    <li><b>5 min</b><p>Revision of the last lesson.</p></li>
-    <li><b>15 min</b><p>One grammar topic or one real situation, explained in Marathi and practised in English.</p></li>
-    <li><b>5 min</b><p>A short story that uses it, and eight word partners from it.</p></li>
-    <li><b>5 min</b><p>Your turn: a few sentences of your own.</p></li>
-  </ol>
-
-  <div id="chapters"></div>
-  <ol class="toc" id="toc"></ol>
-
-  <div id="ask"></div>
-  <dl class="facts">
-    <div><dt>Who is it for?</dt><dd>Anyone who speaks Marathi, already uses English and wants more from it: students, new graduates and people at work, in any field.</dd></div>
-    <div><dt>Why Marathi?</dt><dd lang="mr">विनोद, आदर, टोमणा, आग्रह: मराठीत यांतला फरक तुम्हाला एका शब्दावरून कळतो. इथे तीच जाण इंग्रजीसाठी वापरली आहे.</dd></div>
-    <div><dt>How long does it take?</dt><dd>There are 60 lessons of about half an hour each. One lesson a day takes about two months, and you can go at your own pace.</dd></div>
-    <div><dt>What if I know some of it already?</dt><dd>Every chapter ends with a test, and it’s open from the start. If a chapter feels familiar, <a class="plainlink" href="mockups/lesson.html?lesson=1-4">take its test first</a>, and then open only the lessons you need.</dd></div>
-    <div><dt>What does it cost?</dt><dd>Nothing. There’s no sign-up either, and your answers stay on your device.</dd></div>
-    <div><dt>Which lessons are ready?</dt><dd id="ready"></dd></div>
-  </dl>
-
-  <div class="begin">
-    <div><p class="begin__mr" lang="mr">चला, सुरुवात करूया.</p><p id="first"></p></div>
+  <section class="begin">
+    <p class="begin__mr" lang="mr">चला, सुरुवात करूया.</p>
+    <p id="first"></p>
     <a class="button" data-go href="mockups/lesson.html">Start lesson 1</a>
-  </div>
-</main></div>
+  </section>
+</main>
 <script type="module">
 import { drawing, scene } from './js/art.js';
-import { $, challenge, el, inMr, section } from './js/ui.js';
+import { $, el, inMr } from './js/ui.js';
 import { chapters, halves, lessonNumber, lessonRange, lessons } from './js/course.js';
+import { film } from './js/film.js';
 import { localDate } from './js/progress.js';
 import { nextUp, readStore } from './js/shelf.js';
+import { milestones, nextMilestone } from './js/story.js';
 
-const looms = [];
-const redraw = () => looms.forEach((l) => l.redraw());
-addEventListener('resize', redraw);
-document.fonts.ready.then(redraw);
+const ids = lessons.map((l) => l.id), today = localDate();
+let storage = null;
+try { storage = localStorage; } catch { /* blocked: treat as a first visit */ }
+const stores = Object.fromEntries(ids.map((id) => [id, readStore(storage, id, today)])), next = nextUp(ids, stores, today), n = lessonNumber(next.id);
+const page = (id, hash = '') => `mockups/lesson.html?lesson=${id}${hash}`, name = lessons.find((l) => l.id === next.id).title;
+const done = ids.filter((id) => stores[id].finishedOn).length, first = next.kind === 'start' && next.id === ids[0];
 
-$('#scene').append(scene('paar'));
-$('#plate').replaceWith(challenge({
-  mr: 'मीटिंग कधी आहे, ते सांगाल का?', ask: 'शब्द तेच, क्रम वेगळा. बरोबर कोणतं?',
-  options: ['Could you tell me when is the meeting?', 'Could you tell me when the meeting is?'], correct: 1,
-  loom: { mr: ['मीटिंग', 'कधी', 'आहे'], en: ['when', 'the meeting', 'is'], pairs: [[0, 1], [1, 0], [2, 2, true]], pick: 2 },
-  why: 'मराठीत “आहे” शेवटी येतं. इथे “is” सुद्धा शेवटीच येतं: “the meeting is”. कारण “could you” नेच प्रश्न विचारलेला असतो, म्हणून पुढे साध्या वाक्याचा क्रम राहतो.',
-}, (threads) => { looms.push(threads); redraw(); }));
+// One thing to do, said the same way in every button on the page.
+const [go, title, text, hash = ''] = {
+  start: [`Start lesson ${n}`, `Next is lesson ${n}: ${name}`, `Lesson ${n - 1} is done. This one takes about half an hour.`],
+  continue: [`Continue lesson ${n}`, `Carry on with lesson ${n}: ${name}`, 'It opens where you stopped.'],
+  revise: ['Start today’s revision', 'First, five minutes to make it stick', `A quick look back at lesson ${n}, so that you don’t lose what you’ve learned. Then you can go on.`, '#revision'],
+  mistakes: ['Start today’s revision', 'First, a few questions from earlier', 'Try them once more. Then you can go on.', '#revision-mistakes'],
+  again: [`Open lesson ${n} again`, 'You’ve finished every lesson that’s ready', 'The next one is being written. It will appear here when it’s done.'],
+}[next.kind];
+for (const b of document.querySelectorAll('[data-go]')) { b.textContent = go; b.href = page(next.id, hash); }
+$('[data-where]').textContent = first ? 'No sign-up. The first lesson takes about half an hour.' : text;
+$('#first').textContent = first ? `Lesson 1 is “${lessons[0].title}”: where each word goes, and why.` : text;
 
-const heads = { about: ['“अर्थात” म्हणजे काय?', 'What is Arthaat?'], gain: ['तुम्हाला काय मिळेल?', 'What you’ll gain'], hour: ['रोजचा अर्धा तास', 'Your half hour'], chapters: ['अनुक्रमणिका', 'What the course covers'], ask: ['तुमचे प्रश्न', 'Your questions'] };
-for (const [id, [mr, en]] of Object.entries(heads)) $(`#${id}`).append(section(mr, en));
-
-// What people gain, each shown as a thought in Marathi and the English it becomes.
-const gains = [
-  { art: 'fork', can: 'Choose the right tense, and know why', mr: 'आम्ही तीन वर्षांपासून पुण्यात राहतोय.', en: 'We’ve been living in Pune for three years.' },
-  { art: 'envelope', can: 'Write emails that get a quick answer', mr: 'रिपोर्टला अजून दोन दिवस मिळतील का? आकडे पुन्हा तपासायचे आहेत.', en: 'Could I have two more days for the report? I’d like to check the figures again.' },
-  { art: 'chair', can: 'Give interview answers that people remember', mr: 'त्या प्रोजेक्टमुळे मी कामाचं नियोजन शिकले, आणि आम्ही एक आठवडा आधी काम संपवलं.', en: 'That project taught me to plan my work, and we finished a week early.' },
-  { art: 'bubble', can: 'Disagree politely', mr: 'कल्पना छान आहे, पण खर्चाची काळजी वाटते.', en: 'I like the idea, but I’m worried about the cost.' },
-  { art: 'lens', can: 'Understand what people say in serials and songs', heard: true, mr: 'शब्दशः अर्थ “पाय मोड”. खरा अर्थ “तुला शुभेच्छा!”', en: '“Break a leg!”' },
-  { art: 'cards', can: 'Be brief, and funny when it suits', mr: 'या मीटिंगऐवजी एक ईमेल पुरला असता. तोही छोटा.', en: 'That meeting could have been an email. A short one.' },
-];
-for (const g of gains) {
-  const li = el('li'), t = el('div');
-  const lines = [inMr('p', '', g.mr), el('p', 'gains__en', g.en)];
-  t.append(el('h3', '', g.can), ...(g.heard ? lines.reverse() : lines)); // in a serial, the English comes first
-  li.append(drawing(g.art), t);
-  $('#gains').append(li);
+addEventListener('hashchange', () => { if (location.hash === '#story') location.reload(); });
+// New visitors get the story. Everyone else goes straight to what comes next.
+if (first || location.hash === '#story') {
+  $('#film').hidden = false;
+  const draw = film($('#film'), $('#opening'), $('#ending'));
+  document.fonts.ready.then(draw);
+} else {
+  const aim = nextMilestone(done);
+  $('#back').hidden = false;
+  $('#back-title').textContent = title; $('#back-text').textContent = text;
+  $('#back-aim').textContent = `By the end of lesson ${aim.lesson}, you can ${aim.can[0].toLowerCase()}${aim.can.slice(1)}.`;
+  $('#path-title').textContent = 'You’re on your way';
+  fetch(`lessons/${next.id}.json`).then((r) => r.json()).then((l) => $('#back-scene').append(scene(l.goal.scene)));
 }
+new IntersectionObserver(([e]) => document.body.classList.toggle('is-past', !e.isIntersecting && e.boundingClientRect.top < 0)).observe($('#film').hidden ? $('#back') : $('#film'));
 
-const page = (id, hash = '') => `mockups/lesson.html?lesson=${id}${hash}`;
+for (const [art, en, mr] of [
+  ['lens', 'See why, in Marathi', 'प्रत्येक नियमामागचं कारण आपल्या भाषेत. कारण कळलं, की पाठांतर लागत नाही.'],
+  ['bubble', 'Say it in English', 'विचार मराठीत, वाक्य इंग्रजीत. प्रत्येक धड्यात तुम्ही स्वतः बोलता आणि लिहिता.'],
+  ['cards', 'Keep it', 'दुसऱ्या दिवशी पाच मिनिटं उजळणी. म्हणून शिकलेलं विसरत नाही.'],
+]) { const li = el('li'); li.append(drawing(art), el('h3', '', en), inMr('p', '', mr)); $('#ways').append(li); }
+
+milestones.forEach((m) => {
+  const li = el('li', done >= m.lesson ? 'is-done' : ''), t = el('div');
+  t.append(el('p', 'mile__at', done >= m.lesson ? `Lesson ${m.lesson}, done` : `By lesson ${m.lesson}`), el('h3', '', m.can));
+  li.append(drawing(m.art), el('i', 'mile__knot'), t); $('#miles').append(li);
+});
+// The same thread runs on through the milestones, and follows the reader down the page.
+const miles = $('#miles'), cord = el('div', 'path__cord'); miles.before(cord);
+const cordFor = () => {
+  const box = cord.getBoundingClientRect(), dots = [...miles.querySelectorAll('.mile__knot')].map((k) => { const r = k.getBoundingClientRect(); return [r.left + r.width / 2 - box.left, r.top + r.height / 2 - box.top]; });
+  let d = `M${dots[0][0]} -30`, [px, py] = [dots[0][0], -30];
+  dots.forEach(([x, y], i) => { const swing = (box.width > 700 ? 90 : 12) * (i % 2 ? 1 : -1), h = y - py; d += `C${px + swing} ${py + h * 0.35} ${x + swing} ${py + h * 0.65} ${x} ${y}`; [px, py] = [x, y]; });
+  const svg = `<svg width="${box.width}" height="${miles.offsetHeight + 30}"><path d="${d}"/></svg>`;
+  cord.innerHTML = `<div>${svg}</div><div>${svg}</div>`;
+  from = miles.getBoundingClientRect().top + scrollY; long = miles.offsetHeight + 30; follow();
+};
+let from = 0, long = 0;
+const follow = () => { const h = Math.max(0, Math.min(long, scrollY + innerHeight * 0.62 - from)); if (cord.lastChild) cord.lastChild.style.clipPath = `inset(0 -20px ${long - h}px -20px)`; };
+addEventListener('scroll', follow, { passive: true }); addEventListener('resize', cordFor); document.fonts.ready.then(cordFor);
+
 chapters.forEach(([title, , does, mr], i) => {
   const half = halves.find(([, , from]) => from === i + 1);
   if (half) { const row = el('li', 'toc__half'); row.append(el('h3', '', half[0]), inMr('p', '', half[1])); $('#toc').append(row); }
@@ -113,24 +148,7 @@ chapters.forEach(([title, , does, mr], i) => {
   }
   $('#toc').append(li);
 });
-
 $('#ready').textContent = `${lessons.length === 1 ? 'Lesson 1 is' : `Lessons 1 ${lessons.length === 2 ? 'and' : 'to'} ${lessons.length} are`} ready now. The others are being written, and each will appear here when it’s done.`;
-
-// Someone who has been here before goes straight to what comes next.
-const ids = lessons.map((l) => l.id), today = localDate();
-let storage = null;
-try { storage = localStorage; } catch { /* blocked: treat as a first visit */ }
-const stores = Object.fromEntries(ids.map((id) => [id, readStore(storage, id, today)])), next = nextUp(ids, stores, today), n = lessonNumber(next.id);
-const [go, where, hash = ''] = {
-  start: [`Start lesson ${n}`, next.id === ids[0] ? 'Free, with no sign-up.' : `Lesson ${n - 1} is done. This one takes about half an hour.`],
-  continue: [`Continue lesson ${n}`, 'It opens where you stopped.'],
-  revise: ['Start today’s revision', `Five minutes on lesson ${n}.`, '#revision'],
-  mistakes: ['Start today’s revision', 'A few questions you missed earlier are back, so you can try them again.', '#revision-mistakes'],
-  again: [`Open lesson ${n} again`, 'You’ve finished every lesson that’s ready.'],
-}[next.kind];
-$('#where').textContent = where;
-$('#first').textContent = next.kind === 'start' && next.id === ids[0] ? `Lesson 1 is “${lessons[0].title}”: where each word goes, and why. It takes about half an hour.` : where;
-for (const b of document.querySelectorAll('[data-go]')) { b.textContent = go; b.href = page(next.id, hash); }
 </script>
 </body>
 </html>
