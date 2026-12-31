@@ -7,8 +7,6 @@
 <link rel="stylesheet" href="day-1.css">
 </head>
 <body>
-<button id="menu" type="button" aria-expanded="false" aria-controls="steps"><b></b><span>All steps</span></button>
-<nav id="steps" aria-label="Lesson steps"></nav>
 <main tabindex="-1"></main>
 <script type="module">
 // Preview of Day 1. Answers are checked by the app's real marking code; nothing is saved.
@@ -61,9 +59,8 @@ const pages = [
     ] },
 
   { id: 'listener', group: 'The ideas', menu: '“The” is about your listener', title: '“The” depends on your listener, not on you',
-    lead: 'You may know exactly which laptop you mean. That isn’t enough. What matters is whether your listener knows.',
-    bench: { ask: 'Change what your listener knows, then change the word. Watch what they understand.',
-      dials: [['Your listener', 'knows', [['new', 'has heard nothing about it'], ['known', 'discussed it with you this morning']]], ['Your word', 'word', [['a', 'a'], ['the', 'the'], ['none', 'no word']], true]],
+    lead: 'You may know exactly which laptop you mean. That isn’t enough. What matters is whether your listener knows. Change the situation, then the word.',
+    bench: {       dials: [['Your listener', 'knows', [['new', 'has heard nothing about it'], ['known', 'discussed it with you this morning']]], ['Your word:', 'word', [['a', 'a'], ['the', 'the'], ['none', 'no word']], true]],
       start: { knows: 'new', word: 'the' },
       result: ({ knows, word }) => { const [heard, good, why, mr] = laptopHeard[word === 'none' ? 'none' : `${knows} ${word}`]; return { loom: laptop[word], who: 'Your listener replies', heard, good, why, mr }; } },
     saw: 'The laptop never changed. What your listener knew did, and that decided the word. Notice that “the” has no thread: nothing in the Marathi sentence matches it, so it’s easy to forget.',
@@ -71,16 +68,15 @@ const pages = [
     rule: ['Four ways your listener can know', 'Use “the” when at least one of these is true.', [
       ['We hired a designer. The designer starts on Monday.', 'You’ve already mentioned it.', 'आम्ही एक डिझायनर घेतला. तो सोमवारपासून येतोय.'],
       ['Could you close the door?', 'The situation makes it obvious.', 'दार बंद करशील का?'],
-      ['Please check with the principal.', 'There’s only one in your college.', 'प्राचार्यांना विचारून घ्या.'],
+      ['Please check with the principal.', 'Your college has only one.', 'प्राचार्यांना विचारून घ्या.'],
       ['The email you sent last night was clear.', 'The words after it say which one.', 'तू काल रात्री पाठवलेला ईमेल स्पष्ट होता.']]],
     ask: [choose('You’ve just bought a flat. You tell a colleague who had no idea you were looking.', [
       ['I’ve bought a flat.', 'You know which flat, but your colleague doesn’t. So it’s “a”.', true],
       ['I’ve bought the flat.', 'This works only if you had already told them about one particular flat.']])] },
 
   { id: 'only', menu: 'The only one, or one of several?', title: '“The founder” leaves no room for anyone else',
-    lead: 'When a detail follows, such as “of the company”, many people add “the” without thinking. First ask: is there only one, or are there several?',
-    bench: { ask: 'Choose how many people founded the company, then introduce her.',
-      dials: [['Founders', 'count', [['1', '1'], ['2', '2'], ['3', '3'], ['4', '4']]], ['Your word', 'word', [['a', 'a'], ['the', 'the']], true]],
+    lead: 'When a detail follows, such as “of the company”, many people add “the” without thinking. First ask: is there only one, or are there several? Choose the number, then introduce her.',
+    bench: {       dials: [['Founders', 'count', [['1', '1'], ['2', '2'], ['3', '3'], ['4', '4']]], ['Your word:', 'word', [['a', 'a'], ['the', 'the']], true]],
       start: { count: '3', word: 'the' },
       result: ({ count, word }) => {
         const n = Number(count), good = (n === 1) === (word === 'the'), others = ['', 'The other founder', 'The other two', 'The other three'][n - 1];
@@ -99,9 +95,8 @@ const pages = [
       ['Rohan is a member of our group.', 'He’s one of six, so “a” fits.', true]])] },
 
   { id: 'general', menu: 'When you need no word at all', title: 'To talk about all of it, use no word',
-    lead: 'With plurals and things you can’t count, leaving the article out isn’t a mistake. It means “in general”.',
-    bench: { ask: 'Move from the general to the particular.',
-      dials: [['Talk about', 'noun', [['feedback', 'feedback'], ['coffee', 'coffee'], ['engineers', 'engineers']]], ['You mean', 'scope', [['0', 'all of it, in general'], ['1', 'one particular case']]]],
+    lead: 'With plurals and things you can’t count, leaving the article out isn’t a mistake. It means “in general”. Switch between the two and see.',
+    bench: {       dials: [['Talk about', 'noun', [['feedback', 'feedback'], ['coffee', 'coffee'], ['engineers', 'engineers']]], ['You mean:', 'scope', [['0', 'all of it, in general'], ['1', 'one particular case']], true]],
       start: { noun: 'feedback', scope: '0' },
       result: ({ noun, scope }) => { const [line, why, mr] = general[noun][scope]; return { line, who: 'Your listener thinks of', heard: why, mr }; } },
     saw: 'Adding “the” doesn’t make a sentence more formal. It makes it smaller: from all coffee in the world to the coffee in one office.',
@@ -115,12 +110,11 @@ const pages = [
       ['Education changes lives.', 'No article: you mean all of it.', true]])] },
 
   { id: 'few', menu: '“Few” hides a “no”', title: '“Few” has a “नाही” hidden inside', titleMr: 'नाही',
-    lead: '“Few” and “little” look neutral, but English speakers hear a complaint. Add one small “a” and the complaint disappears.',
-    bench: { ask: 'Add and remove “a”. Follow the gold thread.',
-      dials: [['Talk about', 'noun', [['options', 'options'], ['time', 'time']]], ['Before “few” or “little”', 'a', [['no', 'no word'], ['yes', 'a']], true]],
+    lead: '“Few” and “little” look neutral, but English speakers hear a complaint. Add one small “a” and the complaint disappears. Follow the thick thread.',
+    bench: {       dials: [['Talk about', 'noun', [['options', 'options'], ['time', 'time']]], ['Before “few” or “little”:', 'a', [['no', 'no word'], ['yes', 'a']], true]],
       start: { noun: 'options', a: 'no' },
       result: ({ noun, a }) => { const [loom, heard, why, mr] = few[`${noun} ${a}`]; return { loom, who: 'Your manager replies', heard, why, mr }; } },
-    saw: 'Without “a”, the gold thread runs from नाही or नाहीत into “few” or “little”. The word looks positive, but it carries the “no”. With “a”, the “no” is gone.',
+    saw: 'Without “a”, the thick thread runs from नाही or नाहीत into “few” or “little”. The word looks positive, but it carries the “no”. With “a”, the “no” is gone.',
     mr: '“few options” म्हणजे “फारसे पर्याय नाहीत”. “a few options” म्हणजे “काही पर्याय आहेत”. एका a मुळे तक्रारीची माहिती होते.',
     rule: ['The mood depends on the noun', 'With something bad, “few” becomes good news.', [
       ['Few customers complained.', 'Almost none did. Good news.', 'फारशा ग्राहकांनी तक्रार केली नाही.'],
@@ -160,8 +154,7 @@ const $ = (s, root = document) => root.querySelector(s);
 const el = (tag, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
 const inMr = (tag, cls, text) => { const n = el(tag, cls, text); n.lang = 'mr'; return n; };
 const button = (text, cls, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
-const main = $('main'), nav = $('nav'), menu = $('#menu');
-const done = new Set();
+const main = $('main');
 let redraw = null;
 
 /* The threads between the two languages */
@@ -188,35 +181,45 @@ function loom(spec) {
   return box;
 }
 
-function bench(b) {
-  const box = el('section', 'bench'), ask = el('div', 'bench__ask'), dials = el('div', 'dials'), out = el('div');
-  const now = { ...b.start };
-  ask.append(el('h3', '', 'Try it'), el('p', '', b.ask), dials);
-  out.setAttribute('aria-live', 'polite');
-  for (const [label, key, choices, isWord] of b.dials) {
+function stage(b) {
+  const box = el('section', 'stage'), sentence = el('div'), effect = el('div'), now = { ...b.start };
+  effect.setAttribute('aria-live', 'polite');
+  const dials = b.dials.map(([label, key, choices, isWord]) => {
     const field = el('fieldset', `dial${isWord ? ' dial--word' : ''}`), row = el('div');
     field.append(el('legend', '', label), row);
-    for (const [value, text] of choices) {
-      const pick = button(text, '', () => { now[key] = value; draw(); });
-      pick.dataset.value = value; row.append(pick);
-    }
-    field.dataset.key = key; dials.append(field);
-  }
+    field.picks = choices.map(([value, text]) => { const pick = button(text, '', () => { now[key] = value; draw(); }); pick.dataset.value = value; row.append(pick); return pick; });
+    field.key = key;
+    return field;
+  });
   function draw() {
-    dials.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', now[x.closest('fieldset').dataset.key] === x.dataset.value));
-    const r = b.result(now), heard = el('div', 'heard'), left = el('div'), right = el('div');
-    out.replaceChildren();
-    if (r.people) { const p = el('div', 'people'); p.setAttribute('aria-hidden', 'true'); for (let i = 0; i < r.people.n; i++) p.append(el('i', i === 0 ? 'is-her' : r.people.cross ? 'is-cross' : '')); out.append(p); }
-    if (r.loom) out.append(loom(r.loom)); else redraw = null;
-    if (r.line) { const p = el('div', 'loom'), t = el('p', 'loom__row loom__row--en', r.line); t.style.whiteSpace = 'normal'; t.style.textAlign = 'center'; p.append(t); out.append(p); }
-    left.append(el('h3', '', r.who), el('blockquote', '', r.heard));
-    if (r.why) left.append(el('p', r.good === undefined ? '' : `sign sign--${r.good ? 'good' : 'bad'}`, r.why));
-    right.append(el('h3', '', 'In Marathi'), inMr('p', '', r.mr));
-    heard.append(left, right); out.append(heard);
+    dials.forEach((d) => d.picks.forEach((x) => x.setAttribute('aria-pressed', now[d.key] === x.dataset.value)));
+    const r = b.result(now);
+    sentence.replaceChildren(); effect.replaceChildren(); redraw = null;
+    if (r.people) sentence.append(people(r.people));
+    if (r.loom) sentence.append(loom(r.loom));
+    if (r.line) { const p = el('p', 'line'); if (r.line.startsWith('The ')) p.append(el('mark', '', 'The'), r.line.slice(3)); else p.textContent = r.line; sentence.append(p); }
+    const both = el('div', 'effect'), reply = el('div', 'reply'), mean = el('div', 'mean');
+    reply.append(el('p', '', r.who), el('blockquote', '', r.heard));
+    if (r.why) reply.append(el('p', r.good === undefined ? 'plain' : `sign sign--${r.good ? 'good' : 'bad'}`, r.why));
+    mean.append(el('p', '', 'In Marathi'), inMr('p', '', r.mr));
+    both.append(reply, mean); effect.append(both);
     redraw?.();
   }
-  box.append(ask, out);
+  box.append(dials[0], sentence, dials[1], effect);
   return { box, draw };
+}
+
+function people({ n, cross }) {
+  const row = el('div', 'people');
+  row.setAttribute('aria-hidden', 'true');
+  for (let i = 0; i < n; i++) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), path = document.createElementNS(svg.namespaceURI, 'path');
+    svg.setAttribute('viewBox', '0 0 30 42');
+    path.setAttribute('d', 'M15 1a8 8 0 1 1 0 16a8 8 0 0 1 0-16ZM1 42V32a12 12 0 0 1 12-12h4a12 12 0 0 1 12 12v10Z');
+    if (i === 0 || cross) svg.setAttribute('class', i === 0 ? 'is-her' : 'is-cross');
+    svg.append(path); row.append(svg);
+  }
+  return row;
 }
 
 let voice;
@@ -225,24 +228,22 @@ const canSpeak = 'speechSynthesis' in window;
 if (canSpeak) { findVoice(); speechSynthesis.onvoiceschanged = findVoice; }
 const speak = (text) => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); if (voice) u.voice = voice; u.lang = voice?.lang ?? 'en-IN'; u.rate = 0.95; speechSynthesis.speak(u); };
 
-function rule([title, intro, rows]) {
-  const box = el('section', 'rule'), list = el('ul');
+function examples(rows) {
+  const list = el('ul', 'examples');
   for (const [en, note, mr] of rows) {
-    const li = el('li'), left = el('p', 'en', en);
-    left.append(el('span', 'note', note));
-    li.append(left, inMr('p', '', mr));
+    const li = el('li');
+    li.append(el('p', 'en', en), el('p', 'note', note), inMr('p', '', mr));
     if (canSpeak) { const b = button('Listen', 'hear', () => speak(en)); b.setAttribute('aria-label', `Listen: ${en}`); li.append(b); }
     list.append(li);
   }
-  box.append(el('h3', '', title), el('p', '', intro), list);
-  return box;
+  return list;
 }
 
-const words = (label, diff, hide, tag) => { const p = el('p', 'words'); p.append(el('span', 'note', label + ' ')); diff.filter((d) => d.kind !== hide).forEach((d) => p.append(d.kind === 'same' ? d.text : el(tag, '', d.text), ' ')); return p; };
+const words = (label, diff, hide, tag) => { const p = el('p', 'words'); p.append(el('span', '', label + ' ')); diff.filter((d) => d.kind !== hide).forEach((d) => p.append(d.kind === 'same' ? d.text : el(tag, '', d.text), ' ')); return p; };
 
 function question(q) {
   const box = el('section', 'ask');
-  box.append(el('h3', '', q.ask));
+  box.append(el('h2', '', q.ask));
   if (q.quote) box.append(q.quoteMr ? inMr('p', 'quote', q.quote) : el('p', 'quote', q.quote));
   const answer = el('div', 'answer'); answer.setAttribute('role', 'status');
   if (q.type === 'choose') {
@@ -269,7 +270,7 @@ function question(q) {
     answer.replaceChildren();
     if (long) {
       const list = el('ul'); q.checks.forEach((c) => list.append(el('li', '', c)));
-      answer.append(el('h3', '', 'One good answer'), el('p', 'words', q.model), el('h3', '', 'Now check your own'), list);
+      answer.append(el('h2', '', 'One good answer'), el('p', '', q.model), el('h2', '', 'Now check your own'), list);
       return;
     }
     const r = mark(q, input.value);
@@ -282,7 +283,7 @@ function question(q) {
 }
 
 function emailTask(page) {
-  const box = el('section', 'bench'), text = el('div', 'email'), foot = el('div', 'email__foot'), notes = el('div', 'answer');
+  const box = el('section'), text = el('div', 'email'), notes = el('div', 'answer');
   notes.setAttribute('role', 'status');
   const picks = [];
   for (const part of page.email) {
@@ -299,59 +300,66 @@ function emailTask(page) {
     if (wrong.length) { const list = el('ul'); wrong.forEach(([, [, why]]) => list.append(el('li', '', why))); notes.append(list); }
   });
   check.disabled = true;
-  foot.append(check, notes); box.append(text, foot);
+  box.append(text, check, notes);
   return box;
 }
 
+/* Each idea is two short steps: change the sentence yourself, then see the rule in use. */
+const ideas = pages.filter((p) => p.bench);
+const steps = pages.flatMap((p) => {
+  if (!p.bench) return [{ ...p, label: p.menu }];
+  const label = `Idea ${ideas.indexOf(p) + 1} of ${ideas.length}`;
+  return [
+    { id: p.id, label, title: p.title, titleMr: p.titleMr, lead: `${p.lead}`, bench: p.bench, saw: p.saw, mr: p.mr },
+    { id: `${p.id}-in-use`, label, title: p.rule[0], lead: p.rule[1], examples: p.rule[2], ask: p.ask },
+  ];
+});
+
 function show(id) {
-  const at = Math.max(0, pages.findIndex((p) => p.id === id)), page = pages[at];
+  const at = Math.max(0, steps.findIndex((s) => s.id === id)), s = steps[at], next = steps[at + 1];
   main.replaceChildren(); redraw = null;
-  const h = el('h2');
-  if (page.titleMr) { const [before, after] = page.title.split(page.titleMr), mr = inMr('span', '', page.titleMr); h.append(before, mr, after); } else h.textContent = page.title;
+  top(s.label, at);
+  const h = el('h1');
+  if (s.titleMr) { const [before, after] = s.title.split(s.titleMr); h.append(before, inMr('span', '', s.titleMr), after); } else h.textContent = s.title;
   main.append(h);
-  if (page.lead) main.append(el('p', 'lead', page.lead));
-  if (page.bench) { const b = bench(page.bench); main.append(b.box); b.draw(); }
-  if (page.saw) {
-    const pair = el('div', 'pair'), a = el('div'), b = el('div');
-    a.append(el('h3', '', 'What you just saw'), el('p', '', page.saw)); b.append(el('h3', '', 'The same idea in Marathi'), inMr('p', '', page.mr));
-    pair.append(a, b); main.append(pair);
+  if (s.lead) main.append(el('p', 'lead', s.lead));
+  if (s.bench) { const b = stage(s.bench); main.append(b.box); b.draw(); }
+  if (s.saw) {
+    const both = el('div', 'explain'), a = el('div'), b = el('div');
+    a.append(el('h2', '', 'What changed?'), el('p', '', s.saw)); b.append(inMr('h2', '', 'मराठीत समजून घ्या'), inMr('p', '', s.mr));
+    both.append(a, b); main.append(both);
   }
-  if (page.rule) main.append(rule(page.rule));
-  if (page.email) main.append(emailTask(page));
-  if (page.story) { const s = el('div', 'story'); page.story.forEach((t) => s.append(el('p', '', t))); main.append(s); }
-  if (page.asideMr) { const a = el('div', 'aside'); a.append(inMr('h3', '', page.asideMr[0]), inMr('p', '', page.asideMr[1])); main.append(a); }
-  page.ask?.forEach((q) => main.append(question(q)));
-  const next = pages[at + 1], row = el('div', 'next');
-  row.append(button(next ? `Next: ${next.menu}` : 'Finish the preview', 'button', () => { done.add(page.id); if (next) location.hash = next.id; else finish(); }));
+  if (s.examples) main.append(examples(s.examples));
+  if (s.email) main.append(emailTask(s));
+  if (s.story) { const story = el('div', 'story'); s.story.forEach((t) => story.append(el('p', '', t))); main.append(story); }
+  if (s.asideMr) { const a = el('div', 'mean'); a.append(inMr('h2', '', s.asideMr[0]), inMr('p', '', s.asideMr[1])); main.append(a); }
+  s.ask?.forEach((q) => main.append(question(q)));
+  const row = el('div', 'next');
+  row.append(button(next ? 'Continue' : 'Finish', 'button', () => { if (next) location.hash = next.id; else finish(); }));
   main.append(row);
-  drawMenu(page);
+}
+
+function top(label, at) {
+  const row = el('div', 'top'), bar = el('div', 'bar'), fill = el('i');
+  row.append(el('span', '', label));
+  if (at) row.append(button('Back', 'link', () => { location.hash = steps[at - 1].id; if (at === steps.length) show(steps[at - 1].id); }));
+  fill.style.width = `${((at + 1) / (steps.length + 1)) * 100}%`;
+  bar.append(fill); main.append(row, bar);
 }
 
 function finish() {
-  main.replaceChildren(el('h2', '', 'That’s Day 1'), el('p', 'lead', 'In the real app, anything you got wrong would come back tomorrow, then 3 days after that, and then 7 days later.'));
-  const row = el('div', 'next'); row.style.justifyContent = 'flex-start'; row.append(button('Go through it again', 'button', () => { done.clear(); if (location.hash === '#test') show('test'); else location.hash = 'test'; })); main.append(row);
-  drawMenu(); scrollTo(0, 0);
+  main.replaceChildren();
+  top('Finished', steps.length);
+  main.append(el('h1', '', 'That’s Day 1'), el('p', 'lead', 'In the real app, anything you got wrong would come back tomorrow, then 3 days after that, and then 7 days later.'));
+  const row = el('div', 'next'); row.append(button('Go through it again', 'button', () => { location.hash = steps[0].id; })); main.append(row);
+  scrollTo(0, 0);
 }
 
-function drawMenu(page) {
-  nav.replaceChildren(el('h1', '', 'Roj English'), el('p', '', 'Day 1: a, an, the, or nothing?'));
-  let list;
-  for (const p of pages) {
-    if (p.group) { list = el('ol'); nav.append(el('h2', '', p.group), list); }
-    const li = el('li', done.has(p.id) ? 'is-done' : ''), a = el('a');
-    a.href = `#${p.id}`; if (p === page) a.setAttribute('aria-current', 'page');
-    a.append(el('i'), el('span', '', p.menu)); li.append(a); list.append(li);
-  }
-  $('b', menu).textContent = page ? page.menu : 'Finished';
-  nav.classList.remove('is-open'); menu.setAttribute('aria-expanded', 'false');
-}
-
-menu.onclick = () => menu.setAttribute('aria-expanded', nav.classList.toggle('is-open'));
 addEventListener('hashchange', () => { show(location.hash.slice(1)); scrollTo(0, 0); main.focus({ preventScroll: true }); });
 addEventListener('resize', () => redraw?.());
 show(location.hash.slice(1));
 document.fonts.ready.then(() => redraw?.());
-Object.assign(window, { pages });
+Object.assign(window, { steps }); // for checking the preview
 </script>
 </body>
 </html>

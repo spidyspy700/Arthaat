@@ -12,7 +12,6 @@ const TYPES = {
   '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
-  '.woff': 'font/woff',
 };
 
 function resolveFile(root, url) {
