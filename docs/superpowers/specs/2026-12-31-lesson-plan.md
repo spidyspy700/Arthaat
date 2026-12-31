@@ -109,6 +109,7 @@ About 30 minutes, the length the user approved.
     then the threads and the Marathi reason. New sentences, not used later in the lesson. Why: curiosity needs a specific gap in something we half know
     ([Golman and Loewenstein](https://www.cmu.edu/dietrich/sds/docs/golman/golman_loewenstein_curiosity.pdf)), and guessing before being taught helps memory even when the guess is wrong
     ([Richland, Kornell and Kao](https://learninglab.uchicago.edu/Pre-Testing_files/RichlandKornellKao.pdf)).
+16. **Marathi is the help, never the fault.** The core idea is learning English through Marathi, so the opening says that plainly. Never present Marathi as something hiding in, or spoiling, a learner's English *(user, 2026-12-31, about "There's a little Marathi in your English")*.
 
 ## 7. Every grammar lesson
 

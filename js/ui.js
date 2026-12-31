@@ -45,7 +45,7 @@ export function challenge({ mr, ask = 'हे इंग्रजीत कसं
       const good = i === correct, threads = loom(spec);
       [...list.children].forEach((b, k) => { b.disabled = true; if (k === correct) b.classList.add('is-right'); });
       if (!good) pick.classList.add('is-wrong');
-      answer.append(el('p', `sign sign--${good ? 'good' : 'bad'}`, good ? 'Correct. The other one has Marathi hiding in it.' : 'This one has Marathi hiding in it. Even fluent speakers say it.'), threads, inMr('p', '', why));
+      answer.append(el('p', `sign sign--${good ? 'good' : 'bad'}`, good ? 'Correct. Marathi shows you why:' : 'Not quite, though even fluent speakers say this. Marathi shows you why:'), threads, inMr('p', '', why));
       onOpen(threads);
     });
     pick.append(inMr('span', '', `${'अआ'[i]})`), el('span', '', text));
