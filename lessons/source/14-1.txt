@@ -9,7 +9,7 @@ hookwhy "परत" साठी एकच शब्द पुरतो: **"agai
 b The water will be off on Friday from ten to four. | The news, with nothing standing in front of it. | 10-1
 b Please fill your buckets tonight. | What to do, in five words.
 b The plumber has promised to finish on time. | "Promised" does the work of "has told us that he definitely will".
-b We've believed him before. | Four words: a warning and a smile. | 2-3
+b We've believed him before. | Four words: a warning and a smile. | 2-4
 
 = cut | Take the packing off | वेष्टण काढून टाका | because of | clip | Cutting the packing
 m पावसामुळे आम्हाला उशीर झाला. | We're late because of the rain. | -मुळे is one small ending. **"Because of"** is nearly as small.

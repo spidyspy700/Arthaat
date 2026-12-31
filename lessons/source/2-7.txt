@@ -1,141 +1,189 @@
-title Telling a story | गोष्ट सांगताना
-scene terrace
+title The future: four ways to say it | भविष्यकाळ
+scene busstand
 order new
-lead On the terrace in the evening, someone asks about your school days. You swam every day then, but not now. How would you say it?
-hook मी रोज पोहायला जायचो. | *I used to go swimming every day. | I was going swimming every day.
-hookloom मी;रोज;पोहायला;जायचो > I;used to go;swimming;every day > 0-0 1-3 2-2 3-1! ^1
-hookwhy "जायचो" म्हणजे **पूर्वी सवय होती, आता नाही**. इंग्रजीत हे काम **"used to"** करतं. "I was going" म्हणजे त्या वेळी जात होतो, इतकंच.
+tense continuous:present, simple:future, continuous:future, perfect:future
+lead You're at the bus stand with a friend whose hands are full of bags. Their phone rings. How would you offer to answer it?
+hook फोन वाजतोय. मी घेतो! | *The phone's ringing. I'll get it! | The phone's ringing. I get it!
+hookloom फोन वाजतोय;मी;घेतो > The phone's ringing;I'll;get it > 0-0 1-1 2-2! 2-1! ^1
+hookwhy मराठीत "घेतो" म्हटलं, की पुरेसं आहे. इंग्रजीत हे आत्ताच ठरवलं, हे **"I'll" मुळे कळतं**. नुसतं "I get it" म्हणजे **"मला समजलं"**!
 
-= usedto | True then, not now: "used to" | पूर्वी, आता नाही: "used to" | used to live | flag | True then, not now
-m पूर्वी आम्ही इथे राहायचो. | We used to live here.
-l पूर्वी;आम्ही;इथे;राहायचो > We;used to live;here > 0-1 1-0 2-2 3-1! ^1
-u राहायचो, जायचो, खेळायचो: मराठीत क्रियेचं रूपच सांगतं, की ही **जुनी सवय** आहे. इंग्रजीत त्यासाठी क्रियेच्या आधी वेगळे शब्द येतात: used to live. माणूस कोणीही असो, "used to" बदलत नाही.
-v Use **"used to"** for an old habit or an old fact that has changed. Once your listener knows that you're in the past, **"would"** can carry the habit on: she would tell us stories. For something that happened only once, use the simple past.
-also "I'm used to it" is a different thing: **I'm comfortable with it now**. "I'm used to the noise." | "I'm used to it" वेगळं आहे. त्याचा अर्थ **मला त्याची सवय झालीये**.
-k An old habit that's over? Used to, and the short form: used to live. | जुनी सवय, आता नाही? "used to" आणि साधं रूप: used to live.
-g We used to live here, and every summer my grandmother would tell us stories. | and every summer my grandmother would tell us stories | We're already in the past, so **"would"** can carry on the habit, like सांगायची. | पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गोष्टी सांगायची.
-g We used to live here, and every summer my grandmother would tell us stories on the terrace. | on the terrace | The place comes **last**. It gives your listener a picture. | पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गच्चीवर गोष्टी सांगायची.
-x I am used to play the flute as a child. | I used to play the flute as a child. | "Am used to" means that **you're comfortable with it now**. For an old habit, there's no "am". | मी लहानपणी बासरी वाजवायचो.
-x She use to work in a bank. | She used to work in a bank. | In speech, the "d" disappears. In writing, **keep it: "used to"**. | ती पूर्वी बँकेत काम करायची.
-X I didn't used to like tea. | I didn't use to like tea. | After "didn't", the short form: **"use to"**. They sound the same, so even newspapers get this wrong. | मला पूर्वी चहा आवडायचा नाही.
-c You had a dog when you were small. You don't have one now. What do you say?
-* We used to have a dog. | It was true **then, and it isn't now**.
-- We're used to having a dog. | This says that you have one, and you're **comfortable with it**.
-- We would have a dog. | "Would" is for **repeated actions**. Having a dog is a fact, not an action.
-a इथे पूर्वी एक मोठं झाड असायचं. | There ; used to be ; a big tree ; here. | असायचं is **"used to be"**. And a new thing begins with "there", as in lesson 2.
-f My father use to cycle to school. | My father used to cycle to school. // My father would cycle to school. | The habit is over: **"used to"**, with the "d".
-s मी लहानपणी खूप भांडायचो. | I used to [fight/argue/quarrel] a lot [as a child/when I was a child/when I was little/when I was small/when I was young/in my childhood]. // [As a child/When I was a child/When I was little/When I was small/When I was young/In my childhood], I used to [fight/argue/quarrel] a lot. | भांडायचो is an old habit: **"used to fight"**.
-ok When I was a child, I used to fight a lot.
-no I was fighting a lot as a child. | I use to fight a lot as a child.
+= arranged | Already arranged: "I'm going" | आधीच ठरलेलं: "I'm going" | I'm going | ticket | Already arranged
+m मी उद्या मुंबईला जातोय. | I'm going to Mumbai tomorrow.
+l मी;उद्या;मुंबईला;जातोय > I'm;going;to Mumbai;tomorrow > 0-0 1-3 2-2 3-1! ^1
+u "उद्या जातोय" म्हणजे गोष्ट **आधीच ठरलेली आहे**: तिकीट काढलंय, कोणाला सांगितलंय. इंग्रजीतही तसंच: "I'm going tomorrow". इथे मराठी आणि इंग्रजी **अगदी एकसारखं** चालतं.
+v Use "am", "is" or "are" with "-ing" and **a time in the future** when the thing is **already arranged**: I'm meeting her on Monday.
+also Timetables use the short form: the train **leaves at six** tomorrow. The railway decided it, not you. | वेळापत्रकासाठी साधं रूप: the train **leaves at six** tomorrow.
+k Already arranged? Say "I'm going", even for tomorrow. | आधीच ठरलंय? उद्यासाठीही "I'm going", जसं "जातोय".
+g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch. | and I'm meeting my cousin for lunch | You've **fixed it with your cousin**, so "I'm meeting". | मी उद्या मुंबईला जातोय, आणि बहिणीला जेवायला भेटतोय.
+g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch before my interview at three. | before my interview at three | The exact time comes **last**, as in lesson 1. | मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय.
+x I will going to Pune on Friday. | I'm going to Pune on Friday. | "Will" and "going" are **two different ways**. Don't mix them. | मी शुक्रवारी पुण्याला जातोय.
+x What do you do tonight? | What are you doing tonight? | You're asking about **a plan**, so "are you doing". | आज रात्री काय करतोयस?
+X I will be going to a wedding tomorrow, so I can't come. | I'm going to a wedding tomorrow, so I can't come. | It isn't wrong, but it's **longer than it needs to be**. "I'm going" is clear and natural. | मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही. | better
+c Your friend asks about Saturday. You've already bought the tickets for a play. What do you say?
+* I'm seeing a play on Saturday. | The tickets are bought, so it's **arranged**.
+- I see a play on Saturday. | The short form is for **habits and timetables**.
+- I'll seeing a play on Saturday. | After "I'll" comes the **short form: "see"**. Don't mix the two.
+a आम्ही पुढच्या महिन्यात नवीन घरात रहायला जातोय. | We're ; moving into ; a new flat ; next month. | It's already **arranged**: "we're moving into". | Next month, we're moving into a new flat.
+f Aisha is come for dinner tonight. | Aisha is coming for dinner tonight. // Tonight, Aisha is coming for dinner. // Aisha is coming to dinner tonight. | After "is", the action takes **"-ing"**: "coming".
+s मी सोमवारी डॉक्टरांना भेटतोय. | I'm [seeing/meeting/visiting/going to see] the doctor on Monday. // On Monday, I'm [seeing/meeting/visiting/going to see] the doctor. // I'm going to the doctor on Monday. | You have an appointment, so it's **arranged**: "I'm seeing".
+no I see the doctor on Monday. | I will seeing the doctor on Monday.
 
-= story | Going on, when something happened | चालू होतं, तेवढ्यात काहीतरी झालं | were having dinner | cards | The scene, and the event
-m आम्ही जेवत होतो, तेवढ्यात दिवे गेले. | We were having dinner when the lights went out.
-l आम्ही;जेवत होतो;तेवढ्यात;दिवे;गेले > We;were having dinner;when;the lights;went out > 0-0 1-1! 2-2 3-3 4-4 ^1
-u गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. मराठी आणि इंग्रजी, दोन्हींत त्यांची रूपं वेगळी असतात.
-v Paint the scene with **"was" or "were" and "-ing"**: it was raining, we were having dinner. Then let things happen in the **simple past**: the lights went out, someone knocked. "When" brings in the event.
-k The scene: "was raining". The event: "went out". | चित्र: was raining. घटना: went out.
-g We were having dinner when the lights went out, and somebody screamed. | and somebody screamed | **A second event**, so the simple past again. | आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं.
-g We were having dinner when the lights went out, and somebody screamed because a cat had jumped in through the window. | because a cat had jumped in through the window | The cat came **before the scream**, so "had jumped", as in lesson 9. | आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं, कारण खिडकीतून मांजर आत आलं होतं.
-x When I walked home, I was seeing an old friend. | When I was walking home, I saw an old friend. | Walking is **the scene**. Seeing your friend is **the event**. | मी घरी चालत जात होतो, तेव्हा मला जुना मित्र दिसला.
-x It rained when I woke up, so I went back to sleep. | It was raining when I woke up, so I went back to sleep. | पडत होता: it had already begun, so **"was raining"**. | मी उठलो तेव्हा पाऊस पडत होता, म्हणून मी परत झोपलो.
-X I was working there for two years, and then I left. | I worked there for two years, and then I left. | It's **one finished piece** of your life, not a scene. On a CV, "worked" is stronger too. | मी तिथे दोन वर्षं काम केलं, आणि मग सोडलं.
-c The phone rang in the middle of your bath. How do you tell it?
-* I was having a bath when the phone rang. | The bath is **the scene**, and the phone is **the event**.
-- I had a bath when the phone was ringing. | This sounds as if the phone was **the reason for the bath**.
-- I was having a bath when the phone was ringing. | Then nothing **happens**. The event needs "rang".
-a ती वाचत होती, तेवढ्यात कोणीतरी दार वाजवलं. | She ; was reading ; when ; someone ; knocked. | Reading is **the scene**, and the knock is **the event**.
-f I cut vegetables when I heard the news. | I was cutting vegetables when I heard the news. // When I heard the news, I was cutting vegetables. | The cutting was **going on**: "was cutting".
-s मी झोपलो होतो, तेव्हा तुझा फोन आला. | I was [sleeping/asleep] when you [called/phoned/rang/called me/phoned me/rang me]. // When you [called/phoned/rang/called me/phoned me/rang me], I was [sleeping/asleep]. // I was [sleeping/asleep] when your call came. | The sleep was **going on**: "was sleeping" or "was asleep".
-ok When you called, I was asleep.
-no I slept when you called. | I was sleep when you called.
+= goingto | You mean to, or you see it coming: “going to” | मनात ठरवलंय, किंवा खूण दिसतेय: "going to" | going to learn | bubble | “Going to”
+m या वर्षी मी पोहायला शिकणार आहे. | I'm going to learn to swim this year.
+l या वर्षी;मी;पोहायला;शिकणार आहे > I'm;going to learn;to swim;this year > 0-3 1-0 2-2 3-1! ^1
+u "शिकणार आहे" म्हणजे **मनात ठरवलंय**; क्लास अजून लावलेला नाही. इंग्रजीत "-णार आहे" चं काम बहुतेक वेळा **"going to"** करतं. इथे "going" चा अर्थ "जाणं" असा नाही.
+v Use **"going to"** for something you've **already decided**, even if nothing is booked. Use it too when a sign in front of you shows what's coming: look at those clouds, **it's going to rain**.
+k Decided in your mind, or a sign in front of you? Going to. | मनात ठरवलंय, किंवा समोर खूण दिसतेय? going to.
+g I'm going to learn to swim this year, so I've bought some goggles. | so I've bought some goggles | The goggles are **here now**, so "have bought", as in lesson 8. | या वर्षी मी पोहायला शिकणार आहे, म्हणून मी गॉगल घेतलाय.
+g I'm going to learn to swim this year, so I've bought some goggles, and tomorrow I'm going to look for a pool. | and tomorrow I'm going to look for a pool | **Another plan** in your mind: "going to look". | या वर्षी मी पोहायला शिकणार आहे, म्हणून मी गॉगल घेतलाय, आणि उद्या मी तलाव शोधणार आहे.
+x I going to start a blog. | I'm going to start a blog. | "Going to" can't stand alone. It needs **"am", "is" or "are"**. | मी ब्लॉग सुरू करणार आहे.
+x Look at those clouds! It will rain. | Look at those clouds! It's going to rain. | "Will" is what you believe. Here **you can see the sign**, so "going to" fits better. | ते ढग बघ! पाऊस पडणार आहे. | better
+X Dear Ms Rao, I'm gonna be late tomorrow. | Dear Ms Rao, I'm going to be late tomorrow. | "Gonna" is how "going to" **sounds in fast speech**. In an email, write it in full. | मी उद्या उशिरा येणार आहे. | better
+c You've decided to give up sugar. How do you tell your family?
+* I'm going to give up sugar. | You've **already decided**, so "going to".
+- I'm go to give up sugar. | It's **"going to"**, never "go to".
+- I give up sugar every day. | This is **a habit**, and a sad one.
+a सांभाळ! तो ग्लास पडणार आहे. | Careful! ; That glass ; is ; going to ; fall. | You can **see it coming**: "is going to fall".
+f We are going to painting the kitchen next month. | We are going to paint the kitchen next month. // We're going to paint the kitchen next month. // We're painting the kitchen next month. // We are painting the kitchen next month. | After "going to", the **short form: "paint"**.
+s मी आज लवकर झोपणार आहे. | I'm going to [sleep early/go to bed early/go to sleep early] [today/tonight]. // [Tonight/Today], I'm going to [sleep early/go to bed early/go to sleep early]. // I'm going to bed early [today/tonight]. | You've **already decided**: "going to".
+no I going to sleep early tonight. | I am sleep early today.
 
-+ read | The mango thief | ticket | A hot night, three grandchildren and a ghost.
-p The lights had gone out again, so everyone went up to the terrace. "Tell us a story, Aaji," said Isha.
-p Aaji thought for a moment. "There used to be a ghost in this lane," she began. "When I was nineteen, we had a mango tree behind the house. Every night, a mango would disappear. My mother used to say that it was the ghost."
-p Isha moved closer to her brother.
-p "One night, my father hid behind the well with a stick. The moon was shining, and the dogs were barking. Then he saw it. Something white was climbing our tree."
-p "What did he do?" whispered Isha.
-p "He shouted. The ghost fell out of the tree and ran, and it left one slipper behind."
-p "Did it ever come back?"
-p "The next day," said Aaji. "It had combed its hair. It wanted to talk to my father."
-p The children looked at her. Then, slowly, they all looked at their grandfather, who was eating a mango in the corner.
-p "They were very good mangoes," he said.
-gl a mango would disappear | एक आंबा गायब व्हायचा
-gl behind the well | विहिरीच्या मागे
-gl the dogs were barking | कुत्रे भुंकत होते
-gl It had combed its hair | त्याने केस विंचरले होते
-c Which sentence paints the scene, and doesn't move the story?
-* The dogs were barking. | "Were barking" is **going on in the background**.
-- He shouted. | That's **an event**.
-- The ghost fell out of the tree. | That's **an event** too.
-c How often did a mango disappear?
-* every night | "Every night, a mango **would disappear**" is a habit.
-- only once | "Would" shows that it happened **again and again**.
-- every summer | The story says **"every night"**.
-c Who was the ghost?
-* the children's grandfather | He says that they were **very good mangoes**. How would he know?
-- the children's father | He **isn't in the story** that night.
-- nobody, because Aaji invented it | Then why does Aajoba **remember the taste**?
-j भूत दुसऱ्या दिवशी **केस विंचरून** आजीच्या वडिलांना भेटायला आलं, म्हणजे मागणी घालायला! आणि आजोबा फक्त एवढंच म्हणतात: आंबे फार छान होते. **चोरीची कबुली एका वाक्यात!**
+= decided | Decided right now: "I'll" | आत्ताच ठरवलं: "I'll" | I'll help | badge | Decided right now
+m थांबा, मी मदत करतो. | Wait, I'll help.
+l थांबा;मी;मदत करतो > Wait;I'll;help > 0-0 1-1! 2-2 2-1! ^1
+u "मी मदत करतो" हे रोजच्या सवयीलाही चालतं, आणि आत्ताच्या निर्णयालाही. इंग्रजीत "I help" म्हटलं, की **रोजची सवय** वाटते. म्हणून आत्ताच्या निर्णयाला वेगळा शब्द आहे.
+v Use **"I'll"** for a decision you make **as you speak**, for an offer and for a promise: I'll carry that, I'll call you tonight. "Will" is also for what you believe about the future: it'll be fine. For "no", it's **"won't"**.
+k Offering, promising, deciding right now? I'll. | आत्ताच ठरवलं? मदत? वचन? "I'll".
+g Wait, I'll help you with those bags. | you with those bags | "Help" takes **the person** first, and then **"with"** and the thing. | थांबा, मी तुम्हाला त्या बॅगांसाठी मदत करतो.
+g Wait, I'll help you with those bags as soon as I find my keys. | as soon as I find my keys | After "as soon as", there's **no "will"**, though it's still to come: "I find". | थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो.
+x Don't worry, I tell him tomorrow. | Don't worry, I'll tell him tomorrow. | It's **a promise**, so **"I'll"**. | काळजी करू नकोस, मी त्याला उद्या सांगतो.
+x I'll call you when I will reach home. | I'll call you when I get home. | After "when", **no "will"**. One "will" does the work for the whole sentence. | घरी पोहोचलो, की तुला फोन करतो.
+X I will not be able to come, I think so. | I don't think I'll be able to come. | मला वाटतं comes at the end in Marathi. In English, **"I don't think" goes first**, and then "I'll". | मला येता येणार नाही असं वाटतं.
+hd In serials, "going to" often sounds like "gonna". Understand it, but don't write it.
+hr I'm gonna call her. | "I'm going to call her." | मी तिला फोन करणार आहे.
+hr It'll be fine. | "It will" becomes one quick word. | सगळं ठीक होईल.
+c At a restaurant, the waiter is ready for your order. What do you say?
+* I'll have the masala dosa, please. | You're **deciding now**, so "I'll". This is how people order.
+- I have the masala dosa, please. | This says that **it's already in front of you**.
+- I'm having the masala dosa every day, please. | He asked about **now**, not about your habits.
+a काळजी करू नकोस, मी कोणाला सांगणार नाही. | Don't worry, ; I ; won't ; tell ; anyone. | A promise not to: **"won't"**, and then the short form "tell".
+f The door is locked, but don't worry. I open it. | The door is locked, but don't worry. I'll open it. // The door is locked, but don't worry. I will open it. | It's **an offer**, made right now: **"I'll"**.
+ok The door is locked but don't worry, I'll open it.
+s जागा सापडली, की मी तुला मेसेज करतो. | I'll [message/text] you [as soon as/when/once] I find [a place/a seat/the place/a spot/a room]. // [As soon as/When/Once] I find [a place/a seat/the place/a spot/a room], I'll [message/text] you. // I'll send you a message [as soon as/when/once] I find [a place/a seat/the place]. | A promise: **"I'll"**. After "as soon as", **no "will"**: "I find".
+no I'll message you as soon as I will find a place. | I message you when I find a place.
+
+= later | A moment in the future: “I'll be driving” | त्या वेळी चालू असेल, की झालेलं असेल? | be driving | train | At that moment
+m उद्या दहाला मी गाडी चालवत असेन. | At ten tomorrow, I'll be driving.
+l उद्या दहाला;मी;गाडी चालवत असेन > At ten tomorrow;I'll;be driving > 0-0 1-1 2-2! ^2
+u "चालवत असेन" म्हणजे दहा वाजता ते **चालू असेल**: will be driving. "पोहोचलेलो असेन" म्हणजे तोपर्यंत ते **झालेलं असेल**: will have arrived. मराठीतही दोन्हींत "असेन" येतं, फक्त आधीचं रूप बदलतं.
+v Choose a moment in the future, and stand there: if you're in the middle of it, say **"will be driving"**, and if it's already finished, say **"will have arrived"**. The second one often comes with "by": by noon, by Friday, by the end of the month.
+also After "by the time", there's **no "will"**: by the time you get up, I'll have left. | "By the time" नंतर **"will" नको**: by the time you get up, I'll have left.
+k In the middle of it then? Will be driving. Finished by then? Will have arrived. | त्या वेळी चालू असेल? will be driving. तोपर्यंत झालेलं असेल? will have arrived.
+g At ten tomorrow, I'll be driving, so please don't ring me. | so please don't ring me | At ten, you'll be **in the middle** of the drive. | उद्या दहाला मी गाडी चालवत असेन, म्हणून प्लीज फोन करू नका.
+g At ten tomorrow, I'll be driving, so please don't ring me, but I'll have arrived by noon. | but I'll have arrived by noon | From noon, the drive is **behind you**: "will have arrived". | उद्या दहाला मी गाडी चालवत असेन, म्हणून प्लीज फोन करू नका, पण बारापर्यंत मी पोहोचलेलो असेन.
+x This time next week, we'll relax on a beach. | This time next week, we'll be relaxing on a beach. | It sounds as if you'll **start then**. You'll be in the middle of it. | पुढच्या आठवड्यात या वेळी आम्ही समुद्रकिनारी आराम करत असू. | better
+x By next June, I will completed my degree. | By next June, I will have completed my degree. | "Will" can't go straight to "completed". It needs **"have"**. | पुढच्या जूनपर्यंत माझी पदवी पूर्ण झालेली असेल.
+X By the time you will come, I'll have finished. | By the time you come, I'll have finished. | One "will" is enough. After "by the time", use the **present simple**. | तू येईपर्यंत माझं झालेलं असेल.
+c Your interview is from three to four. A friend plans to ring at half past three. What do you say?
+* I'll be having my interview then. | At half past three, you'll be **in the middle** of it.
+- I'll have had my interview then. | That's true **after four**, not at half past three.
+- I was having my interview then. | "Was" is for **the past**.
+a शुक्रवारपर्यंत त्यांनी रस्ता दुरुस्त केलेला असेल. | They'll ; have repaired ; the road ; by Friday. | By then, it's **finished**: "will have repaired". | By Friday, they'll have repaired the road.
+f Don't come at seven. We will have dinner then. | Don't come at seven. We'll be having dinner then. // Don't come at seven. We will be having dinner then. // Don't come at seven. We'll be eating dinner then. | At seven, you'll be **in the middle** of it: "will be having".
+s दहा वाजेपर्यंत मुलं झोपलेली असतील. | The [children/kids] will [have gone to sleep/be asleep/have fallen asleep/have gone to bed] by ten [o'clock/]. // By ten [o'clock/], the [children/kids] will [have gone to sleep/be asleep/have fallen asleep/have gone to bed]. | तोपर्यंत झोपलेली: "by ten" and **"will have gone"**.
+no The children had gone to sleep by ten.
+
++ read | I'll do it | mic | One wedding, one uncle, and one very useful word.
+p Priya is getting married in December. On Sunday, the whole family meets to divide the work, and her uncle Shyam arrives first.
+p "Who's booking the hall?" asks Priya's mother.
+p "I'll do it," says Shyam Kaka.
+p "And who's talking to the caterers?"
+p "I'll talk to them," he says, and he takes another laddoo.
+p By four o'clock, Shyam Kaka is booking the hall, choosing the band, ordering the flowers and meeting the photographer. Everybody claps. Priya's mother writes his name nine times.
+p Two weeks later, she calls him. "Kaka, what's happening with the hall?"
+p "I'll call them today," he says warmly.
+p "And the band?"
+p "I'll see what I can do."
+p Priya takes the phone. She has learned something about grammar this month. "Kaka," she says, "don't tell me what you'll do. Tell me what you're doing."
+p There's a silence. "Right now?" says Shyam Kaka. "I'm eating a laddoo."
+gl divide the work | कामं वाटून घेणं
+gl the caterers | केटरिंगवाले
+gl he says warmly | तो आपुलकीने म्हणतो
+gl I'll see what I can do | बघतो, काय करता येईल
+c Why does everybody clap on Sunday?
+* He offers to do everything. | "I'll" is **an offer or a promise**, and he makes nine.
+- He has already booked the hall. | Two weeks later, he **still hasn't called them**.
+- He brings laddoos for the family. | He **eats** them.
+c What does Priya mean by "Tell me what you're doing"?
+* She wants to hear about real arrangements. | "I'm meeting them on Monday" would show that it's **arranged**.
+- She wants to know what he's eating. | That's how he **chooses to hear it**.
+- She wants him to speak more politely. | He's **very polite** already.
+c What does "I'll see what I can do" usually promise?
+* Almost nothing | It sounds helpful, but it **promises no action**.
+- A quick result | There's **no time** in it.
+- A clear "no" | It's softer than "no", and it **leaves the door open**.
+j प्रियाला विचारायचं होतं, **लग्नाची कोणती कामं चालू आहेत?** पण "What are you doing?" चा अर्थ "आत्ता काय करतोयस?" असाही होतो. काकांनी **सोयीचा अर्थ घेतला**, आणि खरं उत्तर दिलं: लाडू खातोय!
 
 + words
-w tell a story | गोष्ट सांगणं | सांगणं is "tell" for a story, a joke or a secret. "Say a story" isn't used. | Tell us a story | She tells wonderful stories.
-w go out (lights) | दिवे जाणं | In Marathi, the lights go. In English, they go out. | The lights had gone out | The lights went out at nine.
-w leave something behind | मागे ठेवून जाणं, विसरणं | सोडणं is "leave". "Behind" adds that the thing stayed there without you. | left one slipper behind | I left my umbrella behind.
-w fall out of a tree | झाडावरून पडणं | झाडावरून is "from on the tree". In English, you're in a tree, so you fall out of it. | fell out of the tree | A coconut fell out of the tree.
-w comb your hair | केस विंचरणं | केस are many in Marathi. In English, "hair" is one thing: your hair is long. | combed its hair | His hair is grey now.
-w come back | परत येणं | परत येणं is "come back". "Return back" says it twice. | ever come back | When did you come back?
-w think for a moment | क्षणभर विचार करणं | विचार करणं is one word in English: "think". You don't "do thinking". | thought for a moment | Think for a moment before you reply.
-w move closer to someone | -च्या जवळ सरकणं | "Close" is जवळ, and "closer" is अजून जवळ. It takes "to". | moved closer to her brother | Could you move closer to the screen?
-s काल रात्री दोन तास दिवे गेले होते. | The [lights/power] went out for two hours last night. // Last night, the [lights/power] went out for two hours. // The [lights/power] [were/was] out for two hours last night. // Last night, the [lights/power] [were/was] out for two hours. // There was no [electricity/power/light] for two hours last night. // There was a power cut for two hours last night. | दिवे जाणं is **"go out"**. "Last night" is finished, so there's no "have".
-no The lights were gone two hours yesterday night. | The lights went for two hours yesterday night.
-f Her hairs are very long now. | Her hair is very long now. | All of it together is **"hair"**, and it's one thing: "is".
-c Which sentence is correct?
-* Grandfather told us a funny story. | You **tell** a story.
-- Grandfather said us a funny story. | "Say" doesn't take **a person** straight after it.
-- Grandfather spoke us a funny story. | You speak **a language**, or to a person.
+w get married | लग्न होणं | लग्न होणं is "get married". After it, "to" and the person: she got married to Nikhil. | getting married | They got married in May.
+w divide the work | कामं वाटून घेणं | वाटून घेणं is "divide" for work and "share" for food. | divide the work | Let's divide the work.
+w see what I can do | बघतो, काय करता येईल | बघतो is "I'll see" here, not "I'll look". | see what I can do | I can't promise, but I'll see what I can do.
+w take another | अजून एक घेणं | "Another" means one more, so it goes with one thing: another cup, but two more cups. | another laddoo | Would you like another cup of tea?
+w order flowers | फुलांची ऑर्डर देणं | In Marathi, you give an order. In English, you simply order something. | ordering the flowers | We ordered two coffees.
+w talk to the caterers | केटरर्सशी बोलणं | -शी is "to": talk to someone. "Talk with" is also fine. | talking to the caterers | I'll talk to him tomorrow.
+w what's happening with | -चं काय झालं? | A friendly way to ask for an update, without blaming anyone. | what's happening with | What's happening with the tickets?
+w two weeks later | दोन आठवड्यांनी | -नी is "after". In a story, English says "two weeks later". From now, it's "in two weeks". | Two weeks later | Two weeks later, they opened the shop.
+s माझी बहीण पुढच्या वर्षी लग्न करतेय. | My sister is [getting married/going to get married] next year. // Next year, my sister is [getting married/going to get married]. // My sister's getting married next year. | It's arranged: "is getting". लग्न करणं is **"get married"**.
+no My sister is doing marriage next year. | My sister is marrying next year with.
+c You'd like one more cup of tea. What do you say?
+* Could I have another cup, please? | अजून एक is **"another"**, for one thing.
+- Could I have another two cup, please? | For more than one, it's **"two more cups"**.
+- Could I have one another cup, please? | "Another" already means **"one more"**.
+f Let's give an order for two pizzas. | Let's order two pizzas. | In English, you simply **"order"** something.
 
-+ write | Then and now | flag | Everyone has one story that they tell again and again. Start yours in English today.
-t Childhood | Write one sentence about something you used to do. Then write one about a day when something happened while you were doing it.
-y I used to climb the wall behind our school to buy samosas.
-y One day, I was climbing back with six samosas when the headmaster looked up.
-t A place | Write one sentence about a place that has changed. Then write one about something that happened to you there.
-y There used to be a small cinema near our house, with wooden chairs and one fan.
-y We were watching a love story there when the fan stopped, and nobody left.
-n पूर्वीची सवय: used to. | The old habit: "used to".
-n चित्र: was + -ing. घटना: साधा भूतकाळ. | The scene: "was" and "-ing". The event: the simple past.
-h "Used to" has its "d".
-h The scene has "was" or "were" and an "-ing".
-h Something happens in the simple past.
++ write | Tomorrow, and a promise | clip | These two sentences are in almost every message that people send at the end of a day.
+t College | Write one sentence about something that's already arranged this week. Then write one promise to a friend.
+y I'm meeting my guide on Thursday at two.
+y I'll send you my notes as soon as I finish the last chapter.
+t Work | Write one sentence about something that's already arranged this week. Then write one promise to a colleague.
+y We're presenting the new design to the client on Wednesday.
+y I'll call you as soon as the meeting is over.
+n ठरलेलं: I'm + -ing आणि वेळ. | Already arranged: "I'm meeting", and the time.
+n वचन: I'll, आणि "as soon as" नंतर "will" नको. | A promise: "I'll". After "as soon as", no "will".
+h The arrangement has "am", "is" or "are", an "-ing" and a time.
+h The promise has "I'll" and then the short form.
+h There's no "will" after "when" or "as soon as".
 
-+ speak | When I was ten | Tell somebody younger than you about something you used to do, and about the day it went wrong.
-sp Before and once | We used to steal mangoes from the next garden. One day, the owner came home early.
-sq With the scene | We used to steal mangoes from the next garden. One day, I was sitting in the tree when the owner came home. He looked up, and he asked me to throw one down for him.
-sm नेहमीचं: "used to". चित्र: "was sitting". घटना: "came home". या तीन गोष्टी आल्या, की गोष्ट डोळ्यांसमोर उभी राहते.
-n नेहमी काय करायचात? | What you used to do.
-n आणि एक दिवस? | What happened one day.
-h Did you paint the scene before the event?
-h Did you stop at the best line?
++ speak | Your weekend | A colleague asks, "Doing anything this weekend?" Tell them what's arranged, and then offer something on the spot.
+sp Plan and offer | I'm going to Lonavala on Saturday. I'll bring you some chikki.
+sq Plan, cloud and offer | I'm going to Lonavala on Saturday with my cousins. It's going to rain, from the look of those clouds. I'll bring you some chikki if we don't finish it on the way.
+sm ठरलेलं: "I'm going". खुणा दिसतायत: "It's going to rain". आत्ता ठरवलं: "I'll bring". एका उत्तरात तिन्ही.
+n काय ठरलंय? | What's already arranged.
+n आत्ता काय सुचलं? | What you've just decided to do.
+h Did you use "I'll" for the offer?
+h Did the plan sound as if it's already in your calendar?
 
 + test
-f We are used to visit our uncle every Diwali, but now he lives abroad. | We used to visit our uncle every Diwali, but now he lives abroad. // We would visit our uncle every Diwali, but now he lives abroad. | An old habit that has **ended**: "used to", with no "are".
-c You saw an accident on your way to work. How do you begin?
-* I was driving to work when I saw it. | The drive is **the scene**, and seeing it is **the event**.
-- I drove to work when I was seeing it. | They're the wrong way round. Seeing it is **the event**.
-- I used to drive to work when I saw it. | "Used to" is for **an old habit**, not for one morning.
-s आम्ही लहानपणी गच्चीवर झोपायचो. | We used to sleep on the terrace [as children/when we were children/when we were little/when we were small/when we were young/when we were kids/in our childhood]. // [As children/When we were children/When we were little/When we were small/When we were young/When we were kids/In our childhood], we used to sleep on the terrace. | झोपायचो is **"used to sleep"**.
-no We were sleeping on the terrace in childhood. | We use to sleep on the terrace as children.
-f Don't worry, I tell her tonight. | Don't worry, I'll tell her tonight. // Don't worry, I will tell her tonight. | From lesson 10: it's **a promise**, so "I'll".
-a मी आलो, तेव्हा त्यांनी जेवण संपवलं होतं. | They ; had finished ; dinner ; when ; I ; came. | From lesson 9: dinner was over **first**, so "had finished". | When I came, they had finished dinner.
+f Sit down, please. I make some tea. | Sit down, please. I'll make some tea. // Sit down, please. I will make some tea. | **An offer**, made right now: **"I'll make"**.
+s आम्ही शनिवारी नवीन गाडी घेतोय. | We're [buying/getting] a new car on Saturday. // On Saturday, we're [buying/getting] a new car. // We're going to buy a new car on Saturday. | It's **arranged**, with a day: "we're buying".
+no We buy a new car on Saturday. | We will buying a new car on Saturday.
+c Which sentence is correct?
+* I'll tell you when I know the date. | After "when", **no "will"**.
+- I'll tell you when I will know the date. | One "will" is enough: **"when I know"**.
+- I tell you when I'll know the date. | The promise needs **"I'll"**, and "when" doesn't.
+f By the time we got home, the ice cream melted. | By the time we got home, the ice cream had melted. | From lesson 10: it melted **before you got home**: "had melted".
+a ती तीन महिन्यांपासून ही नोकरी शोधतेय. | She ; has been looking for ; this job ; for three months. | From lesson 9: started before, **still going on**, and "for" with a length. | For three months, she has been looking for this job.
 + revision
-r usedto | पूर्वी आम्ही इथे राहायचो. What two things does "used to" tell your listener? | It was true then, and it isn't true now. | पूर्वी होतं, आता नाही.
-r story | आम्ही जेवत होतो, तेवढ्यात दिवे गेले. Which part is the scene, and which is the event? | "We were having dinner" is the scene. "The lights went out" is the event. | चित्र: was + -ing. घटना: साधा भूतकाळ.
-r words | Which word partners say परत येणं, मागे ठेवून जाणं and क्षणभर विचार करणं? Use each in a sentence of your own. | Come back, leave behind and think for a moment. For example: "He thought for a moment. Then he came back, because he'd left his lunch behind." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
-f Did you used to play cricket at school? | Did you use to play cricket at school? // Did you play cricket at school? | After "did", the short form: **"use to"**.
-s आम्ही फिरत होतो, तेवढ्यात पाऊस आला. | We were [walking/taking a walk/having a walk/out walking/going for a walk/on a walk/strolling] when it [started raining/started to rain/began to rain/began raining/rained]. // We were [walking/taking a walk/out walking/on a walk] when the rain [came/started/began]. // We were out for a walk when it [started raining/started to rain/began to rain]. | फिरत होतो is **the scene**: "were walking". The rain is **the event**.
-no We walked when it was started raining. | We were walk when it started raining.
-c A friend is surprised that you drink black coffee. You drink it every day now. What do you say?
-* I'm used to it now. | You're **comfortable with it**: मला सवय झालीये.
-- I used to it now. | "Used to" needs **an action** after it. Here you want "I'm used to it".
-- I use to it now. | This isn't a sentence in English. Add **"I'm"** and the "d".
-a ती पूर्वी आमच्या शेजारी राहायची. | She ; used to ; live ; next door ; to us. | राहायची: true then, **not now**.
+r arranged | मी उद्या मुंबईला जातोय. What does "I'm going" tell the listener that "I'll go" doesn't? | It's already arranged: the ticket is booked, or somebody knows. | ठरलेलं: I'm going.
+r goingto | You can see dark clouds. What do you say? And how do you say मी पोहायला शिकणार आहे? | It's going to rain. I'm going to learn to swim. | मनात ठरवलंय, किंवा खूण दिसतेय: going to.
+r decided | Someone's hands are full. Offer to open the door in English. Why not "I open the door"? | I'll open the door for you. "I open" sounds like a habit. "I'll" is an offer. | आत्ता ठरवलं: I'll.
+r later | Think of ten o'clock tonight. What will you be doing, and what will you have finished? | For example: "I'll be watching a film. I'll have done the dishes." | त्या वेळी चालू असेल: will be doing. तोपर्यंत झालेलं असेल: will have done.
+r words | Which word partners say लग्न होणं, अजून एक and दोन आठवड्यांनी? Use each in a sentence of your own. | Get married, another and two weeks later. For example: "They got married in Goa. Two weeks later, there was another party in Pune." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f I'll wait here until you will finish. | I'll wait here until you finish. // I'll wait here until you've finished. // I will wait here until you finish. | After "until", **no "will"**, just as after "when".
+s मी ते उचलतो. ते जड आहे. | I'll [carry/lift/take/pick up] [it/that]. It's heavy. // I'll [carry/lift] [it/that], it's heavy. // Let me [carry/lift/take] [it/that]. It's heavy. // I'll pick [it/that] up. It's heavy. | You're **offering right now**: "I'll carry it".
+no I carry it. It's heavy. | I am carry it. It's heavy.
+c Your brother asks about your plans for tonight. You're meeting friends at eight. What do you say?
+* I'm meeting some friends at eight. | It's **arranged**, and it has a time.
+- I meet some friends at eight. | This sounds like **every evening**.
+- I'll meeting some friends at eight. | "Will" and "-ing" **don't go together** like this.
+a ती घरी आली, की मी तुला सांगतो. | I'll ; tell ; you ; when ; she ; gets home. | A promise: "I'll tell". After "when", **no "will"**. | When she gets home, I'll tell you.

@@ -1,133 +1,159 @@
-title Which happened first | आधी काय घडलं?
-scene cinema
+title Present perfect continuous, “since” and “for” | चालू पूर्ण वर्तमानकाळ
+scene lane
 order new
-lead You ran all the way to the station, and the platform was empty. A friend asks what happened. How would you say it?
-hook मी स्टेशनवर पोहोचलो, तेव्हा ट्रेन गेली होती. | *When I got to the station, the train had left. | When I got to the station, the train left.
-hookloom मी पोहोचलो;तेव्हा;ट्रेन;गेली होती > When;I got;the train;had left > 0-1 1-0 2-2 3-3! ^3
-hookwhy "गेली" आणि "गेली होती" यांत फरक आहे ना? इंग्रजीतही तोच आहे. "The train left" म्हणजे तुम्ही पोहोचलात आणि **मग ती गेली**, तुमच्या डोळ्यांसमोर. "Had left" म्हणजे ती **आधीच गेली होती**.
+tense perfect continuous:present
+lead A new neighbour asks how long you've lived here. It's June, and you moved in at the start of March. How would you say it?
+hook आम्ही इथे तीन महिन्यांपासून राहतोय. | *We've lived here for three months. | We've lived here since three months.
+hookloom आम्ही;इथे;तीन महिन्यांपासून;राहतोय > We've;lived;here;for three months > 0-0 1-2 2-3! 3-1 ^3
+hookwhy तीन महिने हा **कालावधी** आहे, म्हणून “for three months”. सुरुवातीचा महिना सांगायचा तर **“since March”**.
 
-= had | The earlier one takes "had" | आधी घडलेल्याला "had" | had started | ticket | The earlier one
-m आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता. | The film had started when we arrived.
-l आम्ही पोहोचलो;तेव्हा;सिनेमा;सुरू झाला होता > The film;had started;when;we arrived > 0-3 1-2 2-0 3-1! ^1
-u "झाला होता" मधलं "होता" सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम "had" करतं: had started. नंतरची गोष्ट **साधीच** राहते: we arrived.
-v Put **"had"** before the earlier action, and use the third form after it: had started, had gone, had seen. The later action stays in the **simple past**: arrived, called. In speech, "had" becomes **'d**: they'd left.
-k Two past things? The earlier one takes "had", like झाला होता. | आधी घडलं? "had", जसं "झाला होता".
-g The film had started when we arrived, and all the good seats had gone. | and all the good seats had gone | The seats went **before you arrived** too, so "had" again. | आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या.
-g The film had already started when we arrived, and all the good seats had gone. | already | "Already" goes **after "had"**, just as it goes after "have" in lesson 1. | आम्ही पोहोचलो, तेव्हा सिनेमा आधीच सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या.
-x When I reached home, everyone ate dinner. | When I reached home, everyone had eaten dinner. | This says that they ate **after you came**. With "had", you **missed it**. | मी घरी पोहोचलो, तेव्हा सगळ्यांचं जेवण झालं होतं.
-x She was tired because she had work all night. | She was tired because she had worked all night. | After "had", the action takes its **third form: "worked"**. | ती थकली होती, कारण तिने रात्रभर काम केलं होतं.
-X I had gone to Nashik yesterday. | I went to Nashik yesterday. | गेलो होतो leads us to "had". But there's **only one past thing** here, so the simple past is enough. | मी काल नाशिकला गेलो होतो.
-c You called Aisha at ten, but she didn't answer. She was asleep by nine. What do you say later?
-* She'd gone to bed when I called. | Going to bed came **first**, so "had gone".
-- She went to bed when I called. | This sounds as if **your call sent her to bed**.
-- She has gone to bed when I called. | "Has gone" is about **now**. Your call is in the past.
-a मी पोहोचलो, तेव्हा दुकान बंद झालं होतं. | The shop ; had closed ; when ; I got there. | The shop closed **first**: "had closed". | When I got there, the shop had closed.
-f The match had finish before we switched on the TV. | The match had finished before we switched on the TV. // The match finished before we switched on the TV. // The match had ended before we switched on the TV. | After "had", **the third form: "finished"**. With "before", the simple past is also fine, because the order is already clear.
-s मी फोन केला, तेव्हा ती घरातून निघाली होती. | She had left [home/the house] when I [called/phoned/rang/called her/phoned her/rang her]. // When I [called/phoned/rang/called her/phoned her/rang her], she had [already/] left [home/the house]. // She had already left [home/the house] when I [called/phoned/rang/called her/phoned her/rang her]. | She left **first**, and then you called: **"had left"**.
-ok When I called, she'd left home.
-no She left home when I called. | When I called, she has left home.
+= still | Started before, still going on | आधी सुरू झालं, अजून चालू | have been living | flag | Still going on
+m आम्ही तीन वर्षांपासून पुण्यात राहतोय. | We have been living in Pune for three years.
+l आम्ही;तीन वर्षांपासून;पुण्यात;राहतोय > We;have been living;in Pune;for three years > 0-0 1-3 2-2 3-1! ^1
+u "राहतोय" एकटं असेल, तर "are living". पण "तीन वर्षांपासून" आलं, की इंग्रजीत **भूतकाळ आणि वर्तमान दोन्ही जोडावे लागतात**: have been living. मराठीत हे काम **-पासून एकटाच करतो**.
+v Use **"have been living"** to draw attention to the ongoing activity. **"Have lived"** also works here. Both can describe a home you still live in.
+k Started before and still going on? Have been doing. | आधी सुरू, अजून चालू? have been doing.
+g We have been living in Pune for three years, but we still get lost. | but we still get lost | "Get lost" is a habit, so it keeps the **short form**. | आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण अजूनही रस्ता चुकतो.
+g We have been living in Pune for three years, but we still get lost in the old city. | in the old city | The place comes **after the action**, as in lesson 1. | आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण जुन्या शहरात अजूनही रस्ता चुकतो.
+x I am working here for two years. | I have been working here for two years. | It started two years ago, so **"am" isn't enough**. | मी दोन वर्षांपासून इथे काम करतोय.
+x She has been learn the violin since May. | She has been learning the violin since May. | After "has been", the action takes **"-ing"**. | ती मे महिन्यापासून व्हायोलिन शिकतेय.
+X How long are you waiting? | How long have you been waiting? | किती वेळापासून asks about **the whole time until now**: "have you been". | तू किती वेळापासून थांबलायस?
+c The bus is late, and you arrived an hour ago. What do you tell your friend?
+* I've been waiting for an hour. | You **started an hour ago**, and you're **still waiting**.
+- I'm waiting for an hour. | This doesn't cover **the time before now**.
+- I waited for an hour. | This says that the waiting **is over**.
+a तो दोन तासांपासून फोनवर बोलतोय. | He ; has been talking ; on the phone ; for two hours. | He began two hours ago and **hasn't stopped**: "has been talking". | He has been talking for two hours on the phone. // For two hours, he has been talking on the phone.
+f They are building this bridge for ten years. | They have been building this bridge for ten years. // They've been building this bridge for ten years. // This bridge has been under construction for ten years. | Ten years ago until now: **"have been building"**.
+s मी सहा महिन्यांपासून जर्मन शिकतोय, आणि मला मजा येतेय. | I've been learning German for [six/6] months, and [I'm enjoying it/it's fun/I'm having fun/I love it/I like it]. // I've been studying German for [six/6] months, and [I'm enjoying it/it's fun/I'm having fun]. | Six months until now: **"have been learning"**. The fun is now: "I'm enjoying it".
+ok I have been learning German for six months and I am enjoying it.
+no I'm learning German since six months, and I'm enjoying it. | I have been learning German since six months, and I'm enjoying it.
 
-= bythetime | "By the time": it was already done | "तोपर्यंत": आधीच झालं होतं | By the time | train | By the time
-m आम्ही पोहोचेपर्यंत गाडी सुटली होती. | By the time we arrived, the train had left.
-l आम्ही;पोहोचेपर्यंत;गाडी;सुटली होती > By the time;we;arrived;the train;had left > 0-1 1-0! 1-2 2-3 3-4 ^0
-u "पोहोचेपर्यंत" हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: "by the time" आणि "we arrived". "सुटली होती" मधल्या "होती" साठी "had" येतं.
-v "By the time" means that something was **finished before that moment**. After it comes a full sentence, in the simple past: by the time she called, by the time I woke up. "Until" is different: it's for something that **continued up to that moment**.
-k By the time + simple past, and then "had". | "-पर्यंत": by the time, आणि मग "had".
-g By the time we arrived, the train had left, and the next one was at midnight. | and the next one was at midnight | This only tells us **a fact about that night**, so "was" is enough. | आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती.
-g By the time we arrived, the train had left, and the next one was at midnight, so we had missed the most important part of the wedding. | so we had missed the most important part of the wedding | When you reached the wedding, the best part was **already over**: "had missed". | आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती, त्यामुळे लग्नातला सगळ्यात महत्त्वाचा भाग आमचा हुकला होता.
-x Till I woke up, everyone had left. | By the time I woke up, everyone had left. | "Till" is for something that **goes on**. They were **already gone**, so "by the time". | मी उठेपर्यंत सगळे निघून गेले होते.
-x By the time she will come, we'll finish. | By the time she comes, we'll have finished. | After "by the time", there's **no "will"**. We'll be done before she comes, so "we'll have finished". | ती येईपर्यंत आमचं झालेलं असेल.
-X By the time we reached, the food was over. | By the time we got there, the food had run out. | "Reach" needs **a place after it**, and food that's all eaten has **"run out"**. | आम्ही पोहोचेपर्यंत जेवण संपलं होतं.
-c You arrived at ten. The shops closed at nine. What do you tell your sister?
-* By the time I arrived, the shops had closed. | They closed **before you came**: "had closed".
-- Until I arrived, the shops had closed. | "Until" is for something that **continued**, such as waiting.
-- By the time I arrived, the shops have closed. | "Have closed" is about **now**. You arrived in the past.
-a मी घरी येईपर्यंत बाळ झोपलं होतं. | By the time ; I ; got home, ; the baby ; had fallen asleep. | येईपर्यंत is **"by the time I got home"**. The baby slept **before that**. | The baby had fallen asleep by the time I got home.
-f By the time the police came, the thief ran away. | By the time the police came, the thief had run away. // By the time the police arrived, the thief had run away. // By the time the police came, the thief had already run away. | He ran **before they came**: **"had run away"**. The third form of "run" is "run".
-s आम्ही स्टेशनला पोहोचेपर्यंत पाऊस थांबला होता. | By the time we [got to/reached/arrived at/came to] the station, [the rain had/it had] stopped [raining/]. // [The rain/It] had stopped [raining/] by the time we [got to/reached/arrived at/came to] the station. // By the time we [got to/reached] the station, [the rain/it] had already stopped. | पोहोचेपर्यंत is **"by the time we got to"**, and the rain stopped **earlier**.
-no Until we reached the station, the rain had stopped. | By the time we reached to the station, the rain has stopped.
+= sincefor | "Since" a point, "for" a length | "since" सुरुवात, "for" कालावधी | since | ticket | "Since" or "for"
+m मी मीराला शाळेपासून ओळखतो. | I have known Meera since school.
+l मी;मीराला;शाळेपासून;ओळखतो > I;have known;Meera;since school > 0-0 1-2 2-3! 3-1 ^3
+u -पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. इंग्रजीत त्यासाठी दोन वेगळे शब्द आहेत: "since school", "for ten years".
+v Ask yourself: is it **a point or a length**? A point on the calendar takes **"since"**: since 2019, since Monday, since I was ten. A length of time takes **"for"**: for a week, for ages.
+k The start: since Monday. The length: for two days. | सुरुवात सांगितली: since Monday. कालावधी सांगितला: for two days.
+g I have known Meera since school, and we have been friends for fifteen years. | and we have been friends for fifteen years | School is **a point**. Fifteen years is **a length**. | मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत.
+g I have known Meera since school, and we have been friends for fifteen years, but she still doesn't remember my birthday. | but she still doesn't remember my birthday | "Remember" is in the mind, so **no "-ing"**, as in lesson 6. | मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही.
+x I've been here since two hours. | I've been here for two hours. | Two hours is **a length**, so **"for"**. | मी दोन तासांपासून इथे आहे.
+x She has been ill for Monday. | She has been ill since Monday. | Monday is **when it began**, so **"since"**. | ती सोमवारपासून आजारी आहे.
+X I am knowing him from childhood. | I've known him since childhood. | From -पासून, many people say "from". For a start that reaches now, English says **"since"**. | मी त्याला लहानपणापासून ओळखतो.
+c You joined your company in January. What do you write?
+* I've been here since January. | January is **the point where it began**.
+- I've been here for January. | "For" needs **a length**: for six months.
+- I've been here from January. | For something still going on, it's **"since"**.
+a मी २०१९ पासून हाच फोन वापरतोय. | I ; have been using ; the same phone ; since 2019. | 2019 is **a point**: "since". And you still use it: "have been using". | Since 2019, I have been using the same phone.
+f We haven't met since five years. | We haven't met for five years. // We have not met for five years. // We haven't met in five years. | Five years is **a length**, so **"for"**. You'll hear "in five years" too.
+s आजी चाळीस वर्षांपासून या घरात राहतेय. | [Grandmother/Grandma/My grandmother/My grandma/Aaji/Granny/Our grandmother] has [been living/lived] in this house for [forty/40] years. | Forty years is **a length**: "for". And she still lives there: **"has been living"** or "has lived".
+ok My grandmother has lived in this house for forty years.
+no My grandmother is living in the house since forty years. | My grandmother has been living in this house since forty years.
 
-+ read | The last seat | ticket | A film, two friends, and a man who had seen it before.
-p By the time Rohan and Sagar found the cinema, the film had already started. They had taken the wrong bus, and then they had blamed each other for ten minutes.
-p The hall was dark. They found two seats next to an old man with a large bag of popcorn. "What have we missed?" whispered Rohan.
-p "Not much," the old man whispered back. "A rich man has died. The police think that it was his brother."
-p The film was wonderful. There was a storm, a locked room and a letter in green ink. Rohan forgot the bus, the rain and even Sagar. After half an hour, he was sure that the brother hadn't done it. "It's the doctor," he told Sagar quietly.
-p The old man smiled and offered them some popcorn. "That's what I thought," he said, "the first time I saw it."
-p Rohan stopped chewing. "You've seen it before?"
-p "Four times," said the old man. "I had promised my wife that I would never tell anyone the ending." He looked at the screen and sighed. "It's such a pity. The cook was so good in the first part."
-gl they had blamed each other | त्यांनी एकमेकांना दोष दिला होता
-gl a locked room | आतून बंद असलेली खोली
-gl Rohan stopped chewing | रोहनचं चघळणं थांबलं
-gl It's such a pity | किती वाईट वाटतं
-c What happened first?
-* They took the wrong bus. | "They **had taken** the wrong bus" comes before everything else.
-- The film started. | It started **while they were lost**.
-- They found two seats. | That came **after** the film had started.
-c The old man says, "That's what I thought, the first time I saw it." What does Rohan learn?
-* His idea is wrong. | He **thought so the first time**. Now he knows better.
-- His idea is right. | If it were right, the old man **wouldn't smile like that**.
-- The film is boring. | The old man has seen it **four times**.
-c Who did it?
-* The cook | He "was so good **in the first part**". Now we know what comes in the second.
-- The doctor | That's **Rohan's guess**.
-- The brother | Rohan is **sure that he didn't**, and nobody says that he did.
-j आजोबांनी बायकोला वचन दिलं होतं, की **शेवट कोणालाही सांगणार नाही**. लगेच पुढच्या वाक्यात ते स्वयंपाक्याबद्दल हळहळतात, आणि **शेवट फुटतो**! त्यांना वाटतं, आपण काहीच सांगितलं नाही.
+= done | How long, or how much: “been writing”, “written” | किती वेळ, की किती काम? | I've written | clip | How long, how much
+m मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत. | I've been writing emails all morning. I've written twelve.
+l बारा;लिहून झालेत > I've;written;twelve > 0-2 1-1! ^1
+u "लिहितोय" सांगतं, की काम **किती वेळ चालू आहे**. "लिहून झालेत" सांगतं, की **किती काम झालं**. इंग्रजीतही दोन वेगळी रूपं आहेत: been writing, written.
+v "Been writing" is about **the activity**: how long it has gone on, or why you're tired. "Written" is about **the result**: how many, how much, or finished. So a number of things goes with the second one.
+k How long? Have been writing. How many, or finished? Have written. | किती वेळ? have been writing. किती झालं, की संपलं? have written.
+g I've been writing emails all morning. I've written twelve, and eleven of them say sorry. | and eleven of them say sorry | What an email says is **true at any time**, so the present simple: "say". | मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत, आणि त्यातल्या अकरांत माफी आहे.
+g I've been writing emails all morning. I've written twelve, and eleven of them say sorry for the first. | for the first | This "for" gives **the reason**. It isn't a length of time. | मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत, आणि त्यातल्या अकरांत पहिल्याबद्दल माफी आहे.
+x I've been reading three chapters today. | I've read three chapters today. | "Three" says **how much is done**, so use "have read". | मी आज तीन प्रकरणं वाचलीत.
+x Your hair is wet. Have you swum? | Your hair is wet. Have you been swimming? | You aren't asking about a result. **The activity** explains the wet hair. | तुझे केस ओले आहेत. पोहत होतास का? | better
+X I've been having this car for ten years. | I've had this car for ten years. | Owning a car isn't an activity. As in lesson 6, this "have" takes **no "-ing"**. | माझ्याकडे ही गाडी दहा वर्षांपासून आहे.
+c Your eyes are red, and your friend looks worried. What do you say?
+* Don't worry, I've been chopping onions. | **The activity** explains your eyes.
+- Don't worry, I've chopped three onions. | This reports **a finished job**, not the reason for the tears.
+- Don't worry, I chop onions. | This is **a habit**, not today.
+a तिने या वर्षी वीस पुस्तकं वाचलीत. | She ; has read ; twenty books ; this year. | "Twenty" is **how many**, so "has read". | This year, she has read twenty books.
+f We have been visiting four flats so far. | We have visited four flats so far. // We've visited four flats so far. // We have seen four flats so far. // So far, we have visited four flats. | "Four" says **how many**: "have visited".
+s मी दिवसभर घर साफ करतोय, आणि फक्त एक खोली झालीये. | I've been cleaning the house [all day/the whole day], and [I've finished only one room/only one room is done/I've only finished one room/I've only done one room/I've done only one room/only one room is finished/I've cleaned only one room/I've only cleaned one room/only one room is clean/just one room is done]. // I've been cleaning the house [all day/the whole day], but [I've finished only one room/only one room is done/I've only finished one room/I've only done one room/I've done only one room/I've only cleaned one room]. | How long: **"have been cleaning"**. How much: **one room, done**.
+no I'm cleaning the house all day, and only one room is done.
+
++ read | The new neighbour | cake | Everyone in the lane has been there for a long time. Some of them mention it.
+p Neha moved into the old lane in March. On her first evening, she met Mr Joshi, who was watering his plants. "New?" he asked. "Yes," said Neha. "And you? How long have you been living here?"
+p "Since 1974," said Mr Joshi, and he stood a little straighter. "I've been watering this tree since it was this small." He held up one finger.
+p Neha was impressed. She told Mrs Patil about it the next morning. "1974?" said Mrs Patil. "We've been here since 1971. He's new."
+p For the next month, Neha heard about it from everyone. The milkman had been coming since 1980. The tailor had been cutting trousers in the same shop for thirty-five years, and his scissors were older than Neha.
+p In June, a young couple moved into the flat upstairs. They had two suitcases and one plant, and they looked a little lost. "Have you been living here long?" the woman asked.
+p Neha looked at the lane. She thought about Mr Joshi, Mrs Patil and the scissors. She stood a little straighter. "Since March," she said.
+gl moved into the old lane | जुन्या गल्लीत रहायला आली
+gl He held up one finger | त्याने एक बोट वर केलं
+gl Neha was impressed | नेहावर छाप पडली
+gl they looked a little lost | ते थोडे गोंधळलेले दिसत होते
+c Why does Mrs Patil call Mr Joshi "new"?
+* She came to the lane before him. | She has been there **since 1971**. He came **three years later**.
+- He moved in with Neha in March. | **Neha** moved in in March. He came in 1974.
+- He waters the plants every evening. | That's true, but it **isn't the reason**.
+c Which one is a length of time?
+* thirty-five years | How long? **For thirty-five years**.
+- 1980 | That's **a point**: since 1980.
+- March | That's **a point** too: since March.
+c Why does Neha stand "a little straighter" at the end?
+* She feels like one of the old neighbours. | She does **just what Mr Joshi did**, after only three months.
+- She is taller than the young woman. | The story **doesn't compare** them.
+- She has lived there for many years. | She came in March, and **now it's June**.
+j श्री. जोशी "Since 1974" म्हणताना ताठ उभे राहतात. शेवटी नेहाही **तसंच करते, पण म्हणते, "Since March"**! फक्त तीन महिने झालेत. वाक्य तेच, अभिमान तोच, **फक्त आकडा छोटा**. त्यातच गंमत आहे.
 
 + words
-w take the wrong bus | चुकीच्या बसमध्ये बसणं | In Marathi, you sit in the wrong bus. In English, you take it. | taken the wrong bus | We took the wrong bus and saw a new part of the city.
-w blame someone for something | -ला दोष देणं | दोष देणं is one word here: "blame". After it comes the person, and then "for". | blamed each other for | Don't blame me for the rain.
-w each other | एकमेकांना | एकमेकांना is one word, and it works for two people or more. In English, the two words never change. | each other | They help each other.
-w half an hour | अर्धा तास | In Marathi, "half hour". In English, "an" comes in the middle. | half an hour | I'll be back in half an hour.
-w do it | (गुन्हा) करणं | In a crime story, "Who did it?" means "Who is guilty?" | hadn't done it | I didn't do it!
-w offer someone some popcorn | पॉपकॉर्न पुढे करणं | पुढे करणं is "offer": you ask whether they'd like some. | offered them some popcorn | She offered us some tea.
-w promise someone that | -ला वचन देणं | वचन देणं can be one word: "promise". The person comes right after it, with no "to". | promised my wife that | I promised my mother that I'd call.
-w such a pity | किती वाईट | A soft way to say that something is sad: "What a pity" and "It's such a pity". | such a pity | It's such a pity that you can't come.
-f I promised to my sister that I'd help. | I promised my sister that I'd help. // I promised my sister that I would help. // I promised to help my sister. | "Promise" takes the person **with no "to"**.
-s मी अर्ध्या तासात येतो. | I'll [come/be there/be back/be here/be with you] in half an hour. // I'll be there within half an hour. // I'm coming in half an hour. | अर्धा तास is **"half an hour"**, with "an" in the middle.
-no I'll come in half hour. | I'll come after half hour.
-a ते एकमेकांना रोज फोन करतात. | They ; call ; each other ; every day. | एकमेकांना is **"each other"**. | Every day, they call each other.
+w move into a flat | फ्लॅटमध्ये रहायला जाणं | रहायला जाणं is "move into". You "move out of" the old one. | moved into the flat | They moved into a bigger flat.
+w water the plants | झाडांना पाणी घालणं | In English, "water" can be the action too: you water the plants. | watering his plants | Could you water the plants while I'm away?
+w the next morning | दुसऱ्या दिवशी सकाळी | दुसरा is "second", but for time English says "next". | the next morning | We left the next morning.
+w hear about something | -बद्दल ऐकणं, कळणं | मला कळलं often becomes "I heard about it". | heard about it | I heard about your new job.
+w hold up a finger | बोट वर करणं | "Hold up" means to raise something and keep it there, so that people can see. | held up one finger | She held up her ticket.
+w look lost | गोंधळलेला दिसणं | दिसतो is "looks", with no "is": he looks lost. | they looked a little lost | You look tired.
+w older than | पेक्षा जुना, मोठा | -पेक्षा is "than". It comes after "older", not before. | older than Neha | This house is older than my father.
+w be impressed | छाप पडणं, कौतुक वाटणं | In Marathi, a छाप falls on you. In English, you are impressed. | Neha was impressed | The whole team was impressed.
+s ती खूप थकलेली दिसतेय. | She looks [very/really/so] tired. // She's looking [very/really/so] tired. | दिसणं is **"look"**. "She looks tired" is the most common, even for now.
+no She is seeing very tired. | She look very tired.
+c You're going on holiday, and your plants need water. What do you ask your neighbour?
+* Could you water my plants? | "Water" is **the action** here.
+- Could you put water my plants? | This needs **"water" alone**, or "give my plants some water".
+- Could you pour my plants? | You pour **water**, not plants.
+a आम्ही दुसऱ्या दिवशी सकाळी निघालो. | We ; left ; the next ; morning. | दुसऱ्या दिवशी is **"the next"** day. | The next morning, we left.
 
-+ write | A story in two steps | ticket | Every good story has something that had already happened. Write yours, and make the order clear.
-t A journey | Think of a day when you were late for something. Write two sentences: what had already happened, and what you did then.
-y By the time I got to the exam hall, everyone had sat down and the teacher had closed the door.
-y I knocked and showed him my best smile.
-t A surprise | Think of a surprise, good or bad. Write two sentences: what had already happened, and what you did then.
-y When I came home on my birthday, my friends had hidden behind the sofa.
-y I had forgotten the date, so I was the most surprised person in the room.
-n आधी काय घडलं होतं? had + तिसरं रूप. | What came first? "Had" and the third form.
-n नंतर काय घडलं? साधा भूतकाळ. | What came next? The simple past.
-h The earlier action has "had".
-h After "had" comes the third form: "gone", "left", "hidden".
-h The later action is in the simple past, with no "had".
++ write | How long have you been doing it? | flag | People ask this at interviews, at weddings and in the lift. Have two good answers ready.
+t College | Write one sentence with "since" and one with "for": about a place, a hobby or a friend. Both things are still true today.
+y I've been playing the tabla since I was eight, and my neighbours have been very patient.
+y I've known my best friend for eleven years.
+t Work | Write one sentence with "since" and one with "for": about a job, a skill or a colleague. Both things are still true today.
+y I've been working with this team since August.
+y I've been trying to clear my inbox for three weeks.
+n अजून चालू आहे ना? have been + -ing. | Is it still going on? "I've been" and "-ing".
+n सुरुवात: since. कालावधी: for. | A starting point takes "since". A length takes "for".
+h Both sentences have "have" or "has".
+h "Since" is followed by a point: a day, a year or an event.
+h "For" is followed by a length: days, months or years.
 
-+ speak | Too late by a minute | You reached the station, and something had already happened. Tell a friend what, in two or three sentences.
-sp The bare facts | By the time I reached the station, the train had left.
-sq As a story | By the time I reached the station, the train had left. I'd run all the way with a cake in my hands. The cake had arrived in three pieces, and I ate two of them.
-sm "Reached" ही भूतकाळातली वेळ, आणि त्याआधी घडलेलं "had left". दुसऱ्यात एकदा चित्र तयार झालं, की पुढच्या घटना साध्या भूतकाळात.
-n कधी पोहोचलात? | Start with "By the time".
-n त्याआधी काय झालं होतं? | Use "had" for what came first.
-h Is it clear what happened first?
-h Did you use "had" only where you needed it?
++ speak | How long have you lived here? | It’s June. You moved in at the start of March. Give a short answer, then add a detail that keeps the conversation going.
+sp In the lift | Since March. What about you?
+sq Over a cup of tea | We've been here for three months, and I'm still finding new places to eat.
+sm प्रश्नात “lived here” आलंय, त्यामुळे उत्तरात नुसतं “Since March” पुरेसं आहे. गप्पा पुढे न्यायच्या तर एखादी आठवण सांगा किंवा समोरच्यालाही विचारा.
+n मार्चपासून | Start with the month.
+n तीन महिन्यांपासून | Try again with the length of time.
+h Did you use “since” with a starting point and “for” with a length of time?
+h Could your neighbour easily reply to your last sentence?
 
 + test
-f When we got to the airport, the flight has left. | When we got to the airport, the flight had left. // When we got to the airport, the flight had already left. | Two past things, and the flight was **first**: **"had left"**.
-c You went to a wedding last Sunday. It's your only news. What do you say?
-* I went to a wedding on Sunday. | **One past thing**, so the simple past is enough.
-- I had gone to a wedding on Sunday. | "Had" makes people wait for **a second event**.
-- I have gone to a wedding on Sunday. | "On Sunday" is **a finished time**, so there's no "have".
-s मी उठेपर्यंत आईने नाश्ता बनवला होता. | By the time I [woke up/got up], [my mother/Mother/Mum/my mum/Mom/my mom] had [made/cooked/prepared] [breakfast/the breakfast]. // [My mother/Mother/Mum/My mum/Mom/My mom] had [made/cooked/prepared] [breakfast/the breakfast] by the time I [woke up/got up]. | उठेपर्यंत is **"by the time I woke up"**. Breakfast was ready **before that**.
-no Till I woke up, my mother had made breakfast. | By the time I woke up, my mother made the breakfast ready.
-f We are friends since college. | We have been friends since college. // We've been friends since college. | From lesson 8: it began in college, and it's **still true**.
-a तुम्हाला आता काही प्रश्न आहेत का? | Do ; you ; have ; any questions ; now? | From lesson 6: questions are something you **have**, with no "-ing". | Now, do you have any questions?
+f She is teaching here since 2015. | She has been teaching here since 2015. // She's been teaching here since 2015. // She has taught here since 2015. | She started in 2015 and **still teaches**: "has been teaching".
+c How long is one semester? You began in July, and now it's September. What do you say?
+* I've been studying here for two months. | Two months is **a length**, and you're still there.
+- I've been studying here since two months. | "Since" needs **a point**: since July.
+- I'm studying here for two months. | This doesn't cover **the time from July until now**.
+s पाऊस सकाळपासून पडतोय. | It's been raining since [this morning/morning/the morning]. // It has been raining since [this morning/morning/the morning]. // It has rained since [this morning/morning]. // It's been raining all morning. | It started in the morning and **hasn't stopped**. And from lesson 2, the sentence starts with **"it"**.
+no It is raining since morning. | It has been raining for morning.
+f I have finished the book last night. | I finished the book last night. // Last night, I finished the book. | From lesson 8: "last night" is **finished**, so no "have".
+ok Last night I finished the book.
+a तिच्याकडे माझी चावी आहे. | She ; has ; my ; key. | From lesson 6: तिच्याकडे आहे is **"she has"**.
 + revision
-r had | "The film started when we arrived" and "The film had started when we arrived." What's the difference? | In the first, you saw the beginning. In the second, you missed it. | "सुरू झाला" आणि "सुरू झाला होता".
-r bythetime | How do you say आम्ही पोहोचेपर्यंत in English? What do you often need in the other half? | By the time we arrived. In the other half, "had": the train had left. | "-पर्यंत": by the time.
-r words | Which word partners say अर्धा तास, एकमेकांना and वचन देणं? Use each in a sentence of your own. | Half an hour, each other and promise someone. For example: "We promised each other that we'd talk for only half an hour." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
-f I was hungry because I didn't eat anything all day. | I was hungry because I hadn't eaten anything all day. // I was hungry because I had eaten nothing all day. // I was hungry because I had not eaten anything all day. | Not eating came **before** the hunger: **"hadn't eaten"**.
-s तो आला, तेव्हा आम्ही जेवलो होतो. | When he [came/arrived], we had [eaten/already eaten/finished eating/finished our meal/had lunch/had dinner]. // We had [eaten/already eaten/finished eating/had lunch/had dinner] when he [came/arrived]. | You ate **first**: "had eaten".
-no When he came, we ate. | We have eaten when he came.
-c Which sentence says that you missed the bus?
-* When I got to the stop, the bus had gone. | It went **before you got there**.
-- When I got to the stop, the bus was coming. | You're **just in time**.
-- When I got to the stop, the bus came. | You both arrived **together**.
-a दिवे गेले, तोपर्यंत आमचं काम झालं होतं. | By the time ; the lights ; went out, ; we ; had finished. | The work was done **before that**: "had finished". | We had finished by the time the lights went out.
+r still | आम्ही तीन वर्षांपासून पुण्यात राहतोय. Which small English word is missing in "We have living in Pune"? | "Been": We have been living in Pune for three years. | आधी सुरू, अजून चालू: have been living.
+r sincefor | When does -पासून become "since", and when does it become "for"? | "Since" for a starting point: since Monday. "For" for a length: for two days. | सोमवारपासून: since. दोन दिवसांपासून: for.
+r done | How long have you been reading, and how many pages have you read? Answer both. | For example: "I've been reading for an hour. I've read thirty pages." The first is the activity, and the second is the result. | किती वेळ? have been reading. किती झालं? have read.
+r words | Which word partners say झाडांना पाणी घालणं, दुसऱ्या दिवशी सकाळी and रहायला जाणं? Use each in a sentence of your own. | Water the plants, the next morning and move into. For example: "We moved into the flat at night. The next morning, my mother was already watering the plants." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f How long do you know him? | How long have you known him? | From the past until now: **"have you known"**. "Know" takes no "-ing".
+s मी गेल्या आठवड्यापासून आजारी आहे. | I've been [ill/sick/unwell] since last week. | Last week is **the point where it began**: "since".
+no I am ill since last week. | I'm sick from last week.
+c Your friend is on the phone and won't stop. What do you tell the others?
+* He's been talking for an hour. | He started an hour ago, and it's **still going on**.
+- He's talking since an hour. | An hour is **a length**, and "is talking" doesn't reach back.
+- He talked for an hour. | This says that he **has stopped**.
+a आम्ही वर्षानुवर्षं इथेच जेवतो. | We've ; been eating ; here ; for years. | वर्षानुवर्षं is **a length**: "for years".

@@ -7,6 +7,16 @@
  "goal": {
   "menu": "What you’ll learn",
   "scene": "lift",
+  "tenses": [
+   [
+    "simple",
+    "present"
+   ],
+   [
+    "continuous",
+    "present"
+   ]
+  ],
   "lead": "You’re talking to a friend at work, and your lift is here. You have to go. How would you say it?",
   "hook": {
    "mr": "मी निघतो. नंतर बोलू.",
@@ -55,19 +65,13 @@
    {
     "idea": "mind",
     "mark": "understand",
-    "en": "Know, want, understand: no “-ing”",
-    "mr": "मनातल्या गोष्टी: “-ing” नको"
-   },
-   {
-    "idea": "have",
-    "mark": "have",
-    "en": "“Have”: when you own it, no “-ing”",
-    "mr": "“असणं” साठी “have”: “-ing” नको"
+    "en": "“Know”, “want”, “have”: no “-ing”",
+    "mr": "मनातलं किंवा मालकीचं: “-ing” नको"
    }
   ],
   "build": {
-   "en": "I have two tickets for Saturday, but I don’t know whether we have enough time.",
-   "mr": "माझ्याकडे शनिवारची दोन तिकिटं आहेत, पण आपल्याकडे पुरेसा वेळ आहे का, ते मला माहीत नाही."
+   "en": "I understand why you want to wait, but we only have ten minutes.",
+   "mr": "तुला का थांबायचंय, ते मला समजतंय, पण आपल्याकडे फक्त दहा मिनिटं आहेत."
   }
  },
  "ideas": [
@@ -437,9 +441,9 @@
   },
   {
    "id": "mind",
-   "menu": "In your mind",
-   "title": "Know, want, understand: no “-ing”",
-   "titleMr": "मनातल्या गोष्टी: “-ing” नको",
+   "menu": "Know, want, have",
+   "title": "“Know”, “want”, “have”: no “-ing”",
+   "titleMr": "मनातलं किंवा मालकीचं: “-ing” नको",
    "art": "bubble",
    "avoid": [
     {
@@ -449,10 +453,10 @@
      "mr": "मला उत्तर माहीत नाहीये."
     },
     {
-     "wrong": "She is wanting a glass of water.",
-     "right": "She wants a glass of water.",
-     "why": "“Want” keeps its **short form**, with an “s” after “she”.",
-     "mr": "तिला ग्लासभर पाणी हवंय."
+     "wrong": "I am having two brothers.",
+     "right": "I have two brothers.",
+     "why": "Brothers aren’t an activity. For **family**, it’s **“have”**.",
+     "mr": "मला दोन भाऊ आहेत."
     },
     {
      "wrong": "I’m loving this song!",
@@ -474,30 +478,30 @@
      "mr": "तुला का थांबायचंय, ते मला समजतंय."
     },
     {
-     "en": "I understand why you want to wait, but I don’t know when they close.",
-     "add": "but I don’t know when they close",
-     "note": "“Know” stays **short**. And from lesson 3, **the plain order**: when they close.",
-     "mr": "तुला का थांबायचंय, ते मला समजतंय, पण ते कधी बंद करतात, ते मला माहीत नाही."
+     "en": "I understand why you want to wait, but we only have ten minutes.",
+     "add": "but we only have ten minutes",
+     "note": "आपल्याकडे दहा मिनिटं आहेत starts with **“we”** in English. Time is something you **have**.",
+     "mr": "तुला का थांबायचंय, ते मला समजतंय, पण आपल्याकडे फक्त दहा मिनिटं आहेत."
     }
    ],
    "try": [
     {
      "id": "c1",
      "type": "choose",
-     "ask": "Your friend explains a card game, and now it’s clear. What do you say?",
-     "correct": 2,
+     "ask": "You want to know whether your friend can lend you a charger. What do you ask?",
+     "correct": 1,
      "options": [
       {
-       "text": "OK, I’m understand now.",
-       "reason": "“I’m” can’t stand beside **“understand”**. “I understand” is enough."
+       "text": "Is a charger near you?",
+       "reason": "This asks **where a charger is**. तुझ्याकडे is “you have”."
       },
       {
-       "text": "OK, I’m understanding now.",
-       "reason": "Understanding is **in the mind**. It doesn’t take “-ing”."
+       "text": "Do you have a charger?",
+       "reason": "You’re asking about **something your friend owns**, so “do” and “have”."
       },
       {
-       "text": "OK, I understand now.",
-       "reason": "“Now” is fine, but “understand” still has **no “-ing”**."
+       "text": "Are you having a charger?",
+       "reason": "“Having” is for things you do, **like having lunch**."
       }
      ]
     },
@@ -573,179 +577,16 @@
      ],
      "pick": 1
     },
-    "mr": "समजणं, माहीत असणं, हवं असणं, आठवणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. मराठीत तरीही “समजतंय” म्हणता येतं, इंग्रजीत नाही.",
-    "en": "You can’t stop and start understanding, the way you stop and start eating. So “know”, “understand”, “want”, “need”, “believe”, “remember” and “like” **keep their short form**, even for this very moment.",
+    "mr": "समजणं, माहीत असणं, हवं असणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. “माझ्याकडे आहे” हेही तसंच: ती कृती नाही, ती मालकी आहे. मराठीत तरीही “समजतंय” म्हणता येतं, इंग्रजीत नाही.",
+    "en": "Understanding isn’t something you do for five minutes and then stop. So “know”, “understand”, “want”, “need”, “believe” and “like” **keep their short form**, even for this very moment. So does **“have”** when it means that something is yours: I have two brothers, we have ten minutes.",
     "also": [
-     "“Think” can be both. An opinion: **“I think”** it’s good. An activity: wait, **“I’m thinking”**.",
-     "“Think” दोन्ही प्रकारे येतो. मत असेल तर **“I think”**. विचार करणं चालू असेल तर **“I’m thinking”**."
+     "Some words can be both. An opinion: **“I think”** it’s good. An activity: wait, **“I’m thinking”**. In the same way, you have a car, but you’re having lunch.",
+     "काही शब्द दोन्ही प्रकारे येतात. मत असेल तर **“I think”**. विचार करणं चालू असेल तर **“I’m thinking”**. तसंच, “I have a car”, पण “I’m having lunch”."
     ]
    },
    "takeaway": [
-    "It’s in your mind, not in your hands? No “-ing”.",
-    "मनातली गोष्ट? “-ing” नको."
-   ]
-  },
-  {
-   "id": "have",
-   "menu": "“Have” for आहे",
-   "title": "“Have”: when you own it, no “-ing”",
-   "titleMr": "“असणं” साठी “have”: “-ing” नको",
-   "art": "clip",
-   "avoid": [
-    {
-     "wrong": "I am having two brothers.",
-     "right": "I have two brothers.",
-     "why": "Brothers aren’t an activity. For **family**, it’s **“have”**.",
-     "mr": "मला दोन भाऊ आहेत."
-    },
-    {
-     "wrong": "Near me there is no pen.",
-     "right": "I don’t have a pen.",
-     "why": "माझ्याकडे isn’t “near me”. Start with **“I”**.",
-     "mr": "माझ्याकडे पेन नाहीये."
-    },
-    {
-     "wrong": "Are you having any questions?",
-     "right": "Do you have any questions?",
-     "why": "Questions are **something you have**, not something you do.",
-     "mr": "तुमचे काही प्रश्न आहेत का?",
-     "fluent": true
-    }
-   ],
-   "grow": [
-    {
-     "en": "I have two tickets.",
-     "mr": "माझ्याकडे दोन तिकिटं आहेत."
-    },
-    {
-     "en": "I have two tickets for Saturday.",
-     "add": "for Saturday",
-     "note": "The new part goes after “tickets”. **“Have” doesn’t change**.",
-     "mr": "माझ्याकडे शनिवारची दोन तिकिटं आहेत."
-    },
-    {
-     "en": "I have two tickets for Saturday, but I don’t know whether we have enough time.",
-     "add": "but I don’t know whether we have enough time",
-     "note": "आपल्याकडे वेळ आहे is **“we have time”**. “Whether” does the work of का, as in lesson 3.",
-     "mr": "माझ्याकडे शनिवारची दोन तिकिटं आहेत, पण आपल्याकडे पुरेसा वेळ आहे का, ते मला माहीत नाही."
-    }
-   ],
-   "try": [
-    {
-     "id": "g1",
-     "type": "choose",
-     "ask": "You want to know whether your friend can lend you a charger. What do you ask?",
-     "correct": 2,
-     "options": [
-      {
-       "text": "Is a charger near you?",
-       "reason": "This asks **where a charger is**. तुझ्याकडे is “you have”."
-      },
-      {
-       "text": "Are you having a charger?",
-       "reason": "“Having” is for things you do, **like having lunch**."
-      },
-      {
-       "text": "Do you have a charger?",
-       "reason": "You’re asking about **something your friend owns**, so “do” and “have”."
-      }
-     ]
-    },
-    {
-     "id": "g2",
-     "type": "arrange",
-     "ask": "Put this in English",
-     "quote": "आपल्याकडे फक्त दहा मिनिटं आहेत.",
-     "quoteMr": true,
-     "parts": [
-      "only",
-      "ten minutes",
-      "have",
-      "we"
-     ],
-     "accepted": [
-      "We have only ten minutes.",
-      "We only have ten minutes."
-     ],
-     "reason": "Time is **something you have**."
-    },
-    {
-     "id": "g3",
-     "type": "type",
-     "ask": "Correct this sentence",
-     "quote": "We are having a problem with the printer every Monday.",
-     "accepted": [
-      "We have a problem with the printer every Monday.",
-      "Every Monday, we have a problem with the printer."
-     ],
-     "reason": "A problem is **something you have**, and “every Monday” is a habit too."
-    },
-    {
-     "id": "g4",
-     "type": "type",
-     "ask": "Say this in English",
-     "quote": "तिला एक मोठी बहीण आहे. ती दिल्लीत राहते.",
-     "quoteMr": true,
-     "accepted": [
-      "She has an older sister. She lives in Delhi.",
-      "She has an older sister. She lives in New Delhi.",
-      "She has an elder sister. She lives in Delhi.",
-      "She has an elder sister. She lives in New Delhi.",
-      "She has an older sister, and she lives in Delhi.",
-      "She has an older sister, and she lives in New Delhi.",
-      "She has an elder sister, and she lives in Delhi.",
-      "She has an elder sister, and she lives in New Delhi.",
-      "She has an older sister who lives in Delhi.",
-      "She has an older sister who lives in New Delhi.",
-      "She has an elder sister who lives in Delhi.",
-      "She has an elder sister who lives in New Delhi.",
-      "She has a big sister. She lives in Delhi.",
-      "She has a big sister. She lives in New Delhi.",
-      "She has a big sister who lives in Delhi.",
-      "She has a big sister who lives in New Delhi."
-     ],
-     "reason": "Family: **“has”**, because it’s “she”. The second fact is a habit: **“lives”**."
-    }
-   ],
-   "model": {
-    "mr": "माझ्याकडे दोन तिकिटं आहेत.",
-    "en": "I have two tickets."
-   },
-   "understand": {
-    "loom": {
-     "mr": [
-      "माझ्याकडे",
-      "दोन तिकिटं",
-      "आहेत"
-     ],
-     "en": [
-      "I",
-      "have",
-      "two tickets"
-     ],
-     "pairs": [
-      [
-       0,
-       0
-      ],
-      [
-       1,
-       2
-      ],
-      [
-       2,
-       1,
-       "key"
-      ]
-     ],
-     "pick": 1
-    },
-    "mr": "मराठीत “माझ्याकडे आहेत”, म्हणजे वाक्य तिकिटांबद्दल असतं. इंग्रजीत वाक्य **माझ्यापासून सुरू होतं**: “I have”.",
-    "en": "Use **“have”** for things you own, people in your family, time, and problems: I have two sisters, we have ten minutes. “Having” is only for **things you do**: having lunch, having a good time."
-   },
-   "takeaway": [
-    "You own it? “Have”. You’re doing it? “Having” is fine.",
-    "मालकी? “have”. कृती? “having” चालेल: having lunch."
+    "In your mind, or yours? No “-ing”: I know, I want, I have.",
+    "मनातलं, किंवा मालकीचं? “-ing” नको: I know, I want, I have."
    ]
   }
  ],
@@ -1130,20 +971,20 @@
   {
    "id": "t3",
    "type": "choose",
-   "ask": "Your friend is on the phone in the next room. Someone asks for her. What do you say?",
-   "correct": 1,
+   "ask": "You’re at a meeting, and you want to ask something. What do you say?",
+   "correct": 2,
    "options": [
     {
-     "text": "She talking to her mother.",
-     "reason": "“Talking” needs **“is”**."
+     "text": "I’m having a question about the dates.",
+     "reason": "“Having” is for **things you do**."
     },
     {
-     "text": "She’s talking to her mother.",
-     "reason": "It’s happening **now**, so “is” and “talking”."
+     "text": "My one question is there about the dates.",
+     "reason": "This is माझा एक प्रश्न आहे, word for word. Start with **“I have”**."
     },
     {
-     "text": "She talks to her mother.",
-     "reason": "This is **a habit**, not this moment."
+     "text": "I have a question about the dates.",
+     "reason": "A question is **something you have**."
     }
    ]
   },
@@ -1194,19 +1035,12 @@
    {
     "id": "r3",
     "idea": "mind",
-    "ask": "Say मला समजतंय and मला आठवत नाहीये in English. Why is there no “-ing”?",
-    "answer": "I understand. I don’t remember. They’re in the mind, and they aren’t things you do.",
-    "mr": "मनातली गोष्ट ही कृती नाही."
+    "ask": "Say मला समजतंय and माझ्याकडे वेळ नाहीये in English. Why is there no “-ing”?",
+    "answer": "I understand. I don’t have time. One is in the mind, and the other is something you have. They aren’t activities.",
+    "mr": "मनातली किंवा मालकीची गोष्ट ही कृती नाही."
    },
    {
     "id": "r4",
-    "idea": "have",
-    "ask": "माझ्याकडे वेळ नाहीये. How does the English sentence begin?",
-    "answer": "With “I”: I don’t have time. Not “near me”.",
-    "mr": "“माझ्याकडे” म्हणजे “I have”."
-   },
-   {
-    "id": "r5",
     "idea": "words",
     "ask": "Which word partners say कंपनी चालवणं, खरं सांगणं and रोज? Use each in a sentence of your own.",
     "answer": "Run a company, tell the truth and every day. For example: “My aunt runs a small company. To tell the truth, she works every day.”",
@@ -1290,6 +1124,18 @@
      "Usually I drink tea, but I’m drinking coffee today."
     ],
     "reason": "**The habit** first, and then **today only**."
+   },
+   {
+    "id": "f6",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तुझ्याकडे छत्री आहे का?",
+    "quoteMr": true,
+    "accepted": [
+     "Do you have an umbrella?",
+     "Have you got an umbrella?"
+    ],
+    "reason": "तुझ्याकडे आहे का is **“do you have”**."
    }
   ]
  }

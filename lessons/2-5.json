@@ -2,138 +2,150 @@
  "id": "2-5",
  "chapter": 2,
  "compareFirst": true,
- "title": "Which happened first",
- "titleMr": "आधी काय घडलं?",
+ "title": "Present perfect continuous, “since” and “for”",
+ "titleMr": "चालू पूर्ण वर्तमानकाळ",
  "goal": {
   "menu": "What you’ll learn",
-  "scene": "cinema",
-  "lead": "You ran all the way to the station, and the platform was empty. A friend asks what happened. How would you say it?",
+  "scene": "lane",
+  "tenses": [
+   [
+    "perfect continuous",
+    "present"
+   ]
+  ],
+  "lead": "A new neighbour asks how long you’ve lived here. It’s June, and you moved in at the start of March. How would you say it?",
   "hook": {
-   "mr": "मी स्टेशनवर पोहोचलो, तेव्हा ट्रेन गेली होती.",
+   "mr": "आम्ही इथे तीन महिन्यांपासून राहतोय.",
    "options": [
-    "When I got to the station, the train had left.",
-    "When I got to the station, the train left."
+    "We’ve lived here for three months.",
+    "We’ve lived here since three months."
    ],
    "correct": 0,
    "loom": {
     "mr": [
-     "मी पोहोचलो",
-     "तेव्हा",
-     "ट्रेन",
-     "गेली होती"
+     "आम्ही",
+     "इथे",
+     "तीन महिन्यांपासून",
+     "राहतोय"
     ],
     "en": [
-     "When",
-     "I got",
-     "the train",
-     "had left"
+     "We’ve",
+     "lived",
+     "here",
+     "for three months"
     ],
     "pairs": [
      [
       0,
-      1
-     ],
-     [
-      1,
       0
      ],
      [
-      2,
+      1,
       2
      ],
      [
-      3,
+      2,
       3,
       "key"
+     ],
+     [
+      3,
+      1
      ]
     ],
     "pick": 3
    },
-   "why": "“गेली” आणि “गेली होती” यांत फरक आहे ना? इंग्रजीतही तोच आहे. “The train left” म्हणजे तुम्ही पोहोचलात आणि **मग ती गेली**, तुमच्या डोळ्यांसमोर. “Had left” म्हणजे ती **आधीच गेली होती**."
+   "why": "तीन महिने हा **कालावधी** आहे, म्हणून “for three months”. सुरुवातीचा महिना सांगायचा तर **“since March”**."
   },
   "can": [
    {
-    "idea": "had",
-    "mark": "had started",
-    "en": "The earlier one takes “had”",
-    "mr": "आधी घडलेल्याला “had”"
+    "idea": "still",
+    "mark": "have been living",
+    "en": "Started before, still going on",
+    "mr": "आधी सुरू झालं, अजून चालू"
    },
    {
-    "idea": "bythetime",
-    "mark": "By the time",
-    "en": "“By the time”: it was already done",
-    "mr": "“तोपर्यंत”: आधीच झालं होतं"
+    "idea": "sincefor",
+    "mark": "since",
+    "en": "“Since” a point, “for” a length",
+    "mr": "“since” सुरुवात, “for” कालावधी"
+   },
+   {
+    "idea": "done",
+    "mark": "I’ve written",
+    "en": "How long, or how much: “been writing”, “written”",
+    "mr": "किती वेळ, की किती काम?"
    }
   ],
   "build": {
-   "en": "By the time we arrived, the train had left, and the next one was at midnight, so we had missed the most important part of the wedding.",
-   "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती, त्यामुळे लग्नातला सगळ्यात महत्त्वाचा भाग आमचा हुकला होता."
+   "en": "I’ve been writing emails all morning. I’ve written twelve, and eleven of them say sorry for the first.",
+   "mr": "मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत, आणि त्यातल्या अकरांत पहिल्याबद्दल माफी आहे."
   }
  },
  "ideas": [
   {
-   "id": "had",
-   "menu": "The earlier one",
-   "title": "The earlier one takes “had”",
-   "titleMr": "आधी घडलेल्याला “had”",
-   "art": "ticket",
+   "id": "still",
+   "menu": "Still going on",
+   "title": "Started before, still going on",
+   "titleMr": "आधी सुरू झालं, अजून चालू",
+   "art": "flag",
    "avoid": [
     {
-     "wrong": "When I reached home, everyone ate dinner.",
-     "right": "When I reached home, everyone had eaten dinner.",
-     "why": "This says that they ate **after you came**. With “had”, you **missed it**.",
-     "mr": "मी घरी पोहोचलो, तेव्हा सगळ्यांचं जेवण झालं होतं."
+     "wrong": "I am working here for two years.",
+     "right": "I have been working here for two years.",
+     "why": "It started two years ago, so **“am” isn’t enough**.",
+     "mr": "मी दोन वर्षांपासून इथे काम करतोय."
     },
     {
-     "wrong": "She was tired because she had work all night.",
-     "right": "She was tired because she had worked all night.",
-     "why": "After “had”, the action takes its **third form: “worked”**.",
-     "mr": "ती थकली होती, कारण तिने रात्रभर काम केलं होतं."
+     "wrong": "She has been learn the violin since May.",
+     "right": "She has been learning the violin since May.",
+     "why": "After “has been”, the action takes **“-ing”**.",
+     "mr": "ती मे महिन्यापासून व्हायोलिन शिकतेय."
     },
     {
-     "wrong": "I had gone to Nashik yesterday.",
-     "right": "I went to Nashik yesterday.",
-     "why": "गेलो होतो leads us to “had”. But there’s **only one past thing** here, so the simple past is enough.",
-     "mr": "मी काल नाशिकला गेलो होतो.",
+     "wrong": "How long are you waiting?",
+     "right": "How long have you been waiting?",
+     "why": "किती वेळापासून asks about **the whole time until now**: “have you been”.",
+     "mr": "तू किती वेळापासून थांबलायस?",
      "fluent": true
     }
    ],
    "grow": [
     {
-     "en": "The film had started when we arrived.",
-     "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता."
+     "en": "We have been living in Pune for three years.",
+     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय."
     },
     {
-     "en": "The film had started when we arrived, and all the good seats had gone.",
-     "add": "and all the good seats had gone",
-     "note": "The seats went **before you arrived** too, so “had” again.",
-     "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या."
+     "en": "We have been living in Pune for three years, but we still get lost.",
+     "add": "but we still get lost",
+     "note": "“Get lost” is a habit, so it keeps the **short form**.",
+     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण अजूनही रस्ता चुकतो."
     },
     {
-     "en": "The film had already started when we arrived, and all the good seats had gone.",
-     "add": "already",
-     "note": "“Already” goes **after “had”**, just as it goes after “have” in lesson 1.",
-     "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा आधीच सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या."
+     "en": "We have been living in Pune for three years, but we still get lost in the old city.",
+     "add": "in the old city",
+     "note": "The place comes **after the action**, as in lesson 1.",
+     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण जुन्या शहरात अजूनही रस्ता चुकतो."
     }
    ],
    "try": [
     {
      "id": "a1",
      "type": "choose",
-     "ask": "You called Aisha at ten, but she didn’t answer. She was asleep by nine. What do you say later?",
-     "correct": 1,
+     "ask": "The bus is late, and you arrived an hour ago. What do you tell your friend?",
+     "correct": 2,
      "options": [
       {
-       "text": "She has gone to bed when I called.",
-       "reason": "“Has gone” is about **now**. Your call is in the past."
+       "text": "I’m waiting for an hour.",
+       "reason": "This doesn’t cover **the time before now**."
       },
       {
-       "text": "She’d gone to bed when I called.",
-       "reason": "Going to bed came **first**, so “had gone”."
+       "text": "I waited for an hour.",
+       "reason": "This says that the waiting **is over**."
       },
       {
-       "text": "She went to bed when I called.",
-       "reason": "This sounds as if **your call sent her to bed**."
+       "text": "I’ve been waiting for an hour.",
+       "reason": "You **started an hour ago**, and you’re **still waiting**."
       }
      ]
     },
@@ -141,121 +153,90 @@
      "id": "a2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "मी पोहोचलो, तेव्हा दुकान बंद झालं होतं.",
+     "quote": "तो दोन तासांपासून फोनवर बोलतोय.",
      "quoteMr": true,
      "parts": [
-      "when",
-      "had closed",
-      "the shop",
-      "I got there"
+      "on the phone",
+      "has been talking",
+      "he",
+      "for two hours"
      ],
      "accepted": [
-      "The shop had closed when I got there.",
-      "When I got there, the shop had closed."
+      "He has been talking on the phone for two hours.",
+      "He has been talking for two hours on the phone.",
+      "For two hours, he has been talking on the phone."
      ],
-     "reason": "The shop closed **first**: “had closed”."
+     "reason": "He began two hours ago and **hasn’t stopped**: “has been talking”."
     },
     {
      "id": "a3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "The match had finish before we switched on the TV.",
+     "quote": "They are building this bridge for ten years.",
      "accepted": [
-      "The match had finished before we switched on the TV.",
-      "The match finished before we switched on the TV.",
-      "The match had ended before we switched on the TV."
+      "They have been building this bridge for ten years.",
+      "They’ve been building this bridge for ten years.",
+      "This bridge has been under construction for ten years."
      ],
-     "reason": "After “had”, **the third form: “finished”**. With “before”, the simple past is also fine, because the order is already clear."
+     "reason": "Ten years ago until now: **“have been building”**."
     },
     {
      "id": "a4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "मी फोन केला, तेव्हा ती घरातून निघाली होती.",
+     "quote": "मी सहा महिन्यांपासून जर्मन शिकतोय, आणि मला मजा येतेय.",
      "quoteMr": true,
      "accepted": [
-      "She had left home when I called.",
-      "She had left home when I phoned.",
-      "She had left home when I rang.",
-      "She had left home when I called her.",
-      "She had left home when I phoned her.",
-      "She had left home when I rang her.",
-      "She had left the house when I called.",
-      "She had left the house when I phoned.",
-      "She had left the house when I rang.",
-      "She had left the house when I called her.",
-      "She had left the house when I phoned her.",
-      "She had left the house when I rang her.",
-      "When I called, she had already left home.",
-      "When I called, she had already left the house.",
-      "When I called, she had left home.",
-      "When I called, she had left the house.",
-      "When I phoned, she had already left home.",
-      "When I phoned, she had already left the house.",
-      "When I phoned, she had left home.",
-      "When I phoned, she had left the house.",
-      "When I rang, she had already left home.",
-      "When I rang, she had already left the house.",
-      "When I rang, she had left home.",
-      "When I rang, she had left the house.",
-      "When I called her, she had already left home.",
-      "When I called her, she had already left the house.",
-      "When I called her, she had left home.",
-      "When I called her, she had left the house.",
-      "When I phoned her, she had already left home.",
-      "When I phoned her, she had already left the house.",
-      "When I phoned her, she had left home.",
-      "When I phoned her, she had left the house.",
-      "When I rang her, she had already left home.",
-      "When I rang her, she had already left the house.",
-      "When I rang her, she had left home.",
-      "When I rang her, she had left the house.",
-      "She had already left home when I called.",
-      "She had already left home when I phoned.",
-      "She had already left home when I rang.",
-      "She had already left home when I called her.",
-      "She had already left home when I phoned her.",
-      "She had already left home when I rang her.",
-      "She had already left the house when I called.",
-      "She had already left the house when I phoned.",
-      "She had already left the house when I rang.",
-      "She had already left the house when I called her.",
-      "She had already left the house when I phoned her.",
-      "She had already left the house when I rang her."
+      "I’ve been learning German for six months, and I’m enjoying it.",
+      "I’ve been learning German for six months, and it’s fun.",
+      "I’ve been learning German for six months, and I’m having fun.",
+      "I’ve been learning German for six months, and I love it.",
+      "I’ve been learning German for six months, and I like it.",
+      "I’ve been learning German for 6 months, and I’m enjoying it.",
+      "I’ve been learning German for 6 months, and it’s fun.",
+      "I’ve been learning German for 6 months, and I’m having fun.",
+      "I’ve been learning German for 6 months, and I love it.",
+      "I’ve been learning German for 6 months, and I like it.",
+      "I’ve been studying German for six months, and I’m enjoying it.",
+      "I’ve been studying German for six months, and it’s fun.",
+      "I’ve been studying German for six months, and I’m having fun.",
+      "I’ve been studying German for 6 months, and I’m enjoying it.",
+      "I’ve been studying German for 6 months, and it’s fun.",
+      "I’ve been studying German for 6 months, and I’m having fun."
      ],
-     "reason": "She left **first**, and then you called: **“had left”**."
+     "reason": "Six months until now: **“have been learning”**. The fun is now: “I’m enjoying it”."
     }
    ],
    "model": {
-    "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता.",
-    "en": "The film had started when we arrived."
+    "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय.",
+    "en": "We have been living in Pune for three years."
    },
    "understand": {
     "loom": {
      "mr": [
-      "आम्ही पोहोचलो",
-      "तेव्हा",
-      "सिनेमा",
-      "सुरू झाला होता"
+      "आम्ही",
+      "तीन वर्षांपासून",
+      "पुण्यात",
+      "राहतोय"
      ],
      "en": [
-      "The film",
-      "had started",
-      "when",
-      "we arrived"
+      "We",
+      "have been living",
+      "in Pune",
+      "for three years"
      ],
      "pairs": [
       [
        0,
-       3
+       0
       ],
       [
        1,
-       2
+       3
       ],
       [
        2,
-       0
+       2
       ],
       [
        3,
@@ -265,77 +246,77 @@
      ],
      "pick": 1
     },
-    "mr": "“झाला होता” मधलं “होता” सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम “had” करतं: had started. नंतरची गोष्ट **साधीच** राहते: we arrived.",
-    "en": "Put **“had”** before the earlier action, and use the third form after it: had started, had gone, had seen. The later action stays in the **simple past**: arrived, called. In speech, “had” becomes **’d**: they’d left."
+    "mr": "“राहतोय” एकटं असेल, तर “are living”. पण “तीन वर्षांपासून” आलं, की इंग्रजीत **भूतकाळ आणि वर्तमान दोन्ही जोडावे लागतात**: have been living. मराठीत हे काम **-पासून एकटाच करतो**.",
+    "en": "Use **“have been living”** to draw attention to the ongoing activity. **“Have lived”** also works here. Both can describe a home you still live in."
    },
    "takeaway": [
-    "Two past things? The earlier one takes “had”, like झाला होता.",
-    "आधी घडलं? “had”, जसं “झाला होता”."
+    "Started before and still going on? Have been doing.",
+    "आधी सुरू, अजून चालू? have been doing."
    ]
   },
   {
-   "id": "bythetime",
-   "menu": "By the time",
-   "title": "“By the time”: it was already done",
-   "titleMr": "“तोपर्यंत”: आधीच झालं होतं",
-   "art": "train",
+   "id": "sincefor",
+   "menu": "“Since” or “for”",
+   "title": "“Since” a point, “for” a length",
+   "titleMr": "“since” सुरुवात, “for” कालावधी",
+   "art": "ticket",
    "avoid": [
     {
-     "wrong": "Till I woke up, everyone had left.",
-     "right": "By the time I woke up, everyone had left.",
-     "why": "“Till” is for something that **goes on**. They were **already gone**, so “by the time”.",
-     "mr": "मी उठेपर्यंत सगळे निघून गेले होते."
+     "wrong": "I’ve been here since two hours.",
+     "right": "I’ve been here for two hours.",
+     "why": "Two hours is **a length**, so **“for”**.",
+     "mr": "मी दोन तासांपासून इथे आहे."
     },
     {
-     "wrong": "By the time she will come, we’ll finish.",
-     "right": "By the time she comes, we’ll have finished.",
-     "why": "After “by the time”, there’s **no “will”**. We’ll be done before she comes, so “we’ll have finished”.",
-     "mr": "ती येईपर्यंत आमचं झालेलं असेल."
+     "wrong": "She has been ill for Monday.",
+     "right": "She has been ill since Monday.",
+     "why": "Monday is **when it began**, so **“since”**.",
+     "mr": "ती सोमवारपासून आजारी आहे."
     },
     {
-     "wrong": "By the time we reached, the food was over.",
-     "right": "By the time we got there, the food had run out.",
-     "why": "“Reach” needs **a place after it**, and food that’s all eaten has **“run out”**.",
-     "mr": "आम्ही पोहोचेपर्यंत जेवण संपलं होतं.",
+     "wrong": "I am knowing him from childhood.",
+     "right": "I’ve known him since childhood.",
+     "why": "From -पासून, many people say “from”. For a start that reaches now, English says **“since”**.",
+     "mr": "मी त्याला लहानपणापासून ओळखतो.",
      "fluent": true
     }
    ],
    "grow": [
     {
-     "en": "By the time we arrived, the train had left.",
-     "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती."
+     "en": "I have known Meera since school.",
+     "mr": "मी मीराला शाळेपासून ओळखतो."
     },
     {
-     "en": "By the time we arrived, the train had left, and the next one was at midnight.",
-     "add": "and the next one was at midnight",
-     "note": "This only tells us **a fact about that night**, so “was” is enough.",
-     "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती."
+     "en": "I have known Meera since school, and we have been friends for fifteen years.",
+     "add": "and we have been friends for fifteen years",
+     "note": "School is **a point**. Fifteen years is **a length**.",
+     "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत."
     },
     {
-     "en": "By the time we arrived, the train had left, and the next one was at midnight, so we had missed the most important part of the wedding.",
-     "add": "so we had missed the most important part of the wedding",
-     "note": "When you reached the wedding, the best part was **already over**: “had missed”.",
-     "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती, त्यामुळे लग्नातला सगळ्यात महत्त्वाचा भाग आमचा हुकला होता."
+     "en": "I have known Meera since school, and we have been friends for fifteen years, but she still doesn’t remember my birthday.",
+     "add": "but she still doesn’t remember my birthday",
+     "note": "“Remember” is in the mind, so **no “-ing”**, as in lesson 6.",
+     "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही."
     }
    ],
    "try": [
     {
      "id": "b1",
      "type": "choose",
-     "ask": "You arrived at ten. The shops closed at nine. What do you tell your sister?",
-     "correct": 1,
+     "ask": "You joined your company in January. What do you write?",
+     "correct": 2,
      "options": [
       {
-       "text": "By the time I arrived, the shops have closed.",
-       "reason": "“Have closed” is about **now**. You arrived in the past."
+       "text": "I’ve been here from January.",
+       "reason": "For something still going on, it’s **“since”**."
       },
       {
-       "text": "By the time I arrived, the shops had closed.",
-       "reason": "They closed **before you came**: “had closed”."
+       "text": "I’ve been here for January.",
+       "reason": "“For” needs **a length**: for six months."
       },
       {
-       "text": "Until I arrived, the shops had closed.",
-       "reason": "“Until” is for something that **continued**, such as waiting."
+       "text": "I’ve been here since January.",
+       "reason": "January is **the point where it began**."
       }
      ]
     },
@@ -343,108 +324,93 @@
      "id": "b2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "मी घरी येईपर्यंत बाळ झोपलं होतं.",
+     "quote": "मी २०१९ पासून हाच फोन वापरतोय.",
      "quoteMr": true,
      "parts": [
-      "had fallen asleep",
-      "got home",
-      "I",
-      "the baby",
-      "by the time"
+      "since 2019",
+      "have been using",
+      "the same phone",
+      "I"
      ],
      "accepted": [
-      "By the time I got home, the baby had fallen asleep.",
-      "The baby had fallen asleep by the time I got home."
+      "I have been using the same phone since 2019.",
+      "Since 2019, I have been using the same phone."
      ],
-     "reason": "येईपर्यंत is **“by the time I got home”**. The baby slept **before that**."
+     "reason": "2019 is **a point**: “since”. And you still use it: “have been using”."
     },
     {
      "id": "b3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "By the time the police came, the thief ran away.",
+     "quote": "We haven’t met since five years.",
      "accepted": [
-      "By the time the police came, the thief had run away.",
-      "By the time the police arrived, the thief had run away.",
-      "By the time the police came, the thief had already run away."
+      "We haven’t met for five years.",
+      "We have not met for five years.",
+      "We haven’t met in five years."
      ],
-     "reason": "He ran **before they came**: **“had run away”**. The third form of “run” is “run”."
+     "reason": "Five years is **a length**, so **“for”**. You’ll hear “in five years” too."
     },
     {
      "id": "b4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "आम्ही स्टेशनला पोहोचेपर्यंत पाऊस थांबला होता.",
+     "quote": "आजी चाळीस वर्षांपासून या घरात राहतेय.",
      "quoteMr": true,
      "accepted": [
-      "By the time we got to the station, the rain had stopped raining.",
-      "By the time we got to the station, the rain had stopped.",
-      "By the time we got to the station, it had stopped raining.",
-      "By the time we got to the station, it had stopped.",
-      "By the time we reached the station, the rain had stopped raining.",
-      "By the time we reached the station, the rain had stopped.",
-      "By the time we reached the station, it had stopped raining.",
-      "By the time we reached the station, it had stopped.",
-      "By the time we arrived at the station, the rain had stopped raining.",
-      "By the time we arrived at the station, the rain had stopped.",
-      "By the time we arrived at the station, it had stopped raining.",
-      "By the time we arrived at the station, it had stopped.",
-      "By the time we came to the station, the rain had stopped raining.",
-      "By the time we came to the station, the rain had stopped.",
-      "By the time we came to the station, it had stopped raining.",
-      "By the time we came to the station, it had stopped.",
-      "The rain had stopped raining by the time we got to the station.",
-      "The rain had stopped raining by the time we reached the station.",
-      "The rain had stopped raining by the time we arrived at the station.",
-      "The rain had stopped raining by the time we came to the station.",
-      "The rain had stopped by the time we got to the station.",
-      "The rain had stopped by the time we reached the station.",
-      "The rain had stopped by the time we arrived at the station.",
-      "The rain had stopped by the time we came to the station.",
-      "It had stopped raining by the time we got to the station.",
-      "It had stopped raining by the time we reached the station.",
-      "It had stopped raining by the time we arrived at the station.",
-      "It had stopped raining by the time we came to the station.",
-      "It had stopped by the time we got to the station.",
-      "It had stopped by the time we reached the station.",
-      "It had stopped by the time we arrived at the station.",
-      "It had stopped by the time we came to the station.",
-      "By the time we got to the station, the rain had already stopped.",
-      "By the time we got to the station, it had already stopped.",
-      "By the time we reached the station, the rain had already stopped.",
-      "By the time we reached the station, it had already stopped."
+      "Grandmother has been living in this house for forty years.",
+      "Grandmother has been living in this house for 40 years.",
+      "Grandmother has lived in this house for forty years.",
+      "Grandmother has lived in this house for 40 years.",
+      "Grandma has been living in this house for forty years.",
+      "Grandma has been living in this house for 40 years.",
+      "Grandma has lived in this house for forty years.",
+      "Grandma has lived in this house for 40 years.",
+      "My grandmother has been living in this house for forty years.",
+      "My grandmother has been living in this house for 40 years.",
+      "My grandmother has lived in this house for forty years.",
+      "My grandmother has lived in this house for 40 years.",
+      "My grandma has been living in this house for forty years.",
+      "My grandma has been living in this house for 40 years.",
+      "My grandma has lived in this house for forty years.",
+      "My grandma has lived in this house for 40 years.",
+      "Aaji has been living in this house for forty years.",
+      "Aaji has been living in this house for 40 years.",
+      "Aaji has lived in this house for forty years.",
+      "Aaji has lived in this house for 40 years.",
+      "Granny has been living in this house for forty years.",
+      "Granny has been living in this house for 40 years.",
+      "Granny has lived in this house for forty years.",
+      "Granny has lived in this house for 40 years.",
+      "Our grandmother has been living in this house for forty years.",
+      "Our grandmother has been living in this house for 40 years.",
+      "Our grandmother has lived in this house for forty years.",
+      "Our grandmother has lived in this house for 40 years."
      ],
-     "reason": "पोहोचेपर्यंत is **“by the time we got to”**, and the rain stopped **earlier**."
+     "reason": "Forty years is **a length**: “for”. And she still lives there: **“has been living”** or “has lived”."
     }
    ],
    "model": {
-    "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती.",
-    "en": "By the time we arrived, the train had left."
+    "mr": "मी मीराला शाळेपासून ओळखतो.",
+    "en": "I have known Meera since school."
    },
    "understand": {
     "loom": {
      "mr": [
-      "आम्ही",
-      "पोहोचेपर्यंत",
-      "गाडी",
-      "सुटली होती"
+      "मी",
+      "मीराला",
+      "शाळेपासून",
+      "ओळखतो"
      ],
      "en": [
-      "By the time",
-      "we",
-      "arrived",
-      "the train",
-      "had left"
+      "I",
+      "have known",
+      "Meera",
+      "since school"
      ],
      "pairs": [
       [
        0,
-       1
-      ],
-      [
-       1,
-       0,
-       "key"
+       0
       ],
       [
        1,
@@ -452,119 +418,299 @@
       ],
       [
        2,
-       3
+       3,
+       "key"
       ],
       [
        3,
-       4
+       1
       ]
      ],
-     "pick": 0
+     "pick": 3
     },
-    "mr": "“पोहोचेपर्यंत” हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: “by the time” आणि “we arrived”. “सुटली होती” मधल्या “होती” साठी “had” येतं.",
-    "en": "“By the time” means that something was **finished before that moment**. After it comes a full sentence, in the simple past: by the time she called, by the time I woke up. “Until” is different: it’s for something that **continued up to that moment**."
+    "mr": "-पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. इंग्रजीत त्यासाठी दोन वेगळे शब्द आहेत: “since school”, “for ten years”.",
+    "en": "Ask yourself: is it **a point or a length**? A point on the calendar takes **“since”**: since 2019, since Monday, since I was ten. A length of time takes **“for”**: for a week, for ages."
    },
    "takeaway": [
-    "By the time + simple past, and then “had”.",
-    "“-पर्यंत”: by the time, आणि मग “had”."
+    "The start: since Monday. The length: for two days.",
+    "सुरुवात सांगितली: since Monday. कालावधी सांगितला: for two days."
+   ]
+  },
+  {
+   "id": "done",
+   "menu": "How long, how much",
+   "title": "How long, or how much: “been writing”, “written”",
+   "titleMr": "किती वेळ, की किती काम?",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I’ve been reading three chapters today.",
+     "right": "I’ve read three chapters today.",
+     "why": "“Three” says **how much is done**, so use “have read”.",
+     "mr": "मी आज तीन प्रकरणं वाचलीत."
+    },
+    {
+     "wrong": "Your hair is wet. Have you swum?",
+     "right": "Your hair is wet. Have you been swimming?",
+     "why": "You aren’t asking about a result. **The activity** explains the wet hair.",
+     "mr": "तुझे केस ओले आहेत. पोहत होतास का?",
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
+    },
+    {
+     "wrong": "I’ve been having this car for ten years.",
+     "right": "I’ve had this car for ten years.",
+     "why": "Owning a car isn’t an activity. As in lesson 6, this “have” takes **no “-ing”**.",
+     "mr": "माझ्याकडे ही गाडी दहा वर्षांपासून आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’ve been writing emails all morning. I’ve written twelve.",
+     "mr": "मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत."
+    },
+    {
+     "en": "I’ve been writing emails all morning. I’ve written twelve, and eleven of them say sorry.",
+     "add": "and eleven of them say sorry",
+     "note": "What an email says is **true at any time**, so the present simple: “say”.",
+     "mr": "मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत, आणि त्यातल्या अकरांत माफी आहे."
+    },
+    {
+     "en": "I’ve been writing emails all morning. I’ve written twelve, and eleven of them say sorry for the first.",
+     "add": "for the first",
+     "note": "This “for” gives **the reason**. It isn’t a length of time.",
+     "mr": "मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत, आणि त्यातल्या अकरांत पहिल्याबद्दल माफी आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "Your eyes are red, and your friend looks worried. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Don’t worry, I’ve been chopping onions.",
+       "reason": "**The activity** explains your eyes."
+      },
+      {
+       "text": "Don’t worry, I’ve chopped three onions.",
+       "reason": "This reports **a finished job**, not the reason for the tears."
+      },
+      {
+       "text": "Don’t worry, I chop onions.",
+       "reason": "This is **a habit**, not today."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तिने या वर्षी वीस पुस्तकं वाचलीत.",
+     "quoteMr": true,
+     "parts": [
+      "twenty books",
+      "has read",
+      "she",
+      "this year"
+     ],
+     "accepted": [
+      "She has read twenty books this year.",
+      "This year, she has read twenty books."
+     ],
+     "reason": "“Twenty” is **how many**, so “has read”."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We have been visiting four flats so far.",
+     "accepted": [
+      "We have visited four flats so far.",
+      "We’ve visited four flats so far.",
+      "We have seen four flats so far.",
+      "So far, we have visited four flats."
+     ],
+     "reason": "“Four” says **how many**: “have visited”."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी दिवसभर घर साफ करतोय, आणि फक्त एक खोली झालीये.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ve been cleaning the house all day, and I’ve finished only one room.",
+      "I’ve been cleaning the house all day, and only one room is done.",
+      "I’ve been cleaning the house all day, and I’ve only finished one room.",
+      "I’ve been cleaning the house all day, and I’ve only done one room.",
+      "I’ve been cleaning the house all day, and I’ve done only one room.",
+      "I’ve been cleaning the house all day, and only one room is finished.",
+      "I’ve been cleaning the house all day, and I’ve cleaned only one room.",
+      "I’ve been cleaning the house all day, and I’ve only cleaned one room.",
+      "I’ve been cleaning the house all day, and only one room is clean.",
+      "I’ve been cleaning the house all day, and just one room is done.",
+      "I’ve been cleaning the house the whole day, and I’ve finished only one room.",
+      "I’ve been cleaning the house the whole day, and only one room is done.",
+      "I’ve been cleaning the house the whole day, and I’ve only finished one room.",
+      "I’ve been cleaning the house the whole day, and I’ve only done one room.",
+      "I’ve been cleaning the house the whole day, and I’ve done only one room.",
+      "I’ve been cleaning the house the whole day, and only one room is finished.",
+      "I’ve been cleaning the house the whole day, and I’ve cleaned only one room.",
+      "I’ve been cleaning the house the whole day, and I’ve only cleaned one room.",
+      "I’ve been cleaning the house the whole day, and only one room is clean.",
+      "I’ve been cleaning the house the whole day, and just one room is done.",
+      "I’ve been cleaning the house all day, but I’ve finished only one room.",
+      "I’ve been cleaning the house all day, but only one room is done.",
+      "I’ve been cleaning the house all day, but I’ve only finished one room.",
+      "I’ve been cleaning the house all day, but I’ve only done one room.",
+      "I’ve been cleaning the house all day, but I’ve done only one room.",
+      "I’ve been cleaning the house all day, but I’ve only cleaned one room.",
+      "I’ve been cleaning the house the whole day, but I’ve finished only one room.",
+      "I’ve been cleaning the house the whole day, but only one room is done.",
+      "I’ve been cleaning the house the whole day, but I’ve only finished one room.",
+      "I’ve been cleaning the house the whole day, but I’ve only done one room.",
+      "I’ve been cleaning the house the whole day, but I’ve done only one room.",
+      "I’ve been cleaning the house the whole day, but I’ve only cleaned one room."
+     ],
+     "reason": "How long: **“have been cleaning”**. How much: **one room, done**."
+    }
+   ],
+   "model": {
+    "mr": "मी सकाळपासून ईमेल लिहितोय. बारा लिहून झालेत.",
+    "en": "I’ve been writing emails all morning. I’ve written twelve."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "बारा",
+      "लिहून झालेत"
+     ],
+     "en": [
+      "I’ve",
+      "written",
+      "twelve"
+     ],
+     "pairs": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“लिहितोय” सांगतं, की काम **किती वेळ चालू आहे**. “लिहून झालेत” सांगतं, की **किती काम झालं**. इंग्रजीतही दोन वेगळी रूपं आहेत: been writing, written.",
+    "en": "“Been writing” is about **the activity**: how long it has gone on, or why you’re tired. “Written” is about **the result**: how many, how much, or finished. So a number of things goes with the second one."
+   },
+   "takeaway": [
+    "How long? Have been writing. How many, or finished? Have written.",
+    "किती वेळ? have been writing. किती झालं, की संपलं? have written."
    ]
   }
  ],
  "read": {
-  "menu": "Story: the last seat",
-  "title": "The last seat",
-  "art": "ticket",
-  "lead": "A film, two friends, and a man who had seen it before.",
+  "menu": "Story: the new neighbour",
+  "title": "The new neighbour",
+  "art": "cake",
+  "lead": "Everyone in the lane has been there for a long time. Some of them mention it.",
   "story": [
-   "By the time Rohan and Sagar found the cinema, the film had already started. They had taken the wrong bus, and then they had blamed each other for ten minutes.",
-   "The hall was dark. They found two seats next to an old man with a large bag of popcorn. “What have we missed?” whispered Rohan.",
-   "“Not much,” the old man whispered back. “A rich man has died. The police think that it was his brother.”",
-   "The film was wonderful. There was a storm, a locked room and a letter in green ink. Rohan forgot the bus, the rain and even Sagar. After half an hour, he was sure that the brother hadn’t done it. “It’s the doctor,” he told Sagar quietly.",
-   "The old man smiled and offered them some popcorn. “That’s what I thought,” he said, “the first time I saw it.”",
-   "Rohan stopped chewing. “You’ve seen it before?”",
-   "“Four times,” said the old man. “I had promised my wife that I would never tell anyone the ending.” He looked at the screen and sighed. “It’s such a pity. The cook was so good in the first part.”"
+   "Neha moved into the old lane in March. On her first evening, she met Mr Joshi, who was watering his plants. “New?” he asked. “Yes,” said Neha. “And you? How long have you been living here?”",
+   "“Since 1974,” said Mr Joshi, and he stood a little straighter. “I’ve been watering this tree since it was this small.” He held up one finger.",
+   "Neha was impressed. She told Mrs Patil about it the next morning. “1974?” said Mrs Patil. “We’ve been here since 1971. He’s new.”",
+   "For the next month, Neha heard about it from everyone. The milkman had been coming since 1980. The tailor had been cutting trousers in the same shop for thirty-five years, and his scissors were older than Neha.",
+   "In June, a young couple moved into the flat upstairs. They had two suitcases and one plant, and they looked a little lost. “Have you been living here long?” the woman asked.",
+   "Neha looked at the lane. She thought about Mr Joshi, Mrs Patil and the scissors. She stood a little straighter. “Since March,” she said."
   ],
   "gloss": [
    [
-    "they had blamed each other",
-    "त्यांनी एकमेकांना दोष दिला होता"
+    "moved into the old lane",
+    "जुन्या गल्लीत रहायला आली"
    ],
    [
-    "a locked room",
-    "आतून बंद असलेली खोली"
+    "He held up one finger",
+    "त्याने एक बोट वर केलं"
    ],
    [
-    "Rohan stopped chewing",
-    "रोहनचं चघळणं थांबलं"
+    "Neha was impressed",
+    "नेहावर छाप पडली"
    ],
    [
-    "It’s such a pity",
-    "किती वाईट वाटतं"
+    "they looked a little lost",
+    "ते थोडे गोंधळलेले दिसत होते"
    ]
   ],
   "ask": [
    {
     "id": "d1",
     "type": "choose",
-    "ask": "What happened first?",
+    "ask": "Why does Mrs Patil call Mr Joshi “new”?",
     "correct": 0,
     "options": [
      {
-      "text": "They took the wrong bus.",
-      "reason": "“They **had taken** the wrong bus” comes before everything else."
+      "text": "She came to the lane before him.",
+      "reason": "She has been there **since 1971**. He came **three years later**."
      },
      {
-      "text": "They found two seats.",
-      "reason": "That came **after** the film had started."
+      "text": "He moved in with Neha in March.",
+      "reason": "**Neha** moved in in March. He came in 1974."
      },
      {
-      "text": "The film started.",
-      "reason": "It started **while they were lost**."
+      "text": "He waters the plants every evening.",
+      "reason": "That’s true, but it **isn’t the reason**."
      }
     ]
    },
    {
     "id": "d2",
     "type": "choose",
-    "ask": "The old man says, “That’s what I thought, the first time I saw it.” What does Rohan learn?",
-    "correct": 1,
+    "ask": "Which one is a length of time?",
+    "correct": 2,
     "options": [
      {
-      "text": "The film is boring.",
-      "reason": "The old man has seen it **four times**."
+      "text": "1980",
+      "reason": "That’s **a point**: since 1980."
      },
      {
-      "text": "His idea is wrong.",
-      "reason": "He **thought so the first time**. Now he knows better."
+      "text": "March",
+      "reason": "That’s **a point** too: since March."
      },
      {
-      "text": "His idea is right.",
-      "reason": "If it were right, the old man **wouldn’t smile like that**."
+      "text": "thirty-five years",
+      "reason": "How long? **For thirty-five years**."
      }
     ]
    },
    {
     "id": "d3",
     "type": "choose",
-    "ask": "Who did it?",
+    "ask": "Why does Neha stand “a little straighter” at the end?",
     "correct": 0,
     "options": [
      {
-      "text": "The cook",
-      "reason": "He “was so good **in the first part**“. Now we know what comes in the second."
+      "text": "She feels like one of the old neighbours.",
+      "reason": "She does **just what Mr Joshi did**, after only three months."
      },
      {
-      "text": "The brother",
-      "reason": "Rohan is **sure that he didn’t**, and nobody says that he did."
+      "text": "She has lived there for many years.",
+      "reason": "She came in March, and **now it’s June**."
      },
      {
-      "text": "The doctor",
-      "reason": "That’s **Rohan’s guess**."
+      "text": "She is taller than the young woman.",
+      "reason": "The story **doesn’t compare** them."
      }
     ]
    }
   ],
-  "jokeMr": "आजोबांनी बायकोला वचन दिलं होतं, की **शेवट कोणालाही सांगणार नाही**. लगेच पुढच्या वाक्यात ते स्वयंपाक्याबद्दल हळहळतात, आणि **शेवट फुटतो**! त्यांना वाटतं, आपण काहीच सांगितलं नाही."
+  "jokeMr": "श्री. जोशी “Since 1974” म्हणताना ताठ उभे राहतात. शेवटी नेहाही **तसंच करते, पण म्हणते, “Since March”**! फक्त तीन महिने झालेत. वाक्य तेच, अभिमान तोच, **फक्त आकडा छोटा**. त्यातच गंमत आहे."
  },
  "words": {
   "menu": "Eight word partners",
@@ -573,187 +719,194 @@
   "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
   "list": [
    {
-    "en": "take the wrong bus",
-    "mr": "चुकीच्या बसमध्ये बसणं",
-    "pair": "In Marathi, you sit in the wrong bus. In English, you take it.",
+    "en": "move into a flat",
+    "mr": "फ्लॅटमध्ये रहायला जाणं",
+    "pair": "रहायला जाणं is “move into”. You “move out of” the old one.",
     "place": "the lesson",
-    "seen": "taken the wrong bus",
-    "example": "We took the wrong bus and saw a new part of the city."
+    "seen": "moved into the flat",
+    "example": "They moved into a bigger flat."
    },
    {
-    "en": "blame someone for something",
-    "mr": "-ला दोष देणं",
-    "pair": "दोष देणं is one word here: “blame”. After it comes the person, and then “for”.",
+    "en": "water the plants",
+    "mr": "झाडांना पाणी घालणं",
+    "pair": "In English, “water” can be the action too: you water the plants.",
     "place": "the lesson",
-    "seen": "blamed each other for",
-    "example": "Don’t blame me for the rain."
+    "seen": "watering his plants",
+    "example": "Could you water the plants while I’m away?"
    },
    {
-    "en": "each other",
-    "mr": "एकमेकांना",
-    "pair": "एकमेकांना is one word, and it works for two people or more. In English, the two words never change.",
+    "en": "the next morning",
+    "mr": "दुसऱ्या दिवशी सकाळी",
+    "pair": "दुसरा is “second”, but for time English says “next”.",
     "place": "the lesson",
-    "seen": "each other",
-    "example": "They help each other."
+    "seen": "the next morning",
+    "example": "We left the next morning."
    },
    {
-    "en": "half an hour",
-    "mr": "अर्धा तास",
-    "pair": "In Marathi, “half hour”. In English, “an” comes in the middle.",
+    "en": "hear about something",
+    "mr": "-बद्दल ऐकणं, कळणं",
+    "pair": "मला कळलं often becomes “I heard about it”.",
     "place": "the lesson",
-    "seen": "half an hour",
-    "example": "I’ll be back in half an hour."
+    "seen": "heard about it",
+    "example": "I heard about your new job."
    },
    {
-    "en": "do it",
-    "mr": "(गुन्हा) करणं",
-    "pair": "In a crime story, “Who did it?” means “Who is guilty?”",
+    "en": "hold up a finger",
+    "mr": "बोट वर करणं",
+    "pair": "“Hold up” means to raise something and keep it there, so that people can see.",
     "place": "the lesson",
-    "seen": "hadn’t done it",
-    "example": "I didn’t do it!"
+    "seen": "held up one finger",
+    "example": "She held up her ticket."
    },
    {
-    "en": "offer someone some popcorn",
-    "mr": "पॉपकॉर्न पुढे करणं",
-    "pair": "पुढे करणं is “offer”: you ask whether they’d like some.",
+    "en": "look lost",
+    "mr": "गोंधळलेला दिसणं",
+    "pair": "दिसतो is “looks”, with no “is”: he looks lost.",
     "place": "the lesson",
-    "seen": "offered them some popcorn",
-    "example": "She offered us some tea."
+    "seen": "they looked a little lost",
+    "example": "You look tired."
    },
    {
-    "en": "promise someone that",
-    "mr": "-ला वचन देणं",
-    "pair": "वचन देणं can be one word: “promise”. The person comes right after it, with no “to”.",
+    "en": "older than",
+    "mr": "पेक्षा जुना, मोठा",
+    "pair": "-पेक्षा is “than”. It comes after “older”, not before.",
     "place": "the lesson",
-    "seen": "promised my wife that",
-    "example": "I promised my mother that I’d call."
+    "seen": "older than Neha",
+    "example": "This house is older than my father."
    },
    {
-    "en": "such a pity",
-    "mr": "किती वाईट",
-    "pair": "A soft way to say that something is sad: “What a pity” and “It’s such a pity”.",
+    "en": "be impressed",
+    "mr": "छाप पडणं, कौतुक वाटणं",
+    "pair": "In Marathi, a छाप falls on you. In English, you are impressed.",
     "place": "the lesson",
-    "seen": "such a pity",
-    "example": "It’s such a pity that you can’t come."
+    "seen": "Neha was impressed",
+    "example": "The whole team was impressed."
    }
   ],
   "ask": [
    {
     "id": "w1",
     "type": "type",
-    "ask": "Correct this sentence",
-    "quote": "I promised to my sister that I’d help.",
+    "ask": "Say this in English",
+    "quote": "ती खूप थकलेली दिसतेय.",
+    "quoteMr": true,
     "accepted": [
-     "I promised my sister that I’d help.",
-     "I promised my sister that I would help.",
-     "I promised to help my sister."
+     "She looks very tired.",
+     "She looks really tired.",
+     "She looks so tired.",
+     "She’s looking very tired.",
+     "She’s looking really tired.",
+     "She’s looking so tired."
     ],
-    "reason": "“Promise” takes the person **with no “to”**."
+    "reason": "दिसणं is **“look”**. “She looks tired” is the most common, even for now."
    },
    {
     "id": "w2",
-    "type": "type",
-    "ask": "Say this in English",
-    "quote": "मी अर्ध्या तासात येतो.",
-    "quoteMr": true,
-    "accepted": [
-     "I’ll come in half an hour.",
-     "I’ll be there in half an hour.",
-     "I’ll be back in half an hour.",
-     "I’ll be here in half an hour.",
-     "I’ll be with you in half an hour.",
-     "I’ll be there within half an hour.",
-     "I’m coming in half an hour."
-    ],
-    "reason": "अर्धा तास is **“half an hour”**, with “an” in the middle."
+    "type": "choose",
+    "ask": "You’re going on holiday, and your plants need water. What do you ask your neighbour?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Could you water my plants?",
+      "reason": "“Water” is **the action** here."
+     },
+     {
+      "text": "Could you put water my plants?",
+      "reason": "This needs **“water” alone**, or “give my plants some water”."
+     },
+     {
+      "text": "Could you pour my plants?",
+      "reason": "You pour **water**, not plants."
+     }
+    ]
    },
    {
     "id": "w3",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "ते एकमेकांना रोज फोन करतात.",
+    "quote": "आम्ही दुसऱ्या दिवशी सकाळी निघालो.",
     "quoteMr": true,
     "parts": [
-     "every day",
-     "call",
-     "they",
-     "each other"
+     "morning",
+     "left",
+     "we",
+     "the next"
     ],
     "accepted": [
-     "They call each other every day.",
-     "Every day, they call each other."
+     "We left the next morning.",
+     "The next morning, we left."
     ],
-    "reason": "एकमेकांना is **“each other”**."
+    "reason": "दुसऱ्या दिवशी is **“the next”** day."
    }
   ]
  },
  "write": {
   "menu": "Your own words",
-  "title": "A story in two steps",
-  "art": "ticket",
-  "lead": "Every good story has something that had already happened. Write yours, and make the order clear.",
+  "title": "How long have you been doing it?",
+  "art": "flag",
+  "lead": "People ask this at interviews, at weddings and in the lift. Have two good answers ready.",
   "versions": [
    {
-    "name": "A journey",
-    "task": "Think of a day when you were late for something. Write two sentences: what had already happened, and what you did then.",
+    "name": "College",
+    "task": "Write one sentence with “since” and one with “for”: about a place, a hobby or a friend. Both things are still true today.",
     "model": [
-     "By the time I got to the exam hall, everyone had sat down and the teacher had closed the door.",
-     "I knocked and showed him my best smile."
+     "I’ve been playing the tabla since I was eight, and my neighbours have been very patient.",
+     "I’ve known my best friend for eleven years."
     ]
    },
    {
-    "name": "A surprise",
-    "task": "Think of a surprise, good or bad. Write two sentences: what had already happened, and what you did then.",
+    "name": "Work",
+    "task": "Write one sentence with “since” and one with “for”: about a job, a skill or a colleague. Both things are still true today.",
     "model": [
-     "When I came home on my birthday, my friends had hidden behind the sofa.",
-     "I had forgotten the date, so I was the most surprised person in the room."
+     "I’ve been working with this team since August.",
+     "I’ve been trying to clear my inbox for three weeks."
     ]
    }
   ],
   "plan": [
    [
-    "आधी काय घडलं होतं? had + तिसरं रूप.",
-    "What came first? “Had” and the third form."
+    "अजून चालू आहे ना? have been + -ing.",
+    "Is it still going on? “I’ve been” and “-ing”."
    ],
    [
-    "नंतर काय घडलं? साधा भूतकाळ.",
-    "What came next? The simple past."
+    "सुरुवात: since. कालावधी: for.",
+    "A starting point takes “since”. A length takes “for”."
    ]
   ],
   "checks": [
-   "The earlier action has “had”.",
-   "After “had” comes the third form: “gone”, “left”, “hidden”.",
-   "The later action is in the simple past, with no “had”."
+   "Both sentences have “have” or “has”.",
+   "“Since” is followed by a point: a day, a year or an event.",
+   "“For” is followed by a length: days, months or years."
   ]
  },
  "speak": {
   "menu": "Say it aloud",
-  "title": "Too late by a minute",
+  "title": "How long have you lived here?",
   "art": "mic",
-  "lead": "You reached the station, and something had already happened. Tell a friend what, in two or three sentences.",
+  "lead": "It’s June. You moved in at the start of March. Give a short answer, then add a detail that keeps the conversation going.",
   "plan": [
    [
-    "कधी पोहोचलात?",
-    "Start with “By the time”."
+    "मार्चपासून",
+    "Start with the month."
    ],
    [
-    "त्याआधी काय झालं होतं?",
-    "Use “had” for what came first."
+    "तीन महिन्यांपासून",
+    "Try again with the length of time."
    ]
   ],
   "checks": [
-   "Is it clear what happened first?",
-   "Did you use “had” only where you needed it?"
+   "Did you use “since” with a starting point and “for” with a length of time?",
+   "Could your neighbour easily reply to your last sentence?"
   ],
   "plain": [
-   "The bare facts",
-   "By the time I reached the station, the train had left."
+   "In the lift",
+   "Since March. What about you?"
   ],
   "polished": [
-   "As a story",
-   "By the time I reached the station, the train had left. I’d run all the way with a cake in my hands. The cake had arrived in three pieces, and I ate two of them."
+   "Over a cup of tea",
+   "We’ve been here for three months, and I’m still finding new places to eat."
   ],
-  "mr": "“Reached” ही भूतकाळातली वेळ, आणि त्याआधी घडलेलं “had left”. दुसऱ्यात एकदा चित्र तयार झालं, की पुढच्या घटना साध्या भूतकाळात."
+  "mr": "प्रश्नात “lived here” आलंय, त्यामुळे उत्तरात नुसतं “Since March” पुरेसं आहे. गप्पा पुढे न्यायच्या तर एखादी आठवण सांगा किंवा समोरच्यालाही विचारा."
  },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
@@ -761,30 +914,31 @@
    "id": "t1",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "When we got to the airport, the flight has left.",
+   "quote": "She is teaching here since 2015.",
    "accepted": [
-    "When we got to the airport, the flight had left.",
-    "When we got to the airport, the flight had already left."
+    "She has been teaching here since 2015.",
+    "She’s been teaching here since 2015.",
+    "She has taught here since 2015."
    ],
-   "reason": "Two past things, and the flight was **first**: **“had left”**."
+   "reason": "She started in 2015 and **still teaches**: “has been teaching”."
   },
   {
    "id": "t2",
    "type": "choose",
-   "ask": "You went to a wedding last Sunday. It’s your only news. What do you say?",
+   "ask": "How long is one semester? You began in July, and now it’s September. What do you say?",
    "correct": 1,
    "options": [
     {
-     "text": "I have gone to a wedding on Sunday.",
-     "reason": "“On Sunday” is **a finished time**, so there’s no “have”."
+     "text": "I’m studying here for two months.",
+     "reason": "This doesn’t cover **the time from July until now**."
     },
     {
-     "text": "I went to a wedding on Sunday.",
-     "reason": "**One past thing**, so the simple past is enough."
+     "text": "I’ve been studying here for two months.",
+     "reason": "Two months is **a length**, and you’re still there."
     },
     {
-     "text": "I had gone to a wedding on Sunday.",
-     "reason": "“Had” makes people wait for **a second event**."
+     "text": "I’ve been studying here since two months.",
+     "reason": "“Since” needs **a point**: since July."
     }
    ]
   },
@@ -792,208 +946,78 @@
    "id": "t3",
    "type": "type",
    "ask": "Say this in English",
-   "quote": "मी उठेपर्यंत आईने नाश्ता बनवला होता.",
+   "quote": "पाऊस सकाळपासून पडतोय.",
    "quoteMr": true,
    "accepted": [
-    "By the time I woke up, my mother had made breakfast.",
-    "By the time I woke up, my mother had made the breakfast.",
-    "By the time I woke up, my mother had cooked breakfast.",
-    "By the time I woke up, my mother had cooked the breakfast.",
-    "By the time I woke up, my mother had prepared breakfast.",
-    "By the time I woke up, my mother had prepared the breakfast.",
-    "By the time I woke up, Mother had made breakfast.",
-    "By the time I woke up, Mother had made the breakfast.",
-    "By the time I woke up, Mother had cooked breakfast.",
-    "By the time I woke up, Mother had cooked the breakfast.",
-    "By the time I woke up, Mother had prepared breakfast.",
-    "By the time I woke up, Mother had prepared the breakfast.",
-    "By the time I woke up, Mum had made breakfast.",
-    "By the time I woke up, Mum had made the breakfast.",
-    "By the time I woke up, Mum had cooked breakfast.",
-    "By the time I woke up, Mum had cooked the breakfast.",
-    "By the time I woke up, Mum had prepared breakfast.",
-    "By the time I woke up, Mum had prepared the breakfast.",
-    "By the time I woke up, my mum had made breakfast.",
-    "By the time I woke up, my mum had made the breakfast.",
-    "By the time I woke up, my mum had cooked breakfast.",
-    "By the time I woke up, my mum had cooked the breakfast.",
-    "By the time I woke up, my mum had prepared breakfast.",
-    "By the time I woke up, my mum had prepared the breakfast.",
-    "By the time I woke up, Mom had made breakfast.",
-    "By the time I woke up, Mom had made the breakfast.",
-    "By the time I woke up, Mom had cooked breakfast.",
-    "By the time I woke up, Mom had cooked the breakfast.",
-    "By the time I woke up, Mom had prepared breakfast.",
-    "By the time I woke up, Mom had prepared the breakfast.",
-    "By the time I woke up, my mom had made breakfast.",
-    "By the time I woke up, my mom had made the breakfast.",
-    "By the time I woke up, my mom had cooked breakfast.",
-    "By the time I woke up, my mom had cooked the breakfast.",
-    "By the time I woke up, my mom had prepared breakfast.",
-    "By the time I woke up, my mom had prepared the breakfast.",
-    "By the time I got up, my mother had made breakfast.",
-    "By the time I got up, my mother had made the breakfast.",
-    "By the time I got up, my mother had cooked breakfast.",
-    "By the time I got up, my mother had cooked the breakfast.",
-    "By the time I got up, my mother had prepared breakfast.",
-    "By the time I got up, my mother had prepared the breakfast.",
-    "By the time I got up, Mother had made breakfast.",
-    "By the time I got up, Mother had made the breakfast.",
-    "By the time I got up, Mother had cooked breakfast.",
-    "By the time I got up, Mother had cooked the breakfast.",
-    "By the time I got up, Mother had prepared breakfast.",
-    "By the time I got up, Mother had prepared the breakfast.",
-    "By the time I got up, Mum had made breakfast.",
-    "By the time I got up, Mum had made the breakfast.",
-    "By the time I got up, Mum had cooked breakfast.",
-    "By the time I got up, Mum had cooked the breakfast.",
-    "By the time I got up, Mum had prepared breakfast.",
-    "By the time I got up, Mum had prepared the breakfast.",
-    "By the time I got up, my mum had made breakfast.",
-    "By the time I got up, my mum had made the breakfast.",
-    "By the time I got up, my mum had cooked breakfast.",
-    "By the time I got up, my mum had cooked the breakfast.",
-    "By the time I got up, my mum had prepared breakfast.",
-    "By the time I got up, my mum had prepared the breakfast.",
-    "By the time I got up, Mom had made breakfast.",
-    "By the time I got up, Mom had made the breakfast.",
-    "By the time I got up, Mom had cooked breakfast.",
-    "By the time I got up, Mom had cooked the breakfast.",
-    "By the time I got up, Mom had prepared breakfast.",
-    "By the time I got up, Mom had prepared the breakfast.",
-    "By the time I got up, my mom had made breakfast.",
-    "By the time I got up, my mom had made the breakfast.",
-    "By the time I got up, my mom had cooked breakfast.",
-    "By the time I got up, my mom had cooked the breakfast.",
-    "By the time I got up, my mom had prepared breakfast.",
-    "By the time I got up, my mom had prepared the breakfast.",
-    "My mother had made breakfast by the time I woke up.",
-    "My mother had made breakfast by the time I got up.",
-    "My mother had made the breakfast by the time I woke up.",
-    "My mother had made the breakfast by the time I got up.",
-    "My mother had cooked breakfast by the time I woke up.",
-    "My mother had cooked breakfast by the time I got up.",
-    "My mother had cooked the breakfast by the time I woke up.",
-    "My mother had cooked the breakfast by the time I got up.",
-    "My mother had prepared breakfast by the time I woke up.",
-    "My mother had prepared breakfast by the time I got up.",
-    "My mother had prepared the breakfast by the time I woke up.",
-    "My mother had prepared the breakfast by the time I got up.",
-    "Mother had made breakfast by the time I woke up.",
-    "Mother had made breakfast by the time I got up.",
-    "Mother had made the breakfast by the time I woke up.",
-    "Mother had made the breakfast by the time I got up.",
-    "Mother had cooked breakfast by the time I woke up.",
-    "Mother had cooked breakfast by the time I got up.",
-    "Mother had cooked the breakfast by the time I woke up.",
-    "Mother had cooked the breakfast by the time I got up.",
-    "Mother had prepared breakfast by the time I woke up.",
-    "Mother had prepared breakfast by the time I got up.",
-    "Mother had prepared the breakfast by the time I woke up.",
-    "Mother had prepared the breakfast by the time I got up.",
-    "Mum had made breakfast by the time I woke up.",
-    "Mum had made breakfast by the time I got up.",
-    "Mum had made the breakfast by the time I woke up.",
-    "Mum had made the breakfast by the time I got up.",
-    "Mum had cooked breakfast by the time I woke up.",
-    "Mum had cooked breakfast by the time I got up.",
-    "Mum had cooked the breakfast by the time I woke up.",
-    "Mum had cooked the breakfast by the time I got up.",
-    "Mum had prepared breakfast by the time I woke up.",
-    "Mum had prepared breakfast by the time I got up.",
-    "Mum had prepared the breakfast by the time I woke up.",
-    "Mum had prepared the breakfast by the time I got up.",
-    "My mum had made breakfast by the time I woke up.",
-    "My mum had made breakfast by the time I got up.",
-    "My mum had made the breakfast by the time I woke up.",
-    "My mum had made the breakfast by the time I got up.",
-    "My mum had cooked breakfast by the time I woke up.",
-    "My mum had cooked breakfast by the time I got up.",
-    "My mum had cooked the breakfast by the time I woke up.",
-    "My mum had cooked the breakfast by the time I got up.",
-    "My mum had prepared breakfast by the time I woke up.",
-    "My mum had prepared breakfast by the time I got up.",
-    "My mum had prepared the breakfast by the time I woke up.",
-    "My mum had prepared the breakfast by the time I got up.",
-    "Mom had made breakfast by the time I woke up.",
-    "Mom had made breakfast by the time I got up.",
-    "Mom had made the breakfast by the time I woke up.",
-    "Mom had made the breakfast by the time I got up.",
-    "Mom had cooked breakfast by the time I woke up.",
-    "Mom had cooked breakfast by the time I got up.",
-    "Mom had cooked the breakfast by the time I woke up.",
-    "Mom had cooked the breakfast by the time I got up.",
-    "Mom had prepared breakfast by the time I woke up.",
-    "Mom had prepared breakfast by the time I got up.",
-    "Mom had prepared the breakfast by the time I woke up.",
-    "Mom had prepared the breakfast by the time I got up.",
-    "My mom had made breakfast by the time I woke up.",
-    "My mom had made breakfast by the time I got up.",
-    "My mom had made the breakfast by the time I woke up.",
-    "My mom had made the breakfast by the time I got up.",
-    "My mom had cooked breakfast by the time I woke up.",
-    "My mom had cooked breakfast by the time I got up.",
-    "My mom had cooked the breakfast by the time I woke up.",
-    "My mom had cooked the breakfast by the time I got up.",
-    "My mom had prepared breakfast by the time I woke up.",
-    "My mom had prepared breakfast by the time I got up.",
-    "My mom had prepared the breakfast by the time I woke up.",
-    "My mom had prepared the breakfast by the time I got up."
+    "It’s been raining since this morning.",
+    "It’s been raining since morning.",
+    "It’s been raining since the morning.",
+    "It has been raining since this morning.",
+    "It has been raining since morning.",
+    "It has been raining since the morning.",
+    "It has rained since this morning.",
+    "It has rained since morning.",
+    "It’s been raining all morning."
    ],
-   "reason": "उठेपर्यंत is **“by the time I woke up”**. Breakfast was ready **before that**."
+   "reason": "It started in the morning and **hasn’t stopped**. And from lesson 2, the sentence starts with **“it”**."
   },
   {
    "id": "t4",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "We are friends since college.",
+   "quote": "I have finished the book last night.",
    "accepted": [
-    "We have been friends since college.",
-    "We’ve been friends since college."
+    "I finished the book last night.",
+    "Last night, I finished the book."
    ],
-   "reason": "From lesson 8: it began in college, and it’s **still true**."
+   "reason": "From lesson 8: “last night” is **finished**, so no “have”."
   },
   {
    "id": "t5",
    "type": "arrange",
    "ask": "Put this in English",
-   "quote": "तुम्हाला आता काही प्रश्न आहेत का?",
+   "quote": "तिच्याकडे माझी चावी आहे.",
    "quoteMr": true,
    "parts": [
-    "you",
-    "any questions",
-    "now",
-    "do",
-    "have"
+    "has",
+    "key",
+    "she",
+    "my"
    ],
    "accepted": [
-    "Do you have any questions now?",
-    "Now, do you have any questions?"
+    "She has my key."
    ],
-   "reason": "From lesson 6: questions are something you **have**, with no “-ing”."
+   "reason": "From lesson 6: तिच्याकडे आहे is **“she has”**."
   }
  ],
  "revision": {
   "recall": [
    {
     "id": "r1",
-    "idea": "had",
-    "ask": "“The film started when we arrived” and “The film had started when we arrived.” What’s the difference?",
-    "answer": "In the first, you saw the beginning. In the second, you missed it.",
-    "mr": "“सुरू झाला” आणि “सुरू झाला होता”."
+    "idea": "still",
+    "ask": "आम्ही तीन वर्षांपासून पुण्यात राहतोय. Which small English word is missing in “We have living in Pune”?",
+    "answer": "“Been”: We have been living in Pune for three years.",
+    "mr": "आधी सुरू, अजून चालू: have been living."
    },
    {
     "id": "r2",
-    "idea": "bythetime",
-    "ask": "How do you say आम्ही पोहोचेपर्यंत in English? What do you often need in the other half?",
-    "answer": "By the time we arrived. In the other half, “had”: the train had left.",
-    "mr": "“-पर्यंत”: by the time."
+    "idea": "sincefor",
+    "ask": "When does -पासून become “since”, and when does it become “for”?",
+    "answer": "“Since” for a starting point: since Monday. “For” for a length: for two days.",
+    "mr": "सोमवारपासून: since. दोन दिवसांपासून: for."
    },
    {
     "id": "r3",
+    "idea": "done",
+    "ask": "How long have you been reading, and how many pages have you read? Answer both.",
+    "answer": "For example: “I’ve been reading for an hour. I’ve read thirty pages.” The first is the activity, and the second is the result.",
+    "mr": "किती वेळ? have been reading. किती झालं? have read."
+   },
+   {
+    "id": "r4",
     "idea": "words",
-    "ask": "Which word partners say अर्धा तास, एकमेकांना and वचन देणं? Use each in a sentence of your own.",
-    "answer": "Half an hour, each other and promise someone. For example: “We promised each other that we’d talk for only half an hour.”",
+    "ask": "Which word partners say झाडांना पाणी घालणं, दुसऱ्या दिवशी सकाळी and रहायला जाणं? Use each in a sentence of your own.",
+    "answer": "Water the plants, the next morning and move into. For example: “We moved into the flat at night. The next morning, my mother was already watering the plants.”",
     "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
    }
   ],
@@ -1002,63 +1026,42 @@
     "id": "f1",
     "type": "type",
     "ask": "Correct this sentence",
-    "quote": "I was hungry because I didn’t eat anything all day.",
+    "quote": "How long do you know him?",
     "accepted": [
-     "I was hungry because I hadn’t eaten anything all day.",
-     "I was hungry because I had eaten nothing all day.",
-     "I was hungry because I had not eaten anything all day."
+     "How long have you known him?"
     ],
-    "reason": "Not eating came **before** the hunger: **“hadn’t eaten”**."
+    "reason": "From the past until now: **“have you known”**. “Know” takes no “-ing”."
    },
    {
     "id": "f2",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "तो आला, तेव्हा आम्ही जेवलो होतो.",
+    "quote": "मी गेल्या आठवड्यापासून आजारी आहे.",
     "quoteMr": true,
     "accepted": [
-     "When he came, we had eaten.",
-     "When he came, we had already eaten.",
-     "When he came, we had finished eating.",
-     "When he came, we had finished our meal.",
-     "When he came, we had had lunch.",
-     "When he came, we had had dinner.",
-     "When he arrived, we had eaten.",
-     "When he arrived, we had already eaten.",
-     "When he arrived, we had finished eating.",
-     "When he arrived, we had finished our meal.",
-     "When he arrived, we had had lunch.",
-     "When he arrived, we had had dinner.",
-     "We had eaten when he came.",
-     "We had eaten when he arrived.",
-     "We had already eaten when he came.",
-     "We had already eaten when he arrived.",
-     "We had finished eating when he came.",
-     "We had finished eating when he arrived.",
-     "We had had lunch when he came.",
-     "We had had lunch when he arrived.",
-     "We had had dinner when he came.",
-     "We had had dinner when he arrived."
+     "I’ve been ill since last week.",
+     "I’ve been sick since last week.",
+     "I’ve been unwell since last week."
     ],
-    "reason": "You ate **first**: “had eaten”."
+    "reason": "Last week is **the point where it began**: “since”."
    },
    {
     "id": "f3",
     "type": "choose",
-    "ask": "Which sentence says that you missed the bus?",
+    "ask": "Your friend is on the phone and won’t stop. What do you tell the others?",
     "correct": 1,
     "options": [
      {
-      "text": "When I got to the stop, the bus came.",
-      "reason": "You both arrived **together**."
+      "text": "He’s talking since an hour.",
+      "reason": "An hour is **a length**, and “is talking” doesn’t reach back."
      },
      {
-      "text": "When I got to the stop, the bus had gone.",
-      "reason": "It went **before you got there**."
+      "text": "He’s been talking for an hour.",
+      "reason": "He started an hour ago, and it’s **still going on**."
      },
      {
-      "text": "When I got to the stop, the bus was coming.",
-      "reason": "You’re **just in time**."
+      "text": "He talked for an hour.",
+      "reason": "This says that he **has stopped**."
      }
     ]
    },
@@ -1066,20 +1069,18 @@
     "id": "f4",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "दिवे गेले, तोपर्यंत आमचं काम झालं होतं.",
+    "quote": "आम्ही वर्षानुवर्षं इथेच जेवतो.",
     "quoteMr": true,
     "parts": [
-     "went out",
-     "the lights",
-     "had finished",
-     "by the time",
-     "we"
+     "been eating",
+     "we’ve",
+     "here",
+     "for years"
     ],
     "accepted": [
-     "By the time the lights went out, we had finished.",
-     "We had finished by the time the lights went out."
+     "We’ve been eating here for years."
     ],
-    "reason": "The work was done **before that**: “had finished”."
+    "reason": "वर्षानुवर्षं is **a length**: “for years”."
    }
   ]
  }

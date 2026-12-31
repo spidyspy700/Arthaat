@@ -7,7 +7,7 @@ hookwhy "वेळ मिळाला का" मध्ये आरोप न�
 
 + whole | A third reminder, and still polite | Meera's wedding cards are late. She's cross, but would you know it?
 b Hi Mr Shah, I'm writing about my wedding cards. | The subject first, and no blame. | 10-1
-b Have you had a chance to print the corrected one? | It asks about his time, not about his mistake. | 2-3
+b Have you had a chance to print the corrected one? | It asks about his time, not about his mistake. | 2-4
 b I know that this is a busy month for you. | She sees his side.
 b But I do need them by Friday, because my grandmother writes every address by hand. | Now she's firm, and there's a reason. | 9-1
 b If Friday is difficult, could you tell me today? | An easy way to answer. | 8-3
@@ -21,7 +21,7 @@ k Have you had a chance to? | "झालं का नाही" नको, "ज
 g Have you had a chance to read the form I sent on Monday? | I sent on Monday | It tells them **where to look**. | मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का?
 g Have you had a chance to read the form I sent on Monday, or shall I send it again? | or shall I send it again | Now they can say "yes, please" and **lose nothing**. | मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का, की परत पाठवू?
 x Please remember me to buy milk. | Please remind me to buy milk. | Someone else does it for you: **remind**. | मला दूध आणायची आठवण कर.
-x I am reminding him since Monday. | I've been reminding him since Monday. | From lesson 8: it started then, and it's **still going on**. | मी त्याला सोमवारपासून आठवण करून देतेय.
+x I am reminding him since Monday. | I've been reminding him since Monday. | From lesson 9: it started then, and it's **still going on**. | मी त्याला सोमवारपासून आठवण करून देतेय.
 X Gentle reminder! Form pending! | Just checking: is there anything you need from me for the form? | "Gentle" doesn't make it gentle. **An offer** does. | फॉर्मसाठी तुम्हाला माझ्याकडून काही हवंय का? | better
 c Rohan borrowed your book in May. You'd like to know about it. What do you say?
 * Have you had a chance to finish it? | He can say "not yet" without **feeling bad**.

@@ -132,6 +132,8 @@ def lesson(s):
                 goal['scene'] = f[0]
             elif k == 'lead' and part == 'goal':
                 goal['lead'] = g[0]
+            elif k == 'tense':  # where this lesson sits in the tense table: “simple:past, continuous:past”
+                goal['tenses'] = [x.strip().split(':') for x in g[0].split(',')]
             elif k == 'contrast':
                 goal['contrast'] = g
             elif k == 'hook':

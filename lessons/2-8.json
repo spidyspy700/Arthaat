@@ -10,9 +10,9 @@
   "lead": "Nikhil and Isha have three weeks to finish their final-year project. Can you help them say where things stand?",
   "parts": [
    [
-    "Sixteen questions",
+    "Nineteen questions",
     "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
-    "16 min"
+    "19 min"
    ],
    [
     "A real task",
@@ -87,70 +87,54 @@
   },
   {
    "id": "q4",
-   "type": "choose",
-   "ask": "Their guide asks how much time is left. What does Nikhil say?",
-   "correct": 2,
-   "options": [
-    {
-     "text": "We’re having three weeks, sir.",
-     "reason": "“Having” is for **things you do**."
-    },
-    {
-     "text": "Near us there are three weeks, sir.",
-     "reason": "आमच्याकडे isn’t “near us”. Start with **“we have”**."
-    },
-    {
-     "text": "We have three weeks, sir.",
-     "reason": "Time is **something you have**."
-    }
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We didn’t found anything about the old market.",
+   "accepted": [
+    "We didn’t find anything about the old market.",
+    "We did not find anything about the old market.",
+    "We found nothing about the old market."
    ],
+   "reason": "After “didn’t”, the **short form: “find”**.",
    "checks": [
-    "2-2",
-    "have"
+    "2-3",
+    "past"
    ]
   },
   {
    "id": "q5",
    "type": "type",
    "ask": "Say this in English",
-   "quote": "आम्ही सोमवारी सरांना भेटलो.",
+   "quote": "मी पूर्वी सगळं हाताने लिहायचो.",
    "quoteMr": true,
    "accepted": [
-    "We met sir on Monday.",
-    "We met our guide on Monday.",
-    "We met our teacher on Monday.",
-    "We met our professor on Monday.",
-    "We met the professor on Monday.",
-    "We met the teacher on Monday.",
-    "We met our sir on Monday.",
-    "We saw sir on Monday.",
-    "We saw our guide on Monday.",
-    "We saw our teacher on Monday.",
-    "We saw our professor on Monday.",
-    "We saw the professor on Monday.",
-    "We saw the teacher on Monday.",
-    "We saw our sir on Monday.",
-    "On Monday, we met sir.",
-    "On Monday, we met our guide.",
-    "On Monday, we met our teacher.",
-    "On Monday, we met our professor.",
-    "On Monday, we met the professor.",
-    "On Monday, we met the teacher.",
-    "On Monday, we saw sir.",
-    "On Monday, we saw our guide.",
-    "On Monday, we saw our teacher.",
-    "On Monday, we saw our professor.",
-    "On Monday, we saw the professor.",
-    "On Monday, we saw the teacher."
+    "I used to write everything by hand.",
+    "Earlier, I used to write everything by hand.",
+    "I used to write it all by hand."
    ],
-   "reason": "“On Monday” is **a finished time**: “met”.",
+   "reason": "लिहायचो is **true then, not now**: “used to write”.",
    "checks": [
     "2-3",
-    "when"
+    "usedto"
    ]
   },
   {
    "id": "q6",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We practised the talk when the lights went out.",
+   "accepted": [
+    "We were practising the talk when the lights went out.",
+    "When the lights went out, we were practising the talk."
+   ],
+   "reason": "Practising is **the scene**, and the lights are the event.",
+   "checks": [
+    "2-3",
+    "story"
+   ]
+  },
+  {
+   "id": "q7",
    "type": "type",
    "ask": "Say this in English",
    "quote": "मी पहिला भाग लिहिला आहे. तू वाचशील का?",
@@ -207,12 +191,96 @@
    ],
    "reason": "No time, and it matters **now**: “I’ve written”.",
    "checks": [
-    "2-3",
+    "2-4",
     "result"
    ]
   },
   {
-   "id": "q7",
+   "id": "q8",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तू कधी शंभर लोकांसमोर बोललायस का?",
+   "quoteMr": true,
+   "accepted": [
+    "Have you ever spoken in front of a hundred people?",
+    "Have you ever spoken in front of 100 people?",
+    "Have you ever spoken in front of one hundred people?",
+    "Have you ever spoken before a hundred people?",
+    "Have you ever spoken before 100 people?",
+    "Have you ever spoken before one hundred people?",
+    "Have you ever spoken to a hundred people?",
+    "Have you ever spoken to 100 people?",
+    "Have you ever spoken to one hundred people?",
+    "Have you ever talked in front of a hundred people?",
+    "Have you ever talked in front of 100 people?",
+    "Have you ever talked in front of one hundred people?",
+    "Have you ever talked before a hundred people?",
+    "Have you ever talked before 100 people?",
+    "Have you ever talked before one hundred people?",
+    "Have you ever talked to a hundred people?",
+    "Have you ever talked to 100 people?",
+    "Have you ever talked to one hundred people?",
+    "Have you ever given a talk in front of a hundred people?",
+    "Have you ever given a talk in front of 100 people?",
+    "Have you ever given a talk in front of one hundred people?",
+    "Have you ever given a talk to a hundred people?",
+    "Have you ever given a talk to 100 people?",
+    "Have you ever given a talk to one hundred people?",
+    "Have you ever given a speech in front of a hundred people?",
+    "Have you ever given a speech in front of 100 people?",
+    "Have you ever given a speech in front of one hundred people?",
+    "Have you ever given a speech to a hundred people?",
+    "Have you ever given a speech to 100 people?",
+    "Have you ever given a speech to one hundred people?"
+   ],
+   "reason": "कधी means “at any time up to now”: **“have you ever”**.",
+   "checks": [
+    "2-4",
+    "ever"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही सोमवारी सरांना भेटलो.",
+   "quoteMr": true,
+   "accepted": [
+    "We met sir on Monday.",
+    "We met our guide on Monday.",
+    "We met our teacher on Monday.",
+    "We met our professor on Monday.",
+    "We met the professor on Monday.",
+    "We met the teacher on Monday.",
+    "We met our sir on Monday.",
+    "We saw sir on Monday.",
+    "We saw our guide on Monday.",
+    "We saw our teacher on Monday.",
+    "We saw our professor on Monday.",
+    "We saw the professor on Monday.",
+    "We saw the teacher on Monday.",
+    "We saw our sir on Monday.",
+    "On Monday, we met sir.",
+    "On Monday, we met our guide.",
+    "On Monday, we met our teacher.",
+    "On Monday, we met our professor.",
+    "On Monday, we met the professor.",
+    "On Monday, we met the teacher.",
+    "On Monday, we saw sir.",
+    "On Monday, we saw our guide.",
+    "On Monday, we saw our teacher.",
+    "On Monday, we saw our professor.",
+    "On Monday, we saw the professor.",
+    "On Monday, we saw the teacher."
+   ],
+   "reason": "“On Monday” is **a finished time**: “met”.",
+   "checks": [
+    "2-4",
+    "when"
+   ]
+  },
+  {
+   "id": "q10",
    "type": "type",
    "ask": "Say this in English",
    "quote": "आम्ही जूनपासून यावर काम करतोय.",
@@ -225,12 +293,12 @@
    ],
    "reason": "It started in June and **it’s still going on**: “have been working”.",
    "checks": [
-    "2-4",
+    "2-5",
     "still"
    ]
   },
   {
-   "id": "q8",
+   "id": "q11",
    "type": "type",
    "ask": "Correct this sentence",
    "quote": "We haven’t slept properly since four days.",
@@ -241,12 +309,29 @@
    ],
    "reason": "Four days is **a length**: “for”.",
    "checks": [
-    "2-4",
+    "2-5",
     "sincefor"
    ]
   },
   {
-   "id": "q9",
+   "id": "q12",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Isha has been drawing six charts so far.",
+   "accepted": [
+    "Isha has drawn six charts so far.",
+    "Isha’s drawn six charts so far.",
+    "So far, Isha has drawn six charts.",
+    "Isha has made six charts so far."
+   ],
+   "reason": "“Six” says **how many are done**: “has drawn”.",
+   "checks": [
+    "2-5",
+    "done"
+   ]
+  },
+  {
+   "id": "q13",
    "type": "choose",
    "ask": "Isha saved the file, and then the laptop died. How does she tell it?",
    "correct": 0,
@@ -265,12 +350,12 @@
     }
    ],
    "checks": [
-    "2-5",
+    "2-6",
     "had"
    ]
   },
   {
-   "id": "q10",
+   "id": "q14",
    "type": "type",
    "ask": "Say this in English",
    "quote": "आम्ही पोहोचेपर्यंत दुकान बंद झालं होतं.",
@@ -302,20 +387,46 @@
    ],
    "reason": "पोहोचेपर्यंत is **“by the time we arrived”**, and the shop closed **earlier**.",
    "checks": [
-    "2-5",
+    "2-6",
     "bythetime"
    ]
   },
   {
-   "id": "q11",
+   "id": "q15",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही तीन तासांपासून टाइप करत होतो, तेव्हा लॅपटॉप बंद पडला.",
+   "quoteMr": true,
+   "accepted": [
+    "We had been typing for three hours when the laptop died.",
+    "We had been typing for three hours when the laptop stopped working.",
+    "We had been typing for three hours when the laptop shut down.",
+    "We had been typing for three hours when the laptop crashed.",
+    "We had been typing for three hours when the laptop switched off.",
+    "We had been typing for three hours when the laptop stopped.",
+    "When the laptop died, we had been typing for three hours.",
+    "When the laptop stopped working, we had been typing for three hours.",
+    "When the laptop shut down, we had been typing for three hours.",
+    "When the laptop crashed, we had been typing for three hours.",
+    "When the laptop switched off, we had been typing for three hours.",
+    "When the laptop stopped, we had been typing for three hours."
+   ],
+   "reason": "Three hours **up to that moment**: “had been typing”.",
+   "checks": [
+    "2-6",
+    "hadbeen"
+   ]
+  },
+  {
+   "id": "q16",
    "type": "arrange",
    "ask": "Put this in English",
    "quote": "आम्ही शुक्रवारी प्रोजेक्ट सादर करतोय.",
    "quoteMr": true,
    "parts": [
+    "on Friday",
     "the project",
     "we’re",
-    "on Friday",
     "presenting"
    ],
    "accepted": [
@@ -324,12 +435,38 @@
    ],
    "reason": "It’s **already arranged**: “we’re presenting”.",
    "checks": [
-    "2-6",
+    "2-7",
     "arranged"
    ]
   },
   {
-   "id": "q12",
+   "id": "q17",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही एक छोटा व्हिडिओ बनवणार आहोत.",
+   "quoteMr": true,
+   "accepted": [
+    "We’re going to make a short video.",
+    "We’re going to make a small video.",
+    "We’re going to create a short video.",
+    "We’re going to create a small video.",
+    "We’re going to shoot a short video.",
+    "We’re going to shoot a small video.",
+    "We’re making a short video.",
+    "We’re making a small video.",
+    "We’re creating a short video.",
+    "We’re creating a small video.",
+    "We’re shooting a short video.",
+    "We’re shooting a small video."
+   ],
+   "reason": "बनवणार आहोत: you’ve **already decided**, so “going to make”.",
+   "checks": [
+    "2-7",
+    "goingto"
+   ]
+  },
+  {
+   "id": "q18",
    "type": "type",
    "ask": "Say this in English",
    "quote": "तू लिही. मी चहा आणतो.",
@@ -394,79 +531,23 @@
    ],
    "reason": "It’s **an offer**, decided right now: “I’ll”.",
    "checks": [
-    "2-6",
+    "2-7",
     "decided"
    ]
   },
   {
-   "id": "q13",
-   "type": "type",
-   "ask": "Say this in English",
-   "quote": "मी पूर्वी सगळं हाताने लिहायचो.",
-   "quoteMr": true,
-   "accepted": [
-    "I used to write everything by hand.",
-    "Earlier, I used to write everything by hand.",
-    "I used to write it all by hand."
-   ],
-   "reason": "लिहायचो is **true then, not now**: “used to write”.",
-   "checks": [
-    "2-7",
-    "usedto"
-   ]
-  },
-  {
-   "id": "q14",
-   "type": "type",
-   "ask": "Correct this sentence",
-   "quote": "We practised the talk when the lights went out.",
-   "accepted": [
-    "We were practising the talk when the lights went out.",
-    "When the lights went out, we were practising the talk."
-   ],
-   "reason": "Practising is **the scene**, and the lights are the event.",
-   "checks": [
-    "2-7",
-    "story"
-   ]
-  },
-  {
-   "id": "q15",
-   "type": "choose",
-   "ask": "Isha wants to ring at nine tonight, but Nikhil’s bus leaves at eight. What does he say?",
-   "correct": 2,
-   "options": [
-    {
-     "text": "I was travelling at nine.",
-     "reason": "“Was” is for **the past**."
-    },
-    {
-     "text": "I travel at nine.",
-     "reason": "That sounds like **a habit**, or a timetable."
-    },
-    {
-     "text": "I’ll be travelling at nine.",
-     "reason": "At nine, he’ll be **in the middle** of the journey."
-    }
-   ],
-   "checks": [
-    "2-1",
-    "middle"
-   ]
-  },
-  {
-   "id": "q16",
+   "id": "q19",
    "type": "choose",
    "ask": "Will the charts be ready on Friday? What does Isha tell their guide?",
-   "correct": 1,
+   "correct": 0,
    "options": [
-    {
-     "text": "Yes, we were finishing them.",
-     "reason": "That’s the middle of something **in the past**."
-    },
     {
      "text": "Yes, we’ll have finished them.",
      "reason": "She looks back **from Friday**: “will have finished”."
+    },
+    {
+     "text": "Yes, we were finishing them.",
+     "reason": "That’s the middle of something **in the past**."
     },
     {
      "text": "Yes, we had finished them.",
@@ -474,15 +555,15 @@
     }
    ],
    "checks": [
-    "2-1",
-    "link"
+    "2-7",
+    "later"
    ]
   }
  ],
  "screens": [
   {
    "id": "questions",
-   "title": "Sixteen questions: the project",
+   "title": "Nineteen questions: the project",
    "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
    "questions": [
     "q1",
@@ -490,23 +571,32 @@
     "q3",
     "q4",
     "q5",
-    "q6",
-    "q7"
+    "q6"
    ]
   },
   {
    "id": "questions-2",
-   "title": "Sixteen questions: the last three weeks",
+   "title": "Nineteen questions: the last three weeks",
    "questions": [
+    "q7",
     "q8",
     "q9",
     "q10",
     "q11",
-    "q12",
+    "q12"
+   ]
+  },
+  {
+   "id": "questions-3",
+   "title": "Nineteen questions: the last few days",
+   "questions": [
     "q13",
     "q14",
     "q15",
-    "q16"
+    "q16",
+    "q17",
+    "q18",
+    "q19"
    ]
   }
  ],
@@ -558,8 +648,8 @@
  },
  "later": [
   "q1",
-  "q6",
-  "q10"
+  "q10",
+  "q15"
  ],
  "ways": {
   "menu": "One thought, three ways",

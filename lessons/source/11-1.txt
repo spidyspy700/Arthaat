@@ -6,10 +6,10 @@ hookloom मी;मूळचा;नाशिकचा;आहे > I'm;originally
 hookwhy नाशिक**चा** म्हणजे **"from Nashik"**. "Belong to" वस्तूंसाठी असतं: ही छत्री माझी आहे.
 
 + whole | One minute, in three steps | Listen for the order: now, before, next.
-b I'm in the final year of a commerce degree in Nashik, and I've just finished a project on small shops. | Now: who you are today. | 2-3
-b Before that, I helped my aunt to run one for two summers, so I knew what to ask. | Before: where it comes from. | 2-7
+b I'm in the final year of a commerce degree in Nashik, and I've just finished a project on small shops. | Now: who you are today. | 2-4
+b Before that, I helped my aunt to run one for two summers, so I knew what to ask. | Before: where it comes from. | 2-3
 b I found out that most of them lose money on things that nobody buys. | One result that people will remember. | 6-4
-b I'm hoping to work on the buying side of a larger company, which is why I'm here. | Next: and why this room. | 2-6
+b I'm hoping to work on the buying side of a larger company, which is why I'm here. | Next: and why this room. | 2-7
 
 = now | Start with now, not with your birth | सुरुवात आत्तापासून, जन्मापासून नाही | I've just finished | flag | Now comes first
 m मी नुकताच एक प्रकल्प पूर्ण केलाय. | I've just finished a project. | नुकताच is **"just"**, right after "I've".
@@ -25,7 +25,7 @@ X My native place is Satara. | I'm originally from Satara. | "Native place" is c
 c Which opening helps the panel most?
 * I'm in my final year of commerce. | It says who you are **today**.
 - I was born in Nashik in 2004. | A true start, but **twenty years** too early.
-a मी दोन वर्षांपासून इथे काम करतोय. | I've ; been working ; here ; for ; two years. | From lesson 8: started before, and **still going on**.
+a मी दोन वर्षांपासून इथे काम करतोय. | I've ; been working ; here ; for ; two years. | From lesson 9: started before, and **still going on**.
 f We have just move to a new office. | We have just moved to a new office. // We've just moved to a new office. // We just moved to a new office. | After "have just", **the third form**.
 s मी नुकतीच एक नवी नोकरी सुरू केलीये. | [I've/I have] just started a new job. // I just started a new job. // [I've/I have] recently started a new job. // I recently started a new job. | नुकतीच is **"just"**.
 no I am just starting a new job since. | I have just start a new job.

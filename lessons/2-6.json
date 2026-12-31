@@ -2,141 +2,154 @@
  "id": "2-6",
  "chapter": 2,
  "compareFirst": true,
- "title": "The future",
- "titleMr": "पुढची गोष्ट",
+ "title": "Past perfect: “had started”",
+ "titleMr": "पूर्ण भूतकाळ",
  "goal": {
   "menu": "What you’ll learn",
-  "scene": "busstand",
-  "lead": "You’re at the bus stand with a friend whose hands are full of bags. Their phone rings. How would you offer to answer it?",
+  "scene": "cinema",
+  "tenses": [
+   [
+    "perfect",
+    "past"
+   ],
+   [
+    "perfect continuous",
+    "past"
+   ]
+  ],
+  "lead": "You ran all the way to the station, and the platform was empty. A friend asks what happened. How would you say it?",
   "hook": {
-   "mr": "फोन वाजतोय. मी घेतो!",
+   "mr": "मी स्टेशनवर पोहोचलो, तेव्हा ट्रेन गेली होती.",
    "options": [
-    "The phone’s ringing. I get it!",
-    "The phone’s ringing. I’ll get it!"
+    "When I got to the station, the train left.",
+    "When I got to the station, the train had left."
    ],
    "correct": 1,
    "loom": {
     "mr": [
-     "फोन वाजतोय",
-     "मी",
-     "घेतो"
+     "मी पोहोचलो",
+     "तेव्हा",
+     "ट्रेन",
+     "गेली होती"
     ],
     "en": [
-     "The phone’s ringing",
-     "I’ll",
-     "get it"
+     "When",
+     "I got",
+     "the train",
+     "had left"
     ],
     "pairs": [
      [
       0,
-      0
-     ],
-     [
-      1,
       1
      ],
      [
-      2,
-      2,
-      "key"
+      1,
+      0
      ],
      [
       2,
-      1,
+      2
+     ],
+     [
+      3,
+      3,
       "key"
      ]
     ],
-    "pick": 1
+    "pick": 3
    },
-   "why": "मराठीत “घेतो” म्हटलं, की पुरेसं आहे. इंग्रजीत हे आत्ताच ठरवलं, हे **“I’ll” मुळे कळतं**. नुसतं “I get it” म्हणजे **“मला समजलं”**!"
+   "why": "“गेली” आणि “गेली होती” यांत फरक आहे ना? इंग्रजीतही तोच आहे. “The train left” म्हणजे तुम्ही पोहोचलात आणि **मग ती गेली**, तुमच्या डोळ्यांसमोर. “Had left” म्हणजे ती **आधीच गेली होती**."
   },
   "can": [
    {
-    "idea": "arranged",
-    "mark": "I’m going",
-    "en": "Already arranged: “I’m going”",
-    "mr": "आधीच ठरलेलं: “I’m going”"
+    "idea": "had",
+    "mark": "had started",
+    "en": "The earlier one takes “had”",
+    "mr": "आधी घडलेल्याला “had”"
    },
    {
-    "idea": "decided",
-    "mark": "I’ll help",
-    "en": "Decided right now: “I’ll”",
-    "mr": "आत्ताच ठरवलं: “I’ll”"
+    "idea": "bythetime",
+    "mark": "By the time",
+    "en": "“By the time”: it was already done",
+    "mr": "“तोपर्यंत”: आधीच झालं होतं"
+   },
+   {
+    "idea": "hadbeen",
+    "mark": "had been waiting",
+    "en": "Going on until then: “had been waiting”",
+    "mr": "तोपर्यंत चालू होतं: “had been waiting”"
    }
   ],
   "build": {
-   "en": "Wait, I’ll help you with those bags as soon as I find my keys.",
-   "mr": "थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+   "en": "We had been waiting for an hour when the bus came, and it was full, so we walked home.",
+   "mr": "आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली, आणि ती भरलेली होती, म्हणून आम्ही चालत घरी गेलो."
   }
  },
  "ideas": [
   {
-   "id": "arranged",
-   "menu": "Already arranged",
-   "title": "Already arranged: “I’m going”",
-   "titleMr": "आधीच ठरलेलं: “I’m going”",
+   "id": "had",
+   "menu": "The earlier one",
+   "title": "The earlier one takes “had”",
+   "titleMr": "आधी घडलेल्याला “had”",
    "art": "ticket",
    "avoid": [
     {
-     "wrong": "I will going to Pune on Friday.",
-     "right": "I’m going to Pune on Friday.",
-     "why": "“Will” and “going” are **two different ways**. Don’t mix them.",
-     "mr": "मी शुक्रवारी पुण्याला जातोय."
+     "wrong": "When I reached home, everyone ate dinner.",
+     "right": "When I reached home, everyone had eaten dinner.",
+     "why": "This says that they ate **after you came**. With “had”, you **missed it**.",
+     "mr": "मी घरी पोहोचलो, तेव्हा सगळ्यांचं जेवण झालं होतं."
     },
     {
-     "wrong": "What do you do tonight?",
-     "right": "What are you doing tonight?",
-     "why": "You’re asking about **a plan**, so “are you doing”.",
-     "mr": "आज रात्री काय करतोयस?"
+     "wrong": "She was tired because she had work all night.",
+     "right": "She was tired because she had worked all night.",
+     "why": "After “had”, the action takes its **third form: “worked”**.",
+     "mr": "ती थकली होती, कारण तिने रात्रभर काम केलं होतं."
     },
     {
-     "wrong": "I will be going to a wedding tomorrow, so I can’t come.",
-     "right": "I’m going to a wedding tomorrow, so I can’t come.",
-     "why": "It isn’t wrong, but it’s **longer than it needs to be**. “I’m going” is clear and natural.",
-     "mr": "मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही.",
-     "fluent": true,
-     "labels": [
-      "Could be better",
-      "Better"
-     ]
+     "wrong": "I had gone to Nashik yesterday.",
+     "right": "I went to Nashik yesterday.",
+     "why": "गेलो होतो leads us to “had”. But there’s **only one past thing** here, so the simple past is enough.",
+     "mr": "मी काल नाशिकला गेलो होतो.",
+     "fluent": true
     }
    ],
    "grow": [
     {
-     "en": "I’m going to Mumbai tomorrow.",
-     "mr": "मी उद्या मुंबईला जातोय."
+     "en": "The film had started when we arrived.",
+     "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता."
     },
     {
-     "en": "I’m going to Mumbai tomorrow, and I’m meeting my cousin for lunch.",
-     "add": "and I’m meeting my cousin for lunch",
-     "note": "You’ve **fixed it with your cousin**, so “I’m meeting”.",
-     "mr": "मी उद्या मुंबईला जातोय, आणि बहिणीला जेवायला भेटतोय."
+     "en": "The film had started when we arrived, and all the good seats had gone.",
+     "add": "and all the good seats had gone",
+     "note": "The seats went **before you arrived** too, so “had” again.",
+     "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या."
     },
     {
-     "en": "I’m going to Mumbai tomorrow, and I’m meeting my cousin for lunch before my interview at three.",
-     "add": "before my interview at three",
-     "note": "The exact time comes **last**, as in lesson 1.",
-     "mr": "मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय."
+     "en": "The film had already started when we arrived, and all the good seats had gone.",
+     "add": "already",
+     "note": "“Already” goes **after “had”**, just as it goes after “have” in lesson 1.",
+     "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा आधीच सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या."
     }
    ],
    "try": [
     {
      "id": "a1",
      "type": "choose",
-     "ask": "Your friend asks about Saturday. You’ve already bought the tickets for a play. What do you say?",
-     "correct": 0,
+     "ask": "You called Aisha at ten, but she didn’t answer. She was asleep by nine. What do you say later?",
+     "correct": 2,
      "options": [
       {
-       "text": "I’m seeing a play on Saturday.",
-       "reason": "The tickets are bought, so it’s **arranged**."
+       "text": "She has gone to bed when I called.",
+       "reason": "“Has gone” is about **now**. Your call is in the past."
       },
       {
-       "text": "I see a play on Saturday.",
-       "reason": "The short form is for **habits and timetables**."
+       "text": "She went to bed when I called.",
+       "reason": "This sounds as if **your call sent her to bed**."
       },
       {
-       "text": "I’ll seeing a play on Saturday.",
-       "reason": "After “I’ll” comes the **short form: “see”**. Don’t mix the two."
+       "text": "She’d gone to bed when I called.",
+       "reason": "Going to bed came **first**, so “had gone”."
       }
      ]
     },
@@ -144,82 +157,121 @@
      "id": "a2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "आम्ही पुढच्या महिन्यात नवीन घरात रहायला जातोय.",
+     "quote": "मी पोहोचलो, तेव्हा दुकान बंद झालं होतं.",
      "quoteMr": true,
      "parts": [
-      "a new flat",
-      "we’re",
-      "moving into",
-      "next month"
+      "when",
+      "the shop",
+      "had closed",
+      "I got there"
      ],
      "accepted": [
-      "We’re moving into a new flat next month.",
-      "Next month, we’re moving into a new flat."
+      "The shop had closed when I got there.",
+      "When I got there, the shop had closed."
      ],
-     "reason": "It’s already **arranged**: “we’re moving into”."
+     "reason": "The shop closed **first**: “had closed”."
     },
     {
      "id": "a3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "Aisha is come for dinner tonight.",
+     "quote": "The match had finish before we switched on the TV.",
      "accepted": [
-      "Aisha is coming for dinner tonight.",
-      "Tonight, Aisha is coming for dinner.",
-      "Aisha is coming to dinner tonight."
+      "The match had finished before we switched on the TV.",
+      "The match finished before we switched on the TV.",
+      "The match had ended before we switched on the TV."
      ],
-     "reason": "After “is”, the action takes **“-ing”**: “coming”."
+     "reason": "After “had”, **the third form: “finished”**. With “before”, the simple past is also fine, because the order is already clear."
     },
     {
      "id": "a4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "मी सोमवारी डॉक्टरांना भेटतोय.",
+     "quote": "मी फोन केला, तेव्हा ती घरातून निघाली होती.",
      "quoteMr": true,
      "accepted": [
-      "I’m seeing the doctor on Monday.",
-      "I’m meeting the doctor on Monday.",
-      "I’m visiting the doctor on Monday.",
-      "I’m going to see the doctor on Monday.",
-      "On Monday, I’m seeing the doctor.",
-      "On Monday, I’m meeting the doctor.",
-      "On Monday, I’m visiting the doctor.",
-      "On Monday, I’m going to see the doctor.",
-      "I’m going to the doctor on Monday."
+      "She had left home when I called.",
+      "She had left home when I phoned.",
+      "She had left home when I rang.",
+      "She had left home when I called her.",
+      "She had left home when I phoned her.",
+      "She had left home when I rang her.",
+      "She had left the house when I called.",
+      "She had left the house when I phoned.",
+      "She had left the house when I rang.",
+      "She had left the house when I called her.",
+      "She had left the house when I phoned her.",
+      "She had left the house when I rang her.",
+      "When I called, she had already left home.",
+      "When I called, she had already left the house.",
+      "When I called, she had left home.",
+      "When I called, she had left the house.",
+      "When I phoned, she had already left home.",
+      "When I phoned, she had already left the house.",
+      "When I phoned, she had left home.",
+      "When I phoned, she had left the house.",
+      "When I rang, she had already left home.",
+      "When I rang, she had already left the house.",
+      "When I rang, she had left home.",
+      "When I rang, she had left the house.",
+      "When I called her, she had already left home.",
+      "When I called her, she had already left the house.",
+      "When I called her, she had left home.",
+      "When I called her, she had left the house.",
+      "When I phoned her, she had already left home.",
+      "When I phoned her, she had already left the house.",
+      "When I phoned her, she had left home.",
+      "When I phoned her, she had left the house.",
+      "When I rang her, she had already left home.",
+      "When I rang her, she had already left the house.",
+      "When I rang her, she had left home.",
+      "When I rang her, she had left the house.",
+      "She had already left home when I called.",
+      "She had already left home when I phoned.",
+      "She had already left home when I rang.",
+      "She had already left home when I called her.",
+      "She had already left home when I phoned her.",
+      "She had already left home when I rang her.",
+      "She had already left the house when I called.",
+      "She had already left the house when I phoned.",
+      "She had already left the house when I rang.",
+      "She had already left the house when I called her.",
+      "She had already left the house when I phoned her.",
+      "She had already left the house when I rang her."
      ],
-     "reason": "You have an appointment, so it’s **arranged**: “I’m seeing”."
+     "reason": "She left **first**, and then you called: **“had left”**."
     }
    ],
    "model": {
-    "mr": "मी उद्या मुंबईला जातोय.",
-    "en": "I’m going to Mumbai tomorrow."
+    "mr": "आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता.",
+    "en": "The film had started when we arrived."
    },
    "understand": {
     "loom": {
      "mr": [
-      "मी",
-      "उद्या",
-      "मुंबईला",
-      "जातोय"
+      "आम्ही पोहोचलो",
+      "तेव्हा",
+      "सिनेमा",
+      "सुरू झाला होता"
      ],
      "en": [
-      "I’m",
-      "going",
-      "to Mumbai",
-      "tomorrow"
+      "The film",
+      "had started",
+      "when",
+      "we arrived"
      ],
      "pairs": [
       [
        0,
-       0
-      ],
-      [
-       1,
        3
       ],
       [
-       2,
+       1,
        2
+      ],
+      [
+       2,
+       0
       ],
       [
        3,
@@ -229,81 +281,77 @@
      ],
      "pick": 1
     },
-    "mr": "“उद्या जातोय” म्हणजे गोष्ट **आधीच ठरलेली आहे**: तिकीट काढलंय, कोणाला सांगितलंय. इंग्रजीतही तसंच: “I’m going tomorrow”. इथे मराठी आणि इंग्रजी **अगदी एकसारखं** चालतं.",
-    "en": "Use “am”, “is” or “are” with “-ing” and **a time in the future** when the thing is **already arranged**: I’m meeting her on Monday. If you only intend to do it, say **“I’m going to”**: I’m going to learn to swim this year.",
-    "also": [
-     "Timetables use the short form: the train **leaves at six** tomorrow. The railway decided it, not you.",
-     "वेळापत्रकासाठी साधं रूप: the train **leaves at six** tomorrow."
-    ]
+    "mr": "“झाला होता” मधलं “होता” सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम “had” करतं: had started. नंतरची गोष्ट **साधीच** राहते: we arrived.",
+    "en": "Put **“had”** before the earlier action, and use the third form after it: had started, had gone, had seen. The later action stays in the **simple past**: arrived, called. In speech, “had” becomes **’d**: they’d left."
    },
    "takeaway": [
-    "Already arranged? Say “I’m going”, even for tomorrow.",
-    "आधीच ठरलंय? उद्यासाठीही “I’m going”, जसं “जातोय”."
+    "Two past things? The earlier one takes “had”, like झाला होता.",
+    "आधी घडलं? “had”, जसं “झाला होता”."
    ]
   },
   {
-   "id": "decided",
-   "menu": "Decided right now",
-   "title": "Decided right now: “I’ll”",
-   "titleMr": "आत्ताच ठरवलं: “I’ll”",
-   "art": "badge",
+   "id": "bythetime",
+   "menu": "By the time",
+   "title": "“By the time”: it was already done",
+   "titleMr": "“तोपर्यंत”: आधीच झालं होतं",
+   "art": "train",
    "avoid": [
     {
-     "wrong": "Don’t worry, I tell him tomorrow.",
-     "right": "Don’t worry, I’ll tell him tomorrow.",
-     "why": "It’s **a promise**, so **“I’ll”**.",
-     "mr": "काळजी करू नकोस, मी त्याला उद्या सांगतो."
+     "wrong": "Till I woke up, everyone had left.",
+     "right": "By the time I woke up, everyone had left.",
+     "why": "“Till” is for something that **goes on**. They were **already gone**, so “by the time”.",
+     "mr": "मी उठेपर्यंत सगळे निघून गेले होते."
     },
     {
-     "wrong": "I’ll call you when I will reach home.",
-     "right": "I’ll call you when I get home.",
-     "why": "After “when”, **no “will”**. One “will” does the work for the whole sentence.",
-     "mr": "घरी पोहोचलो, की तुला फोन करतो."
+     "wrong": "By the time she will come, we’ll finish.",
+     "right": "By the time she comes, we’ll have finished.",
+     "why": "After “by the time”, there’s **no “will”**. We’ll be done before she comes, so “we’ll have finished”.",
+     "mr": "ती येईपर्यंत आमचं झालेलं असेल."
     },
     {
-     "wrong": "I will not be able to come, I think so.",
-     "right": "I don’t think I’ll be able to come.",
-     "why": "मला वाटतं comes at the end in Marathi. In English, **“I don’t think” goes first**, and then “I’ll”.",
-     "mr": "मला येता येणार नाही असं वाटतं.",
+     "wrong": "By the time we reached, the food was over.",
+     "right": "By the time we got there, the food had run out.",
+     "why": "“Reach” needs **a place after it**, and food that’s all eaten has **“run out”**.",
+     "mr": "आम्ही पोहोचेपर्यंत जेवण संपलं होतं.",
      "fluent": true
     }
    ],
    "grow": [
     {
-     "en": "Wait, I’ll help.",
-     "mr": "थांबा, मी मदत करतो."
+     "en": "By the time we arrived, the train had left.",
+     "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती."
     },
     {
-     "en": "Wait, I’ll help you with those bags.",
-     "add": "you with those bags",
-     "note": "“Help” takes **the person** first, and then **“with”** and the thing.",
-     "mr": "थांबा, मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+     "en": "By the time we arrived, the train had left, and the next one was at midnight.",
+     "add": "and the next one was at midnight",
+     "note": "This only tells us **a fact about that night**, so “was” is enough.",
+     "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती."
     },
     {
-     "en": "Wait, I’ll help you with those bags as soon as I find my keys.",
-     "add": "as soon as I find my keys",
-     "note": "After “as soon as”, there’s **no “will”**, though it’s still to come: “I find”.",
-     "mr": "थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+     "en": "By the time we arrived, the train had left, and the next one was at midnight, so we had missed the most important part of the wedding.",
+     "add": "so we had missed the most important part of the wedding",
+     "note": "When you reached the wedding, the best part was **already over**: “had missed”.",
+     "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती, त्यामुळे लग्नातला सगळ्यात महत्त्वाचा भाग आमचा हुकला होता."
     }
    ],
    "try": [
     {
      "id": "b1",
      "type": "choose",
-     "ask": "At a restaurant, the waiter is ready for your order. What do you say?",
-     "correct": 2,
+     "ask": "You arrived at ten. The shops closed at nine. What do you tell your sister?",
+     "correct": 0,
      "options": [
       {
-       "text": "I have the masala dosa, please.",
-       "reason": "This says that **it’s already in front of you**."
+       "text": "By the time I arrived, the shops had closed.",
+       "reason": "They closed **before you came**: “had closed”."
       },
       {
-       "text": "I’m having the masala dosa every day, please.",
-       "reason": "He asked about **now**, not about your habits."
+       "text": "Until I arrived, the shops had closed.",
+       "reason": "“Until” is for something that **continued**, such as waiting."
       },
       {
-       "text": "I’ll have the masala dosa, please.",
-       "reason": "You’re **deciding now**, so “I’ll”. This is how people order."
+       "text": "By the time I arrived, the shops have closed.",
+       "reason": "“Have closed” is about **now**. You arrived in the past."
       }
      ]
     },
@@ -311,126 +359,277 @@
      "id": "b2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "काळजी करू नकोस, मी कोणाला सांगणार नाही.",
+     "quote": "मी घरी येईपर्यंत बाळ झोपलं होतं.",
      "quoteMr": true,
      "parts": [
-      "tell",
-      "won’t",
-      "anyone",
-      "don’t worry",
+      "the baby",
+      "got home",
+      "had fallen asleep",
+      "by the time",
       "I"
      ],
      "accepted": [
-      "Don’t worry, I won’t tell anyone."
+      "By the time I got home, the baby had fallen asleep.",
+      "The baby had fallen asleep by the time I got home."
      ],
-     "reason": "A promise not to: **“won’t”**, and then the short form “tell”."
+     "reason": "येईपर्यंत is **“by the time I got home”**. The baby slept **before that**."
     },
     {
      "id": "b3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "The door is locked, but don’t worry. I open it.",
+     "quote": "By the time the police came, the thief ran away.",
      "accepted": [
-      "The door is locked, but don’t worry. I’ll open it.",
-      "The door is locked, but don’t worry. I will open it."
+      "By the time the police came, the thief had run away.",
+      "By the time the police arrived, the thief had run away.",
+      "By the time the police came, the thief had already run away."
      ],
-     "reason": "It’s **an offer**, made right now: **“I’ll”**."
+     "reason": "He ran **before they came**: **“had run away”**. The third form of “run” is “run”."
     },
     {
      "id": "b4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "जागा सापडली, की मी तुला मेसेज करतो.",
+     "quote": "आम्ही स्टेशनला पोहोचेपर्यंत पाऊस थांबला होता.",
      "quoteMr": true,
      "accepted": [
-      "I’ll message you as soon as I find a place.",
-      "I’ll message you as soon as I find a seat.",
-      "I’ll message you as soon as I find the place.",
-      "I’ll message you as soon as I find a spot.",
-      "I’ll message you as soon as I find a room.",
-      "I’ll message you when I find a place.",
-      "I’ll message you when I find a seat.",
-      "I’ll message you when I find the place.",
-      "I’ll message you when I find a spot.",
-      "I’ll message you when I find a room.",
-      "I’ll message you once I find a place.",
-      "I’ll message you once I find a seat.",
-      "I’ll message you once I find the place.",
-      "I’ll message you once I find a spot.",
-      "I’ll message you once I find a room.",
-      "I’ll text you as soon as I find a place.",
-      "I’ll text you as soon as I find a seat.",
-      "I’ll text you as soon as I find the place.",
-      "I’ll text you as soon as I find a spot.",
-      "I’ll text you as soon as I find a room.",
-      "I’ll text you when I find a place.",
-      "I’ll text you when I find a seat.",
-      "I’ll text you when I find the place.",
-      "I’ll text you when I find a spot.",
-      "I’ll text you when I find a room.",
-      "I’ll text you once I find a place.",
-      "I’ll text you once I find a seat.",
-      "I’ll text you once I find the place.",
-      "I’ll text you once I find a spot.",
-      "I’ll text you once I find a room.",
-      "As soon as I find a place, I’ll message you.",
-      "As soon as I find a place, I’ll text you.",
-      "As soon as I find a seat, I’ll message you.",
-      "As soon as I find a seat, I’ll text you.",
-      "As soon as I find the place, I’ll message you.",
-      "As soon as I find the place, I’ll text you.",
-      "As soon as I find a spot, I’ll message you.",
-      "As soon as I find a spot, I’ll text you.",
-      "As soon as I find a room, I’ll message you.",
-      "As soon as I find a room, I’ll text you.",
-      "When I find a place, I’ll message you.",
-      "When I find a place, I’ll text you.",
-      "When I find a seat, I’ll message you.",
-      "When I find a seat, I’ll text you.",
-      "When I find the place, I’ll message you.",
-      "When I find the place, I’ll text you.",
-      "When I find a spot, I’ll message you.",
-      "When I find a spot, I’ll text you.",
-      "When I find a room, I’ll message you.",
-      "When I find a room, I’ll text you.",
-      "Once I find a place, I’ll message you.",
-      "Once I find a place, I’ll text you.",
-      "Once I find a seat, I’ll message you.",
-      "Once I find a seat, I’ll text you.",
-      "Once I find the place, I’ll message you.",
-      "Once I find the place, I’ll text you.",
-      "Once I find a spot, I’ll message you.",
-      "Once I find a spot, I’ll text you.",
-      "Once I find a room, I’ll message you.",
-      "Once I find a room, I’ll text you.",
-      "I’ll send you a message as soon as I find a place.",
-      "I’ll send you a message as soon as I find a seat.",
-      "I’ll send you a message as soon as I find the place.",
-      "I’ll send you a message when I find a place.",
-      "I’ll send you a message when I find a seat.",
-      "I’ll send you a message when I find the place.",
-      "I’ll send you a message once I find a place.",
-      "I’ll send you a message once I find a seat.",
-      "I’ll send you a message once I find the place."
+      "By the time we got to the station, the rain had stopped raining.",
+      "By the time we got to the station, the rain had stopped.",
+      "By the time we got to the station, it had stopped raining.",
+      "By the time we got to the station, it had stopped.",
+      "By the time we reached the station, the rain had stopped raining.",
+      "By the time we reached the station, the rain had stopped.",
+      "By the time we reached the station, it had stopped raining.",
+      "By the time we reached the station, it had stopped.",
+      "By the time we arrived at the station, the rain had stopped raining.",
+      "By the time we arrived at the station, the rain had stopped.",
+      "By the time we arrived at the station, it had stopped raining.",
+      "By the time we arrived at the station, it had stopped.",
+      "By the time we came to the station, the rain had stopped raining.",
+      "By the time we came to the station, the rain had stopped.",
+      "By the time we came to the station, it had stopped raining.",
+      "By the time we came to the station, it had stopped.",
+      "The rain had stopped raining by the time we got to the station.",
+      "The rain had stopped raining by the time we reached the station.",
+      "The rain had stopped raining by the time we arrived at the station.",
+      "The rain had stopped raining by the time we came to the station.",
+      "The rain had stopped by the time we got to the station.",
+      "The rain had stopped by the time we reached the station.",
+      "The rain had stopped by the time we arrived at the station.",
+      "The rain had stopped by the time we came to the station.",
+      "It had stopped raining by the time we got to the station.",
+      "It had stopped raining by the time we reached the station.",
+      "It had stopped raining by the time we arrived at the station.",
+      "It had stopped raining by the time we came to the station.",
+      "It had stopped by the time we got to the station.",
+      "It had stopped by the time we reached the station.",
+      "It had stopped by the time we arrived at the station.",
+      "It had stopped by the time we came to the station.",
+      "By the time we got to the station, the rain had already stopped.",
+      "By the time we got to the station, it had already stopped.",
+      "By the time we reached the station, the rain had already stopped.",
+      "By the time we reached the station, it had already stopped."
      ],
-     "reason": "A promise: **“I’ll”**. After “as soon as”, **no “will”**: “I find”."
+     "reason": "पोहोचेपर्यंत is **“by the time we got to”**, and the rain stopped **earlier**."
     }
    ],
    "model": {
-    "mr": "थांबा, मी मदत करतो.",
-    "en": "Wait, I’ll help."
+    "mr": "आम्ही पोहोचेपर्यंत गाडी सुटली होती.",
+    "en": "By the time we arrived, the train had left."
    },
    "understand": {
     "loom": {
      "mr": [
-      "थांबा",
-      "मी",
-      "मदत करतो"
+      "आम्ही",
+      "पोहोचेपर्यंत",
+      "गाडी",
+      "सुटली होती"
      ],
      "en": [
-      "Wait",
-      "I’ll",
-      "help"
+      "By the time",
+      "we",
+      "arrived",
+      "the train",
+      "had left"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       "key"
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“पोहोचेपर्यंत” हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: “by the time” आणि “we arrived”. “सुटली होती” मधल्या “होती” साठी “had” येतं.",
+    "en": "“By the time” means that something was **finished before that moment**. After it comes a full sentence, in the simple past: by the time she called, by the time I woke up. “Until” is different: it’s for something that **continued up to that moment**."
+   },
+   "takeaway": [
+    "By the time + simple past, and then “had”.",
+    "“-पर्यंत”: by the time, आणि मग “had”."
+   ]
+  },
+  {
+   "id": "hadbeen",
+   "menu": "Going on until then",
+   "title": "Going on until then: “had been waiting”",
+   "titleMr": "तोपर्यंत चालू होतं: “had been waiting”",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "We had been knowing each other for years before the wedding.",
+     "right": "We had known each other for years before the wedding.",
+     "why": "“Know” takes **no “-ing”**, in the past as well.",
+     "mr": "लग्नाआधी आम्ही एकमेकांना कित्येक वर्षांपासून ओळखत होतो."
+    },
+    {
+     "wrong": "His eyes were red because he has been crying.",
+     "right": "His eyes were red because he had been crying.",
+     "why": "His eyes **were** red, so you’re looking back from then: “had”.",
+     "mr": "त्याचे डोळे लाल होते, कारण तो रडत होता."
+    },
+    {
+     "wrong": "When I joined, Meera was working there for ten years.",
+     "right": "When I joined, Meera had been working there for ten years.",
+     "why": "“For ten years” reaches **back before that day**, and “was working” doesn’t.",
+     "mr": "मी रुजू झालो, तेव्हा मीरा दहा वर्षांपासून तिथे काम करत होती.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We had been waiting for an hour when the bus came.",
+     "mr": "आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली."
+    },
+    {
+     "en": "We had been waiting for an hour when the bus came, and it was full.",
+     "add": "and it was full",
+     "note": "How the bus was **at that moment**, so “was” is enough.",
+     "mr": "आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली, आणि ती भरलेली होती."
+    },
+    {
+     "en": "We had been waiting for an hour when the bus came, and it was full, so we walked home.",
+     "add": "so we walked home",
+     "note": "What you did **next**, in the past simple.",
+     "mr": "आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली, आणि ती भरलेली होती, म्हणून आम्ही चालत घरी गेलो."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "You drove all night, and fell asleep at your cousin’s wedding. How do you explain it later?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’d been driving all night.",
+       "reason": "The driving had gone on **until that morning**."
+      },
+      {
+       "text": "I’ve been driving all night.",
+       "reason": "This looks back **from now**. The wedding is in the past."
+      },
+      {
+       "text": "I’d been drive all night.",
+       "reason": "After “been”, the action takes **“-ing”**."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "ती पाच वर्षांपासून गात होती, तेव्हा तिला पहिलं बक्षीस मिळालं.",
+     "quoteMr": true,
+     "parts": [
+      "she won",
+      "had been singing",
+      "she",
+      "for five years",
+      "when",
+      "her first prize"
+     ],
+     "accepted": [
+      "She had been singing for five years when she won her first prize.",
+      "When she won her first prize, she had been singing for five years."
+     ],
+     "reason": "Five years **up to that day**: “had been singing”."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The ground was wet because it has been raining.",
+     "accepted": [
+      "The ground was wet because it had been raining.",
+      "The ground was wet because it had rained."
+     ],
+     "reason": "The ground **was** wet, so look back from then: **“had been raining”**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आम्ही दोन तासांपासून चालत होतो, तेव्हा आम्हाला चहाची टपरी दिसली.",
+     "quoteMr": true,
+     "accepted": [
+      "We had been walking for two hours when we saw a tea stall.",
+      "We had been walking for two hours when we saw a tea shop.",
+      "We had been walking for two hours when we found a tea stall.",
+      "We had been walking for two hours when we found a tea shop.",
+      "We had been walking for two hours when we spotted a tea stall.",
+      "We had been walking for two hours when we spotted a tea shop.",
+      "We had been walking for two hours when we came across a tea stall.",
+      "We had been walking for two hours when we came across a tea shop.",
+      "When we saw a tea stall, we had been walking for two hours.",
+      "When we saw a tea shop, we had been walking for two hours.",
+      "When we found a tea stall, we had been walking for two hours.",
+      "When we found a tea shop, we had been walking for two hours.",
+      "When we spotted a tea stall, we had been walking for two hours.",
+      "When we spotted a tea shop, we had been walking for two hours.",
+      "When we came across a tea stall, we had been walking for two hours.",
+      "When we came across a tea shop, we had been walking for two hours."
+     ],
+     "reason": "Two hours **up to that moment**: “had been walking”."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली.",
+    "en": "We had been waiting for an hour when the bus came."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "तासाभरापासून",
+      "वाट बघत होतो",
+      "तेवढ्यात",
+      "बस",
+      "आली"
+     ],
+     "en": [
+      "We",
+      "had been waiting",
+      "for an hour",
+      "when",
+      "the bus",
+      "came"
      ],
      "pairs": [
       [
@@ -439,145 +638,132 @@
       ],
       [
        1,
-       1,
-       "key"
-      ],
-      [
-       2,
        2
       ],
       [
        2,
        1,
        "key"
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
       ]
      ],
      "pick": 1
     },
-    "mr": "“मी मदत करतो” हे रोजच्या सवयीलाही चालतं, आणि आत्ताच्या निर्णयालाही. इंग्रजीत “I help” म्हटलं, की **रोजची सवय** वाटते. म्हणून आत्ताच्या निर्णयाला वेगळा शब्द आहे.",
-    "en": "Use **“I’ll”** for a decision you make **as you speak**, for an offer and for a promise: I’ll carry that, I’ll call you tonight. “Will” is also for what you believe about the future: it’ll be fine. For “no”, it’s **“won’t”**."
+    "mr": "“वाट बघत होतो” एवढंच असेल, तर “were waiting”. पण “तासाभरापासून” आलं, की वाट बघणं **त्याआधीच सुरू झालं होतं**. मराठीत हे -पासून सांगतं, इंग्रजीत **“had been”**.",
+    "en": "This is “have been waiting” from lesson 9, **moved into the past**. Use it when something had already gone on for a while at that moment: we had been waiting for an hour. It also gives a reason: I was tired because **I’d been driving** all night."
    },
    "takeaway": [
-    "Offering, promising, deciding right now? I’ll.",
-    "आत्ताच ठरवलं? मदत? वचन? “I’ll”."
-   ],
-   "heard": {
-    "lead": "In serials, “going to” often sounds like “gonna”. Understand it, but don’t write it.",
-    "rows": [
-     [
-      "I’m gonna call her.",
-      "“I’m going to call her.”",
-      "मी तिला फोन करणार आहे."
-     ],
-     [
-      "It’ll be fine.",
-      "“It will” becomes one quick word.",
-      "सगळं ठीक होईल."
-     ]
-    ]
-   }
+    "How long, up to a moment in the past? Had been waiting.",
+    "भूतकाळातल्या त्या क्षणापर्यंत किती वेळ? had been waiting."
+   ]
   }
  ],
  "read": {
-  "menu": "Story: I’ll do it",
-  "title": "I’ll do it",
-  "art": "mic",
-  "lead": "One wedding, one uncle, and one very useful word.",
+  "menu": "Story: the last seat",
+  "title": "The last seat",
+  "art": "ticket",
+  "lead": "A film, two friends, and a man who had seen it before.",
   "story": [
-   "Priya is getting married in December. On Sunday, the whole family meets to divide the work, and her uncle Shyam arrives first.",
-   "“Who’s booking the hall?” asks Priya’s mother.",
-   "“I’ll do it,” says Shyam Kaka.",
-   "“And who’s talking to the caterers?”",
-   "“I’ll talk to them,” he says, and he takes another laddoo.",
-   "By four o’clock, Shyam Kaka is booking the hall, choosing the band, ordering the flowers and meeting the photographer. Everybody claps. Priya’s mother writes his name nine times.",
-   "Two weeks later, she calls him. “Kaka, what’s happening with the hall?”",
-   "“I’ll call them today,” he says warmly.",
-   "“And the band?”",
-   "“I’ll see what I can do.”",
-   "Priya takes the phone. She has learned something about grammar this month. “Kaka,” she says, “don’t tell me what you’ll do. Tell me what you’re doing.”",
-   "There’s a silence. “Right now?” says Shyam Kaka. “I’m eating a laddoo.”"
+   "By the time Rohan and Sagar found the cinema, the film had already started. They had taken the wrong bus, and then they had blamed each other for ten minutes.",
+   "The hall was dark. They found two seats next to an old man with a large bag of popcorn. “What have we missed?” whispered Rohan.",
+   "“Not much,” the old man whispered back. “A rich man has died. The police think that it was his brother.”",
+   "The film was wonderful. There was a storm, a locked room and a letter in green ink. Rohan forgot the bus, the rain and even Sagar. After half an hour, he was sure that the brother hadn’t done it. “It’s the doctor,” he told Sagar quietly.",
+   "The old man smiled and offered them some popcorn. “That’s what I thought,” he said, “the first time I saw it.”",
+   "Rohan stopped chewing. “You’ve seen it before?”",
+   "“Four times,” said the old man. “I had promised my wife that I would never tell anyone the ending.” He looked at the screen and sighed. “It’s such a pity. The cook was so good in the first part.”"
   ],
   "gloss": [
    [
-    "divide the work",
-    "कामं वाटून घेणं"
+    "they had blamed each other",
+    "त्यांनी एकमेकांना दोष दिला होता"
    ],
    [
-    "the caterers",
-    "केटरिंगवाले"
+    "a locked room",
+    "आतून बंद असलेली खोली"
    ],
    [
-    "he says warmly",
-    "तो आपुलकीने म्हणतो"
+    "Rohan stopped chewing",
+    "रोहनचं चघळणं थांबलं"
    ],
    [
-    "I’ll see what I can do",
-    "बघतो, काय करता येईल"
+    "It’s such a pity",
+    "किती वाईट वाटतं"
    ]
   ],
   "ask": [
    {
     "id": "d1",
     "type": "choose",
-    "ask": "Why does everybody clap on Sunday?",
-    "correct": 1,
+    "ask": "What happened first?",
+    "correct": 2,
     "options": [
      {
-      "text": "He brings laddoos for the family.",
-      "reason": "He **eats** them."
+      "text": "The film started.",
+      "reason": "It started **while they were lost**."
      },
      {
-      "text": "He offers to do everything.",
-      "reason": "“I’ll” is **an offer or a promise**, and he makes nine."
+      "text": "They found two seats.",
+      "reason": "That came **after** the film had started."
      },
      {
-      "text": "He has already booked the hall.",
-      "reason": "Two weeks later, he **still hasn’t called them**."
+      "text": "They took the wrong bus.",
+      "reason": "“They **had taken** the wrong bus” comes before everything else."
      }
     ]
    },
    {
     "id": "d2",
     "type": "choose",
-    "ask": "What does Priya mean by “Tell me what you’re doing”?",
+    "ask": "The old man says, “That’s what I thought, the first time I saw it.” What does Rohan learn?",
     "correct": 1,
     "options": [
      {
-      "text": "She wants to know what he’s eating.",
-      "reason": "That’s how he **chooses to hear it**."
+      "text": "The film is boring.",
+      "reason": "The old man has seen it **four times**."
      },
      {
-      "text": "She wants to hear about real arrangements.",
-      "reason": "“I’m meeting them on Monday” would show that it’s **arranged**."
+      "text": "His idea is wrong.",
+      "reason": "He **thought so the first time**. Now he knows better."
      },
      {
-      "text": "She wants him to speak more politely.",
-      "reason": "He’s **very polite** already."
+      "text": "His idea is right.",
+      "reason": "If it were right, the old man **wouldn’t smile like that**."
      }
     ]
    },
    {
     "id": "d3",
     "type": "choose",
-    "ask": "What does “I’ll see what I can do” usually promise?",
+    "ask": "Who did it?",
     "correct": 2,
     "options": [
      {
-      "text": "A quick result",
-      "reason": "There’s **no time** in it."
+      "text": "The doctor",
+      "reason": "That’s **Rohan’s guess**."
      },
      {
-      "text": "A clear “no”",
-      "reason": "It’s softer than “no”, and it **leaves the door open**."
+      "text": "The brother",
+      "reason": "Rohan is **sure that he didn’t**, and nobody says that he did."
      },
      {
-      "text": "Almost nothing",
-      "reason": "It sounds helpful, but it **promises no action**."
+      "text": "The cook",
+      "reason": "He “was so good **in the first part**“. Now we know what comes in the second."
      }
     ]
    }
   ],
-  "jokeMr": "प्रियाला विचारायचं होतं, **लग्नाची कोणती कामं चालू आहेत?** पण “What are you doing?” चा अर्थ “आत्ता काय करतोयस?” असाही होतो. काकांनी **सोयीचा अर्थ घेतला**, आणि खरं उत्तर दिलं: लाडू खातोय!"
+  "jokeMr": "आजोबांनी बायकोला वचन दिलं होतं, की **शेवट कोणालाही सांगणार नाही**. लगेच पुढच्या वाक्यात ते स्वयंपाक्याबद्दल हळहळतात, आणि **शेवट फुटतो**! त्यांना वाटतं, आपण काहीच सांगितलं नाही."
  },
  "words": {
   "menu": "Eight word partners",
@@ -586,185 +772,187 @@
   "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
   "list": [
    {
-    "en": "get married",
-    "mr": "लग्न होणं",
-    "pair": "लग्न होणं is “get married”. After it, “to” and the person: she got married to Nikhil.",
+    "en": "take the wrong bus",
+    "mr": "चुकीच्या बसमध्ये बसणं",
+    "pair": "In Marathi, you sit in the wrong bus. In English, you take it.",
     "place": "the lesson",
-    "seen": "getting married",
-    "example": "They got married in May."
+    "seen": "taken the wrong bus",
+    "example": "We took the wrong bus and saw a new part of the city."
    },
    {
-    "en": "divide the work",
-    "mr": "कामं वाटून घेणं",
-    "pair": "वाटून घेणं is “divide” for work and “share” for food.",
+    "en": "blame someone for something",
+    "mr": "-ला दोष देणं",
+    "pair": "दोष देणं is one word here: “blame”. After it comes the person, and then “for”.",
     "place": "the lesson",
-    "seen": "divide the work",
-    "example": "Let’s divide the work."
+    "seen": "blamed each other for",
+    "example": "Don’t blame me for the rain."
    },
    {
-    "en": "see what I can do",
-    "mr": "बघतो, काय करता येईल",
-    "pair": "बघतो is “I’ll see” here, not “I’ll look”.",
+    "en": "each other",
+    "mr": "एकमेकांना",
+    "pair": "एकमेकांना is one word, and it works for two people or more. In English, the two words never change.",
     "place": "the lesson",
-    "seen": "see what I can do",
-    "example": "I can’t promise, but I’ll see what I can do."
+    "seen": "each other",
+    "example": "They help each other."
    },
    {
-    "en": "take another",
-    "mr": "अजून एक घेणं",
-    "pair": "“Another” means one more, so it goes with one thing: another cup, but two more cups.",
+    "en": "half an hour",
+    "mr": "अर्धा तास",
+    "pair": "In Marathi, “half hour”. In English, “an” comes in the middle.",
     "place": "the lesson",
-    "seen": "another laddoo",
-    "example": "Would you like another cup of tea?"
+    "seen": "half an hour",
+    "example": "I’ll be back in half an hour."
    },
    {
-    "en": "order flowers",
-    "mr": "फुलांची ऑर्डर देणं",
-    "pair": "In Marathi, you give an order. In English, you simply order something.",
+    "en": "do it",
+    "mr": "(गुन्हा) करणं",
+    "pair": "In a crime story, “Who did it?” means “Who is guilty?”",
     "place": "the lesson",
-    "seen": "ordering the flowers",
-    "example": "We ordered two coffees."
+    "seen": "hadn’t done it",
+    "example": "I didn’t do it!"
    },
    {
-    "en": "talk to the caterers",
-    "mr": "केटरर्सशी बोलणं",
-    "pair": "-शी is “to”: talk to someone. “Talk with” is also fine.",
+    "en": "offer someone some popcorn",
+    "mr": "पॉपकॉर्न पुढे करणं",
+    "pair": "पुढे करणं is “offer”: you ask whether they’d like some.",
     "place": "the lesson",
-    "seen": "talking to the caterers",
-    "example": "I’ll talk to him tomorrow."
+    "seen": "offered them some popcorn",
+    "example": "She offered us some tea."
    },
    {
-    "en": "what’s happening with",
-    "mr": "-चं काय झालं?",
-    "pair": "A friendly way to ask for an update, without blaming anyone.",
+    "en": "promise someone that",
+    "mr": "-ला वचन देणं",
+    "pair": "वचन देणं can be one word: “promise”. The person comes right after it, with no “to”.",
     "place": "the lesson",
-    "seen": "what’s happening with",
-    "example": "What’s happening with the tickets?"
+    "seen": "promised my wife that",
+    "example": "I promised my mother that I’d call."
    },
    {
-    "en": "two weeks later",
-    "mr": "दोन आठवड्यांनी",
-    "pair": "-नी is “after”. In a story, English says “two weeks later”. From now, it’s “in two weeks”.",
+    "en": "such a pity",
+    "mr": "किती वाईट",
+    "pair": "A soft way to say that something is sad: “What a pity” and “It’s such a pity”.",
     "place": "the lesson",
-    "seen": "Two weeks later",
-    "example": "Two weeks later, they opened the shop."
+    "seen": "such a pity",
+    "example": "It’s such a pity that you can’t come."
    }
   ],
   "ask": [
    {
     "id": "w1",
     "type": "type",
-    "ask": "Say this in English",
-    "quote": "माझी बहीण पुढच्या वर्षी लग्न करतेय.",
-    "quoteMr": true,
+    "ask": "Correct this sentence",
+    "quote": "I promised to my sister that I’d help.",
     "accepted": [
-     "My sister is getting married next year.",
-     "My sister is going to get married next year.",
-     "Next year, my sister is getting married.",
-     "Next year, my sister is going to get married.",
-     "My sister’s getting married next year."
+     "I promised my sister that I’d help.",
+     "I promised my sister that I would help.",
+     "I promised to help my sister."
     ],
-    "reason": "It’s arranged: “is getting”. लग्न करणं is **“get married”**."
+    "reason": "“Promise” takes the person **with no “to”**."
    },
    {
     "id": "w2",
-    "type": "choose",
-    "ask": "You’d like one more cup of tea. What do you say?",
-    "correct": 1,
-    "options": [
-     {
-      "text": "Could I have another two cup, please?",
-      "reason": "For more than one, it’s **“two more cups”**."
-     },
-     {
-      "text": "Could I have another cup, please?",
-      "reason": "अजून एक is **“another”**, for one thing."
-     },
-     {
-      "text": "Could I have one another cup, please?",
-      "reason": "“Another” already means **“one more”**."
-     }
-    ]
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी अर्ध्या तासात येतो.",
+    "quoteMr": true,
+    "accepted": [
+     "I’ll come in half an hour.",
+     "I’ll be there in half an hour.",
+     "I’ll be back in half an hour.",
+     "I’ll be here in half an hour.",
+     "I’ll be with you in half an hour.",
+     "I’ll be there within half an hour.",
+     "I’m coming in half an hour."
+    ],
+    "reason": "अर्धा तास is **“half an hour”**, with “an” in the middle."
    },
    {
     "id": "w3",
-    "type": "type",
-    "ask": "Correct this sentence",
-    "quote": "Let’s give an order for two pizzas.",
-    "accepted": [
-     "Let’s order two pizzas."
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "ते एकमेकांना रोज फोन करतात.",
+    "quoteMr": true,
+    "parts": [
+     "every day",
+     "call",
+     "they",
+     "each other"
     ],
-    "reason": "In English, you simply **“order”** something."
+    "accepted": [
+     "They call each other every day.",
+     "Every day, they call each other."
+    ],
+    "reason": "एकमेकांना is **“each other”**."
    }
   ]
  },
  "write": {
   "menu": "Your own words",
-  "title": "Tomorrow, and a promise",
-  "art": "clip",
-  "lead": "These two sentences are in almost every message that people send at the end of a day.",
+  "title": "A story in two steps",
+  "art": "ticket",
+  "lead": "Every good story has something that had already happened. Write yours, and make the order clear.",
   "versions": [
    {
-    "name": "College",
-    "task": "Write one sentence about something that’s already arranged this week. Then write one promise to a friend.",
+    "name": "A journey",
+    "task": "Think of a day when you were late for something. Write two sentences: what had already happened, and what you did then.",
     "model": [
-     "I’m meeting my guide on Thursday at two.",
-     "I’ll send you my notes as soon as I finish the last chapter."
+     "By the time I got to the exam hall, everyone had sat down and the teacher had closed the door.",
+     "I knocked and showed him my best smile."
     ]
    },
    {
-    "name": "Work",
-    "task": "Write one sentence about something that’s already arranged this week. Then write one promise to a colleague.",
+    "name": "A surprise",
+    "task": "Think of a surprise, good or bad. Write two sentences: what had already happened, and what you did then.",
     "model": [
-     "We’re presenting the new design to the client on Wednesday.",
-     "I’ll call you as soon as the meeting is over."
+     "When I came home on my birthday, my friends had hidden behind the sofa.",
+     "I had forgotten the date, so I was the most surprised person in the room."
     ]
    }
   ],
   "plan": [
    [
-    "ठरलेलं: I’m + -ing आणि वेळ.",
-    "Already arranged: “I’m meeting”, and the time."
+    "आधी काय घडलं होतं? had + तिसरं रूप.",
+    "What came first? “Had” and the third form."
    ],
    [
-    "वचन: I’ll, आणि “as soon as” नंतर “will” नको.",
-    "A promise: “I’ll”. After “as soon as”, no “will”."
+    "नंतर काय घडलं? साधा भूतकाळ.",
+    "What came next? The simple past."
    ]
   ],
   "checks": [
-   "The arrangement has “am”, “is” or “are”, an “-ing” and a time.",
-   "The promise has “I’ll” and then the short form.",
-   "There’s no “will” after “when” or “as soon as”."
+   "The earlier action has “had”.",
+   "After “had” comes the third form: “gone”, “left”, “hidden”.",
+   "The later action is in the simple past, with no “had”."
   ]
  },
  "speak": {
   "menu": "Say it aloud",
-  "title": "Your weekend",
+  "title": "Too late by a minute",
   "art": "mic",
-  "lead": "A colleague asks, “Doing anything this weekend?” Tell them what’s arranged, and then offer something on the spot.",
+  "lead": "You reached the station, and something had already happened. Tell a friend what, in two or three sentences.",
   "plan": [
    [
-    "काय ठरलंय?",
-    "What’s already arranged."
+    "कधी पोहोचलात?",
+    "Start with “By the time”."
    ],
    [
-    "आत्ता काय सुचलं?",
-    "What you’ve just decided to do."
+    "त्याआधी काय झालं होतं?",
+    "Use “had” for what came first."
    ]
   ],
   "checks": [
-   "Did you use “I’ll” for the offer?",
-   "Did the plan sound as if it’s already in your calendar?"
+   "Is it clear what happened first?",
+   "Did you use “had” only where you needed it?"
   ],
   "plain": [
-   "Plan and offer",
-   "I’m going to Lonavala on Saturday. I’ll bring you some chikki."
+   "The bare facts",
+   "By the time I reached the station, the train had left."
   ],
   "polished": [
-   "Plan, cloud and offer",
-   "I’m going to Lonavala on Saturday with my cousins. It’s going to rain, from the look of those clouds. I’ll bring you some chikki if we don’t finish it on the way."
+   "As a story",
+   "By the time I reached the station, the train had left. I’d run all the way with a cake in my hands. The cake had arrived in three pieces, and I ate two of them."
   ],
-  "mr": "ठरलेलं: “I’m going”. खुणा दिसतायत: “It’s going to rain”. आत्ता ठरवलं: “I’ll bring”. एका उत्तरात तिन्ही."
+  "mr": "“Reached” ही भूतकाळातली वेळ, आणि त्याआधी घडलेलं “had left”. दुसऱ्यात एकदा चित्र तयार झालं, की पुढच्या घटना साध्या भूतकाळात."
  },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
@@ -772,98 +960,246 @@
    "id": "t1",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "Sit down, please. I make some tea.",
+   "quote": "When we got to the airport, the flight has left.",
    "accepted": [
-    "Sit down, please. I’ll make some tea.",
-    "Sit down, please. I will make some tea."
+    "When we got to the airport, the flight had left.",
+    "When we got to the airport, the flight had already left."
    ],
-   "reason": "**An offer**, made right now: **“I’ll make”**."
+   "reason": "Two past things, and the flight was **first**: **“had left”**."
   },
   {
    "id": "t2",
-   "type": "type",
-   "ask": "Say this in English",
-   "quote": "आम्ही शनिवारी नवीन गाडी घेतोय.",
-   "quoteMr": true,
-   "accepted": [
-    "We’re buying a new car on Saturday.",
-    "We’re getting a new car on Saturday.",
-    "On Saturday, we’re buying a new car.",
-    "On Saturday, we’re getting a new car.",
-    "We’re going to buy a new car on Saturday."
-   ],
-   "reason": "It’s **arranged**, with a day: “we’re buying”."
-  },
-  {
-   "id": "t3",
    "type": "choose",
-   "ask": "Which sentence is correct?",
+   "ask": "You went to a wedding last Sunday. It’s your only news. What do you say?",
    "correct": 1,
    "options": [
     {
-     "text": "I’ll tell you when I will know the date.",
-     "reason": "One “will” is enough: **“when I know”**."
+     "text": "I have gone to a wedding on Sunday.",
+     "reason": "“On Sunday” is **a finished time**, so there’s no “have”."
     },
     {
-     "text": "I’ll tell you when I know the date.",
-     "reason": "After “when”, **no “will”**."
+     "text": "I went to a wedding on Sunday.",
+     "reason": "**One past thing**, so the simple past is enough."
     },
     {
-     "text": "I tell you when I’ll know the date.",
-     "reason": "The promise needs **“I’ll”**, and “when” doesn’t."
+     "text": "I had gone to a wedding on Sunday.",
+     "reason": "“Had” makes people wait for **a second event**."
     }
    ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी उठेपर्यंत आईने नाश्ता बनवला होता.",
+   "quoteMr": true,
+   "accepted": [
+    "By the time I woke up, my mother had made breakfast.",
+    "By the time I woke up, my mother had made the breakfast.",
+    "By the time I woke up, my mother had cooked breakfast.",
+    "By the time I woke up, my mother had cooked the breakfast.",
+    "By the time I woke up, my mother had prepared breakfast.",
+    "By the time I woke up, my mother had prepared the breakfast.",
+    "By the time I woke up, Mother had made breakfast.",
+    "By the time I woke up, Mother had made the breakfast.",
+    "By the time I woke up, Mother had cooked breakfast.",
+    "By the time I woke up, Mother had cooked the breakfast.",
+    "By the time I woke up, Mother had prepared breakfast.",
+    "By the time I woke up, Mother had prepared the breakfast.",
+    "By the time I woke up, Mum had made breakfast.",
+    "By the time I woke up, Mum had made the breakfast.",
+    "By the time I woke up, Mum had cooked breakfast.",
+    "By the time I woke up, Mum had cooked the breakfast.",
+    "By the time I woke up, Mum had prepared breakfast.",
+    "By the time I woke up, Mum had prepared the breakfast.",
+    "By the time I woke up, my mum had made breakfast.",
+    "By the time I woke up, my mum had made the breakfast.",
+    "By the time I woke up, my mum had cooked breakfast.",
+    "By the time I woke up, my mum had cooked the breakfast.",
+    "By the time I woke up, my mum had prepared breakfast.",
+    "By the time I woke up, my mum had prepared the breakfast.",
+    "By the time I woke up, Mom had made breakfast.",
+    "By the time I woke up, Mom had made the breakfast.",
+    "By the time I woke up, Mom had cooked breakfast.",
+    "By the time I woke up, Mom had cooked the breakfast.",
+    "By the time I woke up, Mom had prepared breakfast.",
+    "By the time I woke up, Mom had prepared the breakfast.",
+    "By the time I woke up, my mom had made breakfast.",
+    "By the time I woke up, my mom had made the breakfast.",
+    "By the time I woke up, my mom had cooked breakfast.",
+    "By the time I woke up, my mom had cooked the breakfast.",
+    "By the time I woke up, my mom had prepared breakfast.",
+    "By the time I woke up, my mom had prepared the breakfast.",
+    "By the time I got up, my mother had made breakfast.",
+    "By the time I got up, my mother had made the breakfast.",
+    "By the time I got up, my mother had cooked breakfast.",
+    "By the time I got up, my mother had cooked the breakfast.",
+    "By the time I got up, my mother had prepared breakfast.",
+    "By the time I got up, my mother had prepared the breakfast.",
+    "By the time I got up, Mother had made breakfast.",
+    "By the time I got up, Mother had made the breakfast.",
+    "By the time I got up, Mother had cooked breakfast.",
+    "By the time I got up, Mother had cooked the breakfast.",
+    "By the time I got up, Mother had prepared breakfast.",
+    "By the time I got up, Mother had prepared the breakfast.",
+    "By the time I got up, Mum had made breakfast.",
+    "By the time I got up, Mum had made the breakfast.",
+    "By the time I got up, Mum had cooked breakfast.",
+    "By the time I got up, Mum had cooked the breakfast.",
+    "By the time I got up, Mum had prepared breakfast.",
+    "By the time I got up, Mum had prepared the breakfast.",
+    "By the time I got up, my mum had made breakfast.",
+    "By the time I got up, my mum had made the breakfast.",
+    "By the time I got up, my mum had cooked breakfast.",
+    "By the time I got up, my mum had cooked the breakfast.",
+    "By the time I got up, my mum had prepared breakfast.",
+    "By the time I got up, my mum had prepared the breakfast.",
+    "By the time I got up, Mom had made breakfast.",
+    "By the time I got up, Mom had made the breakfast.",
+    "By the time I got up, Mom had cooked breakfast.",
+    "By the time I got up, Mom had cooked the breakfast.",
+    "By the time I got up, Mom had prepared breakfast.",
+    "By the time I got up, Mom had prepared the breakfast.",
+    "By the time I got up, my mom had made breakfast.",
+    "By the time I got up, my mom had made the breakfast.",
+    "By the time I got up, my mom had cooked breakfast.",
+    "By the time I got up, my mom had cooked the breakfast.",
+    "By the time I got up, my mom had prepared breakfast.",
+    "By the time I got up, my mom had prepared the breakfast.",
+    "My mother had made breakfast by the time I woke up.",
+    "My mother had made breakfast by the time I got up.",
+    "My mother had made the breakfast by the time I woke up.",
+    "My mother had made the breakfast by the time I got up.",
+    "My mother had cooked breakfast by the time I woke up.",
+    "My mother had cooked breakfast by the time I got up.",
+    "My mother had cooked the breakfast by the time I woke up.",
+    "My mother had cooked the breakfast by the time I got up.",
+    "My mother had prepared breakfast by the time I woke up.",
+    "My mother had prepared breakfast by the time I got up.",
+    "My mother had prepared the breakfast by the time I woke up.",
+    "My mother had prepared the breakfast by the time I got up.",
+    "Mother had made breakfast by the time I woke up.",
+    "Mother had made breakfast by the time I got up.",
+    "Mother had made the breakfast by the time I woke up.",
+    "Mother had made the breakfast by the time I got up.",
+    "Mother had cooked breakfast by the time I woke up.",
+    "Mother had cooked breakfast by the time I got up.",
+    "Mother had cooked the breakfast by the time I woke up.",
+    "Mother had cooked the breakfast by the time I got up.",
+    "Mother had prepared breakfast by the time I woke up.",
+    "Mother had prepared breakfast by the time I got up.",
+    "Mother had prepared the breakfast by the time I woke up.",
+    "Mother had prepared the breakfast by the time I got up.",
+    "Mum had made breakfast by the time I woke up.",
+    "Mum had made breakfast by the time I got up.",
+    "Mum had made the breakfast by the time I woke up.",
+    "Mum had made the breakfast by the time I got up.",
+    "Mum had cooked breakfast by the time I woke up.",
+    "Mum had cooked breakfast by the time I got up.",
+    "Mum had cooked the breakfast by the time I woke up.",
+    "Mum had cooked the breakfast by the time I got up.",
+    "Mum had prepared breakfast by the time I woke up.",
+    "Mum had prepared breakfast by the time I got up.",
+    "Mum had prepared the breakfast by the time I woke up.",
+    "Mum had prepared the breakfast by the time I got up.",
+    "My mum had made breakfast by the time I woke up.",
+    "My mum had made breakfast by the time I got up.",
+    "My mum had made the breakfast by the time I woke up.",
+    "My mum had made the breakfast by the time I got up.",
+    "My mum had cooked breakfast by the time I woke up.",
+    "My mum had cooked breakfast by the time I got up.",
+    "My mum had cooked the breakfast by the time I woke up.",
+    "My mum had cooked the breakfast by the time I got up.",
+    "My mum had prepared breakfast by the time I woke up.",
+    "My mum had prepared breakfast by the time I got up.",
+    "My mum had prepared the breakfast by the time I woke up.",
+    "My mum had prepared the breakfast by the time I got up.",
+    "Mom had made breakfast by the time I woke up.",
+    "Mom had made breakfast by the time I got up.",
+    "Mom had made the breakfast by the time I woke up.",
+    "Mom had made the breakfast by the time I got up.",
+    "Mom had cooked breakfast by the time I woke up.",
+    "Mom had cooked breakfast by the time I got up.",
+    "Mom had cooked the breakfast by the time I woke up.",
+    "Mom had cooked the breakfast by the time I got up.",
+    "Mom had prepared breakfast by the time I woke up.",
+    "Mom had prepared breakfast by the time I got up.",
+    "Mom had prepared the breakfast by the time I woke up.",
+    "Mom had prepared the breakfast by the time I got up.",
+    "My mom had made breakfast by the time I woke up.",
+    "My mom had made breakfast by the time I got up.",
+    "My mom had made the breakfast by the time I woke up.",
+    "My mom had made the breakfast by the time I got up.",
+    "My mom had cooked breakfast by the time I woke up.",
+    "My mom had cooked breakfast by the time I got up.",
+    "My mom had cooked the breakfast by the time I woke up.",
+    "My mom had cooked the breakfast by the time I got up.",
+    "My mom had prepared breakfast by the time I woke up.",
+    "My mom had prepared breakfast by the time I got up.",
+    "My mom had prepared the breakfast by the time I woke up.",
+    "My mom had prepared the breakfast by the time I got up."
+   ],
+   "reason": "उठेपर्यंत is **“by the time I woke up”**. Breakfast was ready **before that**."
   },
   {
    "id": "t4",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "By the time we got home, the ice cream melted.",
+   "quote": "We are friends since college.",
    "accepted": [
-    "By the time we got home, the ice cream had melted."
+    "We have been friends since college.",
+    "We’ve been friends since college."
    ],
-   "reason": "From lesson 9: it melted **before you got home**: “had melted”."
+   "reason": "From lesson 9: it began in college, and it’s **still true**."
   },
   {
    "id": "t5",
    "type": "arrange",
    "ask": "Put this in English",
-   "quote": "ती तीन महिन्यांपासून ही नोकरी शोधतेय.",
+   "quote": "तुम्हाला आता काही प्रश्न आहेत का?",
    "quoteMr": true,
    "parts": [
-    "for three months",
-    "this job",
-    "she",
-    "has been looking for"
+    "any questions",
+    "do",
+    "now",
+    "have",
+    "you"
    ],
    "accepted": [
-    "She has been looking for this job for three months.",
-    "For three months, she has been looking for this job."
+    "Do you have any questions now?",
+    "Now, do you have any questions?"
    ],
-   "reason": "From lesson 8: started before, **still going on**, and “for” with a length."
+   "reason": "From lesson 6: questions are something you **have**, with no “-ing”."
   }
  ],
  "revision": {
   "recall": [
    {
     "id": "r1",
-    "idea": "arranged",
-    "ask": "मी उद्या मुंबईला जातोय. What does “I’m going” tell the listener that “I’ll go” doesn’t?",
-    "answer": "It’s already arranged: the ticket is booked, or somebody knows.",
-    "mr": "ठरलेलं: I’m going."
+    "idea": "had",
+    "ask": "“The film started when we arrived” and “The film had started when we arrived.” What’s the difference?",
+    "answer": "In the first, you saw the beginning. In the second, you missed it.",
+    "mr": "“सुरू झाला” आणि “सुरू झाला होता”."
    },
    {
     "id": "r2",
-    "idea": "decided",
-    "ask": "Someone’s hands are full. Offer to open the door in English. Why not “I open the door”?",
-    "answer": "I’ll open the door for you. “I open” sounds like a habit. “I’ll” is an offer.",
-    "mr": "आत्ता ठरवलं: I’ll."
+    "idea": "bythetime",
+    "ask": "How do you say आम्ही पोहोचेपर्यंत in English? What do you often need in the other half?",
+    "answer": "By the time we arrived. In the other half, “had”: the train had left.",
+    "mr": "“-पर्यंत”: by the time."
    },
    {
     "id": "r3",
+    "idea": "hadbeen",
+    "ask": "“We were waiting when the bus came.” You’d waited for an hour. How do you put the hour in?",
+    "answer": "We had been waiting for an hour when the bus came.",
+    "mr": "त्या क्षणापर्यंत किती वेळ: had been waiting."
+   },
+   {
+    "id": "r4",
     "idea": "words",
-    "ask": "Which word partners say लग्न होणं, अजून एक and दोन आठवड्यांनी? Use each in a sentence of your own.",
-    "answer": "Get married, another and two weeks later. For example: “They got married in Goa. Two weeks later, there was another party in Pune.”",
+    "ask": "Which word partners say अर्धा तास, एकमेकांना and वचन देणं? Use each in a sentence of your own.",
+    "answer": "Half an hour, each other and promise someone. For example: “We promised each other that we’d talk for only half an hour.”",
     "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
    }
   ],
@@ -872,61 +1208,63 @@
     "id": "f1",
     "type": "type",
     "ask": "Correct this sentence",
-    "quote": "I’ll wait here until you will finish.",
+    "quote": "I was hungry because I didn’t eat anything all day.",
     "accepted": [
-     "I’ll wait here until you finish.",
-     "I’ll wait here until you’ve finished.",
-     "I will wait here until you finish."
+     "I was hungry because I hadn’t eaten anything all day.",
+     "I was hungry because I had eaten nothing all day.",
+     "I was hungry because I had not eaten anything all day."
     ],
-    "reason": "After “until”, **no “will”**, just as after “when”."
+    "reason": "Not eating came **before** the hunger: **“hadn’t eaten”**."
    },
    {
     "id": "f2",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "मी ते उचलतो. ते जड आहे.",
+    "quote": "तो आला, तेव्हा आम्ही जेवलो होतो.",
     "quoteMr": true,
     "accepted": [
-     "I’ll carry it. It’s heavy.",
-     "I’ll carry that. It’s heavy.",
-     "I’ll lift it. It’s heavy.",
-     "I’ll lift that. It’s heavy.",
-     "I’ll take it. It’s heavy.",
-     "I’ll take that. It’s heavy.",
-     "I’ll pick up it. It’s heavy.",
-     "I’ll pick up that. It’s heavy.",
-     "I’ll carry it, it’s heavy.",
-     "I’ll carry that, it’s heavy.",
-     "I’ll lift it, it’s heavy.",
-     "I’ll lift that, it’s heavy.",
-     "Let me carry it. It’s heavy.",
-     "Let me carry that. It’s heavy.",
-     "Let me lift it. It’s heavy.",
-     "Let me lift that. It’s heavy.",
-     "Let me take it. It’s heavy.",
-     "Let me take that. It’s heavy.",
-     "I’ll pick it up. It’s heavy.",
-     "I’ll pick that up. It’s heavy."
+     "When he came, we had eaten.",
+     "When he came, we had already eaten.",
+     "When he came, we had finished eating.",
+     "When he came, we had finished our meal.",
+     "When he came, we had had lunch.",
+     "When he came, we had had dinner.",
+     "When he arrived, we had eaten.",
+     "When he arrived, we had already eaten.",
+     "When he arrived, we had finished eating.",
+     "When he arrived, we had finished our meal.",
+     "When he arrived, we had had lunch.",
+     "When he arrived, we had had dinner.",
+     "We had eaten when he came.",
+     "We had eaten when he arrived.",
+     "We had already eaten when he came.",
+     "We had already eaten when he arrived.",
+     "We had finished eating when he came.",
+     "We had finished eating when he arrived.",
+     "We had had lunch when he came.",
+     "We had had lunch when he arrived.",
+     "We had had dinner when he came.",
+     "We had had dinner when he arrived."
     ],
-    "reason": "You’re **offering right now**: “I’ll carry it”."
+    "reason": "You ate **first**: “had eaten”."
    },
    {
     "id": "f3",
     "type": "choose",
-    "ask": "Your brother asks about your plans for tonight. You’re meeting friends at eight. What do you say?",
+    "ask": "Which sentence says that you missed the bus?",
     "correct": 2,
     "options": [
      {
-      "text": "I meet some friends at eight.",
-      "reason": "This sounds like **every evening**."
+      "text": "When I got to the stop, the bus was coming.",
+      "reason": "You’re **just in time**."
      },
      {
-      "text": "I’ll meeting some friends at eight.",
-      "reason": "“Will” and “-ing” **don’t go together** like this."
+      "text": "When I got to the stop, the bus came.",
+      "reason": "You both arrived **together**."
      },
      {
-      "text": "I’m meeting some friends at eight.",
-      "reason": "It’s **arranged**, and it has a time."
+      "text": "When I got to the stop, the bus had gone.",
+      "reason": "It went **before you got there**."
      }
     ]
    },
@@ -934,21 +1272,20 @@
     "id": "f4",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "ती घरी आली, की मी तुला सांगतो.",
+    "quote": "दिवे गेले, तोपर्यंत आमचं काम झालं होतं.",
     "quoteMr": true,
     "parts": [
-     "you",
-     "tell",
-     "when",
-     "she",
-     "I’ll",
-     "gets home"
+     "went out",
+     "the lights",
+     "we",
+     "had finished",
+     "by the time"
     ],
     "accepted": [
-     "I’ll tell you when she gets home.",
-     "When she gets home, I’ll tell you."
+     "By the time the lights went out, we had finished.",
+     "We had finished by the time the lights went out."
     ],
-    "reason": "A promise: “I’ll tell”. After “when”, **no “will”**."
+    "reason": "The work was done **before that**: “had finished”."
    }
   ]
  }

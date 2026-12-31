@@ -22,7 +22,7 @@ import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/pr
 import { chapters, lessonNumber, lessons } from '../js/course.js';
 import { allDue, blank, firstWords, keepFirst, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { lessonMenu } from '../js/menu.js';
-import { tenseTable } from '../js/tenses.js';
+import { tenseMap, tenseTable } from '../js/tenses.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
 
 const asked = new URLSearchParams(location.search).get('lesson');
@@ -387,7 +387,7 @@ function goalPage() {
       el('p', 'spoken', a), el('p', 'spoken', b), inMr('p', 'gloss', note));
     extra.push(pair);
   }
-  return [...(lesson.goal.whole ? wholeThing(lesson.goal.whole) : []), section('आधी हे करून पहा', lesson.goal.whole ? 'Your turn' : 'Try this first'), first, ...extra, section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
+  return [...(lesson.goal.whole ? wholeThing(lesson.goal.whole) : []), section('आधी हे करून पहा', lesson.goal.whole ? 'Your turn' : 'Try this first'), first, ...extra, ...(lesson.goal.tenses ? [section('काळांच्या तक्त्यात', 'Where it sits in the tense table'), tenseMap(lesson.goal.tenses)] : []), section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
 }
 // From chapter 10 a lesson opens with the finished thing, an email or an answer. The note beside a part says what it does, with a link to the grammar behind it.
 function wholeThing({ title, lead, rows }) {

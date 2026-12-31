@@ -124,8 +124,8 @@ c The person next to you is cold, and the window is open. What do you say?
 - Would I close the window? | "Would I" asks **what you would do** in some other situation.
 s मी इथे गाडी लावू का? | [Can/Could/May] I park [here/my car here/the car here]? // Is it [OK/all right/okay] if I park [here/my car here]? // Is it [OK/all right/okay] to park here? | It's **for you**, so you ask for permission: "Can I park here?"
 no Shall I park here? | I park here?
-f When I was a boy, we use to play cricket here. | When I was a boy, we used to play cricket here. // When I was a boy, we would play cricket here. // When I was a boy, we played cricket here. | From lesson 11: **"used to"**, with its "d".
-a तू किती वेळापासून थांबलायस? | How long ; have ; you ; been ; waiting? | From lesson 8: the whole time until now is **"have you been waiting"**.
+f When I was a boy, we use to play cricket here. | When I was a boy, we used to play cricket here. // When I was a boy, we would play cricket here. // When I was a boy, we played cricket here. | From lesson 7: **"used to"**, with its "d".
+a तू किती वेळापासून थांबलायस? | How long ; have ; you ; been ; waiting? | From lesson 9: the whole time until now is **"have you been waiting"**.
 + revision
 r could | मला मदत कराल का? Which word makes the English soft, and where does it go? | "Could", and it goes first: Could you help me? | "कराल" म्हणजे "could".
 r shall | मी दार उघडू का? When is it "Can I", and when is it "Shall I"? | "Can I" when it's for me. "Shall I" when it's for you. | माझ्यासाठी: Can I. तुमच्यासाठी: Shall I.

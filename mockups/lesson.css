@@ -278,3 +278,14 @@ main .whole li:first-child { border-bottom: 1px solid var(--line); padding-block
 .tenses li b { color: var(--spot-text); font-size: 14.5px; font-weight: 600; }
 .tenses .tenses__en { font: 400 21px/1.35 var(--book); }
 @media (min-width: 900px) { .tenses ul { grid-template-columns: repeat(3, 1fr); gap: 12px; } .tenses__head { display: grid; grid-template-columns: 1fr auto; gap: 0 20px; } .tenses__head p { grid-column: 1; } .tenses .tenses__made { grid-column: 2; grid-row: 1; margin: 0; align-self: center; } }
+
+/* The same table in small, on the first page of each tense lesson */
+.tensemap__box { max-width: 720px; margin-top: 12px; }
+.tensemap { width: 100%; border-collapse: collapse; background: #fff; font-size: 16px; line-height: 1.35; }
+.tensemap th, .tensemap td { padding: 8px 10px; border: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: top; }
+.tensemap th { background: var(--wash); font-weight: 600; font-size: 15px; }
+.tensemap td { color: var(--quiet); }
+.tensemap mark { padding: 1px 4px 2px; background: var(--tint); color: var(--ink); font-weight: 600; }
+.tensemap__box p { margin-top: 8px; font-size: 16px; }
+@media (max-width: 480px) { .tensemap th, .tensemap td { padding: 6px; font-size: 14.5px; } }
+.tensemap__box a { color: var(--spot-text); }

@@ -21,7 +21,8 @@ for (const t of tests) {
     assert.equal(t.id, `${t.chapter}-${chapters[t.chapter - 1][1]}`);
     const steps = others.flatMap((l) => l.ideas.map((i) => `${l.id}#${i.id}`)), asked = t.questions.map((q) => q.checks.join('#'));
     assert.equal(new Set(asked).size, asked.length);
-    for (const step of steps) assert.ok(asked.includes(step), step);
+    const maps = others.filter((l) => l.map).map((l) => l.id); // an overview is tested through the lessons it introduces
+    for (const step of steps.filter((s) => !maps.includes(s.split('#')[0]))) assert.ok(asked.includes(step), step);
     for (const [id, step] of t.questions.map((q) => q.checks)) assert.ok(step === 'words' || steps.includes(`${id}#${step}`), step);
   });
 

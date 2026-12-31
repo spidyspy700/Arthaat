@@ -1,41 +1,56 @@
 {
  "a4": [
+  [],
   [
-   "When I was a child, I used to fight a lot."
-  ],
-  [
-   "I was fighting a lot as a child.",
-   "I use to fight a lot as a child."
+   "I see the doctor on Monday.",
+   "I will seeing the doctor on Monday."
   ]
  ],
  "b4": [
+  [],
   [
-   "When you called, I was asleep."
+   "I going to sleep early tonight.",
+   "I am sleep early today."
+  ]
+ ],
+ "c3": [
+  [
+   "The door is locked but don’t worry, I’ll open it."
   ],
+  []
+ ],
+ "c4": [
+  [],
   [
-   "I slept when you called.",
-   "I was sleep when you called."
+   "I’ll message you as soon as I will find a place.",
+   "I message you when I find a place."
+  ]
+ ],
+ "g4": [
+  [],
+  [
+   "The children had gone to sleep by ten."
   ]
  ],
  "w1": [
   [],
   [
-   "The lights were gone two hours yesterday night.",
-   "The lights went for two hours yesterday night."
+   "My sister is doing marriage next year.",
+   "My sister is marrying next year with."
   ]
  ],
- "t3": [
+ "t2": [
   [],
   [
-   "We were sleeping on the terrace in childhood.",
-   "We use to sleep on the terrace as children."
+   "We buy a new car on Saturday.",
+   "We will buying a new car on Saturday."
   ]
  ],
  "f2": [
   [],
   [
-   "We walked when it was started raining.",
-   "We were walk when it started raining."
+   "I carry it. It’s heavy.",
+   "I am carry it. It’s heavy."
   ]
  ]
 }

@@ -1,6 +1,7 @@
 title Present simple and continuous | साधा आणि चालू वर्तमानकाळ
 scene lift
 order new
+tense simple:present, continuous:present
 lead You're talking to a friend at work, and your lift is here. You have to go. How would you say it?
 hook मी निघतो. नंतर बोलू. | *I'm leaving. Let's talk later. | I leave. Let's talk later.
 hookloom मी;निघतो > I'm;leaving > 0-0 1-1! ^1
@@ -51,48 +52,27 @@ s मी सहसा घरून काम करते, पण या आठ�
 ok I usually work from home, but this week I am going to the office.
 no I usually work from home, but this week I go to the office. | I'm usually working from home, but this week I'm going to the office.
 
-= mind | Know, want, understand: no "-ing" | मनातल्या गोष्टी: "-ing" नको | understand | bubble | In your mind
+= mind | “Know”, “want”, “have”: no “-ing” | मनातलं किंवा मालकीचं: "-ing" नको | understand | bubble | Know, want, have
 m मला समजतंय. | I understand.
 l मला;समजतंय > I;understand > 0-0 1-1! ^1
-u समजणं, माहीत असणं, हवं असणं, आठवणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. मराठीत तरीही "समजतंय" म्हणता येतं, इंग्रजीत नाही.
-v You can't stop and start understanding, the way you stop and start eating. So "know", "understand", "want", "need", "believe", "remember" and "like" **keep their short form**, even for this very moment.
-also "Think" can be both. An opinion: **"I think"** it's good. An activity: wait, **"I'm thinking"**. | "Think" दोन्ही प्रकारे येतो. मत असेल तर **"I think"**. विचार करणं चालू असेल तर **"I'm thinking"**.
-k It's in your mind, not in your hands? No "-ing". | मनातली गोष्ट? "-ing" नको.
+u समजणं, माहीत असणं, हवं असणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. "माझ्याकडे आहे" हेही तसंच: ती कृती नाही, ती मालकी आहे. मराठीत तरीही "समजतंय" म्हणता येतं, इंग्रजीत नाही.
+v Understanding isn't something you do for five minutes and then stop. So "know", "understand", "want", "need", "believe" and "like" **keep their short form**, even for this very moment. So does **"have"** when it means that something is yours: I have two brothers, we have ten minutes.
+also Some words can be both. An opinion: **"I think"** it's good. An activity: wait, **"I'm thinking"**. In the same way, you have a car, but you're having lunch. | काही शब्द दोन्ही प्रकारे येतात. मत असेल तर **"I think"**. विचार करणं चालू असेल तर **"I'm thinking"**. तसंच, "I have a car", पण "I'm having lunch".
+k In your mind, or yours? No "-ing": I know, I want, I have. | मनातलं, किंवा मालकीचं? "-ing" नको: I know, I want, I have.
 g I understand why you want to wait. | why you want to wait | "Want" is in the mind too, so it's **"you want"**. | तुला का थांबायचंय, ते मला समजतंय.
-g I understand why you want to wait, but I don't know when they close. | but I don't know when they close | "Know" stays **short**. And from lesson 3, **the plain order**: when they close. | तुला का थांबायचंय, ते मला समजतंय, पण ते कधी बंद करतात, ते मला माहीत नाही.
+g I understand why you want to wait, but we only have ten minutes. | but we only have ten minutes | आपल्याकडे दहा मिनिटं आहेत starts with **"we"** in English. Time is something you **have**. | तुला का थांबायचंय, ते मला समजतंय, पण आपल्याकडे फक्त दहा मिनिटं आहेत.
 x I'm not knowing the answer. | I don't know the answer. | Knowing isn't an activity, so it's **"don't know"**. | मला उत्तर माहीत नाहीये.
-x She is wanting a glass of water. | She wants a glass of water. | "Want" keeps its **short form**, with an "s" after "she". | तिला ग्लासभर पाणी हवंय.
-X I'm loving this song! | I love this song! | You'll see "I'm loving it" in **advertisements and chats**. In careful English, it's "I love". | मला हे गाणं खूप आवडतंय!
-c Your friend explains a card game, and now it's clear. What do you say?
-* OK, I understand now. | "Now" is fine, but "understand" still has **no "-ing"**.
-- OK, I'm understanding now. | Understanding is **in the mind**. It doesn't take "-ing".
-- OK, I'm understand now. | "I'm" can't stand beside **"understand"**. "I understand" is enough.
-a तुला काय हवंय? | What ; do ; you ; want? | "Want" stays **short**, so the question uses "do", as in lesson 3.
-f I'm not believing this story. | I don't believe this story. // I do not believe this story. | "Believe" is **in the mind**: "I don't believe".
-s मला आत्ता तुझी मदत हवीये. | I need your help [now/right now/just now]. // Right now, I need your help. // I want your help [now/right now]. | हवीये is about this moment, but "need" still keeps its **short form**.
-ok I need your help right now
-no I'm needing your help now. | I am wanting your help right now.
-
-= have | "Have": when you own it, no "-ing" | "असणं" साठी "have": "-ing" नको | have | clip | "Have" for आहे
-m माझ्याकडे दोन तिकिटं आहेत. | I have two tickets.
-l माझ्याकडे;दोन तिकिटं;आहेत > I;have;two tickets > 0-0 1-2 2-1! ^1
-u मराठीत "माझ्याकडे आहेत", म्हणजे वाक्य तिकिटांबद्दल असतं. इंग्रजीत वाक्य **माझ्यापासून सुरू होतं**: "I have".
-v Use **"have"** for things you own, people in your family, time, and problems: I have two sisters, we have ten minutes. "Having" is only for **things you do**: having lunch, having a good time.
-k You own it? "Have". You're doing it? "Having" is fine. | मालकी? "have". कृती? "having" चालेल: having lunch.
-g I have two tickets for Saturday. | for Saturday | The new part goes after "tickets". **"Have" doesn't change**. | माझ्याकडे शनिवारची दोन तिकिटं आहेत.
-g I have two tickets for Saturday, but I don't know whether we have enough time. | but I don't know whether we have enough time | आपल्याकडे वेळ आहे is **"we have time"**. "Whether" does the work of का, as in lesson 3. | माझ्याकडे शनिवारची दोन तिकिटं आहेत, पण आपल्याकडे पुरेसा वेळ आहे का, ते मला माहीत नाही.
 x I am having two brothers. | I have two brothers. | Brothers aren't an activity. For **family**, it's **"have"**. | मला दोन भाऊ आहेत.
-x Near me there is no pen. | I don't have a pen. | माझ्याकडे isn't "near me". Start with **"I"**. | माझ्याकडे पेन नाहीये.
-X Are you having any questions? | Do you have any questions? | Questions are **something you have**, not something you do. | तुमचे काही प्रश्न आहेत का?
+X I'm loving this song! | I love this song! | You'll see "I'm loving it" in **advertisements and chats**. In careful English, it's "I love". | मला हे गाणं खूप आवडतंय!
 c You want to know whether your friend can lend you a charger. What do you ask?
 * Do you have a charger? | You're asking about **something your friend owns**, so "do" and "have".
 - Are you having a charger? | "Having" is for things you do, **like having lunch**.
 - Is a charger near you? | This asks **where a charger is**. तुझ्याकडे is "you have".
-a आपल्याकडे फक्त दहा मिनिटं आहेत. | We ; have ; only ; ten minutes. | Time is **something you have**. | We only have ten minutes.
-f We are having a problem with the printer every Monday. | We have a problem with the printer every Monday. // Every Monday, we have a problem with the printer. | A problem is **something you have**, and "every Monday" is a habit too.
-s तिला एक मोठी बहीण आहे. ती दिल्लीत राहते. | She has an [older/elder] sister. She lives in [Delhi/New Delhi]. // She has an [older/elder] sister, and she lives in [Delhi/New Delhi]. // She has an [older/elder] sister who lives in [Delhi/New Delhi]. // She has a big sister. She lives in [Delhi/New Delhi]. // She has a big sister who lives in [Delhi/New Delhi]. | Family: **"has"**, because it's "she". The second fact is a habit: **"lives"**.
-ok She has an older sister who lives in Delhi.
-no She is having an elder sister. She lives in Delhi. | She has an older sister. She live in Delhi.
+a तुला काय हवंय? | What ; do ; you ; want? | "Want" stays **short**, so the question uses "do", as in lesson 3.
+f I'm not believing this story. | I don't believe this story. // I do not believe this story. | "Believe" is **in the mind**: "I don't believe".
+s मला आत्ता तुझी मदत हवीये. | I need your help [now/right now/just now]. // Right now, I need your help. // I want your help [now/right now]. | हवीये is about this moment, but "need" still keeps its **short form**.
+ok I need your help right now
+no I'm needing your help now. | I am need your help now.
 
 + read | What do you do? | badge | One small question, in a lift, on Sagar's first day at work.
 p It's Sagar's first day at a large company in Pune. He usually wears a T-shirt, but today he's wearing his brother's suit. The sleeves are a little long.
@@ -164,17 +144,16 @@ h Did this week have "-ing"?
 f Sagar work on Saturdays. | Sagar works on Saturdays. // On Saturdays, Sagar works. | One person and a habit: **"works"**.
 s आम्ही सध्या नवीन घर शोधतोय. | We're looking for a new [house/home/flat/place] [at the moment/these days/right now/now/at present/currently/]. // [At the moment,/These days,/Right now,/Currently,/At present,] we're looking for a new [house/home/flat/place]. // We're currently looking for a new [house/home/flat/place]. // We're searching for a new [house/home/flat] [at the moment/these days/right now/now]. | सध्या: **just for now**. So "are looking". शोधणं is **"look for"**.
 no We look for a new house at the moment. | We're finding a new house at the moment. | We looking for a new house.
-c Your friend is on the phone in the next room. Someone asks for her. What do you say?
-* She's talking to her mother. | It's happening **now**, so "is" and "talking".
-- She talks to her mother. | This is **a habit**, not this moment.
-- She talking to her mother. | "Talking" needs **"is"**.
+c You're at a meeting, and you want to ask something. What do you say?
+* I have a question about the dates. | A question is **something you have**.
+- I'm having a question about the dates. | "Having" is for **things you do**.
+- My one question is there about the dates. | This is माझा एक प्रश्न आहे, word for word. Start with **"I have"**.
 f Could you tell me where does she work? | Could you tell me where she works? | From lesson 3: "Could you" does the asking, so **the plain order** follows, and **"works"** has its "s".
 a पार्किंगला जागा नाही. | There's ; no space ; in ; the car park. | From lesson 2: जागा नाही starts with **"there's"**.
 + revision
 r habit | You go by train every day. This week, you're on the bus. Say both in one sentence. | We usually go by train, but this week we're going by bus. | सवय: go. सध्या: are going.
 r now | In जातोय, which part does the work of "are"? What happens if you leave "are" out? | The end of the word, from आहोत. Without "are", "We going" isn't complete. | "are" आणि "going": दोन्ही भाग हवेत.
-r mind | Say मला समजतंय and मला आठवत नाहीये in English. Why is there no "-ing"? | I understand. I don't remember. They're in the mind, and they aren't things you do. | मनातली गोष्ट ही कृती नाही.
-r have | माझ्याकडे वेळ नाहीये. How does the English sentence begin? | With "I": I don't have time. Not "near me". | "माझ्याकडे" म्हणजे "I have".
+r mind | Say मला समजतंय and माझ्याकडे वेळ नाहीये in English. Why is there no "-ing"? | I understand. I don't have time. One is in the mind, and the other is something you have. They aren't activities. | मनातली किंवा मालकीची गोष्ट ही कृती नाही.
 r words | Which word partners say कंपनी चालवणं, खरं सांगणं and रोज? Use each in a sentence of your own. | Run a company, tell the truth and every day. For example: "My aunt runs a small company. To tell the truth, she works every day." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
 s माझा भाऊ दिल्लीत राहतो. | My brother lives in [Delhi/New Delhi]. | True in general, not only now, so **"lives"**.
 ok My brother lives in New Delhi.
@@ -187,3 +166,5 @@ c Which one is about this week only?
 a बाहेर पाऊस पडतोय. | It's ; raining ; outside. | It's happening **now**. And from lesson 2, the sentence starts with **"it"**.
 s मी सहसा चहा पितो, पण आज कॉफी पितोय. | I usually drink tea, but [today I'm drinking coffee/I'm drinking coffee today/today I'm having coffee/I'm having coffee today]. // I usually have tea, but [today I'm having coffee/I'm having coffee today/today I'm drinking coffee]. // Usually I drink tea, but [today I'm drinking coffee/I'm drinking coffee today]. | **The habit** first, and then **today only**.
 no I usually drink tea, but today I drink coffee.
+s तुझ्याकडे छत्री आहे का? | Do you have an umbrella? // Have you got an umbrella? | तुझ्याकडे आहे का is **"do you have"**.
+no Are you having an umbrella? | Is an umbrella near you?

@@ -1,43 +1,45 @@
 {
  "a4": [
-  [],
   [
-   "I see the doctor on Monday.",
-   "I will seeing the doctor on Monday."
-  ]
- ],
- "b3": [
-  [
-   "The door is locked but don’t worry, I’ll open it."
+   "When I called, she’d left home."
   ],
-  []
+  [
+   "She left home when I called.",
+   "When I called, she has left home."
+  ]
  ],
  "b4": [
   [],
   [
-   "I’ll message you as soon as I will find a place.",
-   "I message you when I find a place."
+   "Until we reached the station, the rain had stopped.",
+   "By the time we reached to the station, the rain has stopped."
   ]
  ],
- "w1": [
+ "c4": [
   [],
   [
-   "My sister is doing marriage next year.",
-   "My sister is marrying next year with."
+   "We were walking since two hours when we saw a tea stall."
   ]
  ],
- "t2": [
+ "w2": [
   [],
   [
-   "We buy a new car on Saturday.",
-   "We will buying a new car on Saturday."
+   "I’ll come in half hour.",
+   "I’ll come after half hour."
+  ]
+ ],
+ "t3": [
+  [],
+  [
+   "Till I woke up, my mother had made breakfast.",
+   "By the time I woke up, my mother made the breakfast ready."
   ]
  ],
  "f2": [
   [],
   [
-   "I carry it. It’s heavy.",
-   "I am carry it. It’s heavy."
+   "When he came, we ate.",
+   "We have eaten when he came."
   ]
  ]
 }

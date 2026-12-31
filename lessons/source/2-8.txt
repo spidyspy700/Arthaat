@@ -2,7 +2,7 @@ kind test
 title Test: tenses | चाचणी: काळ
 scene library
 lead Nikhil and Isha have three weeks to finish their final-year project. Can you help them say where things stand?
-screen Sixteen questions: the project | Say each one aloud first, and then write it. The reason comes after your answer.
+screen Nineteen questions: the project | Say each one aloud first, and then write it. The reason comes after your answer.
 s आम्ही रोज लायब्ररीत काम करतो. | We work [in/at] the library [every day/daily]. // Every day, we work [in/at] the library. | A habit: **the short form, "work"**.
 no We are working in the library every day.
 @ 2-2 habit
@@ -11,51 +11,55 @@ f This week, we work at Isha's house because the library is closed. | This week,
 s आम्हाला समस्या समजतीये. | We understand the [problem/issue]. // We know what the problem is. | "Understand" is **in the mind**, so there's no "-ing".
 no We are understanding the problem.
 @ 2-2 mind
-c Their guide asks how much time is left. What does Nikhil say?
-* We have three weeks, sir. | Time is **something you have**.
-- We're having three weeks, sir. | "Having" is for **things you do**.
-- Near us there are three weeks, sir. | आमच्याकडे isn't "near us". Start with **"we have"**.
-@ 2-2 have
-s आम्ही सोमवारी सरांना भेटलो. | We [met/saw] [sir/our guide/our teacher/our professor/the professor/the teacher/our sir] on Monday. // On Monday, we [met/saw] [sir/our guide/our teacher/our professor/the professor/the teacher]. | "On Monday" is **a finished time**: "met".
-no We have met our guide on Monday.
-@ 2-3 when
+f We didn't found anything about the old market. | We didn't find anything about the old market. // We did not find anything about the old market. // We found nothing about the old market. | After "didn't", the **short form: "find"**.
+@ 2-3 past
+s मी पूर्वी सगळं हाताने लिहायचो. | I used to write everything by hand. // Earlier, I used to write everything by hand. // I used to write it all by hand. | लिहायचो is **true then, not now**: "used to write".
+no I was write everything by hand. | I use to write everything by hand.
+@ 2-3 usedto
+f We practised the talk when the lights went out. | We were practising the talk when the lights went out. // When the lights went out, we were practising the talk. | Practising is **the scene**, and the lights are the event.
+@ 2-3 story
+screen Nineteen questions: the last three weeks
 s मी पहिला भाग लिहिला आहे. तू वाचशील का? | I've written the first [part/chapter/section]. [Will/Could/Can/Would] you read it? // I have written the first [part/chapter/section]. [Will/Could/Can/Would] you [please/] read it? // I've written the first [part/chapter/section]. [Will/Could/Can/Would] you please read it? | No time, and it matters **now**: "I've written".
 no I have wrote the first part. Will you read it?
-@ 2-3 result
+@ 2-4 result
+s तू कधी शंभर लोकांसमोर बोललायस का? | Have you ever [spoken/talked] [in front of/before/to] [a hundred/100/one hundred] people? // Have you ever given a [talk/speech] [in front of/to] [a hundred/100/one hundred] people? | कधी means "at any time up to now": **"have you ever"**.
+no Did you ever spoke in front of a hundred people?
+@ 2-4 ever
+s आम्ही सोमवारी सरांना भेटलो. | We [met/saw] [sir/our guide/our teacher/our professor/the professor/the teacher/our sir] on Monday. // On Monday, we [met/saw] [sir/our guide/our teacher/our professor/the professor/the teacher]. | "On Monday" is **a finished time**: "met".
+no We have met our guide on Monday.
+@ 2-4 when
 s आम्ही जूनपासून यावर काम करतोय. | We've been working on [this/it] since June. // We have been working on [this/it] since June. | It started in June and **it's still going on**: "have been working".
 no We are working on this since June.
-@ 2-4 still
-screen Sixteen questions: the last three weeks
+@ 2-5 still
 f We haven't slept properly since four days. | We haven't slept properly for four days. // We have not slept properly for four days. // We haven't slept properly in four days. | Four days is **a length**: "for".
-@ 2-4 sincefor
+@ 2-5 sincefor
+f Isha has been drawing six charts so far. | Isha has drawn six charts so far. // Isha's drawn six charts so far. // So far, Isha has drawn six charts. // Isha has made six charts so far. | "Six" says **how many are done**: "has drawn".
+@ 2-5 done
+screen Nineteen questions: the last few days
 c Isha saved the file, and then the laptop died. How does she tell it?
 * I had saved it before the laptop died. | Saving came **first**, so "had saved". Everyone can relax.
 - I have saved it before the laptop died. | "Have" is about **now**. The laptop died in the past.
 - I was saved it before the laptop died. | "Was" is for **a scene**, with "-ing".
-@ 2-5 had
+@ 2-6 had
 s आम्ही पोहोचेपर्यंत दुकान बंद झालं होतं. | By the time we [arrived/got there/reached/reached there/reached the shop/got to the shop], the shop had closed. // The shop had closed by the time we [arrived/got there/reached/reached there/reached it]. // By the time we [arrived/got there/reached there/reached the shop], the shop [had already closed/was closed/was already closed]. | पोहोचेपर्यंत is **"by the time we arrived"**, and the shop closed **earlier**.
 no Until we arrived, the shop had closed. | By the time we arrived, the shop has closed.
-@ 2-5 bythetime
+@ 2-6 bythetime
+s आम्ही तीन तासांपासून टाइप करत होतो, तेव्हा लॅपटॉप बंद पडला. | We had been typing for three hours when the laptop [died/stopped working/shut down/crashed/switched off/stopped]. // When the laptop [died/stopped working/shut down/crashed/switched off/stopped], we had been typing for three hours. | Three hours **up to that moment**: "had been typing".
+no We were typing since three hours when the laptop died.
+@ 2-6 hadbeen
 a आम्ही शुक्रवारी प्रोजेक्ट सादर करतोय. | We're ; presenting ; the project ; on Friday. | It's **already arranged**: "we're presenting". | On Friday, we're presenting the project.
-@ 2-6 arranged
+@ 2-7 arranged
+s आम्ही एक छोटा व्हिडिओ बनवणार आहोत. | We're going to [make/create/shoot] a [short/small] video. // We're [making/creating/shooting] a [short/small] video. | बनवणार आहोत: you've **already decided**, so "going to make".
+no We going to make a short video.
+@ 2-7 goingto
 s तू लिही. मी चहा आणतो. | You write. I'll [get/bring/fetch/go and get/make] [some tea/the tea/tea/us some tea]. // You [do the writing/keep writing/carry on writing]. I'll [get/bring/fetch] [some tea/the tea/tea]. // You write, and I'll [get/bring/fetch] [some tea/the tea/tea]. | It's **an offer**, decided right now: "I'll".
 no You write. I bring tea.
-@ 2-6 decided
-s मी पूर्वी सगळं हाताने लिहायचो. | I used to write everything by hand. // Earlier, I used to write everything by hand. // I used to write it all by hand. | लिहायचो is **true then, not now**: "used to write".
-no I was write everything by hand. | I use to write everything by hand.
-@ 2-7 usedto
-f We practised the talk when the lights went out. | We were practising the talk when the lights went out. // When the lights went out, we were practising the talk. | Practising is **the scene**, and the lights are the event.
-@ 2-7 story
-c Isha wants to ring at nine tonight, but Nikhil's bus leaves at eight. What does he say?
-* I'll be travelling at nine. | At nine, he'll be **in the middle** of the journey.
-- I travel at nine. | That sounds like **a habit**, or a timetable.
-- I was travelling at nine. | "Was" is for **the past**.
-@ 2-1 middle
+@ 2-7 decided
 c Will the charts be ready on Friday? What does Isha tell their guide?
 * Yes, we'll have finished them. | She looks back **from Friday**: "will have finished".
 - Yes, we had finished them. | That looks back from **a time in the past**.
 - Yes, we were finishing them. | That's the middle of something **in the past**.
-@ 2-1 link
+@ 2-7 later
 write Send an update | envelope | Guides, managers and parents all want to know the same three things: what's done, what you're doing now, and what comes next. | Write to your guide or your manager about something you're working on, in 60 to 80 words. Say what you've done and when, what you're doing now, and what happens next.
 y Dear Ms Deshpande,
 y Here's a short update on the project. We've finished the survey, and 120 people have answered it. We closed it on Tuesday, two days later than we had planned, because of the holidays.
@@ -84,5 +88,5 @@ wp I've been waiting for about an hour. Could you tell me how much longer it wil
 ww I've been waiting so long that the waiter has started asking about my family. | your friend has just arrived, very late
 wy **"have been waiting"** मुळे तक्रार न करता कळतं, की वाट बघणं अजून चालू आहे. मग एक सौम्य प्रश्न. दुसऱ्यात **वेळ न सांगता तिचा परिणाम** सांगितला, त्यामुळे चित्र डोळ्यांसमोर येतं.
 own सध्या मी खूप कामात आहे. | I'm very busy these days. | I'm rather busy this week, but I'm free on Monday evening. | I've been so busy lately that all my tea is iced tea. | Yours can be different and just as good. The polished line doesn't only say "no". It offers another time. | Show the result, and let people guess the reason. | परिणाम दाखवा, कारण लोकांना ओळखू द्या.
-later q1 q6 q10
+later q1 q10 q15
 ready You can say what's done, what's going on and what's next. You're ready for chapter 3: can, should, must and might.

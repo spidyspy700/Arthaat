@@ -1,10 +1,4 @@
 {
- "a3": [
-  [
-   "On Sunday we saw that film."
-  ],
-  []
- ],
  "a4": [
   [],
   [
@@ -13,39 +7,41 @@
  ],
  "b4": [
   [
-   "I have filled in the form, but I have not paid the fees yet."
+   "When you called, I was asleep."
   ],
   [
-   "I filled the form, but I didn’t paid the fees yet.",
-   "I have fill in the form, but I haven’t paid the fee yet."
+   "I slept when you called.",
+   "I was sleep when you called."
+  ]
+ ],
+ "c4": [
+  [
+   "When I was a child, I used to fight a lot."
+  ],
+  [
+   "I was fighting a lot as a child.",
+   "I use to fight a lot as a child."
   ]
  ],
  "w1": [
-  [
-   "I have not received her email yet."
-  ],
-  [
-   "Her email has not come to me yet."
-  ]
- ],
- "t2": [
   [],
   [
-   "Did you ever went to Goa?",
-   "When did you go to Goa?"
+   "The lights were gone two hours yesterday night.",
+   "The lights went for two hours yesterday night."
   ]
  ],
- "t4": [
+ "t3": [
+  [],
   [
-   "Next week I have two exams."
-  ],
-  []
+   "We were sleeping on the terrace in childhood.",
+   "We use to sleep on the terrace as children."
+  ]
  ],
  "f2": [
   [],
   [
-   "My aunt have come.",
-   "My aunt has came."
+   "We walked when it was started raining.",
+   "We were walk when it started raining."
   ]
  ]
 }

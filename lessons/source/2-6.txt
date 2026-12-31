@@ -1,145 +1,155 @@
-title The future | पुढची गोष्ट
-scene busstand
+title Past perfect: “had started” | पूर्ण भूतकाळ
+scene cinema
 order new
-lead You're at the bus stand with a friend whose hands are full of bags. Their phone rings. How would you offer to answer it?
-hook फोन वाजतोय. मी घेतो! | *The phone's ringing. I'll get it! | The phone's ringing. I get it!
-hookloom फोन वाजतोय;मी;घेतो > The phone's ringing;I'll;get it > 0-0 1-1 2-2! 2-1! ^1
-hookwhy मराठीत "घेतो" म्हटलं, की पुरेसं आहे. इंग्रजीत हे आत्ताच ठरवलं, हे **"I'll" मुळे कळतं**. नुसतं "I get it" म्हणजे **"मला समजलं"**!
+tense perfect:past, perfect continuous:past
+lead You ran all the way to the station, and the platform was empty. A friend asks what happened. How would you say it?
+hook मी स्टेशनवर पोहोचलो, तेव्हा ट्रेन गेली होती. | *When I got to the station, the train had left. | When I got to the station, the train left.
+hookloom मी पोहोचलो;तेव्हा;ट्रेन;गेली होती > When;I got;the train;had left > 0-1 1-0 2-2 3-3! ^3
+hookwhy "गेली" आणि "गेली होती" यांत फरक आहे ना? इंग्रजीतही तोच आहे. "The train left" म्हणजे तुम्ही पोहोचलात आणि **मग ती गेली**, तुमच्या डोळ्यांसमोर. "Had left" म्हणजे ती **आधीच गेली होती**.
 
-= arranged | Already arranged: "I'm going" | आधीच ठरलेलं: "I'm going" | I'm going | ticket | Already arranged
-m मी उद्या मुंबईला जातोय. | I'm going to Mumbai tomorrow.
-l मी;उद्या;मुंबईला;जातोय > I'm;going;to Mumbai;tomorrow > 0-0 1-3 2-2 3-1! ^1
-u "उद्या जातोय" म्हणजे गोष्ट **आधीच ठरलेली आहे**: तिकीट काढलंय, कोणाला सांगितलंय. इंग्रजीतही तसंच: "I'm going tomorrow". इथे मराठी आणि इंग्रजी **अगदी एकसारखं** चालतं.
-v Use "am", "is" or "are" with "-ing" and **a time in the future** when the thing is **already arranged**: I'm meeting her on Monday. If you only intend to do it, say **"I'm going to"**: I'm going to learn to swim this year.
-also Timetables use the short form: the train **leaves at six** tomorrow. The railway decided it, not you. | वेळापत्रकासाठी साधं रूप: the train **leaves at six** tomorrow.
-k Already arranged? Say "I'm going", even for tomorrow. | आधीच ठरलंय? उद्यासाठीही "I'm going", जसं "जातोय".
-g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch. | and I'm meeting my cousin for lunch | You've **fixed it with your cousin**, so "I'm meeting". | मी उद्या मुंबईला जातोय, आणि बहिणीला जेवायला भेटतोय.
-g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch before my interview at three. | before my interview at three | The exact time comes **last**, as in lesson 1. | मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय.
-x I will going to Pune on Friday. | I'm going to Pune on Friday. | "Will" and "going" are **two different ways**. Don't mix them. | मी शुक्रवारी पुण्याला जातोय.
-x What do you do tonight? | What are you doing tonight? | You're asking about **a plan**, so "are you doing". | आज रात्री काय करतोयस?
-X I will be going to a wedding tomorrow, so I can't come. | I'm going to a wedding tomorrow, so I can't come. | It isn't wrong, but it's **longer than it needs to be**. "I'm going" is clear and natural. | मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही. | better
-c Your friend asks about Saturday. You've already bought the tickets for a play. What do you say?
-* I'm seeing a play on Saturday. | The tickets are bought, so it's **arranged**.
-- I see a play on Saturday. | The short form is for **habits and timetables**.
-- I'll seeing a play on Saturday. | After "I'll" comes the **short form: "see"**. Don't mix the two.
-a आम्ही पुढच्या महिन्यात नवीन घरात रहायला जातोय. | We're ; moving into ; a new flat ; next month. | It's already **arranged**: "we're moving into". | Next month, we're moving into a new flat.
-f Aisha is come for dinner tonight. | Aisha is coming for dinner tonight. // Tonight, Aisha is coming for dinner. // Aisha is coming to dinner tonight. | After "is", the action takes **"-ing"**: "coming".
-s मी सोमवारी डॉक्टरांना भेटतोय. | I'm [seeing/meeting/visiting/going to see] the doctor on Monday. // On Monday, I'm [seeing/meeting/visiting/going to see] the doctor. // I'm going to the doctor on Monday. | You have an appointment, so it's **arranged**: "I'm seeing".
-no I see the doctor on Monday. | I will seeing the doctor on Monday.
+= had | The earlier one takes "had" | आधी घडलेल्याला "had" | had started | ticket | The earlier one
+m आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता. | The film had started when we arrived.
+l आम्ही पोहोचलो;तेव्हा;सिनेमा;सुरू झाला होता > The film;had started;when;we arrived > 0-3 1-2 2-0 3-1! ^1
+u "झाला होता" मधलं "होता" सांगतं, की **हे आधी घडलं**. इंग्रजीत हे काम "had" करतं: had started. नंतरची गोष्ट **साधीच** राहते: we arrived.
+v Put **"had"** before the earlier action, and use the third form after it: had started, had gone, had seen. The later action stays in the **simple past**: arrived, called. In speech, "had" becomes **'d**: they'd left.
+k Two past things? The earlier one takes "had", like झाला होता. | आधी घडलं? "had", जसं "झाला होता".
+g The film had started when we arrived, and all the good seats had gone. | and all the good seats had gone | The seats went **before you arrived** too, so "had" again. | आम्ही पोहोचलो, तेव्हा सिनेमा सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या.
+g The film had already started when we arrived, and all the good seats had gone. | already | "Already" goes **after "had"**, just as it goes after "have" in lesson 1. | आम्ही पोहोचलो, तेव्हा सिनेमा आधीच सुरू झाला होता, आणि चांगल्या जागा संपल्या होत्या.
+x When I reached home, everyone ate dinner. | When I reached home, everyone had eaten dinner. | This says that they ate **after you came**. With "had", you **missed it**. | मी घरी पोहोचलो, तेव्हा सगळ्यांचं जेवण झालं होतं.
+x She was tired because she had work all night. | She was tired because she had worked all night. | After "had", the action takes its **third form: "worked"**. | ती थकली होती, कारण तिने रात्रभर काम केलं होतं.
+X I had gone to Nashik yesterday. | I went to Nashik yesterday. | गेलो होतो leads us to "had". But there's **only one past thing** here, so the simple past is enough. | मी काल नाशिकला गेलो होतो.
+c You called Aisha at ten, but she didn't answer. She was asleep by nine. What do you say later?
+* She'd gone to bed when I called. | Going to bed came **first**, so "had gone".
+- She went to bed when I called. | This sounds as if **your call sent her to bed**.
+- She has gone to bed when I called. | "Has gone" is about **now**. Your call is in the past.
+a मी पोहोचलो, तेव्हा दुकान बंद झालं होतं. | The shop ; had closed ; when ; I got there. | The shop closed **first**: "had closed". | When I got there, the shop had closed.
+f The match had finish before we switched on the TV. | The match had finished before we switched on the TV. // The match finished before we switched on the TV. // The match had ended before we switched on the TV. | After "had", **the third form: "finished"**. With "before", the simple past is also fine, because the order is already clear.
+s मी फोन केला, तेव्हा ती घरातून निघाली होती. | She had left [home/the house] when I [called/phoned/rang/called her/phoned her/rang her]. // When I [called/phoned/rang/called her/phoned her/rang her], she had [already/] left [home/the house]. // She had already left [home/the house] when I [called/phoned/rang/called her/phoned her/rang her]. | She left **first**, and then you called: **"had left"**.
+ok When I called, she'd left home.
+no She left home when I called. | When I called, she has left home.
 
-= decided | Decided right now: "I'll" | आत्ताच ठरवलं: "I'll" | I'll help | badge | Decided right now
-m थांबा, मी मदत करतो. | Wait, I'll help.
-l थांबा;मी;मदत करतो > Wait;I'll;help > 0-0 1-1! 2-2 2-1! ^1
-u "मी मदत करतो" हे रोजच्या सवयीलाही चालतं, आणि आत्ताच्या निर्णयालाही. इंग्रजीत "I help" म्हटलं, की **रोजची सवय** वाटते. म्हणून आत्ताच्या निर्णयाला वेगळा शब्द आहे.
-v Use **"I'll"** for a decision you make **as you speak**, for an offer and for a promise: I'll carry that, I'll call you tonight. "Will" is also for what you believe about the future: it'll be fine. For "no", it's **"won't"**.
-k Offering, promising, deciding right now? I'll. | आत्ताच ठरवलं? मदत? वचन? "I'll".
-g Wait, I'll help you with those bags. | you with those bags | "Help" takes **the person** first, and then **"with"** and the thing. | थांबा, मी तुम्हाला त्या बॅगांसाठी मदत करतो.
-g Wait, I'll help you with those bags as soon as I find my keys. | as soon as I find my keys | After "as soon as", there's **no "will"**, though it's still to come: "I find". | थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो.
-x Don't worry, I tell him tomorrow. | Don't worry, I'll tell him tomorrow. | It's **a promise**, so **"I'll"**. | काळजी करू नकोस, मी त्याला उद्या सांगतो.
-x I'll call you when I will reach home. | I'll call you when I get home. | After "when", **no "will"**. One "will" does the work for the whole sentence. | घरी पोहोचलो, की तुला फोन करतो.
-X I will not be able to come, I think so. | I don't think I'll be able to come. | मला वाटतं comes at the end in Marathi. In English, **"I don't think" goes first**, and then "I'll". | मला येता येणार नाही असं वाटतं.
-hd In serials, "going to" often sounds like "gonna". Understand it, but don't write it.
-hr I'm gonna call her. | "I'm going to call her." | मी तिला फोन करणार आहे.
-hr It'll be fine. | "It will" becomes one quick word. | सगळं ठीक होईल.
-c At a restaurant, the waiter is ready for your order. What do you say?
-* I'll have the masala dosa, please. | You're **deciding now**, so "I'll". This is how people order.
-- I have the masala dosa, please. | This says that **it's already in front of you**.
-- I'm having the masala dosa every day, please. | He asked about **now**, not about your habits.
-a काळजी करू नकोस, मी कोणाला सांगणार नाही. | Don't worry, ; I ; won't ; tell ; anyone. | A promise not to: **"won't"**, and then the short form "tell".
-f The door is locked, but don't worry. I open it. | The door is locked, but don't worry. I'll open it. // The door is locked, but don't worry. I will open it. | It's **an offer**, made right now: **"I'll"**.
-ok The door is locked but don't worry, I'll open it.
-s जागा सापडली, की मी तुला मेसेज करतो. | I'll [message/text] you [as soon as/when/once] I find [a place/a seat/the place/a spot/a room]. // [As soon as/When/Once] I find [a place/a seat/the place/a spot/a room], I'll [message/text] you. // I'll send you a message [as soon as/when/once] I find [a place/a seat/the place]. | A promise: **"I'll"**. After "as soon as", **no "will"**: "I find".
-no I'll message you as soon as I will find a place. | I message you when I find a place.
+= bythetime | "By the time": it was already done | "तोपर्यंत": आधीच झालं होतं | By the time | train | By the time
+m आम्ही पोहोचेपर्यंत गाडी सुटली होती. | By the time we arrived, the train had left.
+l आम्ही;पोहोचेपर्यंत;गाडी;सुटली होती > By the time;we;arrived;the train;had left > 0-1 1-0! 1-2 2-3 3-4 ^0
+u "पोहोचेपर्यंत" हा एकच शब्द आहे. इंग्रजीत त्याचे **दोन तुकडे** होतात: "by the time" आणि "we arrived". "सुटली होती" मधल्या "होती" साठी "had" येतं.
+v "By the time" means that something was **finished before that moment**. After it comes a full sentence, in the simple past: by the time she called, by the time I woke up. "Until" is different: it's for something that **continued up to that moment**.
+k By the time + simple past, and then "had". | "-पर्यंत": by the time, आणि मग "had".
+g By the time we arrived, the train had left, and the next one was at midnight. | and the next one was at midnight | This only tells us **a fact about that night**, so "was" is enough. | आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती.
+g By the time we arrived, the train had left, and the next one was at midnight, so we had missed the most important part of the wedding. | so we had missed the most important part of the wedding | When you reached the wedding, the best part was **already over**: "had missed". | आम्ही पोहोचेपर्यंत गाडी सुटली होती, आणि पुढची गाडी मध्यरात्री होती, त्यामुळे लग्नातला सगळ्यात महत्त्वाचा भाग आमचा हुकला होता.
+x Till I woke up, everyone had left. | By the time I woke up, everyone had left. | "Till" is for something that **goes on**. They were **already gone**, so "by the time". | मी उठेपर्यंत सगळे निघून गेले होते.
+x By the time she will come, we'll finish. | By the time she comes, we'll have finished. | After "by the time", there's **no "will"**. We'll be done before she comes, so "we'll have finished". | ती येईपर्यंत आमचं झालेलं असेल.
+X By the time we reached, the food was over. | By the time we got there, the food had run out. | "Reach" needs **a place after it**, and food that's all eaten has **"run out"**. | आम्ही पोहोचेपर्यंत जेवण संपलं होतं.
+c You arrived at ten. The shops closed at nine. What do you tell your sister?
+* By the time I arrived, the shops had closed. | They closed **before you came**: "had closed".
+- Until I arrived, the shops had closed. | "Until" is for something that **continued**, such as waiting.
+- By the time I arrived, the shops have closed. | "Have closed" is about **now**. You arrived in the past.
+a मी घरी येईपर्यंत बाळ झोपलं होतं. | By the time ; I ; got home, ; the baby ; had fallen asleep. | येईपर्यंत is **"by the time I got home"**. The baby slept **before that**. | The baby had fallen asleep by the time I got home.
+f By the time the police came, the thief ran away. | By the time the police came, the thief had run away. // By the time the police arrived, the thief had run away. // By the time the police came, the thief had already run away. | He ran **before they came**: **"had run away"**. The third form of "run" is "run".
+s आम्ही स्टेशनला पोहोचेपर्यंत पाऊस थांबला होता. | By the time we [got to/reached/arrived at/came to] the station, [the rain had/it had] stopped [raining/]. // [The rain/It] had stopped [raining/] by the time we [got to/reached/arrived at/came to] the station. // By the time we [got to/reached] the station, [the rain/it] had already stopped. | पोहोचेपर्यंत is **"by the time we got to"**, and the rain stopped **earlier**.
+no Until we reached the station, the rain had stopped. | By the time we reached to the station, the rain has stopped.
 
-+ read | I'll do it | mic | One wedding, one uncle, and one very useful word.
-p Priya is getting married in December. On Sunday, the whole family meets to divide the work, and her uncle Shyam arrives first.
-p "Who's booking the hall?" asks Priya's mother.
-p "I'll do it," says Shyam Kaka.
-p "And who's talking to the caterers?"
-p "I'll talk to them," he says, and he takes another laddoo.
-p By four o'clock, Shyam Kaka is booking the hall, choosing the band, ordering the flowers and meeting the photographer. Everybody claps. Priya's mother writes his name nine times.
-p Two weeks later, she calls him. "Kaka, what's happening with the hall?"
-p "I'll call them today," he says warmly.
-p "And the band?"
-p "I'll see what I can do."
-p Priya takes the phone. She has learned something about grammar this month. "Kaka," she says, "don't tell me what you'll do. Tell me what you're doing."
-p There's a silence. "Right now?" says Shyam Kaka. "I'm eating a laddoo."
-gl divide the work | कामं वाटून घेणं
-gl the caterers | केटरिंगवाले
-gl he says warmly | तो आपुलकीने म्हणतो
-gl I'll see what I can do | बघतो, काय करता येईल
-c Why does everybody clap on Sunday?
-* He offers to do everything. | "I'll" is **an offer or a promise**, and he makes nine.
-- He has already booked the hall. | Two weeks later, he **still hasn't called them**.
-- He brings laddoos for the family. | He **eats** them.
-c What does Priya mean by "Tell me what you're doing"?
-* She wants to hear about real arrangements. | "I'm meeting them on Monday" would show that it's **arranged**.
-- She wants to know what he's eating. | That's how he **chooses to hear it**.
-- She wants him to speak more politely. | He's **very polite** already.
-c What does "I'll see what I can do" usually promise?
-* Almost nothing | It sounds helpful, but it **promises no action**.
-- A quick result | There's **no time** in it.
-- A clear "no" | It's softer than "no", and it **leaves the door open**.
-j प्रियाला विचारायचं होतं, **लग्नाची कोणती कामं चालू आहेत?** पण "What are you doing?" चा अर्थ "आत्ता काय करतोयस?" असाही होतो. काकांनी **सोयीचा अर्थ घेतला**, आणि खरं उत्तर दिलं: लाडू खातोय!
+= hadbeen | Going on until then: “had been waiting” | तोपर्यंत चालू होतं: "had been waiting" | had been waiting | flag | Going on until then
+m आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली. | We had been waiting for an hour when the bus came.
+l आम्ही;तासाभरापासून;वाट बघत होतो;तेवढ्यात;बस;आली > We;had been waiting;for an hour;when;the bus;came > 0-0 1-2 2-1! 3-3 4-4 5-5 ^1
+u "वाट बघत होतो" एवढंच असेल, तर "were waiting". पण "तासाभरापासून" आलं, की वाट बघणं **त्याआधीच सुरू झालं होतं**. मराठीत हे -पासून सांगतं, इंग्रजीत **"had been"**.
+v This is "have been waiting" from lesson 9, **moved into the past**. Use it when something had already gone on for a while at that moment: we had been waiting for an hour. It also gives a reason: I was tired because **I'd been driving** all night.
+k How long, up to a moment in the past? Had been waiting. | भूतकाळातल्या त्या क्षणापर्यंत किती वेळ? had been waiting.
+g We had been waiting for an hour when the bus came, and it was full. | and it was full | How the bus was **at that moment**, so "was" is enough. | आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली, आणि ती भरलेली होती.
+g We had been waiting for an hour when the bus came, and it was full, so we walked home. | so we walked home | What you did **next**, in the past simple. | आम्ही तासाभरापासून वाट बघत होतो, तेवढ्यात बस आली, आणि ती भरलेली होती, म्हणून आम्ही चालत घरी गेलो.
+x We had been knowing each other for years before the wedding. | We had known each other for years before the wedding. | "Know" takes **no "-ing"**, in the past as well. | लग्नाआधी आम्ही एकमेकांना कित्येक वर्षांपासून ओळखत होतो.
+x His eyes were red because he has been crying. | His eyes were red because he had been crying. | His eyes **were** red, so you're looking back from then: "had". | त्याचे डोळे लाल होते, कारण तो रडत होता.
+X When I joined, Meera was working there for ten years. | When I joined, Meera had been working there for ten years. | "For ten years" reaches **back before that day**, and "was working" doesn't. | मी रुजू झालो, तेव्हा मीरा दहा वर्षांपासून तिथे काम करत होती.
+c You drove all night, and fell asleep at your cousin's wedding. How do you explain it later?
+* I'd been driving all night. | The driving had gone on **until that morning**.
+- I've been driving all night. | This looks back **from now**. The wedding is in the past.
+- I'd been drive all night. | After "been", the action takes **"-ing"**.
+a ती पाच वर्षांपासून गात होती, तेव्हा तिला पहिलं बक्षीस मिळालं. | She ; had been singing ; for five years ; when ; she won ; her first prize. | Five years **up to that day**: "had been singing". | When she won her first prize, she had been singing for five years.
+f The ground was wet because it has been raining. | The ground was wet because it had been raining. // The ground was wet because it had rained. | The ground **was** wet, so look back from then: **"had been raining"**.
+s आम्ही दोन तासांपासून चालत होतो, तेव्हा आम्हाला चहाची टपरी दिसली. | We had been walking for two hours when we [saw/found/spotted/came across] a [tea stall/tea shop]. // When we [saw/found/spotted/came across] a [tea stall/tea shop], we had been walking for two hours. | Two hours **up to that moment**: "had been walking".
+no We were walking since two hours when we saw a tea stall.
+
++ read | The last seat | ticket | A film, two friends, and a man who had seen it before.
+p By the time Rohan and Sagar found the cinema, the film had already started. They had taken the wrong bus, and then they had blamed each other for ten minutes.
+p The hall was dark. They found two seats next to an old man with a large bag of popcorn. "What have we missed?" whispered Rohan.
+p "Not much," the old man whispered back. "A rich man has died. The police think that it was his brother."
+p The film was wonderful. There was a storm, a locked room and a letter in green ink. Rohan forgot the bus, the rain and even Sagar. After half an hour, he was sure that the brother hadn't done it. "It's the doctor," he told Sagar quietly.
+p The old man smiled and offered them some popcorn. "That's what I thought," he said, "the first time I saw it."
+p Rohan stopped chewing. "You've seen it before?"
+p "Four times," said the old man. "I had promised my wife that I would never tell anyone the ending." He looked at the screen and sighed. "It's such a pity. The cook was so good in the first part."
+gl they had blamed each other | त्यांनी एकमेकांना दोष दिला होता
+gl a locked room | आतून बंद असलेली खोली
+gl Rohan stopped chewing | रोहनचं चघळणं थांबलं
+gl It's such a pity | किती वाईट वाटतं
+c What happened first?
+* They took the wrong bus. | "They **had taken** the wrong bus" comes before everything else.
+- The film started. | It started **while they were lost**.
+- They found two seats. | That came **after** the film had started.
+c The old man says, "That's what I thought, the first time I saw it." What does Rohan learn?
+* His idea is wrong. | He **thought so the first time**. Now he knows better.
+- His idea is right. | If it were right, the old man **wouldn't smile like that**.
+- The film is boring. | The old man has seen it **four times**.
+c Who did it?
+* The cook | He "was so good **in the first part**". Now we know what comes in the second.
+- The doctor | That's **Rohan's guess**.
+- The brother | Rohan is **sure that he didn't**, and nobody says that he did.
+j आजोबांनी बायकोला वचन दिलं होतं, की **शेवट कोणालाही सांगणार नाही**. लगेच पुढच्या वाक्यात ते स्वयंपाक्याबद्दल हळहळतात, आणि **शेवट फुटतो**! त्यांना वाटतं, आपण काहीच सांगितलं नाही.
 
 + words
-w get married | लग्न होणं | लग्न होणं is "get married". After it, "to" and the person: she got married to Nikhil. | getting married | They got married in May.
-w divide the work | कामं वाटून घेणं | वाटून घेणं is "divide" for work and "share" for food. | divide the work | Let's divide the work.
-w see what I can do | बघतो, काय करता येईल | बघतो is "I'll see" here, not "I'll look". | see what I can do | I can't promise, but I'll see what I can do.
-w take another | अजून एक घेणं | "Another" means one more, so it goes with one thing: another cup, but two more cups. | another laddoo | Would you like another cup of tea?
-w order flowers | फुलांची ऑर्डर देणं | In Marathi, you give an order. In English, you simply order something. | ordering the flowers | We ordered two coffees.
-w talk to the caterers | केटरर्सशी बोलणं | -शी is "to": talk to someone. "Talk with" is also fine. | talking to the caterers | I'll talk to him tomorrow.
-w what's happening with | -चं काय झालं? | A friendly way to ask for an update, without blaming anyone. | what's happening with | What's happening with the tickets?
-w two weeks later | दोन आठवड्यांनी | -नी is "after". In a story, English says "two weeks later". From now, it's "in two weeks". | Two weeks later | Two weeks later, they opened the shop.
-s माझी बहीण पुढच्या वर्षी लग्न करतेय. | My sister is [getting married/going to get married] next year. // Next year, my sister is [getting married/going to get married]. // My sister's getting married next year. | It's arranged: "is getting". लग्न करणं is **"get married"**.
-no My sister is doing marriage next year. | My sister is marrying next year with.
-c You'd like one more cup of tea. What do you say?
-* Could I have another cup, please? | अजून एक is **"another"**, for one thing.
-- Could I have another two cup, please? | For more than one, it's **"two more cups"**.
-- Could I have one another cup, please? | "Another" already means **"one more"**.
-f Let's give an order for two pizzas. | Let's order two pizzas. | In English, you simply **"order"** something.
+w take the wrong bus | चुकीच्या बसमध्ये बसणं | In Marathi, you sit in the wrong bus. In English, you take it. | taken the wrong bus | We took the wrong bus and saw a new part of the city.
+w blame someone for something | -ला दोष देणं | दोष देणं is one word here: "blame". After it comes the person, and then "for". | blamed each other for | Don't blame me for the rain.
+w each other | एकमेकांना | एकमेकांना is one word, and it works for two people or more. In English, the two words never change. | each other | They help each other.
+w half an hour | अर्धा तास | In Marathi, "half hour". In English, "an" comes in the middle. | half an hour | I'll be back in half an hour.
+w do it | (गुन्हा) करणं | In a crime story, "Who did it?" means "Who is guilty?" | hadn't done it | I didn't do it!
+w offer someone some popcorn | पॉपकॉर्न पुढे करणं | पुढे करणं is "offer": you ask whether they'd like some. | offered them some popcorn | She offered us some tea.
+w promise someone that | -ला वचन देणं | वचन देणं can be one word: "promise". The person comes right after it, with no "to". | promised my wife that | I promised my mother that I'd call.
+w such a pity | किती वाईट | A soft way to say that something is sad: "What a pity" and "It's such a pity". | such a pity | It's such a pity that you can't come.
+f I promised to my sister that I'd help. | I promised my sister that I'd help. // I promised my sister that I would help. // I promised to help my sister. | "Promise" takes the person **with no "to"**.
+s मी अर्ध्या तासात येतो. | I'll [come/be there/be back/be here/be with you] in half an hour. // I'll be there within half an hour. // I'm coming in half an hour. | अर्धा तास is **"half an hour"**, with "an" in the middle.
+no I'll come in half hour. | I'll come after half hour.
+a ते एकमेकांना रोज फोन करतात. | They ; call ; each other ; every day. | एकमेकांना is **"each other"**. | Every day, they call each other.
 
-+ write | Tomorrow, and a promise | clip | These two sentences are in almost every message that people send at the end of a day.
-t College | Write one sentence about something that's already arranged this week. Then write one promise to a friend.
-y I'm meeting my guide on Thursday at two.
-y I'll send you my notes as soon as I finish the last chapter.
-t Work | Write one sentence about something that's already arranged this week. Then write one promise to a colleague.
-y We're presenting the new design to the client on Wednesday.
-y I'll call you as soon as the meeting is over.
-n ठरलेलं: I'm + -ing आणि वेळ. | Already arranged: "I'm meeting", and the time.
-n वचन: I'll, आणि "as soon as" नंतर "will" नको. | A promise: "I'll". After "as soon as", no "will".
-h The arrangement has "am", "is" or "are", an "-ing" and a time.
-h The promise has "I'll" and then the short form.
-h There's no "will" after "when" or "as soon as".
++ write | A story in two steps | ticket | Every good story has something that had already happened. Write yours, and make the order clear.
+t A journey | Think of a day when you were late for something. Write two sentences: what had already happened, and what you did then.
+y By the time I got to the exam hall, everyone had sat down and the teacher had closed the door.
+y I knocked and showed him my best smile.
+t A surprise | Think of a surprise, good or bad. Write two sentences: what had already happened, and what you did then.
+y When I came home on my birthday, my friends had hidden behind the sofa.
+y I had forgotten the date, so I was the most surprised person in the room.
+n आधी काय घडलं होतं? had + तिसरं रूप. | What came first? "Had" and the third form.
+n नंतर काय घडलं? साधा भूतकाळ. | What came next? The simple past.
+h The earlier action has "had".
+h After "had" comes the third form: "gone", "left", "hidden".
+h The later action is in the simple past, with no "had".
 
-+ speak | Your weekend | A colleague asks, "Doing anything this weekend?" Tell them what's arranged, and then offer something on the spot.
-sp Plan and offer | I'm going to Lonavala on Saturday. I'll bring you some chikki.
-sq Plan, cloud and offer | I'm going to Lonavala on Saturday with my cousins. It's going to rain, from the look of those clouds. I'll bring you some chikki if we don't finish it on the way.
-sm ठरलेलं: "I'm going". खुणा दिसतायत: "It's going to rain". आत्ता ठरवलं: "I'll bring". एका उत्तरात तिन्ही.
-n काय ठरलंय? | What's already arranged.
-n आत्ता काय सुचलं? | What you've just decided to do.
-h Did you use "I'll" for the offer?
-h Did the plan sound as if it's already in your calendar?
++ speak | Too late by a minute | You reached the station, and something had already happened. Tell a friend what, in two or three sentences.
+sp The bare facts | By the time I reached the station, the train had left.
+sq As a story | By the time I reached the station, the train had left. I'd run all the way with a cake in my hands. The cake had arrived in three pieces, and I ate two of them.
+sm "Reached" ही भूतकाळातली वेळ, आणि त्याआधी घडलेलं "had left". दुसऱ्यात एकदा चित्र तयार झालं, की पुढच्या घटना साध्या भूतकाळात.
+n कधी पोहोचलात? | Start with "By the time".
+n त्याआधी काय झालं होतं? | Use "had" for what came first.
+h Is it clear what happened first?
+h Did you use "had" only where you needed it?
 
 + test
-f Sit down, please. I make some tea. | Sit down, please. I'll make some tea. // Sit down, please. I will make some tea. | **An offer**, made right now: **"I'll make"**.
-s आम्ही शनिवारी नवीन गाडी घेतोय. | We're [buying/getting] a new car on Saturday. // On Saturday, we're [buying/getting] a new car. // We're going to buy a new car on Saturday. | It's **arranged**, with a day: "we're buying".
-no We buy a new car on Saturday. | We will buying a new car on Saturday.
-c Which sentence is correct?
-* I'll tell you when I know the date. | After "when", **no "will"**.
-- I'll tell you when I will know the date. | One "will" is enough: **"when I know"**.
-- I tell you when I'll know the date. | The promise needs **"I'll"**, and "when" doesn't.
-f By the time we got home, the ice cream melted. | By the time we got home, the ice cream had melted. | From lesson 9: it melted **before you got home**: "had melted".
-a ती तीन महिन्यांपासून ही नोकरी शोधतेय. | She ; has been looking for ; this job ; for three months. | From lesson 8: started before, **still going on**, and "for" with a length. | For three months, she has been looking for this job.
+f When we got to the airport, the flight has left. | When we got to the airport, the flight had left. // When we got to the airport, the flight had already left. | Two past things, and the flight was **first**: **"had left"**.
+c You went to a wedding last Sunday. It's your only news. What do you say?
+* I went to a wedding on Sunday. | **One past thing**, so the simple past is enough.
+- I had gone to a wedding on Sunday. | "Had" makes people wait for **a second event**.
+- I have gone to a wedding on Sunday. | "On Sunday" is **a finished time**, so there's no "have".
+s मी उठेपर्यंत आईने नाश्ता बनवला होता. | By the time I [woke up/got up], [my mother/Mother/Mum/my mum/Mom/my mom] had [made/cooked/prepared] [breakfast/the breakfast]. // [My mother/Mother/Mum/My mum/Mom/My mom] had [made/cooked/prepared] [breakfast/the breakfast] by the time I [woke up/got up]. | उठेपर्यंत is **"by the time I woke up"**. Breakfast was ready **before that**.
+no Till I woke up, my mother had made breakfast. | By the time I woke up, my mother made the breakfast ready.
+f We are friends since college. | We have been friends since college. // We've been friends since college. | From lesson 9: it began in college, and it's **still true**.
+a तुम्हाला आता काही प्रश्न आहेत का? | Do ; you ; have ; any questions ; now? | From lesson 6: questions are something you **have**, with no "-ing". | Now, do you have any questions?
 + revision
-r arranged | मी उद्या मुंबईला जातोय. What does "I'm going" tell the listener that "I'll go" doesn't? | It's already arranged: the ticket is booked, or somebody knows. | ठरलेलं: I'm going.
-r decided | Someone's hands are full. Offer to open the door in English. Why not "I open the door"? | I'll open the door for you. "I open" sounds like a habit. "I'll" is an offer. | आत्ता ठरवलं: I'll.
-r words | Which word partners say लग्न होणं, अजून एक and दोन आठवड्यांनी? Use each in a sentence of your own. | Get married, another and two weeks later. For example: "They got married in Goa. Two weeks later, there was another party in Pune." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
-f I'll wait here until you will finish. | I'll wait here until you finish. // I'll wait here until you've finished. // I will wait here until you finish. | After "until", **no "will"**, just as after "when".
-s मी ते उचलतो. ते जड आहे. | I'll [carry/lift/take/pick up] [it/that]. It's heavy. // I'll [carry/lift] [it/that], it's heavy. // Let me [carry/lift/take] [it/that]. It's heavy. // I'll pick [it/that] up. It's heavy. | You're **offering right now**: "I'll carry it".
-no I carry it. It's heavy. | I am carry it. It's heavy.
-c Your brother asks about your plans for tonight. You're meeting friends at eight. What do you say?
-* I'm meeting some friends at eight. | It's **arranged**, and it has a time.
-- I meet some friends at eight. | This sounds like **every evening**.
-- I'll meeting some friends at eight. | "Will" and "-ing" **don't go together** like this.
-a ती घरी आली, की मी तुला सांगतो. | I'll ; tell ; you ; when ; she ; gets home. | A promise: "I'll tell". After "when", **no "will"**. | When she gets home, I'll tell you.
+r had | "The film started when we arrived" and "The film had started when we arrived." What's the difference? | In the first, you saw the beginning. In the second, you missed it. | "सुरू झाला" आणि "सुरू झाला होता".
+r bythetime | How do you say आम्ही पोहोचेपर्यंत in English? What do you often need in the other half? | By the time we arrived. In the other half, "had": the train had left. | "-पर्यंत": by the time.
+r hadbeen | "We were waiting when the bus came." You'd waited for an hour. How do you put the hour in? | We had been waiting for an hour when the bus came. | त्या क्षणापर्यंत किती वेळ: had been waiting.
+r words | Which word partners say अर्धा तास, एकमेकांना and वचन देणं? Use each in a sentence of your own. | Half an hour, each other and promise someone. For example: "We promised each other that we'd talk for only half an hour." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f I was hungry because I didn't eat anything all day. | I was hungry because I hadn't eaten anything all day. // I was hungry because I had eaten nothing all day. // I was hungry because I had not eaten anything all day. | Not eating came **before** the hunger: **"hadn't eaten"**.
+s तो आला, तेव्हा आम्ही जेवलो होतो. | When he [came/arrived], we had [eaten/already eaten/finished eating/finished our meal/had lunch/had dinner]. // We had [eaten/already eaten/finished eating/had lunch/had dinner] when he [came/arrived]. | You ate **first**: "had eaten".
+no When he came, we ate. | We have eaten when he came.
+c Which sentence says that you missed the bus?
+* When I got to the stop, the bus had gone. | It went **before you got there**.
+- When I got to the stop, the bus was coming. | You're **just in time**.
+- When I got to the stop, the bus came. | You both arrived **together**.
+a दिवे गेले, तोपर्यंत आमचं काम झालं होतं. | By the time ; the lights ; went out, ; we ; had finished. | The work was done **before that**: "had finished". | We had finished by the time the lights went out.

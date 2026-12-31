@@ -2,31 +2,41 @@
  "id": "2-3",
  "chapter": 2,
  "compareFirst": true,
- "title": "Sent, or have sent",
- "titleMr": "“पाठवला”, की “पाठवला आहे”",
+ "title": "Past simple, past continuous, “used to”",
+ "titleMr": "साधा आणि चालू भूतकाळ",
  "goal": {
   "menu": "What you’ll learn",
-  "scene": "latework",
-  "lead": "It’s late, and your manager asks whether you’ve spoken to the client. You rang her yesterday. How would you say it?",
+  "scene": "terrace",
+  "tenses": [
+   [
+    "simple",
+    "past"
+   ],
+   [
+    "continuous",
+    "past"
+   ]
+  ],
+  "lead": "On the terrace in the evening, someone asks about your school days. You swam every day then, but not now. How would you say it?",
   "hook": {
-   "mr": "मी तिला कालच फोन केलाय.",
+   "mr": "मी रोज पोहायला जायचो.",
    "options": [
-    "I called her yesterday.",
-    "I have called her yesterday."
+    "I used to go swimming every day.",
+    "I was going swimming every day."
    ],
    "correct": 0,
    "loom": {
     "mr": [
      "मी",
-     "तिला",
-     "कालच",
-     "फोन केलाय"
+     "रोज",
+     "पोहायला",
+     "जायचो"
     ],
     "en": [
      "I",
-     "called",
-     "her",
-     "yesterday"
+     "used to go",
+     "swimming",
+     "every day"
     ],
     "pairs": [
      [
@@ -35,11 +45,11 @@
      ],
      [
       1,
-      2
+      3
      ],
      [
       2,
-      3
+      2
      ],
      [
       3,
@@ -49,52 +59,58 @@
     ],
     "pick": 1
    },
-   "why": "मराठीत “कालच फोन केलाय” हे अगदी नैसर्गिक आहे. इंग्रजीत मात्र “yesterday” सारखी **संपलेली वेळ** सांगितली, की “have called” चालत नाही. वेळ सांगितली, तर **“I called”**."
+   "why": "“जायचो” म्हणजे **पूर्वी सवय होती, आता नाही**. इंग्रजीत हे काम **“used to”** करतं. “I was going” म्हणजे त्या वेळी जात होतो, इतकंच."
   },
   "can": [
    {
-    "idea": "when",
+    "idea": "past",
     "mark": "sent",
-    "en": "You say when: “sent”",
-    "mr": "कधी ते सांगितलं: “sent”"
+    "en": "Past simple: it happened, and it’s over",
+    "mr": "साधा भूतकाळ: झालं आणि संपलं"
    },
    {
-    "idea": "result",
-    "mark": "have sent",
-    "en": "It matters now: “have sent”",
-    "mr": "आत्ता महत्त्वाचं: “have sent”"
+    "idea": "story",
+    "mark": "were having dinner",
+    "en": "Past continuous: it was going on when…",
+    "mr": "चालू होतं, तेवढ्यात काहीतरी झालं"
+   },
+   {
+    "idea": "usedto",
+    "mark": "used to live",
+    "en": "True then, not now: “used to”",
+    "mr": "पूर्वी, आता नाही: “used to”"
    }
   ],
   "build": {
-   "en": "I have sent the report, and Meera is checking it because the client called at nine.",
-   "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय, कारण क्लायंटने नऊला फोन केला."
+   "en": "We used to live here, and every summer my grandmother would tell us stories on the terrace.",
+   "mr": "पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गच्चीवर गोष्टी सांगायची."
   }
  },
  "ideas": [
   {
-   "id": "when",
-   "menu": "Saying when",
-   "title": "You say when: “sent”",
-   "titleMr": "कधी ते सांगितलं: “sent”",
+   "id": "past",
+   "menu": "It happened",
+   "title": "Past simple: it happened, and it’s over",
+   "titleMr": "साधा भूतकाळ: झालं आणि संपलं",
    "art": "envelope",
    "avoid": [
     {
-     "wrong": "I have met him last week.",
-     "right": "I met him last week.",
-     "why": "“Last week” is **finished**, so there’s **no “have”**.",
-     "mr": "मी त्याला गेल्या आठवड्यात भेटलो."
+     "wrong": "He didn’t came to college yesterday.",
+     "right": "He didn’t come to college yesterday.",
+     "why": "“Didn’t” already shows the past, so the action takes its **short form: “come”**.",
+     "mr": "तो काल कॉलेजला आला नाही."
     },
     {
-     "wrong": "When have you joined the college?",
-     "right": "When did you join the college?",
-     "why": "“When” asks for **a time**, so use **“did”**.",
-     "mr": "तू कॉलेजला कधी प्रवेश घेतलास?"
+     "wrong": "I was not went to the party.",
+     "right": "I didn’t go to the party.",
+     "why": "“Was” and “went” **can’t stand together**. For “no” in the past, use “didn’t” and the short form.",
+     "mr": "मी पार्टीला गेलो नाही."
     },
     {
-     "wrong": "I have completed my degree in 2022.",
-     "right": "I completed my degree in 2022.",
-     "why": "Many CVs say this. The year is **a finished time**, so it’s **“completed”**.",
-     "mr": "मी २०२२ मध्ये पदवी पूर्ण केली.",
+     "wrong": "The shirt costed five hundred rupees.",
+     "right": "The shirt cost five hundred rupees.",
+     "why": "“Cost” never changes: today it costs, yesterday it **“cost”**. “Put” and “cut” are the same.",
+     "mr": "शर्टाला पाचशे रुपये पडले.",
      "fluent": true
     }
    ],
@@ -112,7 +128,7 @@
     {
      "en": "I sent it to Meera yesterday, and she called me at nine.",
      "add": "and she called me at nine",
-     "note": "**A second finished time**, “at nine”, so “called” and not “has called”.",
+     "note": "**The next finished thing**, so the past simple again: “called”.",
      "mr": "मी तो काल मीराला पाठवला, आणि तिने मला नऊला फोन केला."
     }
    ],
@@ -120,20 +136,20 @@
     {
      "id": "a1",
      "type": "choose",
-     "ask": "Someone asks when you moved to Pune. What do you say?",
-     "correct": 2,
+     "ask": "Your teacher asks why you were late this morning. What do you say?",
+     "correct": 1,
      "options": [
       {
-       "text": "I’m moving here two years ago.",
-       "reason": "“Am moving” is for **now or later**, not for the past."
+       "text": "I missed the bus and walk.",
+       "reason": "The walk is **finished** too, so it’s “walked”."
       },
       {
-       "text": "I’ve moved here two years ago.",
-       "reason": "“Ago” and **“have” don’t go together**."
+       "text": "I missed the bus and walked.",
+       "reason": "**Two finished things**, one after the other: “missed”, “walked”."
       },
       {
-       "text": "I moved here two years ago.",
-       "reason": "“Two years ago” is **a finished time**: “moved”."
+       "text": "I was miss the bus and walked.",
+       "reason": "For a finished thing, there’s **no “was”**: “missed”."
       }
      ]
     },
@@ -153,18 +169,18 @@
       "She changed jobs last year.",
       "Last year, she changed jobs."
      ],
-     "reason": "“Last year” is **finished**, so it’s “changed”. English says “jobs”: the old one and the new one."
+     "reason": "It’s **finished**, so it’s “changed”. English says “jobs”: the old one and the new one."
     },
     {
      "id": "a3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "We have seen that film on Sunday.",
+     "quote": "Did you saw the match last night?",
      "accepted": [
-      "We saw that film on Sunday.",
-      "On Sunday, we saw that film."
+      "Did you see the match last night?",
+      "Did you watch the match last night?"
      ],
-     "reason": "“On Sunday” names **a finished time**: **“saw”**."
+     "reason": "“Did” shows the past, so the action goes back to its **short form: “see”**."
     },
     {
      "id": "a4",
@@ -366,7 +382,7 @@
       "I visited the doctor two days ago, and they told me to get some rest.",
       "I visited the doctor two days ago, and they told me to take some rest."
      ],
-     "reason": "परवा is **a finished time**, so “saw” and “told”. In English, you “see” a doctor."
+     "reason": "Both are **finished**, so “saw” and “told”. In English, you “see” a doctor."
     }
    ],
    "model": {
@@ -408,77 +424,77 @@
      ],
      "pick": 1
     },
-    "mr": "“काल” म्हणजे **संपलेली वेळ**. मराठीत तिच्यासोबत “पाठवला” आणि “पाठवलाय” दोन्ही चालतं. इंग्रजीत फक्त पहिलं चालतं: “sent”.",
-    "en": "Name a time that’s finished, and use the **simple past**: sent, called, went. “Yesterday”, “last week”, “in 2019”, “at nine” and “two days ago” all do this. “When” in a question does it too: **When did you send it?**"
+    "mr": "मराठीत वस्तूप्रमाणे रूप बदलतं: पाठवला, पाठवली, पाठवलं. इंग्रजीत **एकच रूप सगळ्यांना चालतं**: I sent it, she sent it. “नाही” म्हणताना आणि प्रश्न विचारताना भूतकाळ **“did”** दाखवतो, म्हणून क्रिया मूळ रूपात येते.",
+    "en": "Use the **past simple** for something finished, and for one finished thing after another: I sent it, she read it, we met. You’ll often name the time: yesterday, last week, two days ago. For questions and for “no”, use **“did”** and the short form: did you send it?"
    },
    "takeaway": [
-    "Yesterday, last week, at nine? Simple past: sent.",
-    "काल, गेल्या आठवड्यात, नऊला? साधा भूतकाळ: sent."
+    "Finished? One past form for everyone: sent. After “did”, the short form: didn’t send.",
+    "झालं आणि संपलं? सगळ्यांसाठी एकच रूप: sent. “did” नंतर मूळ रूप: didn’t send."
    ]
   },
   {
-   "id": "result",
-   "menu": "It matters now",
-   "title": "It matters now: “have sent”",
-   "titleMr": "आत्ता महत्त्वाचं: “have sent”",
-   "art": "clip",
+   "id": "story",
+   "menu": "The scene, and the event",
+   "title": "Past continuous: it was going on when…",
+   "titleMr": "चालू होतं, तेवढ्यात काहीतरी झालं",
+   "art": "cards",
    "avoid": [
     {
-     "wrong": "I lost my keys. Can you help me look for them?",
-     "right": "I’ve lost my keys. Can you help me look for them?",
-     "why": "They’re **still lost**, so “have” makes the link to now. In American English, you’ll hear “I lost” too.",
-     "mr": "माझ्या किल्ल्या हरवल्यायत. शोधायला मदत करशील का?"
+     "wrong": "When I walked home, I was seeing an old friend.",
+     "right": "When I was walking home, I saw an old friend.",
+     "why": "Walking is **the scene**. Seeing your friend is **the event**.",
+     "mr": "मी घरी चालत जात होतो, तेव्हा मला जुना मित्र दिसला."
     },
     {
-     "wrong": "She has went home.",
-     "right": "She has gone home.",
-     "why": "After “has”, use **the third form**: go, went, **gone**.",
-     "mr": "ती घरी गेलीये."
+     "wrong": "It rained when I woke up, so I went back to sleep.",
+     "right": "It was raining when I woke up, so I went back to sleep.",
+     "why": "पडत होता: it had already begun, so **“was raining”**.",
+     "mr": "मी उठलो तेव्हा पाऊस पडत होता, म्हणून मी परत झोपलो."
     },
     {
-     "wrong": "Did you eat lunch yet?",
-     "right": "Have you had lunch yet?",
-     "why": "“Yet” asks **about now**. In films, you’ll hear “Did you eat?”, but in careful English it’s **“Have you”**.",
-     "mr": "तू जेवलास का?",
+     "wrong": "I was working there for two years, and then I left.",
+     "right": "I worked there for two years, and then I left.",
+     "why": "It’s **one finished piece** of your life, not a scene. On a CV, “worked” is stronger too.",
+     "mr": "मी तिथे दोन वर्षं काम केलं, आणि मग सोडलं.",
      "fluent": true
     }
    ],
    "grow": [
     {
-     "en": "I have sent the report.",
-     "mr": "मी रिपोर्ट पाठवला आहे."
+     "en": "We were having dinner when the lights went out.",
+     "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले."
     },
     {
-     "en": "I have sent the report, and Meera is checking it.",
-     "add": "and Meera is checking it",
-     "note": "You see **the result now**: she’s checking it at this moment.",
-     "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय."
+     "en": "We were having dinner when the lights went out, and somebody screamed.",
+     "add": "and somebody screamed",
+     "note": "**A second event**, so the simple past again.",
+     "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं."
     },
     {
-     "en": "I have sent the report, and Meera is checking it because the client called at nine.",
-     "add": "because the client called at nine",
-     "note": "“At nine” is a finished time, so **“called”** needs no “have”. One sentence, **both forms**.",
-     "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय, कारण क्लायंटने नऊला फोन केला."
+     "en": "We were having dinner when the lights went out, and somebody screamed because a cat had jumped in through the window.",
+     "add": "because a cat had jumped in through the window",
+     "note": "The cat came **before the scream**, so “had jumped”, as in lesson 5.",
+     "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं, कारण खिडकीतून मांजर आत आलं होतं."
     }
    ],
    "try": [
     {
      "id": "b1",
      "type": "choose",
-     "ask": "A friend offers you lunch, but you aren’t hungry. What do you say?",
-     "correct": 2,
+     "ask": "The phone rang in the middle of your bath. How do you tell it?",
+     "correct": 1,
      "options": [
       {
-       "text": "Thanks, but I’m just having lunch.",
-       "reason": "This says that you’re **eating at this moment**."
+       "text": "I was having a bath when the phone was ringing.",
+       "reason": "Then nothing **happens**. The event needs “rang”."
       },
       {
-       "text": "Thanks, but I’ve just have lunch.",
-       "reason": "After “I’ve”, use **the third form: “had”**."
+       "text": "I was having a bath when the phone rang.",
+       "reason": "The bath is **the scene**, and the phone is **the event**."
       },
       {
-       "text": "Thanks, but I’ve just had lunch.",
-       "reason": "The result matters **now: you aren’t hungry**. “Just” goes with “have”."
+       "text": "I had a bath when the phone was ringing.",
+       "reason": "This sounds as if the phone was **the reason for the bath**."
       }
      ]
     },
@@ -486,76 +502,87 @@
      "id": "b2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "आम्ही नवीन घर घेतलंय.",
+     "quote": "ती वाचत होती, तेवढ्यात कोणीतरी दार वाजवलं.",
      "quoteMr": true,
      "parts": [
-      "have bought",
-      "a new",
-      "we",
-      "house"
+      "was reading",
+      "when",
+      "she",
+      "someone",
+      "knocked"
      ],
      "accepted": [
-      "We have bought a new house."
+      "She was reading when someone knocked."
      ],
-     "reason": "घेतलंय: the result is **here now**, and there’s no time. So “have bought”."
+     "reason": "Reading is **the scene**, and the knock is **the event**."
     },
     {
      "id": "b3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "He has forget his password again.",
+     "quote": "I cut vegetables when I heard the news.",
      "accepted": [
-      "He has forgotten his password again.",
-      "He’s forgotten his password again."
+      "I was cutting vegetables when I heard the news.",
+      "When I heard the news, I was cutting vegetables."
      ],
-     "reason": "After “has”, **the third form**: forget, forgot, **forgotten**."
+     "reason": "The cutting was **going on**: “was cutting”."
     },
     {
      "id": "b4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "मी फॉर्म भरला आहे, पण फी अजून भरलेली नाही.",
+     "quote": "मी झोपलो होतो, तेव्हा तुझा फोन आला.",
      "quoteMr": true,
      "accepted": [
-      "I’ve filled in the form, but I haven’t paid the fee yet.",
-      "I’ve filled in the form, but I haven’t paid the fees yet.",
-      "I’ve filled out the form, but I haven’t paid the fee yet.",
-      "I’ve filled out the form, but I haven’t paid the fees yet.",
-      "I’ve completed the form, but I haven’t paid the fee yet.",
-      "I’ve completed the form, but I haven’t paid the fees yet.",
-      "I’ve filled in the form, but I haven’t yet paid the fee.",
-      "I’ve filled in the form, but I haven’t yet paid the fees.",
-      "I’ve filled in the form, but I still haven’t paid the fee.",
-      "I’ve filled in the form, but I still haven’t paid the fees.",
-      "I’ve filled out the form, but I haven’t yet paid the fee.",
-      "I’ve filled out the form, but I haven’t yet paid the fees.",
-      "I’ve filled out the form, but I still haven’t paid the fee.",
-      "I’ve filled out the form, but I still haven’t paid the fees.",
-      "I’ve completed the form, but I haven’t yet paid the fee.",
-      "I’ve completed the form, but I haven’t yet paid the fees.",
-      "I’ve completed the form, but I still haven’t paid the fee.",
-      "I’ve completed the form, but I still haven’t paid the fees."
+      "I was sleeping when you called.",
+      "I was sleeping when you phoned.",
+      "I was sleeping when you rang.",
+      "I was sleeping when you called me.",
+      "I was sleeping when you phoned me.",
+      "I was sleeping when you rang me.",
+      "I was asleep when you called.",
+      "I was asleep when you phoned.",
+      "I was asleep when you rang.",
+      "I was asleep when you called me.",
+      "I was asleep when you phoned me.",
+      "I was asleep when you rang me.",
+      "When you called, I was sleeping.",
+      "When you called, I was asleep.",
+      "When you phoned, I was sleeping.",
+      "When you phoned, I was asleep.",
+      "When you rang, I was sleeping.",
+      "When you rang, I was asleep.",
+      "When you called me, I was sleeping.",
+      "When you called me, I was asleep.",
+      "When you phoned me, I was sleeping.",
+      "When you phoned me, I was asleep.",
+      "When you rang me, I was sleeping.",
+      "When you rang me, I was asleep.",
+      "I was sleeping when your call came.",
+      "I was asleep when your call came."
      ],
-     "reason": "Both matter **now**, and there’s no time, so **“have”** in both halves. अजून नाही is “not yet”."
+     "reason": "The sleep was **going on**: “was sleeping” or “was asleep”."
     }
    ],
    "model": {
-    "mr": "मी रिपोर्ट पाठवला आहे.",
-    "en": "I have sent the report."
+    "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले.",
+    "en": "We were having dinner when the lights went out."
    },
    "understand": {
     "loom": {
      "mr": [
-      "मी",
-      "रिपोर्ट",
-      "पाठवला",
-      "आहे"
+      "आम्ही",
+      "जेवत होतो",
+      "तेवढ्यात",
+      "दिवे",
+      "गेले"
      ],
      "en": [
-      "I",
-      "have",
-      "sent",
-      "the report"
+      "We",
+      "were having dinner",
+      "when",
+      "the lights",
+      "went out"
      ],
      "pairs": [
       [
@@ -564,7 +591,198 @@
       ],
       [
        1,
+       1,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
        3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. मराठी आणि इंग्रजी, दोन्हींत त्यांची रूपं वेगळी असतात.",
+    "en": "Paint the scene with **“was” or “were” and “-ing”**: it was raining, we were having dinner. Then let things happen in the **simple past**: the lights went out, someone knocked. “When” brings in the event."
+   },
+   "takeaway": [
+    "The scene: “was raining”. The event: “went out”.",
+    "चित्र: was raining. घटना: went out."
+   ]
+  },
+  {
+   "id": "usedto",
+   "menu": "True then, not now",
+   "title": "True then, not now: “used to”",
+   "titleMr": "पूर्वी, आता नाही: “used to”",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "I am used to play the flute as a child.",
+     "right": "I used to play the flute as a child.",
+     "why": "“Am used to” means that **you’re comfortable with it now**. For an old habit, there’s no “am”.",
+     "mr": "मी लहानपणी बासरी वाजवायचो."
+    },
+    {
+     "wrong": "She use to work in a bank.",
+     "right": "She used to work in a bank.",
+     "why": "In speech, the “d” disappears. In writing, **keep it: “used to”**.",
+     "mr": "ती पूर्वी बँकेत काम करायची."
+    },
+    {
+     "wrong": "I didn’t used to like tea.",
+     "right": "I didn’t use to like tea.",
+     "why": "After “didn’t”, the short form: **“use to”**. They sound the same, so even newspapers get this wrong.",
+     "mr": "मला पूर्वी चहा आवडायचा नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We used to live here.",
+     "mr": "पूर्वी आम्ही इथे राहायचो."
+    },
+    {
+     "en": "We used to live here, and every summer my grandmother would tell us stories.",
+     "add": "and every summer my grandmother would tell us stories",
+     "note": "We’re already in the past, so **“would”** can carry on the habit, like सांगायची.",
+     "mr": "पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गोष्टी सांगायची."
+    },
+    {
+     "en": "We used to live here, and every summer my grandmother would tell us stories on the terrace.",
+     "add": "on the terrace",
+     "note": "The place comes **last**. It gives your listener a picture.",
+     "mr": "पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गच्चीवर गोष्टी सांगायची."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "You had a dog when you were small. You don’t have one now. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "We used to have a dog.",
+       "reason": "It was true **then, and it isn’t now**."
+      },
+      {
+       "text": "We’re used to having a dog.",
+       "reason": "This says that you have one, and you’re **comfortable with it**."
+      },
+      {
+       "text": "We would have a dog.",
+       "reason": "“Would” is for **repeated actions**. Having a dog is a fact, not an action."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "इथे पूर्वी एक मोठं झाड असायचं.",
+     "quoteMr": true,
+     "parts": [
+      "here",
+      "there",
+      "a big tree",
+      "used to be"
+     ],
+     "accepted": [
+      "There used to be a big tree here."
+     ],
+     "reason": "असायचं is **“used to be”**. And a new thing begins with “there”, as in lesson 2."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "My father use to cycle to school.",
+     "accepted": [
+      "My father used to cycle to school.",
+      "My father would cycle to school."
+     ],
+     "reason": "The habit is over: **“used to”**, with the “d”."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी लहानपणी खूप भांडायचो.",
+     "quoteMr": true,
+     "accepted": [
+      "I used to fight a lot as a child.",
+      "I used to fight a lot when I was a child.",
+      "I used to fight a lot when I was little.",
+      "I used to fight a lot when I was small.",
+      "I used to fight a lot when I was young.",
+      "I used to fight a lot in my childhood.",
+      "I used to argue a lot as a child.",
+      "I used to argue a lot when I was a child.",
+      "I used to argue a lot when I was little.",
+      "I used to argue a lot when I was small.",
+      "I used to argue a lot when I was young.",
+      "I used to argue a lot in my childhood.",
+      "I used to quarrel a lot as a child.",
+      "I used to quarrel a lot when I was a child.",
+      "I used to quarrel a lot when I was little.",
+      "I used to quarrel a lot when I was small.",
+      "I used to quarrel a lot when I was young.",
+      "I used to quarrel a lot in my childhood.",
+      "As a child, I used to fight a lot.",
+      "As a child, I used to argue a lot.",
+      "As a child, I used to quarrel a lot.",
+      "When I was a child, I used to fight a lot.",
+      "When I was a child, I used to argue a lot.",
+      "When I was a child, I used to quarrel a lot.",
+      "When I was little, I used to fight a lot.",
+      "When I was little, I used to argue a lot.",
+      "When I was little, I used to quarrel a lot.",
+      "When I was small, I used to fight a lot.",
+      "When I was small, I used to argue a lot.",
+      "When I was small, I used to quarrel a lot.",
+      "When I was young, I used to fight a lot.",
+      "When I was young, I used to argue a lot.",
+      "When I was young, I used to quarrel a lot.",
+      "In my childhood, I used to fight a lot.",
+      "In my childhood, I used to argue a lot.",
+      "In my childhood, I used to quarrel a lot."
+     ],
+     "reason": "भांडायचो is an old habit: **“used to fight”**."
+    }
+   ],
+   "model": {
+    "mr": "पूर्वी आम्ही इथे राहायचो.",
+    "en": "We used to live here."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "पूर्वी",
+      "आम्ही",
+      "इथे",
+      "राहायचो"
+     ],
+     "en": [
+      "We",
+      "used to live",
+      "here"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
       ],
       [
        2,
@@ -578,125 +796,117 @@
      ],
      "pick": 1
     },
-    "mr": "“पाठवला आहे” म्हणजे काम झालं, आणि **त्याचा परिणाम आत्ता आहे**. ह्या “आहे” चं काम इंग्रजीत **“have” करतं**: I have sent. कधी पाठवला, हे इथे सांगितलेलं नाही.",
-    "en": "Use **“have”** or “has” when you **don’t say when**, and it matters now: I’ve sent it, so please check. “Already”, “just”, “yet” and “ever” often come with it. In speech, “I have” becomes **“I’ve”**."
+    "mr": "राहायचो, जायचो, खेळायचो: मराठीत क्रियेचं रूपच सांगतं, की ही **जुनी सवय** आहे. इंग्रजीत त्यासाठी क्रियेच्या आधी वेगळे शब्द येतात: used to live. माणूस कोणीही असो, “used to” बदलत नाही.",
+    "en": "Use **“used to”** for an old habit or an old fact that has changed. Once your listener knows that you’re in the past, **“would”** can carry the habit on: she would tell us stories. For something that happened only once, use the simple past.",
+    "also": [
+     "“I’m used to it” is a different thing: **I’m comfortable with it now**. “I’m used to the noise.”",
+     "“I’m used to it” वेगळं आहे. त्याचा अर्थ **मला त्याची सवय झालीये**."
+    ]
    },
    "takeaway": [
-    "No time, but it matters now? “Have sent”, like पाठवला आहे.",
-    "वेळ नाही, पण परिणाम आत्ता? “have sent”."
-   ],
-   "heard": {
-    "lead": "In speech, “have” almost disappears. Listen for the small sound.",
-    "rows": [
-     [
-      "I’ve done it.",
-      "“I have” becomes one sound: “ive”.",
-      "मी केलंय."
-     ],
-     [
-      "She’s gone.",
-      "Here, “she’s” means “she has”.",
-      "ती गेलीये."
-     ]
-    ]
-   }
+    "An old habit that’s over? Used to, and the short form: used to live.",
+    "जुनी सवय, आता नाही? “used to” आणि साधं रूप: used to live."
+   ]
   }
  ],
  "read": {
-  "menu": "Story: have you seen it?",
-  "title": "Have you seen it?",
-  "art": "envelope",
-  "lead": "An email, a small word, and a long evening at the office.",
+  "menu": "Story: the mango thief",
+  "title": "The mango thief",
+  "art": "ticket",
+  "lead": "A hot night, three grandchildren and a ghost.",
   "story": [
-   "At ten in the morning, Omkar got an email from his manager: “Have you sent the file to the client?” He hadn’t. But it was only ten o’clock, so he wrote, “I’m sending it now,” and went to get some coffee.",
-   "He met Sagar at the coffee machine, and they talked about cricket. Then there was a meeting. Then it was somebody’s birthday, and there was cake.",
-   "At four, another email came. “The client has called twice. Have you sent the file?” Omkar opened his laptop and sent it at once. He took a deep breath. “I’ve sent it,” he wrote.",
-   "His manager replied in one minute. “Great. When did you send it?”",
-   "It was a short question, and every word was correct. Omkar looked at it for a long time. “I have sent it recently,” he wrote.",
-   "“How recently?”",
-   "Omkar looked at the clock. “Before your last email,” he typed. Then he deleted it. “After your last email,” he typed. “But before this one.”"
+   "The lights had gone out again, so everyone went up to the terrace. “Tell us a story, Aaji,” said Isha.",
+   "Aaji thought for a moment. “There used to be a ghost in this lane,” she began. “When I was nineteen, we had a mango tree behind the house. Every night, a mango would disappear. My mother used to say that it was the ghost.”",
+   "Isha moved closer to her brother.",
+   "“One night, my father hid behind the well with a stick. The moon was shining, and the dogs were barking. Then he saw it. Something white was climbing our tree.”",
+   "“What did he do?” whispered Isha.",
+   "“He shouted. The ghost fell out of the tree and ran, and it left one slipper behind.”",
+   "“Did it ever come back?”",
+   "“The next day,” said Aaji. “It had combed its hair. It wanted to talk to my father.”",
+   "The children looked at her. Then, slowly, they all looked at their grandfather, who was eating a mango in the corner.",
+   "“They were very good mangoes,” he said."
   ],
   "gloss": [
    [
-    "He hadn’t",
-    "त्याने पाठवली नव्हती"
+    "a mango would disappear",
+    "एक आंबा गायब व्हायचा"
    ],
    [
-    "at once",
-    "लगेच"
+    "behind the well",
+    "विहिरीच्या मागे"
    ],
    [
-    "recently",
-    "अलीकडेच, नुकतंच"
+    "the dogs were barking",
+    "कुत्रे भुंकत होते"
    ],
    [
-    "he deleted it",
-    "त्याने ते खोडलं"
+    "It had combed its hair",
+    "त्याने केस विंचरले होते"
    ]
   ],
   "ask": [
    {
     "id": "d1",
     "type": "choose",
-    "ask": "At ten, what was true?",
-    "correct": 2,
+    "ask": "Which sentence paints the scene, and doesn’t move the story?",
+    "correct": 1,
     "options": [
      {
-      "text": "Omkar was sending the file.",
-      "reason": "He **said so**, but he went to get coffee."
+      "text": "The ghost fell out of the tree.",
+      "reason": "That’s **an event** too."
      },
      {
-      "text": "The client already had the file.",
-      "reason": "Then the client **wouldn’t have called twice**."
+      "text": "The dogs were barking.",
+      "reason": "“Were barking” is **going on in the background**."
      },
      {
-      "text": "The file was still with Omkar.",
-      "reason": "“He **hadn’t**“ means that he hadn’t sent it."
+      "text": "He shouted.",
+      "reason": "That’s **an event**."
      }
     ]
    },
    {
     "id": "d2",
     "type": "choose",
-    "ask": "Why was “When did you send it?” harder than “Have you sent it?”",
+    "ask": "How often did a mango disappear?",
     "correct": 2,
     "options": [
      {
-      "text": "It has a grammar mistake in it.",
-      "reason": "The story says that **every word was correct**."
+      "text": "every summer",
+      "reason": "The story says **“every night”**."
      },
      {
-      "text": "It asks about a different file.",
-      "reason": "It’s **the same file**."
+      "text": "only once",
+      "reason": "“Would” shows that it happened **again and again**."
      },
      {
-      "text": "It asks for the exact time.",
-      "reason": "“When did” wants **a finished time**. “Have you” only asks about the result."
+      "text": "every night",
+      "reason": "“Every night, a mango **would disappear**“ is a habit."
      }
     ]
    },
    {
     "id": "d3",
     "type": "choose",
-    "ask": "What did Omkar’s last answer tell his manager?",
-    "correct": 2,
+    "ask": "Who was the ghost?",
+    "correct": 1,
     "options": [
      {
-      "text": "He sent it at ten in the morning.",
-      "reason": "At ten, he **went to get coffee**."
+      "text": "nobody, because Aaji invented it",
+      "reason": "Then why does Aajoba **remember the taste**?"
      },
      {
-      "text": "He hasn’t sent it at all.",
-      "reason": "He has. He sent it **at four**."
+      "text": "the children’s grandfather",
+      "reason": "He says that they were **very good mangoes**. How would he know?"
      },
      {
-      "text": "He sent it only after being asked again.",
-      "reason": "“After your last email” says so, **politely but clearly**."
+      "text": "the children’s father",
+      "reason": "He **isn’t in the story** that night."
      }
     ]
    }
   ],
-  "jokeMr": "“I’ve sent it” म्हटलं, की **कधी ते सांगावं लागत नाही**. म्हणून ओमकारने तेच लिहिलं. पण मॅनेजरने “When did you send it?” विचारलं, आणि **वेळ सांगणं भाग पडलं**. शेवटी त्याने घड्याळातली वेळ न सांगता ईमेलच्या आधी आणि नंतर अशी वेळ सांगितली!"
+  "jokeMr": "भूत दुसऱ्या दिवशी **केस विंचरून** आजीच्या वडिलांना भेटायला आलं, म्हणजे मागणी घालायला! आणि आजोबा फक्त एवढंच म्हणतात: आंबे फार छान होते. **चोरीची कबुली एका वाक्यात!**"
  },
  "words": {
   "menu": "Eight word partners",
@@ -705,68 +915,68 @@
   "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
   "list": [
    {
-    "en": "reply in one minute",
-    "mr": "एका मिनिटात उत्तर देणं",
-    "pair": "-त is “in”: the reply takes one minute or less. “After one minute” means that nothing happens before that.",
+    "en": "tell a story",
+    "mr": "गोष्ट सांगणं",
+    "pair": "सांगणं is “tell” for a story, a joke or a secret. “Say a story” isn’t used.",
     "place": "the lesson",
-    "seen": "replied in one minute",
-    "example": "She replied in five minutes."
+    "seen": "Tell us a story",
+    "example": "She tells wonderful stories."
    },
    {
-    "en": "get an email",
-    "mr": "ईमेल येणं",
-    "pair": "In Marathi, the email comes to you: ईमेल आला. In English, you usually get it.",
+    "en": "go out (lights)",
+    "mr": "दिवे जाणं",
+    "pair": "In Marathi, the lights go. In English, they go out.",
     "place": "the lesson",
-    "seen": "got an email",
-    "example": "Did you get my email?"
+    "seen": "The lights had gone out",
+    "example": "The lights went out at nine."
    },
    {
-    "en": "call twice",
-    "mr": "दोनदा फोन करणं",
-    "pair": "दोनदा is one word, and so is “twice”. For three or more, say “three times”.",
+    "en": "leave something behind",
+    "mr": "मागे ठेवून जाणं, विसरणं",
+    "pair": "सोडणं is “leave”. “Behind” adds that the thing stayed there without you.",
     "place": "the lesson",
-    "seen": "has called twice",
-    "example": "I’ve called him twice today."
+    "seen": "left one slipper behind",
+    "example": "I left my umbrella behind."
    },
    {
-    "en": "at once",
-    "mr": "लगेच",
-    "pair": "“At once” is लगेच. “All at once” means all together, or suddenly.",
+    "en": "fall out of a tree",
+    "mr": "झाडावरून पडणं",
+    "pair": "झाडावरून is “from on the tree”. In English, you’re in a tree, so you fall out of it.",
     "place": "the lesson",
-    "seen": "at once",
-    "example": "Please come at once."
+    "seen": "fell out of the tree",
+    "example": "A coconut fell out of the tree."
    },
    {
-    "en": "get some coffee",
-    "mr": "कॉफी आणणं",
-    "pair": "“Get” is आणणं here. “Some” makes it easy and friendly.",
+    "en": "comb your hair",
+    "mr": "केस विंचरणं",
+    "pair": "केस are many in Marathi. In English, “hair” is one thing: your hair is long.",
     "place": "the lesson",
-    "seen": "get some coffee",
-    "example": "Shall I get some water?"
+    "seen": "combed its hair",
+    "example": "His hair is grey now."
    },
    {
-    "en": "talk about cricket",
-    "mr": "क्रिकेटबद्दल बोलणं",
-    "pair": "-बद्दल is “about”. But “discuss” takes no “about”: we discussed cricket.",
+    "en": "come back",
+    "mr": "परत येणं",
+    "pair": "परत येणं is “come back”. “Return back” says it twice.",
     "place": "the lesson",
-    "seen": "talked about cricket",
-    "example": "We talked about the trip."
+    "seen": "ever come back",
+    "example": "When did you come back?"
    },
    {
-    "en": "look at the clock",
-    "mr": "घड्याळ बघणं",
-    "pair": "In Marathi, you see the clock. In English, you look at it.",
+    "en": "think for a moment",
+    "mr": "क्षणभर विचार करणं",
+    "pair": "विचार करणं is one word in English: “think”. You don’t “do thinking”.",
     "place": "the lesson",
-    "seen": "looked at the clock",
-    "example": "He kept looking at the clock."
+    "seen": "thought for a moment",
+    "example": "Think for a moment before you reply."
    },
    {
-    "en": "a short question",
-    "mr": "छोटा प्रश्न",
-    "pair": "छोटा has two words in English. A question or a visit is short. A room or a bag is small.",
+    "en": "move closer to someone",
+    "mr": "-च्या जवळ सरकणं",
+    "pair": "“Close” is जवळ, and “closer” is अजून जवळ. It takes “to”.",
     "place": "the lesson",
-    "seen": "a short question",
-    "example": "It was a short visit."
+    "seen": "moved closer to her brother",
+    "example": "Could you move closer to the screen?"
    }
   ],
   "ask": [
@@ -774,132 +984,127 @@
     "id": "w1",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "मला अजून तिचा ईमेल आलेला नाही.",
+    "quote": "काल रात्री दोन तास दिवे गेले होते.",
     "quoteMr": true,
     "accepted": [
-     "I haven’t got her email yet.",
-     "I haven’t received her email yet.",
-     "I haven’t had her email yet.",
-     "I still haven’t got her email.",
-     "I still haven’t received her email.",
-     "I haven’t yet got her email.",
-     "I haven’t yet received her email.",
-     "I haven’t got an email from her yet.",
-     "I haven’t got any email from her yet.",
-     "I haven’t received an email from her yet.",
-     "I haven’t received any email from her yet.",
-     "I haven’t had an email from her yet.",
-     "I haven’t had any email from her yet.",
-     "I haven’t gotten her email yet."
+     "The lights went out for two hours last night.",
+     "The power went out for two hours last night.",
+     "Last night, the lights went out for two hours.",
+     "Last night, the power went out for two hours.",
+     "The lights were out for two hours last night.",
+     "The lights was out for two hours last night.",
+     "The power were out for two hours last night.",
+     "The power was out for two hours last night.",
+     "Last night, the lights were out for two hours.",
+     "Last night, the lights was out for two hours.",
+     "Last night, the power were out for two hours.",
+     "Last night, the power was out for two hours.",
+     "There was no electricity for two hours last night.",
+     "There was no power for two hours last night.",
+     "There was no light for two hours last night.",
+     "There was a power cut for two hours last night."
     ],
-    "reason": "ईमेल येणं is **“get an email”**. अजून नाही is “not yet”."
+    "reason": "दिवे जाणं is **“go out”**. “Last night” is finished, so there’s no “have”."
    },
    {
     "id": "w2",
-    "type": "choose",
-    "ask": "Which sentence is correct?",
-    "correct": 2,
-    "options": [
-     {
-      "text": "I’ve seen this film three time.",
-      "reason": "More than one: **“times”**."
-     },
-     {
-      "text": "I’ve seen this film thrice time.",
-      "reason": "“Thrice” is an old word, and it doesn’t take **“time”**."
-     },
-     {
-      "text": "I’ve seen this film three times.",
-      "reason": "“Twice” is for two. For three or more, **“three times”**."
-     }
-    ]
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Her hairs are very long now.",
+    "accepted": [
+     "Her hair is very long now."
+    ],
+    "reason": "All of it together is **“hair”**, and it’s one thing: “is”."
    },
    {
     "id": "w3",
-    "type": "arrange",
-    "ask": "Put this in English",
-    "quote": "आम्ही मीटिंगबद्दल बोललो.",
-    "quoteMr": true,
-    "parts": [
-     "about",
-     "we",
-     "talked",
-     "the meeting"
-    ],
-    "accepted": [
-     "We talked about the meeting."
-    ],
-    "reason": "-बद्दल is **“about”**."
+    "type": "choose",
+    "ask": "Which sentence is correct?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Grandfather told us a funny story.",
+      "reason": "You **tell** a story."
+     },
+     {
+      "text": "Grandfather spoke us a funny story.",
+      "reason": "You speak **a language**, or to a person."
+     },
+     {
+      "text": "Grandfather said us a funny story.",
+      "reason": "“Say” doesn’t take **a person** straight after it."
+     }
+    ]
    }
   ]
  },
  "write": {
   "menu": "Your own words",
-  "title": "What’s done, and when",
-  "art": "clip",
-  "lead": "This is the sentence that every manager, guide and parent asks for: what have you done, and when did you do it?",
+  "title": "Then and now",
+  "art": "flag",
+  "lead": "Everyone has one story that they tell again and again. Start yours in English today.",
   "versions": [
    {
-    "name": "College",
-    "task": "Write two sentences about your week. In the first, say what you’ve done, with no time. In the second, say when you did one part of it.",
+    "name": "Childhood",
+    "task": "Write one sentence about something you used to do. Then write one about a day when something happened while you were doing it.",
     "model": [
-     "I’ve finished the first chapter of my project.",
-     "I showed it to my guide on Tuesday, and she liked the graphs."
+     "I used to climb the wall behind our school to buy samosas.",
+     "One day, I was climbing back with six samosas when the headmaster looked up."
     ]
    },
    {
-    "name": "Work",
-    "task": "Write two sentences about your week. In the first, say what you’ve done, with no time. In the second, say when you did one part of it.",
+    "name": "A place",
+    "task": "Write one sentence about a place that has changed. Then write one about something that happened to you there.",
     "model": [
-     "I’ve updated the price list and sent it to the team.",
-     "I checked the figures with Meera on Thursday."
+     "There used to be a small cinema near our house, with wooden chairs and one fan.",
+     "We were watching a love story there when the fan stopped, and nobody left."
     ]
    }
   ],
   "plan": [
    [
-    "परिणाम आत्ता महत्त्वाचा: have.",
-    "The result, with no time: “I’ve finished”, “I’ve sent”."
+    "पूर्वीची सवय: used to.",
+    "The old habit: “used to”."
    ],
    [
-    "वेळ सांगताना: साधा भूतकाळ.",
-    "The time: “on Tuesday”, “yesterday”, with the simple past."
+    "चित्र: was + -ing. घटना: साधा भूतकाळ.",
+    "The scene: “was” and “-ing”. The event: the simple past."
    ]
   ],
   "checks": [
-   "The sentence with “have” doesn’t name a finished time.",
-   "The sentence with a time has no “have”.",
-   "After “have”, you’ve used the third form: “done”, “gone”, “written”."
+   "“Used to” has its “d”.",
+   "The scene has “was” or “were” and an “-ing”.",
+   "Something happens in the simple past."
   ]
  },
  "speak": {
   "menu": "Say it aloud",
-  "title": "Is it done?",
+  "title": "When I was ten",
   "art": "mic",
-  "lead": "Your mother rings to ask about the electricity bill. Tell her that it’s done, and then tell her when.",
+  "lead": "Tell somebody younger than you about something you used to do, and about the day it went wrong.",
   "plan": [
    [
-    "झालं का?",
-    "First, the result, with no time."
+    "नेहमी काय करायचात?",
+    "What you used to do."
    ],
    [
-    "कधी?",
-    "Then the day."
+    "आणि एक दिवस?",
+    "What happened one day."
    ]
   ],
   "checks": [
-   "Did you leave the time out of the “have” sentence?",
-   "Did you change to the simple past for Monday?"
+   "Did you paint the scene before the event?",
+   "Did you stop at the best line?"
   ],
   "plain": [
-   "Straight answer",
-   "Yes, I’ve paid it. I paid it on Monday."
+   "Before and once",
+   "We used to steal mangoes from the next garden. One day, the owner came home early."
   ],
   "polished": [
-   "Good news first",
-   "I’ve paid it, Aai, and I’ve put the receipt in the blue file. I did it on Monday, before the queue got long."
+   "With the scene",
+   "We used to steal mangoes from the next garden. One day, I was sitting in the tree when the owner came home. He looked up, and he asked me to throw one down for him."
   ],
-  "mr": "आधी निकाल: “I’ve paid it”. मग वेळ आली, की साधा भूतकाळ: “on Monday”. याच क्रमाने प्रश्न आणि काळजी दोन्ही संपतात."
+  "mr": "नेहमीचं: “used to”. चित्र: “was sitting”. घटना: “came home”. या तीन गोष्टी आल्या, की गोष्ट डोळ्यांसमोर उभी राहते."
  },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
@@ -907,99 +1112,113 @@
    "id": "t1",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "I have spoken to her yesterday.",
+   "quote": "We are used to visit our uncle every Diwali, but now he lives abroad.",
    "accepted": [
-    "I spoke to her yesterday.",
-    "I talked to her yesterday.",
-    "I spoke with her yesterday.",
-    "Yesterday, I spoke to her."
+    "We used to visit our uncle every Diwali, but now he lives abroad.",
+    "We would visit our uncle every Diwali, but now he lives abroad."
    ],
-   "reason": "“Yesterday” is **finished**: “spoke”."
+   "reason": "An old habit that has **ended**: “used to”, with no “are”."
   },
   {
    "id": "t2",
-   "type": "type",
-   "ask": "Say this in English",
-   "quote": "तू कधी गोव्याला गेलायस का?",
-   "quoteMr": true,
-   "accepted": [
-    "Have you ever been to Goa?",
-    "Have you ever gone to Goa?",
-    "Have you ever visited Goa?",
-    "Have you been to Goa?"
-   ],
-   "reason": "कधी here means “at any time in your life”, so **“have you ever”**. “Been to” means that you went and came back."
+   "type": "choose",
+   "ask": "You saw an accident on your way to work. How do you begin?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I was driving to work when I saw it.",
+     "reason": "The drive is **the scene**, and seeing it is **the event**."
+    },
+    {
+     "text": "I used to drive to work when I saw it.",
+     "reason": "“Used to” is for **an old habit**, not for one morning."
+    },
+    {
+     "text": "I drove to work when I was seeing it.",
+     "reason": "They’re the wrong way round. Seeing it is **the event**."
+    }
+   ]
   },
   {
    "id": "t3",
-   "type": "choose",
-   "ask": "You’re in a hurry, but your colleague can’t start without the key. What do you tell her?",
-   "correct": 2,
-   "options": [
-    {
-     "text": "I’m leaving the key with Aisha.",
-     "reason": "This says that you’re doing it **now or later**."
-    },
-    {
-     "text": "I’ve leave the key with Aisha.",
-     "reason": "After “I’ve”, use **the third form: “left”**."
-    },
-    {
-     "text": "I’ve left the key with Aisha.",
-     "reason": "The result matters **now: the key is there**."
-    }
-   ]
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही लहानपणी गच्चीवर झोपायचो.",
+   "quoteMr": true,
+   "accepted": [
+    "We used to sleep on the terrace as children.",
+    "We used to sleep on the terrace when we were children.",
+    "We used to sleep on the terrace when we were little.",
+    "We used to sleep on the terrace when we were small.",
+    "We used to sleep on the terrace when we were young.",
+    "We used to sleep on the terrace when we were kids.",
+    "We used to sleep on the terrace in our childhood.",
+    "As children, we used to sleep on the terrace.",
+    "When we were children, we used to sleep on the terrace.",
+    "When we were little, we used to sleep on the terrace.",
+    "When we were small, we used to sleep on the terrace.",
+    "When we were young, we used to sleep on the terrace.",
+    "When we were kids, we used to sleep on the terrace.",
+    "In our childhood, we used to sleep on the terrace."
+   ],
+   "reason": "झोपायचो is **“used to sleep”**."
   },
   {
    "id": "t4",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "I am having two exams next week.",
+   "quote": "I am knowing this song.",
    "accepted": [
-    "I have two exams next week.",
-    "Next week, I have two exams."
+    "I know this song."
    ],
-   "reason": "From lesson 6: exams are **something you have**."
+   "reason": "From lesson 6: knowing is **in the mind**, so there’s no “-ing”."
   },
   {
    "id": "t5",
    "type": "arrange",
    "ask": "Put this in English",
-   "quote": "मुंबईला जायला तीन तास लागले.",
+   "quote": "त्यांनी घर विकलंय.",
    "quoteMr": true,
    "parts": [
-    "three hours",
-    "it took",
-    "to get",
-    "to Mumbai"
+    "have",
+    "they",
+    "sold",
+    "their house"
    ],
    "accepted": [
-    "It took three hours to get to Mumbai."
+    "They have sold their house."
    ],
-   "reason": "From lesson 2: लागले starts with **“it”**. The time is finished, so “took”."
+   "reason": "From lesson 5: look back **from now**, so “have sold”."
   }
  ],
  "revision": {
   "recall": [
    {
     "id": "r1",
-    "idea": "when",
-    "ask": "मी तो काल पाठवला. Why can’t you say “I have sent it yesterday”?",
-    "answer": "“Yesterday” names a finished time. So: I sent it yesterday.",
-    "mr": "वेळ सांगितली, की साधा भूतकाळ."
+    "idea": "usedto",
+    "ask": "पूर्वी आम्ही इथे राहायचो. What two things does “used to” tell your listener?",
+    "answer": "It was true then, and it isn’t true now.",
+    "mr": "पूर्वी होतं, आता नाही."
    },
    {
     "id": "r2",
-    "idea": "result",
-    "ask": "Which English word does the work of आहे in पाठवला आहे? When do you use it?",
-    "answer": "“Have”. When you don’t say when, and the result matters now: I have sent the report.",
-    "mr": "वेळ नाही, परिणाम आत्ता: have."
+    "idea": "story",
+    "ask": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले. Which part is the scene, and which is the event?",
+    "answer": "“We were having dinner” is the scene. “The lights went out” is the event.",
+    "mr": "चित्र: was + -ing. घटना: साधा भूतकाळ."
    },
    {
     "id": "r3",
+    "idea": "past",
+    "ask": "मी तो काल पाठवला. Say it in English. How do you say that you didn’t?",
+    "answer": "I sent it yesterday. I didn’t send it yesterday. After “did”, the short form.",
+    "mr": "झालं आणि संपलं: sent. “नाही” म्हणताना: didn’t send."
+   },
+   {
+    "id": "r4",
     "idea": "words",
-    "ask": "Which word partners say लगेच, ईमेल येणं and दोनदा फोन करणं? Use each in a sentence of your own.",
-    "answer": "At once, get an email and call twice. For example: “I got an email from the bank, so I called them at once. I called twice.”",
+    "ask": "Which word partners say परत येणं, मागे ठेवून जाणं and क्षणभर विचार करणं? Use each in a sentence of your own.",
+    "answer": "Come back, leave behind and think for a moment. For example: “He thought for a moment. Then he came back, because he’d left his lunch behind.”",
     "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
    }
   ],
@@ -1008,76 +1227,90 @@
     "id": "f1",
     "type": "type",
     "ask": "Correct this sentence",
-    "quote": "My father has retired in 2020.",
+    "quote": "Did you used to play cricket at school?",
     "accepted": [
-     "My father retired in 2020.",
-     "In 2020, my father retired."
+     "Did you use to play cricket at school?",
+     "Did you play cricket at school?"
     ],
-    "reason": "“In 2020” is **a finished time**."
+    "reason": "After “did”, the short form: **“use to”**."
    },
    {
     "id": "f2",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "आत्या आली आहे.",
+    "quote": "आम्ही फिरत होतो, तेवढ्यात पाऊस आला.",
     "quoteMr": true,
     "accepted": [
-     "My aunt has come.",
-     "My aunt has arrived.",
-     "My aunt is here.",
-     "My auntie has come.",
-     "My auntie has arrived.",
-     "My auntie is here.",
-     "My aunty has come.",
-     "My aunty has arrived.",
-     "My aunty is here.",
-     "Aunt has come.",
-     "Aunt has arrived.",
-     "Aunt is here.",
-     "Auntie has come.",
-     "Auntie has arrived.",
-     "Auntie is here.",
-     "Aunty has come.",
-     "Aunty has arrived.",
-     "Aunty is here.",
-     "My aunt’s here.",
-     "My aunt’s arrived.",
-     "My aunt’s come.",
-     "My auntie’s here.",
-     "My auntie’s arrived.",
-     "My auntie’s come.",
-     "My aunty’s here.",
-     "My aunty’s arrived.",
-     "My aunty’s come.",
-     "Aunt’s here.",
-     "Aunt’s arrived.",
-     "Aunt’s come.",
-     "Auntie’s here.",
-     "Auntie’s arrived.",
-     "Auntie’s come.",
-     "Aunty’s here.",
-     "Aunty’s arrived.",
-     "Aunty’s come."
+     "We were walking when it started raining.",
+     "We were walking when it started to rain.",
+     "We were walking when it began to rain.",
+     "We were walking when it began raining.",
+     "We were walking when it rained.",
+     "We were taking a walk when it started raining.",
+     "We were taking a walk when it started to rain.",
+     "We were taking a walk when it began to rain.",
+     "We were taking a walk when it began raining.",
+     "We were taking a walk when it rained.",
+     "We were having a walk when it started raining.",
+     "We were having a walk when it started to rain.",
+     "We were having a walk when it began to rain.",
+     "We were having a walk when it began raining.",
+     "We were having a walk when it rained.",
+     "We were out walking when it started raining.",
+     "We were out walking when it started to rain.",
+     "We were out walking when it began to rain.",
+     "We were out walking when it began raining.",
+     "We were out walking when it rained.",
+     "We were going for a walk when it started raining.",
+     "We were going for a walk when it started to rain.",
+     "We were going for a walk when it began to rain.",
+     "We were going for a walk when it began raining.",
+     "We were going for a walk when it rained.",
+     "We were on a walk when it started raining.",
+     "We were on a walk when it started to rain.",
+     "We were on a walk when it began to rain.",
+     "We were on a walk when it began raining.",
+     "We were on a walk when it rained.",
+     "We were strolling when it started raining.",
+     "We were strolling when it started to rain.",
+     "We were strolling when it began to rain.",
+     "We were strolling when it began raining.",
+     "We were strolling when it rained.",
+     "We were walking when the rain came.",
+     "We were walking when the rain started.",
+     "We were walking when the rain began.",
+     "We were taking a walk when the rain came.",
+     "We were taking a walk when the rain started.",
+     "We were taking a walk when the rain began.",
+     "We were out walking when the rain came.",
+     "We were out walking when the rain started.",
+     "We were out walking when the rain began.",
+     "We were on a walk when the rain came.",
+     "We were on a walk when the rain started.",
+     "We were on a walk when the rain began.",
+     "We were out for a walk when it started raining.",
+     "We were out for a walk when it started to rain.",
+     "We were out for a walk when it began to rain."
     ],
-    "reason": "आली आहे: she’s **here now**, so “has come” or “has arrived”."
+    "reason": "फिरत होतो is **the scene**: “were walking”. The rain is **the event**."
    },
    {
     "id": "f3",
     "type": "choose",
-    "ask": "Your roommate can’t find the milk. You drank it this morning. What do you say?",
-    "correct": 2,
+    "ask": "A friend is surprised that you drink black coffee. You drink it every day now. What do you say?",
+    "correct": 0,
     "options": [
      {
-      "text": "Sorry, I’ve finished it at eight this morning.",
-      "reason": "“At eight” names **a finished time**, so there’s no “have”."
+      "text": "I’m used to it now.",
+      "reason": "You’re **comfortable with it**: मला सवय झालीये."
      },
      {
-      "text": "Sorry, I’m finishing it this morning.",
-      "reason": "“I’m finishing” isn’t for **the past**."
+      "text": "I use to it now.",
+      "reason": "This isn’t a sentence in English. Add **“I’m”** and the “d”."
      },
      {
-      "text": "Sorry, I finished it this morning.",
-      "reason": "“This morning” is **over**, so “finished”."
+      "text": "I used to it now.",
+      "reason": "“Used to” needs **an action** after it. Here you want “I’m used to it”."
      }
     ]
    },
@@ -1085,29 +1318,19 @@
     "id": "f4",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "तू जेवलास का?",
+    "quote": "ती पूर्वी आमच्या शेजारी राहायची.",
     "quoteMr": true,
     "parts": [
-     "you",
-     "have",
-     "had",
-     "lunch"
+     "to us",
+     "live",
+     "used to",
+     "she",
+     "next door"
     ],
     "accepted": [
-     "Have you had lunch?"
+     "She used to live next door to us."
     ],
-    "reason": "No time, and it matters **now**: are you hungry? “Have” goes first."
-   },
-   {
-    "id": "f5",
-    "type": "type",
-    "ask": "Correct this sentence",
-    "quote": "We didn’t went to the wedding.",
-    "accepted": [
-     "We didn’t go to the wedding.",
-     "We did not go to the wedding."
-    ],
-    "reason": "From lesson 3: “didn’t” shows the past, so the action stays **“go”**."
+    "reason": "राहायची: true then, **not now**."
    }
   ]
  }

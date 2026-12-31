@@ -1,39 +1,53 @@
 {
  "a4": [
   [
-   "When I called, she’d left home."
+   "I have been learning German for six months and I am enjoying it."
   ],
   [
-   "She left home when I called.",
-   "When I called, she has left home."
+   "I’m learning German since six months, and I’m enjoying it.",
+   "I have been learning German since six months, and I’m enjoying it."
   ]
  ],
  "b4": [
-  [],
   [
-   "Until we reached the station, the rain had stopped.",
-   "By the time we reached to the station, the rain has stopped."
+   "My grandmother has lived in this house for forty years."
+  ],
+  [
+   "My grandmother is living in the house since forty years.",
+   "My grandmother has been living in this house since forty years."
   ]
  ],
- "w2": [
+ "c4": [
   [],
   [
-   "I’ll come in half hour.",
-   "I’ll come after half hour."
+   "I’m cleaning the house all day, and only one room is done."
+  ]
+ ],
+ "w1": [
+  [],
+  [
+   "She is seeing very tired.",
+   "She look very tired."
   ]
  ],
  "t3": [
   [],
   [
-   "Till I woke up, my mother had made breakfast.",
-   "By the time I woke up, my mother made the breakfast ready."
+   "It is raining since morning.",
+   "It has been raining for morning."
   ]
+ ],
+ "t4": [
+  [
+   "Last night I finished the book."
+  ],
+  []
  ],
  "f2": [
   [],
   [
-   "When he came, we ate.",
-   "We have eaten when he came."
+   "I am ill since last week.",
+   "I’m sick from last week."
   ]
  ]
 }

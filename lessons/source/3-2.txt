@@ -148,7 +148,7 @@ c There's a dangerous wire on the floor. What do you tell a child?
 s आम्हाला शेवटी टॅक्सी करावी लागली. | In the end, we had to [take/get/hire/book/call] a [taxi/cab]. // We had to [take/get/hire/book/call] a [taxi/cab] in the end. // Finally, we had to [take/get/hire/book/call] a [taxi/cab]. // At last, we had to [take/get] a [taxi/cab]. // We finally had to [take/get/hire/book/call] a [taxi/cab]. | करावी लागली is **"had to"**, and then the short form.
 no In the end, we must take a taxi. | In the end, we had to took a taxi.
 f Would you mind to wait for five minutes? | Would you mind waiting for five minutes? // Could you wait for five minutes? // Would you wait for five minutes? // Would you mind waiting five minutes? | From lesson 13: after "mind", **"-ing"**.
-a मी तिथे गेलो, तेव्हा ती फोनवर बोलत होती. | When I got there, ; she ; was talking ; on the phone. | From lesson 11: talking is **the scene**, so "was talking". | She was talking on the phone when I got there.
+a मी तिथे गेलो, तेव्हा ती फोनवर बोलत होती. | When I got there, ; she ; was talking ; on the phone. | From lesson 7: talking is **the scene**, so "was talking". | She was talking on the phone when I got there.
 + revision
 r should | तू विश्रांती घ्यायला हवीस. Is it advice or a rule? How do you say it? | It's advice: You should rest. There's no "to" after "should". | सल्ला: should.
 r haveto | What are भरावा लागेल and भरावा लागला in English? | Will have to fill in, and had to fill in. | पर्याय नाही: have to, had to.

@@ -14,6 +14,22 @@ export const tenses = [
     [['We had been eating for an hour.', 'आम्ही तासाभरापासून जेवत होतो.'], ['We’ve been eating for an hour.', 'आम्ही तासाभरापासून जेवतोय.'], ['We’ll have been eating for an hour.', 'आम्हाला जेवायला बसून तास झालेला असेल.']]],
 ];
 
+// The same table in small, with this lesson's tenses marked. `spots` is [['simple', 'past'], …].
+const short = [['ate', 'eat', 'will eat'], ['were eating', 'are eating', 'will be eating'], ['had eaten', 'have eaten', 'will have eaten'], ['had been eating', 'have been eating', 'will have been eating']];
+export function tenseMap(spots) {
+  const table = el('table', 'tensemap'), top = el('tr');
+  top.append(el('td'), ...when.map((w) => { const th = el('th', '', w); th.scope = 'col'; return th; }));
+  table.append(top);
+  tenses.forEach(([name], r) => {
+    const tr = el('tr'), th = el('th', '', name[0].toUpperCase() + name.slice(1)); th.scope = 'row'; tr.append(th);
+    short[r].forEach((text, c) => { const here = spots.some(([n, w]) => n === name && w === when[c].toLowerCase()); const td = el('td'); td.append(here ? el('mark', '', text) : text); tr.append(td); });
+    table.append(tr);
+  });
+  const link = el('a', '', 'Open the full table in lesson 5'); link.href = '?lesson=2-1#map';
+  const box = el('div', 'tensemap__box'), more = el('p'); more.append(link); box.append(table, more);
+  return box;
+}
+
 export function tenseTable() {
   const box = el('div', 'tenses');
   for (const [name, mr, means, meansMr, made, cells] of tenses) {

@@ -1,47 +1,58 @@
 {
  "a4": [
   [
-   "I have been learning German for six months and I am enjoying it."
+   "I have filled in the form, but I have not paid the fees yet."
   ],
   [
-   "I’m learning German since six months, and I’m enjoying it.",
-   "I have been learning German since six months, and I’m enjoying it."
+   "I filled the form, but I didn’t paid the fees yet.",
+   "I have fill in the form, but I haven’t paid the fee yet."
   ]
  ],
  "b4": [
+  [],
   [
-   "My grandmother has lived in this house for forty years."
+   "Did you ever sat in a plane?",
+   "Have you ever sit in a plane?"
+  ]
+ ],
+ "c3": [
+  [
+   "On Sunday we saw that film."
   ],
+  []
+ ],
+ "c4": [
+  [],
   [
-   "My grandmother is living in the house since forty years.",
-   "My grandmother has been living in this house since forty years."
+   "I’ve booked the tickets. I’ve booked them last night."
   ]
  ],
  "w1": [
-  [],
   [
-   "She is seeing very tired.",
-   "She look very tired."
+   "I have not received her email yet."
+  ],
+  [
+   "Her email has not come to me yet."
   ]
  ],
- "t3": [
+ "t2": [
   [],
   [
-   "It is raining since morning.",
-   "It has been raining for morning."
+   "Did you ever went to Goa?",
+   "When did you go to Goa?"
   ]
  ],
  "t4": [
   [
-   "Last night I finished the book."
+   "Next week I have two exams."
   ],
   []
  ],
  "f2": [
   [],
   [
-   "I am ill since last week.",
-   "I’m sick from last week."
+   "My aunt have come.",
+   "My aunt has came."
   ]
  ]
 }

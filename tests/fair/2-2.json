@@ -37,16 +37,7 @@
   ],
   [
    "I’m needing your help now.",
-   "I am wanting your help right now."
-  ]
- ],
- "g4": [
-  [
-   "She has an older sister who lives in Delhi."
-  ],
-  [
-   "She is having an elder sister. She lives in Delhi.",
-   "She has an older sister. She live in Delhi."
+   "I am need your help now."
   ]
  ],
  "w2": [
@@ -77,6 +68,13 @@
   [],
   [
    "I usually drink tea, but today I drink coffee."
+  ]
+ ],
+ "f6": [
+  [],
+  [
+   "Are you having an umbrella?",
+   "Is an umbrella near you?"
   ]
  ]
 }

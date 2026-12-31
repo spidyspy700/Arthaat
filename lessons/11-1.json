@@ -56,12 +56,12 @@
     {
      "text": "I’m in the final year of a commerce degree in Nashik, and I’ve just finished a project on small shops.",
      "note": "Now: who you are today.",
-     "lesson": "2-3"
+     "lesson": "2-4"
     },
     {
      "text": "Before that, I helped my aunt to run one for two summers, so I knew what to ask.",
      "note": "Before: where it comes from.",
-     "lesson": "2-7"
+     "lesson": "2-3"
     },
     {
      "text": "I found out that most of them lose money on things that nobody buys.",
@@ -71,7 +71,7 @@
     {
      "text": "I’m hoping to work on the buying side of a larger company, which is why I’m here.",
      "note": "Next: and why this room.",
-     "lesson": "2-6"
+     "lesson": "2-7"
     }
    ]
   },
@@ -177,7 +177,7 @@
      "accepted": [
       "I’ve been working here for two years."
      ],
-     "reason": "From lesson 8: started before, and **still going on**."
+     "reason": "From lesson 9: started before, and **still going on**."
     },
     {
      "id": "a3",

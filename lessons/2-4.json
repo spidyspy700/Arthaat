@@ -2,31 +2,37 @@
  "id": "2-4",
  "chapter": 2,
  "compareFirst": true,
- "title": "Since and for",
- "titleMr": "सुरुवात की कालावधी?",
+ "title": "Present perfect: “have sent”",
+ "titleMr": "पूर्ण वर्तमानकाळ",
  "goal": {
   "menu": "What you’ll learn",
-  "scene": "lane",
-  "lead": "A new neighbour asks how long you’ve lived here. It’s June, and you moved in at the start of March. How would you say it?",
+  "scene": "latework",
+  "tenses": [
+   [
+    "perfect",
+    "present"
+   ]
+  ],
+  "lead": "It’s late, and your manager asks whether you’ve spoken to the client. You rang her yesterday. How would you say it?",
   "hook": {
-   "mr": "आम्ही इथे तीन महिन्यांपासून राहतोय.",
+   "mr": "मी तिला कालच फोन केलाय.",
    "options": [
-    "We’ve lived here for three months.",
-    "We’ve lived here since three months."
+    "I called her yesterday.",
+    "I have called her yesterday."
    ],
    "correct": 0,
    "loom": {
     "mr": [
-     "आम्ही",
-     "इथे",
-     "तीन महिन्यांपासून",
-     "राहतोय"
+     "मी",
+     "तिला",
+     "कालच",
+     "फोन केलाय"
     ],
     "en": [
-     "We’ve",
-     "lived",
-     "here",
-     "for three months"
+     "I",
+     "called",
+     "her",
+     "yesterday"
     ],
     "pairs": [
      [
@@ -39,101 +45,107 @@
      ],
      [
       2,
-      3,
-      "key"
+      3
      ],
      [
       3,
-      1
+      1,
+      "key"
      ]
     ],
-    "pick": 3
+    "pick": 1
    },
-   "why": "तीन महिने हा **कालावधी** आहे, म्हणून “for three months”. सुरुवातीचा महिना सांगायचा तर **“since March”**."
+   "why": "मराठीत “कालच फोन केलाय” हे अगदी नैसर्गिक आहे. इंग्रजीत मात्र “yesterday” सारखी **संपलेली वेळ** सांगितली, की “have called” चालत नाही. वेळ सांगितली, तर **“I called”**."
   },
   "can": [
    {
-    "idea": "still",
-    "mark": "have been living",
-    "en": "Started before, still going on",
-    "mr": "आधी सुरू झालं, अजून चालू"
+    "idea": "result",
+    "mark": "have sent",
+    "en": "It matters now: “have sent”",
+    "mr": "आत्ता महत्त्वाचं: “have sent”"
    },
    {
-    "idea": "sincefor",
-    "mark": "since",
-    "en": "“Since” a point, “for” a length",
-    "mr": "“since” सुरुवात, “for” कालावधी"
+    "idea": "ever",
+    "mark": "have been",
+    "en": "Up to now: “Have you ever been…?”",
+    "mr": "आत्तापर्यंत: “have been”"
+   },
+   {
+    "idea": "when",
+    "mark": "bought",
+    "en": "You name the time: past simple again",
+    "mr": "वेळ सांगितली: पुन्हा साधा भूतकाळ"
    }
   ],
   "build": {
-   "en": "I have known Meera since school, and we have been friends for fifteen years, but she still doesn’t remember my birthday.",
-   "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही."
+   "en": "I bought this phone last year, and I’ve already dropped it four times, but it still works.",
+   "mr": "मी हा फोन गेल्या वर्षी घेतला, आणि तो आत्तापर्यंत चार वेळा पाडलाय, पण तो अजूनही चालतो."
   }
  },
  "ideas": [
   {
-   "id": "still",
-   "menu": "Still going on",
-   "title": "Started before, still going on",
-   "titleMr": "आधी सुरू झालं, अजून चालू",
-   "art": "flag",
+   "id": "result",
+   "menu": "It matters now",
+   "title": "It matters now: “have sent”",
+   "titleMr": "आत्ता महत्त्वाचं: “have sent”",
+   "art": "clip",
    "avoid": [
     {
-     "wrong": "I am working here for two years.",
-     "right": "I have been working here for two years.",
-     "why": "It started two years ago, so **“am” isn’t enough**.",
-     "mr": "मी दोन वर्षांपासून इथे काम करतोय."
+     "wrong": "I lost my keys. Can you help me look for them?",
+     "right": "I’ve lost my keys. Can you help me look for them?",
+     "why": "They’re **still lost**, so “have” makes the link to now. In American English, you’ll hear “I lost” too.",
+     "mr": "माझ्या किल्ल्या हरवल्यायत. शोधायला मदत करशील का?"
     },
     {
-     "wrong": "She has been learn the violin since May.",
-     "right": "She has been learning the violin since May.",
-     "why": "After “has been”, the action takes **“-ing”**.",
-     "mr": "ती मे महिन्यापासून व्हायोलिन शिकतेय."
+     "wrong": "She has went home.",
+     "right": "She has gone home.",
+     "why": "After “has”, use **the third form**: go, went, **gone**.",
+     "mr": "ती घरी गेलीये."
     },
     {
-     "wrong": "How long are you waiting?",
-     "right": "How long have you been waiting?",
-     "why": "किती वेळापासून asks about **the whole time until now**: “have you been”.",
-     "mr": "तू किती वेळापासून थांबलायस?",
+     "wrong": "Did you eat lunch yet?",
+     "right": "Have you had lunch yet?",
+     "why": "“Yet” asks **about now**. In films, you’ll hear “Did you eat?”, but in careful English it’s **“Have you”**.",
+     "mr": "तू जेवलास का?",
      "fluent": true
     }
    ],
    "grow": [
     {
-     "en": "We have been living in Pune for three years.",
-     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय."
+     "en": "I have sent the report.",
+     "mr": "मी रिपोर्ट पाठवला आहे."
     },
     {
-     "en": "We have been living in Pune for three years, but we still get lost.",
-     "add": "but we still get lost",
-     "note": "“Get lost” is a habit, so it keeps the **short form**.",
-     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण अजूनही रस्ता चुकतो."
+     "en": "I have sent the report, and Meera is checking it.",
+     "add": "and Meera is checking it",
+     "note": "You see **the result now**: she’s checking it at this moment.",
+     "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय."
     },
     {
-     "en": "We have been living in Pune for three years, but we still get lost in the old city.",
-     "add": "in the old city",
-     "note": "The place comes **after the action**, as in lesson 1.",
-     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण जुन्या शहरात अजूनही रस्ता चुकतो."
+     "en": "I have sent the report, and Meera is checking it because the client called at nine.",
+     "add": "because the client called at nine",
+     "note": "“At nine” is a finished time, so **“called”** needs no “have”. One sentence, **both forms**.",
+     "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय, कारण क्लायंटने नऊला फोन केला."
     }
    ],
    "try": [
     {
      "id": "a1",
      "type": "choose",
-     "ask": "The bus is late, and you arrived an hour ago. What do you tell your friend?",
+     "ask": "A friend offers you lunch, but you aren’t hungry. What do you say?",
      "correct": 0,
      "options": [
       {
-       "text": "I’ve been waiting for an hour.",
-       "reason": "You **started an hour ago**, and you’re **still waiting**."
+       "text": "Thanks, but I’ve just had lunch.",
+       "reason": "The result matters **now: you aren’t hungry**. “Just” goes with “have”."
       },
       {
-       "text": "I waited for an hour.",
-       "reason": "This says that the waiting **is over**."
+       "text": "Thanks, but I’ve just have lunch.",
+       "reason": "After “I’ve”, use **the third form: “had”**."
       },
       {
-       "text": "I’m waiting for an hour.",
-       "reason": "This doesn’t cover **the time before now**."
+       "text": "Thanks, but I’m just having lunch.",
+       "reason": "This says that you’re **eating at this moment**."
       }
      ]
     },
@@ -141,77 +153,76 @@
      "id": "a2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "तो दोन तासांपासून फोनवर बोलतोय.",
+     "quote": "आम्ही नवीन घर घेतलंय.",
      "quoteMr": true,
      "parts": [
-      "on the phone",
-      "for two hours",
-      "he",
-      "has been talking"
+      "a new",
+      "house",
+      "we",
+      "have bought"
      ],
      "accepted": [
-      "He has been talking on the phone for two hours.",
-      "He has been talking for two hours on the phone.",
-      "For two hours, he has been talking on the phone."
+      "We have bought a new house."
      ],
-     "reason": "He began two hours ago and **hasn’t stopped**: “has been talking”."
+     "reason": "घेतलंय: the result is **here now**, and there’s no time. So “have bought”."
     },
     {
      "id": "a3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "They are building this bridge for ten years.",
+     "quote": "He has forget his password again.",
      "accepted": [
-      "They have been building this bridge for ten years.",
-      "They’ve been building this bridge for ten years.",
-      "This bridge has been under construction for ten years."
+      "He has forgotten his password again.",
+      "He’s forgotten his password again."
      ],
-     "reason": "Ten years ago until now: **“have been building”**."
+     "reason": "After “has”, **the third form**: forget, forgot, **forgotten**."
     },
     {
      "id": "a4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "मी सहा महिन्यांपासून जर्मन शिकतोय, आणि मला मजा येतेय.",
+     "quote": "मी फॉर्म भरला आहे, पण फी अजून भरलेली नाही.",
      "quoteMr": true,
      "accepted": [
-      "I’ve been learning German for six months, and I’m enjoying it.",
-      "I’ve been learning German for six months, and it’s fun.",
-      "I’ve been learning German for six months, and I’m having fun.",
-      "I’ve been learning German for six months, and I love it.",
-      "I’ve been learning German for six months, and I like it.",
-      "I’ve been learning German for 6 months, and I’m enjoying it.",
-      "I’ve been learning German for 6 months, and it’s fun.",
-      "I’ve been learning German for 6 months, and I’m having fun.",
-      "I’ve been learning German for 6 months, and I love it.",
-      "I’ve been learning German for 6 months, and I like it.",
-      "I’ve been studying German for six months, and I’m enjoying it.",
-      "I’ve been studying German for six months, and it’s fun.",
-      "I’ve been studying German for six months, and I’m having fun.",
-      "I’ve been studying German for 6 months, and I’m enjoying it.",
-      "I’ve been studying German for 6 months, and it’s fun.",
-      "I’ve been studying German for 6 months, and I’m having fun."
+      "I’ve filled in the form, but I haven’t paid the fee yet.",
+      "I’ve filled in the form, but I haven’t paid the fees yet.",
+      "I’ve filled out the form, but I haven’t paid the fee yet.",
+      "I’ve filled out the form, but I haven’t paid the fees yet.",
+      "I’ve completed the form, but I haven’t paid the fee yet.",
+      "I’ve completed the form, but I haven’t paid the fees yet.",
+      "I’ve filled in the form, but I haven’t yet paid the fee.",
+      "I’ve filled in the form, but I haven’t yet paid the fees.",
+      "I’ve filled in the form, but I still haven’t paid the fee.",
+      "I’ve filled in the form, but I still haven’t paid the fees.",
+      "I’ve filled out the form, but I haven’t yet paid the fee.",
+      "I’ve filled out the form, but I haven’t yet paid the fees.",
+      "I’ve filled out the form, but I still haven’t paid the fee.",
+      "I’ve filled out the form, but I still haven’t paid the fees.",
+      "I’ve completed the form, but I haven’t yet paid the fee.",
+      "I’ve completed the form, but I haven’t yet paid the fees.",
+      "I’ve completed the form, but I still haven’t paid the fee.",
+      "I’ve completed the form, but I still haven’t paid the fees."
      ],
-     "reason": "Six months until now: **“have been learning”**. The fun is now: “I’m enjoying it”."
+     "reason": "Both matter **now**, and there’s no time, so **“have”** in both halves. अजून नाही is “not yet”."
     }
    ],
    "model": {
-    "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय.",
-    "en": "We have been living in Pune for three years."
+    "mr": "मी रिपोर्ट पाठवला आहे.",
+    "en": "I have sent the report."
    },
    "understand": {
     "loom": {
      "mr": [
-      "आम्ही",
-      "तीन वर्षांपासून",
-      "पुण्यात",
-      "राहतोय"
+      "मी",
+      "रिपोर्ट",
+      "पाठवला",
+      "आहे"
      ],
      "en": [
-      "We",
-      "have been living",
-      "in Pune",
-      "for three years"
+      "I",
+      "have",
+      "sent",
+      "the report"
      ],
      "pairs": [
       [
@@ -234,77 +245,92 @@
      ],
      "pick": 1
     },
-    "mr": "“राहतोय” एकटं असेल, तर “are living”. पण “तीन वर्षांपासून” आलं, की इंग्रजीत **भूतकाळ आणि वर्तमान दोन्ही जोडावे लागतात**: have been living. मराठीत हे काम **-पासून एकटाच करतो**.",
-    "en": "Use **“have been living”** to draw attention to the ongoing activity. **“Have lived”** also works here. Both can describe a home you still live in."
+    "mr": "“पाठवला आहे” म्हणजे काम झालं, आणि **त्याचा परिणाम आत्ता आहे**. ह्या “आहे” चं काम इंग्रजीत **“have” करतं**: I have sent. कधी पाठवला, हे इथे सांगितलेलं नाही.",
+    "en": "Use **“have”** or “has” when you **don’t say when**, and it matters now: I’ve sent it, so please check. “Already”, “just”, “yet” and “ever” often come with it. In speech, “I have” becomes **“I’ve”**."
    },
    "takeaway": [
-    "Started before and still going on? Have been doing.",
-    "आधी सुरू, अजून चालू? have been doing."
-   ]
+    "No time, but it matters now? “Have sent”, like पाठवला आहे.",
+    "वेळ नाही, पण परिणाम आत्ता? “have sent”."
+   ],
+   "heard": {
+    "lead": "In speech, “have” almost disappears. Listen for the small sound.",
+    "rows": [
+     [
+      "I’ve done it.",
+      "“I have” becomes one sound: “ive”.",
+      "मी केलंय."
+     ],
+     [
+      "She’s gone.",
+      "Here, “she’s” means “she has”.",
+      "ती गेलीये."
+     ]
+    ]
+   }
   },
   {
-   "id": "sincefor",
-   "menu": "“Since” or “for”",
-   "title": "“Since” a point, “for” a length",
-   "titleMr": "“since” सुरुवात, “for” कालावधी",
-   "art": "ticket",
+   "id": "ever",
+   "menu": "In your life so far",
+   "title": "Up to now: “Have you ever been…?”",
+   "titleMr": "आत्तापर्यंत: “have been”",
+   "art": "flag",
    "avoid": [
     {
-     "wrong": "I’ve been here since two hours.",
-     "right": "I’ve been here for two hours.",
-     "why": "Two hours is **a length**, so **“for”**.",
-     "mr": "मी दोन तासांपासून इथे आहे."
+     "wrong": "My brother has been to Dubai. He’ll be back in May.",
+     "right": "My brother has gone to Dubai. He’ll be back in May.",
+     "why": "“Been” would mean that he’s **already back**. He’s still there, so it’s “gone”.",
+     "mr": "माझा भाऊ दुबईला गेलाय. तो मे महिन्यात परत येईल."
     },
     {
-     "wrong": "She has been ill for Monday.",
-     "right": "She has been ill since Monday.",
-     "why": "Monday is **when it began**, so **“since”**.",
-     "mr": "ती सोमवारपासून आजारी आहे."
+     "wrong": "Did you ever ate sushi?",
+     "right": "Have you ever eaten sushi?",
+     "why": "“Ever” asks about **your life up to now**, so use “have” and the third form.",
+     "mr": "तू कधी सुशी खाल्लीयेस का?"
     },
     {
-     "wrong": "I am knowing him from childhood.",
-     "right": "I’ve known him since childhood.",
-     "why": "From -पासून, many people say “from”. For a start that reaches now, English says **“since”**.",
-     "mr": "मी त्याला लहानपणापासून ओळखतो.",
+     "wrong": "This is the first time I’m eating sushi.",
+     "right": "This is the first time I’ve eaten sushi.",
+     "why": "“The first time” **counts up to now**, so English uses “have”, even while you’re eating.",
+     "mr": "मी पहिल्यांदाच सुशी खातोय.",
      "fluent": true
     }
    ],
    "grow": [
     {
-     "en": "I have known Meera since school.",
-     "mr": "मी मीराला शाळेपासून ओळखतो."
+     "en": "I have been to Goa twice.",
+     "mr": "मी दोनदा गोव्याला गेलोय."
     },
     {
-     "en": "I have known Meera since school, and we have been friends for fifteen years.",
-     "add": "and we have been friends for fifteen years",
-     "note": "School is **a point**. Fifteen years is **a length**.",
-     "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत."
+     "en": "I have been to Goa twice, but I have never swum in the sea.",
+     "add": "but I have never swum in the sea",
+     "note": "“Never” covers **your whole life up to now**. It comes after “have”.",
+     "mr": "मी दोनदा गोव्याला गेलोय, पण समुद्रात कधीच पोहलो नाहीये."
     },
     {
-     "en": "I have known Meera since school, and we have been friends for fifteen years, but she still doesn’t remember my birthday.",
-     "add": "but she still doesn’t remember my birthday",
-     "note": "“Remember” is in the mind, so **no “-ing”**, as in lesson 6.",
-     "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही."
+     "en": "I have been to Goa twice, but I have never swum in the sea because I don’t like fish.",
+     "add": "because I don’t like fish",
+     "note": "A feeling that’s always true takes the **present simple**: “don’t like”.",
+     "mr": "मी दोनदा गोव्याला गेलोय, पण समुद्रात कधीच पोहलो नाहीये, कारण मला मासे आवडत नाहीत."
     }
    ],
    "try": [
     {
      "id": "b1",
      "type": "choose",
-     "ask": "You joined your company in January. What do you write?",
+     "ask": "Your colleague is out at lunch. A visitor is looking at her empty chair. What do you say?",
      "correct": 0,
      "options": [
       {
-       "text": "I’ve been here since January.",
-       "reason": "January is **the point where it began**."
+       "text": "She has gone for lunch.",
+       "reason": "She’s **still out**, so “gone”."
       },
       {
-       "text": "I’ve been here for January.",
-       "reason": "“For” needs **a length**: for six months."
+       "text": "She has been for lunch.",
+       "reason": "This says that she’s **back already**."
       },
       {
-       "text": "I’ve been here from January.",
-       "reason": "For something still going on, it’s **“since”**."
+       "text": "She has went for lunch.",
+       "reason": "After “has”, use **the third form: “gone”**."
       }
      ]
     },
@@ -312,88 +338,239 @@
      "id": "b2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "मी २०१९ पासून हाच फोन वापरतोय.",
+     "quote": "मी इतका छान चहा कधीच प्यायलो नाहीये.",
      "quoteMr": true,
      "parts": [
-      "the same phone",
-      "I",
-      "have been using",
-      "since 2019"
+      "never",
+      "I’ve",
+      "good tea",
+      "had",
+      "such"
      ],
      "accepted": [
-      "I have been using the same phone since 2019.",
-      "Since 2019, I have been using the same phone."
+      "I’ve never had such good tea."
      ],
-     "reason": "2019 is **a point**: “since”. And you still use it: “have been using”."
+     "reason": "“Never” covers your life **up to now**. In English, you “have” tea."
     },
     {
      "id": "b3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "We haven’t met since five years.",
+     "quote": "How many times did you read this book so far?",
      "accepted": [
-      "We haven’t met for five years.",
-      "We have not met for five years.",
-      "We haven’t met in five years."
+      "How many times have you read this book so far?"
      ],
-     "reason": "Five years is **a length**, so **“for”**. You’ll hear “in five years” too."
+     "reason": "“So far” means **up to now**, so it’s “have you read”."
     },
     {
      "id": "b4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "आजी चाळीस वर्षांपासून या घरात राहतेय.",
+     "quote": "तू कधी विमानात बसलायस का?",
      "quoteMr": true,
      "accepted": [
-      "Grandmother has been living in this house for forty years.",
-      "Grandmother has been living in this house for 40 years.",
-      "Grandmother has lived in this house for forty years.",
-      "Grandmother has lived in this house for 40 years.",
-      "Grandma has been living in this house for forty years.",
-      "Grandma has been living in this house for 40 years.",
-      "Grandma has lived in this house for forty years.",
-      "Grandma has lived in this house for 40 years.",
-      "My grandmother has been living in this house for forty years.",
-      "My grandmother has been living in this house for 40 years.",
-      "My grandmother has lived in this house for forty years.",
-      "My grandmother has lived in this house for 40 years.",
-      "My grandma has been living in this house for forty years.",
-      "My grandma has been living in this house for 40 years.",
-      "My grandma has lived in this house for forty years.",
-      "My grandma has lived in this house for 40 years.",
-      "Aaji has been living in this house for forty years.",
-      "Aaji has been living in this house for 40 years.",
-      "Aaji has lived in this house for forty years.",
-      "Aaji has lived in this house for 40 years.",
-      "Granny has been living in this house for forty years.",
-      "Granny has been living in this house for 40 years.",
-      "Granny has lived in this house for forty years.",
-      "Granny has lived in this house for 40 years.",
-      "Our grandmother has been living in this house for forty years.",
-      "Our grandmother has been living in this house for 40 years.",
-      "Our grandmother has lived in this house for forty years.",
-      "Our grandmother has lived in this house for 40 years."
+      "Have you ever been on a plane?",
+      "Have you ever been in a plane?",
+      "Have you ever flown?",
+      "Have you ever flown in a plane?",
+      "Have you ever travelled by plane?",
+      "Have you ever travelled by air?",
+      "Have you ever been on an aeroplane?",
+      "Have you ever been on a flight?",
+      "Have you ever taken a flight?",
+      "Have you ever sat in a plane?"
      ],
-     "reason": "Forty years is **a length**: “for”. And she still lives there: **“has been living”** or “has lived”."
+     "reason": "कधी means “at any time up to now”: **“have you ever”**."
     }
    ],
    "model": {
-    "mr": "मी मीराला शाळेपासून ओळखतो.",
-    "en": "I have known Meera since school."
+    "mr": "मी दोनदा गोव्याला गेलोय.",
+    "en": "I have been to Goa twice."
    },
    "understand": {
     "loom": {
      "mr": [
       "मी",
-      "मीराला",
-      "शाळेपासून",
-      "ओळखतो"
+      "दोनदा",
+      "गोव्याला",
+      "गेलोय"
      ],
      "en": [
       "I",
-      "have known",
-      "Meera",
-      "since school"
+      "have been",
+      "to Goa",
+      "twice"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत “गेलोय” दोन्हीला चालतं: जाऊन परत आलो तरी, आणि अजून तिथेच असलो तरी. इंग्रजीत **दोन वेगळे शब्द** आहेत: **“been”** म्हणजे जाऊन आलो, **“gone”** म्हणजे अजून तिथेच.",
+    "en": "Use “have” for your life **up to now**: what you’ve seen and tried, and how many times. You don’t name the day. For a place, **“been”** means that you went and came back, and **“gone”** means that the person is still there."
+   },
+   "takeaway": [
+    "Up to now, with no day? Have been, have seen. Came back: been. Still there: gone.",
+    "आत्तापर्यंत, दिवस न सांगता? have been, have seen. जाऊन आलो: been. अजून तिथेच: gone."
+   ]
+  },
+  {
+   "id": "when",
+   "menu": "When you name the time",
+   "title": "You name the time: past simple again",
+   "titleMr": "वेळ सांगितली: पुन्हा साधा भूतकाळ",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "I have met him last week.",
+     "right": "I met him last week.",
+     "why": "“Last week” is **finished**, so there’s **no “have”**.",
+     "mr": "मी त्याला गेल्या आठवड्यात भेटलो."
+    },
+    {
+     "wrong": "When have you joined the college?",
+     "right": "When did you join the college?",
+     "why": "“When” asks for **a time**, so use **“did”**.",
+     "mr": "तू कॉलेजला कधी प्रवेश घेतलास?"
+    },
+    {
+     "wrong": "I have completed my degree in 2022.",
+     "right": "I completed my degree in 2022.",
+     "why": "Many CVs say this. The year is **a finished time**, so it’s **“completed”**.",
+     "mr": "मी २०२२ मध्ये पदवी पूर्ण केली.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I bought this phone last year.",
+     "mr": "मी हा फोन गेल्या वर्षी घेतला."
+    },
+    {
+     "en": "I bought this phone last year, and I’ve already dropped it four times.",
+     "add": "and I’ve already dropped it four times",
+     "note": "No day here, only a number **up to now**, so “have dropped”.",
+     "mr": "मी हा फोन गेल्या वर्षी घेतला, आणि तो आत्तापर्यंत चार वेळा पाडलाय."
+    },
+    {
+     "en": "I bought this phone last year, and I’ve already dropped it four times, but it still works.",
+     "add": "but it still works",
+     "note": "True every day, so the **present simple**. Three tenses in one sentence, each with its own job.",
+     "mr": "मी हा फोन गेल्या वर्षी घेतला, आणि तो आत्तापर्यंत चार वेळा पाडलाय, पण तो अजूनही चालतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "Someone asks when you moved to Pune. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I’ve moved here two years ago.",
+       "reason": "“Ago” and **“have” don’t go together**."
+      },
+      {
+       "text": "I’m moving here two years ago.",
+       "reason": "“Am moving” is for **now or later**, not for the past."
+      },
+      {
+       "text": "I moved here two years ago.",
+       "reason": "“Two years ago” is **a finished time**: “moved”."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "त्यांनी गेल्या महिन्यात दुकान उघडलं.",
+     "quoteMr": true,
+     "parts": [
+      "the shop",
+      "opened",
+      "last month",
+      "they"
+     ],
+     "accepted": [
+      "They opened the shop last month.",
+      "Last month, they opened the shop."
+     ],
+     "reason": "“Last month” is **finished**, so it’s “opened”."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We have seen that film on Sunday.",
+     "accepted": [
+      "We saw that film on Sunday.",
+      "On Sunday, we saw that film."
+     ],
+     "reason": "“On Sunday” names **a finished time**: **“saw”**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी तिकिटं काढलीयेत. काल रात्रीच काढली.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ve booked the tickets. I booked them last night.",
+      "I’ve booked the tickets. I bought them last night.",
+      "I’ve booked the tickets. I got them last night.",
+      "I’ve bought the tickets. I booked them last night.",
+      "I’ve bought the tickets. I bought them last night.",
+      "I’ve bought the tickets. I got them last night.",
+      "I’ve got the tickets. I booked them last night.",
+      "I’ve got the tickets. I bought them last night.",
+      "I’ve got the tickets. I got them last night.",
+      "I’ve booked the tickets. I booked them yesterday night.",
+      "I’ve booked the tickets. I bought them yesterday night.",
+      "I’ve booked the tickets. I got them yesterday night.",
+      "I’ve bought the tickets. I booked them yesterday night.",
+      "I’ve bought the tickets. I bought them yesterday night.",
+      "I’ve bought the tickets. I got them yesterday night.",
+      "I’ve got the tickets. I booked them yesterday night.",
+      "I’ve got the tickets. I bought them yesterday night.",
+      "I’ve got the tickets. I got them yesterday night."
+     ],
+     "reason": "First the news, with **“have”**. Then the time, with the **past simple**."
+    }
+   ],
+   "model": {
+    "mr": "मी हा फोन गेल्या वर्षी घेतला.",
+    "en": "I bought this phone last year."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "हा फोन",
+      "गेल्या वर्षी",
+      "घेतला"
+     ],
+     "en": [
+      "I",
+      "bought",
+      "this phone",
+      "last year"
      ],
      "pairs": [
       [
@@ -406,119 +583,120 @@
       ],
       [
        2,
-       3,
-       "key"
+       3
       ],
       [
        3,
-       1
+       1,
+       "key"
       ]
      ],
-     "pick": 3
+     "pick": 1
     },
-    "mr": "-पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. इंग्रजीत त्यासाठी दोन वेगळे शब्द आहेत: “since school”, “for ten years”.",
-    "en": "Ask yourself: is it **a point or a length**? A point on the calendar takes **“since”**: since 2019, since Monday, since I was ten. A length of time takes **“for”**: for a week, for ages."
+    "mr": "“गेल्या वर्षी” ही **संपलेली वेळ** आहे. मराठीत तिच्यासोबत “घेतला” आणि “घेतलाय” दोन्ही चालतं. इंग्रजीत **फक्त पहिलं** चालतं: bought.",
+    "en": "First the news, with “have”: I’ve bought a phone. When you name **a finished time**, change to the past simple: I bought it in May. “When” in a question does the same: **when did you buy it?**"
    },
    "takeaway": [
-    "The start: since Monday. The length: for two days.",
-    "सुरुवात सांगितली: since Monday. कालावधी सांगितला: for two days."
+    "No time? “I’ve bought it.” A finished time? “I bought it last year.”",
+    "वेळ नाही? I’ve bought it. संपलेली वेळ सांगितली? I bought it last year."
    ]
   }
  ],
  "read": {
-  "menu": "Story: the new neighbour",
-  "title": "The new neighbour",
-  "art": "cake",
-  "lead": "Everyone in the lane has been there for a long time. Some of them mention it.",
+  "menu": "Story: have you seen it?",
+  "title": "Have you seen it?",
+  "art": "envelope",
+  "lead": "An email, a small word, and a long evening at the office.",
   "story": [
-   "Neha moved into the old lane in March. On her first evening, she met Mr Joshi, who was watering his plants. “New?” he asked. “Yes,” said Neha. “And you? How long have you been living here?”",
-   "“Since 1974,” said Mr Joshi, and he stood a little straighter. “I’ve been watering this tree since it was this small.” He held up one finger.",
-   "Neha was impressed. She told Mrs Patil about it the next morning. “1974?” said Mrs Patil. “We’ve been here since 1971. He’s new.”",
-   "For the next month, Neha heard about it from everyone. The milkman had been coming since 1980. The tailor had been cutting trousers in the same shop for thirty-five years, and his scissors were older than Neha.",
-   "In June, a young couple moved into the flat upstairs. They had two suitcases and one plant, and they looked a little lost. “Have you been living here long?” the woman asked.",
-   "Neha looked at the lane. She thought about Mr Joshi, Mrs Patil and the scissors. She stood a little straighter. “Since March,” she said."
+   "At ten in the morning, Omkar got an email from his manager: “Have you sent the file to the client?” He hadn’t. But it was only ten o’clock, so he wrote, “I’m sending it now,” and went to get some coffee.",
+   "He met Sagar at the coffee machine, and they talked about cricket. Then there was a meeting. Then it was somebody’s birthday, and there was cake.",
+   "At four, another email came. “The client has called twice. Have you sent the file?” Omkar opened his laptop and sent it at once. He took a deep breath. “I’ve sent it,” he wrote.",
+   "His manager replied in one minute. “Great. When did you send it?”",
+   "It was a short question, and every word was correct. Omkar looked at it for a long time. “I have sent it recently,” he wrote.",
+   "“How recently?”",
+   "Omkar looked at the clock. “Before your last email,” he typed. Then he deleted it. “After your last email,” he typed. “But before this one.”"
   ],
   "gloss": [
    [
-    "moved into the old lane",
-    "जुन्या गल्लीत रहायला आली"
+    "He hadn’t",
+    "त्याने पाठवली नव्हती"
    ],
    [
-    "He held up one finger",
-    "त्याने एक बोट वर केलं"
+    "at once",
+    "लगेच"
    ],
    [
-    "Neha was impressed",
-    "नेहावर छाप पडली"
+    "recently",
+    "अलीकडेच, नुकतंच"
    ],
    [
-    "they looked a little lost",
-    "ते थोडे गोंधळलेले दिसत होते"
+    "he deleted it",
+    "त्याने ते खोडलं"
    ]
   ],
   "ask": [
    {
     "id": "d1",
     "type": "choose",
-    "ask": "Why does Mrs Patil call Mr Joshi “new”?",
-    "correct": 2,
+    "ask": "At ten, what was true?",
+    "correct": 0,
     "options": [
      {
-      "text": "He waters the plants every evening.",
-      "reason": "That’s true, but it **isn’t the reason**."
+      "text": "The file was still with Omkar.",
+      "reason": "“He **hadn’t**“ means that he hadn’t sent it."
      },
      {
-      "text": "He moved in with Neha in March.",
-      "reason": "**Neha** moved in in March. He came in 1974."
+      "text": "The client already had the file.",
+      "reason": "Then the client **wouldn’t have called twice**."
      },
      {
-      "text": "She came to the lane before him.",
-      "reason": "She has been there **since 1971**. He came **three years later**."
+      "text": "Omkar was sending the file.",
+      "reason": "He **said so**, but he went to get coffee."
      }
     ]
    },
    {
     "id": "d2",
     "type": "choose",
-    "ask": "Which one is a length of time?",
-    "correct": 0,
+    "ask": "Why was “When did you send it?” harder than “Have you sent it?”",
+    "correct": 1,
     "options": [
      {
-      "text": "thirty-five years",
-      "reason": "How long? **For thirty-five years**."
+      "text": "It asks about a different file.",
+      "reason": "It’s **the same file**."
      },
      {
-      "text": "1980",
-      "reason": "That’s **a point**: since 1980."
+      "text": "It asks for the exact time.",
+      "reason": "“When did” wants **a finished time**. “Have you” only asks about the result."
      },
      {
-      "text": "March",
-      "reason": "That’s **a point** too: since March."
+      "text": "It has a grammar mistake in it.",
+      "reason": "The story says that **every word was correct**."
      }
     ]
    },
    {
     "id": "d3",
     "type": "choose",
-    "ask": "Why does Neha stand “a little straighter” at the end?",
-    "correct": 0,
+    "ask": "What did Omkar’s last answer tell his manager?",
+    "correct": 1,
     "options": [
      {
-      "text": "She feels like one of the old neighbours.",
-      "reason": "She does **just what Mr Joshi did**, after only three months."
+      "text": "He sent it at ten in the morning.",
+      "reason": "At ten, he **went to get coffee**."
      },
      {
-      "text": "She has lived there for many years.",
-      "reason": "She came in March, and **now it’s June**."
+      "text": "He sent it only after being asked again.",
+      "reason": "“After your last email” says so, **politely but clearly**."
      },
      {
-      "text": "She is taller than the young woman.",
-      "reason": "The story **doesn’t compare** them."
+      "text": "He hasn’t sent it at all.",
+      "reason": "He has. He sent it **at four**."
      }
     ]
    }
   ],
-  "jokeMr": "श्री. जोशी “Since 1974” म्हणताना ताठ उभे राहतात. शेवटी नेहाही **तसंच करते, पण म्हणते, “Since March”**! फक्त तीन महिने झालेत. वाक्य तेच, अभिमान तोच, **फक्त आकडा छोटा**. त्यातच गंमत आहे."
+  "jokeMr": "“I’ve sent it” म्हटलं, की **कधी ते सांगावं लागत नाही**. म्हणून ओमकारने तेच लिहिलं. पण मॅनेजरने “When did you send it?” विचारलं, आणि **वेळ सांगणं भाग पडलं**. शेवटी त्याने घड्याळातली वेळ न सांगता ईमेलच्या आधी आणि नंतर अशी वेळ सांगितली!"
  },
  "words": {
   "menu": "Eight word partners",
@@ -527,68 +705,68 @@
   "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
   "list": [
    {
-    "en": "move into a flat",
-    "mr": "फ्लॅटमध्ये रहायला जाणं",
-    "pair": "रहायला जाणं is “move into”. You “move out of” the old one.",
+    "en": "reply in one minute",
+    "mr": "एका मिनिटात उत्तर देणं",
+    "pair": "-त is “in”: the reply takes one minute or less. “After one minute” means that nothing happens before that.",
     "place": "the lesson",
-    "seen": "moved into the flat",
-    "example": "They moved into a bigger flat."
+    "seen": "replied in one minute",
+    "example": "She replied in five minutes."
    },
    {
-    "en": "water the plants",
-    "mr": "झाडांना पाणी घालणं",
-    "pair": "In English, “water” can be the action too: you water the plants.",
+    "en": "get an email",
+    "mr": "ईमेल येणं",
+    "pair": "In Marathi, the email comes to you: ईमेल आला. In English, you usually get it.",
     "place": "the lesson",
-    "seen": "watering his plants",
-    "example": "Could you water the plants while I’m away?"
+    "seen": "got an email",
+    "example": "Did you get my email?"
    },
    {
-    "en": "the next morning",
-    "mr": "दुसऱ्या दिवशी सकाळी",
-    "pair": "दुसरा is “second”, but for time English says “next”.",
+    "en": "call twice",
+    "mr": "दोनदा फोन करणं",
+    "pair": "दोनदा is one word, and so is “twice”. For three or more, say “three times”.",
     "place": "the lesson",
-    "seen": "the next morning",
-    "example": "We left the next morning."
+    "seen": "has called twice",
+    "example": "I’ve called him twice today."
    },
    {
-    "en": "hear about something",
-    "mr": "-बद्दल ऐकणं, कळणं",
-    "pair": "मला कळलं often becomes “I heard about it”.",
+    "en": "at once",
+    "mr": "लगेच",
+    "pair": "“At once” is लगेच. “All at once” means all together, or suddenly.",
     "place": "the lesson",
-    "seen": "heard about it",
-    "example": "I heard about your new job."
+    "seen": "at once",
+    "example": "Please come at once."
    },
    {
-    "en": "hold up a finger",
-    "mr": "बोट वर करणं",
-    "pair": "“Hold up” means to raise something and keep it there, so that people can see.",
+    "en": "get some coffee",
+    "mr": "कॉफी आणणं",
+    "pair": "“Get” is आणणं here. “Some” makes it easy and friendly.",
     "place": "the lesson",
-    "seen": "held up one finger",
-    "example": "She held up her ticket."
+    "seen": "get some coffee",
+    "example": "Shall I get some water?"
    },
    {
-    "en": "look lost",
-    "mr": "गोंधळलेला दिसणं",
-    "pair": "दिसतो is “looks”, with no “is”: he looks lost.",
+    "en": "talk about cricket",
+    "mr": "क्रिकेटबद्दल बोलणं",
+    "pair": "-बद्दल is “about”. But “discuss” takes no “about”: we discussed cricket.",
     "place": "the lesson",
-    "seen": "they looked a little lost",
-    "example": "You look tired."
+    "seen": "talked about cricket",
+    "example": "We talked about the trip."
    },
    {
-    "en": "older than",
-    "mr": "पेक्षा जुना, मोठा",
-    "pair": "-पेक्षा is “than”. It comes after “older”, not before.",
+    "en": "look at the clock",
+    "mr": "घड्याळ बघणं",
+    "pair": "In Marathi, you see the clock. In English, you look at it.",
     "place": "the lesson",
-    "seen": "older than Neha",
-    "example": "This house is older than my father."
+    "seen": "looked at the clock",
+    "example": "He kept looking at the clock."
    },
    {
-    "en": "be impressed",
-    "mr": "छाप पडणं, कौतुक वाटणं",
-    "pair": "In Marathi, a छाप falls on you. In English, you are impressed.",
+    "en": "a short question",
+    "mr": "छोटा प्रश्न",
+    "pair": "छोटा has two words in English. A question or a visit is short. A room or a bag is small.",
     "place": "the lesson",
-    "seen": "Neha was impressed",
-    "example": "The whole team was impressed."
+    "seen": "a short question",
+    "example": "It was a short visit."
    }
   ],
   "ask": [
@@ -596,35 +774,43 @@
     "id": "w1",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "ती खूप थकलेली दिसतेय.",
+    "quote": "मला अजून तिचा ईमेल आलेला नाही.",
     "quoteMr": true,
     "accepted": [
-     "She looks very tired.",
-     "She looks really tired.",
-     "She looks so tired.",
-     "She’s looking very tired.",
-     "She’s looking really tired.",
-     "She’s looking so tired."
+     "I haven’t got her email yet.",
+     "I haven’t received her email yet.",
+     "I haven’t had her email yet.",
+     "I still haven’t got her email.",
+     "I still haven’t received her email.",
+     "I haven’t yet got her email.",
+     "I haven’t yet received her email.",
+     "I haven’t got an email from her yet.",
+     "I haven’t got any email from her yet.",
+     "I haven’t received an email from her yet.",
+     "I haven’t received any email from her yet.",
+     "I haven’t had an email from her yet.",
+     "I haven’t had any email from her yet.",
+     "I haven’t gotten her email yet."
     ],
-    "reason": "दिसणं is **“look”**. “She looks tired” is the most common, even for now."
+    "reason": "ईमेल येणं is **“get an email”**. अजून नाही is “not yet”."
    },
    {
     "id": "w2",
     "type": "choose",
-    "ask": "You’re going on holiday, and your plants need water. What do you ask your neighbour?",
-    "correct": 0,
+    "ask": "Which sentence is correct?",
+    "correct": 1,
     "options": [
      {
-      "text": "Could you water my plants?",
-      "reason": "“Water” is **the action** here."
+      "text": "I’ve seen this film thrice time.",
+      "reason": "“Thrice” is an old word, and it doesn’t take **“time”**."
      },
      {
-      "text": "Could you put water my plants?",
-      "reason": "This needs **“water” alone**, or “give my plants some water”."
+      "text": "I’ve seen this film three times.",
+      "reason": "“Twice” is for two. For three or more, **“three times”**."
      },
      {
-      "text": "Could you pour my plants?",
-      "reason": "You pour **water**, not plants."
+      "text": "I’ve seen this film three time.",
+      "reason": "More than one: **“times”**."
      }
     ]
    },
@@ -632,89 +818,88 @@
     "id": "w3",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "आम्ही दुसऱ्या दिवशी सकाळी निघालो.",
+    "quote": "आम्ही मीटिंगबद्दल बोललो.",
     "quoteMr": true,
     "parts": [
-     "left",
+     "talked",
      "we",
-     "the next",
-     "morning"
+     "about",
+     "the meeting"
     ],
     "accepted": [
-     "We left the next morning.",
-     "The next morning, we left."
+     "We talked about the meeting."
     ],
-    "reason": "दुसऱ्या दिवशी is **“the next”** day."
+    "reason": "-बद्दल is **“about”**."
    }
   ]
  },
  "write": {
   "menu": "Your own words",
-  "title": "How long have you been doing it?",
-  "art": "flag",
-  "lead": "People ask this at interviews, at weddings and in the lift. Have two good answers ready.",
+  "title": "What’s done, and when",
+  "art": "clip",
+  "lead": "This is the sentence that every manager, guide and parent asks for: what have you done, and when did you do it?",
   "versions": [
    {
     "name": "College",
-    "task": "Write one sentence with “since” and one with “for”: about a place, a hobby or a friend. Both things are still true today.",
+    "task": "Write two sentences about your week. In the first, say what you’ve done, with no time. In the second, say when you did one part of it.",
     "model": [
-     "I’ve been playing the tabla since I was eight, and my neighbours have been very patient.",
-     "I’ve known my best friend for eleven years."
+     "I’ve finished the first chapter of my project.",
+     "I showed it to my guide on Tuesday, and she liked the graphs."
     ]
    },
    {
     "name": "Work",
-    "task": "Write one sentence with “since” and one with “for”: about a job, a skill or a colleague. Both things are still true today.",
+    "task": "Write two sentences about your week. In the first, say what you’ve done, with no time. In the second, say when you did one part of it.",
     "model": [
-     "I’ve been working with this team since August.",
-     "I’ve been trying to clear my inbox for three weeks."
+     "I’ve updated the price list and sent it to the team.",
+     "I checked the figures with Meera on Thursday."
     ]
    }
   ],
   "plan": [
    [
-    "अजून चालू आहे ना? have been + -ing.",
-    "Is it still going on? “I’ve been” and “-ing”."
+    "परिणाम आत्ता महत्त्वाचा: have.",
+    "The result, with no time: “I’ve finished”, “I’ve sent”."
    ],
    [
-    "सुरुवात: since. कालावधी: for.",
-    "A starting point takes “since”. A length takes “for”."
+    "वेळ सांगताना: साधा भूतकाळ.",
+    "The time: “on Tuesday”, “yesterday”, with the simple past."
    ]
   ],
   "checks": [
-   "Both sentences have “have” or “has”.",
-   "“Since” is followed by a point: a day, a year or an event.",
-   "“For” is followed by a length: days, months or years."
+   "The sentence with “have” doesn’t name a finished time.",
+   "The sentence with a time has no “have”.",
+   "After “have”, you’ve used the third form: “done”, “gone”, “written”."
   ]
  },
  "speak": {
   "menu": "Say it aloud",
-  "title": "How long have you lived here?",
+  "title": "Is it done?",
   "art": "mic",
-  "lead": "It’s June. You moved in at the start of March. Give a short answer, then add a detail that keeps the conversation going.",
+  "lead": "Your mother rings to ask about the electricity bill. Tell her that it’s done, and then tell her when.",
   "plan": [
    [
-    "मार्चपासून",
-    "Start with the month."
+    "झालं का?",
+    "First, the result, with no time."
    ],
    [
-    "तीन महिन्यांपासून",
-    "Try again with the length of time."
+    "कधी?",
+    "Then the day."
    ]
   ],
   "checks": [
-   "Did you use “since” with a starting point and “for” with a length of time?",
-   "Could your neighbour easily reply to your last sentence?"
+   "Did you leave the time out of the “have” sentence?",
+   "Did you change to the simple past for Monday?"
   ],
   "plain": [
-   "In the lift",
-   "Since March. What about you?"
+   "Straight answer",
+   "Yes, I’ve paid it. I paid it on Monday."
   ],
   "polished": [
-   "Over a cup of tea",
-   "We’ve been here for three months, and I’m still finding new places to eat."
+   "Good news first",
+   "I’ve paid it, Aai, and I’ve put the receipt in the blue file. I did it on Monday, before the queue got long."
   ],
-  "mr": "प्रश्नात “lived here” आलंय, त्यामुळे उत्तरात नुसतं “Since March” पुरेसं आहे. गप्पा पुढे न्यायच्या तर एखादी आठवण सांगा किंवा समोरच्यालाही विचारा."
+  "mr": "आधी निकाल: “I’ve paid it”. मग वेळ आली, की साधा भूतकाळ: “on Monday”. याच क्रमाने प्रश्न आणि काळजी दोन्ही संपतात."
  },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
@@ -722,103 +907,106 @@
    "id": "t1",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "She is teaching here since 2015.",
+   "quote": "I have spoken to her yesterday.",
    "accepted": [
-    "She has been teaching here since 2015.",
-    "She’s been teaching here since 2015.",
-    "She has taught here since 2015."
+    "I spoke to her yesterday.",
+    "I talked to her yesterday.",
+    "I spoke with her yesterday.",
+    "Yesterday, I spoke to her."
    ],
-   "reason": "She started in 2015 and **still teaches**: “has been teaching”."
+   "reason": "“Yesterday” is **finished**: “spoke”."
   },
   {
    "id": "t2",
-   "type": "choose",
-   "ask": "How long is one semester? You began in July, and now it’s September. What do you say?",
-   "correct": 2,
-   "options": [
-    {
-     "text": "I’m studying here for two months.",
-     "reason": "This doesn’t cover **the time from July until now**."
-    },
-    {
-     "text": "I’ve been studying here since two months.",
-     "reason": "“Since” needs **a point**: since July."
-    },
-    {
-     "text": "I’ve been studying here for two months.",
-     "reason": "Two months is **a length**, and you’re still there."
-    }
-   ]
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तू कधी गोव्याला गेलायस का?",
+   "quoteMr": true,
+   "accepted": [
+    "Have you ever been to Goa?",
+    "Have you ever gone to Goa?",
+    "Have you ever visited Goa?",
+    "Have you been to Goa?"
+   ],
+   "reason": "कधी here means “at any time in your life”, so **“have you ever”**. “Been to” means that you went and came back."
   },
   {
    "id": "t3",
-   "type": "type",
-   "ask": "Say this in English",
-   "quote": "पाऊस सकाळपासून पडतोय.",
-   "quoteMr": true,
-   "accepted": [
-    "It’s been raining since this morning.",
-    "It’s been raining since morning.",
-    "It’s been raining since the morning.",
-    "It has been raining since this morning.",
-    "It has been raining since morning.",
-    "It has been raining since the morning.",
-    "It has rained since this morning.",
-    "It has rained since morning.",
-    "It’s been raining all morning."
-   ],
-   "reason": "It started in the morning and **hasn’t stopped**. And from lesson 2, the sentence starts with **“it”**."
+   "type": "choose",
+   "ask": "You’re in a hurry, but your colleague can’t start without the key. What do you tell her?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I’ve left the key with Aisha.",
+     "reason": "The result matters **now: the key is there**."
+    },
+    {
+     "text": "I’ve leave the key with Aisha.",
+     "reason": "After “I’ve”, use **the third form: “left”**."
+    },
+    {
+     "text": "I’m leaving the key with Aisha.",
+     "reason": "This says that you’re doing it **now or later**."
+    }
+   ]
   },
   {
    "id": "t4",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "I have finished the book last night.",
+   "quote": "I am having two exams next week.",
    "accepted": [
-    "I finished the book last night.",
-    "Last night, I finished the book."
+    "I have two exams next week.",
+    "Next week, I have two exams."
    ],
-   "reason": "From lesson 7: “last night” is **finished**, so no “have”."
+   "reason": "From lesson 6: exams are **something you have**."
   },
   {
    "id": "t5",
    "type": "arrange",
    "ask": "Put this in English",
-   "quote": "तिच्याकडे माझी चावी आहे.",
+   "quote": "मुंबईला जायला तीन तास लागले.",
    "quoteMr": true,
    "parts": [
-    "my",
-    "has",
-    "she",
-    "key"
+    "to get",
+    "three hours",
+    "it took",
+    "to Mumbai"
    ],
    "accepted": [
-    "She has my key."
+    "It took three hours to get to Mumbai."
    ],
-   "reason": "From lesson 6: तिच्याकडे आहे is **“she has”**."
+   "reason": "From lesson 2: लागले starts with **“it”**. The time is finished, so “took”."
   }
  ],
  "revision": {
   "recall": [
    {
     "id": "r1",
-    "idea": "still",
-    "ask": "आम्ही तीन वर्षांपासून पुण्यात राहतोय. Which small English word is missing in “We have living in Pune”?",
-    "answer": "“Been”: We have been living in Pune for three years.",
-    "mr": "आधी सुरू, अजून चालू: have been living."
+    "idea": "when",
+    "ask": "मी हा फोन गेल्या वर्षी घेतला. Why can’t you say “I have bought it last year”?",
+    "answer": "“Last year” names a finished time. So: I bought it last year.",
+    "mr": "वेळ सांगितली, की साधा भूतकाळ."
    },
    {
     "id": "r2",
-    "idea": "sincefor",
-    "ask": "When does -पासून become “since”, and when does it become “for”?",
-    "answer": "“Since” for a starting point: since Monday. “For” for a length: for two days.",
-    "mr": "सोमवारपासून: since. दोन दिवसांपासून: for."
+    "idea": "result",
+    "ask": "Which English word does the work of आहे in पाठवला आहे? When do you use it?",
+    "answer": "“Have”. When you don’t say when, and the result matters now: I have sent the report.",
+    "mr": "वेळ नाही, परिणाम आत्ता: have."
    },
    {
     "id": "r3",
+    "idea": "ever",
+    "ask": "“He has been to Dubai” and “He has gone to Dubai.” Who is still in Dubai?",
+    "answer": "The second one. “Been” went and came back. “Gone” is still there.",
+    "mr": "जाऊन आला: been. अजून तिथेच: gone."
+   },
+   {
+    "id": "r4",
     "idea": "words",
-    "ask": "Which word partners say झाडांना पाणी घालणं, दुसऱ्या दिवशी सकाळी and रहायला जाणं? Use each in a sentence of your own.",
-    "answer": "Water the plants, the next morning and move into. For example: “We moved into the flat at night. The next morning, my mother was already watering the plants.”",
+    "ask": "Which word partners say लगेच, ईमेल येणं and दोनदा फोन करणं? Use each in a sentence of your own.",
+    "answer": "At once, get an email and call twice. For example: “I got an email from the bank, so I called them at once. I called twice.”",
     "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
    }
   ],
@@ -827,42 +1015,76 @@
     "id": "f1",
     "type": "type",
     "ask": "Correct this sentence",
-    "quote": "How long do you know him?",
+    "quote": "My father has retired in 2020.",
     "accepted": [
-     "How long have you known him?"
+     "My father retired in 2020.",
+     "In 2020, my father retired."
     ],
-    "reason": "From the past until now: **“have you known”**. “Know” takes no “-ing”."
+    "reason": "“In 2020” is **a finished time**."
    },
    {
     "id": "f2",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "मी गेल्या आठवड्यापासून आजारी आहे.",
+    "quote": "आत्या आली आहे.",
     "quoteMr": true,
     "accepted": [
-     "I’ve been ill since last week.",
-     "I’ve been sick since last week.",
-     "I’ve been unwell since last week."
+     "My aunt has come.",
+     "My aunt has arrived.",
+     "My aunt is here.",
+     "My auntie has come.",
+     "My auntie has arrived.",
+     "My auntie is here.",
+     "My aunty has come.",
+     "My aunty has arrived.",
+     "My aunty is here.",
+     "Aunt has come.",
+     "Aunt has arrived.",
+     "Aunt is here.",
+     "Auntie has come.",
+     "Auntie has arrived.",
+     "Auntie is here.",
+     "Aunty has come.",
+     "Aunty has arrived.",
+     "Aunty is here.",
+     "My aunt’s here.",
+     "My aunt’s arrived.",
+     "My aunt’s come.",
+     "My auntie’s here.",
+     "My auntie’s arrived.",
+     "My auntie’s come.",
+     "My aunty’s here.",
+     "My aunty’s arrived.",
+     "My aunty’s come.",
+     "Aunt’s here.",
+     "Aunt’s arrived.",
+     "Aunt’s come.",
+     "Auntie’s here.",
+     "Auntie’s arrived.",
+     "Auntie’s come.",
+     "Aunty’s here.",
+     "Aunty’s arrived.",
+     "Aunty’s come."
     ],
-    "reason": "Last week is **the point where it began**: “since”."
+    "reason": "आली आहे: she’s **here now**, so “has come” or “has arrived”."
    },
    {
     "id": "f3",
     "type": "choose",
-    "ask": "Your friend is on the phone and won’t stop. What do you tell the others?",
-    "correct": 1,
+    "ask": "Your roommate can’t find the milk. You drank it this morning. What do you say?",
+    "correct": 0,
     "options": [
      {
-      "text": "He’s talking since an hour.",
-      "reason": "An hour is **a length**, and “is talking” doesn’t reach back."
+      "text": "Sorry, I finished it this morning.",
+      "reason": "“This morning” is **over**, so “finished”."
      },
      {
-      "text": "He’s been talking for an hour.",
-      "reason": "He started an hour ago, and it’s **still going on**."
+      "text": "Sorry, I’m finishing it this morning.",
+      "reason": "“I’m finishing” isn’t for **the past**."
      },
      {
-      "text": "He talked for an hour.",
-      "reason": "This says that he **has stopped**."
+      "text": "Sorry, I’ve finished it at eight this morning.",
+      "reason": "“At eight” names **a finished time**, so there’s no “have”."
      }
     ]
    },
@@ -870,18 +1092,29 @@
     "id": "f4",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "आम्ही वर्षानुवर्षं इथेच जेवतो.",
+    "quote": "तू जेवलास का?",
     "quoteMr": true,
     "parts": [
-     "for years",
-     "we’ve",
-     "here",
-     "been eating"
+     "lunch",
+     "have",
+     "had",
+     "you"
     ],
     "accepted": [
-     "We’ve been eating here for years."
+     "Have you had lunch?"
     ],
-    "reason": "वर्षानुवर्षं is **a length**: “for years”."
+    "reason": "No time, and it matters **now**: are you hungry? “Have” goes first."
+   },
+   {
+    "id": "f5",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We didn’t went to the wedding.",
+    "accepted": [
+     "We didn’t go to the wedding.",
+     "We did not go to the wedding."
+    ],
+    "reason": "From lesson 3: “didn’t” shows the past, so the action stays **“go”**."
    }
   ]
  }

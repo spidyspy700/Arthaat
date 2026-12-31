@@ -2,31 +2,47 @@
  "id": "2-7",
  "chapter": 2,
  "compareFirst": true,
- "title": "Telling a story",
- "titleMr": "गोष्ट सांगताना",
+ "title": "The future: four ways to say it",
+ "titleMr": "भविष्यकाळ",
  "goal": {
   "menu": "What you’ll learn",
-  "scene": "terrace",
-  "lead": "On the terrace in the evening, someone asks about your school days. You swam every day then, but not now. How would you say it?",
+  "scene": "busstand",
+  "tenses": [
+   [
+    "continuous",
+    "present"
+   ],
+   [
+    "simple",
+    "future"
+   ],
+   [
+    "continuous",
+    "future"
+   ],
+   [
+    "perfect",
+    "future"
+   ]
+  ],
+  "lead": "You’re at the bus stand with a friend whose hands are full of bags. Their phone rings. How would you offer to answer it?",
   "hook": {
-   "mr": "मी रोज पोहायला जायचो.",
+   "mr": "फोन वाजतोय. मी घेतो!",
    "options": [
-    "I was going swimming every day.",
-    "I used to go swimming every day."
+    "The phone’s ringing. I get it!",
+    "The phone’s ringing. I’ll get it!"
    ],
    "correct": 1,
    "loom": {
     "mr": [
+     "फोन वाजतोय",
      "मी",
-     "रोज",
-     "पोहायला",
-     "जायचो"
+     "घेतो"
     ],
     "en": [
-     "I",
-     "used to go",
-     "swimming",
-     "every day"
+     "The phone’s ringing",
+     "I’ll",
+     "get it"
     ],
     "pairs": [
      [
@@ -35,105 +51,122 @@
      ],
      [
       1,
-      3
+      1
      ],
      [
       2,
-      2
+      2,
+      "key"
      ],
      [
-      3,
+      2,
       1,
       "key"
      ]
     ],
     "pick": 1
    },
-   "why": "“जायचो” म्हणजे **पूर्वी सवय होती, आता नाही**. इंग्रजीत हे काम **“used to”** करतं. “I was going” म्हणजे त्या वेळी जात होतो, इतकंच."
+   "why": "मराठीत “घेतो” म्हटलं, की पुरेसं आहे. इंग्रजीत हे आत्ताच ठरवलं, हे **“I’ll” मुळे कळतं**. नुसतं “I get it” म्हणजे **“मला समजलं”**!"
   },
   "can": [
    {
-    "idea": "usedto",
-    "mark": "used to live",
-    "en": "True then, not now: “used to”",
-    "mr": "पूर्वी, आता नाही: “used to”"
+    "idea": "arranged",
+    "mark": "I’m going",
+    "en": "Already arranged: “I’m going”",
+    "mr": "आधीच ठरलेलं: “I’m going”"
    },
    {
-    "idea": "story",
-    "mark": "were having dinner",
-    "en": "Going on, when something happened",
-    "mr": "चालू होतं, तेवढ्यात काहीतरी झालं"
+    "idea": "goingto",
+    "mark": "going to learn",
+    "en": "You mean to, or you see it coming: “going to”",
+    "mr": "मनात ठरवलंय, किंवा खूण दिसतेय: “going to”"
+   },
+   {
+    "idea": "decided",
+    "mark": "I’ll help",
+    "en": "Decided right now: “I’ll”",
+    "mr": "आत्ताच ठरवलं: “I’ll”"
+   },
+   {
+    "idea": "later",
+    "mark": "be driving",
+    "en": "A moment in the future: “I’ll be driving”",
+    "mr": "त्या वेळी चालू असेल, की झालेलं असेल?"
    }
   ],
   "build": {
-   "en": "We were having dinner when the lights went out, and somebody screamed because a cat had jumped in through the window.",
-   "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं, कारण खिडकीतून मांजर आत आलं होतं."
+   "en": "At ten tomorrow, I’ll be driving, so please don’t ring me, but I’ll have arrived by noon.",
+   "mr": "उद्या दहाला मी गाडी चालवत असेन, म्हणून प्लीज फोन करू नका, पण बारापर्यंत मी पोहोचलेलो असेन."
   }
  },
  "ideas": [
   {
-   "id": "usedto",
-   "menu": "True then, not now",
-   "title": "True then, not now: “used to”",
-   "titleMr": "पूर्वी, आता नाही: “used to”",
-   "art": "flag",
+   "id": "arranged",
+   "menu": "Already arranged",
+   "title": "Already arranged: “I’m going”",
+   "titleMr": "आधीच ठरलेलं: “I’m going”",
+   "art": "ticket",
    "avoid": [
     {
-     "wrong": "I am used to play the flute as a child.",
-     "right": "I used to play the flute as a child.",
-     "why": "“Am used to” means that **you’re comfortable with it now**. For an old habit, there’s no “am”.",
-     "mr": "मी लहानपणी बासरी वाजवायचो."
+     "wrong": "I will going to Pune on Friday.",
+     "right": "I’m going to Pune on Friday.",
+     "why": "“Will” and “going” are **two different ways**. Don’t mix them.",
+     "mr": "मी शुक्रवारी पुण्याला जातोय."
     },
     {
-     "wrong": "She use to work in a bank.",
-     "right": "She used to work in a bank.",
-     "why": "In speech, the “d” disappears. In writing, **keep it: “used to”**.",
-     "mr": "ती पूर्वी बँकेत काम करायची."
+     "wrong": "What do you do tonight?",
+     "right": "What are you doing tonight?",
+     "why": "You’re asking about **a plan**, so “are you doing”.",
+     "mr": "आज रात्री काय करतोयस?"
     },
     {
-     "wrong": "I didn’t used to like tea.",
-     "right": "I didn’t use to like tea.",
-     "why": "After “didn’t”, the short form: **“use to”**. They sound the same, so even newspapers get this wrong.",
-     "mr": "मला पूर्वी चहा आवडायचा नाही.",
-     "fluent": true
+     "wrong": "I will be going to a wedding tomorrow, so I can’t come.",
+     "right": "I’m going to a wedding tomorrow, so I can’t come.",
+     "why": "It isn’t wrong, but it’s **longer than it needs to be**. “I’m going” is clear and natural.",
+     "mr": "मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही.",
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
     {
-     "en": "We used to live here.",
-     "mr": "पूर्वी आम्ही इथे राहायचो."
+     "en": "I’m going to Mumbai tomorrow.",
+     "mr": "मी उद्या मुंबईला जातोय."
     },
     {
-     "en": "We used to live here, and every summer my grandmother would tell us stories.",
-     "add": "and every summer my grandmother would tell us stories",
-     "note": "We’re already in the past, so **“would”** can carry on the habit, like सांगायची.",
-     "mr": "पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गोष्टी सांगायची."
+     "en": "I’m going to Mumbai tomorrow, and I’m meeting my cousin for lunch.",
+     "add": "and I’m meeting my cousin for lunch",
+     "note": "You’ve **fixed it with your cousin**, so “I’m meeting”.",
+     "mr": "मी उद्या मुंबईला जातोय, आणि बहिणीला जेवायला भेटतोय."
     },
     {
-     "en": "We used to live here, and every summer my grandmother would tell us stories on the terrace.",
-     "add": "on the terrace",
-     "note": "The place comes **last**. It gives your listener a picture.",
-     "mr": "पूर्वी आम्ही इथे राहायचो, आणि दर उन्हाळ्यात आजी आम्हाला गच्चीवर गोष्टी सांगायची."
+     "en": "I’m going to Mumbai tomorrow, and I’m meeting my cousin for lunch before my interview at three.",
+     "add": "before my interview at three",
+     "note": "The exact time comes **last**, as in lesson 1.",
+     "mr": "मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय."
     }
    ],
    "try": [
     {
      "id": "a1",
      "type": "choose",
-     "ask": "You had a dog when you were small. You don’t have one now. What do you say?",
+     "ask": "Your friend asks about Saturday. You’ve already bought the tickets for a play. What do you say?",
      "correct": 0,
      "options": [
       {
-       "text": "We used to have a dog.",
-       "reason": "It was true **then, and it isn’t now**."
+       "text": "I’m seeing a play on Saturday.",
+       "reason": "The tickets are bought, so it’s **arranged**."
       },
       {
-       "text": "We’re used to having a dog.",
-       "reason": "This says that you have one, and you’re **comfortable with it**."
+       "text": "I’ll seeing a play on Saturday.",
+       "reason": "After “I’ll” comes the **short form: “see”**. Don’t mix the two."
       },
       {
-       "text": "We would have a dog.",
-       "reason": "“Would” is for **repeated actions**. Having a dog is a fact, not an action."
+       "text": "I see a play on Saturday.",
+       "reason": "The short form is for **habits and timetables**."
       }
      ]
     },
@@ -141,102 +174,78 @@
      "id": "a2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "इथे पूर्वी एक मोठं झाड असायचं.",
+     "quote": "आम्ही पुढच्या महिन्यात नवीन घरात रहायला जातोय.",
      "quoteMr": true,
      "parts": [
-      "here",
-      "there",
-      "a big tree",
-      "used to be"
+      "next month",
+      "we’re",
+      "a new flat",
+      "moving into"
      ],
      "accepted": [
-      "There used to be a big tree here."
+      "We’re moving into a new flat next month.",
+      "Next month, we’re moving into a new flat."
      ],
-     "reason": "असायचं is **“used to be”**. And a new thing begins with “there”, as in lesson 2."
+     "reason": "It’s already **arranged**: “we’re moving into”."
     },
     {
      "id": "a3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "My father use to cycle to school.",
+     "quote": "Aisha is come for dinner tonight.",
      "accepted": [
-      "My father used to cycle to school.",
-      "My father would cycle to school."
+      "Aisha is coming for dinner tonight.",
+      "Tonight, Aisha is coming for dinner.",
+      "Aisha is coming to dinner tonight."
      ],
-     "reason": "The habit is over: **“used to”**, with the “d”."
+     "reason": "After “is”, the action takes **“-ing”**: “coming”."
     },
     {
      "id": "a4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "मी लहानपणी खूप भांडायचो.",
+     "quote": "मी सोमवारी डॉक्टरांना भेटतोय.",
      "quoteMr": true,
      "accepted": [
-      "I used to fight a lot as a child.",
-      "I used to fight a lot when I was a child.",
-      "I used to fight a lot when I was little.",
-      "I used to fight a lot when I was small.",
-      "I used to fight a lot when I was young.",
-      "I used to fight a lot in my childhood.",
-      "I used to argue a lot as a child.",
-      "I used to argue a lot when I was a child.",
-      "I used to argue a lot when I was little.",
-      "I used to argue a lot when I was small.",
-      "I used to argue a lot when I was young.",
-      "I used to argue a lot in my childhood.",
-      "I used to quarrel a lot as a child.",
-      "I used to quarrel a lot when I was a child.",
-      "I used to quarrel a lot when I was little.",
-      "I used to quarrel a lot when I was small.",
-      "I used to quarrel a lot when I was young.",
-      "I used to quarrel a lot in my childhood.",
-      "As a child, I used to fight a lot.",
-      "As a child, I used to argue a lot.",
-      "As a child, I used to quarrel a lot.",
-      "When I was a child, I used to fight a lot.",
-      "When I was a child, I used to argue a lot.",
-      "When I was a child, I used to quarrel a lot.",
-      "When I was little, I used to fight a lot.",
-      "When I was little, I used to argue a lot.",
-      "When I was little, I used to quarrel a lot.",
-      "When I was small, I used to fight a lot.",
-      "When I was small, I used to argue a lot.",
-      "When I was small, I used to quarrel a lot.",
-      "When I was young, I used to fight a lot.",
-      "When I was young, I used to argue a lot.",
-      "When I was young, I used to quarrel a lot.",
-      "In my childhood, I used to fight a lot.",
-      "In my childhood, I used to argue a lot.",
-      "In my childhood, I used to quarrel a lot."
+      "I’m seeing the doctor on Monday.",
+      "I’m meeting the doctor on Monday.",
+      "I’m visiting the doctor on Monday.",
+      "I’m going to see the doctor on Monday.",
+      "On Monday, I’m seeing the doctor.",
+      "On Monday, I’m meeting the doctor.",
+      "On Monday, I’m visiting the doctor.",
+      "On Monday, I’m going to see the doctor.",
+      "I’m going to the doctor on Monday."
      ],
-     "reason": "भांडायचो is an old habit: **“used to fight”**."
+     "reason": "You have an appointment, so it’s **arranged**: “I’m seeing”."
     }
    ],
    "model": {
-    "mr": "पूर्वी आम्ही इथे राहायचो.",
-    "en": "We used to live here."
+    "mr": "मी उद्या मुंबईला जातोय.",
+    "en": "I’m going to Mumbai tomorrow."
    },
    "understand": {
     "loom": {
      "mr": [
-      "पूर्वी",
-      "आम्ही",
-      "इथे",
-      "राहायचो"
+      "मी",
+      "उद्या",
+      "मुंबईला",
+      "जातोय"
      ],
      "en": [
-      "We",
-      "used to live",
-      "here"
+      "I’m",
+      "going",
+      "to Mumbai",
+      "tomorrow"
      ],
      "pairs": [
       [
        0,
-       1
+       0
       ],
       [
        1,
-       0
+       3
       ],
       [
        2,
@@ -250,81 +259,89 @@
      ],
      "pick": 1
     },
-    "mr": "राहायचो, जायचो, खेळायचो: मराठीत क्रियेचं रूपच सांगतं, की ही **जुनी सवय** आहे. इंग्रजीत त्यासाठी क्रियेच्या आधी वेगळे शब्द येतात: used to live. माणूस कोणीही असो, “used to” बदलत नाही.",
-    "en": "Use **“used to”** for an old habit or an old fact that has changed. Once your listener knows that you’re in the past, **“would”** can carry the habit on: she would tell us stories. For something that happened only once, use the simple past.",
+    "mr": "“उद्या जातोय” म्हणजे गोष्ट **आधीच ठरलेली आहे**: तिकीट काढलंय, कोणाला सांगितलंय. इंग्रजीतही तसंच: “I’m going tomorrow”. इथे मराठी आणि इंग्रजी **अगदी एकसारखं** चालतं.",
+    "en": "Use “am”, “is” or “are” with “-ing” and **a time in the future** when the thing is **already arranged**: I’m meeting her on Monday.",
     "also": [
-     "“I’m used to it” is a different thing: **I’m comfortable with it now**. “I’m used to the noise.”",
-     "“I’m used to it” वेगळं आहे. त्याचा अर्थ **मला त्याची सवय झालीये**."
+     "Timetables use the short form: the train **leaves at six** tomorrow. The railway decided it, not you.",
+     "वेळापत्रकासाठी साधं रूप: the train **leaves at six** tomorrow."
     ]
    },
    "takeaway": [
-    "An old habit that’s over? Used to, and the short form: used to live.",
-    "जुनी सवय, आता नाही? “used to” आणि साधं रूप: used to live."
+    "Already arranged? Say “I’m going”, even for tomorrow.",
+    "आधीच ठरलंय? उद्यासाठीही “I’m going”, जसं “जातोय”."
    ]
   },
   {
-   "id": "story",
-   "menu": "The scene, and the event",
-   "title": "Going on, when something happened",
-   "titleMr": "चालू होतं, तेवढ्यात काहीतरी झालं",
-   "art": "cards",
+   "id": "goingto",
+   "menu": "“Going to”",
+   "title": "You mean to, or you see it coming: “going to”",
+   "titleMr": "मनात ठरवलंय, किंवा खूण दिसतेय: “going to”",
+   "art": "bubble",
    "avoid": [
     {
-     "wrong": "When I walked home, I was seeing an old friend.",
-     "right": "When I was walking home, I saw an old friend.",
-     "why": "Walking is **the scene**. Seeing your friend is **the event**.",
-     "mr": "मी घरी चालत जात होतो, तेव्हा मला जुना मित्र दिसला."
+     "wrong": "I going to start a blog.",
+     "right": "I’m going to start a blog.",
+     "why": "“Going to” can’t stand alone. It needs **“am”, “is” or “are”**.",
+     "mr": "मी ब्लॉग सुरू करणार आहे."
     },
     {
-     "wrong": "It rained when I woke up, so I went back to sleep.",
-     "right": "It was raining when I woke up, so I went back to sleep.",
-     "why": "पडत होता: it had already begun, so **“was raining”**.",
-     "mr": "मी उठलो तेव्हा पाऊस पडत होता, म्हणून मी परत झोपलो."
+     "wrong": "Look at those clouds! It will rain.",
+     "right": "Look at those clouds! It’s going to rain.",
+     "why": "“Will” is what you believe. Here **you can see the sign**, so “going to” fits better.",
+     "mr": "ते ढग बघ! पाऊस पडणार आहे.",
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     },
     {
-     "wrong": "I was working there for two years, and then I left.",
-     "right": "I worked there for two years, and then I left.",
-     "why": "It’s **one finished piece** of your life, not a scene. On a CV, “worked” is stronger too.",
-     "mr": "मी तिथे दोन वर्षं काम केलं, आणि मग सोडलं.",
-     "fluent": true
+     "wrong": "Dear Ms Rao, I’m gonna be late tomorrow.",
+     "right": "Dear Ms Rao, I’m going to be late tomorrow.",
+     "why": "“Gonna” is how “going to” **sounds in fast speech**. In an email, write it in full.",
+     "mr": "मी उद्या उशिरा येणार आहे.",
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
     {
-     "en": "We were having dinner when the lights went out.",
-     "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले."
+     "en": "I’m going to learn to swim this year.",
+     "mr": "या वर्षी मी पोहायला शिकणार आहे."
     },
     {
-     "en": "We were having dinner when the lights went out, and somebody screamed.",
-     "add": "and somebody screamed",
-     "note": "**A second event**, so the simple past again.",
-     "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं."
+     "en": "I’m going to learn to swim this year, so I’ve bought some goggles.",
+     "add": "so I’ve bought some goggles",
+     "note": "The goggles are **here now**, so “have bought”, as in lesson 8.",
+     "mr": "या वर्षी मी पोहायला शिकणार आहे, म्हणून मी गॉगल घेतलाय."
     },
     {
-     "en": "We were having dinner when the lights went out, and somebody screamed because a cat had jumped in through the window.",
-     "add": "because a cat had jumped in through the window",
-     "note": "The cat came **before the scream**, so “had jumped”, as in lesson 9.",
-     "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले, आणि कोणीतरी किंचाळलं, कारण खिडकीतून मांजर आत आलं होतं."
+     "en": "I’m going to learn to swim this year, so I’ve bought some goggles, and tomorrow I’m going to look for a pool.",
+     "add": "and tomorrow I’m going to look for a pool",
+     "note": "**Another plan** in your mind: “going to look”.",
+     "mr": "या वर्षी मी पोहायला शिकणार आहे, म्हणून मी गॉगल घेतलाय, आणि उद्या मी तलाव शोधणार आहे."
     }
    ],
    "try": [
     {
      "id": "b1",
      "type": "choose",
-     "ask": "The phone rang in the middle of your bath. How do you tell it?",
-     "correct": 0,
+     "ask": "You’ve decided to give up sugar. How do you tell your family?",
+     "correct": 1,
      "options": [
       {
-       "text": "I was having a bath when the phone rang.",
-       "reason": "The bath is **the scene**, and the phone is **the event**."
+       "text": "I’m go to give up sugar.",
+       "reason": "It’s **“going to”**, never “go to”."
       },
       {
-       "text": "I had a bath when the phone was ringing.",
-       "reason": "This sounds as if the phone was **the reason for the bath**."
+       "text": "I’m going to give up sugar.",
+       "reason": "You’ve **already decided**, so “going to”."
       },
       {
-       "text": "I was having a bath when the phone was ringing.",
-       "reason": "Then nothing **happens**. The event needs “rang”."
+       "text": "I give up sugar every day.",
+       "reason": "This is **a habit**, and a sad one."
       }
      ]
     },
@@ -332,87 +349,295 @@
      "id": "b2",
      "type": "arrange",
      "ask": "Put this in English",
-     "quote": "ती वाचत होती, तेवढ्यात कोणीतरी दार वाजवलं.",
+     "quote": "सांभाळ! तो ग्लास पडणार आहे.",
      "quoteMr": true,
      "parts": [
-      "was reading",
-      "someone",
-      "when",
-      "knocked",
-      "she"
+      "That glass",
+      "going to",
+      "is",
+      "fall",
+      "careful"
      ],
      "accepted": [
-      "She was reading when someone knocked."
+      "Careful! That glass is going to fall."
      ],
-     "reason": "Reading is **the scene**, and the knock is **the event**."
+     "reason": "You can **see it coming**: “is going to fall”."
     },
     {
      "id": "b3",
      "type": "type",
      "ask": "Correct this sentence",
-     "quote": "I cut vegetables when I heard the news.",
+     "quote": "We are going to painting the kitchen next month.",
      "accepted": [
-      "I was cutting vegetables when I heard the news.",
-      "When I heard the news, I was cutting vegetables."
+      "We are going to paint the kitchen next month.",
+      "We’re going to paint the kitchen next month.",
+      "We’re painting the kitchen next month.",
+      "We are painting the kitchen next month."
      ],
-     "reason": "The cutting was **going on**: “was cutting”."
+     "reason": "After “going to”, the **short form: “paint”**."
     },
     {
      "id": "b4",
      "type": "type",
      "ask": "Say this in English",
-     "quote": "मी झोपलो होतो, तेव्हा तुझा फोन आला.",
+     "quote": "मी आज लवकर झोपणार आहे.",
      "quoteMr": true,
      "accepted": [
-      "I was sleeping when you called.",
-      "I was sleeping when you phoned.",
-      "I was sleeping when you rang.",
-      "I was sleeping when you called me.",
-      "I was sleeping when you phoned me.",
-      "I was sleeping when you rang me.",
-      "I was asleep when you called.",
-      "I was asleep when you phoned.",
-      "I was asleep when you rang.",
-      "I was asleep when you called me.",
-      "I was asleep when you phoned me.",
-      "I was asleep when you rang me.",
-      "When you called, I was sleeping.",
-      "When you called, I was asleep.",
-      "When you phoned, I was sleeping.",
-      "When you phoned, I was asleep.",
-      "When you rang, I was sleeping.",
-      "When you rang, I was asleep.",
-      "When you called me, I was sleeping.",
-      "When you called me, I was asleep.",
-      "When you phoned me, I was sleeping.",
-      "When you phoned me, I was asleep.",
-      "When you rang me, I was sleeping.",
-      "When you rang me, I was asleep.",
-      "I was sleeping when your call came.",
-      "I was asleep when your call came."
+      "I’m going to sleep early today.",
+      "I’m going to sleep early tonight.",
+      "I’m going to go to bed early today.",
+      "I’m going to go to bed early tonight.",
+      "I’m going to go to sleep early today.",
+      "I’m going to go to sleep early tonight.",
+      "Tonight, I’m going to sleep early.",
+      "Tonight, I’m going to go to bed early.",
+      "Tonight, I’m going to go to sleep early.",
+      "Today, I’m going to sleep early.",
+      "Today, I’m going to go to bed early.",
+      "Today, I’m going to go to sleep early.",
+      "I’m going to bed early today.",
+      "I’m going to bed early tonight."
      ],
-     "reason": "The sleep was **going on**: “was sleeping” or “was asleep”."
+     "reason": "You’ve **already decided**: “going to”."
     }
    ],
    "model": {
-    "mr": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले.",
-    "en": "We were having dinner when the lights went out."
+    "mr": "या वर्षी मी पोहायला शिकणार आहे.",
+    "en": "I’m going to learn to swim this year."
    },
    "understand": {
     "loom": {
      "mr": [
-      "आम्ही",
-      "जेवत होतो",
-      "तेवढ्यात",
-      "दिवे",
-      "गेले"
+      "या वर्षी",
+      "मी",
+      "पोहायला",
+      "शिकणार आहे"
      ],
      "en": [
-      "We",
-      "were having dinner",
-      "when",
-      "the lights",
-      "went out"
+      "I’m",
+      "going to learn",
+      "to swim",
+      "this year"
+     ],
+     "pairs": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“शिकणार आहे” म्हणजे **मनात ठरवलंय**; क्लास अजून लावलेला नाही. इंग्रजीत “-णार आहे” चं काम बहुतेक वेळा **“going to”** करतं. इथे “going” चा अर्थ “जाणं” असा नाही.",
+    "en": "Use **“going to”** for something you’ve **already decided**, even if nothing is booked. Use it too when a sign in front of you shows what’s coming: look at those clouds, **it’s going to rain**."
+   },
+   "takeaway": [
+    "Decided in your mind, or a sign in front of you? Going to.",
+    "मनात ठरवलंय, किंवा समोर खूण दिसतेय? going to."
+   ]
+  },
+  {
+   "id": "decided",
+   "menu": "Decided right now",
+   "title": "Decided right now: “I’ll”",
+   "titleMr": "आत्ताच ठरवलं: “I’ll”",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "Don’t worry, I tell him tomorrow.",
+     "right": "Don’t worry, I’ll tell him tomorrow.",
+     "why": "It’s **a promise**, so **“I’ll”**.",
+     "mr": "काळजी करू नकोस, मी त्याला उद्या सांगतो."
+    },
+    {
+     "wrong": "I’ll call you when I will reach home.",
+     "right": "I’ll call you when I get home.",
+     "why": "After “when”, **no “will”**. One “will” does the work for the whole sentence.",
+     "mr": "घरी पोहोचलो, की तुला फोन करतो."
+    },
+    {
+     "wrong": "I will not be able to come, I think so.",
+     "right": "I don’t think I’ll be able to come.",
+     "why": "मला वाटतं comes at the end in Marathi. In English, **“I don’t think” goes first**, and then “I’ll”.",
+     "mr": "मला येता येणार नाही असं वाटतं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Wait, I’ll help.",
+     "mr": "थांबा, मी मदत करतो."
+    },
+    {
+     "en": "Wait, I’ll help you with those bags.",
+     "add": "you with those bags",
+     "note": "“Help” takes **the person** first, and then **“with”** and the thing.",
+     "mr": "थांबा, मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+    },
+    {
+     "en": "Wait, I’ll help you with those bags as soon as I find my keys.",
+     "add": "as soon as I find my keys",
+     "note": "After “as soon as”, there’s **no “will”**, though it’s still to come: “I find”.",
+     "mr": "थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "At a restaurant, the waiter is ready for your order. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’ll have the masala dosa, please.",
+       "reason": "You’re **deciding now**, so “I’ll”. This is how people order."
+      },
+      {
+       "text": "I have the masala dosa, please.",
+       "reason": "This says that **it’s already in front of you**."
+      },
+      {
+       "text": "I’m having the masala dosa every day, please.",
+       "reason": "He asked about **now**, not about your habits."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "काळजी करू नकोस, मी कोणाला सांगणार नाही.",
+     "quoteMr": true,
+     "parts": [
+      "tell",
+      "I",
+      "anyone",
+      "won’t",
+      "don’t worry"
+     ],
+     "accepted": [
+      "Don’t worry, I won’t tell anyone."
+     ],
+     "reason": "A promise not to: **“won’t”**, and then the short form “tell”."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The door is locked, but don’t worry. I open it.",
+     "accepted": [
+      "The door is locked, but don’t worry. I’ll open it.",
+      "The door is locked, but don’t worry. I will open it."
+     ],
+     "reason": "It’s **an offer**, made right now: **“I’ll”**."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "जागा सापडली, की मी तुला मेसेज करतो.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ll message you as soon as I find a place.",
+      "I’ll message you as soon as I find a seat.",
+      "I’ll message you as soon as I find the place.",
+      "I’ll message you as soon as I find a spot.",
+      "I’ll message you as soon as I find a room.",
+      "I’ll message you when I find a place.",
+      "I’ll message you when I find a seat.",
+      "I’ll message you when I find the place.",
+      "I’ll message you when I find a spot.",
+      "I’ll message you when I find a room.",
+      "I’ll message you once I find a place.",
+      "I’ll message you once I find a seat.",
+      "I’ll message you once I find the place.",
+      "I’ll message you once I find a spot.",
+      "I’ll message you once I find a room.",
+      "I’ll text you as soon as I find a place.",
+      "I’ll text you as soon as I find a seat.",
+      "I’ll text you as soon as I find the place.",
+      "I’ll text you as soon as I find a spot.",
+      "I’ll text you as soon as I find a room.",
+      "I’ll text you when I find a place.",
+      "I’ll text you when I find a seat.",
+      "I’ll text you when I find the place.",
+      "I’ll text you when I find a spot.",
+      "I’ll text you when I find a room.",
+      "I’ll text you once I find a place.",
+      "I’ll text you once I find a seat.",
+      "I’ll text you once I find the place.",
+      "I’ll text you once I find a spot.",
+      "I’ll text you once I find a room.",
+      "As soon as I find a place, I’ll message you.",
+      "As soon as I find a place, I’ll text you.",
+      "As soon as I find a seat, I’ll message you.",
+      "As soon as I find a seat, I’ll text you.",
+      "As soon as I find the place, I’ll message you.",
+      "As soon as I find the place, I’ll text you.",
+      "As soon as I find a spot, I’ll message you.",
+      "As soon as I find a spot, I’ll text you.",
+      "As soon as I find a room, I’ll message you.",
+      "As soon as I find a room, I’ll text you.",
+      "When I find a place, I’ll message you.",
+      "When I find a place, I’ll text you.",
+      "When I find a seat, I’ll message you.",
+      "When I find a seat, I’ll text you.",
+      "When I find the place, I’ll message you.",
+      "When I find the place, I’ll text you.",
+      "When I find a spot, I’ll message you.",
+      "When I find a spot, I’ll text you.",
+      "When I find a room, I’ll message you.",
+      "When I find a room, I’ll text you.",
+      "Once I find a place, I’ll message you.",
+      "Once I find a place, I’ll text you.",
+      "Once I find a seat, I’ll message you.",
+      "Once I find a seat, I’ll text you.",
+      "Once I find the place, I’ll message you.",
+      "Once I find the place, I’ll text you.",
+      "Once I find a spot, I’ll message you.",
+      "Once I find a spot, I’ll text you.",
+      "Once I find a room, I’ll message you.",
+      "Once I find a room, I’ll text you.",
+      "I’ll send you a message as soon as I find a place.",
+      "I’ll send you a message as soon as I find a seat.",
+      "I’ll send you a message as soon as I find the place.",
+      "I’ll send you a message when I find a place.",
+      "I’ll send you a message when I find a seat.",
+      "I’ll send you a message when I find the place.",
+      "I’ll send you a message once I find a place.",
+      "I’ll send you a message once I find a seat.",
+      "I’ll send you a message once I find the place."
+     ],
+     "reason": "A promise: **“I’ll”**. After “as soon as”, **no “will”**: “I find”."
+    }
+   ],
+   "model": {
+    "mr": "थांबा, मी मदत करतो.",
+    "en": "Wait, I’ll help."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "थांबा",
+      "मी",
+      "मदत करतो"
+     ],
+     "en": [
+      "Wait",
+      "I’ll",
+      "help"
      ],
      "pairs": [
       [
@@ -429,123 +654,325 @@
        2
       ],
       [
-       3,
-       3
-      ],
-      [
-       4,
-       4
+       2,
+       1,
+       "key"
       ]
      ],
      "pick": 1
     },
-    "mr": "गोष्टीत दोन भाग असतात: **चालू असलेलं चित्र**, जेवत होतो, आणि **अचानक घडलेली गोष्ट**, दिवे गेले. मराठी आणि इंग्रजी, दोन्हींत त्यांची रूपं वेगळी असतात.",
-    "en": "Paint the scene with **“was” or “were” and “-ing”**: it was raining, we were having dinner. Then let things happen in the **simple past**: the lights went out, someone knocked. “When” brings in the event."
+    "mr": "“मी मदत करतो” हे रोजच्या सवयीलाही चालतं, आणि आत्ताच्या निर्णयालाही. इंग्रजीत “I help” म्हटलं, की **रोजची सवय** वाटते. म्हणून आत्ताच्या निर्णयाला वेगळा शब्द आहे.",
+    "en": "Use **“I’ll”** for a decision you make **as you speak**, for an offer and for a promise: I’ll carry that, I’ll call you tonight. “Will” is also for what you believe about the future: it’ll be fine. For “no”, it’s **“won’t”**."
    },
    "takeaway": [
-    "The scene: “was raining”. The event: “went out”.",
-    "चित्र: was raining. घटना: went out."
+    "Offering, promising, deciding right now? I’ll.",
+    "आत्ताच ठरवलं? मदत? वचन? “I’ll”."
+   ],
+   "heard": {
+    "lead": "In serials, “going to” often sounds like “gonna”. Understand it, but don’t write it.",
+    "rows": [
+     [
+      "I’m gonna call her.",
+      "“I’m going to call her.”",
+      "मी तिला फोन करणार आहे."
+     ],
+     [
+      "It’ll be fine.",
+      "“It will” becomes one quick word.",
+      "सगळं ठीक होईल."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "later",
+   "menu": "At that moment",
+   "title": "A moment in the future: “I’ll be driving”",
+   "titleMr": "त्या वेळी चालू असेल, की झालेलं असेल?",
+   "art": "train",
+   "avoid": [
+    {
+     "wrong": "This time next week, we’ll relax on a beach.",
+     "right": "This time next week, we’ll be relaxing on a beach.",
+     "why": "It sounds as if you’ll **start then**. You’ll be in the middle of it.",
+     "mr": "पुढच्या आठवड्यात या वेळी आम्ही समुद्रकिनारी आराम करत असू.",
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
+    },
+    {
+     "wrong": "By next June, I will completed my degree.",
+     "right": "By next June, I will have completed my degree.",
+     "why": "“Will” can’t go straight to “completed”. It needs **“have”**.",
+     "mr": "पुढच्या जूनपर्यंत माझी पदवी पूर्ण झालेली असेल."
+    },
+    {
+     "wrong": "By the time you will come, I’ll have finished.",
+     "right": "By the time you come, I’ll have finished.",
+     "why": "One “will” is enough. After “by the time”, use the **present simple**.",
+     "mr": "तू येईपर्यंत माझं झालेलं असेल.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "At ten tomorrow, I’ll be driving.",
+     "mr": "उद्या दहाला मी गाडी चालवत असेन."
+    },
+    {
+     "en": "At ten tomorrow, I’ll be driving, so please don’t ring me.",
+     "add": "so please don’t ring me",
+     "note": "At ten, you’ll be **in the middle** of the drive.",
+     "mr": "उद्या दहाला मी गाडी चालवत असेन, म्हणून प्लीज फोन करू नका."
+    },
+    {
+     "en": "At ten tomorrow, I’ll be driving, so please don’t ring me, but I’ll have arrived by noon.",
+     "add": "but I’ll have arrived by noon",
+     "note": "From noon, the drive is **behind you**: “will have arrived”.",
+     "mr": "उद्या दहाला मी गाडी चालवत असेन, म्हणून प्लीज फोन करू नका, पण बारापर्यंत मी पोहोचलेलो असेन."
+    }
+   ],
+   "try": [
+    {
+     "id": "g1",
+     "type": "choose",
+     "ask": "Your interview is from three to four. A friend plans to ring at half past three. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’ll be having my interview then.",
+       "reason": "At half past three, you’ll be **in the middle** of it."
+      },
+      {
+       "text": "I’ll have had my interview then.",
+       "reason": "That’s true **after four**, not at half past three."
+      },
+      {
+       "text": "I was having my interview then.",
+       "reason": "“Was” is for **the past**."
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "शुक्रवारपर्यंत त्यांनी रस्ता दुरुस्त केलेला असेल.",
+     "quoteMr": true,
+     "parts": [
+      "the road",
+      "they’ll",
+      "have repaired",
+      "by Friday"
+     ],
+     "accepted": [
+      "They’ll have repaired the road by Friday.",
+      "By Friday, they’ll have repaired the road."
+     ],
+     "reason": "By then, it’s **finished**: “will have repaired”."
+    },
+    {
+     "id": "g3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Don’t come at seven. We will have dinner then.",
+     "accepted": [
+      "Don’t come at seven. We’ll be having dinner then.",
+      "Don’t come at seven. We will be having dinner then.",
+      "Don’t come at seven. We’ll be eating dinner then."
+     ],
+     "reason": "At seven, you’ll be **in the middle** of it: “will be having”."
+    },
+    {
+     "id": "g4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "दहा वाजेपर्यंत मुलं झोपलेली असतील.",
+     "quoteMr": true,
+     "accepted": [
+      "The children will have gone to sleep by ten o’clock.",
+      "The children will have gone to sleep by ten.",
+      "The children will be asleep by ten o’clock.",
+      "The children will be asleep by ten.",
+      "The children will have fallen asleep by ten o’clock.",
+      "The children will have fallen asleep by ten.",
+      "The children will have gone to bed by ten o’clock.",
+      "The children will have gone to bed by ten.",
+      "The kids will have gone to sleep by ten o’clock.",
+      "The kids will have gone to sleep by ten.",
+      "The kids will be asleep by ten o’clock.",
+      "The kids will be asleep by ten.",
+      "The kids will have fallen asleep by ten o’clock.",
+      "The kids will have fallen asleep by ten.",
+      "The kids will have gone to bed by ten o’clock.",
+      "The kids will have gone to bed by ten.",
+      "By ten o’clock, the children will have gone to sleep.",
+      "By ten o’clock, the children will be asleep.",
+      "By ten o’clock, the children will have fallen asleep.",
+      "By ten o’clock, the children will have gone to bed.",
+      "By ten o’clock, the kids will have gone to sleep.",
+      "By ten o’clock, the kids will be asleep.",
+      "By ten o’clock, the kids will have fallen asleep.",
+      "By ten o’clock, the kids will have gone to bed.",
+      "By ten, the children will have gone to sleep.",
+      "By ten, the children will be asleep.",
+      "By ten, the children will have fallen asleep.",
+      "By ten, the children will have gone to bed.",
+      "By ten, the kids will have gone to sleep.",
+      "By ten, the kids will be asleep.",
+      "By ten, the kids will have fallen asleep.",
+      "By ten, the kids will have gone to bed."
+     ],
+     "reason": "तोपर्यंत झोपलेली: “by ten” and **“will have gone”**."
+    }
+   ],
+   "model": {
+    "mr": "उद्या दहाला मी गाडी चालवत असेन.",
+    "en": "At ten tomorrow, I’ll be driving."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "उद्या दहाला",
+      "मी",
+      "गाडी चालवत असेन"
+     ],
+     "en": [
+      "At ten tomorrow",
+      "I’ll",
+      "be driving"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       "key"
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "“चालवत असेन” म्हणजे दहा वाजता ते **चालू असेल**: will be driving. “पोहोचलेलो असेन” म्हणजे तोपर्यंत ते **झालेलं असेल**: will have arrived. मराठीतही दोन्हींत “असेन” येतं, फक्त आधीचं रूप बदलतं.",
+    "en": "Choose a moment in the future, and stand there: if you’re in the middle of it, say **“will be driving”**, and if it’s already finished, say **“will have arrived”**. The second one often comes with “by”: by noon, by Friday, by the end of the month.",
+    "also": [
+     "After “by the time”, there’s **no “will”**: by the time you get up, I’ll have left.",
+     "“By the time” नंतर **“will” नको**: by the time you get up, I’ll have left."
+    ]
+   },
+   "takeaway": [
+    "In the middle of it then? Will be driving. Finished by then? Will have arrived.",
+    "त्या वेळी चालू असेल? will be driving. तोपर्यंत झालेलं असेल? will have arrived."
    ]
   }
  ],
  "read": {
-  "menu": "Story: the mango thief",
-  "title": "The mango thief",
-  "art": "ticket",
-  "lead": "A hot night, three grandchildren and a ghost.",
+  "menu": "Story: I’ll do it",
+  "title": "I’ll do it",
+  "art": "mic",
+  "lead": "One wedding, one uncle, and one very useful word.",
   "story": [
-   "The lights had gone out again, so everyone went up to the terrace. “Tell us a story, Aaji,” said Isha.",
-   "Aaji thought for a moment. “There used to be a ghost in this lane,” she began. “When I was nineteen, we had a mango tree behind the house. Every night, a mango would disappear. My mother used to say that it was the ghost.”",
-   "Isha moved closer to her brother.",
-   "“One night, my father hid behind the well with a stick. The moon was shining, and the dogs were barking. Then he saw it. Something white was climbing our tree.”",
-   "“What did he do?” whispered Isha.",
-   "“He shouted. The ghost fell out of the tree and ran, and it left one slipper behind.”",
-   "“Did it ever come back?”",
-   "“The next day,” said Aaji. “It had combed its hair. It wanted to talk to my father.”",
-   "The children looked at her. Then, slowly, they all looked at their grandfather, who was eating a mango in the corner.",
-   "“They were very good mangoes,” he said."
+   "Priya is getting married in December. On Sunday, the whole family meets to divide the work, and her uncle Shyam arrives first.",
+   "“Who’s booking the hall?” asks Priya’s mother.",
+   "“I’ll do it,” says Shyam Kaka.",
+   "“And who’s talking to the caterers?”",
+   "“I’ll talk to them,” he says, and he takes another laddoo.",
+   "By four o’clock, Shyam Kaka is booking the hall, choosing the band, ordering the flowers and meeting the photographer. Everybody claps. Priya’s mother writes his name nine times.",
+   "Two weeks later, she calls him. “Kaka, what’s happening with the hall?”",
+   "“I’ll call them today,” he says warmly.",
+   "“And the band?”",
+   "“I’ll see what I can do.”",
+   "Priya takes the phone. She has learned something about grammar this month. “Kaka,” she says, “don’t tell me what you’ll do. Tell me what you’re doing.”",
+   "There’s a silence. “Right now?” says Shyam Kaka. “I’m eating a laddoo.”"
   ],
   "gloss": [
    [
-    "a mango would disappear",
-    "एक आंबा गायब व्हायचा"
+    "divide the work",
+    "कामं वाटून घेणं"
    ],
    [
-    "behind the well",
-    "विहिरीच्या मागे"
+    "the caterers",
+    "केटरिंगवाले"
    ],
    [
-    "the dogs were barking",
-    "कुत्रे भुंकत होते"
+    "he says warmly",
+    "तो आपुलकीने म्हणतो"
    ],
    [
-    "It had combed its hair",
-    "त्याने केस विंचरले होते"
+    "I’ll see what I can do",
+    "बघतो, काय करता येईल"
    ]
   ],
   "ask": [
    {
     "id": "d1",
     "type": "choose",
-    "ask": "Which sentence paints the scene, and doesn’t move the story?",
+    "ask": "Why does everybody clap on Sunday?",
     "correct": 1,
     "options": [
      {
-      "text": "He shouted.",
-      "reason": "That’s **an event**."
+      "text": "He brings laddoos for the family.",
+      "reason": "He **eats** them."
      },
      {
-      "text": "The dogs were barking.",
-      "reason": "“Were barking” is **going on in the background**."
+      "text": "He offers to do everything.",
+      "reason": "“I’ll” is **an offer or a promise**, and he makes nine."
      },
      {
-      "text": "The ghost fell out of the tree.",
-      "reason": "That’s **an event** too."
+      "text": "He has already booked the hall.",
+      "reason": "Two weeks later, he **still hasn’t called them**."
      }
     ]
    },
    {
     "id": "d2",
     "type": "choose",
-    "ask": "How often did a mango disappear?",
+    "ask": "What does Priya mean by “Tell me what you’re doing”?",
     "correct": 0,
     "options": [
      {
-      "text": "every night",
-      "reason": "“Every night, a mango **would disappear**“ is a habit."
+      "text": "She wants to hear about real arrangements.",
+      "reason": "“I’m meeting them on Monday” would show that it’s **arranged**."
      },
      {
-      "text": "only once",
-      "reason": "“Would” shows that it happened **again and again**."
+      "text": "She wants to know what he’s eating.",
+      "reason": "That’s how he **chooses to hear it**."
      },
      {
-      "text": "every summer",
-      "reason": "The story says **“every night”**."
+      "text": "She wants him to speak more politely.",
+      "reason": "He’s **very polite** already."
      }
     ]
    },
    {
     "id": "d3",
     "type": "choose",
-    "ask": "Who was the ghost?",
-    "correct": 1,
+    "ask": "What does “I’ll see what I can do” usually promise?",
+    "correct": 2,
     "options": [
      {
-      "text": "nobody, because Aaji invented it",
-      "reason": "Then why does Aajoba **remember the taste**?"
+      "text": "A clear “no”",
+      "reason": "It’s softer than “no”, and it **leaves the door open**."
      },
      {
-      "text": "the children’s grandfather",
-      "reason": "He says that they were **very good mangoes**. How would he know?"
+      "text": "A quick result",
+      "reason": "There’s **no time** in it."
      },
      {
-      "text": "the children’s father",
-      "reason": "He **isn’t in the story** that night."
+      "text": "Almost nothing",
+      "reason": "It sounds helpful, but it **promises no action**."
      }
     ]
    }
   ],
-  "jokeMr": "भूत दुसऱ्या दिवशी **केस विंचरून** आजीच्या वडिलांना भेटायला आलं, म्हणजे मागणी घालायला! आणि आजोबा फक्त एवढंच म्हणतात: आंबे फार छान होते. **चोरीची कबुली एका वाक्यात!**"
+  "jokeMr": "प्रियाला विचारायचं होतं, **लग्नाची कोणती कामं चालू आहेत?** पण “What are you doing?” चा अर्थ “आत्ता काय करतोयस?” असाही होतो. काकांनी **सोयीचा अर्थ घेतला**, आणि खरं उत्तर दिलं: लाडू खातोय!"
  },
  "words": {
   "menu": "Eight word partners",
@@ -554,68 +981,68 @@
   "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
   "list": [
    {
-    "en": "tell a story",
-    "mr": "गोष्ट सांगणं",
-    "pair": "सांगणं is “tell” for a story, a joke or a secret. “Say a story” isn’t used.",
+    "en": "get married",
+    "mr": "लग्न होणं",
+    "pair": "लग्न होणं is “get married”. After it, “to” and the person: she got married to Nikhil.",
     "place": "the lesson",
-    "seen": "Tell us a story",
-    "example": "She tells wonderful stories."
+    "seen": "getting married",
+    "example": "They got married in May."
    },
    {
-    "en": "go out (lights)",
-    "mr": "दिवे जाणं",
-    "pair": "In Marathi, the lights go. In English, they go out.",
+    "en": "divide the work",
+    "mr": "कामं वाटून घेणं",
+    "pair": "वाटून घेणं is “divide” for work and “share” for food.",
     "place": "the lesson",
-    "seen": "The lights had gone out",
-    "example": "The lights went out at nine."
+    "seen": "divide the work",
+    "example": "Let’s divide the work."
    },
    {
-    "en": "leave something behind",
-    "mr": "मागे ठेवून जाणं, विसरणं",
-    "pair": "सोडणं is “leave”. “Behind” adds that the thing stayed there without you.",
+    "en": "see what I can do",
+    "mr": "बघतो, काय करता येईल",
+    "pair": "बघतो is “I’ll see” here, not “I’ll look”.",
     "place": "the lesson",
-    "seen": "left one slipper behind",
-    "example": "I left my umbrella behind."
+    "seen": "see what I can do",
+    "example": "I can’t promise, but I’ll see what I can do."
    },
    {
-    "en": "fall out of a tree",
-    "mr": "झाडावरून पडणं",
-    "pair": "झाडावरून is “from on the tree”. In English, you’re in a tree, so you fall out of it.",
+    "en": "take another",
+    "mr": "अजून एक घेणं",
+    "pair": "“Another” means one more, so it goes with one thing: another cup, but two more cups.",
     "place": "the lesson",
-    "seen": "fell out of the tree",
-    "example": "A coconut fell out of the tree."
+    "seen": "another laddoo",
+    "example": "Would you like another cup of tea?"
    },
    {
-    "en": "comb your hair",
-    "mr": "केस विंचरणं",
-    "pair": "केस are many in Marathi. In English, “hair” is one thing: your hair is long.",
+    "en": "order flowers",
+    "mr": "फुलांची ऑर्डर देणं",
+    "pair": "In Marathi, you give an order. In English, you simply order something.",
     "place": "the lesson",
-    "seen": "combed its hair",
-    "example": "His hair is grey now."
+    "seen": "ordering the flowers",
+    "example": "We ordered two coffees."
    },
    {
-    "en": "come back",
-    "mr": "परत येणं",
-    "pair": "परत येणं is “come back”. “Return back” says it twice.",
+    "en": "talk to the caterers",
+    "mr": "केटरर्सशी बोलणं",
+    "pair": "-शी is “to”: talk to someone. “Talk with” is also fine.",
     "place": "the lesson",
-    "seen": "ever come back",
-    "example": "When did you come back?"
+    "seen": "talking to the caterers",
+    "example": "I’ll talk to him tomorrow."
    },
    {
-    "en": "think for a moment",
-    "mr": "क्षणभर विचार करणं",
-    "pair": "विचार करणं is one word in English: “think”. You don’t “do thinking”.",
+    "en": "what’s happening with",
+    "mr": "-चं काय झालं?",
+    "pair": "A friendly way to ask for an update, without blaming anyone.",
     "place": "the lesson",
-    "seen": "thought for a moment",
-    "example": "Think for a moment before you reply."
+    "seen": "what’s happening with",
+    "example": "What’s happening with the tickets?"
    },
    {
-    "en": "move closer to someone",
-    "mr": "-च्या जवळ सरकणं",
-    "pair": "“Close” is जवळ, and “closer” is अजून जवळ. It takes “to”.",
+    "en": "two weeks later",
+    "mr": "दोन आठवड्यांनी",
+    "pair": "-नी is “after”. In a story, English says “two weeks later”. From now, it’s “in two weeks”.",
     "place": "the lesson",
-    "seen": "moved closer to her brother",
-    "example": "Could you move closer to the screen?"
+    "seen": "Two weeks later",
+    "example": "Two weeks later, they opened the shop."
    }
   ],
   "ask": [
@@ -623,127 +1050,116 @@
     "id": "w1",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "काल रात्री दोन तास दिवे गेले होते.",
+    "quote": "माझी बहीण पुढच्या वर्षी लग्न करतेय.",
     "quoteMr": true,
     "accepted": [
-     "The lights went out for two hours last night.",
-     "The power went out for two hours last night.",
-     "Last night, the lights went out for two hours.",
-     "Last night, the power went out for two hours.",
-     "The lights were out for two hours last night.",
-     "The lights was out for two hours last night.",
-     "The power were out for two hours last night.",
-     "The power was out for two hours last night.",
-     "Last night, the lights were out for two hours.",
-     "Last night, the lights was out for two hours.",
-     "Last night, the power were out for two hours.",
-     "Last night, the power was out for two hours.",
-     "There was no electricity for two hours last night.",
-     "There was no power for two hours last night.",
-     "There was no light for two hours last night.",
-     "There was a power cut for two hours last night."
+     "My sister is getting married next year.",
+     "My sister is going to get married next year.",
+     "Next year, my sister is getting married.",
+     "Next year, my sister is going to get married.",
+     "My sister’s getting married next year."
     ],
-    "reason": "दिवे जाणं is **“go out”**. “Last night” is finished, so there’s no “have”."
+    "reason": "It’s arranged: “is getting”. लग्न करणं is **“get married”**."
    },
    {
     "id": "w2",
-    "type": "type",
-    "ask": "Correct this sentence",
-    "quote": "Her hairs are very long now.",
-    "accepted": [
-     "Her hair is very long now."
-    ],
-    "reason": "All of it together is **“hair”**, and it’s one thing: “is”."
+    "type": "choose",
+    "ask": "You’d like one more cup of tea. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Could I have one another cup, please?",
+      "reason": "“Another” already means **“one more”**."
+     },
+     {
+      "text": "Could I have another cup, please?",
+      "reason": "अजून एक is **“another”**, for one thing."
+     },
+     {
+      "text": "Could I have another two cup, please?",
+      "reason": "For more than one, it’s **“two more cups”**."
+     }
+    ]
    },
    {
     "id": "w3",
-    "type": "choose",
-    "ask": "Which sentence is correct?",
-    "correct": 2,
-    "options": [
-     {
-      "text": "Grandfather said us a funny story.",
-      "reason": "“Say” doesn’t take **a person** straight after it."
-     },
-     {
-      "text": "Grandfather spoke us a funny story.",
-      "reason": "You speak **a language**, or to a person."
-     },
-     {
-      "text": "Grandfather told us a funny story.",
-      "reason": "You **tell** a story."
-     }
-    ]
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Let’s give an order for two pizzas.",
+    "accepted": [
+     "Let’s order two pizzas."
+    ],
+    "reason": "In English, you simply **“order”** something."
    }
   ]
  },
  "write": {
   "menu": "Your own words",
-  "title": "Then and now",
-  "art": "flag",
-  "lead": "Everyone has one story that they tell again and again. Start yours in English today.",
+  "title": "Tomorrow, and a promise",
+  "art": "clip",
+  "lead": "These two sentences are in almost every message that people send at the end of a day.",
   "versions": [
    {
-    "name": "Childhood",
-    "task": "Write one sentence about something you used to do. Then write one about a day when something happened while you were doing it.",
+    "name": "College",
+    "task": "Write one sentence about something that’s already arranged this week. Then write one promise to a friend.",
     "model": [
-     "I used to climb the wall behind our school to buy samosas.",
-     "One day, I was climbing back with six samosas when the headmaster looked up."
+     "I’m meeting my guide on Thursday at two.",
+     "I’ll send you my notes as soon as I finish the last chapter."
     ]
    },
    {
-    "name": "A place",
-    "task": "Write one sentence about a place that has changed. Then write one about something that happened to you there.",
+    "name": "Work",
+    "task": "Write one sentence about something that’s already arranged this week. Then write one promise to a colleague.",
     "model": [
-     "There used to be a small cinema near our house, with wooden chairs and one fan.",
-     "We were watching a love story there when the fan stopped, and nobody left."
+     "We’re presenting the new design to the client on Wednesday.",
+     "I’ll call you as soon as the meeting is over."
     ]
    }
   ],
   "plan": [
    [
-    "पूर्वीची सवय: used to.",
-    "The old habit: “used to”."
+    "ठरलेलं: I’m + -ing आणि वेळ.",
+    "Already arranged: “I’m meeting”, and the time."
    ],
    [
-    "चित्र: was + -ing. घटना: साधा भूतकाळ.",
-    "The scene: “was” and “-ing”. The event: the simple past."
+    "वचन: I’ll, आणि “as soon as” नंतर “will” नको.",
+    "A promise: “I’ll”. After “as soon as”, no “will”."
    ]
   ],
   "checks": [
-   "“Used to” has its “d”.",
-   "The scene has “was” or “were” and an “-ing”.",
-   "Something happens in the simple past."
+   "The arrangement has “am”, “is” or “are”, an “-ing” and a time.",
+   "The promise has “I’ll” and then the short form.",
+   "There’s no “will” after “when” or “as soon as”."
   ]
  },
  "speak": {
   "menu": "Say it aloud",
-  "title": "When I was ten",
+  "title": "Your weekend",
   "art": "mic",
-  "lead": "Tell somebody younger than you about something you used to do, and about the day it went wrong.",
+  "lead": "A colleague asks, “Doing anything this weekend?” Tell them what’s arranged, and then offer something on the spot.",
   "plan": [
    [
-    "नेहमी काय करायचात?",
-    "What you used to do."
+    "काय ठरलंय?",
+    "What’s already arranged."
    ],
    [
-    "आणि एक दिवस?",
-    "What happened one day."
+    "आत्ता काय सुचलं?",
+    "What you’ve just decided to do."
    ]
   ],
   "checks": [
-   "Did you paint the scene before the event?",
-   "Did you stop at the best line?"
+   "Did you use “I’ll” for the offer?",
+   "Did the plan sound as if it’s already in your calendar?"
   ],
   "plain": [
-   "Before and once",
-   "We used to steal mangoes from the next garden. One day, the owner came home early."
+   "Plan and offer",
+   "I’m going to Lonavala on Saturday. I’ll bring you some chikki."
   ],
   "polished": [
-   "With the scene",
-   "We used to steal mangoes from the next garden. One day, I was sitting in the tree when the owner came home. He looked up, and he asked me to throw one down for him."
+   "Plan, cloud and offer",
+   "I’m going to Lonavala on Saturday with my cousins. It’s going to rain, from the look of those clouds. I’ll bring you some chikki if we don’t finish it on the way."
   ],
-  "mr": "नेहमीचं: “used to”. चित्र: “was sitting”. घटना: “came home”. या तीन गोष्टी आल्या, की गोष्ट डोळ्यांसमोर उभी राहते."
+  "mr": "ठरलेलं: “I’m going”. खुणा दिसतायत: “It’s going to rain”. आत्ता ठरवलं: “I’ll bring”. एका उत्तरात तिन्ही."
  },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
@@ -751,110 +1167,112 @@
    "id": "t1",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "We are used to visit our uncle every Diwali, but now he lives abroad.",
+   "quote": "Sit down, please. I make some tea.",
    "accepted": [
-    "We used to visit our uncle every Diwali, but now he lives abroad.",
-    "We would visit our uncle every Diwali, but now he lives abroad."
+    "Sit down, please. I’ll make some tea.",
+    "Sit down, please. I will make some tea."
    ],
-   "reason": "An old habit that has **ended**: “used to”, with no “are”."
+   "reason": "**An offer**, made right now: **“I’ll make”**."
   },
   {
    "id": "t2",
-   "type": "choose",
-   "ask": "You saw an accident on your way to work. How do you begin?",
-   "correct": 2,
-   "options": [
-    {
-     "text": "I drove to work when I was seeing it.",
-     "reason": "They’re the wrong way round. Seeing it is **the event**."
-    },
-    {
-     "text": "I used to drive to work when I saw it.",
-     "reason": "“Used to” is for **an old habit**, not for one morning."
-    },
-    {
-     "text": "I was driving to work when I saw it.",
-     "reason": "The drive is **the scene**, and seeing it is **the event**."
-    }
-   ]
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही शनिवारी नवीन गाडी घेतोय.",
+   "quoteMr": true,
+   "accepted": [
+    "We’re buying a new car on Saturday.",
+    "We’re getting a new car on Saturday.",
+    "On Saturday, we’re buying a new car.",
+    "On Saturday, we’re getting a new car.",
+    "We’re going to buy a new car on Saturday."
+   ],
+   "reason": "It’s **arranged**, with a day: “we’re buying”."
   },
   {
    "id": "t3",
-   "type": "type",
-   "ask": "Say this in English",
-   "quote": "आम्ही लहानपणी गच्चीवर झोपायचो.",
-   "quoteMr": true,
-   "accepted": [
-    "We used to sleep on the terrace as children.",
-    "We used to sleep on the terrace when we were children.",
-    "We used to sleep on the terrace when we were little.",
-    "We used to sleep on the terrace when we were small.",
-    "We used to sleep on the terrace when we were young.",
-    "We used to sleep on the terrace when we were kids.",
-    "We used to sleep on the terrace in our childhood.",
-    "As children, we used to sleep on the terrace.",
-    "When we were children, we used to sleep on the terrace.",
-    "When we were little, we used to sleep on the terrace.",
-    "When we were small, we used to sleep on the terrace.",
-    "When we were young, we used to sleep on the terrace.",
-    "When we were kids, we used to sleep on the terrace.",
-    "In our childhood, we used to sleep on the terrace."
-   ],
-   "reason": "झोपायचो is **“used to sleep”**."
+   "type": "choose",
+   "ask": "Which sentence is correct?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "I’ll tell you when I will know the date.",
+     "reason": "One “will” is enough: **“when I know”**."
+    },
+    {
+     "text": "I tell you when I’ll know the date.",
+     "reason": "The promise needs **“I’ll”**, and “when” doesn’t."
+    },
+    {
+     "text": "I’ll tell you when I know the date.",
+     "reason": "After “when”, **no “will”**."
+    }
+   ]
   },
   {
    "id": "t4",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "Don’t worry, I tell her tonight.",
+   "quote": "By the time we got home, the ice cream melted.",
    "accepted": [
-    "Don’t worry, I’ll tell her tonight.",
-    "Don’t worry, I will tell her tonight."
+    "By the time we got home, the ice cream had melted."
    ],
-   "reason": "From lesson 10: it’s **a promise**, so “I’ll”."
+   "reason": "From lesson 10: it melted **before you got home**: “had melted”."
   },
   {
    "id": "t5",
    "type": "arrange",
    "ask": "Put this in English",
-   "quote": "मी आलो, तेव्हा त्यांनी जेवण संपवलं होतं.",
+   "quote": "ती तीन महिन्यांपासून ही नोकरी शोधतेय.",
    "quoteMr": true,
    "parts": [
-    "had finished",
-    "came",
-    "dinner",
-    "when",
-    "they",
-    "I"
+    "for three months",
+    "has been looking for",
+    "this job",
+    "she"
    ],
    "accepted": [
-    "They had finished dinner when I came.",
-    "When I came, they had finished dinner."
+    "She has been looking for this job for three months.",
+    "For three months, she has been looking for this job."
    ],
-   "reason": "From lesson 9: dinner was over **first**, so “had finished”."
+   "reason": "From lesson 9: started before, **still going on**, and “for” with a length."
   }
  ],
  "revision": {
   "recall": [
    {
     "id": "r1",
-    "idea": "usedto",
-    "ask": "पूर्वी आम्ही इथे राहायचो. What two things does “used to” tell your listener?",
-    "answer": "It was true then, and it isn’t true now.",
-    "mr": "पूर्वी होतं, आता नाही."
+    "idea": "arranged",
+    "ask": "मी उद्या मुंबईला जातोय. What does “I’m going” tell the listener that “I’ll go” doesn’t?",
+    "answer": "It’s already arranged: the ticket is booked, or somebody knows.",
+    "mr": "ठरलेलं: I’m going."
    },
    {
     "id": "r2",
-    "idea": "story",
-    "ask": "आम्ही जेवत होतो, तेवढ्यात दिवे गेले. Which part is the scene, and which is the event?",
-    "answer": "“We were having dinner” is the scene. “The lights went out” is the event.",
-    "mr": "चित्र: was + -ing. घटना: साधा भूतकाळ."
+    "idea": "goingto",
+    "ask": "You can see dark clouds. What do you say? And how do you say मी पोहायला शिकणार आहे?",
+    "answer": "It’s going to rain. I’m going to learn to swim.",
+    "mr": "मनात ठरवलंय, किंवा खूण दिसतेय: going to."
    },
    {
     "id": "r3",
+    "idea": "decided",
+    "ask": "Someone’s hands are full. Offer to open the door in English. Why not “I open the door”?",
+    "answer": "I’ll open the door for you. “I open” sounds like a habit. “I’ll” is an offer.",
+    "mr": "आत्ता ठरवलं: I’ll."
+   },
+   {
+    "id": "r4",
+    "idea": "later",
+    "ask": "Think of ten o’clock tonight. What will you be doing, and what will you have finished?",
+    "answer": "For example: “I’ll be watching a film. I’ll have done the dishes.”",
+    "mr": "त्या वेळी चालू असेल: will be doing. तोपर्यंत झालेलं असेल: will have done."
+   },
+   {
+    "id": "r5",
     "idea": "words",
-    "ask": "Which word partners say परत येणं, मागे ठेवून जाणं and क्षणभर विचार करणं? Use each in a sentence of your own.",
-    "answer": "Come back, leave behind and think for a moment. For example: “He thought for a moment. Then he came back, because he’d left his lunch behind.”",
+    "ask": "Which word partners say लग्न होणं, अजून एक and दोन आठवड्यांनी? Use each in a sentence of your own.",
+    "answer": "Get married, another and two weeks later. For example: “They got married in Goa. Two weeks later, there was another party in Pune.”",
     "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
    }
   ],
@@ -863,90 +1281,61 @@
     "id": "f1",
     "type": "type",
     "ask": "Correct this sentence",
-    "quote": "Did you used to play cricket at school?",
+    "quote": "I’ll wait here until you will finish.",
     "accepted": [
-     "Did you use to play cricket at school?",
-     "Did you play cricket at school?"
+     "I’ll wait here until you finish.",
+     "I’ll wait here until you’ve finished.",
+     "I will wait here until you finish."
     ],
-    "reason": "After “did”, the short form: **“use to”**."
+    "reason": "After “until”, **no “will”**, just as after “when”."
    },
    {
     "id": "f2",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "आम्ही फिरत होतो, तेवढ्यात पाऊस आला.",
+    "quote": "मी ते उचलतो. ते जड आहे.",
     "quoteMr": true,
     "accepted": [
-     "We were walking when it started raining.",
-     "We were walking when it started to rain.",
-     "We were walking when it began to rain.",
-     "We were walking when it began raining.",
-     "We were walking when it rained.",
-     "We were taking a walk when it started raining.",
-     "We were taking a walk when it started to rain.",
-     "We were taking a walk when it began to rain.",
-     "We were taking a walk when it began raining.",
-     "We were taking a walk when it rained.",
-     "We were having a walk when it started raining.",
-     "We were having a walk when it started to rain.",
-     "We were having a walk when it began to rain.",
-     "We were having a walk when it began raining.",
-     "We were having a walk when it rained.",
-     "We were out walking when it started raining.",
-     "We were out walking when it started to rain.",
-     "We were out walking when it began to rain.",
-     "We were out walking when it began raining.",
-     "We were out walking when it rained.",
-     "We were going for a walk when it started raining.",
-     "We were going for a walk when it started to rain.",
-     "We were going for a walk when it began to rain.",
-     "We were going for a walk when it began raining.",
-     "We were going for a walk when it rained.",
-     "We were on a walk when it started raining.",
-     "We were on a walk when it started to rain.",
-     "We were on a walk when it began to rain.",
-     "We were on a walk when it began raining.",
-     "We were on a walk when it rained.",
-     "We were strolling when it started raining.",
-     "We were strolling when it started to rain.",
-     "We were strolling when it began to rain.",
-     "We were strolling when it began raining.",
-     "We were strolling when it rained.",
-     "We were walking when the rain came.",
-     "We were walking when the rain started.",
-     "We were walking when the rain began.",
-     "We were taking a walk when the rain came.",
-     "We were taking a walk when the rain started.",
-     "We were taking a walk when the rain began.",
-     "We were out walking when the rain came.",
-     "We were out walking when the rain started.",
-     "We were out walking when the rain began.",
-     "We were on a walk when the rain came.",
-     "We were on a walk when the rain started.",
-     "We were on a walk when the rain began.",
-     "We were out for a walk when it started raining.",
-     "We were out for a walk when it started to rain.",
-     "We were out for a walk when it began to rain."
+     "I’ll carry it. It’s heavy.",
+     "I’ll carry that. It’s heavy.",
+     "I’ll lift it. It’s heavy.",
+     "I’ll lift that. It’s heavy.",
+     "I’ll take it. It’s heavy.",
+     "I’ll take that. It’s heavy.",
+     "I’ll pick up it. It’s heavy.",
+     "I’ll pick up that. It’s heavy.",
+     "I’ll carry it, it’s heavy.",
+     "I’ll carry that, it’s heavy.",
+     "I’ll lift it, it’s heavy.",
+     "I’ll lift that, it’s heavy.",
+     "Let me carry it. It’s heavy.",
+     "Let me carry that. It’s heavy.",
+     "Let me lift it. It’s heavy.",
+     "Let me lift that. It’s heavy.",
+     "Let me take it. It’s heavy.",
+     "Let me take that. It’s heavy.",
+     "I’ll pick it up. It’s heavy.",
+     "I’ll pick that up. It’s heavy."
     ],
-    "reason": "फिरत होतो is **the scene**: “were walking”. The rain is **the event**."
+    "reason": "You’re **offering right now**: “I’ll carry it”."
    },
    {
     "id": "f3",
     "type": "choose",
-    "ask": "A friend is surprised that you drink black coffee. You drink it every day now. What do you say?",
-    "correct": 1,
+    "ask": "Your brother asks about your plans for tonight. You’re meeting friends at eight. What do you say?",
+    "correct": 0,
     "options": [
      {
-      "text": "I use to it now.",
-      "reason": "This isn’t a sentence in English. Add **“I’m”** and the “d”."
+      "text": "I’m meeting some friends at eight.",
+      "reason": "It’s **arranged**, and it has a time."
      },
      {
-      "text": "I’m used to it now.",
-      "reason": "You’re **comfortable with it**: मला सवय झालीये."
+      "text": "I’ll meeting some friends at eight.",
+      "reason": "“Will” and “-ing” **don’t go together** like this."
      },
      {
-      "text": "I used to it now.",
-      "reason": "“Used to” needs **an action** after it. Here you want “I’m used to it”."
+      "text": "I meet some friends at eight.",
+      "reason": "This sounds like **every evening**."
      }
     ]
    },
@@ -954,19 +1343,21 @@
     "id": "f4",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "ती पूर्वी आमच्या शेजारी राहायची.",
+    "quote": "ती घरी आली, की मी तुला सांगतो.",
     "quoteMr": true,
     "parts": [
-     "used to",
-     "to us",
-     "live",
+     "you",
      "she",
-     "next door"
+     "gets home",
+     "tell",
+     "I’ll",
+     "when"
     ],
     "accepted": [
-     "She used to live next door to us."
+     "I’ll tell you when she gets home.",
+     "When she gets home, I’ll tell you."
     ],
-    "reason": "राहायची: true then, **not now**."
+    "reason": "A promise: “I’ll tell”. After “when”, **no “will”**."
    }
   ]
  }
