@@ -86,6 +86,18 @@ export const scenes = {
     ${at(196, 192, people.student('M-1-66L10-62L22-74'), 1.12)}${at(256, 194, people.girl('M-1-66L7-53L16-46'), 1.08)}<path class="t l" d="M266 156h20v16h-20Z"/><path class="l" d="M270 156c0-7 12-7 12 0"/>
     ${at(314, 194, people.student('M-1-66L4-50L16-48'), 1.1, true)}` },
 
+  // The start page's questions: a classroom, and a teacher who asks whether anyone has one.
+  shala: { box: '0 0 520 330', name: 'A teacher at a blackboard asks “Any questions?” and a student raises a hand', body: `${brush(14, 40, 492, 13, 18)}
+    <path class="l" d="M0 292H520"/><path class="h" d="${range(20, (i) => `M${8 + i * 26} ${300 + (i % 4) * 7}h${8 + (i % 3) * 8}`)}"/>
+    <path class="p l" d="M34 58h214v128H34Z"/><path class="k" d="M43 67h196v110H43Z"/><path class="p l" d="M28 186h226v8H28Z"/><path class="s l" d="M196 180h20v6h-20Z"/><path class="t l" d="M60 181h12v5H60Z"/>
+    <text x="128" y="116" style="font-size:27px;fill:#fbfaf7">काही प्रश्न?</text><text x="128" y="147" style="font-size:19px;font-weight:400;fill:#f4d7a8">Any questions?</text>
+    <path class="p l" d="M392 62h92v84h-92Z"/><path class="t l" d="M400 70h34v68h-34ZM442 70h34v68h-34Z"/><path class="h" d="M404 132l24-34M446 132l24-34M400 104h34M442 104h34"/><path class="s l" d="M386 146h104v7H386Z"/>
+    <circle class="p l" cx="320" cy="82" r="17"/><path class="l" d="M320 82V71M320 82l8 5"/>
+    <path class="p l" d="M44 292v-62h74v62Z"/><path class="s l" d="M36 222h90v9H36Z"/><path class="h" d="M54 246h54M54 260h54M54 274h54"/><path class="s l" d="M54 212h34v10H54Z"/><path class="t l" d="M58 203h30v9H58Z"/><path class="p l" d="M100 222v-12h12v12Z"/><path class="h" d="M103 210l-3-12M107 210v-13M110 210l3-11"/>
+    ${at(248, 292, people.aaji('M-1-65L-14-56L-24-72'), 1.55)}
+    <path class="l" d="M316 252h34M322 252l-5 40M344 252l5 40"/><path class="s l" d="M313 246h40v7h-40Z"/>${at(336, 248, seatedStudent, 1.55, true)}
+    ${at(440, 292, people.student('M-1-66L12-78L13-104'), 1.55, true)}` },
+
   // Questions: asking the way at a tea stall.
   tapri: { box: '0 0 640 214', name: 'A traveller asks the way at a roadside tea stall', body: `${brush(46, 36, 548, 8, 17)}${birds(60, 44)}${ground(196)}
     <path class="l" d="M92 196V52"/><path class="p l" d="M52 60h70l14 11-14 11H52Z"/><path class="s l" d="M136 92H70L56 103l14 11h66Z"/><path class="h" d="M64 71h48M80 103h46"/>

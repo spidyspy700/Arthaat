@@ -51,8 +51,9 @@
 
   <section class="ask-us">
     <h2>Good to know</h2>
+    <div class="ask-us__art" id="class"></div>
     <div>
-      <details class="fold"><summary>Who is it for?</summary><p>Anyone who speaks Marathi, already uses English and wants more from it: students, new graduates and people at work, in any field.</p></details>
+      <details class="fold" open><summary>Who is it for?</summary><p>Anyone who speaks Marathi, already uses English and wants more from it: students, new graduates and people at work, in any field.</p></details>
       <details class="fold"><summary>Why Marathi?</summary><p lang="mr">विनोद, आदर, टोमणा, आग्रह: मराठीत यांतला फरक तुम्हाला एका शब्दावरून कळतो. इथे तीच जाण इंग्रजीसाठी वापरली आहे.</p></details>
       <details class="fold"><summary>What does it cost?</summary><p>Nothing. There’s no sign-up either, and your answers stay on your device.</p></details>
       <details class="fold"><summary>What if I know some of it already?</summary><p>Every chapter ends with a test, and it’s open from the start. If a chapter feels familiar, <a class="plainlink" href="mockups/lesson.html?lesson=1-4">take its test first</a>.</p></details>
@@ -115,6 +116,8 @@ for (const [art, en, mr] of [
   ['bubble', 'Say it in English', 'विचार मराठीत, वाक्य इंग्रजीत. प्रत्येक धड्यात तुम्ही स्वतः बोलता आणि लिहिता.'],
   ['cards', 'Keep it', 'दुसऱ्या दिवशी पाच मिनिटं उजळणी. म्हणून शिकलेलं विसरत नाही.'],
 ]) { const li = el('li'); li.append(drawing(art), el('h3', '', en), inMr('p', '', mr)); $('#ways').append(li); }
+
+$('#class').append(scene('shala'));
 
 milestones.forEach((m) => {
   const li = el('li', done >= m.lesson ? 'is-done' : ''), t = el('div');

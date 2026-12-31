@@ -135,8 +135,9 @@ html.cover body { display: block; }
 @media (min-width: 760px) { .toc { grid-template-columns: 1fr 1fr; column-gap: 44px; } }
 @media (max-width: 759px) { .toc li > p:not([lang]) { display: none; } }
 
+.cover .fold { margin: 0; }
 .ask-us { display: grid; gap: 26px; padding: clamp(56px, 8vw, 100px) max(20px, 7vw); }
-@media (min-width: 900px) { .ask-us { grid-template-columns: 1fr 1.5fr; gap: 6vw; } }
+@media (min-width: 900px) { .ask-us { grid-template-columns: 1fr 1.1fr; grid-template-rows: auto 1fr; gap: 28px 6vw; } .ask-us > div:last-child { grid-area: 1 / 2 / 3 / 3; } }
 .ask-us .fold { border-color: var(--line); }
 
 .begin { display: grid; justify-items: center; gap: 14px; padding: clamp(64px, 9vw, 120px) 20px; border-top: 2px solid var(--ink); background-color: var(--tint); background-image: repeating-linear-gradient(0deg, rgb(255 255 255 / .22) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgb(143 74 12 / .07) 0 1px, transparent 1px 3px); text-align: center; }
