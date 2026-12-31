@@ -12,6 +12,7 @@ One line, one thing. The first word says what it is; ` | ` separates its fields.
 |---|---|
 | `title`, `scene`, `lead` | English and Marathi; a name from `js/scenes*.js` (each used once); the introduction |
 | `hook`, `hookloom`, `hookwhy` | Marathi, `*right`, wrong; threads; the reason in Marathi |
+| `tense` | `tense simple:past, continuous:past`: where the lesson sits in the tense table (chapter 2) |
 | `+ map` | lesson 5 only: the tense table (its rows are in `js/tenses.js`). Title, Marathi title, drawing, lead, Marathi note; then its questions |
 | `+ whole`, `b` | chapters 10-14: title, lead; then text, what it does, lesson id |
 | `=` | a step: id, title, Marathi title, marked word, drawing, short name |
@@ -52,5 +53,5 @@ three `way` (Marathi, plain, question, `polished` or `witty`) with `wp`, `ww` (l
 
 **Compare (`x`, `X`)** is read in this order: Marathi, the weaker sentence, its reason, the right sentence. So the reason speaks about the sentence above it and leads to the one below. If the first sentence is correct English and only heavy, stiff or unkind, end the line with `| better`: the page then says "Could be better", not "Wrong".
 
-**The new page order (agreed 2027-01-01, chapters 1 to 5 so far; move the others only when the user says so).** `order new` under `scene` turns it on (`compareFirst: true` in chapter 1, which has no scripts). Page 1, understand: the Marathi thought and its English, why (Marathi open, English one tap away), Compare, then the rule, said once. Page 2, use: grow the sentence, try. So the Marathi "why" gives the reason and leaves the rule to "Take away"; `notice` is only for naming the parts; the opening question tests something this lesson teaches; Compare begins with the usual Marathi order. Before moving another lesson over, read it from top to bottom as a learner.
+**The new page order (agreed 2027-01-01, in every chapter).** `order new` under `scene` turns it on (`compareFirst: true` in chapter 1, which has no scripts). Page 1, understand: the Marathi thought and its English, why (Marathi open, English one tap away), Compare, then the rule, said once. Page 2, use: grow the sentence, try. So the Marathi "why" gives the reason and leaves the rule to "Take away"; `notice` is only for naming the parts; the opening question tests something this lesson teaches; Compare begins with the usual Marathi order. Before moving another lesson over, read it from top to bottom as a learner.
 Moving a lesson: `order new`; a `lead` that is one small situation, fits the picture and leads into the opening question; `m` without its third part; `u` with the reason only; `k` as a full rule that stands alone; no "people say this" in an `X` reason, because the box already says it. `also` appears after the rule, as "Good to know".

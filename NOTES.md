@@ -110,10 +110,10 @@ the tests check its pattern for every lesson.
 
 **Read line by line (rule 11):** the start page, 1.1, 1.2 and 1.3 (2026-12-31).
 
-**Overnight plan (user, 2027-01-01: "do whatever you want to improve our website"; live site only when they say upload):** 1 Tenses rebuilt, done: lesson 5 is the tense table (`js/tenses.js`, `+ map`), 6 to 11 follow the grammar-book order, and a `tense simple:past, ...` line shows where a lesson sits in the table. The old lesson 6 script waits in `lessons/drafts/know-have-want.txt`. 2 Grammar names in the lesson titles. 3 Gaps: question tags (ch 1), ability (ch 3), superlatives, too and enough (ch 5), passive in other tenses (ch 7), "I wish" (ch 8). 4 Chapters 6 to 14 to the new page order.
+**Done overnight (2027-01-01, user: "do whatever you want to improve our website"; live site only when they say upload):** Tenses rebuilt (lesson 5 is the tense table: `js/tenses.js`, `+ map`; the old lesson 6 script waits in `lessons/drafts/know-have-want.txt`), grammar names in the lesson titles, new steps for the gaps (question tags, ability, superlatives, too and enough, the passive in any tense, "I wish"), and chapters 6 to 14 in the new page order. The user hasn't read any of it yet.
 
 **Resume here:** the user said (2026-12-31) "complete all the lessons and chapters", so write on without asking for each outline.
-**All 60 lessons are written** (2027-01-01), the course has an ending, and lesson 60 brings back what the learner wrote in lesson 1 (`first` in that lesson's saved work; `tools/browser-check/ending.mjs` plays it). **Chapters 1 to 5 have the new page order** (`order new` in a script, explained at the end of [the writing guide](docs/WRITING-LESSONS.md)); chapters 6 to 14 still have the old one and move when the user says so. **Next, in this order:** read every lesson again line by line, Marathi and English; the features in [Codex's plan](docs/CODEX-PLAN.md) (notebook, mistakes, writing); real learners; voices. To change or add a chapter: For each chapter:
+**All 60 lessons are written** (2027-01-01), the course has an ending, and lesson 60 brings back what the learner wrote in lesson 1 (`first` in that lesson's saved work; `tools/browser-check/ending.mjs` plays it). **All chapters have the new page order** (`order new` in a script, explained at the end of [the writing guide](docs/WRITING-LESSONS.md)). **Next, in this order:** read every lesson again line by line, Marathi and English; the features in [Codex's plan](docs/CODEX-PLAN.md) (notebook, mistakes, writing); real learners; voices. To change or add a chapter: For each chapter:
 1. Read its table in the [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md) (section 7, or 8 for chapters 10 to 14) and [WRITING-LESSONS](docs/WRITING-LESSONS.md), with one finished script as the pattern (`lessons/source/4-3.txt`; a chapter test: `4-5.txt`). Nothing else is needed.
 2. Write `lessons/source/<id>.txt`, two lessons per step, then `bash tools/check-lessons.sh <ids>`. It adds them to `js/course.js`, builds them and prints only what fails.
    Small changes: `python tools/edit-lessons.py` (`@id`, then `old ||| new` lines).
@@ -124,7 +124,7 @@ Then run `cognitive-load-analyser` over the chapter. Then three readers. New les
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 
 **Private view (only the user, signed in to Claude): https://claude.ai/artifact/2kd5Py562eWEdq8tXMLjqT**, lessons 1 to 60, no recordings and no microphone there. Made from `private-view/` (not in git): `site/` with all lessons in one `lessons/all.json`.
-If port 8090 is taken: `PORT=8092 node tools/serve.js`, and `PORT=8092` before `pages.mjs`. All 606 pages opened without a problem at both sizes on 2027-01-01.
+If port 8090 is taken: `PORT=8092 node tools/serve.js`, and `PORT=8092` before `pages.mjs`. Every page of every lesson opened without a problem at both sizes on 2027-01-01.
 
 **Test copy online: https://arthaat.pages.dev** *(user, 2026-12-31: Cloudflare, to test on a real learner)*. Cloudflare Pages project `arthaat`, uploaded by hand from the
 browser pane, where the user is signed in. Hidden from search engines. **It doesn't update itself:** run `python tools/build-site.py`, then open the project >
