@@ -79,7 +79,7 @@
       "model": {
         "mr": "ट्रेन कधी सुटते?",
         "en": "When does the train leave?",
-        "notice": "This is a direct question, so **“does”** **comes before “the train”**."
+        "notice": "This is a direct question, so **“does”** comes **before “the train”**."
       },
       "understand": {
         "loom": {
@@ -129,7 +129,7 @@
         {
           "en": "When does the next train leave?",
           "add": "next",
-          "note": "“The train” is now “the next train”. “Does” **still comes before it**.",
+          "note": "“The train” is now “the next train”. “Does” still comes **before** it.",
           "mr": "पुढची ट्रेन कधी सुटते?"
         },
         {
@@ -149,13 +149,13 @@
         {
           "wrong": "Did you booked the tickets?",
           "right": "Did you book the tickets?",
-          "why": "“Did” already **shows the past**, so the **action stays “book”**.",
+          "why": "“Did” already **shows the past**, so the action stays **“book”**.",
           "mr": "तू तिकिटं काढलीस का?"
         },
         {
           "wrong": "Why you didn’t call me?",
           "right": "Why didn’t you call me?",
-          "why": "“Didn’t” **comes before “you”**, just as “does” **comes before “the train”**.",
+          "why": "“Didn’t” comes **before “you”**, just as “does” comes **before “the train”**.",
           "mr": "तू मला फोन का नाही केलास?",
           "fluent": true
         }
@@ -173,11 +173,11 @@
             },
             {
               "text": "When does the library opens?",
-              "reason": "“Does” already has the “s”, so **the action is “open”**."
+              "reason": "“Does” already has the “s”, so the action is **“open”**."
             },
             {
               "text": "When does the library open?",
-              "reason": "“Does” **comes before “the library”**, and **the action is “open”**."
+              "reason": "“Does” comes **before “the library”**, and the action is **“open”**."
             }
           ]
         },
@@ -197,7 +197,7 @@
           "accepted": [
             "When did you fill in the form?"
           ],
-          "reason": "“Did” **comes before “you”**. It shows the past, so **the action is “fill in”**."
+          "reason": "“Did” comes **before “you”**. It shows the past, so the action is **“fill in”**."
         },
         {
           "id": "a3",
@@ -208,7 +208,7 @@
             "Where does she live now?",
             "Where is she living now?"
           ],
-          "reason": "“Does” **comes before “she”**, and **“lives” becomes “live”**."
+          "reason": "“Does” comes **before “she”**, and **“lives” becomes “live”**."
         },
         {
           "id": "a4",
@@ -255,7 +255,7 @@
       "model": {
         "mr": "स्टेशन कुठे आहे, ते सांगाल का?",
         "en": "Could you tell me where the station is?",
-        "notice": "“Is” **comes after “the station”**, as it does in a plain sentence."
+        "notice": "“Is” comes **after “the station”**, as it does in a plain sentence."
       },
       "understand": {
         "loom": {
@@ -293,7 +293,7 @@
           "pick": 3
         },
         "mr": "“Could you tell me” हाच इथे प्रश्न आहे, आणि त्यात “could” आधी आलंच आहे. म्हणून पुढच्या भागात **क्रम बदलत नाही**: where the station is. मराठीसारखंच, “is” शेवटी येतं.",
-        "en": "“Could you” already **does the asking**, so **the rest keeps the plain order**. “Does” and “did” aren’t needed either: “When does it open?” becomes “Could you tell me when it opens?” Do the same after “Do you know” and “I don’t know”."
+        "en": "“Could you” already **does the asking**, so the rest keeps **the plain order**. “Does” and “did” aren’t needed either: “When does it open?” becomes “Could you tell me when it opens?” Do the same after “Do you know” and “I don’t know”."
       },
       "takeaway": [
         "After “Could you tell me”, keep the order of a plain sentence.",
@@ -307,13 +307,13 @@
         {
           "en": "Could you tell me where the nearest station is?",
           "add": "nearest",
-          "note": "“The nearest station” is longer, and “is” **still comes after it**.",
+          "note": "“The nearest station” is longer, and “is” still comes **after** it.",
           "mr": "सगळ्यात जवळचं स्टेशन कुठे आहे, ते सांगाल का?"
         },
         {
           "en": "Could you tell me where the nearest station is and how long it takes to get there?",
           "add": "and how long it takes to get there",
-          "note": "The second part **keeps the plain order** too: “it takes”, not “does it take”. This is the sentence from the first page.",
+          "note": "The second part keeps **the plain order** too: “it takes”, not “does it take”. This is the sentence from the first page.",
           "mr": "सगळ्यात जवळचं स्टेशन कुठे आहे आणि तिथे पोहोचायला किती वेळ लागतो, ते सांगाल का?"
         }
       ],
@@ -347,7 +347,7 @@
           "options": [
             {
               "text": "Could you tell me where is the exam hall?",
-              "reason": "It’s polite, but “is” **should come after “the exam hall”**."
+              "reason": "It’s polite, but “is” should come **after “the exam hall”**."
             },
             {
               "text": "Could you tell me where the exam hall is?",
@@ -556,7 +556,7 @@
             "Can you please tell me what time the bus departs and what a ticket costs?",
             "Can you please tell me what time the bus departs and how much it costs?"
           ],
-          "reason": "**Both parts keep the plain order**: the bus leaves, the ticket is."
+          "reason": "**Both parts** keep the plain order: the bus leaves, the ticket is."
         }
       ]
     },
@@ -569,7 +569,7 @@
       "model": {
         "mr": "ट्रेन वेळेवर आहे का, ते बघतो.",
         "en": "I’ll check whether the train is on time.",
-        "notice": "“Whether” **does the work of का**, but it **comes before “the train is on time”**."
+        "notice": "“Whether” **does the work of का**, but it comes **before “the train is on time”**."
       },
       "understand": {
         "loom": {
@@ -606,8 +606,8 @@
           ],
           "pick": 1
         },
-        "mr": "“का” आला, की **उत्तर “हो” किंवा “नाही”** असतं. मराठीत “का” त्या भागाच्या शेवटी येतो. इंग्रजीत त्याचं काम “whether” करतो, **पण तो सुरुवातीला येतो**: whether the train is on time.",
-        "en": "Use “whether” **when the answer is yes or no**. After it, **keep the plain order**: the train is on time. In everyday English, you can also use “if”: I’ll check if the train is on time."
+        "mr": "“का” आला, की **उत्तर “हो” किंवा “नाही”** असतं. मराठीत “का” त्या भागाच्या शेवटी येतो. इंग्रजीत त्याचं काम “whether” करतो, पण तो **सुरुवातीला** येतो: whether the train is on time.",
+        "en": "Use “whether” **when the answer is yes or no**. After it, keep **the plain order**: the train is on time. In everyday English, you can also use “if”: I’ll check if the train is on time."
       },
       "takeaway": [
         "Checking a yes or a no? Put “whether” first, and then the plain order.",
@@ -621,7 +621,7 @@
         {
           "en": "I’ll check whether the 6:15 train is on time.",
           "add": "6:15",
-          "note": "“The 6:15 train” is longer, and “is” **still comes after it**.",
+          "note": "“The 6:15 train” is longer, and “is” still comes **after** it.",
           "mr": "६:१५ ची ट्रेन वेळेवर आहे का, ते बघतो."
         },
         {
@@ -661,11 +661,11 @@
           "options": [
             {
               "text": "I’ll ask is the shop open on Sunday.",
-              "reason": "**“Whether” is missing**, and “is” **should come after “the shop”**."
+              "reason": "**“Whether” is missing**, and “is” should come **after “the shop”**."
             },
             {
               "text": "I’ll ask whether is the shop open on Sunday.",
-              "reason": "“Whether” is right, but “is” **should come after “the shop”**."
+              "reason": "“Whether” is right, but “is” should come **after “the shop”**."
             },
             {
               "text": "I’ll ask whether the shop is open on Sunday.",
@@ -995,7 +995,7 @@
         "options": [
           {
             "text": "Is the train late?",
-            "reason": "In Marathi, ट्रेन लेट आहे can be a question or a plain sentence. In English, “is” **has to move to the front**."
+            "reason": "In Marathi, ट्रेन लेट आहे can be a question or a plain sentence. In English, “is” has to **move to the front**."
           },
           {
             "text": "The train is late.",
@@ -1134,7 +1134,7 @@
           },
           {
             "text": "We waited for the bus for twenty minutes.",
-            "reason": "The first “for” **goes with “wait”**. The second one says how long."
+            "reason": "The first “for” goes **with “wait”**. The second one says how long."
           },
           {
             "text": "We saw the way of the bus for twenty minutes.",
@@ -1263,7 +1263,7 @@
         "At what time does the shop close?",
         "When does the shop close?"
       ],
-      "reason": "A direct question, so **“does”** comes before “the shop”, and **the action is “close”**."
+      "reason": "A direct question, so **“does”** comes before “the shop”, and the action is **“close”**."
     },
     {
       "id": "t2",
@@ -1311,7 +1311,7 @@
         "I'll send the photos by tonight.",
         "By tonight, I'll send the photos."
       ],
-      "reason": "From lesson 1: “send” and “the photos” stay **side by side**. The time **goes last**."
+      "reason": "From lesson 1: “send” and “the photos” stay **side by side**. The time goes **last**."
     },
     {
       "id": "t5",
@@ -1388,7 +1388,7 @@
         "accepted": [
           "When did you buy this phone?"
         ],
-        "reason": "“Did” **comes before “you”**. It shows the past, so **the action is “buy”**."
+        "reason": "“Did” comes **before “you”**. It shows the past, so the action is **“buy”**."
       },
       {
         "id": "f2",
@@ -1408,11 +1408,11 @@
         "options": [
           {
             "text": "Does she works on Saturdays?",
-            "reason": "“Does” already has the “s”, so **the action is “work”**."
+            "reason": "“Does” already has the “s”, so the action is **“work”**."
           },
           {
             "text": "Does she work on Saturdays?",
-            "reason": "“Does” **comes before “she”**, and **the action is “work”**."
+            "reason": "“Does” comes **before “she”**, and the action is **“work”**."
           },
           {
             "text": "Is she work on Saturdays?",
@@ -1455,7 +1455,7 @@
         "options": [
           {
             "text": "It’s difficult to hear you on this phone.",
-            "reason": "Nobody is doing an action, so the sentence **starts with “it”**."
+            "reason": "Nobody is doing an action, so the sentence starts with **“it”**."
           },
           {
             "text": "Is difficult to hear you on this phone.",

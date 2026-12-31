@@ -127,19 +127,19 @@
         {
           "wrong": "The report Rohan checked.",
           "right": "Rohan checked the report.",
-          "why": "This is the Marathi order. In English, **start with who**.",
+          "why": "This is the Marathi order. In English, start with **who**.",
           "mr": "रिपोर्ट रोहनने तपासला."
         },
         {
           "wrong": "My manager the budget has approved.",
           "right": "My manager has approved the budget.",
-          "why": "The action, “has approved”, **goes before the thing**.",
+          "why": "The action, “has approved”, goes **before the thing**.",
           "mr": "माझ्या मॅनेजरने बजेट मंजूर केलं आहे."
         },
         {
           "wrong": "Hindi I can understand.",
           "right": "I can understand Hindi.",
-          "why": "Marathi can start with the topic. English **starts with who**, “I”.",
+          "why": "Marathi can start with the topic. English starts with **who**, “I”.",
           "mr": "हिंदी मला समजते.",
           "fluent": true
         }
@@ -189,7 +189,7 @@
           "accepted": [
             "My professor has approved my project."
           ],
-          "reason": "The action, “has approved”, **goes before the thing**, “my project”."
+          "reason": "The action, “has approved”, goes **before the thing**, “my project”."
         },
         {
           "id": "a5",
@@ -294,13 +294,13 @@
         {
           "en": "Rohan and two people from his team checked the report.",
           "add": "and two people from his team",
-          "note": "The “who” is longer. The action **still comes right after it**.",
+          "note": "The “who” is longer. The action still comes **right after** it.",
           "mr": "रोहन आणि त्याच्या टीममधल्या दोघांनी रिपोर्ट तपासला."
         },
         {
           "en": "Rohan and two people from his team checked every figure in the report.",
           "add": "every figure in",
-          "note": "Now the “thing” is longer too. The **order is still the same**.",
+          "note": "Now the “thing” is longer too. The order is still **the same**.",
           "mr": "रोहन आणि त्याच्या टीममधल्या दोघांनी रिपोर्टमधला प्रत्येक आकडा तपासला."
         }
       ]
@@ -314,7 +314,7 @@
       "model": {
         "mr": "रोहनने काल रात्री रिपोर्ट तपासला.",
         "en": "Rohan checked the report last night.",
-        "notice": "“Rohan checked the report” **doesn’t change**. The time, “last night”, **goes after it**."
+        "notice": "“Rohan checked the report” **doesn’t change**. The time, “last night”, goes **after** it."
       },
       "understand": {
         "loom": {
@@ -429,7 +429,7 @@
             "Please send the signed form by Friday.",
             "By Friday, please send the signed form."
           ],
-          "reason": "“Send” and “the signed form” stay **side by side**. The time **goes last**."
+          "reason": "“Send” and “the signed form” stay **side by side**. The time goes **last**."
         },
         {
           "id": "b4",
@@ -590,19 +590,19 @@
         {
           "wrong": "Rohan checks always the report.",
           "right": "Rohan always checks the report.",
-          "why": "“Always” **goes before the action**, not after it.",
+          "why": "“Always” goes **before the action**, not after it.",
           "mr": "रोहन नेहमी रिपोर्ट तपासतो."
         },
         {
           "wrong": "We have sent already the invoice.",
           "right": "We have already sent the invoice.",
-          "why": "“Already” **goes right after the helper**, “have”.",
+          "why": "“Already” goes **right after the helper**, “have”.",
           "mr": "आम्ही इन्व्हॉइस आधीच पाठवलं आहे."
         },
         {
           "wrong": "He comes always late.",
           "right": "He always comes late.",
-          "why": "“Always” **goes before the action**, “comes”.",
+          "why": "“Always” goes **before the action**, “comes”.",
           "mr": "तो नेहमी उशिरा येतो.",
           "fluent": true
         }
@@ -620,7 +620,7 @@
             },
             {
               "text": "I’ve already booked the tickets.",
-              "reason": "“Already” **goes right after the helper**, “have”."
+              "reason": "“Already” goes **right after the helper**, “have”."
             },
             {
               "text": "Already I’ve booked the tickets.",
@@ -645,7 +645,7 @@
             "On Mondays we usually meet.",
             "Usually we meet on Mondays."
           ],
-          "reason": "“Usually” **goes before the action**. The time **goes last**."
+          "reason": "“Usually” goes **before the action**. The time goes **last**."
         },
         {
           "id": "c2",
@@ -713,7 +713,7 @@
             "I always set out early, but the train's already gone today.",
             "I always set out early, but the train's already departed today."
           ],
-          "reason": "“Always” **goes before the action**, “leave”. “Already” **goes right after the helper**, “has”."
+          "reason": "“Always” goes **before the action**, “leave”. “Already” goes **right after the helper**, “has”."
         }
       ],
       "grow": [
@@ -724,13 +724,13 @@
         {
           "en": "Rohan always checks the report before the morning meeting.",
           "add": "before the morning meeting",
-          "note": "“Always” **stays with the action**. The time **goes to the end**.",
+          "note": "“Always” stays **with the action**. The time goes **to the end**.",
           "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो."
         },
         {
           "en": "Rohan always checks the report before the morning meeting, and today he has already sent it to the client.",
           "add": "and today he has already sent it to the client",
-          "note": "“Already” **comes right after “has”**. This is the sentence from the first page.",
+          "note": "“Already” comes **right after “has”**. This is the sentence from the first page.",
           "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो, आणि आज त्याने तो क्लायंटला आधीच पाठवला आहे."
         }
       ]
@@ -1044,7 +1044,7 @@
         "We'll discuss the new design on Monday.",
         "On Monday, we'll discuss the new design."
       ],
-      "reason": "“Discuss” and “the new design” stay **side by side**. The time **goes last**."
+      "reason": "“Discuss” and “the new design” stay **side by side**. The time goes **last**."
     },
     {
       "id": "t3",
@@ -1177,7 +1177,7 @@
         "accepted": [
           "Please read the question again."
         ],
-        "reason": "“Read” and “the question” stay **side by side**, and “again” **goes last**."
+        "reason": "“Read” and “the question” stay **side by side**, and “again” goes **last**."
       },
       {
         "id": "f3",
@@ -1199,7 +1199,7 @@
         "options": [
           {
             "text": "The guests have left just the hotel.",
-            "reason": "“Just” **goes after the helper**, “have”."
+            "reason": "“Just” goes **after the helper**, “have”."
           },
           {
             "text": "The guests have just left the hotel.",

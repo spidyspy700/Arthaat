@@ -241,5 +241,5 @@ main .hour [lang="mr"], p.lead[lang="mr"] { font-size: 18px; line-height: 1.7; }
   .spread:has(.loom--four) .takeaway { margin-top: 4px; }
 }
 
-/* ---------- the words of an explanation that matter most, as if gone over with a marker ---------- */
-.focus { font-weight: 600; background: linear-gradient(transparent 76%, var(--tint) 76%, var(--tint) 95%, transparent 95%); }
+/* ---------- the words of an explanation that matter most: plain strong ink, as school readers print them ---------- */
+.focus { color: var(--ink); font-weight: 700; }

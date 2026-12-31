@@ -92,8 +92,10 @@ Work is on branch `week-1`.
   exercises, word lists or phones, where one column is easier to follow.
 
 - 2026-12-31 — **Main words are marked in every explanation** *(user: subtle, and in every portion still to come)*. In the lesson files, put `**two stars**` round the one to three phrases that carry the point (`why`, `reason`, `notice`,
-  `understand`, `jokeMr`, grow notes). Never most of the line; a very short line needs none. `tests/lessons.test.js` checks this for every lesson.
-- 2026-12-31 — **Each stop of the story names the time and place, says what happened, and then "तुम्हाला म्हणायचंय:"** *(user: the bus scene confused, and its joke didn't land)*. The joke is now the hair that was black when the wait began.
+  `understand`, `jokeMr`, grow notes). Never most of the line; a very short line needs none. They're printed
+  in strong black, with no underline or marker: that's how Balbharati's own books do it (Std 8 English p. 24-25, Std 9 Marathi p. 31, on ebalbharati.in), and the second colour stays for headings.
+  Mark words that mean something when read alone: “goes **before the action**”, not “**still comes right after it**”. `tests/lessons.test.js` checks this for every lesson.
+- 2026-12-31 — **Each stop of the story names the time and place, says what happened, and then "तुम्हाला म्हणायचंय:"** *(user: the bus scene confused, and its joke didn't land)*. The joke is now “I’ve gone grey waiting for this bus.” (“I had black hair when…” was correct but made people work the joke out.)
   A joke must be clear from the situation alone.
 
 ## Next steps

@@ -42,7 +42,7 @@
         ],
         "pick": 2
       },
-      "why": "मराठीत “अजून उघडलं नाही” एवढं पुरतं. काय उघडलं नाही, ते आपोआप कळतं. **इंग्रजीत “it” हवंच**. नाहीतर “I haven’t opened yet” ऐकून एखादा दुकानदार बोलतोय असं वाटतं!"
+      "why": "मराठीत “अजून उघडलं नाही” एवढं पुरतं. काय उघडलं नाही, ते आपोआप कळतं. इंग्रजीत **“it” हवंच**. नाहीतर “I haven’t opened yet” ऐकून एखादा दुकानदार बोलतोय असं वाटतं!"
     },
     "can": [
       {
@@ -119,7 +119,7 @@
         {
           "en": "It takes three hours to get to Mumbai.",
           "add": "to get to Mumbai",
-          "note": "“It” **stays at the start**. The new part **says what takes three hours**.",
+          "note": "“It” stays **at the start**. The new part says what takes three hours.",
           "mr": "मुंबईला जायला तीन तास लागतात."
         },
         {
@@ -145,7 +145,7 @@
         {
           "wrong": "In Pune is very hot today.",
           "right": "It’s very hot in Pune today.",
-          "why": "Sentences about the weather **start with “it”**. The place goes later.",
+          "why": "Sentences about the weather start with **“it”**. The place goes later.",
           "mr": "आज पुण्यात खूप गरम आहे.",
           "fluent": true
         }
@@ -163,11 +163,11 @@
             },
             {
               "text": "It’s raining in Mumbai.",
-              "reason": "Sentences about the weather **start with “it”**: it’s raining, it’s hot, it’s windy."
+              "reason": "Sentences about the weather start with **“it”**: it’s raining, it’s hot, it’s windy."
             },
             {
               "text": "In Mumbai is raining.",
-              "reason": "**“It” is missing**. A place such as “in Mumbai” **can’t stand in for it**."
+              "reason": "**“It” is missing**. A place such as “in Mumbai” can’t stand in for it."
             }
           ]
         },
@@ -386,7 +386,7 @@
             "It's tough to find taxis at night, so it's best to set out early.",
             "It's tough to find taxis at night, so it's best to go early."
           ],
-          "reason": "**Both halves need “it”**: it’s difficult, and it’s better."
+          "reason": "**Both halves** need “it”: it’s difficult, and it’s better."
         }
       ]
     },
@@ -399,7 +399,7 @@
       "model": {
         "mr": "सहा वाजता एक ट्रेन आहे.",
         "en": "There’s a train at six.",
-        "notice": "The train **is news to the listener**, so the sentence starts with “there’s”."
+        "notice": "The train is **news** to the listener, so the sentence starts with “there’s”."
       },
       "understand": {
         "loom": {
@@ -430,7 +430,7 @@
           ],
           "pick": 0
         },
-        "mr": "मराठीत “आहे” शेवटी येतं, आणि तेवढं पुरतं. इंग्रजीत एखादी गोष्ट पहिल्यांदा सांगताना **ते सुरुवातीला येतं**, “there” बरोबर: There’s a train at six. **एकासाठी “there’s”**, **जास्त असतील तर “there are”**.",
+        "mr": "मराठीत “आहे” शेवटी येतं, आणि तेवढं पुरतं. इंग्रजीत एखादी गोष्ट पहिल्यांदा सांगताना ते **सुरुवातीला** येतं, “there” बरोबर: There’s a train at six. **एकासाठी “there’s”**, **जास्त असतील तर “there are”**.",
         "en": "“There” tells the listener that **something new is coming**. After that, they know the thing, so **you can call it “it”**: There’s a train at six. It’s direct."
       },
       "takeaway": [
@@ -445,7 +445,7 @@
         {
           "en": "There’s a direct train at six.",
           "add": "direct",
-          "note": "The thing gets longer. “There’s” **stays at the start**.",
+          "note": "The thing gets longer. “There’s” stays **at the start**.",
           "mr": "सहा वाजता एक थेट ट्रेन आहे."
         },
         {
@@ -459,7 +459,7 @@
         {
           "wrong": "At six one train is.",
           "right": "There’s a train at six.",
-          "why": "This is the Marathi order, with आहे at the end. **English opens with “there’s”**.",
+          "why": "This is the Marathi order, with आहे at the end. English opens with **“there’s”**.",
           "mr": "सहा वाजता एक ट्रेन आहे."
         },
         {
@@ -471,7 +471,7 @@
         {
           "wrong": "In our office one cafeteria is there.",
           "right": "There’s a cafeteria in our office.",
-          "why": "“There” **opens the sentence**, and the place **goes to the end**.",
+          "why": "“There” **opens the sentence**, and the place goes **to the end**.",
           "mr": "आमच्या ऑफिसमध्ये एक कॅफेटेरिया आहे.",
           "fluent": true
         }
@@ -489,7 +489,7 @@
             },
             {
               "text": "There’s a new café near our college.",
-              "reason": "The café **is news to your friend**, so **“there’s”** comes first."
+              "reason": "The café is **news** to your friend, so **“there’s”** comes first."
             },
             {
               "text": "It’s a new café near our college.",
@@ -512,7 +512,7 @@
             "There are two banks on this road.",
             "On this road, there are two banks."
           ],
-          "reason": "Two banks, so **“there are”**. The place **goes to the end**."
+          "reason": "Two banks, so **“there are”**. The place goes **to the end**."
         },
         {
           "id": "b3",
@@ -640,7 +640,7 @@
         {
           "en": "I booked the ticket last night and sent it to Meera.",
           "add": "last night",
-          "note": "The time goes **after the thing**, as in lesson 1. “It” **stays right after “sent”**.",
+          "note": "The time goes **after the thing**, as in lesson 1. “It” stays **right after “sent”**.",
           "mr": "मी काल रात्री तिकीट काढून मीराला पाठवलं."
         },
         {
@@ -666,7 +666,7 @@
         {
           "wrong": "Yes, I received.",
           "right": "Yes, I received it.",
-          "why": "In Marathi, हो, मिळालं is a full answer. In English, “received” **needs its thing**.",
+          "why": "In Marathi, हो, मिळालं is a full answer. In English, “received” needs **its thing**.",
           "mr": "हो, मिळालं.",
           "fluent": true
         }
@@ -680,7 +680,7 @@
           "options": [
             {
               "text": "Yes, I got.",
-              "reason": "Got what? “Got” **needs its thing**."
+              "reason": "Got what? “Got” needs **its thing**."
             },
             {
               "text": "Yes, I got it.",
@@ -708,7 +708,7 @@
           "accepted": [
             "She filled in the form and sent it to the college."
           ],
-          "reason": "Two actions, and **each has its thing**: the form, it."
+          "reason": "Two actions, and each has **its thing**: the form, it."
         },
         {
           "id": "c3",
@@ -848,7 +848,7 @@
             "Yesterday, I took some pictures and sent them to Mira, but she hasn't looked at them.",
             "Yesterday, I took some pictures and sent them to Mira, but she didn't look at them."
           ],
-          "reason": "Three actions, and **each has its thing**: the photos, them, them."
+          "reason": "Three actions, and each has **its thing**: the photos, them, them."
         }
       ]
     }
@@ -1083,7 +1083,7 @@
         "options": [
           {
             "text": "I’m not sure.",
-            "reason": "This means that you have some idea, **but you may be wrong**."
+            "reason": "This means that you have some idea, but **you may be wrong**."
           },
           {
             "text": "I have no idea.",
@@ -1154,7 +1154,7 @@
       "accepted": [
         "It's raining, so take an umbrella."
       ],
-      "reason": "Sentences about the weather **start with “it”**."
+      "reason": "Sentences about the weather start with **“it”**."
     },
     {
       "id": "t2",
@@ -1182,7 +1182,7 @@
       "options": [
         {
           "text": "There’s a lift behind the stairs.",
-          "reason": "The lift **is news to the visitor**, so **“there’s”** comes first."
+          "reason": "The lift is **news** to the visitor, so **“there’s”** comes first."
         },
         {
           "text": "A lift is there behind the stairs.",
@@ -1202,7 +1202,7 @@
       "accepted": [
         "She has just finished her lunch."
       ],
-      "reason": "From lesson 1: “just” **goes right after the helper**, “has”."
+      "reason": "From lesson 1: “just” goes **right after the helper**, “has”."
     },
     {
       "id": "t5",
@@ -1343,7 +1343,7 @@
           "The mangoes were sweet, so I bought them for my mother.",
           "The mangoes were sweet, so I bought some for my mother."
         ],
-        "reason": "Bought what? “Them”, **or “some”** if you didn’t buy them all."
+        "reason": "Bought what? “Them”, or **“some”** if you didn’t buy them all."
       },
       {
         "id": "f5",
