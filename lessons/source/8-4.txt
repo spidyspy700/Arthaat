@@ -1,0 +1,130 @@
+title If it had happened | झालं असतं तर
+scene missed
+lead असता, असती, असतं: these small words carry everything that didn't happen. Marathi uses the same ones for today and for yesterday. English keeps the two apart, and that's the whole lesson.
+hook मी तुझ्या जागी असतो, तर माफी मागितली असती. | *If I were you, I'd apologise. | If I was at your place, I will apologise.
+hookloom मी;तुझ्या जागी असतो;तर;माफी मागितली असती > If;I;were you;I'd apologise > 0-1 1-2! 2-0 3-3 ^2
+hookwhy "तुझ्या जागी" साठी इंग्रजीत जागा लागतच नाही: **"if I were you"**. आणि ही फक्त कल्पना आहे, हे दाखवायला "am" च्या ऐवजी **"were"** येतो.
+
+= now | "If I had a car": it isn't true now | गाडी असती, तर: आत्ता खरं नाही | had | train | Imagining now
+m माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं. | If I had a car, I'd drive you home. | You have no car **now**. "Had" tells everyone that you're only imagining one.
+l माझ्याकडे;गाडी;असती;तर;मी तुला घरी सोडलं असतं > If;I;had;a car;I'd drive you home > 0-1 1-3 2-2! 3-0 4-4 ^2
+u "असती" म्हणजे **खरं तर नाहीये**. इंग्रजीत हे दाखवायला काळ **एक पाऊल मागे** जातो: have चं "had", आणि will चं "would". गोष्ट मात्र आत्ताचीच आहे, फक्त कल्पनेतली.
+v This step back isn't about time but about **distance from the truth**: "If I had" means "I don't have". After "if", use the past form, and in the other half, **"would"**, "could" or "might". With "be", careful speakers say **"were"** for everybody: if I were you, if she were here.
+k If I had, I would. But I don't. | असती: had. सोडलं असतं: would.
+g If I had a car, I'd drive you home every day. | every day | It goes with **"drive"**, at the end. | माझ्याकडे गाडी असती, तर मी तुला रोज घरी सोडलं असतं.
+g If I had a car, I'd drive you home every day, and we could stop for tea on the way. | and we could stop for tea on the way | "Can" steps back as well: **"could"**. | माझ्याकडे गाडी असती, तर मी तुला रोज घरी सोडलं असतं, आणि आपण वाटेत चहाला थांबलो असतो.
+x If I would have money, I would buy it. | If I had money, I would buy it. | पैसे असते is **"had money"**. "Would" stays in the other half. | माझ्याकडे पैसे असते, तर मी ते घेतलं असतं.
+x If I am the captain, I would change the team. | If I were the captain, I would change the team. | You aren't the captain, so **"were"**. | मी कॅप्टन असतो, तर टीम बदलली असती.
+X I wish I have more time. | I wish I had more time. | "I wish" is about something that **isn't true**, so it steps back too. | माझ्याकडे अजून वेळ असता, तर बरं झालं असतं.
+c Your friend has been offered a job and can't decide. What do you say?
+* If I were you, I'd take it. | It's imagined, so **"were"**, and then "I'd".
+- If I am you, I'll take it. | You can't really **be** your friend.
+- If I were you, I'll take it. | Both halves step back: **"I'd"**, not "I'll".
+a मी पक्षी असतो, तर रोज गोव्याला गेलो असतो. | If ; I ; were ; a bird, ; I'd fly ; to Goa ; every day. | You aren't a bird, so **"were"** and "I'd". | I'd fly to Goa every day if I were a bird.
+f If I know the answer, I would tell you. | If I knew the answer, I would tell you. // If I knew the answer, I'd tell you. // If I know the answer, I will tell you. // If I know the answer, I'll tell you. // I would tell you if I knew the answer. // I'd tell you if I knew the answer. | "I would" shows that you don't know it, so **"knew"**.
+s माझं घर मोठं असतं, तर मी कुत्रा पाळला असता. | If my [house/home] were [bigger/big/larger/large], [I'd/I would] [have/get/keep] a dog. // If my [house/home] was [bigger/big/larger/large], [I'd/I would] [have/get/keep] a dog. // If I had a [bigger/big/larger/large] [house/home], [I'd/I would] [have/get/keep] a dog. // If my house had been [bigger/big], I would have [had/got/kept] a dog. // [I'd/I would] [have/get/keep] a dog if I had a [bigger/big/larger/large] [house/home]. | The house is small, so it steps back: **"were"** or "had".
+no If my house will be big, I would keep a dog. | If I would have a big house, I'd keep a dog.
+
+= past | "If we'd had time": it's too late now | वेळ असता, तर: आता उशीर झाला | would have come | clip | Looking back
+m काल वेळ असता, तर आम्ही आलो असतो. | If we'd had time yesterday, we would have come. | Yesterday is over. One step back isn't enough, so English takes **two**.
+l काल;वेळ;असता;तर;आम्ही;आलो असतो > If;we'd had;time;yesterday;we;would have come > 0-3 1-2 2-1 3-0 4-4 5-5! ^5
+u मराठीत "असता" आजसाठीही चालतो, आणि कालसाठीही. इंग्रजीत कालसाठी **अजून एक पाऊल मागे** जावं लागतं: had चं "had had", आणि would come चं **"would have come"**. म्हणून आधी स्वतःला विचारा, की गोष्ट आत्ताची आहे, की होऊन गेलेली.
+v For a past that can't be changed, use **"had" and the third form** after "if", and **"would have" and the third form** in the other half. In speech, "had" and "would" both shrink to 'd: If we'd known, we'd have waited. If the result is still true today, end with a plain "would": If I'd slept well, I wouldn't be so tired now.
+k If we'd had time, we would have come. But we didn't. | होऊन गेलं: had + तिसरं रूप, would have + तिसरं रूप.
+g If we'd had time yesterday, we would have come to the party. | to the party | The place comes **after the action**. | काल वेळ असता, तर आम्ही पार्टीला आलो असतो.
+g If we'd had time yesterday, we would have come to the party, and you wouldn't be so angry with us now. | and you wouldn't be so angry with us now | The party is over, but the anger is **still here**: "wouldn't be". | काल वेळ असता, तर आम्ही पार्टीला आलो असतो, आणि तू आत्ता आमच्यावर इतका चिडला नसतास.
+x If I would have known, I would have helped you. | If I had known, I would have helped you. | "Would have" belongs in **one half only**. | मला माहीत असतं, तर मी तुला मदत केली असती.
+x If you had told me, I would come yesterday. | If you had told me, I would have come yesterday. | Yesterday is over, so **"would have come"**. | तू सांगितलं असतंस, तर मी काल आलो असतो.
+X I should of called you. | I should have called you. | "Should've" **sounds like** "should of", so people all over the world write it this way. | मी तुला फोन करायला हवा होता.
+c The bus left one minute before you got there. What do you say?
+* If I'd run, I would have caught it. | It's over, so **two steps back** in both halves.
+- If I ran, I would catch it. | This is about **now**, and the bus has gone.
+- If I'd run, I would catch it. | The catching is over too: **"would have caught"**.
+a तू फोन केला असतास, तर मी थांबलो असतो. | If ; you'd ; called, ; I ; would have ; waited. | "You'd" is **"you had"** here. | I would have waited if you'd called.
+f If I saw you yesterday, I would have said hello. | If I had seen you yesterday, I would have said hello. // If I'd seen you yesterday, I would have said hello. // If I'd seen you yesterday, I'd have said hello. // I would have said hello if I had seen you yesterday. // I would have said hello if I'd seen you yesterday. | Yesterday is over, so **"had seen"**.
+s पाऊस पडला नसता, तर आम्ही जिंकलो असतो. | If it [hadn't/had not] rained, we [would have/would've/could have] won. // If it [hadn't/had not] rained, we'd have won. // We [would have/would've/could have] won if it [hadn't/had not] rained. | पडला नसता is **"hadn't rained"**.
+no If it didn't rain, we would win. | If it wouldn't have rained, we would have won.
+
++ read | The field by the road | ticket | A family in a car, a big hotel, and a story that everybody knows. Almost.
+p Every time they drove past the big hotel on the Pune road, Uncle slowed down and sighed. "If I'd bought that field in 1985," he said, "we'd be rich now. It was only two thousand rupees."
+p The family had heard this many times. But today, Sagar asked something new. "Why didn't you buy it?"
+p "I didn't have two thousand rupees," said Uncle. "If I'd had the money, I would have bought it the same day. I knew that the road would come here one day. Nobody else did."
+p "So who bought it?"
+p "A man called Shinde. If he'd been a little slower, I might have found the money."
+p "But how did he know about the road?" asked Sagar.
+p Uncle looked straight ahead. "I told him," he said. "We were having tea, and he was very interested. He even paid for mine."
+p Nobody spoke for a kilometre.
+p "So he bought you a cup of tea," said Aunt from the back seat, "and you gave him a hotel."
+gl drove past the big hotel | मोठ्या हॉटेलवरून गेले
+gl sighed | उसासा टाकला
+gl I might have found the money | कदाचित मी पैसे जमवले असते
+gl He even paid for mine | माझ्या चहाचे पैसेसुद्धा त्यानेच दिले
+c Why didn't Uncle buy the field?
+* He didn't have the money. | "**If I'd had** the money" means that he didn't.
+- He didn't know about the road. | He's the one who **did** know.
+- He didn't want to be rich. | He **sighs** every time they pass.
+c "If he'd been a little slower, I might have found the money." What really happened?
+* Shinde was quick, and Uncle was late. | "If he'd been slower" means that he **wasn't slow**.
+- Shinde was slow, and Uncle was quick. | It's **the other way round**.
+- Shinde and Uncle both found the money. | Only **Shinde** did.
+c What did Aunt understand?
+* Uncle gave away a very good idea. | He **told Shinde** about the road, for one cup of tea.
+- Uncle never liked Shinde or his tea. | He **enjoyed** the tea.
+- Uncle still owns half of the hotel. | He owns **the story**, and nothing else.
+j रस्ता येणार, हे फक्त काकांना माहीत होतं. मग शिंदेंना कसं कळलं? **काकांनीच सांगितलं**, चहा पिता पिता! एका चहाच्या बदल्यात हॉटेल गेलं. आणि इतकी वर्षं काका फक्त अर्धीच गोष्ट सांगत होते.
+
++ words
+w drive past something | -वरून गाडीने जाणं | "Past" means that you go by and don't stop: walk past, drive past. | drove past the big hotel | We walked past your house yesterday.
+w slow down | वेग कमी करणं | "Slow down" is for cars and for people who talk too fast. | Uncle slowed down | Slow down! There's a school here.
+w a man called Shinde | शिंदे नावाचा माणूस | नावाचा comes before the person. "Called" comes after. | A man called Shinde | I know a village called Wai.
+w one day | एक दिवस, कधीतरी | For a future without a date, English says "one day" or "some day". | would come here one day | One day, I'll write a book.
+w look straight ahead | सरळ समोर बघणं | "Straight ahead" is for directions too: Go straight ahead. | looked straight ahead | Look straight ahead and smile.
+w find the money | पैसे जमवणं | When you need a sum and don't have it yet, you "find" the money. | found the money | We found the money somehow.
+w the back seat | मागची सीट | The one in front is "the front seat", and the one beside the glass is "the window seat". | the back seat | The children sat in the back seat.
+w every time | प्रत्येक वेळी | प्रत्येक वेळी जेव्हा is just "every time", with no "when" after it. | Every time they drove past | Every time I call, he's asleep.
+f Every time when I see him, he's eating. | Every time I see him, he's eating. // Whenever I see him, he's eating. // He's eating every time I see him. | "Every time" does the work alone, with **no "when"**.
+c Your friend is driving much too fast. What do you say?
+* Please slow down. | वेग कमी करणं is **"slow down"**.
+- Please lower down. | You lower **your voice**, not a car.
+- Please low the speed. | "Low" isn't an action. You'd need **"reduce the speed"**.
+s माझी मीरा नावाची एक मैत्रीण आहे. | I have a friend [called/named] Meera. // I've got a friend [called/named] Meera. // I have a friend whose name is Meera. | नावाची is **"called"**, and it comes after the friend.
+no I have one Meera name friend. | I have a friend her name is Meera.
+
++ write | The other road | ticket | Everyone has a moment that could have gone another way. It makes a good story, and it's a favourite question in interviews.
+t College | Write about one small moment in three sentences: what happened, what would have happened if it had gone another way, and what you'd say or do now.
+y I missed the last bus because I stopped to buy a samosa.
+y If I'd gone hungry, I would have been home by nine.
+y But I wouldn't have met Aisha, who had missed it for the same reason.
+t Work | Write about one small moment in three sentences: what happened, what would have happened if it had gone another way, and what you'd do now.
+y We sent a customer last year's price, and they accepted it in two minutes.
+y If we'd checked the date, we would have seen the mistake.
+y If I were sending it today, I'd ask a second person to read it.
+n काय झालं: साधा भूतकाळ. | What happened: the simple past.
+n झालं असतं तर: had + तिसरं रूप, would have + तिसरं रूप. | What didn't happen: "had" and "would have", each with the third form.
+n आत्ताची कल्पना: were, would. | Imagining now: "were" or the past form, and "would".
+h There's no "would" straight after "if".
+h For the past, both halves have a third form.
+h "Should have" is written with "have", not "of".
+
++ test
+f If they would have asked, we would have said yes. | If they had asked, we would have said yes. // If they'd asked, we would have said yes. // If they'd asked, we'd have said yes. // We would have said yes if they had asked. // We would have said yes if they'd asked. | After "if", **"had asked"**.
+c The top shelf is too high for you. What do you say?
+* If I were taller, I could reach it. | You aren't tall **now**, so "were" and "could".
+- If I am taller, I could reach it. | It isn't true, so it **steps back**: "were".
+- If I were taller, I can reach it. | "Can" steps back too: **"could"**.
+s मी तुझ्या जागी असतो, तर तिला फोन केला असता. | If I were you, [I'd/I would] [call/phone/ring] her. // If I were in your place, [I'd/I would] [call/phone/ring] her. // [I'd/I would] [call/phone/ring] her if I were you. // If I had been you, I would have [called/phoned/rung] her. // If [I'd/I had] been in your place, I would have [called/phoned/rung] her. | तुझ्या जागी is **"if I were you"**.
+no If I am you, I will call her. | If I was at your place, I'll call her.
+f Unless you don't tell me, I can't help. | Unless you tell me, I can't help. // If you don't tell me, I can't help. // I can't help unless you tell me. | From lesson 35: "unless" has **its own "not"**.
+a आपण बघितलेलं घर विकलं गेलंय. | The house ; that ; we ; saw ; has been ; sold. | From lesson 34: बघितलेलं goes **after** the house.
++ revision
+r now | माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं. What do "have" and "will" become? | "Had" and "would": If I had a car, I'd drive you home. | आत्ताची कल्पना: एक पाऊल मागे.
+r past | काल वेळ असता, तर आम्ही आलो असतो. How far back do you go? | Two steps: If we'd had time yesterday, we would have come. | होऊन गेलेली गोष्ट: दोन पावलं मागे.
+r words | Which word partners say वेग कमी करणं, नावाचा and कधीतरी? Use each in a sentence of your own. | Slow down, called and one day. For example: "I have a neighbour called Patil, who drives like a rocket. One day, he'll slow down and see his own street." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f I wish I can sing like her. | I wish I could sing like her. | After "I wish", it steps back: **"could"**.
+s मला माहीत असतं, तर मी आलो नसतो. | If [I'd/I had] known, I [wouldn't have/would not have] come. // I [wouldn't have/would not have] come if [I'd/I had] known. // If [I'd/I had] known, I'd not have come. | It's over, so **"had known"** and "wouldn't have come".
+no If I would know, I wouldn't come. | If I knew, I didn't come.
+c You slept for three hours, and now it's morning. What do you say?
+* If I'd slept well, I'd feel better now. | The night is over, but you feel it **now**.
+- If I slept well, I'd have felt better now. | The night is over, so **"I'd slept"**.
+- If I'd sleep well, I feel better now. | "I'd sleep" is **"I would sleep"**. After "if", you need "I'd slept".
+a तो धावला नसता, तर त्याची ट्रेन चुकली असती. | He ; would have ; missed ; the train ; if ; he ; hadn't ; run. | He did run, and he caught it: **"if he hadn't run"**. | If he hadn't run, he would have missed the train.

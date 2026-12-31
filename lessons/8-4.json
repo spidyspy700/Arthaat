@@ -1,0 +1,1092 @@
+{
+ "id": "8-4",
+ "chapter": 8,
+ "title": "If it had happened",
+ "titleMr": "झालं असतं तर",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "missed",
+  "lead": "असता, असती, असतं: these small words carry everything that didn’t happen. Marathi uses the same ones for today and for yesterday. English keeps the two apart, and that’s the whole lesson.",
+  "hook": {
+   "mr": "मी तुझ्या जागी असतो, तर माफी मागितली असती.",
+   "options": [
+    "If I were you, I’d apologise.",
+    "If I was at your place, I will apologise."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मी",
+     "तुझ्या जागी असतो",
+     "तर",
+     "माफी मागितली असती"
+    ],
+    "en": [
+     "If",
+     "I",
+     "were you",
+     "I’d apologise"
+    ],
+    "pairs": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2,
+      "key"
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“तुझ्या जागी” साठी इंग्रजीत जागा लागतच नाही: **“if I were you”**. आणि ही फक्त कल्पना आहे, हे दाखवायला “am” च्या ऐवजी **“were”** येतो."
+  },
+  "can": [
+   {
+    "idea": "now",
+    "mark": "had",
+    "en": "“If I had a car”: it isn’t true now",
+    "mr": "गाडी असती, तर: आत्ता खरं नाही"
+   },
+   {
+    "idea": "past",
+    "mark": "would have come",
+    "en": "“If we’d had time”: it’s too late now",
+    "mr": "वेळ असता, तर: आता उशीर झाला"
+   }
+  ],
+  "build": {
+   "en": "If we’d had time yesterday, we would have come to the party, and you wouldn’t be so angry with us now.",
+   "mr": "काल वेळ असता, तर आम्ही पार्टीला आलो असतो, आणि तू आत्ता आमच्यावर इतका चिडला नसतास."
+  }
+ },
+ "ideas": [
+  {
+   "id": "now",
+   "menu": "Imagining now",
+   "title": "“If I had a car”: it isn’t true now",
+   "titleMr": "गाडी असती, तर: आत्ता खरं नाही",
+   "art": "train",
+   "avoid": [
+    {
+     "wrong": "If I would have money, I would buy it.",
+     "right": "If I had money, I would buy it.",
+     "why": "पैसे असते is **“had money”**. “Would” stays in the other half.",
+     "mr": "माझ्याकडे पैसे असते, तर मी ते घेतलं असतं."
+    },
+    {
+     "wrong": "If I am the captain, I would change the team.",
+     "right": "If I were the captain, I would change the team.",
+     "why": "You aren’t the captain, so **“were”**.",
+     "mr": "मी कॅप्टन असतो, तर टीम बदलली असती."
+    },
+    {
+     "wrong": "I wish I have more time.",
+     "right": "I wish I had more time.",
+     "why": "“I wish” is about something that **isn’t true**, so it steps back too.",
+     "mr": "माझ्याकडे अजून वेळ असता, तर बरं झालं असतं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "If I had a car, I’d drive you home.",
+     "mr": "माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं."
+    },
+    {
+     "en": "If I had a car, I’d drive you home every day.",
+     "add": "every day",
+     "note": "It goes with **“drive”**, at the end.",
+     "mr": "माझ्याकडे गाडी असती, तर मी तुला रोज घरी सोडलं असतं."
+    },
+    {
+     "en": "If I had a car, I’d drive you home every day, and we could stop for tea on the way.",
+     "add": "and we could stop for tea on the way",
+     "note": "“Can” steps back as well: **“could”**.",
+     "mr": "माझ्याकडे गाडी असती, तर मी तुला रोज घरी सोडलं असतं, आणि आपण वाटेत चहाला थांबलो असतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Your friend has been offered a job and can’t decide. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "If I were you, I’d take it.",
+       "reason": "It’s imagined, so **“were”**, and then “I’d”."
+      },
+      {
+       "text": "If I were you, I’ll take it.",
+       "reason": "Both halves step back: **“I’d”**, not “I’ll”."
+      },
+      {
+       "text": "If I am you, I’ll take it.",
+       "reason": "You can’t really **be** your friend."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी पक्षी असतो, तर रोज गोव्याला गेलो असतो.",
+     "quoteMr": true,
+     "parts": [
+      "I’d fly",
+      "I",
+      "if",
+      "were",
+      "to Goa",
+      "every day",
+      "a bird"
+     ],
+     "accepted": [
+      "If I were a bird, I’d fly to Goa every day.",
+      "I’d fly to Goa every day if I were a bird."
+     ],
+     "reason": "You aren’t a bird, so **“were”** and “I’d”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "If I know the answer, I would tell you.",
+     "accepted": [
+      "If I knew the answer, I would tell you.",
+      "If I knew the answer, I’d tell you.",
+      "If I know the answer, I will tell you.",
+      "If I know the answer, I’ll tell you.",
+      "I would tell you if I knew the answer.",
+      "I’d tell you if I knew the answer."
+     ],
+     "reason": "“I would” shows that you don’t know it, so **“knew”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "माझं घर मोठं असतं, तर मी कुत्रा पाळला असता.",
+     "quoteMr": true,
+     "accepted": [
+      "If my house were bigger, I’d have a dog.",
+      "If my house were bigger, I’d get a dog.",
+      "If my house were bigger, I’d keep a dog.",
+      "If my house were bigger, I would have a dog.",
+      "If my house were bigger, I would get a dog.",
+      "If my house were bigger, I would keep a dog.",
+      "If my house were big, I’d have a dog.",
+      "If my house were big, I’d get a dog.",
+      "If my house were big, I’d keep a dog.",
+      "If my house were big, I would have a dog.",
+      "If my house were big, I would get a dog.",
+      "If my house were big, I would keep a dog.",
+      "If my house were larger, I’d have a dog.",
+      "If my house were larger, I’d get a dog.",
+      "If my house were larger, I’d keep a dog.",
+      "If my house were larger, I would have a dog.",
+      "If my house were larger, I would get a dog.",
+      "If my house were larger, I would keep a dog.",
+      "If my house were large, I’d have a dog.",
+      "If my house were large, I’d get a dog.",
+      "If my house were large, I’d keep a dog.",
+      "If my house were large, I would have a dog.",
+      "If my house were large, I would get a dog.",
+      "If my house were large, I would keep a dog.",
+      "If my home were bigger, I’d have a dog.",
+      "If my home were bigger, I’d get a dog.",
+      "If my home were bigger, I’d keep a dog.",
+      "If my home were bigger, I would have a dog.",
+      "If my home were bigger, I would get a dog.",
+      "If my home were bigger, I would keep a dog.",
+      "If my home were big, I’d have a dog.",
+      "If my home were big, I’d get a dog.",
+      "If my home were big, I’d keep a dog.",
+      "If my home were big, I would have a dog.",
+      "If my home were big, I would get a dog.",
+      "If my home were big, I would keep a dog.",
+      "If my home were larger, I’d have a dog.",
+      "If my home were larger, I’d get a dog.",
+      "If my home were larger, I’d keep a dog.",
+      "If my home were larger, I would have a dog.",
+      "If my home were larger, I would get a dog.",
+      "If my home were larger, I would keep a dog.",
+      "If my home were large, I’d have a dog.",
+      "If my home were large, I’d get a dog.",
+      "If my home were large, I’d keep a dog.",
+      "If my home were large, I would have a dog.",
+      "If my home were large, I would get a dog.",
+      "If my home were large, I would keep a dog.",
+      "If my house was bigger, I’d have a dog.",
+      "If my house was bigger, I’d get a dog.",
+      "If my house was bigger, I’d keep a dog.",
+      "If my house was bigger, I would have a dog.",
+      "If my house was bigger, I would get a dog.",
+      "If my house was bigger, I would keep a dog.",
+      "If my house was big, I’d have a dog.",
+      "If my house was big, I’d get a dog.",
+      "If my house was big, I’d keep a dog.",
+      "If my house was big, I would have a dog.",
+      "If my house was big, I would get a dog.",
+      "If my house was big, I would keep a dog.",
+      "If my house was larger, I’d have a dog.",
+      "If my house was larger, I’d get a dog.",
+      "If my house was larger, I’d keep a dog.",
+      "If my house was larger, I would have a dog.",
+      "If my house was larger, I would get a dog.",
+      "If my house was larger, I would keep a dog.",
+      "If my house was large, I’d have a dog.",
+      "If my house was large, I’d get a dog.",
+      "If my house was large, I’d keep a dog.",
+      "If my house was large, I would have a dog.",
+      "If my house was large, I would get a dog.",
+      "If my house was large, I would keep a dog.",
+      "If my home was bigger, I’d have a dog.",
+      "If my home was bigger, I’d get a dog.",
+      "If my home was bigger, I’d keep a dog.",
+      "If my home was bigger, I would have a dog.",
+      "If my home was bigger, I would get a dog.",
+      "If my home was bigger, I would keep a dog.",
+      "If my home was big, I’d have a dog.",
+      "If my home was big, I’d get a dog.",
+      "If my home was big, I’d keep a dog.",
+      "If my home was big, I would have a dog.",
+      "If my home was big, I would get a dog.",
+      "If my home was big, I would keep a dog.",
+      "If my home was larger, I’d have a dog.",
+      "If my home was larger, I’d get a dog.",
+      "If my home was larger, I’d keep a dog.",
+      "If my home was larger, I would have a dog.",
+      "If my home was larger, I would get a dog.",
+      "If my home was larger, I would keep a dog.",
+      "If my home was large, I’d have a dog.",
+      "If my home was large, I’d get a dog.",
+      "If my home was large, I’d keep a dog.",
+      "If my home was large, I would have a dog.",
+      "If my home was large, I would get a dog.",
+      "If my home was large, I would keep a dog.",
+      "If I had a bigger house, I’d have a dog.",
+      "If I had a bigger house, I’d get a dog.",
+      "If I had a bigger house, I’d keep a dog.",
+      "If I had a bigger house, I would have a dog.",
+      "If I had a bigger house, I would get a dog.",
+      "If I had a bigger house, I would keep a dog.",
+      "If I had a bigger home, I’d have a dog.",
+      "If I had a bigger home, I’d get a dog.",
+      "If I had a bigger home, I’d keep a dog.",
+      "If I had a bigger home, I would have a dog.",
+      "If I had a bigger home, I would get a dog.",
+      "If I had a bigger home, I would keep a dog.",
+      "If I had a big house, I’d have a dog.",
+      "If I had a big house, I’d get a dog.",
+      "If I had a big house, I’d keep a dog.",
+      "If I had a big house, I would have a dog.",
+      "If I had a big house, I would get a dog.",
+      "If I had a big house, I would keep a dog.",
+      "If I had a big home, I’d have a dog.",
+      "If I had a big home, I’d get a dog.",
+      "If I had a big home, I’d keep a dog.",
+      "If I had a big home, I would have a dog.",
+      "If I had a big home, I would get a dog.",
+      "If I had a big home, I would keep a dog.",
+      "If I had a larger house, I’d have a dog.",
+      "If I had a larger house, I’d get a dog.",
+      "If I had a larger house, I’d keep a dog.",
+      "If I had a larger house, I would have a dog.",
+      "If I had a larger house, I would get a dog.",
+      "If I had a larger house, I would keep a dog.",
+      "If I had a larger home, I’d have a dog.",
+      "If I had a larger home, I’d get a dog.",
+      "If I had a larger home, I’d keep a dog.",
+      "If I had a larger home, I would have a dog.",
+      "If I had a larger home, I would get a dog.",
+      "If I had a larger home, I would keep a dog.",
+      "If I had a large house, I’d have a dog.",
+      "If I had a large house, I’d get a dog.",
+      "If I had a large house, I’d keep a dog.",
+      "If I had a large house, I would have a dog.",
+      "If I had a large house, I would get a dog.",
+      "If I had a large house, I would keep a dog.",
+      "If I had a large home, I’d have a dog.",
+      "If I had a large home, I’d get a dog.",
+      "If I had a large home, I’d keep a dog.",
+      "If I had a large home, I would have a dog.",
+      "If I had a large home, I would get a dog.",
+      "If I had a large home, I would keep a dog.",
+      "If my house had been bigger, I would have had a dog.",
+      "If my house had been bigger, I would have got a dog.",
+      "If my house had been bigger, I would have kept a dog.",
+      "If my house had been big, I would have had a dog.",
+      "If my house had been big, I would have got a dog.",
+      "If my house had been big, I would have kept a dog.",
+      "I’d have a dog if I had a bigger house.",
+      "I’d have a dog if I had a bigger home.",
+      "I’d have a dog if I had a big house.",
+      "I’d have a dog if I had a big home.",
+      "I’d have a dog if I had a larger house.",
+      "I’d have a dog if I had a larger home.",
+      "I’d have a dog if I had a large house.",
+      "I’d have a dog if I had a large home.",
+      "I’d get a dog if I had a bigger house.",
+      "I’d get a dog if I had a bigger home.",
+      "I’d get a dog if I had a big house.",
+      "I’d get a dog if I had a big home.",
+      "I’d get a dog if I had a larger house.",
+      "I’d get a dog if I had a larger home.",
+      "I’d get a dog if I had a large house.",
+      "I’d get a dog if I had a large home.",
+      "I’d keep a dog if I had a bigger house.",
+      "I’d keep a dog if I had a bigger home.",
+      "I’d keep a dog if I had a big house.",
+      "I’d keep a dog if I had a big home.",
+      "I’d keep a dog if I had a larger house.",
+      "I’d keep a dog if I had a larger home.",
+      "I’d keep a dog if I had a large house.",
+      "I’d keep a dog if I had a large home.",
+      "I would have a dog if I had a bigger house.",
+      "I would have a dog if I had a bigger home.",
+      "I would have a dog if I had a big house.",
+      "I would have a dog if I had a big home.",
+      "I would have a dog if I had a larger house.",
+      "I would have a dog if I had a larger home.",
+      "I would have a dog if I had a large house.",
+      "I would have a dog if I had a large home.",
+      "I would get a dog if I had a bigger house.",
+      "I would get a dog if I had a bigger home.",
+      "I would get a dog if I had a big house.",
+      "I would get a dog if I had a big home.",
+      "I would get a dog if I had a larger house.",
+      "I would get a dog if I had a larger home.",
+      "I would get a dog if I had a large house.",
+      "I would get a dog if I had a large home.",
+      "I would keep a dog if I had a bigger house.",
+      "I would keep a dog if I had a bigger home.",
+      "I would keep a dog if I had a big house.",
+      "I would keep a dog if I had a big home.",
+      "I would keep a dog if I had a larger house.",
+      "I would keep a dog if I had a larger home.",
+      "I would keep a dog if I had a large house.",
+      "I would keep a dog if I had a large home."
+     ],
+     "reason": "The house is small, so it steps back: **“were”** or “had”."
+    }
+   ],
+   "model": {
+    "mr": "माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं.",
+    "en": "If I had a car, I’d drive you home.",
+    "notice": "You have no car **now**. “Had” tells everyone that you’re only imagining one."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "माझ्याकडे",
+      "गाडी",
+      "असती",
+      "तर",
+      "मी तुला घरी सोडलं असतं"
+     ],
+     "en": [
+      "If",
+      "I",
+      "had",
+      "a car",
+      "I’d drive you home"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "“असती” म्हणजे **खरं तर नाहीये**. इंग्रजीत हे दाखवायला काळ **एक पाऊल मागे** जातो: have चं “had”, आणि will चं “would”. गोष्ट मात्र आत्ताचीच आहे, फक्त कल्पनेतली.",
+    "en": "This step back isn’t about time but about **distance from the truth**: “If I had” means “I don’t have”. After “if”, use the past form, and in the other half, **“would”**, “could” or “might”. With “be”, careful speakers say **“were”** for everybody: if I were you, if she were here."
+   },
+   "takeaway": [
+    "If I had, I would. But I don’t.",
+    "असती: had. सोडलं असतं: would."
+   ]
+  },
+  {
+   "id": "past",
+   "menu": "Looking back",
+   "title": "“If we’d had time”: it’s too late now",
+   "titleMr": "वेळ असता, तर: आता उशीर झाला",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "If I would have known, I would have helped you.",
+     "right": "If I had known, I would have helped you.",
+     "why": "“Would have” belongs in **one half only**.",
+     "mr": "मला माहीत असतं, तर मी तुला मदत केली असती."
+    },
+    {
+     "wrong": "If you had told me, I would come yesterday.",
+     "right": "If you had told me, I would have come yesterday.",
+     "why": "Yesterday is over, so **“would have come”**.",
+     "mr": "तू सांगितलं असतंस, तर मी काल आलो असतो."
+    },
+    {
+     "wrong": "I should of called you.",
+     "right": "I should have called you.",
+     "why": "“Should’ve” **sounds like** “should of”, so people all over the world write it this way.",
+     "mr": "मी तुला फोन करायला हवा होता.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "If we’d had time yesterday, we would have come.",
+     "mr": "काल वेळ असता, तर आम्ही आलो असतो."
+    },
+    {
+     "en": "If we’d had time yesterday, we would have come to the party.",
+     "add": "to the party",
+     "note": "The place comes **after the action**.",
+     "mr": "काल वेळ असता, तर आम्ही पार्टीला आलो असतो."
+    },
+    {
+     "en": "If we’d had time yesterday, we would have come to the party, and you wouldn’t be so angry with us now.",
+     "add": "and you wouldn’t be so angry with us now",
+     "note": "The party is over, but the anger is **still here**: “wouldn’t be”.",
+     "mr": "काल वेळ असता, तर आम्ही पार्टीला आलो असतो, आणि तू आत्ता आमच्यावर इतका चिडला नसतास."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "The bus left one minute before you got there. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "If I’d run, I would have caught it.",
+       "reason": "It’s over, so **two steps back** in both halves."
+      },
+      {
+       "text": "If I ran, I would catch it.",
+       "reason": "This is about **now**, and the bus has gone."
+      },
+      {
+       "text": "If I’d run, I would catch it.",
+       "reason": "The catching is over too: **“would have caught”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तू फोन केला असतास, तर मी थांबलो असतो.",
+     "quoteMr": true,
+     "parts": [
+      "you’d",
+      "if",
+      "called",
+      "would have",
+      "I",
+      "waited"
+     ],
+     "accepted": [
+      "If you’d called, I would have waited.",
+      "I would have waited if you’d called."
+     ],
+     "reason": "“You’d” is **“you had”** here."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "If I saw you yesterday, I would have said hello.",
+     "accepted": [
+      "If I had seen you yesterday, I would have said hello.",
+      "If I’d seen you yesterday, I would have said hello.",
+      "If I’d seen you yesterday, I’d have said hello.",
+      "I would have said hello if I had seen you yesterday.",
+      "I would have said hello if I’d seen you yesterday."
+     ],
+     "reason": "Yesterday is over, so **“had seen”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "पाऊस पडला नसता, तर आम्ही जिंकलो असतो.",
+     "quoteMr": true,
+     "accepted": [
+      "If it hadn’t rained, we would have won.",
+      "If it hadn’t rained, we would’ve won.",
+      "If it hadn’t rained, we could have won.",
+      "If it had not rained, we would have won.",
+      "If it had not rained, we would’ve won.",
+      "If it had not rained, we could have won.",
+      "If it hadn’t rained, we’d have won.",
+      "If it had not rained, we’d have won.",
+      "We would have won if it hadn’t rained.",
+      "We would have won if it had not rained.",
+      "We would’ve won if it hadn’t rained.",
+      "We would’ve won if it had not rained.",
+      "We could have won if it hadn’t rained.",
+      "We could have won if it had not rained."
+     ],
+     "reason": "पडला नसता is **“hadn’t rained”**."
+    }
+   ],
+   "model": {
+    "mr": "काल वेळ असता, तर आम्ही आलो असतो.",
+    "en": "If we’d had time yesterday, we would have come.",
+    "notice": "Yesterday is over. One step back isn’t enough, so English takes **two**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "काल",
+      "वेळ",
+      "असता",
+      "तर",
+      "आम्ही",
+      "आलो असतो"
+     ],
+     "en": [
+      "If",
+      "we’d had",
+      "time",
+      "yesterday",
+      "we",
+      "would have come"
+     ],
+     "pairs": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5,
+       "key"
+      ]
+     ],
+     "pick": 5
+    },
+    "mr": "मराठीत “असता” आजसाठीही चालतो, आणि कालसाठीही. इंग्रजीत कालसाठी **अजून एक पाऊल मागे** जावं लागतं: had चं “had had”, आणि would come चं **“would have come”**. म्हणून आधी स्वतःला विचारा, की गोष्ट आत्ताची आहे, की होऊन गेलेली.",
+    "en": "For a past that can’t be changed, use **“had” and the third form** after “if”, and **“would have” and the third form** in the other half. In speech, “had” and “would” both shrink to ’d: If we’d known, we’d have waited. If the result is still true today, end with a plain “would”: If I’d slept well, I wouldn’t be so tired now."
+   },
+   "takeaway": [
+    "If we’d had time, we would have come. But we didn’t.",
+    "होऊन गेलं: had + तिसरं रूप, would have + तिसरं रूप."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the field by the road",
+  "title": "The field by the road",
+  "art": "ticket",
+  "lead": "A family in a car, a big hotel, and a story that everybody knows. Almost.",
+  "story": [
+   "Every time they drove past the big hotel on the Pune road, Uncle slowed down and sighed. “If I’d bought that field in 1985,” he said, “we’d be rich now. It was only two thousand rupees.”",
+   "The family had heard this many times. But today, Sagar asked something new. “Why didn’t you buy it?”",
+   "“I didn’t have two thousand rupees,” said Uncle. “If I’d had the money, I would have bought it the same day. I knew that the road would come here one day. Nobody else did.”",
+   "“So who bought it?”",
+   "“A man called Shinde. If he’d been a little slower, I might have found the money.”",
+   "“But how did he know about the road?” asked Sagar.",
+   "Uncle looked straight ahead. “I told him,” he said. “We were having tea, and he was very interested. He even paid for mine.”",
+   "Nobody spoke for a kilometre.",
+   "“So he bought you a cup of tea,” said Aunt from the back seat, “and you gave him a hotel.”"
+  ],
+  "gloss": [
+   [
+    "drove past the big hotel",
+    "मोठ्या हॉटेलवरून गेले"
+   ],
+   [
+    "sighed",
+    "उसासा टाकला"
+   ],
+   [
+    "I might have found the money",
+    "कदाचित मी पैसे जमवले असते"
+   ],
+   [
+    "He even paid for mine",
+    "माझ्या चहाचे पैसेसुद्धा त्यानेच दिले"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why didn’t Uncle buy the field?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He didn’t know about the road.",
+      "reason": "He’s the one who **did** know."
+     },
+     {
+      "text": "He didn’t have the money.",
+      "reason": "“**If I’d had** the money” means that he didn’t."
+     },
+     {
+      "text": "He didn’t want to be rich.",
+      "reason": "He **sighs** every time they pass."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "“If he’d been a little slower, I might have found the money.” What really happened?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Shinde was quick, and Uncle was late.",
+      "reason": "“If he’d been slower” means that he **wasn’t slow**."
+     },
+     {
+      "text": "Shinde was slow, and Uncle was quick.",
+      "reason": "It’s **the other way round**."
+     },
+     {
+      "text": "Shinde and Uncle both found the money.",
+      "reason": "Only **Shinde** did."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What did Aunt understand?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Uncle gave away a very good idea.",
+      "reason": "He **told Shinde** about the road, for one cup of tea."
+     },
+     {
+      "text": "Uncle never liked Shinde or his tea.",
+      "reason": "He **enjoyed** the tea."
+     },
+     {
+      "text": "Uncle still owns half of the hotel.",
+      "reason": "He owns **the story**, and nothing else."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "रस्ता येणार, हे फक्त काकांना माहीत होतं. मग शिंदेंना कसं कळलं? **काकांनीच सांगितलं**, चहा पिता पिता! एका चहाच्या बदल्यात हॉटेल गेलं. आणि इतकी वर्षं काका फक्त अर्धीच गोष्ट सांगत होते."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "drive past something",
+    "mr": "-वरून गाडीने जाणं",
+    "pair": "“Past” means that you go by and don’t stop: walk past, drive past.",
+    "place": "the lesson",
+    "seen": "drove past the big hotel",
+    "example": "We walked past your house yesterday."
+   },
+   {
+    "en": "slow down",
+    "mr": "वेग कमी करणं",
+    "pair": "“Slow down” is for cars and for people who talk too fast.",
+    "place": "the lesson",
+    "seen": "Uncle slowed down",
+    "example": "Slow down! There’s a school here."
+   },
+   {
+    "en": "a man called Shinde",
+    "mr": "शिंदे नावाचा माणूस",
+    "pair": "नावाचा comes before the person. “Called” comes after.",
+    "place": "the lesson",
+    "seen": "A man called Shinde",
+    "example": "I know a village called Wai."
+   },
+   {
+    "en": "one day",
+    "mr": "एक दिवस, कधीतरी",
+    "pair": "For a future without a date, English says “one day” or “some day”.",
+    "place": "the lesson",
+    "seen": "would come here one day",
+    "example": "One day, I’ll write a book."
+   },
+   {
+    "en": "look straight ahead",
+    "mr": "सरळ समोर बघणं",
+    "pair": "“Straight ahead” is for directions too: Go straight ahead.",
+    "place": "the lesson",
+    "seen": "looked straight ahead",
+    "example": "Look straight ahead and smile."
+   },
+   {
+    "en": "find the money",
+    "mr": "पैसे जमवणं",
+    "pair": "When you need a sum and don’t have it yet, you “find” the money.",
+    "place": "the lesson",
+    "seen": "found the money",
+    "example": "We found the money somehow."
+   },
+   {
+    "en": "the back seat",
+    "mr": "मागची सीट",
+    "pair": "The one in front is “the front seat”, and the one beside the glass is “the window seat”.",
+    "place": "the lesson",
+    "seen": "the back seat",
+    "example": "The children sat in the back seat."
+   },
+   {
+    "en": "every time",
+    "mr": "प्रत्येक वेळी",
+    "pair": "प्रत्येक वेळी जेव्हा is just “every time”, with no “when” after it.",
+    "place": "the lesson",
+    "seen": "Every time they drove past",
+    "example": "Every time I call, he’s asleep."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Every time when I see him, he’s eating.",
+    "accepted": [
+     "Every time I see him, he’s eating.",
+     "Whenever I see him, he’s eating.",
+     "He’s eating every time I see him."
+    ],
+    "reason": "“Every time” does the work alone, with **no “when”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Your friend is driving much too fast. What do you say?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "Please lower down.",
+      "reason": "You lower **your voice**, not a car."
+     },
+     {
+      "text": "Please low the speed.",
+      "reason": "“Low” isn’t an action. You’d need **“reduce the speed”**."
+     },
+     {
+      "text": "Please slow down.",
+      "reason": "वेग कमी करणं is **“slow down”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "माझी मीरा नावाची एक मैत्रीण आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "I have a friend called Meera.",
+     "I have a friend named Meera.",
+     "I’ve got a friend called Meera.",
+     "I’ve got a friend named Meera.",
+     "I have a friend whose name is Meera."
+    ],
+    "reason": "नावाची is **“called”**, and it comes after the friend."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "The other road",
+  "art": "ticket",
+  "lead": "Everyone has a moment that could have gone another way. It makes a good story, and it’s a favourite question in interviews.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write about one small moment in three sentences: what happened, what would have happened if it had gone another way, and what you’d say or do now.",
+    "model": [
+     "I missed the last bus because I stopped to buy a samosa.",
+     "If I’d gone hungry, I would have been home by nine.",
+     "But I wouldn’t have met Aisha, who had missed it for the same reason."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write about one small moment in three sentences: what happened, what would have happened if it had gone another way, and what you’d do now.",
+    "model": [
+     "We sent a customer last year’s price, and they accepted it in two minutes.",
+     "If we’d checked the date, we would have seen the mistake.",
+     "If I were sending it today, I’d ask a second person to read it."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "काय झालं: साधा भूतकाळ.",
+    "What happened: the simple past."
+   ],
+   [
+    "झालं असतं तर: had + तिसरं रूप, would have + तिसरं रूप.",
+    "What didn’t happen: “had” and “would have”, each with the third form."
+   ],
+   [
+    "आत्ताची कल्पना: were, would.",
+    "Imagining now: “were” or the past form, and “would”."
+   ]
+  ],
+  "checks": [
+   "There’s no “would” straight after “if”.",
+   "For the past, both halves have a third form.",
+   "“Should have” is written with “have”, not “of”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "If they would have asked, we would have said yes.",
+   "accepted": [
+    "If they had asked, we would have said yes.",
+    "If they’d asked, we would have said yes.",
+    "If they’d asked, we’d have said yes.",
+    "We would have said yes if they had asked.",
+    "We would have said yes if they’d asked."
+   ],
+   "reason": "After “if”, **“had asked”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The top shelf is too high for you. What do you say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "If I were taller, I could reach it.",
+     "reason": "You aren’t tall **now**, so “were” and “could”."
+    },
+    {
+     "text": "If I were taller, I can reach it.",
+     "reason": "“Can” steps back too: **“could”**."
+    },
+    {
+     "text": "If I am taller, I could reach it.",
+     "reason": "It isn’t true, so it **steps back**: “were”."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी तुझ्या जागी असतो, तर तिला फोन केला असता.",
+   "quoteMr": true,
+   "accepted": [
+    "If I were you, I’d call her.",
+    "If I were you, I’d phone her.",
+    "If I were you, I’d ring her.",
+    "If I were you, I would call her.",
+    "If I were you, I would phone her.",
+    "If I were you, I would ring her.",
+    "If I were in your place, I’d call her.",
+    "If I were in your place, I’d phone her.",
+    "If I were in your place, I’d ring her.",
+    "If I were in your place, I would call her.",
+    "If I were in your place, I would phone her.",
+    "If I were in your place, I would ring her.",
+    "I’d call her if I were you.",
+    "I’d phone her if I were you.",
+    "I’d ring her if I were you.",
+    "I would call her if I were you.",
+    "I would phone her if I were you.",
+    "I would ring her if I were you.",
+    "If I had been you, I would have called her.",
+    "If I had been you, I would have phoned her.",
+    "If I had been you, I would have rung her.",
+    "If I’d been in your place, I would have called her.",
+    "If I’d been in your place, I would have phoned her.",
+    "If I’d been in your place, I would have rung her.",
+    "If I had been in your place, I would have called her.",
+    "If I had been in your place, I would have phoned her.",
+    "If I had been in your place, I would have rung her."
+   ],
+   "reason": "तुझ्या जागी is **“if I were you”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Unless you don’t tell me, I can’t help.",
+   "accepted": [
+    "Unless you tell me, I can’t help.",
+    "If you don’t tell me, I can’t help.",
+    "I can’t help unless you tell me."
+   ],
+   "reason": "From lesson 35: “unless” has **its own “not”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "आपण बघितलेलं घर विकलं गेलंय.",
+   "quoteMr": true,
+   "parts": [
+    "saw",
+    "has been",
+    "the house",
+    "we",
+    "that",
+    "sold"
+   ],
+   "accepted": [
+    "The house that we saw has been sold."
+   ],
+   "reason": "From lesson 34: बघितलेलं goes **after** the house."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "now",
+    "ask": "माझ्याकडे गाडी असती, तर मी तुला घरी सोडलं असतं. What do “have” and “will” become?",
+    "answer": "“Had” and “would”: If I had a car, I’d drive you home.",
+    "mr": "आत्ताची कल्पना: एक पाऊल मागे."
+   },
+   {
+    "id": "r2",
+    "idea": "past",
+    "ask": "काल वेळ असता, तर आम्ही आलो असतो. How far back do you go?",
+    "answer": "Two steps: If we’d had time yesterday, we would have come.",
+    "mr": "होऊन गेलेली गोष्ट: दोन पावलं मागे."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say वेग कमी करणं, नावाचा and कधीतरी? Use each in a sentence of your own.",
+    "answer": "Slow down, called and one day. For example: “I have a neighbour called Patil, who drives like a rocket. One day, he’ll slow down and see his own street.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I wish I can sing like her.",
+    "accepted": [
+     "I wish I could sing like her."
+    ],
+    "reason": "After “I wish”, it steps back: **“could”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला माहीत असतं, तर मी आलो नसतो.",
+    "quoteMr": true,
+    "accepted": [
+     "If I’d known, I wouldn’t have come.",
+     "If I’d known, I would not have come.",
+     "If I had known, I wouldn’t have come.",
+     "If I had known, I would not have come.",
+     "I wouldn’t have come if I’d known.",
+     "I wouldn’t have come if I had known.",
+     "I would not have come if I’d known.",
+     "I would not have come if I had known.",
+     "If I’d known, I’d not have come.",
+     "If I had known, I’d not have come."
+    ],
+    "reason": "It’s over, so **“had known”** and “wouldn’t have come”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You slept for three hours, and now it’s morning. What do you say?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "If I slept well, I’d have felt better now.",
+      "reason": "The night is over, so **“I’d slept”**."
+     },
+     {
+      "text": "If I’d sleep well, I feel better now.",
+      "reason": "“I’d sleep” is **“I would sleep”**. After “if”, you need “I’d slept”."
+     },
+     {
+      "text": "If I’d slept well, I’d feel better now.",
+      "reason": "The night is over, but you feel it **now**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तो धावला नसता, तर त्याची ट्रेन चुकली असती.",
+    "quoteMr": true,
+    "parts": [
+     "run",
+     "would have",
+     "missed",
+     "if",
+     "the train",
+     "he",
+     "hadn’t",
+     "he"
+    ],
+    "accepted": [
+     "He would have missed the train if he hadn’t run.",
+     "If he hadn’t run, he would have missed the train."
+    ],
+    "reason": "He did run, and he caught it: **“if he hadn’t run”**."
+   }
+  ]
+ }
+}

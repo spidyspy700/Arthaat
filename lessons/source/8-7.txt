@@ -1,0 +1,69 @@
+kind test
+title Test: joining sentences | चाचणी: वाक्यं जोडणं
+scene verandah
+lead Meera is back from her interview, and everyone on the verandah wants to hear about it. Short sentences won't be enough. Can you help her to join them?
+screen Six questions: over the first cup of tea | Say each one aloud first, and then write it. The reason comes after your answer.
+s ती घाबरली होती, तरी शांत राहिली. | Although she was [nervous/scared/afraid/frightened], she [stayed/remained/kept] calm. // Even though she was [nervous/scared/afraid/frightened], she [stayed/remained/kept] calm. // Though she was [nervous/scared/afraid/frightened], she [stayed/remained/kept] calm. // She was [nervous/scared/afraid/frightened], but she [stayed/remained/kept] calm. // She [stayed/remained/kept] calm although she was [nervous/scared/afraid/frightened]. | तरी is **"although"** or "but", never both.
+no Although she was scared, but she stayed calm.
+@ 8-1 contrast
+f Because the trains were late, so she took a taxi. | Because the trains were late, she took a taxi. // The trains were late, so she took a taxi. // She took a taxi because the trains were late. | One joining word is enough: **"because" or "so"**.
+@ 8-1 reason
+s ज्या बाईने प्रश्न विचारले, ती खूप नम्र होती. | The [woman/lady] who asked [the/me/me the/] questions was very [polite/humble/courteous]. // The [woman/lady] that asked [the/me/me the/] questions was very [polite/humble/courteous]. // The [woman/lady] who was asking [the/me/me the/] questions was very [polite/humble/courteous]. | ज्या and ती become one **"who"**.
+no The woman who asked the questions she was very polite. | Which woman asked questions was very polite.
+@ 8-2 who
+c Meera knew the son of one of the men there. How does she tell it?
+* There was a man whose son I know. | ज्याचा मुलगा is **"whose son"**.
+- There was a man who his son I know. | "Who his" becomes one word: **"whose"**.
+- There was a man who's son I know. | "Who's" is **"who is"**.
+@ 8-2 whose
+s त्यांनी मला निवडलं, तर मी मुंबईला जाईन. | If they [choose/select/pick/hire] me, [I'll/I will] [go/move/shift] to Mumbai. // [I'll/I will] [go/move/shift] to Mumbai if they [choose/select/pick/hire] me. // If I'm [chosen/selected/picked/hired], [I'll/I will] [go/move/shift] to Mumbai. | निवडलं looks like the past, but after "if" it's **"choose"**.
+no If they will select me, I will go to Mumbai. | If they selected me, I go to Mumbai.
+@ 8-3 if
+f They won't decide unless they don't see my certificates. | They won't decide unless they see my certificates. // They won't decide if they don't see my certificates. // They won't decide until they see my certificates. | "Unless" has its own **"not"** inside it.
+@ 8-3 unless
+screen Six questions: over the second cup | Everybody has advice now.
+s मी त्यांच्या जागी असते, तर तुला लगेच घेतलं असतं. | If I were them, [I'd/I would] [hire/take/choose/select/pick] you [at once/immediately/straight away/right away]. // If I were in their place, [I'd/I would] [hire/take/choose/select/pick] you [at once/immediately/straight away/right away]. // [I'd/I would] [hire/take/choose/select/pick] you [at once/immediately/straight away/right away] if I were them. // If I had been them, I would have [hired/taken/chosen/selected/picked] you [at once/immediately/straight away/right away]. // If I had been in their place, I would have [hired/taken/chosen/selected/picked] you [at once/immediately/straight away/right away]. | त्यांच्या जागी is **"if I were them"**.
+no If I am in their place, I will take you immediately. | If I would be them, I would hire you at once.
+@ 8-4 now
+f If I would have left earlier, I would have been calmer. | If I had left earlier, I would have been calmer. // If I'd left earlier, I would have been calmer. // If I'd left earlier, I'd have been calmer. // I would have been calmer if I had left earlier. // I would have been calmer if I'd left earlier. | After "if", **"had left"**.
+@ 8-4 past
+s प्रश्न ऐकून ती हसली. | Having heard the question, she [laughed/smiled]. // After hearing the question, she [laughed/smiled]. // Hearing the question, she [laughed/smiled]. // On hearing the question, she [laughed/smiled]. // She heard the question and [laughed/smiled]. // She [laughed/smiled] after hearing the question. // When she heard the question, she [laughed/smiled]. // She [laughed/smiled] when she heard the question. | ऐकून is **"having heard"** or "after hearing".
+no After hear the question, she laughed. | Having hear the question, she laughed.
+@ 8-5 having
+f Waiting in the corridor, my phone rang. | While I was waiting in the corridor, my phone rang. // When I was waiting in the corridor, my phone rang. // As I was waiting in the corridor, my phone rang. // My phone rang while I was waiting in the corridor. // My phone rang when I was waiting in the corridor. // My phone rang as I was waiting in the corridor. // Waiting in the corridor, I heard my phone ring. | The phone wasn't waiting. **"I"** was.
+@ 8-5 while
+s ऑफिस मोठं, शांत आणि स्वच्छ होतं. | The office was [big/large/spacious], [quiet/peaceful/calm] and clean. // It was a [big/large/spacious], [quiet/peaceful/calm] and clean office. | Three **describing words**, one after another.
+no The office was big, peace and cleaning. | The office was big, quietly and clean.
+@ 8-6 match
+c They asked Meera about languages. She's good at two. What did she tell them?
+* I speak both Hindi and English. | The partner of "both" is **"and"**.
+- I speak both Hindi as well as English. | **"Both"** never goes with "as well as".
+- I speak both Hindi or English. | "Or" is the partner of **"either"**.
+@ 8-6 pairs
+write A decision I made | flag | "Tell us about a decision you made." It's one of the most common interview questions, and a good answer is a chain of joined sentences. | Answer the interview question in 60 to 80 words: a decision you made, why you made it, and what would have happened otherwise.
+y When my father fell ill in my second year, I decided to move back home and travel to college every day.
+y Although it meant four hours on a train, I've never regretted it, because I could help my mother, who was working too.
+y If I hadn't moved, I would have had more free time, but I wouldn't have learnt to plan my day. Having studied on trains for two years, I can now work anywhere.
+n आधी निर्णय: कधी आणि काय. | First, the decision: when, and what.
+n मग कारण: because, although. | Then the reason: "because" or "although".
+n तसं केलं नसतं तर: if I hadn't. | What would have happened otherwise: "if I hadn't".
+n शेवटी, त्यातून काय मिळालं. | At the end, what it gave you.
+h There's one joining word for each join, not two.
+h After "if", there's no "will" or "would".
+h The person after the comma is the one who did the action before it.
+h Someone who doesn't know you would understand why you chose it.
+way माझी चूक नव्हती. | It wasn't my fault. | A customer's parcel is three days late, and they're upset. Which line fits? | polished
+wp Although the delay wasn't at our end, I'll find out what happened and call you by five. | someone needs help more than an explanation
+ww It can't be my fault. I haven't done anything all week. | you and a friend are looking at a broken printer
+wy पहिल्यात "चूक माझी नाही" हे अर्ध्या वाक्यात संपतं, आणि **उरलेलं वाक्य मदतीचं** आहे. दुसऱ्यात स्वतःला वाचवताना माणूस कबूल करतो, की त्याने आठवडाभर **कामच केलं नाही**!
+way वेळ मिळाला, तर येईन. | I'll come if I get time. | Your cousin is calling you over for the third time this month. You two are always joking. Which line fits? | witty
+wp I'd love to come. If I finish by six, I'll be there by seven, and if I can't, I'll call you. | they're cooking, and they need to know
+ww If there's cake, I'll find the time. If there are two, I'm already on my way. | you both know that you're coming
+wy "वेळ मिळाला तर" ऐकून समोरच्याला काहीच कळत नाही. पहिल्यात **दोन्ही शक्यता स्पष्ट** आहेत. दुसऱ्यात वेळ मिळणं घड्याळावर नाही, तर **केकवर** अवलंबून आहे!
+way तो खूप बोलतो. | He talks a lot. | You're introducing a colleague to your manager. Which line fits? | polished
+wp He's someone who can talk to anybody, which is a great help with new customers. | you want people to see the good side
+ww He's the only man I know who interrupts himself. | everyone at the table loves him, and so do you
+wy पहिल्यात तीच सवय **गुण म्हणून** दिसते, आणि "which" पूर्ण कल्पनेला जोडतो. दुसऱ्यात तो इतका बोलतो, की मध्ये बोलायला **दुसरं कोणी उरतच नाही**, तो स्वतःलाच थांबवतो.
+own मला पटकन निर्णय घेता येत नाही. | I can't decide quickly. | I take my time over a decision, because I like to hear both sides. | If I could decide quickly, I'd have ordered an hour ago. | Yours can be different and just as good. The polished line gives the reason, so a slow habit sounds like a careful one. | Keep the witty one for the restaurant, and say it before the waiter does. | विनोद हॉटेलात वापरा, आणि कारण मुलाखतीत सांगा.
+later q1 q5 q9
+ready You can join a reason, a surprise and a dream in one clear sentence. You're ready for chapter 9: emphasis and punctuation.

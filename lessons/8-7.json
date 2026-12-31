@@ -1,0 +1,803 @@
+{
+ "id": "8-7",
+ "kind": "test",
+ "chapter": 8,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "verandah",
+  "lead": "Meera is back from her interview, and everyone on the verandah wants to hear about it. Short sentences won’t be enough. Can you help her to join them?",
+  "parts": [
+   [
+    "Twelve questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "12 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "ती घाबरली होती, तरी शांत राहिली.",
+   "quoteMr": true,
+   "accepted": [
+    "Although she was nervous, she stayed calm.",
+    "Although she was nervous, she remained calm.",
+    "Although she was nervous, she kept calm.",
+    "Although she was scared, she stayed calm.",
+    "Although she was scared, she remained calm.",
+    "Although she was scared, she kept calm.",
+    "Although she was afraid, she stayed calm.",
+    "Although she was afraid, she remained calm.",
+    "Although she was afraid, she kept calm.",
+    "Although she was frightened, she stayed calm.",
+    "Although she was frightened, she remained calm.",
+    "Although she was frightened, she kept calm.",
+    "Even though she was nervous, she stayed calm.",
+    "Even though she was nervous, she remained calm.",
+    "Even though she was nervous, she kept calm.",
+    "Even though she was scared, she stayed calm.",
+    "Even though she was scared, she remained calm.",
+    "Even though she was scared, she kept calm.",
+    "Even though she was afraid, she stayed calm.",
+    "Even though she was afraid, she remained calm.",
+    "Even though she was afraid, she kept calm.",
+    "Even though she was frightened, she stayed calm.",
+    "Even though she was frightened, she remained calm.",
+    "Even though she was frightened, she kept calm.",
+    "Though she was nervous, she stayed calm.",
+    "Though she was nervous, she remained calm.",
+    "Though she was nervous, she kept calm.",
+    "Though she was scared, she stayed calm.",
+    "Though she was scared, she remained calm.",
+    "Though she was scared, she kept calm.",
+    "Though she was afraid, she stayed calm.",
+    "Though she was afraid, she remained calm.",
+    "Though she was afraid, she kept calm.",
+    "Though she was frightened, she stayed calm.",
+    "Though she was frightened, she remained calm.",
+    "Though she was frightened, she kept calm.",
+    "She was nervous, but she stayed calm.",
+    "She was nervous, but she remained calm.",
+    "She was nervous, but she kept calm.",
+    "She was scared, but she stayed calm.",
+    "She was scared, but she remained calm.",
+    "She was scared, but she kept calm.",
+    "She was afraid, but she stayed calm.",
+    "She was afraid, but she remained calm.",
+    "She was afraid, but she kept calm.",
+    "She was frightened, but she stayed calm.",
+    "She was frightened, but she remained calm.",
+    "She was frightened, but she kept calm.",
+    "She stayed calm although she was nervous.",
+    "She stayed calm although she was scared.",
+    "She stayed calm although she was afraid.",
+    "She stayed calm although she was frightened.",
+    "She remained calm although she was nervous.",
+    "She remained calm although she was scared.",
+    "She remained calm although she was afraid.",
+    "She remained calm although she was frightened.",
+    "She kept calm although she was nervous.",
+    "She kept calm although she was scared.",
+    "She kept calm although she was afraid.",
+    "She kept calm although she was frightened."
+   ],
+   "reason": "तरी is **“although”** or “but”, never both.",
+   "checks": [
+    "8-1",
+    "contrast"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Because the trains were late, so she took a taxi.",
+   "accepted": [
+    "Because the trains were late, she took a taxi.",
+    "The trains were late, so she took a taxi.",
+    "She took a taxi because the trains were late."
+   ],
+   "reason": "One joining word is enough: **“because” or “so”**.",
+   "checks": [
+    "8-1",
+    "reason"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "ज्या बाईने प्रश्न विचारले, ती खूप नम्र होती.",
+   "quoteMr": true,
+   "accepted": [
+    "The woman who asked the questions was very polite.",
+    "The woman who asked the questions was very humble.",
+    "The woman who asked the questions was very courteous.",
+    "The woman who asked me questions was very polite.",
+    "The woman who asked me questions was very humble.",
+    "The woman who asked me questions was very courteous.",
+    "The woman who asked me the questions was very polite.",
+    "The woman who asked me the questions was very humble.",
+    "The woman who asked me the questions was very courteous.",
+    "The woman who asked questions was very polite.",
+    "The woman who asked questions was very humble.",
+    "The woman who asked questions was very courteous.",
+    "The lady who asked the questions was very polite.",
+    "The lady who asked the questions was very humble.",
+    "The lady who asked the questions was very courteous.",
+    "The lady who asked me questions was very polite.",
+    "The lady who asked me questions was very humble.",
+    "The lady who asked me questions was very courteous.",
+    "The lady who asked me the questions was very polite.",
+    "The lady who asked me the questions was very humble.",
+    "The lady who asked me the questions was very courteous.",
+    "The lady who asked questions was very polite.",
+    "The lady who asked questions was very humble.",
+    "The lady who asked questions was very courteous.",
+    "The woman that asked the questions was very polite.",
+    "The woman that asked the questions was very humble.",
+    "The woman that asked the questions was very courteous.",
+    "The woman that asked me questions was very polite.",
+    "The woman that asked me questions was very humble.",
+    "The woman that asked me questions was very courteous.",
+    "The woman that asked me the questions was very polite.",
+    "The woman that asked me the questions was very humble.",
+    "The woman that asked me the questions was very courteous.",
+    "The woman that asked questions was very polite.",
+    "The woman that asked questions was very humble.",
+    "The woman that asked questions was very courteous.",
+    "The lady that asked the questions was very polite.",
+    "The lady that asked the questions was very humble.",
+    "The lady that asked the questions was very courteous.",
+    "The lady that asked me questions was very polite.",
+    "The lady that asked me questions was very humble.",
+    "The lady that asked me questions was very courteous.",
+    "The lady that asked me the questions was very polite.",
+    "The lady that asked me the questions was very humble.",
+    "The lady that asked me the questions was very courteous.",
+    "The lady that asked questions was very polite.",
+    "The lady that asked questions was very humble.",
+    "The lady that asked questions was very courteous.",
+    "The woman who was asking the questions was very polite.",
+    "The woman who was asking the questions was very humble.",
+    "The woman who was asking the questions was very courteous.",
+    "The woman who was asking me questions was very polite.",
+    "The woman who was asking me questions was very humble.",
+    "The woman who was asking me questions was very courteous.",
+    "The woman who was asking me the questions was very polite.",
+    "The woman who was asking me the questions was very humble.",
+    "The woman who was asking me the questions was very courteous.",
+    "The woman who was asking questions was very polite.",
+    "The woman who was asking questions was very humble.",
+    "The woman who was asking questions was very courteous.",
+    "The lady who was asking the questions was very polite.",
+    "The lady who was asking the questions was very humble.",
+    "The lady who was asking the questions was very courteous.",
+    "The lady who was asking me questions was very polite.",
+    "The lady who was asking me questions was very humble.",
+    "The lady who was asking me questions was very courteous.",
+    "The lady who was asking me the questions was very polite.",
+    "The lady who was asking me the questions was very humble.",
+    "The lady who was asking me the questions was very courteous.",
+    "The lady who was asking questions was very polite.",
+    "The lady who was asking questions was very humble.",
+    "The lady who was asking questions was very courteous."
+   ],
+   "reason": "ज्या and ती become one **“who”**.",
+   "checks": [
+    "8-2",
+    "who"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "choose",
+   "ask": "Meera knew the son of one of the men there. How does she tell it?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "There was a man whose son I know.",
+     "reason": "ज्याचा मुलगा is **“whose son”**."
+    },
+    {
+     "text": "There was a man who’s son I know.",
+     "reason": "“Who’s” is **“who is”**."
+    },
+    {
+     "text": "There was a man who his son I know.",
+     "reason": "“Who his” becomes one word: **“whose”**."
+    }
+   ],
+   "checks": [
+    "8-2",
+    "whose"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "त्यांनी मला निवडलं, तर मी मुंबईला जाईन.",
+   "quoteMr": true,
+   "accepted": [
+    "If they choose me, I’ll go to Mumbai.",
+    "If they choose me, I’ll move to Mumbai.",
+    "If they choose me, I’ll shift to Mumbai.",
+    "If they choose me, I will go to Mumbai.",
+    "If they choose me, I will move to Mumbai.",
+    "If they choose me, I will shift to Mumbai.",
+    "If they select me, I’ll go to Mumbai.",
+    "If they select me, I’ll move to Mumbai.",
+    "If they select me, I’ll shift to Mumbai.",
+    "If they select me, I will go to Mumbai.",
+    "If they select me, I will move to Mumbai.",
+    "If they select me, I will shift to Mumbai.",
+    "If they pick me, I’ll go to Mumbai.",
+    "If they pick me, I’ll move to Mumbai.",
+    "If they pick me, I’ll shift to Mumbai.",
+    "If they pick me, I will go to Mumbai.",
+    "If they pick me, I will move to Mumbai.",
+    "If they pick me, I will shift to Mumbai.",
+    "If they hire me, I’ll go to Mumbai.",
+    "If they hire me, I’ll move to Mumbai.",
+    "If they hire me, I’ll shift to Mumbai.",
+    "If they hire me, I will go to Mumbai.",
+    "If they hire me, I will move to Mumbai.",
+    "If they hire me, I will shift to Mumbai.",
+    "I’ll go to Mumbai if they choose me.",
+    "I’ll go to Mumbai if they select me.",
+    "I’ll go to Mumbai if they pick me.",
+    "I’ll go to Mumbai if they hire me.",
+    "I’ll move to Mumbai if they choose me.",
+    "I’ll move to Mumbai if they select me.",
+    "I’ll move to Mumbai if they pick me.",
+    "I’ll move to Mumbai if they hire me.",
+    "I’ll shift to Mumbai if they choose me.",
+    "I’ll shift to Mumbai if they select me.",
+    "I’ll shift to Mumbai if they pick me.",
+    "I’ll shift to Mumbai if they hire me.",
+    "I will go to Mumbai if they choose me.",
+    "I will go to Mumbai if they select me.",
+    "I will go to Mumbai if they pick me.",
+    "I will go to Mumbai if they hire me.",
+    "I will move to Mumbai if they choose me.",
+    "I will move to Mumbai if they select me.",
+    "I will move to Mumbai if they pick me.",
+    "I will move to Mumbai if they hire me.",
+    "I will shift to Mumbai if they choose me.",
+    "I will shift to Mumbai if they select me.",
+    "I will shift to Mumbai if they pick me.",
+    "I will shift to Mumbai if they hire me.",
+    "If I’m chosen, I’ll go to Mumbai.",
+    "If I’m chosen, I’ll move to Mumbai.",
+    "If I’m chosen, I’ll shift to Mumbai.",
+    "If I’m chosen, I will go to Mumbai.",
+    "If I’m chosen, I will move to Mumbai.",
+    "If I’m chosen, I will shift to Mumbai.",
+    "If I’m selected, I’ll go to Mumbai.",
+    "If I’m selected, I’ll move to Mumbai.",
+    "If I’m selected, I’ll shift to Mumbai.",
+    "If I’m selected, I will go to Mumbai.",
+    "If I’m selected, I will move to Mumbai.",
+    "If I’m selected, I will shift to Mumbai.",
+    "If I’m picked, I’ll go to Mumbai.",
+    "If I’m picked, I’ll move to Mumbai.",
+    "If I’m picked, I’ll shift to Mumbai.",
+    "If I’m picked, I will go to Mumbai.",
+    "If I’m picked, I will move to Mumbai.",
+    "If I’m picked, I will shift to Mumbai.",
+    "If I’m hired, I’ll go to Mumbai.",
+    "If I’m hired, I’ll move to Mumbai.",
+    "If I’m hired, I’ll shift to Mumbai.",
+    "If I’m hired, I will go to Mumbai.",
+    "If I’m hired, I will move to Mumbai.",
+    "If I’m hired, I will shift to Mumbai."
+   ],
+   "reason": "निवडलं looks like the past, but after “if” it’s **“choose”**.",
+   "checks": [
+    "8-3",
+    "if"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "They won’t decide unless they don’t see my certificates.",
+   "accepted": [
+    "They won’t decide unless they see my certificates.",
+    "They won’t decide if they don’t see my certificates.",
+    "They won’t decide until they see my certificates."
+   ],
+   "reason": "“Unless” has its own **“not”** inside it.",
+   "checks": [
+    "8-3",
+    "unless"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी त्यांच्या जागी असते, तर तुला लगेच घेतलं असतं.",
+   "quoteMr": true,
+   "accepted": [
+    "If I were them, I’d hire you at once.",
+    "If I were them, I’d hire you immediately.",
+    "If I were them, I’d hire you straight away.",
+    "If I were them, I’d hire you right away.",
+    "If I were them, I’d take you at once.",
+    "If I were them, I’d take you immediately.",
+    "If I were them, I’d take you straight away.",
+    "If I were them, I’d take you right away.",
+    "If I were them, I’d choose you at once.",
+    "If I were them, I’d choose you immediately.",
+    "If I were them, I’d choose you straight away.",
+    "If I were them, I’d choose you right away.",
+    "If I were them, I’d select you at once.",
+    "If I were them, I’d select you immediately.",
+    "If I were them, I’d select you straight away.",
+    "If I were them, I’d select you right away.",
+    "If I were them, I’d pick you at once.",
+    "If I were them, I’d pick you immediately.",
+    "If I were them, I’d pick you straight away.",
+    "If I were them, I’d pick you right away.",
+    "If I were them, I would hire you at once.",
+    "If I were them, I would hire you immediately.",
+    "If I were them, I would hire you straight away.",
+    "If I were them, I would hire you right away.",
+    "If I were them, I would take you at once.",
+    "If I were them, I would take you immediately.",
+    "If I were them, I would take you straight away.",
+    "If I were them, I would take you right away.",
+    "If I were them, I would choose you at once.",
+    "If I were them, I would choose you immediately.",
+    "If I were them, I would choose you straight away.",
+    "If I were them, I would choose you right away.",
+    "If I were them, I would select you at once.",
+    "If I were them, I would select you immediately.",
+    "If I were them, I would select you straight away.",
+    "If I were them, I would select you right away.",
+    "If I were them, I would pick you at once.",
+    "If I were them, I would pick you immediately.",
+    "If I were them, I would pick you straight away.",
+    "If I were them, I would pick you right away.",
+    "If I were in their place, I’d hire you at once.",
+    "If I were in their place, I’d hire you immediately.",
+    "If I were in their place, I’d hire you straight away.",
+    "If I were in their place, I’d hire you right away.",
+    "If I were in their place, I’d take you at once.",
+    "If I were in their place, I’d take you immediately.",
+    "If I were in their place, I’d take you straight away.",
+    "If I were in their place, I’d take you right away.",
+    "If I were in their place, I’d choose you at once.",
+    "If I were in their place, I’d choose you immediately.",
+    "If I were in their place, I’d choose you straight away.",
+    "If I were in their place, I’d choose you right away.",
+    "If I were in their place, I’d select you at once.",
+    "If I were in their place, I’d select you immediately.",
+    "If I were in their place, I’d select you straight away.",
+    "If I were in their place, I’d select you right away.",
+    "If I were in their place, I’d pick you at once.",
+    "If I were in their place, I’d pick you immediately.",
+    "If I were in their place, I’d pick you straight away.",
+    "If I were in their place, I’d pick you right away.",
+    "If I were in their place, I would hire you at once.",
+    "If I were in their place, I would hire you immediately.",
+    "If I were in their place, I would hire you straight away.",
+    "If I were in their place, I would hire you right away.",
+    "If I were in their place, I would take you at once.",
+    "If I were in their place, I would take you immediately.",
+    "If I were in their place, I would take you straight away.",
+    "If I were in their place, I would take you right away.",
+    "If I were in their place, I would choose you at once.",
+    "If I were in their place, I would choose you immediately.",
+    "If I were in their place, I would choose you straight away.",
+    "If I were in their place, I would choose you right away.",
+    "If I were in their place, I would select you at once.",
+    "If I were in their place, I would select you immediately.",
+    "If I were in their place, I would select you straight away.",
+    "If I were in their place, I would select you right away.",
+    "If I were in their place, I would pick you at once.",
+    "If I were in their place, I would pick you immediately.",
+    "If I were in their place, I would pick you straight away.",
+    "If I were in their place, I would pick you right away.",
+    "I’d hire you at once if I were them.",
+    "I’d hire you immediately if I were them.",
+    "I’d hire you straight away if I were them.",
+    "I’d hire you right away if I were them.",
+    "I’d take you at once if I were them.",
+    "I’d take you immediately if I were them.",
+    "I’d take you straight away if I were them.",
+    "I’d take you right away if I were them.",
+    "I’d choose you at once if I were them.",
+    "I’d choose you immediately if I were them.",
+    "I’d choose you straight away if I were them.",
+    "I’d choose you right away if I were them.",
+    "I’d select you at once if I were them.",
+    "I’d select you immediately if I were them.",
+    "I’d select you straight away if I were them.",
+    "I’d select you right away if I were them.",
+    "I’d pick you at once if I were them.",
+    "I’d pick you immediately if I were them.",
+    "I’d pick you straight away if I were them.",
+    "I’d pick you right away if I were them.",
+    "I would hire you at once if I were them.",
+    "I would hire you immediately if I were them.",
+    "I would hire you straight away if I were them.",
+    "I would hire you right away if I were them.",
+    "I would take you at once if I were them.",
+    "I would take you immediately if I were them.",
+    "I would take you straight away if I were them.",
+    "I would take you right away if I were them.",
+    "I would choose you at once if I were them.",
+    "I would choose you immediately if I were them.",
+    "I would choose you straight away if I were them.",
+    "I would choose you right away if I were them.",
+    "I would select you at once if I were them.",
+    "I would select you immediately if I were them.",
+    "I would select you straight away if I were them.",
+    "I would select you right away if I were them.",
+    "I would pick you at once if I were them.",
+    "I would pick you immediately if I were them.",
+    "I would pick you straight away if I were them.",
+    "I would pick you right away if I were them.",
+    "If I had been them, I would have hired you at once.",
+    "If I had been them, I would have hired you immediately.",
+    "If I had been them, I would have hired you straight away.",
+    "If I had been them, I would have hired you right away.",
+    "If I had been them, I would have taken you at once.",
+    "If I had been them, I would have taken you immediately.",
+    "If I had been them, I would have taken you straight away.",
+    "If I had been them, I would have taken you right away.",
+    "If I had been them, I would have chosen you at once.",
+    "If I had been them, I would have chosen you immediately.",
+    "If I had been them, I would have chosen you straight away.",
+    "If I had been them, I would have chosen you right away.",
+    "If I had been them, I would have selected you at once.",
+    "If I had been them, I would have selected you immediately.",
+    "If I had been them, I would have selected you straight away.",
+    "If I had been them, I would have selected you right away.",
+    "If I had been them, I would have picked you at once.",
+    "If I had been them, I would have picked you immediately.",
+    "If I had been them, I would have picked you straight away.",
+    "If I had been them, I would have picked you right away.",
+    "If I had been in their place, I would have hired you at once.",
+    "If I had been in their place, I would have hired you immediately.",
+    "If I had been in their place, I would have hired you straight away.",
+    "If I had been in their place, I would have hired you right away.",
+    "If I had been in their place, I would have taken you at once.",
+    "If I had been in their place, I would have taken you immediately.",
+    "If I had been in their place, I would have taken you straight away.",
+    "If I had been in their place, I would have taken you right away.",
+    "If I had been in their place, I would have chosen you at once.",
+    "If I had been in their place, I would have chosen you immediately.",
+    "If I had been in their place, I would have chosen you straight away.",
+    "If I had been in their place, I would have chosen you right away.",
+    "If I had been in their place, I would have selected you at once.",
+    "If I had been in their place, I would have selected you immediately.",
+    "If I had been in their place, I would have selected you straight away.",
+    "If I had been in their place, I would have selected you right away.",
+    "If I had been in their place, I would have picked you at once.",
+    "If I had been in their place, I would have picked you immediately.",
+    "If I had been in their place, I would have picked you straight away.",
+    "If I had been in their place, I would have picked you right away."
+   ],
+   "reason": "त्यांच्या जागी is **“if I were them”**.",
+   "checks": [
+    "8-4",
+    "now"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "If I would have left earlier, I would have been calmer.",
+   "accepted": [
+    "If I had left earlier, I would have been calmer.",
+    "If I’d left earlier, I would have been calmer.",
+    "If I’d left earlier, I’d have been calmer.",
+    "I would have been calmer if I had left earlier.",
+    "I would have been calmer if I’d left earlier."
+   ],
+   "reason": "After “if”, **“had left”**.",
+   "checks": [
+    "8-4",
+    "past"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "प्रश्न ऐकून ती हसली.",
+   "quoteMr": true,
+   "accepted": [
+    "Having heard the question, she laughed.",
+    "Having heard the question, she smiled.",
+    "After hearing the question, she laughed.",
+    "After hearing the question, she smiled.",
+    "Hearing the question, she laughed.",
+    "Hearing the question, she smiled.",
+    "On hearing the question, she laughed.",
+    "On hearing the question, she smiled.",
+    "She heard the question and laughed.",
+    "She heard the question and smiled.",
+    "She laughed after hearing the question.",
+    "She smiled after hearing the question.",
+    "When she heard the question, she laughed.",
+    "When she heard the question, she smiled.",
+    "She laughed when she heard the question.",
+    "She smiled when she heard the question."
+   ],
+   "reason": "ऐकून is **“having heard”** or “after hearing”.",
+   "checks": [
+    "8-5",
+    "having"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Waiting in the corridor, my phone rang.",
+   "accepted": [
+    "While I was waiting in the corridor, my phone rang.",
+    "When I was waiting in the corridor, my phone rang.",
+    "As I was waiting in the corridor, my phone rang.",
+    "My phone rang while I was waiting in the corridor.",
+    "My phone rang when I was waiting in the corridor.",
+    "My phone rang as I was waiting in the corridor.",
+    "Waiting in the corridor, I heard my phone ring."
+   ],
+   "reason": "The phone wasn’t waiting. **“I”** was.",
+   "checks": [
+    "8-5",
+    "while"
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "ऑफिस मोठं, शांत आणि स्वच्छ होतं.",
+   "quoteMr": true,
+   "accepted": [
+    "The office was big, quiet and clean.",
+    "The office was big, peaceful and clean.",
+    "The office was big, calm and clean.",
+    "The office was large, quiet and clean.",
+    "The office was large, peaceful and clean.",
+    "The office was large, calm and clean.",
+    "The office was spacious, quiet and clean.",
+    "The office was spacious, peaceful and clean.",
+    "The office was spacious, calm and clean.",
+    "It was a big, quiet and clean office.",
+    "It was a big, peaceful and clean office.",
+    "It was a big, calm and clean office.",
+    "It was a large, quiet and clean office.",
+    "It was a large, peaceful and clean office.",
+    "It was a large, calm and clean office.",
+    "It was a spacious, quiet and clean office.",
+    "It was a spacious, peaceful and clean office.",
+    "It was a spacious, calm and clean office."
+   ],
+   "reason": "Three **describing words**, one after another.",
+   "checks": [
+    "8-6",
+    "match"
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "choose",
+   "ask": "They asked Meera about languages. She’s good at two. What did she tell them?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "I speak both Hindi or English.",
+     "reason": "“Or” is the partner of **“either”**."
+    },
+    {
+     "text": "I speak both Hindi as well as English.",
+     "reason": "**“Both”** never goes with “as well as”."
+    },
+    {
+     "text": "I speak both Hindi and English.",
+     "reason": "The partner of “both” is **“and”**."
+    }
+   ],
+   "checks": [
+    "8-6",
+    "pairs"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Six questions: over the first cup of tea",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ]
+  },
+  {
+   "id": "questions-2",
+   "title": "Six questions: over the second cup",
+   "lead": "Everybody has advice now.",
+   "questions": [
+    "q7",
+    "q8",
+    "q9",
+    "q10",
+    "q11",
+    "q12"
+   ]
+  }
+ ],
+ "title": "Test: joining sentences",
+ "titleMr": "चाचणी: वाक्यं जोडणं",
+ "write": {
+  "menu": "A real task",
+  "title": "A decision I made",
+  "art": "flag",
+  "lead": "“Tell us about a decision you made.” It’s one of the most common interview questions, and a good answer is a chain of joined sentences.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "Answer the interview question in 60 to 80 words: a decision you made, why you made it, and what would have happened otherwise.",
+    "model": [
+     "When my father fell ill in my second year, I decided to move back home and travel to college every day.",
+     "Although it meant four hours on a train, I’ve never regretted it, because I could help my mother, who was working too.",
+     "If I hadn’t moved, I would have had more free time, but I wouldn’t have learnt to plan my day. Having studied on trains for two years, I can now work anywhere."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी निर्णय: कधी आणि काय.",
+    "First, the decision: when, and what."
+   ],
+   [
+    "मग कारण: because, although.",
+    "Then the reason: “because” or “although”."
+   ],
+   [
+    "तसं केलं नसतं तर: if I hadn’t.",
+    "What would have happened otherwise: “if I hadn’t”."
+   ],
+   [
+    "शेवटी, त्यातून काय मिळालं.",
+    "At the end, what it gave you."
+   ]
+  ],
+  "checks": [
+   "There’s one joining word for each join, not two.",
+   "After “if”, there’s no “will” or “would”.",
+   "The person after the comma is the one who did the action before it.",
+   "Someone who doesn’t know you would understand why you chose it."
+  ]
+ },
+ "later": [
+  "q1",
+  "q5",
+  "q9"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "माझी चूक नव्हती.",
+    "plain": "It wasn’t my fault.",
+    "ask": "A customer’s parcel is three days late, and they’re upset. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "Although the delay wasn’t at our end, I’ll find out what happened and call you by five.",
+      "fits": "someone needs help more than an explanation"
+     },
+     {
+      "kind": "witty",
+      "text": "It can’t be my fault. I haven’t done anything all week.",
+      "fits": "you and a friend are looking at a broken printer"
+     }
+    ],
+    "why": "पहिल्यात “चूक माझी नाही” हे अर्ध्या वाक्यात संपतं, आणि **उरलेलं वाक्य मदतीचं** आहे. दुसऱ्यात स्वतःला वाचवताना माणूस कबूल करतो, की त्याने आठवडाभर **कामच केलं नाही**!"
+   },
+   {
+    "id": "way2",
+    "mr": "वेळ मिळाला, तर येईन.",
+    "plain": "I’ll come if I get time.",
+    "ask": "Your cousin is calling you over for the third time this month. You two are always joking. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "I’d love to come. If I finish by six, I’ll be there by seven, and if I can’t, I’ll call you.",
+      "fits": "they’re cooking, and they need to know"
+     },
+     {
+      "kind": "witty",
+      "text": "If there’s cake, I’ll find the time. If there are two, I’m already on my way.",
+      "fits": "you both know that you’re coming"
+     }
+    ],
+    "why": "“वेळ मिळाला तर” ऐकून समोरच्याला काहीच कळत नाही. पहिल्यात **दोन्ही शक्यता स्पष्ट** आहेत. दुसऱ्यात वेळ मिळणं घड्याळावर नाही, तर **केकवर** अवलंबून आहे!"
+   },
+   {
+    "id": "way3",
+    "mr": "तो खूप बोलतो.",
+    "plain": "He talks a lot.",
+    "ask": "You’re introducing a colleague to your manager. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "He’s the only man I know who interrupts himself.",
+      "fits": "everyone at the table loves him, and so do you"
+     },
+     {
+      "kind": "polished",
+      "text": "He’s someone who can talk to anybody, which is a great help with new customers.",
+      "fits": "you want people to see the good side"
+     }
+    ],
+    "why": "पहिल्यात तीच सवय **गुण म्हणून** दिसते, आणि “which” पूर्ण कल्पनेला जोडतो. दुसऱ्यात तो इतका बोलतो, की मध्ये बोलायला **दुसरं कोणी उरतच नाही**, तो स्वतःलाच थांबवतो."
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "मला पटकन निर्णय घेता येत नाही.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "I can’t decide quickly.",
+    "polished": "I take my time over a decision, because I like to hear both sides.",
+    "witty": "If I could decide quickly, I’d have ordered an hour ago."
+   },
+   "note": "Yours can be different and just as good. The polished line gives the reason, so a slow habit sounds like a careful one.",
+   "takeaway": [
+    "Keep the witty one for the restaurant, and say it before the waiter does.",
+    "विनोद हॉटेलात वापरा, आणि कारण मुलाखतीत सांगा."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can join a reason, a surprise and a dream in one clear sentence. You’re ready for chapter 9: emphasis and punctuation.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

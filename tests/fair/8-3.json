@@ -1,0 +1,37 @@
+{
+ "a4": [
+  [],
+  [
+   "If I will get time, I’ll help you.",
+   "If I got time, I help you."
+  ]
+ ],
+ "b4": [
+  [],
+  [
+   "Take an umbrella in case it will rain.",
+   "Take an umbrella unless it rains."
+  ]
+ ],
+ "w2": [
+  [],
+  [
+   "The car is not getting started itself.",
+   "The car won’t starts."
+  ]
+ ],
+ "t3": [
+  [],
+  [
+   "If the shop will be closed, I’ll go tomorrow.",
+   "If the shop was closed, I go tomorrow."
+  ]
+ ],
+ "f2": [
+  [],
+  [
+   "If you will meet him, give him this letter.",
+   "If he met, give him this letter."
+  ]
+ ]
+}

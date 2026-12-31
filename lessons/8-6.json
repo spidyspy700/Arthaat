@@ -1,0 +1,893 @@
+{
+ "id": "8-6",
+ "chapter": 8,
+ "title": "Lists that match",
+ "titleMr": "यादी: सगळे एकाच रूपात",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "market",
+  "lead": "वाचायला, लिहायला आणि फिरायला: listen to the three endings. They match, and nobody had to teach you that. Your English lists can have the same music, and it’s one of the quickest ways to sound polished.",
+  "hook": {
+   "mr": "त्याला चहा आवडत नाही, आणि कॉफीही नाही.",
+   "options": [
+    "He doesn’t like neither tea or coffee.",
+    "He likes neither tea nor coffee."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "त्याला",
+     "चहा",
+     "आवडत नाही",
+     "आणि",
+     "कॉफीही नाही"
+    ],
+    "en": [
+     "He",
+     "likes",
+     "neither tea",
+     "nor coffee"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3,
+      "key"
+     ]
+    ],
+    "pick": 3
+   },
+   "why": "मराठीत “नाही” दोनदा येतं. इंग्रजीत ते **“neither” आणि “nor”** मध्ये आधीच आहे. म्हणून त्यांच्यासोबत **“doesn’t” नको**."
+  },
+  "can": [
+   {
+    "idea": "match",
+    "mark": "reading, writing and travelling",
+    "en": "Every item in the same form",
+    "mr": "सगळे शब्द एकाच रूपात"
+   },
+   {
+    "idea": "pairs",
+    "mark": "not only",
+    "en": "Words that work in twos",
+    "mr": "जोडीने येणारे शब्द"
+   }
+  ],
+  "build": {
+   "en": "She enjoys not only reading but also writing letters, which she either posts or reads aloud to the cat.",
+   "mr": "तिला फक्त वाचायलाच नाही, तर पत्र लिहायलाही आवडतं, जी ती एकतर पोस्ट करते किंवा मांजरीला वाचून दाखवते."
+  }
+ },
+ "ideas": [
+  {
+   "id": "match",
+   "menu": "A list that matches",
+   "title": "Every item in the same form",
+   "titleMr": "सगळे शब्द एकाच रूपात",
+   "art": "cards",
+   "avoid": [
+    {
+     "wrong": "I like swimming, cycling and to run.",
+     "right": "I like swimming, cycling and running.",
+     "why": "Two have “-ing”, so the third needs **“running”**.",
+     "mr": "मला पोहायला, सायकल चालवायला आणि धावायला आवडतं."
+    },
+    {
+     "wrong": "He is tall, kind and has patience.",
+     "right": "He is tall, kind and patient.",
+     "why": "Two describing words want **a third one**.",
+     "mr": "तो उंच, प्रेमळ आणि शांत स्वभावाचा आहे."
+    },
+    {
+     "wrong": "My job is to answer calls, writing emails and I also meet customers.",
+     "right": "My job is to answer calls, write emails and meet customers.",
+     "why": "One **“to”** at the start serves all three.",
+     "mr": "फोन घेणं, ईमेल लिहिणं आणि ग्राहकांना भेटणं, हे माझं काम आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "She enjoys reading, writing and travelling.",
+     "mr": "तिला वाचायला, लिहायला आणि फिरायला आवडतं."
+    },
+    {
+     "en": "She enjoys reading, writing and travelling alone.",
+     "add": "alone",
+     "note": "एकटीने is **“alone”**, and it goes with “travelling”.",
+     "mr": "तिला वाचायला, लिहायला आणि एकटीने फिरायला आवडतं."
+    },
+    {
+     "en": "She enjoys reading, writing and travelling alone, but she hates packing, queuing and coming home.",
+     "add": "but she hates packing, queuing and coming home",
+     "note": "A second list, with **its own match**.",
+     "mr": "तिला वाचायला, लिहायला आणि एकटीने फिरायला आवडतं, पण बॅग भरायला, रांगेत उभं राहायला आणि घरी परतायला अजिबात आवडत नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "A friend asks what the hotel was like. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "It was clean, quietly and cheap.",
+       "reason": "“Quietly” is for **actions**, as in lesson 22."
+      },
+      {
+       "text": "It was clean, quiet and cheap.",
+       "reason": "Three **describing words**."
+      },
+      {
+       "text": "It was clean, quiet and low price.",
+       "reason": "“Low price” is a thing, so it **breaks the list**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तो उठला, चहा प्यायला आणि परत झोपला.",
+     "quoteMr": true,
+     "parts": [
+      "and",
+      "had",
+      "went back to bed",
+      "got up",
+      "some tea",
+      "he"
+     ],
+     "accepted": [
+      "He got up, had some tea and went back to bed."
+     ],
+     "reason": "Three actions, all in **the simple past**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "She is good at singing, dancing and to cook.",
+     "accepted": [
+      "She is good at singing, dancing and cooking.",
+      "She’s good at singing, dancing and cooking."
+     ],
+     "reason": "All three follow “at”, so all three are **“-ing”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला स्वयंपाक करायला, गप्पा मारायला आणि झोपायला आवडतं.",
+     "quoteMr": true,
+     "accepted": [
+      "I like cooking, chatting and sleeping.",
+      "I like cooking, talking and sleeping.",
+      "I love cooking, chatting and sleeping.",
+      "I love cooking, talking and sleeping.",
+      "I enjoy cooking, chatting and sleeping.",
+      "I enjoy cooking, talking and sleeping.",
+      "I like to cook, chat and sleep.",
+      "I like to cook, talk and sleep.",
+      "I love to cook, chat and sleep.",
+      "I love to cook, talk and sleep.",
+      "I like to cook, to chat and to sleep.",
+      "I like to cook, to talk and to sleep.",
+      "I love to cook, to chat and to sleep.",
+      "I love to cook, to talk and to sleep."
+     ],
+     "reason": "Either **all three “-ing”**, or all three with “to”."
+    }
+   ],
+   "model": {
+    "mr": "तिला वाचायला, लिहायला आणि फिरायला आवडतं.",
+    "en": "She enjoys reading, writing and travelling.",
+    "notice": "Three things, **one ending**: “-ing” all the way."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तिला",
+      "वाचायला",
+      "लिहायला",
+      "आणि",
+      "फिरायला",
+      "आवडतं"
+     ],
+     "en": [
+      "She",
+      "enjoys",
+      "reading",
+      "writing",
+      "and",
+      "travelling"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5,
+       "key"
+      ],
+      [
+       5,
+       1
+      ]
+     ],
+     "pick": 5
+    },
+    "mr": "मराठीत आपण इथे कधीच चुकत नाही, कारण **सगळ्यांचा शेवट सारखा** येतो. इंग्रजीतही तेच करा: पहिला “-ing”, तर **सगळे “-ing”**. एक जरी वेगळा आला, तरी यादी अडखळते.",
+    "en": "Choose a form for the first item, and **keep it to the end**: to cook, clean and shop, or cooking, cleaning and shopping. It’s the same with describing words: quick, quiet and **careful**, not “quick, quiet and with care”. Commas go between the items, and “and” goes before the last one."
+   },
+   "takeaway": [
+    "Reading, writing and travelling. One form to the end.",
+    "पहिल्याचं जे रूप, तेच सगळ्यांचं."
+   ]
+  },
+  {
+   "id": "pairs",
+   "menu": "Two sides that match",
+   "title": "Words that work in twos",
+   "titleMr": "जोडीने येणारे शब्द",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "He neither called or wrote.",
+     "right": "He neither called nor wrote.",
+     "why": "The partner of “neither” is **“nor”**.",
+     "mr": "त्याने फोनही केला नाही, आणि पत्रही लिहिलं नाही."
+    },
+    {
+     "wrong": "Both Isha as well as Rohan came.",
+     "right": "Both Isha and Rohan came.",
+     "why": "The partner of “both” is **“and”**.",
+     "mr": "ईशा आणि रोहन दोघेही आले."
+    },
+    {
+     "wrong": "Not only he sings, but he also dances.",
+     "right": "Not only does he sing, but he also dances.",
+     "why": "At the start, “Not only” **turns the order**, as in a question.",
+     "mr": "तो फक्त गातच नाही, तर नाचतोही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "She enjoys not only reading but also writing.",
+     "mr": "तिला फक्त वाचायलाच नाही, तर लिहायलाही आवडतं."
+    },
+    {
+     "en": "She enjoys not only reading but also writing letters.",
+     "add": "letters",
+     "note": "Now we know **what she writes**.",
+     "mr": "तिला फक्त वाचायलाच नाही, तर पत्र लिहायलाही आवडतं."
+    },
+    {
+     "en": "She enjoys not only reading but also writing letters, which she either posts or reads aloud to the cat.",
+     "add": "which she either posts or reads aloud to the cat",
+     "note": "“Posts” and “reads” **match**: either posts or reads.",
+     "mr": "तिला फक्त वाचायलाच नाही, तर पत्र लिहायलाही आवडतं, जी ती एकतर पोस्ट करते किंवा मांजरीला वाचून दाखवते."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You didn’t like the film, and your brother didn’t like it. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Neither my brother or I liked it.",
+       "reason": "The partner is **“nor”**."
+      },
+      {
+       "text": "Neither my brother nor I liked it.",
+       "reason": "**“Neither”** and “nor”, and no other “not”."
+      },
+      {
+       "text": "Neither my brother nor I didn’t like it.",
+       "reason": "“Neither” already says **“not”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तो एकतर झोपलेला असतो किंवा खात असतो.",
+     "quoteMr": true,
+     "parts": [
+      "or",
+      "eating",
+      "he’s",
+      "either",
+      "sleeping"
+     ],
+     "accepted": [
+      "He’s either sleeping or eating."
+     ],
+     "reason": "एकतर is **“either”**, and both halves have “-ing”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "She not only speaks Marathi but also writing poems in it.",
+     "accepted": [
+      "She not only speaks Marathi but also writes poems in it.",
+      "She speaks Marathi and also writes poems in it."
+     ],
+     "reason": "“Speaks” on one side, so **“writes”** on the other."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "हे दुकान स्वस्तही आहे आणि चांगलंही.",
+     "quoteMr": true,
+     "accepted": [
+      "This shop is both cheap and good.",
+      "This shop is both inexpensive and good.",
+      "This shop is both good and cheap.",
+      "This shop is both good and inexpensive.",
+      "This shop is not only cheap but also good.",
+      "This shop is not only inexpensive but also good.",
+      "The shop is both cheap and good.",
+      "The shop is both inexpensive and good.",
+      "The shop is both good and cheap.",
+      "The shop is both good and inexpensive."
+     ],
+     "reason": "-ही आणि -ही is **“both... and”**."
+    }
+   ],
+   "model": {
+    "mr": "तिला फक्त वाचायलाच नाही, तर लिहायलाही आवडतं.",
+    "en": "She enjoys not only reading but also writing.",
+    "notice": "फक्त... नाही is **“not only”**, and तर... ही is “but also”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तिला",
+      "फक्त",
+      "वाचायलाच",
+      "नाही",
+      "तर",
+      "लिहायलाही",
+      "आवडतं"
+     ],
+     "en": [
+      "She",
+      "enjoys",
+      "not only",
+      "reading",
+      "but also",
+      "writing"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       5
+      ],
+      [
+       6,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "तराजूची दोन पारडी आठवा: **दोन्हीकडे सारखंच वजन** हवं. “not only” च्या नंतर reading असेल, तर “but also” च्या नंतर **writing**. एका बाजूला “-ing” आणि दुसरीकडे पूर्ण वाक्य आलं, की तराजू झुकतो.",
+    "en": "The pairs are fixed: “both” with **“and”**, “either” with **“or”**, “neither” with **“nor”**. Put each half right in front of the thing that it joins. If a sentence begins with “Not only”, the order turns, as in a question: Not only does he sing, but he also dances."
+   },
+   "takeaway": [
+    "Both and, either or, neither nor, not only but also.",
+    "दोन्ही: both and. एकतर: either or. दोन्ही नाही: neither nor."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: tomatoes on Sunday",
+  "title": "Tomatoes on Sunday",
+  "art": "cards",
+  "lead": "Aaji has two empty bags and plenty of time.",
+  "story": [
+   "Every Sunday, Aaji goes to the market with two bags, one umbrella and no mercy.",
+   "“These tomatoes are neither red nor fresh,” she told Salim, who has the first stall.",
+   "“Aaji, they were picked this morning!”",
+   "“Then they were picked in the dark.” She pressed one, smelt another and put both back. “Forty rupees? For forty, I’d want not only the tomatoes but also the stall.”",
+   "“Thirty-five,” said Salim, “because I’m honest, tired and poor.”",
+   "“You’re either tired or poor,” said Aaji. “You can’t be both. I’ve seen your new scooter.”",
+   "This went on for twenty minutes, because they both had plenty of time. A small crowd gathered to watch, to laugh and to learn. At last, Salim put down his scales. “Aaji, you’ve pressed them, smelt them and insulted them. Do you want to buy them or not?”",
+   "“Buy them?” said Aaji. “I grow tomatoes on my balcony.”",
+   "“Then why do you come here every Sunday?”",
+   "Aaji picked up her two empty bags. “Mine are very good tomatoes,” she said, “but they don’t answer back.”"
+  ],
+  "gloss": [
+   [
+    "no mercy",
+    "दयामाया नाही"
+   ],
+   [
+    "put down his scales",
+    "तराजू खाली ठेवला"
+   ],
+   [
+    "insulted them",
+    "त्यांचा अपमान केला"
+   ],
+   [
+    "they don’t answer back",
+    "ते उलट उत्तर देत नाहीत"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "“She pressed one, smelt another and put both back.” How many did she buy?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "both of them",
+      "reason": "“Put both back” is **the opposite** of buying."
+     },
+     {
+      "text": "none of them",
+      "reason": "She **put both back**."
+     },
+     {
+      "text": "one of them",
+      "reason": "She only **pressed** one."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why does Aaji talk about the scooter?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Salim has parked it in her place.",
+      "reason": "The story **doesn’t say** that."
+     },
+     {
+      "text": "Salim isn’t as poor as he says.",
+      "reason": "A poor man doesn’t buy **a new scooter**."
+     },
+     {
+      "text": "Salim should take her home on it.",
+      "reason": "She **doesn’t ask** for a lift."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why does Aaji go to the market every Sunday?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "She enjoys arguing with Salim.",
+      "reason": "Her own tomatoes **don’t answer back**. He does."
+     },
+     {
+      "text": "She needs tomatoes for lunch.",
+      "reason": "She **grows them** on her balcony."
+     },
+     {
+      "text": "She wants to sell her own.",
+      "reason": "Her bags are **empty**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "आजीच्या बाल्कनीत टोमॅटो आहेत. मग ती वीस मिनिटं भाव का करते? कारण घरचे टोमॅटो **उलट उत्तर देत नाहीत**! तिला भाजी नको असते, तिला **सलीमशी वाद घालायची मजा** हवी असते."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "answer back",
+    "mr": "उलट उत्तर देणं",
+    "pair": "It’s what children do to parents, and what Salim does to Aaji.",
+    "place": "the lesson",
+    "seen": "don’t answer back",
+    "example": "Don’t answer back when Aaji is talking."
+   },
+   {
+    "en": "put something back",
+    "mr": "परत जागेवर ठेवणं",
+    "pair": "“Back” does the work of परत: put back, give back, call back.",
+    "place": "the lesson",
+    "seen": "put both back",
+    "example": "Put the scissors back, please."
+   },
+   {
+    "en": "a crowd gathers",
+    "mr": "गर्दी जमणं",
+    "pair": "In Marathi and in English, a crowd collects by itself, like clouds.",
+    "place": "the lesson",
+    "seen": "A small crowd gathered",
+    "example": "A crowd gathered outside the shop."
+   },
+   {
+    "en": "grow vegetables",
+    "mr": "भाज्या लावणं, पिकवणं",
+    "pair": "You “plant” a seed on one day, and you “grow” vegetables for months.",
+    "place": "the lesson",
+    "seen": "grow tomatoes on my balcony",
+    "example": "My uncle grows mangoes."
+   },
+   {
+    "en": "pick fruit",
+    "mr": "फळं तोडणं",
+    "pair": "फुलं तोडणं is “pick flowers”. If you “break” them, you’ve damaged them.",
+    "place": "the lesson",
+    "seen": "picked this morning",
+    "example": "We picked mangoes all afternoon."
+   },
+   {
+    "en": "do you want to or not",
+    "mr": "-चं आहे की नाही",
+    "pair": "“Or not” at the end asks for a clear answer. It can sound impatient.",
+    "place": "the lesson",
+    "seen": "Do you want to buy them or not",
+    "example": "Are you coming or not?"
+   },
+   {
+    "en": "a stall",
+    "mr": "भाजीचा गाडा, स्टॉल",
+    "pair": "A “shop” has a door. A “stall” is open and stands in a market.",
+    "place": "the lesson",
+    "seen": "the first stall",
+    "example": "There’s a juice stall near the station."
+   },
+   {
+    "en": "plenty of time",
+    "mr": "भरपूर वेळ",
+    "pair": "भरपूर is “plenty of” for time, food and space.",
+    "place": "the lesson",
+    "seen": "plenty of time",
+    "example": "Don’t run. We have plenty of time."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Please don’t break the flowers in the park.",
+    "accepted": [
+     "Please don’t pick the flowers in the park.",
+     "Don’t pick the flowers in the park.",
+     "Do not pick the flowers in the park.",
+     "Please do not pick the flowers in the park."
+    ],
+    "reason": "फुलं तोडणं is **“pick flowers”**."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "पुस्तक जागेवर ठेव.",
+    "quoteMr": true,
+    "accepted": [
+     "Put the book back.",
+     "Put back the book.",
+     "Put the book back in its place.",
+     "Put the book back where it was.",
+     "Please put the book back.",
+     "Put the book in its place."
+    ],
+    "reason": "जागेवर ठेवणं is **“put back”**."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "The film starts in two hours, and your friend is running. What do you say?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "We have plenty time.",
+      "reason": "It needs its **“of”**."
+     },
+     {
+      "text": "We have a plenty of time.",
+      "reason": "There’s **no “a”** in front of “plenty”."
+     },
+     {
+      "text": "We have plenty of time.",
+      "reason": "भरपूर वेळ is **“plenty of time”**."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Three words for someone",
+  "art": "cards",
+  "lead": "Three matching words can draw a person. They also make people smile, if the third one is a surprise.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Describe a person or a place in three sentences. Use a list of three in one, and two different pairs, such as “both... and”, in the others.",
+    "model": [
+     "My roommate is friendly, noisy and always hungry.",
+     "He can both cook and sing, but not at the same time.",
+     "Before ten in the morning, he wants neither breakfast nor conversation."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Describe a person or a place in three sentences. Use a list of three in one, and two different pairs, such as “both... and”, in the others.",
+    "model": [
+     "Our canteen is clean, cheap and always full.",
+     "You can either come early or eat standing up.",
+     "The cook not only knows your name but also remembers what you left on your plate."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "यादी: सगळे एकाच रूपात.",
+    "The list: every item in the same form."
+   ],
+   [
+    "जोडी: both and, either or, neither nor.",
+    "The pair: “both” and “and”, “either” and “or”, “neither” and “nor”."
+   ],
+   [
+    "गंमत हवी असेल, तर तिसऱ्या शब्दात.",
+    "If you want a surprise, keep it for the third item."
+   ]
+  ],
+  "checks": [
+   "Read your list aloud. The endings sound the same.",
+   "Each pair has the right partner.",
+   "After “neither”, there’s no other “not”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "My plan is to eat well, sleep early and walking daily.",
+   "accepted": [
+    "My plan is to eat well, sleep early and walk daily.",
+    "My plan is to eat well, to sleep early and to walk daily."
+   ],
+   "reason": "One “to” serves all three: **“walk”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The kitchen is empty. A guest asks for something hot. What do you say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "We have neither tea nor coffee.",
+     "reason": "**“Neither”** and “nor”, and no “not”."
+    },
+    {
+     "text": "We haven’t neither tea nor coffee.",
+     "reason": "“Neither” already says **“not”**."
+    },
+    {
+     "text": "We have neither tea and coffee.",
+     "reason": "The partner is **“nor”**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तो फक्त श्रीमंतच नाही, तर दयाळूही आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "He is not only rich but also kind.",
+    "He’s not only rich but also kind.",
+    "He’s not only rich, but also kind.",
+    "He is not only rich, but also kind.",
+    "He’s not just rich but also kind.",
+    "Not only is he rich, but he’s also kind.",
+    "Not only is he rich, but he is also kind."
+   ],
+   "reason": "फक्त... नाही, तर is **“not only... but also”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "While reading, the lights went out.",
+   "accepted": [
+    "While I was reading, the lights went out.",
+    "While he was reading, the lights went out.",
+    "While he were reading, the lights went out.",
+    "While she was reading, the lights went out.",
+    "While she were reading, the lights went out.",
+    "While we was reading, the lights went out.",
+    "While we were reading, the lights went out.",
+    "While they was reading, the lights went out.",
+    "While they were reading, the lights went out.",
+    "The lights went out while I was reading.",
+    "When I was reading, the lights went out.",
+    "The lights went out when I was reading."
+   ],
+   "reason": "From lesson 37: the lights weren’t reading. **Say who was**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "आम्हाला माहीत असतं, तर आम्ही थांबलो असतो.",
+   "quoteMr": true,
+   "parts": [
+    "waited",
+    "we’d",
+    "we",
+    "if",
+    "would have",
+    "known"
+   ],
+   "accepted": [
+    "If we’d known, we would have waited.",
+    "We would have waited if we’d known."
+   ],
+   "reason": "From lesson 36: it’s over, so **two steps back**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "match",
+    "ask": "What’s the rule for a list of three?",
+    "answer": "Every item takes the same form: She enjoys reading, writing and travelling.",
+    "mr": "पहिल्याचं जे रूप, तेच सगळ्यांचं."
+   },
+   {
+    "id": "r2",
+    "idea": "pairs",
+    "ask": "What are the partners of “both”, “either”, “neither” and “not only”?",
+    "answer": "And, or, nor and but also.",
+    "mr": "दोन्ही: both and. एकतर: either or."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say उलट उत्तर देणं, परत जागेवर ठेवणं and भरपूर वेळ? Use each in a sentence of your own.",
+    "answer": "Answer back, put something back and plenty of time. For example: “I told my brother to put my charger back. He didn’t answer back, because he had plenty of time and no battery.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He forgot not only my name but he also forgot my birthday.",
+    "accepted": [
+     "He forgot not only my name but also my birthday.",
+     "He not only forgot my name but also forgot my birthday.",
+     "Not only did he forget my name, but he also forgot my birthday."
+    ],
+    "reason": "“My name” on one side, so just **“my birthday”** on the other."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तिला गाताही येतं आणि नाचताही येतं.",
+    "quoteMr": true,
+    "accepted": [
+     "She can both sing and dance.",
+     "She can not only sing but also dance.",
+     "She can sing and dance.",
+     "She can sing, and she can dance too.",
+     "She knows how to both sing and dance."
+    ],
+    "reason": "Both halves have the short form: **“sing”** and “dance”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You’re writing a notice for the lift. Which is best?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "No push, smoking or to shout.",
+      "reason": "Three items, and **three different forms**."
+     },
+     {
+      "text": "Do not push, smoking or shout.",
+      "reason": "The second item **breaks the list**."
+     },
+     {
+      "text": "Do not push, smoke or shout.",
+      "reason": "**One “do not”**, and three short forms."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "एकतर तू ये, किंवा मला पत्ता पाठव.",
+    "quoteMr": true,
+    "parts": [
+     "the address",
+     "or",
+     "me",
+     "either",
+     "send",
+     "come"
+    ],
+    "accepted": [
+     "Either come or send me the address."
+    ],
+    "reason": "एकतर is **“either”**, and its partner is “or”."
+   }
+  ]
+ }
+}

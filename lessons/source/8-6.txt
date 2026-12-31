@@ -1,0 +1,131 @@
+title Lists that match | यादी: सगळे एकाच रूपात
+scene market
+lead वाचायला, लिहायला आणि फिरायला: listen to the three endings. They match, and nobody had to teach you that. Your English lists can have the same music, and it's one of the quickest ways to sound polished.
+hook त्याला चहा आवडत नाही, आणि कॉफीही नाही. | *He likes neither tea nor coffee. | He doesn't like neither tea or coffee.
+hookloom त्याला;चहा;आवडत नाही;आणि;कॉफीही नाही > He;likes;neither tea;nor coffee > 0-0 1-2 2-1 3-3 4-3! ^3
+hookwhy मराठीत "नाही" दोनदा येतं. इंग्रजीत ते **"neither" आणि "nor"** मध्ये आधीच आहे. म्हणून त्यांच्यासोबत **"doesn't" नको**.
+
+= match | Every item in the same form | सगळे शब्द एकाच रूपात | reading, writing and travelling | cards | A list that matches
+m तिला वाचायला, लिहायला आणि फिरायला आवडतं. | She enjoys reading, writing and travelling. | Three things, **one ending**: "-ing" all the way.
+l तिला;वाचायला;लिहायला;आणि;फिरायला;आवडतं > She;enjoys;reading;writing;and;travelling > 0-0 1-2 2-3 3-4 4-5! 5-1 ^5
+u मराठीत आपण इथे कधीच चुकत नाही, कारण **सगळ्यांचा शेवट सारखा** येतो. इंग्रजीतही तेच करा: पहिला "-ing", तर **सगळे "-ing"**. एक जरी वेगळा आला, तरी यादी अडखळते.
+v Choose a form for the first item, and **keep it to the end**: to cook, clean and shop, or cooking, cleaning and shopping. It's the same with describing words: quick, quiet and **careful**, not "quick, quiet and with care". Commas go between the items, and "and" goes before the last one.
+k Reading, writing and travelling. One form to the end. | पहिल्याचं जे रूप, तेच सगळ्यांचं.
+g She enjoys reading, writing and travelling alone. | alone | एकटीने is **"alone"**, and it goes with "travelling". | तिला वाचायला, लिहायला आणि एकटीने फिरायला आवडतं.
+g She enjoys reading, writing and travelling alone, but she hates packing, queuing and coming home. | but she hates packing, queuing and coming home | A second list, with **its own match**. | तिला वाचायला, लिहायला आणि एकटीने फिरायला आवडतं, पण बॅग भरायला, रांगेत उभं राहायला आणि घरी परतायला अजिबात आवडत नाही.
+x I like swimming, cycling and to run. | I like swimming, cycling and running. | Two have "-ing", so the third needs **"running"**. | मला पोहायला, सायकल चालवायला आणि धावायला आवडतं.
+x He is tall, kind and has patience. | He is tall, kind and patient. | Two describing words want **a third one**. | तो उंच, प्रेमळ आणि शांत स्वभावाचा आहे.
+X My job is to answer calls, writing emails and I also meet customers. | My job is to answer calls, write emails and meet customers. | One **"to"** at the start serves all three. | फोन घेणं, ईमेल लिहिणं आणि ग्राहकांना भेटणं, हे माझं काम आहे.
+c A friend asks what the hotel was like. What do you say?
+* It was clean, quiet and cheap. | Three **describing words**.
+- It was clean, quiet and low price. | "Low price" is a thing, so it **breaks the list**.
+- It was clean, quietly and cheap. | "Quietly" is for **actions**, as in lesson 22.
+a तो उठला, चहा प्यायला आणि परत झोपला. | He ; got up, ; had ; some tea ; and ; went back to bed. | Three actions, all in **the simple past**.
+f She is good at singing, dancing and to cook. | She is good at singing, dancing and cooking. // She's good at singing, dancing and cooking. | All three follow "at", so all three are **"-ing"**.
+s मला स्वयंपाक करायला, गप्पा मारायला आणि झोपायला आवडतं. | I [like/love/enjoy] cooking, [chatting/talking] and sleeping. // I [like/love] to cook, [chat/talk] and sleep. // I [like/love] to cook, to [chat/talk] and to sleep. | Either **all three "-ing"**, or all three with "to".
+no I like cooking, chatting and to sleep. | I like to cook, chatting and sleep.
+
+= pairs | Words that work in twos | जोडीने येणारे शब्द | not only | badge | Two sides that match
+m तिला फक्त वाचायलाच नाही, तर लिहायलाही आवडतं. | She enjoys not only reading but also writing. | फक्त... नाही is **"not only"**, and तर... ही is "but also".
+l तिला;फक्त;वाचायलाच;नाही;तर;लिहायलाही;आवडतं > She;enjoys;not only;reading;but also;writing > 0-0 1-2! 2-3 3-2 4-4 5-5 6-1 ^2
+u तराजूची दोन पारडी आठवा: **दोन्हीकडे सारखंच वजन** हवं. "not only" च्या नंतर reading असेल, तर "but also" च्या नंतर **writing**. एका बाजूला "-ing" आणि दुसरीकडे पूर्ण वाक्य आलं, की तराजू झुकतो.
+v The pairs are fixed: "both" with **"and"**, "either" with **"or"**, "neither" with **"nor"**. Put each half right in front of the thing that it joins. If a sentence begins with "Not only", the order turns, as in a question: Not only does he sing, but he also dances.
+k Both and, either or, neither nor, not only but also. | दोन्ही: both and. एकतर: either or. दोन्ही नाही: neither nor.
+g She enjoys not only reading but also writing letters. | letters | Now we know **what she writes**. | तिला फक्त वाचायलाच नाही, तर पत्र लिहायलाही आवडतं.
+g She enjoys not only reading but also writing letters, which she either posts or reads aloud to the cat. | which she either posts or reads aloud to the cat | "Posts" and "reads" **match**: either posts or reads. | तिला फक्त वाचायलाच नाही, तर पत्र लिहायलाही आवडतं, जी ती एकतर पोस्ट करते किंवा मांजरीला वाचून दाखवते.
+x He neither called or wrote. | He neither called nor wrote. | The partner of "neither" is **"nor"**. | त्याने फोनही केला नाही, आणि पत्रही लिहिलं नाही.
+x Both Isha as well as Rohan came. | Both Isha and Rohan came. | The partner of "both" is **"and"**. | ईशा आणि रोहन दोघेही आले.
+X Not only he sings, but he also dances. | Not only does he sing, but he also dances. | At the start, "Not only" **turns the order**, as in a question. | तो फक्त गातच नाही, तर नाचतोही.
+c You didn't like the film, and your brother didn't like it. What do you say?
+* Neither my brother nor I liked it. | **"Neither"** and "nor", and no other "not".
+- Neither my brother or I liked it. | The partner is **"nor"**.
+- Neither my brother nor I didn't like it. | "Neither" already says **"not"**.
+a तो एकतर झोपलेला असतो किंवा खात असतो. | He's ; either ; sleeping ; or ; eating. | एकतर is **"either"**, and both halves have "-ing".
+f She not only speaks Marathi but also writing poems in it. | She not only speaks Marathi but also writes poems in it. // She speaks Marathi and also writes poems in it. | "Speaks" on one side, so **"writes"** on the other.
+s हे दुकान स्वस्तही आहे आणि चांगलंही. | This shop is both [cheap/inexpensive] and good. // This shop is both good and [cheap/inexpensive]. // This shop is not only [cheap/inexpensive] but also good. // The shop is both [cheap/inexpensive] and good. // The shop is both good and [cheap/inexpensive]. | -ही आणि -ही is **"both... and"**.
+no This shop is both cheap as well as good. | This shop is cheap also and good also.
+
++ read | Tomatoes on Sunday | cards | Aaji has two empty bags and plenty of time.
+p Every Sunday, Aaji goes to the market with two bags, one umbrella and no mercy.
+p "These tomatoes are neither red nor fresh," she told Salim, who has the first stall.
+p "Aaji, they were picked this morning!"
+p "Then they were picked in the dark." She pressed one, smelt another and put both back. "Forty rupees? For forty, I'd want not only the tomatoes but also the stall."
+p "Thirty-five," said Salim, "because I'm honest, tired and poor."
+p "You're either tired or poor," said Aaji. "You can't be both. I've seen your new scooter."
+p This went on for twenty minutes, because they both had plenty of time. A small crowd gathered to watch, to laugh and to learn. At last, Salim put down his scales. "Aaji, you've pressed them, smelt them and insulted them. Do you want to buy them or not?"
+p "Buy them?" said Aaji. "I grow tomatoes on my balcony."
+p "Then why do you come here every Sunday?"
+p Aaji picked up her two empty bags. "Mine are very good tomatoes," she said, "but they don't answer back."
+gl no mercy | दयामाया नाही
+gl put down his scales | तराजू खाली ठेवला
+gl insulted them | त्यांचा अपमान केला
+gl they don't answer back | ते उलट उत्तर देत नाहीत
+c "She pressed one, smelt another and put both back." How many did she buy?
+* none of them | She **put both back**.
+- one of them | She only **pressed** one.
+- both of them | "Put both back" is **the opposite** of buying.
+c Why does Aaji talk about the scooter?
+* Salim isn't as poor as he says. | A poor man doesn't buy **a new scooter**.
+- Salim should take her home on it. | She **doesn't ask** for a lift.
+- Salim has parked it in her place. | The story **doesn't say** that.
+c Why does Aaji go to the market every Sunday?
+* She enjoys arguing with Salim. | Her own tomatoes **don't answer back**. He does.
+- She needs tomatoes for lunch. | She **grows them** on her balcony.
+- She wants to sell her own. | Her bags are **empty**.
+j आजीच्या बाल्कनीत टोमॅटो आहेत. मग ती वीस मिनिटं भाव का करते? कारण घरचे टोमॅटो **उलट उत्तर देत नाहीत**! तिला भाजी नको असते, तिला **सलीमशी वाद घालायची मजा** हवी असते.
+
++ words
+w answer back | उलट उत्तर देणं | It's what children do to parents, and what Salim does to Aaji. | don't answer back | Don't answer back when Aaji is talking.
+w put something back | परत जागेवर ठेवणं | "Back" does the work of परत: put back, give back, call back. | put both back | Put the scissors back, please.
+w a crowd gathers | गर्दी जमणं | In Marathi and in English, a crowd collects by itself, like clouds. | A small crowd gathered | A crowd gathered outside the shop.
+w grow vegetables | भाज्या लावणं, पिकवणं | You "plant" a seed on one day, and you "grow" vegetables for months. | grow tomatoes on my balcony | My uncle grows mangoes.
+w pick fruit | फळं तोडणं | फुलं तोडणं is "pick flowers". If you "break" them, you've damaged them. | picked this morning | We picked mangoes all afternoon.
+w do you want to or not | -चं आहे की नाही | "Or not" at the end asks for a clear answer. It can sound impatient. | Do you want to buy them or not | Are you coming or not?
+w a stall | भाजीचा गाडा, स्टॉल | A "shop" has a door. A "stall" is open and stands in a market. | the first stall | There's a juice stall near the station.
+w plenty of time | भरपूर वेळ | भरपूर is "plenty of" for time, food and space. | plenty of time | Don't run. We have plenty of time.
+f Please don't break the flowers in the park. | Please don't pick the flowers in the park. // Don't pick the flowers in the park. // Do not pick the flowers in the park. // Please do not pick the flowers in the park. | फुलं तोडणं is **"pick flowers"**.
+s पुस्तक जागेवर ठेव. | Put the book back. // Put back the book. // Put the book back in its place. // Put the book back where it was. // Please put the book back. // Put the book in its place. | जागेवर ठेवणं is **"put back"**.
+no Keep the book on its place. | Put the book on the place.
+c The film starts in two hours, and your friend is running. What do you say?
+* We have plenty of time. | भरपूर वेळ is **"plenty of time"**.
+- We have plenty time. | It needs its **"of"**.
+- We have a plenty of time. | There's **no "a"** in front of "plenty".
+
++ write | Three words for someone | cards | Three matching words can draw a person. They also make people smile, if the third one is a surprise.
+t College | Describe a person or a place in three sentences. Use a list of three in one, and two different pairs, such as "both... and", in the others.
+y My roommate is friendly, noisy and always hungry.
+y He can both cook and sing, but not at the same time.
+y Before ten in the morning, he wants neither breakfast nor conversation.
+t Work | Describe a person or a place in three sentences. Use a list of three in one, and two different pairs, such as "both... and", in the others.
+y Our canteen is clean, cheap and always full.
+y You can either come early or eat standing up.
+y The cook not only knows your name but also remembers what you left on your plate.
+n यादी: सगळे एकाच रूपात. | The list: every item in the same form.
+n जोडी: both and, either or, neither nor. | The pair: "both" and "and", "either" and "or", "neither" and "nor".
+n गंमत हवी असेल, तर तिसऱ्या शब्दात. | If you want a surprise, keep it for the third item.
+h Read your list aloud. The endings sound the same.
+h Each pair has the right partner.
+h After "neither", there's no other "not".
+
++ test
+f My plan is to eat well, sleep early and walking daily. | My plan is to eat well, sleep early and walk daily. // My plan is to eat well, to sleep early and to walk daily. | One "to" serves all three: **"walk"**.
+c The kitchen is empty. A guest asks for something hot. What do you say?
+* We have neither tea nor coffee. | **"Neither"** and "nor", and no "not".
+- We haven't neither tea nor coffee. | "Neither" already says **"not"**.
+- We have neither tea and coffee. | The partner is **"nor"**.
+s तो फक्त श्रीमंतच नाही, तर दयाळूही आहे. | He is not only rich but also kind. // He's not only rich but also kind. // He's not only rich, but also kind. // He is not only rich, but also kind. // He's not just rich but also kind. // Not only is he rich, but he's also kind. // Not only is he rich, but he is also kind. | फक्त... नाही, तर is **"not only... but also"**.
+no Not only he is rich but also kind. | He is only not rich but kind also.
+f While reading, the lights went out. | While I was reading, the lights went out. // While [he/she/we/they] [was/were] reading, the lights went out. // The lights went out while I was reading. // When I was reading, the lights went out. // The lights went out when I was reading. | From lesson 37: the lights weren't reading. **Say who was**.
+a आम्हाला माहीत असतं, तर आम्ही थांबलो असतो. | If ; we'd ; known, ; we ; would have ; waited. | From lesson 36: it's over, so **two steps back**. | We would have waited if we'd known.
++ revision
+r match | What's the rule for a list of three? | Every item takes the same form: She enjoys reading, writing and travelling. | पहिल्याचं जे रूप, तेच सगळ्यांचं.
+r pairs | What are the partners of "both", "either", "neither" and "not only"? | And, or, nor and but also. | दोन्ही: both and. एकतर: either or.
+r words | Which word partners say उलट उत्तर देणं, परत जागेवर ठेवणं and भरपूर वेळ? Use each in a sentence of your own. | Answer back, put something back and plenty of time. For example: "I told my brother to put my charger back. He didn't answer back, because he had plenty of time and no battery." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f He forgot not only my name but he also forgot my birthday. | He forgot not only my name but also my birthday. // He not only forgot my name but also forgot my birthday. // Not only did he forget my name, but he also forgot my birthday. | "My name" on one side, so just **"my birthday"** on the other.
+s तिला गाताही येतं आणि नाचताही येतं. | She can both sing and dance. // She can not only sing but also dance. // She can sing and dance. // She can sing, and she can dance too. // She knows how to both sing and dance. | Both halves have the short form: **"sing"** and "dance".
+no She can both sing and dancing. | She knows both sing and to dance.
+c You're writing a notice for the lift. Which is best?
+* Do not push, smoke or shout. | **One "do not"**, and three short forms.
+- Do not push, smoking or shout. | The second item **breaks the list**.
+- No push, smoking or to shout. | Three items, and **three different forms**.
+a एकतर तू ये, किंवा मला पत्ता पाठव. | Either ; come ; or ; send ; me ; the address. | एकतर is **"either"**, and its partner is "or".

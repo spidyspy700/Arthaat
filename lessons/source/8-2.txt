@@ -1,0 +1,127 @@
+title Who, which, whose | जी, जो, ज्याची
+scene photo
+lead जी मुलगी आली, ती माझी मैत्रीण आहे. Marathi needs two words for this, जी and ती. English needs one, and sometimes none at all. With this pattern, two short sentences become one good one.
+hook मी घेतलेलं पुस्तक हरवलं. | *I lost the book I had bought. | I lost the book which I had bought it.
+hookloom मी घेतलेलं;पुस्तक;हरवलं > I lost;the book;I had bought > 0-2! 1-1 2-0 ^2
+hookwhy "घेतलेलं" पुस्तकाच्या **आधी** येतं. इंग्रजीत तेच **पुस्तकाच्या नंतर** येतं. आणि पुस्तक एकदा सांगून झालं, म्हणून शेवटी परत **"it" नको**.
+
+= who | One word for जी... ती... | "जी... ती..." साठी एकच शब्द | who | lens | Which person, which thing
+m जी मुलगी आली, ती माझी मैत्रीण आहे. | The girl who came is my friend. | जी and ती become one **"who"**, right after "the girl".
+l जी;मुलगी;आली;ती;माझी मैत्रीण;आहे > The girl;who;came;is;my friend > 0-1! 1-0 2-2 3-1 4-4 5-3 ^1
+u मराठीत जी आणि ती मिळून मुलगी **दोनदा** येते. इंग्रजीत **एकदाच**: the girl who came, म्हणून "she" परत नको. "who came" हा तुकडा तिच्या **अगदी शेजारी** बसतो.
+v Use **"who"** for people and **"which"** for things. In everyday English, **"that"** works for both. If the next word is somebody else, you can drop it completely: the film (that) we saw, the girl (who) I met.
+k The girl who came is my friend. No "she" again. | माणूस: who. वस्तू: which, that.
+g The girl who came with the flowers is my friend. | with the flowers | It belongs to **"came"**, so it stays inside. | जी मुलगी फुलं घेऊन आली, ती माझी मैत्रीण आहे.
+g The girl who came with the flowers is my friend, and the photo that she's holding is mine. | and the photo that she's holding is mine | For a thing, **"that"**. You could also drop it: the photo she's holding. | जी मुलगी फुलं घेऊन आली, ती माझी मैत्रीण आहे, आणि तिच्या हातातला फोटो माझा आहे.
+x The man who he lives upstairs is a singer. | The man who lives upstairs is a singer. | "Who" **is the man** already, so there's no "he". | वर राहणारा माणूस गायक आहे.
+x The bus who goes to Nashik is late. | The bus that goes to Nashik is late. | A bus is a thing: **"that"** or "which". | नाशिकला जाणारी बस उशिरा आहे.
+X All what he said was true. | Everything he said was true. | जे काही leads us to "all what". English says **"everything"** or "all that". | तो जे काही म्हणाला, ते सगळं खरं होतं.
+c You're showing your aunt an old picture. A man in it sold you your scooter. What do you say?
+* That's the man who sold me my scooter. | **"Who"** stands for the man.
+- That's the man he sold me my scooter. | Two sentences are stuck together. **"Who"** joins them.
+- That's the man which sold me my scooter. | "Which" is for **things**.
+a जे दुकान आपल्याला आवडलं, ते बंद झालंय. | The shop ; that ; we ; liked ; has closed. | A thing: **"that"**. And "it" doesn't come back.
+f The cake that you made it was delicious. | The cake that you made was delicious. // The cake you made was delicious. // The cake which you made was delicious. | "That" **is the cake**, so there's no "it".
+s मी शोधत असलेली किल्ली तुझ्या हातात आहे! | The key [that/which/] [I'm/I am/I was] looking for is in your hand! // The key [that/which/] [I'm/I am] looking for is in your hand. // The key [that/which/] [I've/I have] been looking for is in your hand! // You're holding the key [that/which/] [I'm/I am/I was] looking for! | The key comes first, and **"looking for"** keeps its partner.
+no The key which I'm looking for it is in your hand! | I'm looking for key is in your hand!
+
+= whose | "Whose" and extra information | ज्याची, आणि जास्तीची माहिती | whose | badge | What belongs to them
+m ज्याची बॅग हरवली, तो माणूस इथे आहे. | The man whose bag was lost is here. | ज्याची is **"whose"**, and the bag comes straight after it.
+l ज्याची;बॅग हरवली;तो माणूस;इथे आहे > The man;whose;bag was lost;is here > 0-1! 1-2 2-0 3-3 ^1
+u ज्याची, जिचा, ज्यांचे: मराठीत कितीतरी रूपं, इंग्रजीत **एकच: "whose"**. त्याच्यानंतर लगेच वस्तू येते, मध्ये "the" नको: whose bag. ऐकायला **"who's" सारखंच**, पण लिहिताना वेगळं.
+v **"Whose"** shows that something belongs to the person. When your extra words are only a bonus, and we already know who you mean, put **commas** round them: My uncle, who lives in Goa, is a chef. In those, use "who" or "which", never "that".
+k The man whose bag was lost. My uncle, who lives in Goa, ... | ज्याची: whose. जास्तीची माहिती: स्वल्पविरामात.
+g The man whose bag was lost is here with the friend. | with the friend | It says **who he's with**. | ज्याची बॅग हरवली, तो माणूस मित्रासोबत इथे आहे.
+g The man whose bag was lost is here with the friend whose notes helped me to pass the exam. | whose notes helped me to pass the exam | "Whose" again, right after **"the friend"**. | ज्याची बॅग हरवली, तो माणूस त्या मित्रासोबत इथे आहे, ज्याच्या नोट्समुळे मी परीक्षेत पास झालो.
+x I have a friend who his father is a pilot. | I have a friend whose father is a pilot. | "Who his" becomes one word: **"whose"**. | माझा एक मित्र आहे, ज्याचे वडील पायलट आहेत.
+x My mother who is seventy still drives. | My mother, who is seventy, still drives. | You have **one mother**, so it's a bonus. It needs its commas. | माझी आई सत्तर वर्षांची आहे, आणि अजून गाडी चालवते.
+X Pune, that is my home town, is growing fast. | Pune, which is my home town, is growing fast. | Between commas, use **"which"**, not "that". | पुणे, जे माझं गाव आहे, झपाट्याने वाढतंय.
+c You're talking about a girl. Her brother plays for Mumbai. How do you say it?
+* She's the girl whose brother plays for Mumbai. | जिचा भाऊ is **"whose brother"**.
+- She's the girl who brother plays for Mumbai. | "Who" can't show that something **belongs**.
+- She's the girl who's brother plays for Mumbai. | They sound the same, but **"who's" is "who is"**.
+a ज्यांची नावं यादीत आहेत, ते आत जाऊ शकतात. | People ; whose ; names ; are ; on the list ; can ; go in. | ज्यांची is **"whose"**, and there's no "they" after it.
+f My brother, that lives in Delhi, is visiting us. | My brother, who lives in Delhi, is visiting us. | Between commas, a person takes **"who"**.
+s ज्या मुलीचा आज वाढदिवस आहे, ती कुठे आहे? | Where is the girl whose birthday is today? // Where's the girl whose birthday is today? // Where is the girl whose birthday it is today? // Where's the girl whose birthday it is today? // Where is the girl who has a birthday today? // Where's the girl who has a birthday today? | ज्या मुलीचा is **"the girl whose"**, and ती disappears.
+no Where is the girl who birthday is today? | Where is the girl whose birthday is today she?
+
++ read | The man in the middle | cards | Every family has a wedding album. This one has a mystery.
+p "That's my sister, who cried all day," said Aaji, and she turned a page. "That's the cook whose gulab jamuns people still talk about. And this is the uncle who fell into the pond."
+p Isha pointed at a tall man who was standing in the middle, with his arm round the bridegroom. "And who's that?"
+p Aaji put on her glasses. "That's somebody from your grandfather's side."
+p "No, he isn't," said Aajoba. "I always thought that he was from yours."
+p They found him in eleven photos. He was the one who was carrying the bride's bag. He was the one who was laughing at Aaji's father's jokes, which nobody else had ever done.
+p "So he was a stranger who came for the food," said Isha.
+p Aaji got up and brought another album. It was her cousin's wedding, ten years later. There he was, in the middle. She opened a third one. He had less hair, but it was the same smile.
+p "He's the only man who has come to every wedding in this family," said Aajoba at last. "Even I missed two."
+p Aaji closed the album and thought about it. "Isha," she said, "when you get married, leave a chair for him."
+gl fell into the pond | तळ्यात पडले
+gl with his arm round the bridegroom | नवरदेवाच्या खांद्यावर हात टाकून
+gl a stranger | अनोळखी माणूस
+gl it was the same smile | हसणं तेच होतं
+c Who is the man in the middle?
+* Nobody in the family knows. | Each side thought that he was **from the other side**.
+- He's one of Aaji's uncles. | The uncle is the one **who fell into the pond**.
+- He's the cook at the wedding. | The cook is known **for his gulab jamuns**.
+c "...jokes, which nobody else had ever done." What had nobody done?
+* laughed at the jokes | "Which" can stand for **the whole idea** before the comma.
+- carried the bride's bag | That's in **another sentence**.
+- come to the wedding | Many people **came**.
+c What does Aaji feel about him at the end?
+* He has almost become family. | "Leave **a chair** for him" is a real invitation.
+- He should pay for the food. | Nobody **asks for money**.
+- He must not come again. | It's **just the opposite**.
+j हा माणूस कोण, **कोणालाच माहीत नाही**. तो जेवायला येणारा अनोळखी माणूस आहे! पण तो इतक्या लग्नांना आलाय, की आजोबा म्हणतात, "मीसुद्धा दोन चुकवली." म्हणून आजी त्याच्यासाठी **खुर्ची राखून ठेवायला सांगते**.
+
++ words
+w point at something | -कडे बोट दाखवणं | बोट दाखवणं is one word: "point". Its partner is "at". | pointed at a tall man | It's rude to point at people.
+w turn a page | पान उलटणं | You "turn" a page, and a "new page" is a fresh start. | turned a page | He turned the page quickly.
+w laugh at a joke | विनोदावर हसणं | -वर becomes "at". If you laugh "at" a person, it isn't kind. | laughing at Aaji's father's jokes | Everyone laughed at the joke.
+w in the middle | मध्यभागी, मध्ये | मध्ये for the centre is "in the middle". Between two things, it's "between". | in the middle | Who's the girl in the middle?
+w still talk about | अजूनही आठवण काढणं | "Still" goes before the action, but after "is": they still talk, he is still here. | people still talk about | We still talk about that trip.
+w the same smile | तेच हसणं | तोच, तीच and तेच are all "the same", and it always takes "the". | the same smile | We have the same birthday.
+w from your side | तुझ्याकडचा | For families, English talks about "sides": my mother's side, the bride's side. | somebody from your grandfather's side | Most of my cousins are on my mother's side.
+w leave a chair for someone | खुर्ची राखून ठेवणं | ठेवणं can be "leave" when you don't touch something, so that another person can have it. | leave a chair for him | Leave some cake for your brother.
+f We have same teacher for two subjects. | We have the same teacher for two subjects. | "Same" always takes **"the"**.
+s तिने नकाशाकडे बोट दाखवलं. | She pointed at the map. // She pointed to the map. | -कडे बोट दाखवणं is **"point at"** or "point to".
+no She showed finger to the map.
+c Your clinic is next to a bank on one side and a school on the other. Where is it?
+* It's between the bank and the school. | With two things, मध्ये is **"between"**.
+- It's in the middle the bank and the school. | "In the middle" is for **the centre of one thing**.
+- It's among the bank and the school. | "Among" is for **many things**: among friends.
+
++ write | Introduce two people | cards | A good introduction needs one sentence. It says who the person is, and gives people something to ask about.
+t College | Introduce two people in your life in one sentence each. Use "who" in one and "whose" in the other.
+y Omkar is the friend who taught me to swim, though he can't swim himself.
+y Ms Deshpande is the teacher whose lectures nobody misses.
+t Work | Introduce two people you know in one sentence each. Use "who" in one and "whose" in the other.
+y Mr Rao is the man who fixes everything, including other people's moods.
+y Aisha, whose desk is next to mine, is the reason that I drink so much tea.
+n माणूस: who. वस्तू: which, that. | A person: "who". A thing: "which" or "that".
+n ज्याची, जिची: whose. | Something of theirs: "whose".
+h There's no extra "he", "she" or "it" after "who" or "that".
+h "Whose" is followed straight away by the thing.
+h Extra information has commas on both sides.
+
++ test
+f The phone which I bought it last week has stopped working. | The phone which I bought last week has stopped working. // The phone I bought last week has stopped working. // The phone that I bought last week has stopped working. | "Which" **is the phone**, so there's no "it".
+c You're describing your neighbour. Her dog sings. What do you say?
+* She's the woman whose dog sings. | ज्या बाईचा कुत्रा: **"whose dog"**.
+- She's the woman who's dog sings. | "Who's" is **"who is"**.
+- She's the woman which dog sings. | "Which" is for **things**, and it doesn't show belonging.
+s काल आलेला पाहुणा माझा शिक्षक होता. | The guest who came yesterday was my teacher. // The guest who visited yesterday was my teacher. // The guest that came yesterday was my teacher. // The visitor who came yesterday was my teacher. | आलेला goes **after** the guest: "who came".
+no The yesterday came guest was my teacher. | The guest who he came yesterday was my teacher.
+f Although the road was bad, but we arrived on time. | Although the road was bad, we arrived on time. // The road was bad, but we arrived on time. // Even though the road was bad, we arrived on time. | From lesson 33: **one joining word** is enough.
+a मी माझा चष्मा दुरुस्त करून घेतला. | I ; had ; my glasses ; repaired. | From lesson 30: have, **the thing**, the third form.
++ revision
+r who | जी मुलगी आली, ती माझी मैत्रीण आहे. Which English word does the work of both जी and ती? | "Who": The girl who came is my friend. | जी... ती...: who.
+r whose | How do you say ज्याची बॅग in English? When do you need commas? | Whose bag. Commas go round extra information: My uncle, who lives in Goa, is a chef. | ज्याची: whose.
+r words | Which word partners say -कडे बोट दाखवणं, तेच and विनोदावर हसणं? Use each in a sentence of your own. | Point at, the same and laugh at a joke. For example: "He tells the same joke every year. When nobody laughs at it, he points at my father, who always does." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f The people which live here are very friendly. | The people who live here are very friendly. // The people that live here are very friendly. | People take **"who"**.
+s ज्या बाईने मला मदत केली, तिचं नाव मला माहीत नाही. | I don't know the name of the woman who helped me. // I don't know the name of the lady who helped me. // I don't know the name of the woman that helped me. // I do not know the name of the woman who helped me. | ज्या बाईने is **"the woman who"**, and तिचं becomes "of".
+no Which woman helped me, her name I don't know. | I don't know the name of the woman who she helped me.
+c Which sentence tells us that the speaker has several sisters?
+* My sister who lives in Goa is a doctor. | No commas: "who lives in Goa" tells us **which sister**.
+- My sister, who lives in Goa, is a doctor. | With commas, it's a bonus. There's probably **one sister**.
+- My sister is a doctor, and she lives in Goa. | This **doesn't tell us** how many sisters there are.
+a जिंकलेली टीम आमच्या गावची आहे. | The team ; that ; won ; is ; from ; our town. | जिंकलेली goes **after** the team: "that won".

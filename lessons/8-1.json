@@ -1,0 +1,856 @@
+{
+ "id": "8-1",
+ "chapter": 8,
+ "title": "Because, although",
+ "titleMr": "कारण, तरी",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "picnic",
+  "lead": "Marathi often joins two thoughts with a pair of words: कारण... म्हणून, जरी... तरी. English uses only one of the pair. This lesson shows you which one to keep, and where to put it.",
+  "hook": {
+   "mr": "जरी तो श्रीमंत असला, तरी साधा राहतो.",
+   "options": [
+    "Although he’s rich, but he lives simply.",
+    "Although he’s rich, he lives simply."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "जरी",
+     "तो श्रीमंत असला",
+     "तरी",
+     "साधा राहतो"
+    ],
+    "en": [
+     "Although",
+     "he’s rich",
+     "he lives simply"
+    ],
+    "pairs": [
+     [
+      0,
+      0,
+      "key"
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "pick": 0
+   },
+   "why": "मराठीत “जरी” आणि “तरी” **जोडीने येतात**. इंग्रजीत “although” एकटाच दोन्ही कामं करतो. म्हणून त्याच्यासोबत **“but” नको**."
+  },
+  "can": [
+   {
+    "idea": "reason",
+    "mark": "so",
+    "en": "Because, or so: only one of them",
+    "mr": "कारण, किंवा म्हणून: एकच"
+   },
+   {
+    "idea": "contrast",
+    "mark": "Although",
+    "en": "Although, or but: only one of them",
+    "mr": "तरी, किंवा पण: एकच"
+   }
+  ],
+  "build": {
+   "en": "Although it was raining, everyone came to the picnic, whereas last month, in perfect weather, half of them stayed at home.",
+   "mr": "पाऊस होता, तरी सगळे पिकनिकला आले, तर गेल्या महिन्यात, इतकी छान हवा असताना, अर्धे घरीच बसले होते."
+  }
+ },
+ "ideas": [
+  {
+   "id": "reason",
+   "menu": "One reason, one word",
+   "title": "Because, or so: only one of them",
+   "titleMr": "कारण, किंवा म्हणून: एकच",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "Because I was ill, so I stayed at home.",
+     "right": "Because I was ill, I stayed at home.",
+     "why": "One joining word is enough: **“because” or “so”**.",
+     "mr": "मी आजारी होतो, म्हणून घरीच राहिलो."
+    },
+    {
+     "wrong": "I’m calling you because of I need help.",
+     "right": "I’m calling you because I need help.",
+     "why": "Before a full sentence, it’s **“because”**. “Because of” takes a thing.",
+     "mr": "मला मदत हवीये, म्हणून फोन करतोय."
+    },
+    {
+     "wrong": "The reason is because we don’t have time.",
+     "right": "The reason is that we don’t have time.",
+     "why": "“Reason” and “because” say **the same thing twice**. Many good speakers do it, but in writing, use “that”.",
+     "mr": "कारण असं आहे, की आपल्याकडे वेळ नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The bus was late, so we walked.",
+     "mr": "बस उशिरा आली, म्हणून आम्ही चालत गेलो."
+    },
+    {
+     "en": "The bus was late, so we walked to the park.",
+     "add": "to the park",
+     "note": "The place follows **the action**.",
+     "mr": "बस उशिरा आली, म्हणून आम्ही बागेपर्यंत चालत गेलो."
+    },
+    {
+     "en": "The bus was late, so we walked to the park and arrived just before the rain.",
+     "add": "and arrived just before the rain",
+     "note": "**The same people** do both, so you needn’t say “we” again.",
+     "mr": "बस उशिरा आली, म्हणून आम्ही बागेपर्यंत चालत गेलो आणि पावसाच्या अगदी आधी पोहोचलो."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You didn’t answer your friend’s call. What do you explain?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Because I was driving, I didn’t answer.",
+       "reason": "**One joining word**, at the start."
+      },
+      {
+       "text": "Because I was driving, so I didn’t answer.",
+       "reason": "“Because” is there, so **drop the “so”**."
+      },
+      {
+       "text": "Because of I was driving, I didn’t answer.",
+       "reason": "“Because of” takes **a thing**, not a sentence."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "दुकान बंद होतं, म्हणून आम्ही परत आलो.",
+     "quoteMr": true,
+     "parts": [
+      "we",
+      "so",
+      "came back",
+      "was closed",
+      "the shop"
+     ],
+     "accepted": [
+      "The shop was closed, so we came back."
+     ],
+     "reason": "म्हणून is **“so”**, between the two halves."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Because it was dark, so we used our phones as torches.",
+     "accepted": [
+      "Because it was dark, we used our phones as torches.",
+      "It was dark, so we used our phones as torches.",
+      "We used our phones as torches because it was dark."
+     ],
+     "reason": "**“Because” or “so”**, never both."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला भूक नाही, कारण मी उशिरा जेवलो.",
+     "quoteMr": true,
+     "accepted": [
+      "I’m not hungry because I ate late.",
+      "I’m not hungry because I had lunch late.",
+      "I’m not hungry because I had dinner late.",
+      "I’m not hungry because I had a meal late.",
+      "I’m not hungry because I had my lunch late.",
+      "I’m not hungry, because I ate late.",
+      "I’m not hungry, because I had lunch late.",
+      "I’m not hungry, because I had dinner late.",
+      "I’m not hungry, because I had a meal late.",
+      "I’m not hungry, because I had my lunch late.",
+      "I am not hungry because I ate late.",
+      "I am not hungry because I had lunch late.",
+      "I am not hungry because I had dinner late.",
+      "I had a late lunch, so I’m not hungry.",
+      "I had a late dinner, so I’m not hungry.",
+      "I ate late, so I’m not hungry."
+     ],
+     "reason": "कारण is **“because”**, and it goes in the middle here."
+    }
+   ],
+   "model": {
+    "mr": "बस उशिरा आली, म्हणून आम्ही चालत गेलो.",
+    "en": "The bus was late, so we walked.",
+    "notice": "म्हणून is **“so”**, and it stands between the reason and the result."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "बस",
+      "उशिरा आली",
+      "म्हणून",
+      "आम्ही चालत गेलो"
+     ],
+     "en": [
+      "The bus",
+      "was late",
+      "so",
+      "we walked"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “**कारण** बस उशिरा आली, **म्हणून** आम्ही चालत गेलो” असं दोन्ही वापरता येतं. इंग्रजीत **एकच निवडा**: because किंवा so. दोन्ही एकत्र आले, की वाक्य अडखळतं.",
+    "en": "**“So”** brings the result, and it goes in the middle. **“Because”** brings the reason, and it can go in the middle or at the start: Because the bus was late, we walked. In writing, “since” and “as” can do the same work as “because”."
+   },
+   "takeaway": [
+    "The bus was late, so we walked. Or: Because it was late, we walked.",
+    "because किंवा so. दोन्ही एकत्र नाही."
+   ]
+  },
+  {
+   "id": "contrast",
+   "menu": "A surprise in one sentence",
+   "title": "Although, or but: only one of them",
+   "titleMr": "तरी, किंवा पण: एकच",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "Although she was tired but she smiled.",
+     "right": "Although she was tired, she smiled.",
+     "why": "**“Although” or “but”**. Here “although” is enough.",
+     "mr": "ती थकली होती, तरी हसली."
+    },
+    {
+     "wrong": "Despite it was late, they kept talking.",
+     "right": "Although it was late, they kept talking.",
+     "why": "“Despite” takes **a thing**: despite the late hour.",
+     "mr": "उशीर झाला होता, तरी ते बोलत राहिले."
+    },
+    {
+     "wrong": "Despite of the traffic, we were on time.",
+     "right": "Despite the traffic, we were on time.",
+     "why": "“In spite of” has “of”. **“Despite” doesn’t**.",
+     "mr": "ट्रॅफिक असूनही आम्ही वेळेवर पोहोचलो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Although it was raining, everyone came.",
+     "mr": "पाऊस होता, तरी सगळे आले."
+    },
+    {
+     "en": "Although it was raining, everyone came to the picnic.",
+     "add": "to the picnic",
+     "note": "It tells us **where they came**.",
+     "mr": "पाऊस होता, तरी सगळे पिकनिकला आले."
+    },
+    {
+     "en": "Although it was raining, everyone came to the picnic, whereas last month, in perfect weather, half of them stayed at home.",
+     "add": "whereas last month, in perfect weather, half of them stayed at home",
+     "note": "“Whereas” is **तर दुसरीकडे**: two facts, side by side.",
+     "mr": "पाऊस होता, तरी सगळे पिकनिकला आले, तर गेल्या महिन्यात, इतकी छान हवा असताना, अर्धे घरीच बसले होते."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "The film has bad reviews, and you loved it. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Although the reviews were bad, but I loved it.",
+       "reason": "“Although” is there, so **drop the “but”**."
+      },
+      {
+       "text": "Although the reviews were bad, I loved it.",
+       "reason": "**One joining word**, and the surprise comes second."
+      },
+      {
+       "text": "Despite the reviews were bad, I loved it.",
+       "reason": "After “despite”, use **a thing**: despite the bad reviews."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तो आजारी होता, तरी त्याने परीक्षा दिली.",
+     "quoteMr": true,
+     "parts": [
+      "took",
+      "although",
+      "he",
+      "he",
+      "was ill",
+      "the exam"
+     ],
+     "accepted": [
+      "Although he was ill, he took the exam."
+     ],
+     "reason": "तरी is **“although”**, in front. And in English, you “take” an exam."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Even though I was late, but nobody noticed.",
+     "accepted": [
+      "Even though I was late, nobody noticed.",
+      "I was late, but nobody noticed.",
+      "Although I was late, nobody noticed."
+     ],
+     "reason": "**“Even though” or “but”**, never both."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "उशीर झाला होता, तरी आम्ही चहा प्यायलो.",
+     "quoteMr": true,
+     "accepted": [
+      "Although it was late, we had tea.",
+      "Although it was late, we had some tea.",
+      "Although it was late, we drank tea.",
+      "Although it was late, we drank some tea.",
+      "Even though it was late, we had tea.",
+      "Even though it was late, we had some tea.",
+      "Even though it was late, we drank tea.",
+      "Even though it was late, we drank some tea.",
+      "It was late, but we had tea.",
+      "It was late, but we had some tea.",
+      "It was late, but we drank tea.",
+      "It was late, but we drank some tea.",
+      "It was late, but we still had tea.",
+      "It was late, but we still had some tea.",
+      "It was late, but we still drank tea.",
+      "It was late, but we still drank some tea.",
+      "We had tea although it was late.",
+      "We had some tea although it was late.",
+      "We drank tea although it was late.",
+      "We drank some tea although it was late.",
+      "Though it was late, we had tea.",
+      "Though it was late, we had some tea.",
+      "Though it was late, we drank tea.",
+      "Though it was late, we drank some tea."
+     ],
+     "reason": "उशीर झाला starts with **“it”**, as in lesson 2, and तरी is “although”."
+    }
+   ],
+   "model": {
+    "mr": "पाऊस होता, तरी सगळे आले.",
+    "en": "Although it was raining, everyone came.",
+    "notice": "तरी sits in the middle. **“Although” goes in front of the first half**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "पाऊस होता",
+      "तरी",
+      "सगळे आले"
+     ],
+     "en": [
+      "Although",
+      "it was raining",
+      "everyone came"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       "key"
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“तरी” सांगतो, की **जे अपेक्षित होतं, ते झालं नाही**. इंग्रजीत त्यासाठी “although” पहिल्या भागाच्या आधी जातो, किंवा “but” मध्ये येतो. **दोघांपैकी एकच**, कारण दोघांचं काम तेच आहे.",
+    "en": "**“Although”** and “even though” take a full sentence. **“Despite”** takes a thing: despite the rain. “However” suits writing and begins a new sentence, and “whereas” puts two facts side by side."
+   },
+   "takeaway": [
+    "Although it was raining, everyone came. No “but”.",
+    "“although” आला, की “but” नको."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: whose idea was it?",
+  "title": "Whose idea was it?",
+  "art": "cake",
+  "lead": "A family picnic, a grey sky, and nobody who wants to complain.",
+  "story": [
+   "Although the sky was dark grey, the Kulkarnis left for their picnic at nine. By ten, it was raining heavily, so they sat close together under one umbrella and opened the lunch box.",
+   "“What lovely fresh air,” said Father, although he had water in both shoes.",
+   "“The puris are a little wet,” said Mother, “but they’re still puris.”",
+   "Aaji held the umbrella. Isha held Aaji. The dog had the driest place of all, because nobody had the heart to move him.",
+   "After an hour, Isha finally asked. “Are we staying because you’re enjoying it, Baba?”",
+   "“Me?” said Father. “I don’t even like picnics. I came because your mother wanted to.”",
+   "“I didn’t want to!” said Mother. “I made forty puris because Aaji loves the open air.”",
+   "“I love my sofa,” said Aaji. “I only came because Isha looked so excited.”",
+   "“I looked excited because everyone else did,” said Isha.",
+   "Slowly, all four of them turned and looked at the dog. He was asleep. He hadn’t wanted to come either."
+  ],
+  "gloss": [
+   [
+    "sat close together",
+    "एकमेकांना चिकटून बसले"
+   ],
+   [
+    "nobody had the heart to move him",
+    "त्याला हलवायचं कोणाच्याच जिवावर आलं"
+   ],
+   [
+    "the open air",
+    "मोकळी हवा"
+   ],
+   [
+    "He hadn’t wanted to come either",
+    "त्यालाही यायचं नव्हतं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why did Father come to the picnic?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He wanted some fresh air.",
+      "reason": "He praises it, but he’s **being brave**."
+     },
+     {
+      "text": "He thought that Mother wanted to.",
+      "reason": "“I came **because your mother wanted to**.”"
+     },
+     {
+      "text": "He likes eating in the rain.",
+      "reason": "He **doesn’t even like** picnics."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "“What lovely fresh air,” said Father, although he had water in both shoes. What does “although” show?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "His words came before the rain.",
+      "reason": "It has been raining **since ten**."
+     },
+     {
+      "text": "His shoes are the reason for his words.",
+      "reason": "That would be **“because”**."
+     },
+     {
+      "text": "His words don’t fit his feet.",
+      "reason": "“Although” joins **two things that don’t match**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "How many of them really wanted to come?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "only the dog",
+      "reason": "He **hadn’t wanted to come either**."
+     },
+     {
+      "text": "none of them",
+      "reason": "Each one came **for somebody else**, and even the dog was tired."
+     },
+     {
+      "text": "only Isha",
+      "reason": "She only **looked** excited, like the others."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "प्रत्येक जण **दुसऱ्यासाठी** आला होता! कोणालाच पिकनिक नको होती, पण कोणी बोललंच नाही. शेवटी सगळे कुत्र्याकडे बघतात, म्हणजे **निदान त्याला तरी यायचं असेल**. पण तोही झोपलाय."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "heavy rain, rain heavily",
+    "mr": "जोराचा पाऊस",
+    "pair": "From lesson 15, it can “rain hard” too. “Heavy” is for rain and traffic, and “strong” is for wind and tea.",
+    "place": "the lesson",
+    "seen": "raining heavily",
+    "example": "It rained heavily all night."
+   },
+   {
+    "en": "not have the heart to do something",
+    "mr": "जिवावर येणं, मन न होणं",
+    "pair": "It means that you feel too kind to do something.",
+    "place": "the lesson",
+    "seen": "nobody had the heart to move him",
+    "example": "I didn’t have the heart to wake her."
+   },
+   {
+    "en": "fresh air",
+    "mr": "मोकळी हवा",
+    "pair": "हवा for breathing is “air”. हवा for sun and rain is “weather”.",
+    "place": "the lesson",
+    "seen": "lovely fresh air",
+    "example": "Open the window. We need some fresh air."
+   },
+   {
+    "en": "the open air",
+    "mr": "मोकळ्यावर",
+    "pair": "An open-air theatre has no roof.",
+    "place": "the lesson",
+    "seen": "loves the open air",
+    "example": "We slept in the open air."
+   },
+   {
+    "en": "a lunch box",
+    "mr": "डबा",
+    "pair": "डबा for food is a “lunch box” or a “tiffin box”. A डबा on a train is a “coach”.",
+    "place": "the lesson",
+    "seen": "opened the lunch box",
+    "example": "I left my lunch box on the bus."
+   },
+   {
+    "en": "sit close together",
+    "mr": "चिकटून बसणं",
+    "pair": "“Together” says that they’re with each other, and “close” says how near.",
+    "place": "the lesson",
+    "seen": "sat close together",
+    "example": "The houses stand close together."
+   },
+   {
+    "en": "not even",
+    "mr": "-सुद्धा नाही",
+    "pair": "मला आवडतसुद्धा नाही becomes “I don’t even like it.” “Even” goes before the action.",
+    "place": "the lesson",
+    "seen": "don’t even like picnics",
+    "example": "He didn’t even say goodbye."
+   },
+   {
+    "en": "not ... either",
+    "mr": "-ही नाही",
+    "pair": "मलाही नको becomes “I don’t want it either.” With “not”, “too” becomes “either”.",
+    "place": "the lesson",
+    "seen": "hadn’t wanted to come either",
+    "example": "I can’t swim either."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I don’t like coffee, and my sister doesn’t like it too.",
+    "accepted": [
+     "I don’t like coffee, and my sister doesn’t like it either.",
+     "I don’t like coffee, and my sister doesn’t either.",
+     "I don’t like coffee, and neither does my sister."
+    ],
+    "reason": "With “not”, “too” becomes **“either”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Which one is about the sun and the rain?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "The weather is lovely today.",
+      "reason": "हवा, meaning ऊन and पाऊस, is **“weather”**."
+     },
+     {
+      "text": "The wind is lovely today.",
+      "reason": "“Wind” is **वारा**."
+     },
+     {
+      "text": "The air is lovely today.",
+      "reason": "“Air” is what you **breathe**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "त्याने माझं नावसुद्धा विचारलं नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "He didn’t even ask my name.",
+     "He didn’t even ask me my name.",
+     "He did not even ask my name.",
+     "He didn’t even ask for my name."
+    ],
+    "reason": "-सुद्धा नाही is **“not even”**, before the action."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "A reason and a surprise",
+  "art": "flag",
+  "lead": "Reasons make people understand you. Surprises make them listen.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write one sentence with a reason, using “because” or “so”. Then write one with a surprise, using “although”.",
+    "model": [
+     "I chose this subject because my grandfather used to repair radios.",
+     "Although I failed my first test, it’s now my favourite subject."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write one sentence with a reason, using “because” or “so”. Then write one with a surprise, using “although”.",
+    "model": [
+     "The printer was out of ink, so we read the report from one phone.",
+     "Although it was a Friday evening, nobody left early."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "कारण: because किंवा so.",
+    "The reason: “because” or “so”."
+   ],
+   [
+    "अनपेक्षित गोष्ट: although किंवा but.",
+    "The surprise: “although” or “but”."
+   ]
+  ],
+  "checks": [
+   "Each sentence has one joining word, not two.",
+   "After “despite” or “because of”, there’s a thing, not a sentence.",
+   "The “although” half is a full sentence, with its own action."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Although he had studied, but he couldn’t answer.",
+   "accepted": [
+    "Although he had studied, he couldn’t answer.",
+    "He had studied, but he couldn’t answer.",
+    "Even though he had studied, he couldn’t answer."
+   ],
+   "reason": "**“Although” or “but”**, never both."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The match stopped. What do you write?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "It stopped so of the rain.",
+     "reason": "“So” brings **a result**, not a reason."
+    },
+    {
+     "text": "It stopped because the rain.",
+     "reason": "“Because” needs **a full sentence**: because it rained."
+    },
+    {
+     "text": "It stopped because of the rain.",
+     "reason": "“The rain” is **a thing**: “because of”."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी थकलो होतो, म्हणून लवकर झोपलो.",
+   "quoteMr": true,
+   "accepted": [
+    "I was tired, so I went to bed early.",
+    "I was tired, so I slept early.",
+    "I was tired, so I went to sleep early.",
+    "I was tired, and so I went to bed early.",
+    "I was tired, and so I slept early.",
+    "I was tired, and so I went to sleep early.",
+    "Because I was tired, I went to bed early.",
+    "Because I was tired, I slept early.",
+    "Because I was tired, I went to sleep early.",
+    "I went to bed early because I was tired.",
+    "I slept early because I was tired.",
+    "I went to sleep early because I was tired."
+   ],
+   "reason": "म्हणून is **“so”**, alone."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She asked me that when does the train leave.",
+   "accepted": [
+    "She asked me when the train left.",
+    "She asked me when the train leaves.",
+    "She asked when the train left."
+   ],
+   "reason": "From lesson 31: no “that”, and **the plain order**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तो पूल शंभर वर्षांपूर्वी बांधला गेला.",
+   "quoteMr": true,
+   "parts": [
+    "a hundred years",
+    "was built",
+    "the bridge",
+    "ago"
+   ],
+   "accepted": [
+    "The bridge was built a hundred years ago.",
+    "A hundred years ago, the bridge was built."
+   ],
+   "reason": "From lesson 30: **“was”** and the third form."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "reason",
+    "ask": "Which two words do the work of कारण and म्हणून? Can they stand together?",
+    "answer": "“Because” and “so”. No, one of them is enough: The bus was late, so we walked.",
+    "mr": "because किंवा so."
+   },
+   {
+    "id": "r2",
+    "idea": "contrast",
+    "ask": "पाऊस होता, तरी सगळे आले. Where does “although” go?",
+    "answer": "In front of the first half: Although it was raining, everyone came. There’s no “but”.",
+    "mr": "“although” आला, की “but” नको."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say जिवावर येणं, मोकळी हवा and -सुद्धा नाही? Use each in a sentence of your own.",
+    "answer": "Not have the heart, fresh air and not even. For example: “He was asleep in the garden, and he didn’t even move. I didn’t have the heart to say that it wasn’t his garden.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Despite of the heat, they finished the race.",
+    "accepted": [
+     "Despite the heat, they finished the race.",
+     "In spite of the heat, they finished the race."
+    ],
+    "reason": "“Despite” takes **no “of”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "ती नवीन असली, तरी सगळ्यांना मदत करते.",
+    "quoteMr": true,
+    "accepted": [
+     "Although she’s new, she helps everyone.",
+     "Although she is new, she helps everyone.",
+     "Even though she’s new, she helps everyone.",
+     "She’s new, but she helps everyone.",
+     "Though she’s new, she helps everyone.",
+     "Although she’s new, she helps everybody."
+    ],
+    "reason": "तरी is **“although”**, with no “but”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You want to compare two brothers. One talks, and the other doesn’t. What do you say?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "Ravi talks a lot, despite Amit listens.",
+      "reason": "“Despite” takes **a thing**."
+     },
+     {
+      "text": "Ravi talks a lot, because Amit listens.",
+      "reason": "This is a funny **reason**, but you wanted to compare."
+     },
+     {
+      "text": "Ravi talks a lot, whereas Amit listens.",
+      "reason": "**Two facts**, side by side."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "पैसे कमी होते, तरी ते खूश होते.",
+    "quoteMr": true,
+    "parts": [
+     "were happy",
+     "they",
+     "had",
+     "but",
+     "little money",
+     "they"
+    ],
+    "accepted": [
+     "They had little money, but they were happy."
+    ],
+    "reason": "Here, **“but”** does the work of तरी."
+   }
+  ]
+ }
+}

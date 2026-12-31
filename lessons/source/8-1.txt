@@ -1,0 +1,128 @@
+title Because, although | कारण, तरी
+scene picnic
+lead Marathi often joins two thoughts with a pair of words: कारण... म्हणून, जरी... तरी. English uses only one of the pair. This lesson shows you which one to keep, and where to put it.
+hook जरी तो श्रीमंत असला, तरी साधा राहतो. | *Although he's rich, he lives simply. | Although he's rich, but he lives simply.
+hookloom जरी;तो श्रीमंत असला;तरी;साधा राहतो > Although;he's rich;he lives simply > 0-0! 1-1 2-0 3-2 ^0
+hookwhy मराठीत "जरी" आणि "तरी" **जोडीने येतात**. इंग्रजीत "although" एकटाच दोन्ही कामं करतो. म्हणून त्याच्यासोबत **"but" नको**.
+
+= reason | Because, or so: only one of them | कारण, किंवा म्हणून: एकच | so | clip | One reason, one word
+m बस उशिरा आली, म्हणून आम्ही चालत गेलो. | The bus was late, so we walked. | म्हणून is **"so"**, and it stands between the reason and the result.
+l बस;उशिरा आली;म्हणून;आम्ही चालत गेलो > The bus;was late;so;we walked > 0-0 1-1 2-2! 3-3 ^2
+u मराठीत "**कारण** बस उशिरा आली, **म्हणून** आम्ही चालत गेलो" असं दोन्ही वापरता येतं. इंग्रजीत **एकच निवडा**: because किंवा so. दोन्ही एकत्र आले, की वाक्य अडखळतं.
+v **"So"** brings the result, and it goes in the middle. **"Because"** brings the reason, and it can go in the middle or at the start: Because the bus was late, we walked. In writing, "since" and "as" can do the same work as "because".
+k The bus was late, so we walked. Or: Because it was late, we walked. | because किंवा so. दोन्ही एकत्र नाही.
+g The bus was late, so we walked to the park. | to the park | The place follows **the action**. | बस उशिरा आली, म्हणून आम्ही बागेपर्यंत चालत गेलो.
+g The bus was late, so we walked to the park and arrived just before the rain. | and arrived just before the rain | **The same people** do both, so you needn't say "we" again. | बस उशिरा आली, म्हणून आम्ही बागेपर्यंत चालत गेलो आणि पावसाच्या अगदी आधी पोहोचलो.
+x Because I was ill, so I stayed at home. | Because I was ill, I stayed at home. | One joining word is enough: **"because" or "so"**. | मी आजारी होतो, म्हणून घरीच राहिलो.
+x I'm calling you because of I need help. | I'm calling you because I need help. | Before a full sentence, it's **"because"**. "Because of" takes a thing. | मला मदत हवीये, म्हणून फोन करतोय.
+X The reason is because we don't have time. | The reason is that we don't have time. | "Reason" and "because" say **the same thing twice**. Many good speakers do it, but in writing, use "that". | कारण असं आहे, की आपल्याकडे वेळ नाही.
+c You didn't answer your friend's call. What do you explain?
+* Because I was driving, I didn't answer. | **One joining word**, at the start.
+- Because I was driving, so I didn't answer. | "Because" is there, so **drop the "so"**.
+- Because of I was driving, I didn't answer. | "Because of" takes **a thing**, not a sentence.
+a दुकान बंद होतं, म्हणून आम्ही परत आलो. | The shop ; was closed, ; so ; we ; came back. | म्हणून is **"so"**, between the two halves.
+f Because it was dark, so we used our phones as torches. | Because it was dark, we used our phones as torches. // It was dark, so we used our phones as torches. // We used our phones as torches because it was dark. | **"Because" or "so"**, never both.
+s मला भूक नाही, कारण मी उशिरा जेवलो. | I'm not hungry because I [ate/had lunch/had dinner/had a meal/had my lunch] late. // I'm not hungry, because I [ate/had lunch/had dinner/had a meal/had my lunch] late. // I am not hungry because I [ate/had lunch/had dinner] late. // I had a late [lunch/dinner], so I'm not hungry. // I ate late, so I'm not hungry. | कारण is **"because"**, and it goes in the middle here.
+no Because I ate late, so I'm not hungry. | I'm not hungry because of I ate late.
+
+= contrast | Although, or but: only one of them | तरी, किंवा पण: एकच | Although | flag | A surprise in one sentence
+m पाऊस होता, तरी सगळे आले. | Although it was raining, everyone came. | तरी sits in the middle. **"Although" goes in front of the first half**.
+l पाऊस होता;तरी;सगळे आले > Although;it was raining;everyone came > 0-1 1-0! 2-2 ^0
+u "तरी" सांगतो, की **जे अपेक्षित होतं, ते झालं नाही**. इंग्रजीत त्यासाठी "although" पहिल्या भागाच्या आधी जातो, किंवा "but" मध्ये येतो. **दोघांपैकी एकच**, कारण दोघांचं काम तेच आहे.
+v **"Although"** and "even though" take a full sentence. **"Despite"** takes a thing: despite the rain. "However" suits writing and begins a new sentence, and "whereas" puts two facts side by side.
+k Although it was raining, everyone came. No "but". | "although" आला, की "but" नको.
+g Although it was raining, everyone came to the picnic. | to the picnic | It tells us **where they came**. | पाऊस होता, तरी सगळे पिकनिकला आले.
+g Although it was raining, everyone came to the picnic, whereas last month, in perfect weather, half of them stayed at home. | whereas last month, in perfect weather, half of them stayed at home | "Whereas" is **तर दुसरीकडे**: two facts, side by side. | पाऊस होता, तरी सगळे पिकनिकला आले, तर गेल्या महिन्यात, इतकी छान हवा असताना, अर्धे घरीच बसले होते.
+x Although she was tired but she smiled. | Although she was tired, she smiled. | **"Although" or "but"**. Here "although" is enough. | ती थकली होती, तरी हसली.
+x Despite it was late, they kept talking. | Although it was late, they kept talking. | "Despite" takes **a thing**: despite the late hour. | उशीर झाला होता, तरी ते बोलत राहिले.
+X Despite of the traffic, we were on time. | Despite the traffic, we were on time. | "In spite of" has "of". **"Despite" doesn't**. | ट्रॅफिक असूनही आम्ही वेळेवर पोहोचलो.
+c The film has bad reviews, and you loved it. What do you say?
+* Although the reviews were bad, I loved it. | **One joining word**, and the surprise comes second.
+- Although the reviews were bad, but I loved it. | "Although" is there, so **drop the "but"**.
+- Despite the reviews were bad, I loved it. | After "despite", use **a thing**: despite the bad reviews.
+a तो आजारी होता, तरी त्याने परीक्षा दिली. | Although ; he ; was ill, ; he ; took ; the exam. | तरी is **"although"**, in front. And in English, you "take" an exam.
+f Even though I was late, but nobody noticed. | Even though I was late, nobody noticed. // I was late, but nobody noticed. // Although I was late, nobody noticed. | **"Even though" or "but"**, never both.
+s उशीर झाला होता, तरी आम्ही चहा प्यायलो. | Although it was late, we [had/drank] [tea/some tea]. // Even though it was late, we [had/drank] [tea/some tea]. // It was late, but we [had/drank] [tea/some tea]. // It was late, but we still [had/drank] [tea/some tea]. // We [had/drank] [tea/some tea] although it was late. // Though it was late, we [had/drank] [tea/some tea]. | उशीर झाला starts with **"it"**, as in lesson 2, and तरी is "although".
+no Although it was late, but we had tea. | Despite it was late, we had tea.
+
++ read | Whose idea was it? | cake | A family picnic, a grey sky, and nobody who wants to complain.
+p Although the sky was dark grey, the Kulkarnis left for their picnic at nine. By ten, it was raining heavily, so they sat close together under one umbrella and opened the lunch box.
+p "What lovely fresh air," said Father, although he had water in both shoes.
+p "The puris are a little wet," said Mother, "but they're still puris."
+p Aaji held the umbrella. Isha held Aaji. The dog had the driest place of all, because nobody had the heart to move him.
+p After an hour, Isha finally asked. "Are we staying because you're enjoying it, Baba?"
+p "Me?" said Father. "I don't even like picnics. I came because your mother wanted to."
+p "I didn't want to!" said Mother. "I made forty puris because Aaji loves the open air."
+p "I love my sofa," said Aaji. "I only came because Isha looked so excited."
+p "I looked excited because everyone else did," said Isha.
+p Slowly, all four of them turned and looked at the dog. He was asleep. He hadn't wanted to come either.
+gl sat close together | एकमेकांना चिकटून बसले
+gl nobody had the heart to move him | त्याला हलवायचं कोणाच्याच जिवावर आलं
+gl the open air | मोकळी हवा
+gl He hadn't wanted to come either | त्यालाही यायचं नव्हतं
+c Why did Father come to the picnic?
+* He thought that Mother wanted to. | "I came **because your mother wanted to**."
+- He likes eating in the rain. | He **doesn't even like** picnics.
+- He wanted some fresh air. | He praises it, but he's **being brave**.
+c "What lovely fresh air," said Father, although he had water in both shoes. What does "although" show?
+* His words don't fit his feet. | "Although" joins **two things that don't match**.
+- His shoes are the reason for his words. | That would be **"because"**.
+- His words came before the rain. | It has been raining **since ten**.
+c How many of them really wanted to come?
+* none of them | Each one came **for somebody else**, and even the dog was tired.
+- only the dog | He **hadn't wanted to come either**.
+- only Isha | She only **looked** excited, like the others.
+j प्रत्येक जण **दुसऱ्यासाठी** आला होता! कोणालाच पिकनिक नको होती, पण कोणी बोललंच नाही. शेवटी सगळे कुत्र्याकडे बघतात, म्हणजे **निदान त्याला तरी यायचं असेल**. पण तोही झोपलाय.
+
++ words
+w heavy rain, rain heavily | जोराचा पाऊस | From lesson 15, it can "rain hard" too. "Heavy" is for rain and traffic, and "strong" is for wind and tea. | raining heavily | It rained heavily all night.
+w not have the heart to do something | जिवावर येणं, मन न होणं | It means that you feel too kind to do something. | nobody had the heart to move him | I didn't have the heart to wake her.
+w fresh air | मोकळी हवा | हवा for breathing is "air". हवा for sun and rain is "weather". | lovely fresh air | Open the window. We need some fresh air.
+w the open air | मोकळ्यावर | An open-air theatre has no roof. | loves the open air | We slept in the open air.
+w a lunch box | डबा | डबा for food is a "lunch box" or a "tiffin box". A डबा on a train is a "coach". | opened the lunch box | I left my lunch box on the bus.
+w sit close together | चिकटून बसणं | "Together" says that they're with each other, and "close" says how near. | sat close together | The houses stand close together.
+w not even | -सुद्धा नाही | मला आवडतसुद्धा नाही becomes "I don't even like it." "Even" goes before the action. | don't even like picnics | He didn't even say goodbye.
+w not ... either | -ही नाही | मलाही नको becomes "I don't want it either." With "not", "too" becomes "either". | hadn't wanted to come either | I can't swim either.
+f I don't like coffee, and my sister doesn't like it too. | I don't like coffee, and my sister doesn't like it either. // I don't like coffee, and my sister doesn't either. // I don't like coffee, and neither does my sister. | With "not", "too" becomes **"either"**.
+c Which one is about the sun and the rain?
+* The weather is lovely today. | हवा, meaning ऊन and पाऊस, is **"weather"**.
+- The air is lovely today. | "Air" is what you **breathe**.
+- The wind is lovely today. | "Wind" is **वारा**.
+s त्याने माझं नावसुद्धा विचारलं नाही. | He didn't even ask my name. // He didn't even ask me my name. // He did not even ask my name. // He didn't even ask for my name. | -सुद्धा नाही is **"not even"**, before the action.
+no He didn't ask my name also. | He even didn't asked my name.
+
++ write | A reason and a surprise | flag | Reasons make people understand you. Surprises make them listen.
+t College | Write one sentence with a reason, using "because" or "so". Then write one with a surprise, using "although".
+y I chose this subject because my grandfather used to repair radios.
+y Although I failed my first test, it's now my favourite subject.
+t Work | Write one sentence with a reason, using "because" or "so". Then write one with a surprise, using "although".
+y The printer was out of ink, so we read the report from one phone.
+y Although it was a Friday evening, nobody left early.
+n कारण: because किंवा so. | The reason: "because" or "so".
+n अनपेक्षित गोष्ट: although किंवा but. | The surprise: "although" or "but".
+h Each sentence has one joining word, not two.
+h After "despite" or "because of", there's a thing, not a sentence.
+h The "although" half is a full sentence, with its own action.
+
++ test
+f Although he had studied, but he couldn't answer. | Although he had studied, he couldn't answer. // He had studied, but he couldn't answer. // Even though he had studied, he couldn't answer. | **"Although" or "but"**, never both.
+c The match stopped. What do you write?
+* It stopped because of the rain. | "The rain" is **a thing**: "because of".
+- It stopped because the rain. | "Because" needs **a full sentence**: because it rained.
+- It stopped so of the rain. | "So" brings **a result**, not a reason.
+s मी थकलो होतो, म्हणून लवकर झोपलो. | I was tired, so I [went to bed/slept/went to sleep] early. // I was tired, and so I [went to bed/slept/went to sleep] early. // Because I was tired, I [went to bed/slept/went to sleep] early. // I [went to bed/slept/went to sleep] early because I was tired. | म्हणून is **"so"**, alone.
+no Because I was tired, so I went to bed early.
+f She asked me that when does the train leave. | She asked me when the train left. // She asked me when the train leaves. // She asked when the train left. | From lesson 31: no "that", and **the plain order**.
+a तो पूल शंभर वर्षांपूर्वी बांधला गेला. | The bridge ; was built ; a hundred years ; ago. | From lesson 30: **"was"** and the third form. | A hundred years ago, the bridge was built.
++ revision
+r reason | Which two words do the work of कारण and म्हणून? Can they stand together? | "Because" and "so". No, one of them is enough: The bus was late, so we walked. | because किंवा so.
+r contrast | पाऊस होता, तरी सगळे आले. Where does "although" go? | In front of the first half: Although it was raining, everyone came. There's no "but". | "although" आला, की "but" नको.
+r words | Which word partners say जिवावर येणं, मोकळी हवा and -सुद्धा नाही? Use each in a sentence of your own. | Not have the heart, fresh air and not even. For example: "He was asleep in the garden, and he didn't even move. I didn't have the heart to say that it wasn't his garden." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f Despite of the heat, they finished the race. | Despite the heat, they finished the race. // In spite of the heat, they finished the race. | "Despite" takes **no "of"**.
+s ती नवीन असली, तरी सगळ्यांना मदत करते. | Although she's new, she helps everyone. // Although she is new, she helps everyone. // Even though she's new, she helps everyone. // She's new, but she helps everyone. // Though she's new, she helps everyone. // Although she's new, she helps everybody. | तरी is **"although"**, with no "but".
+no Although she's new, but she helps everyone.
+c You want to compare two brothers. One talks, and the other doesn't. What do you say?
+* Ravi talks a lot, whereas Amit listens. | **Two facts**, side by side.
+- Ravi talks a lot, despite Amit listens. | "Despite" takes **a thing**.
+- Ravi talks a lot, because Amit listens. | This is a funny **reason**, but you wanted to compare.
+a पैसे कमी होते, तरी ते खूश होते. | They ; had ; little money, ; but ; they ; were happy. | Here, **"but"** does the work of तरी.

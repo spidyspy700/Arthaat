@@ -1,0 +1,906 @@
+{
+ "id": "8-5",
+ "chapter": 8,
+ "title": "Having read it, smiling",
+ "titleMr": "वाचून, हसत",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "postman",
+  "lead": "वाचून, हसत, न सांगता: Marathi can tuck a whole action into one word. English can do it too, and it makes your writing sound grown-up. There’s one rule, and when people forget it, the results are very funny.",
+  "hook": {
+   "mr": "घरी पोहोचल्यावर मी तिला फोन केला.",
+   "options": [
+    "After reached home, I called to her.",
+    "After reaching home, I called her."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "घरी",
+     "पोहोचल्यावर",
+     "मी",
+     "तिला",
+     "फोन केला"
+    ],
+    "en": [
+     "After",
+     "reaching",
+     "home",
+     "I",
+     "called",
+     "her"
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      "key"
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "पोहोचल्यावर हा एक शब्द इंग्रजीत दोन होतो: **“after reaching”**. “After” हा छोटा शब्द आहे, म्हणून लेसन २७ सारखंच, त्याच्यानंतर **“-ing”**."
+  },
+  "can": [
+   {
+    "idea": "having",
+    "mark": "Having read",
+    "en": "“Having read it”: one thing, and then the next",
+    "mr": "वाचून: एक संपलं, मग दुसरं"
+   },
+   {
+    "idea": "while",
+    "mark": "laughing",
+    "en": "“She came in laughing”: two things at once",
+    "mr": "हसत आली: एकाच वेळी दोन गोष्टी"
+   }
+  ],
+  "build": {
+   "en": "She came in laughing, holding a wet umbrella, and sat down without telling us why.",
+   "mr": "हातात ओली छत्री घेऊन ती हसत आत आली, आणि का ते न सांगता बसली."
+  }
+ },
+ "ideas": [
+  {
+   "id": "having",
+   "menu": "First this, then that",
+   "title": "“Having read it”: one thing, and then the next",
+   "titleMr": "वाचून: एक संपलं, मग दुसरं",
+   "art": "paper",
+   "avoid": [
+    {
+     "wrong": "Having finish the work, we went home.",
+     "right": "Having finished the work, we went home.",
+     "why": "After “having”, **the third form**.",
+     "mr": "काम संपवून आम्ही घरी गेलो."
+    },
+    {
+     "wrong": "After to eat, he slept.",
+     "right": "After eating, he slept.",
+     "why": "After “after”, it’s **“-ing”**.",
+     "mr": "जेवून तो झोपला."
+    },
+    {
+     "wrong": "Having missed the bus, the meeting started without me.",
+     "right": "Having missed the bus, I was late for the meeting.",
+     "why": "A meeting doesn’t take the bus. **“I”** must come after the comma.",
+     "mr": "बस चुकल्यामुळे मला मीटिंगला उशीर झाला.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Having read the report, they made a decision.",
+     "mr": "रिपोर्ट वाचून त्यांनी निर्णय घेतला."
+    },
+    {
+     "en": "Having read the report twice, they made a decision.",
+     "add": "twice",
+     "note": "दोनदा is **“twice”**, and it goes after the report.",
+     "mr": "रिपोर्ट दोनदा वाचून त्यांनी निर्णय घेतला."
+    },
+    {
+     "en": "Having read the report twice, they made a decision, hoping that prices would fall.",
+     "add": "hoping that prices would fall",
+     "note": "The hope goes on **at the same time** as the decision: “-ing”.",
+     "mr": "रिपोर्ट दोनदा वाचून, किंमती कमी होतील या आशेने त्यांनी निर्णय घेतला."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You couldn’t open your door, so you used the window. What do you tell your neighbour?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Having lost my keys, I climbed in.",
+       "reason": "**You** lost them, and you climbed in."
+      },
+      {
+       "text": "Having lost my keys, the window was open.",
+       "reason": "This says that **the window** lost your keys."
+      },
+      {
+       "text": "Have lost my keys, I climbed in.",
+       "reason": "It needs **“having”** at the start."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "जेवल्यावर आम्ही पत्ते खेळलो.",
+     "quoteMr": true,
+     "parts": [
+      "cards",
+      "eating",
+      "played",
+      "after",
+      "we"
+     ],
+     "accepted": [
+      "After eating, we played cards.",
+      "We played cards after eating."
+     ],
+     "reason": "जेवल्यावर is **“after eating”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Having saw the film before, she knew the ending.",
+     "accepted": [
+      "Having seen the film before, she knew the ending.",
+      "She had seen the film before, so she knew the ending."
+     ],
+     "reason": "After “having”, **the third form: “seen”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "पत्र वाचून तो हसला.",
+     "quoteMr": true,
+     "accepted": [
+      "Having read the letter, he laughed.",
+      "Having read the letter, he smiled.",
+      "After reading the letter, he laughed.",
+      "After reading the letter, he smiled.",
+      "Reading the letter, he laughed.",
+      "Reading the letter, he smiled.",
+      "On reading the letter, he laughed.",
+      "On reading the letter, he smiled.",
+      "He read the letter and laughed.",
+      "He read the letter and smiled.",
+      "He laughed after reading the letter.",
+      "He smiled after reading the letter."
+     ],
+     "reason": "वाचून is **“having read”** or “after reading”."
+    }
+   ],
+   "model": {
+    "mr": "रिपोर्ट वाचून त्यांनी निर्णय घेतला.",
+    "en": "Having read the report, they made a decision.",
+    "notice": "वाचून says that the reading is **finished**: “having read”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "रिपोर्ट",
+      "वाचून",
+      "त्यांनी",
+      "निर्णय घेतला"
+     ],
+     "en": [
+      "Having read",
+      "the report",
+      "they",
+      "made a decision"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "वाचून, जाऊन, करून: पहिली गोष्ट **संपते**, आणि मग दुसरी सुरू होते. इंग्रजीत त्यासाठी **“having” आणि तिसरं रूप**, किंवा सोपं “after reading”. दोन्ही गोष्टी करणारा माणूस **एकच हवा**.",
+    "en": "“Having read” suits writing and careful speech. In ordinary talk, **“after reading”** is more natural. Whoever comes **right after the comma** must be the one who did the reading, so “Having read the report, a decision was made” doesn’t work: a decision can’t read."
+   },
+   "takeaway": [
+    "Having read it, they decided. After reading it, they decided.",
+    "वाचून: having read. करणारा एकच."
+   ]
+  },
+  {
+   "id": "while",
+   "menu": "At the same time",
+   "title": "“She came in laughing”: two things at once",
+   "titleMr": "हसत आली: एकाच वेळी दोन गोष्टी",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "He was standing there by holding a bag.",
+     "right": "He was standing there holding a bag.",
+     "why": "“Holding” is enough, with **no “by”**.",
+     "mr": "तो पिशवी धरून तिथे उभा होता."
+    },
+    {
+     "wrong": "She left without say goodbye.",
+     "right": "She left without saying goodbye.",
+     "why": "After “without”, it’s **“-ing”**.",
+     "mr": "निरोप न घेताच ती गेली."
+    },
+    {
+     "wrong": "Walking in the garden, a snake frightened me.",
+     "right": "Walking in the garden, I was frightened by a snake.",
+     "why": "Who was walking? The one **after the comma**. Snakes don’t walk.",
+     "mr": "बागेत फिरताना मला साप दिसला, आणि मी घाबरलो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "She came in laughing.",
+     "mr": "ती हसत आत आली."
+    },
+    {
+     "en": "She came in laughing, holding a wet umbrella.",
+     "add": "holding a wet umbrella",
+     "note": "A second **“-ing”** for a second thing at the same time.",
+     "mr": "हातात ओली छत्री घेऊन ती हसत आत आली."
+    },
+    {
+     "en": "She came in laughing, holding a wet umbrella, and sat down without telling us why.",
+     "add": "and sat down without telling us why",
+     "note": "न सांगता is **“without telling”**.",
+     "mr": "हातात ओली छत्री घेऊन ती हसत आत आली, आणि का ते न सांगता बसली."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "How does your brother study?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "He studies listening to music.",
+       "reason": "Two things **at once**: “listening”."
+      },
+      {
+       "text": "He studies by listen to music.",
+       "reason": "There’s **no “by”**, and “listen” needs “-ing”."
+      },
+      {
+       "text": "He studies and listening to music.",
+       "reason": "After “and”, it would be **“listens”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "ती स्वयंपाक करताना गाणी म्हणते.",
+     "quoteMr": true,
+     "parts": [
+      "while",
+      "sings",
+      "she",
+      "cooking"
+     ],
+     "accepted": [
+      "She sings while cooking."
+     ],
+     "reason": "करताना is **“while”** and “-ing”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "While crossing the road, a car hit him.",
+     "accepted": [
+      "While he was crossing the road, a car hit him.",
+      "While crossing the road, he was hit by a car.",
+      "A car hit him while he was crossing the road.",
+      "When he was crossing the road, a car hit him.",
+      "A car hit him when he was crossing the road.",
+      "As he was crossing the road, a car hit him."
+     ],
+     "reason": "The car wasn’t crossing. **“He”** was, so say so."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मुलं ओरडत बाहेर पळाली.",
+     "quoteMr": true,
+     "accepted": [
+      "The children ran out shouting.",
+      "The children ran out screaming.",
+      "The children ran out yelling.",
+      "The children ran outside shouting.",
+      "The children ran outside screaming.",
+      "The children ran outside yelling.",
+      "The kids ran out shouting.",
+      "The kids ran out screaming.",
+      "The kids ran out yelling.",
+      "The kids ran outside shouting.",
+      "The kids ran outside screaming.",
+      "The kids ran outside yelling.",
+      "Children ran out shouting.",
+      "Children ran out screaming.",
+      "Children ran out yelling.",
+      "Children ran outside shouting.",
+      "Children ran outside screaming.",
+      "Children ran outside yelling.",
+      "Kids ran out shouting.",
+      "Kids ran out screaming.",
+      "Kids ran out yelling.",
+      "Kids ran outside shouting.",
+      "Kids ran outside screaming.",
+      "Kids ran outside yelling.",
+      "Shouting, the children ran out.",
+      "Shouting, the children ran outside.",
+      "Shouting, the kids ran out.",
+      "Shouting, the kids ran outside.",
+      "Screaming, the children ran out.",
+      "Screaming, the children ran outside.",
+      "Screaming, the kids ran out.",
+      "Screaming, the kids ran outside.",
+      "Yelling, the children ran out.",
+      "Yelling, the children ran outside.",
+      "Yelling, the kids ran out.",
+      "Yelling, the kids ran outside."
+     ],
+     "reason": "ओरडत is **“shouting”**, at the end."
+    }
+   ],
+   "model": {
+    "mr": "ती हसत आत आली.",
+    "en": "She came in laughing.",
+    "notice": "हसत is **“laughing”**, and it comes at the end."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "ती",
+      "हसत",
+      "आत आली"
+     ],
+     "en": [
+      "She",
+      "came in",
+      "laughing"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "हसत, बोलत, बघत: “-त” सांगतो, की दोन्ही गोष्टी **एकाच वेळी** चालू आहेत. इंग्रजीत तिथे **“-ing”** येतो, आणि बहुतेक वेळा **शेवटी** बसतो. त्याच्या आधी “by” किंवा “and” नको.",
+    "en": "The “-ing” part can end the sentence, or it can open it, with a comma: Smiling, she opened the door. **“While”** can go in front of it: while cooking. न बघता is **“without looking”**, and the old rule still holds: the person after the comma is the one who’s doing it."
+   },
+   "takeaway": [
+    "She came in laughing. Two things, one person.",
+    "-त: “-ing”. न करता: without + “-ing”."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: a note on the gate",
+  "title": "A note on the gate",
+  "art": "envelope",
+  "lead": "A postman, a dog called Sheru, and two notes written in a hurry.",
+  "story": [
+   "Having delivered letters in the same lane for twenty years, Mr Pawar had never had trouble with a dog. Then the Joshis brought home Sheru.",
+   "On Monday, Mrs Joshi found a note on the gate. “Having bitten me twice,” it said, “I am leaving your letters with the neighbour. Pawar, Postman.”",
+   "Reading it for the second time, Mrs Joshi began to laugh. “He has bitten himself,” she told her husband. “Twice.”",
+   "“The poor man was in a hurry,” said Mr Joshi. “Write something kind.”",
+   "Mrs Joshi thought hard, wanting to find the right words. Then, feeling terrible about the whole thing, she wrote her answer quickly and put it on the gate.",
+   "Arriving on Tuesday, Mr Pawar read it carefully. “Dear Mr Pawar, Having bitten you twice, I feel terrible. Please come in for tea. S. Joshi (Mrs).”",
+   "He looked at the dog, who was asleep. Then he looked at the house. Mrs Joshi was standing at the window, smiling at him with all her teeth.",
+   "The letters still go to the neighbour."
+  ],
+  "gloss": [
+   [
+    "Having delivered letters",
+    "पत्रं वाटून"
+   ],
+   [
+    "brought home Sheru",
+    "शेरूला घरी आणलं"
+   ],
+   [
+    "Having bitten me twice",
+    "मला दोनदा चावून"
+   ],
+   [
+    "with all her teeth",
+    "सगळे दात दाखवत"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "According to the postman’s note, who bit him?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The neighbour bit him.",
+      "reason": "The neighbour only **gets the letters**."
+     },
+     {
+      "text": "He bit himself.",
+      "reason": "After the comma comes **“I”**, so “I” did the biting."
+     },
+     {
+      "text": "The dog bit him.",
+      "reason": "That’s what he **meant**. It isn’t what he wrote."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What should Mrs Joshi have written?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "Having bitten you, I’m sorry about my dog.",
+      "reason": "Here, **“I”** still did the biting."
+     },
+     {
+      "text": "Having bitten by my dog, I’m sorry.",
+      "reason": "This is about **her** own dog biting her, and “been” is missing."
+     },
+     {
+      "text": "My dog has bitten you, and I’m sorry.",
+      "reason": "Two people, so **two full halves**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why do the letters still go to the neighbour?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He can’t find the right house.",
+      "reason": "He has known the lane **for twenty years**."
+     },
+     {
+      "text": "He’s now afraid of Mrs Joshi.",
+      "reason": "She wrote that **she bit him**, and she’s showing her teeth."
+     },
+     {
+      "text": "He’s still angry with the neighbour.",
+      "reason": "The neighbour has **done nothing**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "पोस्टमनच्या चिठ्ठीप्रमाणे त्याने **स्वतःलाच चावलं**. जोशीबाई त्याला हसल्या, आणि मग **तीच चूक केली**: त्यांच्या चिठ्ठीप्रमाणे चावल्या त्याच! म्हणून खिडकीतलं त्यांचं गोड हसू बघून पोस्टमन परत गेला."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "have trouble with something",
+    "mr": "-चा त्रास होणं",
+    "pair": "“Trouble” takes no “a” here, and its partner is “with”.",
+    "place": "the lesson",
+    "seen": "had trouble with a dog",
+    "example": "We had trouble with the lift again."
+   },
+   {
+    "en": "bring something home",
+    "mr": "घरी आणणं",
+    "pair": "“Home” takes no “to”: bring it home, come home, go home.",
+    "place": "the lesson",
+    "seen": "brought home Sheru",
+    "example": "He brought a kitten home."
+   },
+   {
+    "en": "leave something with someone",
+    "mr": "-कडे ठेवून जाणं",
+    "pair": "-कडे for a person who will look after it is “with”.",
+    "place": "the lesson",
+    "seen": "leaving your letters with the neighbour",
+    "example": "Leave the keys with me."
+   },
+   {
+    "en": "the poor man",
+    "mr": "बिचारा",
+    "pair": "It isn’t about money here. “Poor you!” is a kind thing to say.",
+    "place": "the lesson",
+    "seen": "The poor man",
+    "example": "The poor girl waited for two hours."
+   },
+   {
+    "en": "be in a hurry",
+    "mr": "घाईत असणं",
+    "pair": "Remember the “a”: in a hurry.",
+    "place": "the lesson",
+    "seen": "was in a hurry",
+    "example": "I can’t talk now. I’m in a hurry."
+   },
+   {
+    "en": "think hard",
+    "mr": "खूप विचार करणं",
+    "pair": "“Hard” goes with “work”, “think” and “try”. “Hardly” means जेमतेम.",
+    "place": "the lesson",
+    "seen": "thought hard",
+    "example": "Think hard before you sign."
+   },
+   {
+    "en": "feel terrible about something",
+    "mr": "-बद्दल फार वाईट वाटणं",
+    "pair": "वाईट वाटणं is “feel bad”, and “feel terrible” is stronger.",
+    "place": "the lesson",
+    "seen": "feeling terrible about the whole thing",
+    "example": "I feel terrible about your cup."
+   },
+   {
+    "en": "at the window",
+    "mr": "खिडकीत, खिडकीपाशी",
+    "pair": "खिडकीत is “at the window” for a person who’s standing near it.",
+    "place": "the lesson",
+    "seen": "standing at the window",
+    "example": "Who’s that at the window?"
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He was in hurry, so he forgot his lunch.",
+    "accepted": [
+     "He was in a hurry, so he forgot his lunch.",
+     "He forgot his lunch because he was in a hurry."
+    ],
+    "reason": "It’s **“in a hurry”**."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "किल्ल्या शेजाऱ्यांकडे ठेव.",
+    "quoteMr": true,
+    "accepted": [
+     "Please leave the keys with the neighbours.",
+     "Please leave the keys with the neighbour.",
+     "Please leave the keys with the neighbors.",
+     "Please leave the keys with the neighbor.",
+     "Leave the keys with the neighbours.",
+     "Leave the keys with the neighbour.",
+     "Leave the keys with the neighbors.",
+     "Leave the keys with the neighbor.",
+     "Please leave the keys with our neighbours.",
+     "Please leave the keys with our neighbour.",
+     "Please leave the keys with our neighbors.",
+     "Please leave the keys with our neighbor.",
+     "Please leave the keys with your neighbours.",
+     "Please leave the keys with your neighbour.",
+     "Please leave the keys with your neighbors.",
+     "Please leave the keys with your neighbor.",
+     "Leave the keys with our neighbours.",
+     "Leave the keys with our neighbour.",
+     "Leave the keys with our neighbors.",
+     "Leave the keys with our neighbor.",
+     "Leave the keys with your neighbours.",
+     "Leave the keys with your neighbour.",
+     "Leave the keys with your neighbors.",
+     "Leave the keys with your neighbor.",
+     "Leave your keys with the neighbours.",
+     "Leave your keys with the neighbour."
+    ],
+    "reason": "-कडे is **“with”** here."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "A little boy has dropped his ice cream. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Oh, you thing poor!",
+      "reason": "“Poor” goes **before** the person."
+     },
+     {
+      "text": "Oh, you poor thing!",
+      "reason": "बिचारा, said to his face, is **“you poor thing”**."
+     },
+     {
+      "text": "Oh, you’re so poorly!",
+      "reason": "“Poorly” is about **being ill**."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "One morning",
+  "art": "paper",
+  "lead": "Good storytellers don’t write “and then, and then”. They let one action lead into the next.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Describe a morning in three sentences. In one, something is finished before the next thing. In one, two things happen at once. In one, use “without”.",
+    "model": [
+     "Having slept through two alarms, I got ready in four minutes.",
+     "I ran to the gate eating a banana and looking for my bus pass.",
+     "I reached my seat without waking anyone at the back."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Describe a morning in three sentences. In one, something is finished before the next thing. In one, two things happen at once. In one, use “without”.",
+    "model": [
+     "Having checked the list, we packed all forty boxes.",
+     "We worked talking about cricket, so nobody noticed the time.",
+     "We finished without opening a single box twice."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "वाचून, करून: having + तिसरं रूप.",
+    "First one, then the other: “having” and the third form."
+   ],
+   [
+    "हसत, बोलत: “-ing”.",
+    "Both at once: “-ing”."
+   ],
+   [
+    "न करता: without + “-ing”.",
+    "What didn’t happen: “without” and “-ing”."
+   ]
+  ],
+  "checks": [
+   "The person after the comma is the one who did both things.",
+   "After “having”, there’s a third form.",
+   "Nobody has been bitten by mistake."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Having broke his pen, he borrowed mine.",
+   "accepted": [
+    "Having broken his pen, he borrowed mine.",
+    "He had broken his pen, so he borrowed mine."
+   ],
+   "reason": "After “having”, **the third form: “broken”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The cook burnt the rice, and there was no dinner. What do you write?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "Having burn the rice, the cook ordered pizza.",
+     "reason": "After “having”, **“burnt”**."
+    },
+    {
+     "text": "Having burnt the rice, the cook ordered pizza.",
+     "reason": "**The cook** burnt it, and the cook comes after the comma."
+    },
+    {
+     "text": "Having burnt the rice, the guests ordered pizza.",
+     "reason": "The guests **didn’t burn** anything."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तो रडत घरी आला.",
+   "quoteMr": true,
+   "accepted": [
+    "He came home crying.",
+    "He came back home crying.",
+    "He returned home crying.",
+    "He came home in tears."
+   ],
+   "reason": "रडत is **“crying”**, and “home” takes no “to”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "If I would have a map, I would find it.",
+   "accepted": [
+    "If I had a map, I would find it.",
+    "If I had a map, I’d find it.",
+    "If I had a map, I could find it.",
+    "If I’d had a map, I would have found it.",
+    "If I had had a map, I would have found it.",
+    "I would find it if I had a map."
+   ],
+   "reason": "From lesson 36: after “if”, **“had”**, not “would have”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "त्याने मला थांबायला सांगितलं.",
+   "quoteMr": true,
+   "parts": [
+    "to wait",
+    "he",
+    "me",
+    "told"
+   ],
+   "accepted": [
+    "He told me to wait."
+   ],
+   "reason": "From lesson 31: an order becomes **“told me to”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "having",
+    "ask": "रिपोर्ट वाचून त्यांनी निर्णय घेतला. How do you say वाचून, and who must come after the comma?",
+    "answer": "Having read the report, they made a decision. The people who read it must come after the comma.",
+    "mr": "वाचून: having read. करणारा एकच."
+   },
+   {
+    "id": "r2",
+    "idea": "while",
+    "ask": "How do you say हसत आली, and न सांगता?",
+    "answer": "She came in laughing, and without telling us.",
+    "mr": "-त: “-ing”. न करता: without + “-ing”."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say बिचारा, घाईत असणं and -कडे ठेवून जाणं? Use each in a sentence of your own.",
+    "answer": "The poor man, be in a hurry and leave something with someone. For example: “I was in a hurry, so I left my son’s hamster with the watchman. The poor man still sends me photos of it.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "After finish the exam, we danced.",
+    "accepted": [
+     "After finishing the exam, we danced.",
+     "Having finished the exam, we danced.",
+     "After we finished the exam, we danced.",
+     "After we had finished the exam, we danced.",
+     "We danced after finishing the exam."
+    ],
+    "reason": "After “after”, it’s **“-ing”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "काहीही न बोलता ती निघून गेली.",
+    "quoteMr": true,
+    "accepted": [
+     "She left without saying anything.",
+     "She left without saying a word.",
+     "She went away without saying anything.",
+     "She went away without saying a word.",
+     "She walked away without saying anything.",
+     "She walked away without saying a word.",
+     "Without saying anything, she left.",
+     "Without saying anything, she went away.",
+     "Without saying anything, she walked away.",
+     "Without saying a word, she left.",
+     "Without saying a word, she went away.",
+     "Without saying a word, she walked away.",
+     "She left without a word.",
+     "She went away without a word.",
+     "She walked away without a word."
+    ],
+    "reason": "न बोलता is **“without saying”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "An email says, “Having read your letter, we’d like to meet you.” Who read the letter?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "the people who sent the email",
+      "reason": "**“We”** comes after the comma."
+     },
+     {
+      "text": "the person who carried the letter",
+      "reason": "The postman isn’t in **this sentence**."
+     },
+     {
+      "text": "the person who got the email",
+      "reason": "You **wrote** the letter. They read it."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "पुस्तक वाचता वाचता त्याला झोप लागली.",
+    "quoteMr": true,
+    "parts": [
+     "reading",
+     "he",
+     "fell asleep",
+     "a book"
+    ],
+    "accepted": [
+     "He fell asleep reading a book.",
+     "Reading a book, he fell asleep."
+    ],
+    "reason": "Two things **at once**, and one person."
+   }
+  ]
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "id": "8-3",
+ "chapter": 8,
+ "title": "If it happens",
+ "titleMr": "झालं तर",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "farm",
+  "lead": "पाऊस पडला, तर आम्ही येणार नाही. Marathi uses पडला, a past form, for something that may happen tomorrow. English uses the simplest form it has. Many people reach for “will” here, and it doesn’t belong.",
+  "hook": {
+   "mr": "तू आलीस, तर मला आनंद होईल.",
+   "options": [
+    "I’ll be happy if you come.",
+    "I’ll be happy if you will come."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "तू आलीस",
+     "तर",
+     "मला",
+     "आनंद होईल"
+    ],
+    "en": [
+     "I’ll be",
+     "happy",
+     "if",
+     "you come"
+    ],
+    "pairs": [
+     [
+      0,
+      3,
+      "key"
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "pick": 3
+   },
+   "why": "“आलीस” हे भूतकाळासारखं दिसतं, पण गोष्ट पुढची आहे. इंग्रजीतही “if” च्या नंतर **“will” नको**, साधं रूप पुरतं: **“if you come”**."
+  },
+  "can": [
+   {
+    "idea": "if",
+    "mark": "If it rains",
+    "en": "If it rains, we won’t come",
+    "mr": "“if” च्या नंतर “will” नको"
+   },
+   {
+    "idea": "unless",
+    "mark": "unless",
+    "en": "“Unless” and “in case”",
+    "mr": "नाहीतर, आणि असू दे"
+   }
+  ],
+  "build": {
+   "en": "I won’t know unless you tell me what you need, so write it down in case I forget.",
+   "mr": "तुला काय हवंय ते सांगितल्याशिवाय मला कळणार नाही, म्हणून लिहून ठेव, मी विसरलो तर असू दे."
+  }
+ },
+ "ideas": [
+  {
+   "id": "if",
+   "menu": "It may happen",
+   "title": "If it rains, we won’t come",
+   "titleMr": "“if” च्या नंतर “will” नको",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "If you will study, you will pass.",
+     "right": "If you study, you will pass.",
+     "why": "“Will” belongs in **one half only**.",
+     "mr": "अभ्यास केलास, तर पास होशील."
+    },
+    {
+     "wrong": "If he comes, then I tell him.",
+     "right": "If he comes, I’ll tell him.",
+     "why": "The result needs **“will”**: “I’ll”. And तर doesn’t need a “then”.",
+     "mr": "तो आला, तर मी त्याला सांगतो."
+    },
+    {
+     "wrong": "If you would like to join, then kindly revert back.",
+     "right": "If you’d like to join, please reply.",
+     "why": "**“Revert” means “go back to an old state”**. For an answer, use “reply”.",
+     "mr": "तुम्हाला यायचं असेल, तर कृपया कळवा.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "If it rains, we won’t come.",
+     "mr": "पाऊस पडला, तर आम्ही येणार नाही."
+    },
+    {
+     "en": "If it rains tomorrow, we won’t come.",
+     "add": "tomorrow",
+     "note": "The future time is there, and the action **still stays short**.",
+     "mr": "उद्या पाऊस पडला, तर आम्ही येणार नाही."
+    },
+    {
+     "en": "If it rains tomorrow, we won’t come, but we can meet on Sunday if you’re free.",
+     "add": "but we can meet on Sunday if you’re free",
+     "note": "“If” can go **in the middle** too. Then there’s no comma before it.",
+     "mr": "उद्या पाऊस पडला, तर आम्ही येणार नाही, पण तू मोकळा असलास तर रविवारी भेटू शकतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Your friend is waiting for exam results tonight. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "If you passed, we’ll celebrate.",
+       "reason": "पास झालास looks like the past, but in English it’s **“pass”**."
+      },
+      {
+       "text": "If you will pass, we’ll celebrate.",
+       "reason": "“Will” goes in **the other half** only."
+      },
+      {
+       "text": "If you pass, we’ll celebrate.",
+       "reason": "“If” and **the short form**, then “will”."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तू हरवलास, तर मला फोन कर.",
+     "quoteMr": true,
+     "parts": [
+      "you",
+      "get lost",
+      "call",
+      "me",
+      "if"
+     ],
+     "accepted": [
+      "If you get lost, call me.",
+      "Call me if you get lost."
+     ],
+     "reason": "The other half can be **an order**: “call me”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "If the train will be late, we’ll take a taxi.",
+     "accepted": [
+      "If the train is late, we’ll take a taxi.",
+      "We’ll take a taxi if the train is late."
+     ],
+     "reason": "In the “if” half, **“is”**, not “will be”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "वेळ मिळाला, तर मी तुला मदत करेन.",
+     "quoteMr": true,
+     "accepted": [
+      "If I get time, I’ll help you.",
+      "If I get the time, I’ll help you.",
+      "If I get some time, I’ll help you.",
+      "If I have time, I’ll help you.",
+      "If I have the time, I’ll help you.",
+      "If I have some time, I’ll help you.",
+      "If I find time, I’ll help you.",
+      "If I find the time, I’ll help you.",
+      "If I find some time, I’ll help you.",
+      "I’ll help you if I get time.",
+      "I’ll help you if I get the time.",
+      "I’ll help you if I get some time.",
+      "I’ll help you if I have time.",
+      "I’ll help you if I have the time.",
+      "I’ll help you if I have some time.",
+      "I’ll help you if I find time.",
+      "I’ll help you if I find the time.",
+      "I’ll help you if I find some time.",
+      "If I get time, I will help you.",
+      "If I get the time, I will help you.",
+      "If I get some time, I will help you.",
+      "If I have time, I will help you.",
+      "If I have the time, I will help you.",
+      "If I have some time, I will help you.",
+      "If I find time, I will help you.",
+      "If I find the time, I will help you.",
+      "If I find some time, I will help you.",
+      "I will help you if I get time.",
+      "I will help you if I get the time.",
+      "I will help you if I get some time.",
+      "I will help you if I have time.",
+      "I will help you if I have the time.",
+      "I will help you if I have some time.",
+      "I will help you if I find time.",
+      "I will help you if I find the time.",
+      "I will help you if I find some time."
+     ],
+     "reason": "मिळाला becomes **“get”**, and करेन is “I’ll help”."
+    }
+   ],
+   "model": {
+    "mr": "पाऊस पडला, तर आम्ही येणार नाही.",
+    "en": "If it rains, we won’t come.",
+    "notice": "पडला becomes **“rains”**, and येणार नाही becomes “won’t come”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "पाऊस पडला",
+      "तर",
+      "आम्ही",
+      "येणार नाही"
+     ],
+     "en": [
+      "If",
+      "it rains",
+      "we",
+      "won’t come"
+     ],
+     "pairs": [
+      [
+       0,
+       1,
+       "key"
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“तर” वाक्याच्या मध्ये येतो, आणि “if” **सुरुवातीला**. अट असलेल्या भागात साधं रूप: it rains. परिणामाच्या भागात **“will” किंवा “won’t”**: we won’t come.",
+    "en": "In the “if” half, use **the short form**, though you mean the future. In the other half, use **“will”**, “can”, “should” or an order: If you see her, tell her to call. When something is always true, both halves are short: If you heat ice, it melts."
+   },
+   "takeaway": [
+    "If it rains, we won’t come. One “will”, not two.",
+    "“if” च्या भागात “will” नको."
+   ]
+  },
+  {
+   "id": "unless",
+   "menu": "Only if, and just in case",
+   "title": "“Unless” and “in case”",
+   "titleMr": "नाहीतर, आणि असू दे",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "Unless you don’t hurry, we’ll be late.",
+     "right": "Unless you hurry, we’ll be late.",
+     "why": "“Unless” has the **“not” inside it**.",
+     "mr": "तू घाई केली नाहीस, तर उशीर होईल."
+    },
+    {
+     "wrong": "Take some water in case you will get thirsty.",
+     "right": "Take some water in case you get thirsty.",
+     "why": "After “in case”, **no “will”**.",
+     "mr": "तहान लागली तर असू दे, थोडं पाणी घे."
+    },
+    {
+     "wrong": "Unless and until you apologise, she won’t talk to you.",
+     "right": "She won’t talk to you until you apologise.",
+     "why": "“Unless and until” is heard in many offices, but **one of them is enough**.",
+     "mr": "तू माफी मागेपर्यंत ती तुझ्याशी बोलणार नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I won’t know unless you tell me.",
+     "mr": "तू सांगितल्याशिवाय मला कळणार नाही."
+    },
+    {
+     "en": "I won’t know unless you tell me what you need.",
+     "add": "what you need",
+     "note": "From lesson 3, **the plain order**: “what you need”.",
+     "mr": "तुला काय हवंय ते सांगितल्याशिवाय मला कळणार नाही."
+    },
+    {
+     "en": "I won’t know unless you tell me what you need, so write it down in case I forget.",
+     "add": "so write it down in case I forget",
+     "note": "“In case” is **विसरलो तर, म्हणून आधीच**.",
+     "mr": "तुला काय हवंय ते सांगितल्याशिवाय मला कळणार नाही, म्हणून लिहून ठेव, मी विसरलो तर असू दे."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your mother gives you a torch for the trek. Why?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "She gives it in case it gets dark.",
+       "reason": "She’s getting ready **now** for something that may happen."
+      },
+      {
+       "text": "She gives it if it gets dark.",
+       "reason": "Then you’d have to **wait for the dark** to get it."
+      },
+      {
+       "text": "She gives it unless it gets dark.",
+       "reason": "This says that in the dark, you **don’t get it**!"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी आजारी असल्याशिवाय सुट्टी घेत नाही.",
+     "quoteMr": true,
+     "parts": [
+      "never",
+      "take",
+      "I",
+      "a day off",
+      "I’m ill",
+      "unless"
+     ],
+     "accepted": [
+      "I never take a day off unless I’m ill.",
+      "Unless I’m ill, I never take a day off."
+     ],
+     "reason": "असल्याशिवाय is **“unless”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "You can’t enter unless you don’t have a ticket.",
+     "accepted": [
+      "You can’t enter unless you have a ticket.",
+      "You can’t enter if you don’t have a ticket.",
+      "You can’t enter without a ticket."
+     ],
+     "reason": "“Unless” **already means** “if not”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "छत्री घे, पाऊस आला तर असू दे.",
+     "quoteMr": true,
+     "accepted": [
+      "Take an umbrella in case it rains.",
+      "Take your umbrella in case it rains.",
+      "Take the umbrella in case it rains.",
+      "Take an umbrella, in case it rains.",
+      "Take your umbrella, in case it rains.",
+      "Take the umbrella, in case it rains.",
+      "Take an umbrella with you in case it rains.",
+      "Take your umbrella with you in case it rains.",
+      "Take the umbrella with you in case it rains.",
+      "Carry an umbrella in case it rains.",
+      "Carry your umbrella in case it rains.",
+      "Carry the umbrella in case it rains."
+     ],
+     "reason": "असू दे is **“in case”**, and then the short form."
+    }
+   ],
+   "model": {
+    "mr": "तू सांगितल्याशिवाय मला कळणार नाही.",
+    "en": "I won’t know unless you tell me.",
+    "notice": "सांगितल्याशिवाय is **“unless you tell me”**. There’s no second “not”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तू",
+      "सांगितल्याशिवाय",
+      "मला",
+      "कळणार नाही"
+     ],
+     "en": [
+      "I",
+      "won’t know",
+      "unless",
+      "you tell me"
+     ],
+     "pairs": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "“-ल्याशिवाय” म्हणजे **“तसं झालं नाही, तर”**. इंग्रजीत हे सगळं “unless” या एका शब्दात आहे. त्याच्या आत **“not” आधीच आहे**, म्हणून अजून एक नको.",
+    "en": "**“Unless”** means “if not”, and it takes the short form, just like “if”. **“In case”** is for being ready now for something that may come later: Take an umbrella in case it rains. “As long as” sets a friendly condition: You can stay as long as you like cats."
+   },
+   "takeaway": [
+    "Unless you tell me: if you don’t tell me.",
+    "unless: “if ... not”. अजून “not” नको."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the knee and the app",
+  "title": "The knee and the app",
+  "art": "train",
+  "lead": "A field, a grandson with a new phone, and a grandfather with an old knee.",
+  "story": [
+   "“If it rains tomorrow, we’ll have to cover the onions,” said Aajoba.",
+   "Sagar took out his phone. “It won’t rain, Aajoba. The app says so. Unless the clouds come from the west, we’ll have sun all week.”",
+   "Aajoba rubbed his left knee. “It’ll rain by four,” he said.",
+   "“There’s a ten per cent chance.”",
+   "“If my knee hurts, it rains. The knee is ninety per cent.”",
+   "Sagar smiled politely. The app had satellites. At ten to four, a few drops fell on his screen. By four, they were both running about with plastic sheets, and the phone was in a bucket, in case it got wet. The bucket had no lid.",
+   "That evening, the phone wouldn’t start. Sagar looked at his grandfather’s knee with new respect.",
+   "“What does it say about tomorrow?” he asked.",
+   "Aajoba stretched his leg and listened to it carefully. “It says that the sun will come out,” he said, “if a strong young man gets up at five and turns the onions.”",
+   "“And if he doesn’t?”",
+   "“Then,” said Aajoba, “both my knees will hurt.”"
+  ],
+  "gloss": [
+   [
+    "rubbed his left knee",
+    "डावा गुडघा चोळला"
+   ],
+   [
+    "plastic sheets",
+    "प्लास्टिकचे कागद"
+   ],
+   [
+    "a bucket",
+    "बादली"
+   ],
+   [
+    "listened to it carefully",
+    "त्याचं लक्षपूर्वक ऐकलं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "“The phone was in a bucket, in case it got wet.” Why is this funny?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "The bucket was full of onions.",
+      "reason": "The story **doesn’t say** that."
+     },
+     {
+      "text": "The phone was already broken.",
+      "reason": "It broke **that evening**."
+     },
+     {
+      "text": "The bucket was open to the rain.",
+      "reason": "“The bucket had **no lid**“, so the plan couldn’t work."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "When does it rain, according to Aajoba?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "only on ten days a year",
+      "reason": "“Ten per cent” is **the app’s** number."
+     },
+     {
+      "text": "whenever his knee hurts",
+      "reason": "“If my knee hurts, it rains.” Both halves are short, so it’s **always true** for him."
+     },
+     {
+      "text": "whenever the app says so",
+      "reason": "That’s **Sagar’s** way."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does Aajoba really want at the end?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He wants to see a knee doctor.",
+      "reason": "His knee is **doing very well**."
+     },
+     {
+      "text": "He wants Sagar to help him at five.",
+      "reason": "“A strong young man” is **Sagar**."
+     },
+     {
+      "text": "He wants a new phone for his knee.",
+      "reason": "He **doesn’t need** one."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "आजोबांच्या गुडघ्याने पावसाचा अंदाज बरोबर दिला. आता तोच गुडघा म्हणतो, एखादा **तरुण पाच वाजता उठला**, तर ऊन पडेल! सागरला कळतं, की हा **हवामानाचा अंदाज नाही, काम सांगणं आहे**."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "ten per cent chance",
+    "mr": "दहा टक्के शक्यता",
+    "pair": "शक्यता is “a chance” when it’s about rain or winning. It takes “of”: a chance of rain.",
+    "place": "the lesson",
+    "seen": "a ten per cent chance",
+    "example": "There’s a good chance of rain."
+   },
+   {
+    "en": "cover something",
+    "mr": "झाकणं",
+    "pair": "झाकणं is “cover”, and झाकण is a “lid”.",
+    "place": "the lesson",
+    "seen": "cover the onions",
+    "example": "Cover the food, please."
+   },
+   {
+    "en": "run about",
+    "mr": "धावपळ करणं",
+    "pair": "“About” after an action means here and there, in every direction.",
+    "place": "the lesson",
+    "seen": "running about",
+    "example": "The children were running about in the garden."
+   },
+   {
+    "en": "all week",
+    "mr": "आठवडाभर",
+    "pair": "-भर becomes “all”: all week, all day, all year.",
+    "place": "the lesson",
+    "seen": "sun all week",
+    "example": "It has been hot all week."
+   },
+   {
+    "en": "with respect",
+    "mr": "आदराने",
+    "pair": "-ने becomes “with” for a feeling: with respect, with love, with care.",
+    "place": "the lesson",
+    "seen": "with new respect",
+    "example": "They spoke about her with respect."
+   },
+   {
+    "en": "won’t start",
+    "mr": "सुरूच होत नाही",
+    "pair": "“Won’t” can be for a machine that refuses, as if it had a will of its own.",
+    "place": "the lesson",
+    "seen": "the phone wouldn’t start",
+    "example": "The car won’t start."
+   },
+   {
+    "en": "stretch your legs",
+    "mr": "पाय मोकळे करणं",
+    "pair": "It also means to take a short walk after you’ve been sitting for hours.",
+    "place": "the lesson",
+    "seen": "stretched his leg",
+    "example": "Let’s stop and stretch our legs."
+   },
+   {
+    "en": "it says that",
+    "mr": "त्यावर लिहिलंय",
+    "pair": "A sign, an app or a letter “says” things in English. “It is written” is only for old books.",
+    "place": "the lesson",
+    "seen": "The app says so",
+    "example": "The notice says that the lift is closed."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "There’s a board outside the park. What do you tell your friend?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "It is written that the park closes at nine.",
+      "reason": "People understand it, but it sounds like **an old book**."
+     },
+     {
+      "text": "It tells that the park closes at nine.",
+      "reason": "“Tell” needs **a person**."
+     },
+     {
+      "text": "It says that the park closes at nine.",
+      "reason": "A sign **“says”** things."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "गाडी सुरूच होत नाहीये.",
+    "quoteMr": true,
+    "accepted": [
+     "The car won’t start.",
+     "My car won’t start.",
+     "The car isn’t starting.",
+     "The car is not starting.",
+     "Our car won’t start."
+    ],
+    "reason": "सुरूच होत नाही is **“won’t start”**."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She was looking after the baby whole week.",
+    "accepted": [
+     "She was looking after the baby all week.",
+     "She was looking after the baby the whole week."
+    ],
+    "reason": "आठवडाभर is **“all week”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Plans with an if",
+  "art": "flag",
+  "lead": "A good plan has a “what if”. People trust you more when you’ve already thought about it.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Plan a day out in three sentences: what you’ll do if the weather is good, what you’ll do if it isn’t, and something to bring in case.",
+    "model": [
+     "If it’s sunny on Sunday, we’ll climb the hill behind the temple.",
+     "If it rains, we’ll meet at my place and watch a film.",
+     "Bring a sweater in case we stay late."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Plan a visit or an event in three sentences: what you’ll do if everything goes well, what won’t happen unless something is ready, and something to prepare in case.",
+    "model": [
+     "If the parts arrive tomorrow, we’ll finish the job by Friday.",
+     "We can’t start unless the client signs the form.",
+     "Please keep a second room free in case more people come."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "अट: if + साधं रूप.",
+    "The condition: “if” and the short form."
+   ],
+   [
+    "परिणाम: will.",
+    "The result: “will” or “can”."
+   ],
+   [
+    "तयारी: in case + साधं रूप.",
+    "Being ready: “in case” and the short form."
+   ]
+  ],
+  "checks": [
+   "There’s no “will” after “if”, “unless” or “in case”.",
+   "“Unless” has no “not” beside it.",
+   "The other half has “will”, “can” or an order."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "If you will need anything, just ask.",
+   "accepted": [
+    "If you need anything, just ask.",
+    "Just ask if you need anything."
+   ],
+   "reason": "In the “if” half, **no “will”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The party is in the garden. Only rain can stop it. What do you say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "We’ll eat outside unless it rains.",
+     "reason": "**“Unless”** means “if it doesn’t rain”."
+    },
+    {
+     "text": "We’ll eat outside in case it rains.",
+     "reason": "This says that you’re eating outside **because of** the rain."
+    },
+    {
+     "text": "We’ll eat outside unless it doesn’t rain.",
+     "reason": "“Unless” already has a **“not”** inside it."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "दुकान बंद असलं, तर मी उद्या जाईन.",
+   "quoteMr": true,
+   "accepted": [
+    "If the shop is closed, I’ll go tomorrow.",
+    "If the shop is shut, I’ll go tomorrow.",
+    "If the shop is closed, I will go tomorrow.",
+    "If the shop is shut, I will go tomorrow.",
+    "I’ll go tomorrow if the shop is closed.",
+    "I’ll go tomorrow if the shop is shut.",
+    "I will go tomorrow if the shop is closed.",
+    "I will go tomorrow if the shop is shut."
+   ],
+   "reason": "असलं becomes **“is”**, and जाईन is “I’ll go”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I know a boy who his mother is a judge.",
+   "accepted": [
+    "I know a boy whose mother is a judge."
+   ],
+   "reason": "From lesson 34: “who his” becomes **“whose”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "थंडी होती, तरी तिने स्वेटर घातला नाही.",
+   "quoteMr": true,
+   "parts": [
+    "it",
+    "didn’t",
+    "a sweater",
+    "wear",
+    "she",
+    "was cold",
+    "although"
+   ],
+   "accepted": [
+    "Although it was cold, she didn’t wear a sweater."
+   ],
+   "reason": "From lesson 33: तरी is **“although”**, in front."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "if",
+    "ask": "पाऊस पडला, तर आम्ही येणार नाही. Which half has “will”, and which doesn’t?",
+    "answer": "The “if” half has no “will”: If it rains, we won’t come.",
+    "mr": "“if” च्या भागात “will” नको."
+   },
+   {
+    "id": "r2",
+    "idea": "unless",
+    "ask": "How do you say सांगितल्याशिवाय, and पाऊस आला तर असू दे?",
+    "answer": "Unless you tell me, and in case it rains.",
+    "mr": "-शिवाय: unless. असू दे: in case."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say आठवडाभर, झाकणं and आदराने? Use each in a sentence of your own.",
+    "answer": "All week, cover and with respect. For example: “He covered his new car all week. Even the crows looked at it with respect.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Unless she doesn’t call by six, start without her.",
+    "accepted": [
+     "Unless she calls by six, start without her.",
+     "If she doesn’t call by six, start without her."
+    ],
+    "reason": "“Unless” **has its own “not”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तो भेटला, तर त्याला हे पत्र दे.",
+    "quoteMr": true,
+    "accepted": [
+     "If you meet him, give him this letter.",
+     "If you see him, give him this letter.",
+     "Give him this letter if you meet him.",
+     "Give him this letter if you see him.",
+     "If you meet him, please give him this letter.",
+     "If you see him, please give him this letter.",
+     "If you meet him, give this letter to him.",
+     "If you see him, give this letter to him."
+    ],
+    "reason": "भेटला becomes **“meet”** or “see”, and the other half is an order."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You’re packing for a hill station in May. Why the raincoat?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "I’m taking it so it rains.",
+      "reason": "This says that you **want** the rain."
+     },
+     {
+      "text": "I’m taking it unless it rains.",
+      "reason": "Then in the rain, you’d **leave it at home**."
+     },
+     {
+      "text": "I’m taking it in case it rains.",
+      "reason": "You’re **getting ready** for something that may happen."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "घाई केलीस, तर ट्रेन मिळेल.",
+    "quoteMr": true,
+    "parts": [
+     "hurry",
+     "if",
+     "you",
+     "you’ll",
+     "catch",
+     "the train"
+    ],
+    "accepted": [
+     "You’ll catch the train if you hurry.",
+     "If you hurry, you’ll catch the train."
+    ],
+    "reason": "“Will” in one half, and **the short form** after “if”."
+   }
+  ]
+ }
+}

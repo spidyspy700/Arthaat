@@ -1,0 +1,847 @@
+{
+ "id": "8-2",
+ "chapter": 8,
+ "title": "Who, which, whose",
+ "titleMr": "जी, जो, ज्याची",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "photo",
+  "lead": "जी मुलगी आली, ती माझी मैत्रीण आहे. Marathi needs two words for this, जी and ती. English needs one, and sometimes none at all. With this pattern, two short sentences become one good one.",
+  "hook": {
+   "mr": "मी घेतलेलं पुस्तक हरवलं.",
+   "options": [
+    "I lost the book which I had bought it.",
+    "I lost the book I had bought."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "मी घेतलेलं",
+     "पुस्तक",
+     "हरवलं"
+    ],
+    "en": [
+     "I lost",
+     "the book",
+     "I had bought"
+    ],
+    "pairs": [
+     [
+      0,
+      2,
+      "key"
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“घेतलेलं” पुस्तकाच्या **आधी** येतं. इंग्रजीत तेच **पुस्तकाच्या नंतर** येतं. आणि पुस्तक एकदा सांगून झालं, म्हणून शेवटी परत **“it” नको**."
+  },
+  "can": [
+   {
+    "idea": "who",
+    "mark": "who",
+    "en": "One word for जी... ती...",
+    "mr": "“जी... ती...” साठी एकच शब्द"
+   },
+   {
+    "idea": "whose",
+    "mark": "whose",
+    "en": "“Whose” and extra information",
+    "mr": "ज्याची, आणि जास्तीची माहिती"
+   }
+  ],
+  "build": {
+   "en": "The man whose bag was lost is here with the friend whose notes helped me to pass the exam.",
+   "mr": "ज्याची बॅग हरवली, तो माणूस त्या मित्रासोबत इथे आहे, ज्याच्या नोट्समुळे मी परीक्षेत पास झालो."
+  }
+ },
+ "ideas": [
+  {
+   "id": "who",
+   "menu": "Which person, which thing",
+   "title": "One word for जी... ती...",
+   "titleMr": "“जी... ती...” साठी एकच शब्द",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "The man who he lives upstairs is a singer.",
+     "right": "The man who lives upstairs is a singer.",
+     "why": "“Who” **is the man** already, so there’s no “he”.",
+     "mr": "वर राहणारा माणूस गायक आहे."
+    },
+    {
+     "wrong": "The bus who goes to Nashik is late.",
+     "right": "The bus that goes to Nashik is late.",
+     "why": "A bus is a thing: **“that”** or “which”.",
+     "mr": "नाशिकला जाणारी बस उशिरा आहे."
+    },
+    {
+     "wrong": "All what he said was true.",
+     "right": "Everything he said was true.",
+     "why": "जे काही leads us to “all what”. English says **“everything”** or “all that”.",
+     "mr": "तो जे काही म्हणाला, ते सगळं खरं होतं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The girl who came is my friend.",
+     "mr": "जी मुलगी आली, ती माझी मैत्रीण आहे."
+    },
+    {
+     "en": "The girl who came with the flowers is my friend.",
+     "add": "with the flowers",
+     "note": "It belongs to **“came”**, so it stays inside.",
+     "mr": "जी मुलगी फुलं घेऊन आली, ती माझी मैत्रीण आहे."
+    },
+    {
+     "en": "The girl who came with the flowers is my friend, and the photo that she’s holding is mine.",
+     "add": "and the photo that she’s holding is mine",
+     "note": "For a thing, **“that”**. You could also drop it: the photo she’s holding.",
+     "mr": "जी मुलगी फुलं घेऊन आली, ती माझी मैत्रीण आहे, आणि तिच्या हातातला फोटो माझा आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’re showing your aunt an old picture. A man in it sold you your scooter. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "That’s the man which sold me my scooter.",
+       "reason": "“Which” is for **things**."
+      },
+      {
+       "text": "That’s the man he sold me my scooter.",
+       "reason": "Two sentences are stuck together. **“Who”** joins them."
+      },
+      {
+       "text": "That’s the man who sold me my scooter.",
+       "reason": "**“Who”** stands for the man."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "जे दुकान आपल्याला आवडलं, ते बंद झालंय.",
+     "quoteMr": true,
+     "parts": [
+      "we",
+      "liked",
+      "that",
+      "has closed",
+      "the shop"
+     ],
+     "accepted": [
+      "The shop that we liked has closed."
+     ],
+     "reason": "A thing: **“that”**. And “it” doesn’t come back."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The cake that you made it was delicious.",
+     "accepted": [
+      "The cake that you made was delicious.",
+      "The cake you made was delicious.",
+      "The cake which you made was delicious."
+     ],
+     "reason": "“That” **is the cake**, so there’s no “it”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी शोधत असलेली किल्ली तुझ्या हातात आहे!",
+     "quoteMr": true,
+     "accepted": [
+      "The key that I’m looking for is in your hand!",
+      "The key that I am looking for is in your hand!",
+      "The key that I was looking for is in your hand!",
+      "The key which I’m looking for is in your hand!",
+      "The key which I am looking for is in your hand!",
+      "The key which I was looking for is in your hand!",
+      "The key I’m looking for is in your hand!",
+      "The key I am looking for is in your hand!",
+      "The key I was looking for is in your hand!",
+      "The key that I’m looking for is in your hand.",
+      "The key that I am looking for is in your hand.",
+      "The key which I’m looking for is in your hand.",
+      "The key which I am looking for is in your hand.",
+      "The key I’m looking for is in your hand.",
+      "The key I am looking for is in your hand.",
+      "The key that I’ve been looking for is in your hand!",
+      "The key that I have been looking for is in your hand!",
+      "The key which I’ve been looking for is in your hand!",
+      "The key which I have been looking for is in your hand!",
+      "The key I’ve been looking for is in your hand!",
+      "The key I have been looking for is in your hand!",
+      "You’re holding the key that I’m looking for!",
+      "You’re holding the key that I am looking for!",
+      "You’re holding the key that I was looking for!",
+      "You’re holding the key which I’m looking for!",
+      "You’re holding the key which I am looking for!",
+      "You’re holding the key which I was looking for!",
+      "You’re holding the key I’m looking for!",
+      "You’re holding the key I am looking for!",
+      "You’re holding the key I was looking for!"
+     ],
+     "reason": "The key comes first, and **“looking for”** keeps its partner."
+    }
+   ],
+   "model": {
+    "mr": "जी मुलगी आली, ती माझी मैत्रीण आहे.",
+    "en": "The girl who came is my friend.",
+    "notice": "जी and ती become one **“who”**, right after “the girl”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "जी",
+      "मुलगी",
+      "आली",
+      "ती",
+      "माझी मैत्रीण",
+      "आहे"
+     ],
+     "en": [
+      "The girl",
+      "who",
+      "came",
+      "is",
+      "my friend"
+     ],
+     "pairs": [
+      [
+       0,
+       1,
+       "key"
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       4,
+       4
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत जी आणि ती मिळून मुलगी **दोनदा** येते. इंग्रजीत **एकदाच**: the girl who came, म्हणून “she” परत नको. “who came” हा तुकडा तिच्या **अगदी शेजारी** बसतो.",
+    "en": "Use **“who”** for people and **“which”** for things. In everyday English, **“that”** works for both. If the next word is somebody else, you can drop it completely: the film (that) we saw, the girl (who) I met."
+   },
+   "takeaway": [
+    "The girl who came is my friend. No “she” again.",
+    "माणूस: who. वस्तू: which, that."
+   ]
+  },
+  {
+   "id": "whose",
+   "menu": "What belongs to them",
+   "title": "“Whose” and extra information",
+   "titleMr": "ज्याची, आणि जास्तीची माहिती",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "I have a friend who his father is a pilot.",
+     "right": "I have a friend whose father is a pilot.",
+     "why": "“Who his” becomes one word: **“whose”**.",
+     "mr": "माझा एक मित्र आहे, ज्याचे वडील पायलट आहेत."
+    },
+    {
+     "wrong": "My mother who is seventy still drives.",
+     "right": "My mother, who is seventy, still drives.",
+     "why": "You have **one mother**, so it’s a bonus. It needs its commas.",
+     "mr": "माझी आई सत्तर वर्षांची आहे, आणि अजून गाडी चालवते."
+    },
+    {
+     "wrong": "Pune, that is my home town, is growing fast.",
+     "right": "Pune, which is my home town, is growing fast.",
+     "why": "Between commas, use **“which”**, not “that”.",
+     "mr": "पुणे, जे माझं गाव आहे, झपाट्याने वाढतंय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The man whose bag was lost is here.",
+     "mr": "ज्याची बॅग हरवली, तो माणूस इथे आहे."
+    },
+    {
+     "en": "The man whose bag was lost is here with the friend.",
+     "add": "with the friend",
+     "note": "It says **who he’s with**.",
+     "mr": "ज्याची बॅग हरवली, तो माणूस मित्रासोबत इथे आहे."
+    },
+    {
+     "en": "The man whose bag was lost is here with the friend whose notes helped me to pass the exam.",
+     "add": "whose notes helped me to pass the exam",
+     "note": "“Whose” again, right after **“the friend”**.",
+     "mr": "ज्याची बॅग हरवली, तो माणूस त्या मित्रासोबत इथे आहे, ज्याच्या नोट्समुळे मी परीक्षेत पास झालो."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You’re talking about a girl. Her brother plays for Mumbai. How do you say it?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "She’s the girl who’s brother plays for Mumbai.",
+       "reason": "They sound the same, but **“who’s” is “who is”**."
+      },
+      {
+       "text": "She’s the girl who brother plays for Mumbai.",
+       "reason": "“Who” can’t show that something **belongs**."
+      },
+      {
+       "text": "She’s the girl whose brother plays for Mumbai.",
+       "reason": "जिचा भाऊ is **“whose brother”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "ज्यांची नावं यादीत आहेत, ते आत जाऊ शकतात.",
+     "quoteMr": true,
+     "parts": [
+      "whose",
+      "are",
+      "people",
+      "can",
+      "on the list",
+      "names",
+      "go in"
+     ],
+     "accepted": [
+      "People whose names are on the list can go in."
+     ],
+     "reason": "ज्यांची is **“whose”**, and there’s no “they” after it."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "My brother, that lives in Delhi, is visiting us.",
+     "accepted": [
+      "My brother, who lives in Delhi, is visiting us."
+     ],
+     "reason": "Between commas, a person takes **“who”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ज्या मुलीचा आज वाढदिवस आहे, ती कुठे आहे?",
+     "quoteMr": true,
+     "accepted": [
+      "Where is the girl whose birthday is today?",
+      "Where’s the girl whose birthday is today?",
+      "Where is the girl whose birthday it is today?",
+      "Where’s the girl whose birthday it is today?",
+      "Where is the girl who has a birthday today?",
+      "Where’s the girl who has a birthday today?"
+     ],
+     "reason": "ज्या मुलीचा is **“the girl whose”**, and ती disappears."
+    }
+   ],
+   "model": {
+    "mr": "ज्याची बॅग हरवली, तो माणूस इथे आहे.",
+    "en": "The man whose bag was lost is here.",
+    "notice": "ज्याची is **“whose”**, and the bag comes straight after it."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "ज्याची",
+      "बॅग हरवली",
+      "तो माणूस",
+      "इथे आहे"
+     ],
+     "en": [
+      "The man",
+      "whose",
+      "bag was lost",
+      "is here"
+     ],
+     "pairs": [
+      [
+       0,
+       1,
+       "key"
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "ज्याची, जिचा, ज्यांचे: मराठीत कितीतरी रूपं, इंग्रजीत **एकच: “whose”**. त्याच्यानंतर लगेच वस्तू येते, मध्ये “the” नको: whose bag. ऐकायला **“who’s” सारखंच**, पण लिहिताना वेगळं.",
+    "en": "**“Whose”** shows that something belongs to the person. When your extra words are only a bonus, and we already know who you mean, put **commas** round them: My uncle, who lives in Goa, is a chef. In those, use “who” or “which”, never “that”."
+   },
+   "takeaway": [
+    "The man whose bag was lost. My uncle, who lives in Goa, ...",
+    "ज्याची: whose. जास्तीची माहिती: स्वल्पविरामात."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the man in the middle",
+  "title": "The man in the middle",
+  "art": "cards",
+  "lead": "Every family has a wedding album. This one has a mystery.",
+  "story": [
+   "“That’s my sister, who cried all day,” said Aaji, and she turned a page. “That’s the cook whose gulab jamuns people still talk about. And this is the uncle who fell into the pond.”",
+   "Isha pointed at a tall man who was standing in the middle, with his arm round the bridegroom. “And who’s that?”",
+   "Aaji put on her glasses. “That’s somebody from your grandfather’s side.”",
+   "“No, he isn’t,” said Aajoba. “I always thought that he was from yours.”",
+   "They found him in eleven photos. He was the one who was carrying the bride’s bag. He was the one who was laughing at Aaji’s father’s jokes, which nobody else had ever done.",
+   "“So he was a stranger who came for the food,” said Isha.",
+   "Aaji got up and brought another album. It was her cousin’s wedding, ten years later. There he was, in the middle. She opened a third one. He had less hair, but it was the same smile.",
+   "“He’s the only man who has come to every wedding in this family,” said Aajoba at last. “Even I missed two.”",
+   "Aaji closed the album and thought about it. “Isha,” she said, “when you get married, leave a chair for him.”"
+  ],
+  "gloss": [
+   [
+    "fell into the pond",
+    "तळ्यात पडले"
+   ],
+   [
+    "with his arm round the bridegroom",
+    "नवरदेवाच्या खांद्यावर हात टाकून"
+   ],
+   [
+    "a stranger",
+    "अनोळखी माणूस"
+   ],
+   [
+    "it was the same smile",
+    "हसणं तेच होतं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Who is the man in the middle?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Nobody in the family knows.",
+      "reason": "Each side thought that he was **from the other side**."
+     },
+     {
+      "text": "He’s the cook at the wedding.",
+      "reason": "The cook is known **for his gulab jamuns**."
+     },
+     {
+      "text": "He’s one of Aaji’s uncles.",
+      "reason": "The uncle is the one **who fell into the pond**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "“...jokes, which nobody else had ever done.” What had nobody done?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "carried the bride’s bag",
+      "reason": "That’s in **another sentence**."
+     },
+     {
+      "text": "laughed at the jokes",
+      "reason": "“Which” can stand for **the whole idea** before the comma."
+     },
+     {
+      "text": "come to the wedding",
+      "reason": "Many people **came**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does Aaji feel about him at the end?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "He has almost become family.",
+      "reason": "“Leave **a chair** for him” is a real invitation."
+     },
+     {
+      "text": "He should pay for the food.",
+      "reason": "Nobody **asks for money**."
+     },
+     {
+      "text": "He must not come again.",
+      "reason": "It’s **just the opposite**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "हा माणूस कोण, **कोणालाच माहीत नाही**. तो जेवायला येणारा अनोळखी माणूस आहे! पण तो इतक्या लग्नांना आलाय, की आजोबा म्हणतात, “मीसुद्धा दोन चुकवली.” म्हणून आजी त्याच्यासाठी **खुर्ची राखून ठेवायला सांगते**."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "point at something",
+    "mr": "-कडे बोट दाखवणं",
+    "pair": "बोट दाखवणं is one word: “point”. Its partner is “at”.",
+    "place": "the lesson",
+    "seen": "pointed at a tall man",
+    "example": "It’s rude to point at people."
+   },
+   {
+    "en": "turn a page",
+    "mr": "पान उलटणं",
+    "pair": "You “turn” a page, and a “new page” is a fresh start.",
+    "place": "the lesson",
+    "seen": "turned a page",
+    "example": "He turned the page quickly."
+   },
+   {
+    "en": "laugh at a joke",
+    "mr": "विनोदावर हसणं",
+    "pair": "-वर becomes “at”. If you laugh “at” a person, it isn’t kind.",
+    "place": "the lesson",
+    "seen": "laughing at Aaji’s father’s jokes",
+    "example": "Everyone laughed at the joke."
+   },
+   {
+    "en": "in the middle",
+    "mr": "मध्यभागी, मध्ये",
+    "pair": "मध्ये for the centre is “in the middle”. Between two things, it’s “between”.",
+    "place": "the lesson",
+    "seen": "in the middle",
+    "example": "Who’s the girl in the middle?"
+   },
+   {
+    "en": "still talk about",
+    "mr": "अजूनही आठवण काढणं",
+    "pair": "“Still” goes before the action, but after “is”: they still talk, he is still here.",
+    "place": "the lesson",
+    "seen": "people still talk about",
+    "example": "We still talk about that trip."
+   },
+   {
+    "en": "the same smile",
+    "mr": "तेच हसणं",
+    "pair": "तोच, तीच and तेच are all “the same”, and it always takes “the”.",
+    "place": "the lesson",
+    "seen": "the same smile",
+    "example": "We have the same birthday."
+   },
+   {
+    "en": "from your side",
+    "mr": "तुझ्याकडचा",
+    "pair": "For families, English talks about “sides”: my mother’s side, the bride’s side.",
+    "place": "the lesson",
+    "seen": "somebody from your grandfather’s side",
+    "example": "Most of my cousins are on my mother’s side."
+   },
+   {
+    "en": "leave a chair for someone",
+    "mr": "खुर्ची राखून ठेवणं",
+    "pair": "ठेवणं can be “leave” when you don’t touch something, so that another person can have it.",
+    "place": "the lesson",
+    "seen": "leave a chair for him",
+    "example": "Leave some cake for your brother."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We have same teacher for two subjects.",
+    "accepted": [
+     "We have the same teacher for two subjects."
+    ],
+    "reason": "“Same” always takes **“the”**."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तिने नकाशाकडे बोट दाखवलं.",
+    "quoteMr": true,
+    "accepted": [
+     "She pointed at the map.",
+     "She pointed to the map."
+    ],
+    "reason": "-कडे बोट दाखवणं is **“point at”** or “point to”."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "Your clinic is next to a bank on one side and a school on the other. Where is it?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "It’s among the bank and the school.",
+      "reason": "“Among” is for **many things**: among friends."
+     },
+     {
+      "text": "It’s in the middle the bank and the school.",
+      "reason": "“In the middle” is for **the centre of one thing**."
+     },
+     {
+      "text": "It’s between the bank and the school.",
+      "reason": "With two things, मध्ये is **“between”**."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Introduce two people",
+  "art": "cards",
+  "lead": "A good introduction needs one sentence. It says who the person is, and gives people something to ask about.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Introduce two people in your life in one sentence each. Use “who” in one and “whose” in the other.",
+    "model": [
+     "Omkar is the friend who taught me to swim, though he can’t swim himself.",
+     "Ms Deshpande is the teacher whose lectures nobody misses."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Introduce two people you know in one sentence each. Use “who” in one and “whose” in the other.",
+    "model": [
+     "Mr Rao is the man who fixes everything, including other people’s moods.",
+     "Aisha, whose desk is next to mine, is the reason that I drink so much tea."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "माणूस: who. वस्तू: which, that.",
+    "A person: “who”. A thing: “which” or “that”."
+   ],
+   [
+    "ज्याची, जिची: whose.",
+    "Something of theirs: “whose”."
+   ]
+  ],
+  "checks": [
+   "There’s no extra “he”, “she” or “it” after “who” or “that”.",
+   "“Whose” is followed straight away by the thing.",
+   "Extra information has commas on both sides."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The phone which I bought it last week has stopped working.",
+   "accepted": [
+    "The phone which I bought last week has stopped working.",
+    "The phone I bought last week has stopped working.",
+    "The phone that I bought last week has stopped working."
+   ],
+   "reason": "“Which” **is the phone**, so there’s no “it”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You’re describing your neighbour. Her dog sings. What do you say?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "She’s the woman who’s dog sings.",
+     "reason": "“Who’s” is **“who is”**."
+    },
+    {
+     "text": "She’s the woman whose dog sings.",
+     "reason": "ज्या बाईचा कुत्रा: **“whose dog”**."
+    },
+    {
+     "text": "She’s the woman which dog sings.",
+     "reason": "“Which” is for **things**, and it doesn’t show belonging."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "काल आलेला पाहुणा माझा शिक्षक होता.",
+   "quoteMr": true,
+   "accepted": [
+    "The guest who came yesterday was my teacher.",
+    "The guest who visited yesterday was my teacher.",
+    "The guest that came yesterday was my teacher.",
+    "The visitor who came yesterday was my teacher."
+   ],
+   "reason": "आलेला goes **after** the guest: “who came”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Although the road was bad, but we arrived on time.",
+   "accepted": [
+    "Although the road was bad, we arrived on time.",
+    "The road was bad, but we arrived on time.",
+    "Even though the road was bad, we arrived on time."
+   ],
+   "reason": "From lesson 33: **one joining word** is enough."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी माझा चष्मा दुरुस्त करून घेतला.",
+   "quoteMr": true,
+   "parts": [
+    "had",
+    "my glasses",
+    "I",
+    "repaired"
+   ],
+   "accepted": [
+    "I had my glasses repaired."
+   ],
+   "reason": "From lesson 30: have, **the thing**, the third form."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "who",
+    "ask": "जी मुलगी आली, ती माझी मैत्रीण आहे. Which English word does the work of both जी and ती?",
+    "answer": "“Who”: The girl who came is my friend.",
+    "mr": "जी... ती...: who."
+   },
+   {
+    "id": "r2",
+    "idea": "whose",
+    "ask": "How do you say ज्याची बॅग in English? When do you need commas?",
+    "answer": "Whose bag. Commas go round extra information: My uncle, who lives in Goa, is a chef.",
+    "mr": "ज्याची: whose."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say -कडे बोट दाखवणं, तेच and विनोदावर हसणं? Use each in a sentence of your own.",
+    "answer": "Point at, the same and laugh at a joke. For example: “He tells the same joke every year. When nobody laughs at it, he points at my father, who always does.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "The people which live here are very friendly.",
+    "accepted": [
+     "The people who live here are very friendly.",
+     "The people that live here are very friendly."
+    ],
+    "reason": "People take **“who”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "ज्या बाईने मला मदत केली, तिचं नाव मला माहीत नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "I don’t know the name of the woman who helped me.",
+     "I don’t know the name of the lady who helped me.",
+     "I don’t know the name of the woman that helped me.",
+     "I do not know the name of the woman who helped me."
+    ],
+    "reason": "ज्या बाईने is **“the woman who”**, and तिचं becomes “of”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Which sentence tells us that the speaker has several sisters?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "My sister is a doctor, and she lives in Goa.",
+      "reason": "This **doesn’t tell us** how many sisters there are."
+     },
+     {
+      "text": "My sister, who lives in Goa, is a doctor.",
+      "reason": "With commas, it’s a bonus. There’s probably **one sister**."
+     },
+     {
+      "text": "My sister who lives in Goa is a doctor.",
+      "reason": "No commas: “who lives in Goa” tells us **which sister**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "जिंकलेली टीम आमच्या गावची आहे.",
+    "quoteMr": true,
+    "parts": [
+     "our town",
+     "that",
+     "the team",
+     "won",
+     "is",
+     "from"
+    ],
+    "accepted": [
+     "The team that won is from our town."
+    ],
+    "reason": "जिंकलेली goes **after** the team: “that won”."
+   }
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+title Having read it, smiling | वाचून, हसत
+scene postman
+lead वाचून, हसत, न सांगता: Marathi can tuck a whole action into one word. English can do it too, and it makes your writing sound grown-up. There's one rule, and when people forget it, the results are very funny.
+hook घरी पोहोचल्यावर मी तिला फोन केला. | *After reaching home, I called her. | After reached home, I called to her.
+hookloom घरी;पोहोचल्यावर;मी;तिला;फोन केला > After;reaching;home;I;called;her > 0-2 1-0 1-1! 2-3 3-5 4-4 ^1
+hookwhy पोहोचल्यावर हा एक शब्द इंग्रजीत दोन होतो: **"after reaching"**. "After" हा छोटा शब्द आहे, म्हणून लेसन २७ सारखंच, त्याच्यानंतर **"-ing"**.
+
+= having | "Having read it": one thing, and then the next | वाचून: एक संपलं, मग दुसरं | Having read | paper | First this, then that
+m रिपोर्ट वाचून त्यांनी निर्णय घेतला. | Having read the report, they made a decision. | वाचून says that the reading is **finished**: "having read".
+l रिपोर्ट;वाचून;त्यांनी;निर्णय घेतला > Having read;the report;they;made a decision > 0-1 1-0! 2-2 3-3 ^0
+u वाचून, जाऊन, करून: पहिली गोष्ट **संपते**, आणि मग दुसरी सुरू होते. इंग्रजीत त्यासाठी **"having" आणि तिसरं रूप**, किंवा सोपं "after reading". दोन्ही गोष्टी करणारा माणूस **एकच हवा**.
+v "Having read" suits writing and careful speech. In ordinary talk, **"after reading"** is more natural. Whoever comes **right after the comma** must be the one who did the reading, so "Having read the report, a decision was made" doesn't work: a decision can't read.
+k Having read it, they decided. After reading it, they decided. | वाचून: having read. करणारा एकच.
+g Having read the report twice, they made a decision. | twice | दोनदा is **"twice"**, and it goes after the report. | रिपोर्ट दोनदा वाचून त्यांनी निर्णय घेतला.
+g Having read the report twice, they made a decision, hoping that prices would fall. | hoping that prices would fall | The hope goes on **at the same time** as the decision: "-ing". | रिपोर्ट दोनदा वाचून, किंमती कमी होतील या आशेने त्यांनी निर्णय घेतला.
+x Having finish the work, we went home. | Having finished the work, we went home. | After "having", **the third form**. | काम संपवून आम्ही घरी गेलो.
+x After to eat, he slept. | After eating, he slept. | After "after", it's **"-ing"**. | जेवून तो झोपला.
+X Having missed the bus, the meeting started without me. | Having missed the bus, I was late for the meeting. | A meeting doesn't take the bus. **"I"** must come after the comma. | बस चुकल्यामुळे मला मीटिंगला उशीर झाला.
+c You couldn't open your door, so you used the window. What do you tell your neighbour?
+* Having lost my keys, I climbed in. | **You** lost them, and you climbed in.
+- Having lost my keys, the window was open. | This says that **the window** lost your keys.
+- Have lost my keys, I climbed in. | It needs **"having"** at the start.
+a जेवल्यावर आम्ही पत्ते खेळलो. | After ; eating, ; we ; played ; cards. | जेवल्यावर is **"after eating"**. | We played cards after eating.
+f Having saw the film before, she knew the ending. | Having seen the film before, she knew the ending. // She had seen the film before, so she knew the ending. | After "having", **the third form: "seen"**.
+s पत्र वाचून तो हसला. | Having read the letter, he [laughed/smiled]. // After reading the letter, he [laughed/smiled]. // Reading the letter, he [laughed/smiled]. // On reading the letter, he [laughed/smiled]. // He read the letter and [laughed/smiled]. // He [laughed/smiled] after reading the letter. | वाचून is **"having read"** or "after reading".
+no After read the letter, he laughed. | Having read the letter, the laugh came.
+
+= while | "She came in laughing": two things at once | हसत आली: एकाच वेळी दोन गोष्टी | laughing | bubble | At the same time
+m ती हसत आत आली. | She came in laughing. | हसत is **"laughing"**, and it comes at the end.
+l ती;हसत;आत आली > She;came in;laughing > 0-0 1-2! 2-1 ^2
+u हसत, बोलत, बघत: "-त" सांगतो, की दोन्ही गोष्टी **एकाच वेळी** चालू आहेत. इंग्रजीत तिथे **"-ing"** येतो, आणि बहुतेक वेळा **शेवटी** बसतो. त्याच्या आधी "by" किंवा "and" नको.
+v The "-ing" part can end the sentence, or it can open it, with a comma: Smiling, she opened the door. **"While"** can go in front of it: while cooking. न बघता is **"without looking"**, and the old rule still holds: the person after the comma is the one who's doing it.
+k She came in laughing. Two things, one person. | -त: "-ing". न करता: without + "-ing".
+g She came in laughing, holding a wet umbrella. | holding a wet umbrella | A second **"-ing"** for a second thing at the same time. | हातात ओली छत्री घेऊन ती हसत आत आली.
+g She came in laughing, holding a wet umbrella, and sat down without telling us why. | and sat down without telling us why | न सांगता is **"without telling"**. | हातात ओली छत्री घेऊन ती हसत आत आली, आणि का ते न सांगता बसली.
+x He was standing there by holding a bag. | He was standing there holding a bag. | "Holding" is enough, with **no "by"**. | तो पिशवी धरून तिथे उभा होता.
+x She left without say goodbye. | She left without saying goodbye. | After "without", it's **"-ing"**. | निरोप न घेताच ती गेली.
+X Walking in the garden, a snake frightened me. | Walking in the garden, I was frightened by a snake. | Who was walking? The one **after the comma**. Snakes don't walk. | बागेत फिरताना मला साप दिसला, आणि मी घाबरलो.
+c How does your brother study?
+* He studies listening to music. | Two things **at once**: "listening".
+- He studies by listen to music. | There's **no "by"**, and "listen" needs "-ing".
+- He studies and listening to music. | After "and", it would be **"listens"**.
+a ती स्वयंपाक करताना गाणी म्हणते. | She ; sings ; while ; cooking. | करताना is **"while"** and "-ing".
+f While crossing the road, a car hit him. | While he was crossing the road, a car hit him. // While crossing the road, he was hit by a car. // A car hit him while he was crossing the road. // When he was crossing the road, a car hit him. // A car hit him when he was crossing the road. // As he was crossing the road, a car hit him. | The car wasn't crossing. **"He"** was, so say so.
+s मुलं ओरडत बाहेर पळाली. | The [children/kids] ran [out/outside] [shouting/screaming/yelling]. // [Children/Kids] ran [out/outside] [shouting/screaming/yelling]. // [Shouting/Screaming/Yelling], the [children/kids] ran [out/outside]. | ओरडत is **"shouting"**, at the end.
+no The children ran out by shouting. | The children shouting ran out.
+
++ read | A note on the gate | envelope | A postman, a dog called Sheru, and two notes written in a hurry.
+p Having delivered letters in the same lane for twenty years, Mr Pawar had never had trouble with a dog. Then the Joshis brought home Sheru.
+p On Monday, Mrs Joshi found a note on the gate. "Having bitten me twice," it said, "I am leaving your letters with the neighbour. Pawar, Postman."
+p Reading it for the second time, Mrs Joshi began to laugh. "He has bitten himself," she told her husband. "Twice."
+p "The poor man was in a hurry," said Mr Joshi. "Write something kind."
+p Mrs Joshi thought hard, wanting to find the right words. Then, feeling terrible about the whole thing, she wrote her answer quickly and put it on the gate.
+p Arriving on Tuesday, Mr Pawar read it carefully. "Dear Mr Pawar, Having bitten you twice, I feel terrible. Please come in for tea. S. Joshi (Mrs)."
+p He looked at the dog, who was asleep. Then he looked at the house. Mrs Joshi was standing at the window, smiling at him with all her teeth.
+p The letters still go to the neighbour.
+gl Having delivered letters | पत्रं वाटून
+gl brought home Sheru | शेरूला घरी आणलं
+gl Having bitten me twice | मला दोनदा चावून
+gl with all her teeth | सगळे दात दाखवत
+c According to the postman's note, who bit him?
+* He bit himself. | After the comma comes **"I"**, so "I" did the biting.
+- The dog bit him. | That's what he **meant**. It isn't what he wrote.
+- The neighbour bit him. | The neighbour only **gets the letters**.
+c What should Mrs Joshi have written?
+* My dog has bitten you, and I'm sorry. | Two people, so **two full halves**.
+- Having bitten you, I'm sorry about my dog. | Here, **"I"** still did the biting.
+- Having bitten by my dog, I'm sorry. | This is about **her** own dog biting her, and "been" is missing.
+c Why do the letters still go to the neighbour?
+* He's now afraid of Mrs Joshi. | She wrote that **she bit him**, and she's showing her teeth.
+- He's still angry with the neighbour. | The neighbour has **done nothing**.
+- He can't find the right house. | He has known the lane **for twenty years**.
+j पोस्टमनच्या चिठ्ठीप्रमाणे त्याने **स्वतःलाच चावलं**. जोशीबाई त्याला हसल्या, आणि मग **तीच चूक केली**: त्यांच्या चिठ्ठीप्रमाणे चावल्या त्याच! म्हणून खिडकीतलं त्यांचं गोड हसू बघून पोस्टमन परत गेला.
+
++ words
+w have trouble with something | -चा त्रास होणं | "Trouble" takes no "a" here, and its partner is "with". | had trouble with a dog | We had trouble with the lift again.
+w bring something home | घरी आणणं | "Home" takes no "to": bring it home, come home, go home. | brought home Sheru | He brought a kitten home.
+w leave something with someone | -कडे ठेवून जाणं | -कडे for a person who will look after it is "with". | leaving your letters with the neighbour | Leave the keys with me.
+w the poor man | बिचारा | It isn't about money here. "Poor you!" is a kind thing to say. | The poor man | The poor girl waited for two hours.
+w be in a hurry | घाईत असणं | Remember the "a": in a hurry. | was in a hurry | I can't talk now. I'm in a hurry.
+w think hard | खूप विचार करणं | "Hard" goes with "work", "think" and "try". "Hardly" means जेमतेम. | thought hard | Think hard before you sign.
+w feel terrible about something | -बद्दल फार वाईट वाटणं | वाईट वाटणं is "feel bad", and "feel terrible" is stronger. | feeling terrible about the whole thing | I feel terrible about your cup.
+w at the window | खिडकीत, खिडकीपाशी | खिडकीत is "at the window" for a person who's standing near it. | standing at the window | Who's that at the window?
+f He was in hurry, so he forgot his lunch. | He was in a hurry, so he forgot his lunch. // He forgot his lunch because he was in a hurry. | It's **"in a hurry"**.
+s किल्ल्या शेजाऱ्यांकडे ठेव. | [Please leave/Leave] the keys with the [neighbours/neighbour/neighbors/neighbor]. // [Please leave/Leave] the keys with [our/your] [neighbours/neighbour/neighbors/neighbor]. // Leave your keys with the [neighbours/neighbour]. | -कडे is **"with"** here.
+no Keep the keys near the neighbour. | Leave the keys at the neighbours side.
+c A little boy has dropped his ice cream. What do you say?
+* Oh, you poor thing! | बिचारा, said to his face, is **"you poor thing"**.
+- Oh, you thing poor! | "Poor" goes **before** the person.
+- Oh, you're so poorly! | "Poorly" is about **being ill**.
+
++ write | One morning | paper | Good storytellers don't write "and then, and then". They let one action lead into the next.
+t College | Describe a morning in three sentences. In one, something is finished before the next thing. In one, two things happen at once. In one, use "without".
+y Having slept through two alarms, I got ready in four minutes.
+y I ran to the gate eating a banana and looking for my bus pass.
+y I reached my seat without waking anyone at the back.
+t Work | Describe a morning in three sentences. In one, something is finished before the next thing. In one, two things happen at once. In one, use "without".
+y Having checked the list, we packed all forty boxes.
+y We worked talking about cricket, so nobody noticed the time.
+y We finished without opening a single box twice.
+n वाचून, करून: having + तिसरं रूप. | First one, then the other: "having" and the third form.
+n हसत, बोलत: "-ing". | Both at once: "-ing".
+n न करता: without + "-ing". | What didn't happen: "without" and "-ing".
+h The person after the comma is the one who did both things.
+h After "having", there's a third form.
+h Nobody has been bitten by mistake.
+
++ test
+f Having broke his pen, he borrowed mine. | Having broken his pen, he borrowed mine. // He had broken his pen, so he borrowed mine. | After "having", **the third form: "broken"**.
+c The cook burnt the rice, and there was no dinner. What do you write?
+* Having burnt the rice, the cook ordered pizza. | **The cook** burnt it, and the cook comes after the comma.
+- Having burnt the rice, the guests ordered pizza. | The guests **didn't burn** anything.
+- Having burn the rice, the cook ordered pizza. | After "having", **"burnt"**.
+s तो रडत घरी आला. | He came home crying. // He came back home crying. // He returned home crying. // He came home in tears. | रडत is **"crying"**, and "home" takes no "to".
+no He came to home by crying. | He crying came home.
+f If I would have a map, I would find it. | If I had a map, I would find it. // If I had a map, I'd find it. // If I had a map, I could find it. // If I'd had a map, I would have found it. // If I had had a map, I would have found it. // I would find it if I had a map. | From lesson 36: after "if", **"had"**, not "would have".
+a त्याने मला थांबायला सांगितलं. | He ; told ; me ; to wait. | From lesson 31: an order becomes **"told me to"**.
++ revision
+r having | रिपोर्ट वाचून त्यांनी निर्णय घेतला. How do you say वाचून, and who must come after the comma? | Having read the report, they made a decision. The people who read it must come after the comma. | वाचून: having read. करणारा एकच.
+r while | How do you say हसत आली, and न सांगता? | She came in laughing, and without telling us. | -त: "-ing". न करता: without + "-ing".
+r words | Which word partners say बिचारा, घाईत असणं and -कडे ठेवून जाणं? Use each in a sentence of your own. | The poor man, be in a hurry and leave something with someone. For example: "I was in a hurry, so I left my son's hamster with the watchman. The poor man still sends me photos of it." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f After finish the exam, we danced. | After finishing the exam, we danced. // Having finished the exam, we danced. // After we finished the exam, we danced. // After we had finished the exam, we danced. // We danced after finishing the exam. | After "after", it's **"-ing"**.
+s काहीही न बोलता ती निघून गेली. | She [left/went away/walked away] without saying [anything/a word]. // Without saying [anything/a word], she [left/went away/walked away]. // She [left/went away/walked away] without a word. | न बोलता is **"without saying"**.
+no She left without say anything. | She left by not telling anything.
+c An email says, "Having read your letter, we'd like to meet you." Who read the letter?
+* the people who sent the email | **"We"** comes after the comma.
+- the person who got the email | You **wrote** the letter. They read it.
+- the person who carried the letter | The postman isn't in **this sentence**.
+a पुस्तक वाचता वाचता त्याला झोप लागली. | He ; fell asleep ; reading ; a book. | Two things **at once**, and one person. | Reading a book, he fell asleep.
