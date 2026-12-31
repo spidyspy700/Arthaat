@@ -903,8 +903,8 @@
             "reason": "Nothing in the story says so."
           },
           {
-            "text": "She thinks he planned it, but it was a mistake.",
-            "reason": "We know something that she doesn’t. That’s where the joke is."
+            "text": "She thinks he planned it, but he didn’t.",
+            "reason": "He sent her the ticket by mistake. We know that, but she doesn’t, and that’s the joke."
           }
         ]
       }
