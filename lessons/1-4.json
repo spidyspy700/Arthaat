@@ -631,7 +631,7 @@
         "My two friends have selected the hotel.",
         "My two friends have selected a hotel."
       ],
-      "reason": "**Who, action, thing**. In Marathi, -नी shows who chose. In English, **only the place shows it**, so “two of my friends” comes first.",
+      "reason": "English sentence structure: **who, action, thing**. In Marathi, -नी shows who chose. In English, **only the place shows it**, so “two of my friends” comes first.",
       "checks": [
         "1-1",
         "order"

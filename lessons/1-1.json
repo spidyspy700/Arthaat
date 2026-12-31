@@ -54,8 +54,8 @@
       {
         "idea": "order",
         "mark": "checked",
-        "en": "Who, action, thing",
-        "mr": "कोणी, क्रिया, काय"
+        "en": "English sentence structure: who, action, thing",
+        "mr": "इंग्रजी वाक्याची रचना: कोणी, क्रिया, काय"
       },
       {
         "idea": "place-time",
@@ -84,9 +84,9 @@
   "ideas": [
     {
       "id": "order",
-      "menu": "Who, action, thing",
-      "title": "Who, action, thing",
-      "titleMr": "कोणी, क्रिया, काय",
+      "menu": "English sentence structure",
+      "title": "English sentence structure",
+      "titleMr": "इंग्रजी वाक्याची रचना",
       "art": "badge",
       "model": {
         "mr": "रोहनने रिपोर्ट तपासला.",
@@ -126,8 +126,8 @@
         "en": "Marathi keeps the action for the end. English puts it in the middle, **between the person and the thing**. That order tells the reader who did it, so it stays the same however long the sentence gets."
       },
       "takeaway": [
-        "Who comes first, then the action, then the thing.",
-        "आधी कोणी, मग क्रिया, मग काय."
+        "English sentence structure: who comes first, then the action, then the thing.",
+        "इंग्रजी वाक्याची रचना: आधी कोणी, मग क्रिया, मग काय."
       ],
       "avoid": [
         {
@@ -154,7 +154,7 @@
         {
           "id": "a1",
           "type": "choose",
-          "ask": "Which sentence has the order who, action, thing?",
+          "ask": "Which one follows the English sentence structure: who, action, thing?",
           "correct": 1,
           "options": [
             {
@@ -424,7 +424,7 @@
             "Yesterday Meera explained the budget in the office.",
             "In the office yesterday, Meera explained the budget."
           ],
-          "reason": "Who, action, thing. Then the place, and then the time."
+          "reason": "English sentence structure: **who, action, thing**. Then the place, and then the time."
         },
         {
           "id": "b2",
@@ -517,7 +517,7 @@
             "On Monday, we demonstrated a project in the college.",
             "On Monday, we demonstrated a project at the college."
           ],
-          "reason": "**Who, action, thing**: we presented the project. **Then the place, and then the time**."
+          "reason": "English sentence structure: **who, action, thing**. **Then the place, and then the time**."
         }
       ],
       "grow": [
@@ -953,7 +953,7 @@
           "The company announced a new office yesterday.",
           "Yesterday the company announced a new office."
         ],
-        "reason": "The same order again: **who, action, thing**. **Then the time**."
+        "reason": "English sentence structure again: **who, action, thing**. **Then the time**."
       },
       {
         "id": "w4",
@@ -1004,8 +1004,8 @@
     ],
     "plan": [
       [
-        "कोणी, क्रिया, काय.",
-        "Sentence 1: who, action, thing."
+        "इंग्रजी वाक्याची रचना: कोणी, क्रिया, काय.",
+        "Sentence 1: the English sentence structure (who, action, thing)."
       ],
       [
         "शेवटी जागा आणि वेळ.",
@@ -1203,7 +1203,7 @@
           "Tanvi took this photo in Pune.",
           "In Pune Tanvi took this photo."
         ],
-        "reason": "Who, action, thing. Then the place."
+        "reason": "English sentence structure: **who, action, thing**. Then the place."
       },
       {
         "id": "f2",
