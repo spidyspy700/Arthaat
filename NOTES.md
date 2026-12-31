@@ -17,9 +17,16 @@ syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
 - 2026-12-31 — English-first site at upper-intermediate to advanced level, with ample Marathi for meaning.
   No basic grammar — the user already has good English.
 
+- 2026-12-31 — Third look, waiting for the user's yes: built the way the user's forecasting learning page works
+  (`forecasting/demand-forecast/docs/learn-forecasting.html`): step menu always visible, headlines that state
+  the point, and a "Try it" on every idea. Colours from a Paithani sari: peacock = English, rani pink = Marathi,
+  zari gold = the thread. Serif for the language studied, sans for the teacher. Fonts in `fonts/` (OFL).
+  Skill: `frontend-design` (the forecasting copy and the web plugin have the same text).
+
 ## Next steps
-**Resume here:** PAUSED by the user (Tasks 1-3 of the plan are done). Get their yes on the clickable Day 1
-preview (`mockups/day-1.html`), then start Task 4.
+**Resume here:** PAUSED by the user (Tasks 1-3 of the plan are done). Get their yes on the rebuilt Day 1 preview
+(`mockups/day-1.html`), then change the plan's Tasks 5-8 to this page shape (one page per idea, each with a
+"Try it"), and start Task 4.
 
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and 60-day syllabus

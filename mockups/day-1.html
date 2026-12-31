@@ -4,283 +4,354 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roj English: Day 1 preview</title>
-<link rel="stylesheet" href="../css/style.css">
-<style>
-  /* Preview only */
-  .answer { width: 100%; min-height: 56px; padding: 12px 14px; border: 2px solid var(--edge); border-radius: 6px; background: var(--sheet); color: var(--ink); font: inherit; font-size: 19px; }
-  textarea.answer { min-height: 140px; line-height: 1.5; resize: vertical; }
-  .quote { font-size: 21px; font-weight: 600; line-height: 1.5; }
-  .story { display: grid; gap: 12px; }
-  .check { display: grid; gap: 8px; }
-  .check li { padding-left: 26px; position: relative; }
-  .check li::before { content: "\2713"; position: absolute; left: 0; color: var(--good); font-weight: 700; }
-  .page:focus { outline: none; }
-</style>
+<link rel="stylesheet" href="day-1.css">
 </head>
 <body>
-<main class="page" tabindex="-1"></main>
+<button id="menu" type="button" aria-expanded="false" aria-controls="steps"><b></b><span>All steps</span></button>
+<nav id="steps" aria-label="Lesson steps"></nav>
+<main tabindex="-1"></main>
 <script type="module">
-// Throwaway preview: real lesson content, simplified marking, nothing is saved.
-const ex = (en, mr, note = '') => ({ en, mr, note });
+// Preview of Day 1. Answers are checked by the app's real marking code; nothing is saved.
+import { mark } from '../js/marking.js';
 
-const screens = [
-  { step: 'Start', html: `
-    <h1>Day 1: a, an, the, or nothing?</h1>
-    <p>You already know these words. This lesson is about the choices good speakers still get wrong, and what each choice tells your listener.</p>
-    <div class="meaning" lang="mr"><h2>हा धडा का?</h2><p>मराठीत a, an, the साठी वेगळे शब्द नाहीत. म्हणून चांगलं इंग्रजी बोलणाऱ्यांकडूनही ते सुटतात, आणि कधी कधी वाक्याचा अर्थच बदलतो.</p></div>
-    <p class="quiet">This is a short preview: 3 test questions, 7 rule screens, 4 practice questions, a story and a writing task. The full lesson has more of each.</p>`, next: 'Start' },
+const choose = (ask, options, extra = {}) => ({ type: 'choose', ask, options, correct: options.findIndex((o) => o[2]), ...extra });
+const type = (ask, accepted, reason, extra = {}) => ({ type: 'type', ask, accepted, reason, ...extra });
 
-  { step: 'Quick test', type: 'choose', ask: 'Your teammate knows nothing about any client visit. How do you begin?',
-    options: [
-      ['The client is visiting on Friday.', 'Your teammate will ask, “Which client?” Use “the” only when the listener can tell which one.'],
-      ['A client is visiting on Friday.', 'Right. The client is new to your listener, so “a” introduces them. After that, say “the client”.'],
-      ['Client is visiting on Friday.', 'A single, countable noun can’t stand alone. It needs a, the, my, this or a similar word.'],
-    ], correct: 1 },
-  { step: 'Quick test', type: 'type', ask: 'Fill the gap', quote: 'She has ___ MBA from a college in Nashik.', accepted: ['an'],
-    why: 'Choose by sound, not spelling. “MBA” begins with the sound “em”, so it takes “an”. In the same way: an hour, but a university.' },
-  { step: 'Quick test', type: 'choose', ask: 'Which sentence sounds hopeful?',
-    options: [
-      ['We have few options.', 'This means “almost none”. It sounds worried.'],
-      ['We have a few options.', 'Right. “A few” means “some, and that’s enough to work with”.'],
-    ], correct: 1, mr: 'आपल्याकडे काही पर्याय आहेत.' },
+/* Each bench turns the learner's choices into: threads, what the listener hears, the verdict and the Marathi. */
+const laptop = {
+  a: { mr: ['मला', 'एक', 'लॅपटॉप', 'हवा आहे'], en: ['I', 'need', 'a', 'laptop'], pairs: [[0, 0], [2, 3], [3, 1], [1, 2]], pick: 2 },
+  the: { mr: ['मला', 'लॅपटॉप', 'हवा आहे'], en: ['I', 'need', 'the', 'laptop'], pairs: [[0, 0], [1, 3], [2, 1]], pick: 2 },
+  none: { mr: ['मला', 'लॅपटॉप', 'हवा आहे'], en: ['I', 'need', 'no word', 'laptop'], pairs: [[0, 0], [1, 3], [2, 1]], pick: 2, empty: true },
+};
+const laptopHeard = {
+  'new a': ['“Sure. Any laptop will do? I’ll find you one.”', true, 'It fits. The laptop is new to your listener.', 'मला एक लॅपटॉप हवा आहे. (कुठलाही चालेल)'],
+  'new the': ['“Which laptop? Did I miss a message?”', false, 'It doesn’t fit. Your listener can’t tell which one.', 'मला तो लॅपटॉप हवा आहे. (पण कोणता, ते ऐकणाऱ्याला माहीत नाही)'],
+  'known a': ['“Another one? What’s wrong with the one we discussed?”', false, 'Correct grammar, but the wrong message. It sounds like a different laptop.', 'मला अजून एक लॅपटॉप हवा आहे, असं वाटतं.'],
+  'known the': ['“The one from this morning. It’s on its way.”', true, 'It fits. You both know which one.', 'मला तो लॅपटॉप हवा आहे. (सकाळी बोललो तोच)'],
+  none: ['“Sorry, you need… what?”', false, 'A single thing you can count can’t stand alone in English.', 'मराठीत हे वाक्य पूर्ण वाटतं. म्हणूनच ही चूक लक्षात येत नाही.'],
+};
+const founder = {
+  the: { mr: ['ती', 'कंपनीची', 'संस्थापक', 'आहे'], en: ['She', 'is', 'the', 'founder', 'of the company'], pairs: [[0, 0], [1, 4], [2, 3], [3, 1]], pick: 2 },
+  a: { mr: ['ती', 'कंपनीच्या', 'संस्थापकांपैकी', 'एक', 'आहे'], en: ['She', 'is', 'a', 'founder', 'of the company'], pairs: [[0, 0], [1, 4], [2, 3], [4, 1], [3, 2]], pick: 2 },
+};
+const general = {
+  feedback: [['Feedback helps people grow.', 'All feedback, everywhere.', 'अभिप्रायामुळे माणसं घडतात.'], ['The feedback on my report was fair.', 'Only the feedback I received.', 'माझ्या अहवालावरचा अभिप्राय योग्य होता.']],
+  coffee: [['Coffee keeps offices running.', 'Coffee as a whole. A fact of life.', 'कॉफीवरच ऑफिसं चालतात.'], ['The coffee in our office keeps people at home.', 'One particular coffee. Not a compliment.', 'आमच्या ऑफिसातल्या कॉफीमुळे लोक घरीच थांबतात.']],
+  engineers: [['Engineers solve problems.', 'Engineers as a group.', 'इंजिनिअर समस्या सोडवतात.'], ['The engineers solved our problem by Friday.', 'The ones who worked on it with us.', 'त्या इंजिनिअरांनी आमची समस्या शुक्रवारपर्यंत सोडवली.']],
+};
+const few = {
+  'options no': [{ mr: ['आपल्याकडे', 'फारसे', 'पर्याय', 'नाहीत'], en: ['We', 'have', 'few', 'options'], pairs: [[0, 0], [2, 3], [1, 2], [3, 2, 'key']], pick: 2 }, '“That’s bad. How did we end up here?”', 'It sounds worried. “Few” means almost none.', 'आपल्याकडे फारसे पर्याय नाहीत.'],
+  'options yes': [{ mr: ['आपल्याकडे', 'काही', 'पर्याय', 'आहेत'], en: ['We', 'have', 'a few', 'options'], pairs: [[0, 0], [2, 3], [3, 1], [1, 2, 'key']], pick: 2 }, '“Good. Let’s compare them.”', 'It sounds hopeful. “A few” means some, and that’s enough to start.', 'आपल्याकडे काही पर्याय आहेत.'],
+  'time no': [{ mr: ['आपल्याकडे', 'फारसा', 'वेळ', 'नाही'], en: ['We', 'have', 'little', 'time'], pairs: [[0, 0], [2, 3], [1, 2], [3, 2, 'key']], pick: 2 }, '“Then skip the tea break.”', 'It sounds urgent. “Little” means almost none.', 'आपल्याकडे फारसा वेळ नाही.'],
+  'time yes': [{ mr: ['आपल्याकडे', 'थोडा', 'वेळ', 'आहे'], en: ['We', 'have', 'a little', 'time'], pairs: [[0, 0], [2, 3], [3, 1], [1, 2, 'key']], pick: 2 }, '“Then let’s check it once more.”', 'It sounds relaxed. “A little” means some.', 'आपल्याकडे थोडा वेळ आहे.'],
+};
 
-  { step: 'Rule', title: 'The real question: does your listener know which one?', html: `
-    <p>Most people learn that “the” is for specific things. That’s only half the rule. A thing may be specific to <b>you</b>, but the choice depends on your <b>listener</b>.</p>`,
-    link: { mr: ['मला', 'लॅपटॉप', 'हवा आहे'], en: ['I', 'need', 'the', 'laptop'], pairs: [[0, 0], [1, 3], [2, 1]], alone: 2 },
-    linkNote: 'Three words have a Marathi partner. “The” has none, which is why it’s so easy to leave out.',
-    senses: [
-      ex('I need a laptop.', 'मला एक लॅपटॉप हवा आहे. (कुठलाही चालेल)', 'Any laptop will do.'),
-      ex('I need the laptop.', 'मला तो लॅपटॉप हवा आहे. (कोणता ते तुला माहीत आहे)', 'You and I both know which one.'),
-      ex('I’ve bought a laptop.', 'मी एक लॅपटॉप घेतला आहे.', 'I know exactly which one, but you don’t yet. So it’s still “a”.'),
-    ],
-    mr: 'मराठीत “लॅपटॉप हवा आहे” एवढं पुरतं. कोणता लॅपटॉप, ते संदर्भावरून कळतं. इंग्रजीत ते वाक्यातच सांगावं लागतं: ऐकणाऱ्याला कोणता ते माहीत असेल तर the, नसेल तर a.' },
-  { step: 'Rule', title: 'Four ways your listener can know', html: `<p>Use “the” when at least one of these is true.</p>`,
-    senses: [
-      ex('We hired a designer. The designer starts on Monday.', 'आम्ही एक डिझायनर घेतला. तो डिझायनर सोमवारपासून येतोय.', 'You have already mentioned it.'),
-      ex('Could you close the door?', 'दार बंद करशील का?', 'The situation makes it obvious.'),
-      ex('Please check with the principal.', 'प्राचार्यांना विचारून घ्या.', 'There is only one in your college.'),
-      ex('The email you sent last night was very clear.', 'तू काल रात्री पाठवलेला ईमेल अगदी स्पष्ट होता.', 'The words after the noun say which one.'),
+const pages = [
+  { id: 'test', group: 'Before you start', menu: 'Quick test', title: 'How much do you already hear?',
+    lead: 'Three questions on a, an and the. In the full lesson, a high score here lets you skip the day.',
+    ask: [
+      choose('Your teammate knows nothing about any client visit. How do you begin?', [
+        ['The client is visiting on Friday.', 'Your teammate will ask, “Which client?”'],
+        ['A client is visiting on Friday.', '“A” introduces someone new. After that, say “the client”.', true],
+        ['Client is visiting on Friday.', 'A single person or thing you can count needs a word before it: a, the, my, this.']]),
+      type('Fill the gap: a, an, the or nothing', ['an'], 'Choose by sound, not spelling. “MBA” begins with the sound “em”. In the same way: an hour, but a university.', { quote: 'She has ___ MBA from a college in Nashik.' }),
+      choose('An auditor sends you one of these. Which is the better news?', [
+        ['We found a few errors.', 'There are some errors, so there’s work to do.'],
+        ['We found few errors.', 'Almost none. When the noun is bad, “few” is good news.', true]]),
     ] },
-  { step: 'Rule', title: 'A trap: details don’t always mean “the”', html: `
-    <p>Many people add “the” whenever a detail follows the noun. Ask instead: is this the <b>only one</b> that fits, or <b>one of several</b>?</p>`,
-    senses: [
-      ex('She is a founder of the company.', 'ती कंपनीच्या संस्थापकांपैकी एक आहे.', 'There are other founders too.'),
-      ex('She is the founder of the company.', 'ती कंपनीची संस्थापक आहे.', 'She founded it alone.'),
-      ex('I met a student who speaks five languages.', 'मला पाच भाषा बोलणारा एक विद्यार्थी भेटला.', 'A detail follows, but the student is new to you.'),
-    ],
-    mr: 'एका शब्दाने श्रेय बदलतं. तीन संस्थापक असताना “I’m the founder” म्हटलं, तर बाकीचे दोघे नाराज होतील!' },
-  { step: 'Rule', title: 'When you need nothing at all', html: `
-    <p>When you talk about something <b>in general</b>, use no article with plurals and with things you can’t count.</p>`,
-    senses: [
-      ex('Feedback helps people grow.', 'अभिप्रायामुळे माणसं घडतात.', 'Feedback in general, people in general.'),
-      ex('The feedback helped me grow.', 'त्या अभिप्रायामुळे माझी प्रगती झाली.', 'The particular feedback I received.'),
-      ex('Life is short, but the life of an intern feels long.', 'आयुष्य छोटं असतं, पण इंटर्नचं आयुष्य लांबलचक वाटतं.', 'First life in general, then one kind of life.'),
+
+  { id: 'listener', group: 'The ideas', menu: '“The” is about your listener', title: '“The” depends on your listener, not on you',
+    lead: 'You may know exactly which laptop you mean. That isn’t enough. What matters is whether your listener knows.',
+    bench: { ask: 'Change what your listener knows, then change the word. Watch what they understand.',
+      dials: [['Your listener', 'knows', [['new', 'has heard nothing about it'], ['known', 'discussed it with you this morning']]], ['Your word', 'word', [['a', 'a'], ['the', 'the'], ['none', 'no word']], true]],
+      start: { knows: 'new', word: 'the' },
+      result: ({ knows, word }) => { const [heard, good, why, mr] = laptopHeard[word === 'none' ? 'none' : `${knows} ${word}`]; return { loom: laptop[word], who: 'Your listener replies', heard, good, why, mr }; } },
+    saw: 'The laptop never changed. What your listener knew did, and that decided the word. Notice that “the” has no thread: nothing in the Marathi sentence matches it, so it’s easy to forget.',
+    mr: 'मराठीत “लॅपटॉप हवा आहे” एवढं पुरतं. कोणता, ते संदर्भावरून कळतं. इंग्रजीत तोच संदर्भ एका छोट्या शब्दात सांगावा लागतो: ऐकणाऱ्याला माहीत असेल तर the, नसेल तर a.',
+    rule: ['Four ways your listener can know', 'Use “the” when at least one of these is true.', [
+      ['We hired a designer. The designer starts on Monday.', 'You’ve already mentioned it.', 'आम्ही एक डिझायनर घेतला. तो सोमवारपासून येतोय.'],
+      ['Could you close the door?', 'The situation makes it obvious.', 'दार बंद करशील का?'],
+      ['Please check with the principal.', 'There’s only one in your college.', 'प्राचार्यांना विचारून घ्या.'],
+      ['The email you sent last night was clear.', 'The words after it say which one.', 'तू काल रात्री पाठवलेला ईमेल स्पष्ट होता.']]],
+    ask: [choose('You’ve just bought a flat. You tell a colleague who had no idea you were looking.', [
+      ['I’ve bought a flat.', 'You know which flat, but your colleague doesn’t. So it’s “a”.', true],
+      ['I’ve bought the flat.', 'This works only if you had already told them about one particular flat.']])] },
+
+  { id: 'only', menu: 'The only one, or one of several?', title: '“The founder” leaves no room for anyone else',
+    lead: 'When a detail follows, such as “of the company”, many people add “the” without thinking. First ask: is there only one, or are there several?',
+    bench: { ask: 'Choose how many people founded the company, then introduce her.',
+      dials: [['Founders', 'count', [['1', '1'], ['2', '2'], ['3', '3'], ['4', '4']]], ['Your word', 'word', [['a', 'a'], ['the', 'the']], true]],
+      start: { count: '3', word: 'the' },
+      result: ({ count, word }) => {
+        const n = Number(count), good = (n === 1) === (word === 'the'), others = ['', 'The other founder', 'The other two', 'The other three'][n - 1];
+        return { loom: founder[word], people: { n, cross: n > 1 && word === 'the' }, who: 'The room reacts', good,
+          heard: n === 1 ? (good ? '“She did all this alone? Impressive.”' : '“A founder? Who are the others?”') : (good ? '“Good to meet you. And your partners?”' : `${others} would like a word with you.`),
+          why: n === 1 ? (good ? 'It fits. She is the only founder.' : 'It doesn’t fit. “A” suggests there are more.') : (good ? 'It fits. She is one of several.' : 'It doesn’t fit. “The” says she’s the only one.'),
+          mr: word === 'the' ? 'ती कंपनीची संस्थापक आहे. (एकटीच)' : 'ती कंपनीच्या संस्थापकांपैकी एक आहे.' }; } },
+    saw: 'A detail after the noun doesn’t decide the word. The number of people or things that fit the detail does.',
+    mr: '“of the company” आलं म्हणून the लागतोच असं नाही. त्या वर्णनात बसणारी व्यक्ती एकच आहे, की अनेक आहेत, ते बघा.',
+    rule: ['The same rule at work', 'One person fits: “the”. Several could fit: “a”.', [
+      ['He’s the head of the department.', 'A department has one head.', 'तो विभागाचा प्रमुख आहे.'],
+      ['He’s a member of the department.', 'It has many members.', 'तो विभागाचा एक सदस्य आहे.'],
+      ['I met a student who speaks five languages.', 'A detail follows, but the student is still new to you.', 'मला पाच भाषा बोलणारा एक विद्यार्थी भेटला.']]],
+    ask: [choose('Your group has six members. How do you introduce Rohan?', [
+      ['Rohan is the member of our group.', 'This makes it a group of one.'],
+      ['Rohan is a member of our group.', 'He’s one of six, so “a” fits.', true]])] },
+
+  { id: 'general', menu: 'When you need no word at all', title: 'To talk about all of it, use no word',
+    lead: 'With plurals and things you can’t count, leaving the article out isn’t a mistake. It means “in general”.',
+    bench: { ask: 'Move from the general to the particular.',
+      dials: [['Talk about', 'noun', [['feedback', 'feedback'], ['coffee', 'coffee'], ['engineers', 'engineers']]], ['You mean', 'scope', [['0', 'all of it, in general'], ['1', 'one particular case']]]],
+      start: { noun: 'feedback', scope: '0' },
+      result: ({ noun, scope }) => { const [line, why, mr] = general[noun][scope]; return { line, who: 'Your listener thinks of', heard: why, mr }; } },
+    saw: 'Adding “the” doesn’t make a sentence more formal. It makes it smaller: from all coffee in the world to the coffee in one office.',
+    mr: '“Life is short” म्हणजे सगळ्यांचं आयुष्य. “The life” म्हटलं की ऐकणारा विचारतो, “कोणाचं आयुष्य?”',
+    rule: ['Finer points', 'Two patterns that surprise good speakers.', [
+      ['Most people like praise.', 'People in general. Not “most of the people”.', 'बहुतेक लोकांना कौतुक आवडतं.'],
+      ['Most of the people in this team like praise.', 'Now it’s one particular group, so “of the” is right.', 'या टीममधल्या बहुतेक लोकांना कौतुक आवडतं.'],
+      ['The smartphone has changed how we study.', 'The exception: “the” with one item can stand for the whole invention.', 'स्मार्टफोनमुळे आपली अभ्यासाची पद्धत बदलली आहे.']]],
+    ask: [choose('Which line opens an essay about education in general?', [
+      ['The education changes lives.', 'Your reader will look for the particular education you mean.'],
+      ['Education changes lives.', 'No article: you mean all of it.', true]])] },
+
+  { id: 'few', menu: '“Few” hides a “no”', title: '“Few” has a “नाही” hidden inside', titleMr: 'नाही',
+    lead: '“Few” and “little” look neutral, but English speakers hear a complaint. Add one small “a” and the complaint disappears.',
+    bench: { ask: 'Add and remove “a”. Follow the gold thread.',
+      dials: [['Talk about', 'noun', [['options', 'options'], ['time', 'time']]], ['Before “few” or “little”', 'a', [['no', 'no word'], ['yes', 'a']], true]],
+      start: { noun: 'options', a: 'no' },
+      result: ({ noun, a }) => { const [loom, heard, why, mr] = few[`${noun} ${a}`]; return { loom, who: 'Your manager replies', heard, why, mr }; } },
+    saw: 'Without “a”, the gold thread runs from नाही or नाहीत into “few” or “little”. The word looks positive, but it carries the “no”. With “a”, the “no” is gone.',
+    mr: '“few options” म्हणजे “फारसे पर्याय नाहीत”. “a few options” म्हणजे “काही पर्याय आहेत”. एका a मुळे तक्रारीची माहिती होते.',
+    rule: ['The mood depends on the noun', 'With something bad, “few” becomes good news.', [
+      ['Few customers complained.', 'Almost none did. Good news.', 'फारशा ग्राहकांनी तक्रार केली नाही.'],
+      ['A few customers complained.', 'Some did. Look into it.', 'काही ग्राहकांनी तक्रार केली.'],
+      ['There’s little doubt about the result.', 'We’re almost sure. Useful in formal writing.', 'निकालाबद्दल फारशी शंका नाही.']]],
+    ask: [choose('A client asks if you can take on extra work. You can. What do you write?', [
+      ['We have little capacity this month.', 'This politely says no: there’s almost none.'],
+      ['We have a little capacity this month.', 'This leaves the door open: there’s some.', true]])] },
+
+  { id: 'edit', group: 'Use it', menu: 'Edit a real email', title: 'Now edit it like an editor',
+    lead: 'You’re writing to Meera, your manager. She knows the client and the report, but she hasn’t heard about your email.',
+    email: ['Hi Meera, I’ve sent ', 0, ' email to ', 1, ' client. They want ', 2, ' shorter version of ', 3, ' report by Friday. I’m free after ', 4, ' lunch if you have ', 5, ' feedback.'],
+    gaps: [['an', 'Meera hasn’t heard about the email, and “email” starts with a vowel sound: an email.'], ['the', 'Meera knows which client: the client.'], ['a', 'The shorter version doesn’t exist yet, so nobody can know which one: a shorter version.'], ['the', 'Meera knows which report: the report.'], ['–', 'Meals take no article: after lunch, before dinner.'], ['–', 'Feedback can’t be counted, and you mean any feedback at all: no word.']] },
+
+  { id: 'practice', menu: 'Say it in English', title: 'Three lines to get exactly right',
+    lead: 'Type each answer. If yours is correct but not on our list, you can say so.',
+    ask: [
+      type('Fix the mistake', ['I have attached the report you asked for.', 'I have attached the report that you asked for.', 'I have attached the report which you asked for.', 'I have attached the report you had asked for.'], '“You asked for” tells the reader which report, so it needs “the”.', { quote: 'I have attached report you asked for.' }),
+      type('Say this in English. Use “little”.', ['We have little time.', 'We have very little time.', 'We have little time left.', 'We have very little time left.', 'There is little time.', 'There is very little time.', 'There is little time left.', 'There is very little time left.'], '“Little time” means almost none. “A little time” gives the opposite message.', { quote: 'आपल्याकडे फारसा वेळ नाही.', quoteMr: true }),
+      type('Fix the mistake', ['I am looking for an internship in marketing.', 'I am looking for a marketing internship.'], 'Any suitable internship would do, so your reader can’t know which one. Use “an”.', { quote: 'I am looking for internship in marketing.' }),
     ] },
-  { step: 'Rule', title: 'One small “a” can change your mood', html: `
-    <p>With <b>few</b> and <b>little</b>, the article changes the message from “not enough” to “some”.</p>`,
-    senses: [
-      ex('We have little time.', 'आपल्याकडे फारसा वेळ नाही.', 'Hurry. There’s almost none.'),
-      ex('We have a little time.', 'आपल्याकडे थोडा वेळ आहे.', 'Relax. There’s some.'),
-      ex('Few people replied.', 'फारशा लोकांनी उत्तर दिलं नाही.', 'You’re disappointed.'),
-      ex('A few people replied.', 'काही लोकांनी उत्तर दिलं.', 'You’re reporting some progress.'),
-    ] },
-  { step: 'Rule', title: 'Mistakes to catch in your own writing', mistakes: [
-      ['I have sent mail to client.', 'I have sent an email to the client.', 'The email is new information, but you both know the client.', 'मी क्लायंटला ईमेल पाठवला आहे.'],
-      ['She works as manager in Pune.', 'She works as a manager in Pune.', 'Jobs take “a” or “an”, even after “as”.', 'ती पुण्यात मॅनेजर म्हणून काम करते.'],
-      ['I am final-year student.', 'I am a final-year student.', 'You are one of many, so use “a”.', 'मी शेवटच्या वर्षाला आहे.'],
-      ['Most of the people like praise.', 'Most people like praise.', 'For people in general, say “most people”. Use “most of the people” for one group: most of the people in this room.', 'बहुतेक लोकांना कौतुक आवडतं.'],
-    ] },
-  { step: 'Rule', title: 'The three-second check', html: `
-    <p>Before you send a message, stop at each noun and ask:</p>
-    <ul class="senses">
-      <li><p class="example__en">Can my reader tell which one?</p><p>Yes: use <b>the</b>.</p></li>
-      <li><p class="example__en">Is it one of many, or new to my reader?</p><p>Yes, and it’s singular: use <b>a</b> or <b>an</b>.</p></li>
-      <li><p class="example__en">Am I talking in general?</p><p>Yes, and it’s plural or can’t be counted: use <b>nothing</b>.</p></li>
-    </ul>`,
-    mr: 'कोणता ते वाचणाऱ्याला माहीत आहे? the. अनेकांपैकी एक, किंवा नवीन? a / an. सर्वसाधारण बोलताय? काहीच नको.' },
 
-  { step: 'Practice', type: 'type', ask: 'Fix the mistake', quote: 'I have attached report you asked for.',
-    accepted: ['I have attached the report you asked for.', 'I have attached the report that you asked for.', 'I have attached the report which you asked for.', 'I have attached the report you had asked for.'],
-    why: '“You asked for” tells the reader which report, so it needs “the”.' },
-  { step: 'Practice', type: 'choose', ask: 'Your startup has three founders, and you’re one of them. How do you introduce yourself to an investor?',
-    options: [
-      ['I’m the founder of the company.', 'This says you founded it alone. Your two partners may have questions.'],
-      ['I’m founder of the company.', 'You may see this in job titles and headlines, but a full sentence needs an article here.'],
-      ['I’m a founder of the company.', 'Right. “A” makes room for the other two.'],
-    ], correct: 2 },
-  { step: 'Practice', type: 'type', ask: 'Say this in English. Use “little”.', marathi: 'आपल्याकडे फारसा वेळ नाही.',
-    accepted: ['We have little time.', 'We have very little time.', 'We have little time left.', 'We have very little time left.', 'There is little time.', 'There is very little time.', 'There is little time left.', 'There is very little time left.'],
-    why: '“Little time” means almost none. “A little time” means some, which gives the opposite message.' },
-  { step: 'Practice', type: 'type', ask: 'Fix the mistake', quote: 'I am looking for internship in marketing.',
-    accepted: ['I am looking for an internship in marketing.', 'I am looking for a marketing internship.'],
-    why: 'Any suitable internship would do, so your reader can’t know which one. Use “an”.' },
+  { id: 'story', menu: 'Story: the missing file', title: 'The missing file',
+    story: ['Aditi joined a small design firm in Pune on a Monday. By Tuesday, she had sent an email that read, “Please find attached file.”', 'The client replied within a minute: “I’ve looked everywhere. Where did you last see it?”', 'Her manager laughed, and then explained. Without an article, the line had sounded less like an email and more like a request for help. Aditi changed it to “I’ve attached the file” and sent it again.', 'The client answered, “The file has been found. The search team can go home.”'],
+    asideMr: ['विनोद कुठे आहे?', '“Please find attached file” हे “जोडलेली फाइल शोधून द्या” असंही वाचता येतं. क्लायंटने मुद्दाम तोच अर्थ घेतला, आणि शेवटपर्यंत शोधमोहिमेचं नाटक चालू ठेवलं.'],
+    ask: [choose('Why does Aditi’s second email say “the file”?', [
+      ['She has mentioned a file before.', 'Partly true, but “the” would be right even in a first email.'],
+      ['The client can tell which file she means.', 'It’s the one attached to that email.', true],
+      ['Files always take “the”.', 'No noun always takes “the”. It depends on what the reader knows.']])] },
 
-  { step: 'Reading', title: 'The missing file', html: `
-    <div class="story">
-      <p>Aditi joined a small design firm in Pune on a Monday. By Tuesday, she had sent an email that read, “Please find attached file.”</p>
-      <p>The client replied within a minute: “I’ve looked everywhere. Where did you last see it?”</p>
-      <p>Her manager laughed, and then explained. Without an article, the line had sounded less like an email and more like a request for help. Aditi changed it to “I’ve attached the file” and sent it again.</p>
-      <p>The client answered, “The file has been found. The search team can go home.”</p>
-    </div>
-    <div class="meaning" lang="mr"><h2>विनोद कुठे आहे?</h2><p>“Please find attached file” हे “जोडलेली फाइल शोधून द्या” असंही वाचता येतं. क्लायंटने मुद्दाम तोच अर्थ घेतला, आणि शेवटपर्यंत शोधमोहिमेचं नाटक चालू ठेवलं.</p></div>` },
-  { step: 'Reading', type: 'choose', ask: 'Why does Aditi’s second email say “the file”?',
-    options: [
-      ['She has mentioned a file before.', 'That’s partly true, but “the” would be right even in a first email.'],
-      ['The client can tell which file she means.', 'Right. It’s the one attached to that email.'],
-      ['Files always take “the”.', 'No noun always takes “the”. It depends on what the reader knows.'],
-    ], correct: 1 },
-
-  { step: 'Writing', type: 'write', ask: 'Tell a new teammate or classmate about something you’re working on. Write 3 sentences.',
-    model: 'I’m working on a report about customer complaints. The report is due on Friday, and the summary is the hardest part. If you have a few minutes tomorrow, I’d love a second opinion.',
-    checks: ['I used “a” or “an” when I first mentioned something.', 'I used “the” when my reader could tell which one.', 'I used no article for things in general.', 'Every sentence ends where the idea ends.'] },
-
-  { step: 'Finished', html: `
-    <h1>That’s the end of the preview</h1>
-    <p>In the full lesson, any question you got wrong would come back tomorrow, then after 3 days, and again after 7.</p>`, next: 'Start again' },
+  { id: 'write', menu: 'Write your own', title: 'Tell someone what you’re working on',
+    lead: 'Write 3 sentences to a new teammate or classmate. Introduce something new, then say more about it.',
+    ask: [{ type: 'write', ask: 'Your 3 sentences', model: 'I’m working on a report about customer complaints. The report is due on Friday, and the summary is the hardest part. If you have a few minutes tomorrow, I’d love a second opinion.', checks: ['I used “a” or “an” for things my reader hasn’t heard about.', 'I used “the” when my reader could tell which one.', 'I used no article for things in general.'] }] },
 ];
 
-const page = document.querySelector('.page');
+const $ = (s, root = document) => root.querySelector(s);
 const el = (tag, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
-const html = (markup) => { const n = el('div'); n.innerHTML = markup; return [...n.childNodes]; };
+const inMr = (tag, cls, text) => { const n = el(tag, cls, text); n.lang = 'mr'; return n; };
 const button = (text, cls, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
-let at = 0;
+const main = $('main'), nav = $('nav'), menu = $('#menu');
+const done = new Set();
+let redraw = null;
 
-const tidy = (t) => t.normalize('NFKC').toLowerCase().replace(/[‘’`]/g, "'").replace(/\bi'm\b/g, 'i am').replace(/\b(i|we|you|they)'ve\b/g, '$1 have').replace(/\bthere's\b/g, 'there is').replace(/[.,!“”"]/g, ' ').replace(/\s+/g, ' ').trim();
-
-// Marks the words that differ, using the longest run of shared words.
-function compare(mine, best) {
-  const a = mine.trim().split(/\s+/), b = best.split(/\s+/), A = a.map(tidy), B = b.map(tidy);
-  const n = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
-  for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) n[i][j] = A[i] === B[j] ? n[i + 1][j + 1] + 1 : Math.max(n[i + 1][j], n[i][j + 1]);
-  const left = [], right = [];
-  let i = 0, j = 0;
-  while (i < a.length || j < b.length) {
-    if (i < a.length && j < b.length && A[i] === B[j]) { left.push([a[i++]]); right.push([b[j++]]); }
-    else if (j >= b.length || (i < a.length && n[i + 1][j] >= n[i][j + 1])) left.push([a[i++], 'del']);
-    else right.push([b[j++], 'ins']);
-  }
-  return { left, right, shared: n[0][0] };
+/* The threads between the two languages */
+function loom(spec) {
+  const box = el('div', 'loom'), top = inMr('div', 'loom__row'), low = el('div', 'loom__row loom__row--en');
+  spec.mr.forEach((w) => top.append(el('span', '', w)));
+  spec.en.forEach((w, i) => low.append(el('span', i === spec.pick ? `loom__pick${spec.empty ? ' loom__pick--none' : ''}` : '', w)));
+  box.append(top, el('div', 'loom__gap'), low);
+  redraw = () => {
+    $('svg', box)?.remove();
+    const frame = box.getBoundingClientRect(), svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('aria-hidden', 'true');
+    for (const [m, e, key] of [...spec.pairs].sort((a, b) => Boolean(a[2]) - Boolean(b[2]))) {
+      const a = top.children[m].getBoundingClientRect(), b = low.children[e].getBoundingClientRect();
+      const x1 = a.left + a.width / 2 - frame.left, y1 = a.bottom - frame.top, x2 = b.left + b.width / 2 - frame.left, y2 = b.top - frame.top - 5, mid = (y1 + y2) / 2;
+      const path = document.createElementNS(svg.namespaceURI, 'path');
+      path.setAttribute('d', `M${x1} ${y1} C${x1} ${mid} ${x2} ${mid} ${x2} ${y2}`);
+      path.setAttribute('pathLength', '1');
+      if (key || e === spec.pick) path.classList.add('is-key');
+      svg.append(path);
+    }
+    box.append(svg);
+  };
+  return box;
 }
-const line = (label, words) => { const p = el('p', 'verdict__line'); p.append(el('span', 'verdict__label', label)); words.forEach(([w, tag]) => p.append(tag ? el(tag, '', w) : w, ' ')); return p; };
+
+function bench(b) {
+  const box = el('section', 'bench'), ask = el('div', 'bench__ask'), dials = el('div', 'dials'), out = el('div');
+  const now = { ...b.start };
+  ask.append(el('h3', '', 'Try it'), el('p', '', b.ask), dials);
+  out.setAttribute('aria-live', 'polite');
+  for (const [label, key, choices, isWord] of b.dials) {
+    const field = el('fieldset', `dial${isWord ? ' dial--word' : ''}`), row = el('div');
+    field.append(el('legend', '', label), row);
+    for (const [value, text] of choices) {
+      const pick = button(text, '', () => { now[key] = value; draw(); });
+      pick.dataset.value = value; row.append(pick);
+    }
+    field.dataset.key = key; dials.append(field);
+  }
+  function draw() {
+    dials.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', now[x.closest('fieldset').dataset.key] === x.dataset.value));
+    const r = b.result(now), heard = el('div', 'heard'), left = el('div'), right = el('div');
+    out.replaceChildren();
+    if (r.people) { const p = el('div', 'people'); p.setAttribute('aria-hidden', 'true'); for (let i = 0; i < r.people.n; i++) p.append(el('i', i === 0 ? 'is-her' : r.people.cross ? 'is-cross' : '')); out.append(p); }
+    if (r.loom) out.append(loom(r.loom)); else redraw = null;
+    if (r.line) { const p = el('div', 'loom'), t = el('p', 'loom__row loom__row--en', r.line); t.style.whiteSpace = 'normal'; t.style.textAlign = 'center'; p.append(t); out.append(p); }
+    left.append(el('h3', '', r.who), el('blockquote', '', r.heard));
+    if (r.why) left.append(el('p', r.good === undefined ? '' : `sign sign--${r.good ? 'good' : 'bad'}`, r.why));
+    right.append(el('h3', '', 'In Marathi'), inMr('p', '', r.mr));
+    heard.append(left, right); out.append(heard);
+    redraw?.();
+  }
+  box.append(ask, out);
+  return { box, draw };
+}
 
 let voice;
-const pickVoice = () => { const v = speechSynthesis.getVoices(); voice = ['en-IN', 'en-GB', 'en'].map((l) => v.find((x) => x.lang.replace('_', '-').startsWith(l))).find(Boolean); };
-if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+const findVoice = () => { const all = speechSynthesis.getVoices(); voice = ['en-IN', 'en-GB', 'en'].map((l) => all.find((v) => v.lang.replace('_', '-').startsWith(l))).find(Boolean); };
+const canSpeak = 'speechSynthesis' in window;
+if (canSpeak) { findVoice(); speechSynthesis.onvoiceschanged = findVoice; }
 const speak = (text) => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); if (voice) u.voice = voice; u.lang = voice?.lang ?? 'en-IN'; u.rate = 0.95; speechSynthesis.speak(u); };
 
-function drawThreads(box, pairs) {
-  box.querySelector('svg')?.remove();
-  const frame = box.getBoundingClientRect(), [top, low] = [...box.querySelectorAll('.threads__row')].map((r) => [...r.children].map((w) => w.getBoundingClientRect()));
-  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.setAttribute('aria-hidden', 'true');
-  for (const [m, e] of pairs) {
-    const a = top[m], b = low[e], x1 = a.left + a.width / 2 - frame.left, x2 = b.left + b.width / 2 - frame.left, y1 = a.bottom - frame.top + 2, y2 = b.top - frame.top - 2;
-    const path = document.createElementNS(svg.namespaceURI, 'path');
-    path.setAttribute('d', `M${x1} ${y1} C${x1} ${(y1 + y2) / 2} ${x2} ${(y1 + y2) / 2} ${x2} ${y2}`);
-    path.setAttribute('pathLength', '1'); svg.append(path);
+function rule([title, intro, rows]) {
+  const box = el('section', 'rule'), list = el('ul');
+  for (const [en, note, mr] of rows) {
+    const li = el('li'), left = el('p', 'en', en);
+    left.append(el('span', 'note', note));
+    li.append(left, inMr('p', '', mr));
+    if (canSpeak) { const b = button('Listen', 'hear', () => speak(en)); b.setAttribute('aria-label', `Listen: ${en}`); li.append(b); }
+    list.append(li);
   }
-  box.append(svg);
-}
-addEventListener('resize', () => { const box = page.querySelector('.threads'); if (box) { box.classList.remove('threads--first'); drawThreads(box, screens[at].link.pairs); } });
-
-function show(index) {
-  at = (index + screens.length) % screens.length;
-  const s = screens[at];
-  page.replaceChildren();
-
-  const progress = el('div', 'progress'), row = el('div', 'progress__row'), bar = el('div', 'progress__bar'), fill = el('div', 'progress__fill');
-  const group = screens.filter((x) => x.step === s.step);
-  row.append(el('span', '', group.length > 1 ? `${s.step}, ${group.indexOf(s) + 1} of ${group.length}` : s.step));
-  if (at) row.append(button('Back', 'link', () => show(at - 1)));
-  fill.style.width = `${(at / (screens.length - 1)) * 100}%`;
-  bar.append(fill); progress.append(row, bar); page.append(progress);
-
-  if (s.title) page.append(el('h1', '', s.title));
-  if (s.link) {
-    const box = el('div', 'threads threads--first'), top = el('div', 'threads__row threads__row--mr'), low = el('div', 'threads__row threads__row--en');
-    top.lang = 'mr'; s.link.mr.forEach((w) => top.append(el('span', '', w)));
-    s.link.en.forEach((w, i) => low.append(el('span', i === s.link.alone ? 'threads__alone' : '', w)));
-    box.append(top, el('div', 'threads__space'), low); page.append(box, el('p', '', s.linkNote)); drawThreads(box, s.link.pairs);
-  }
-  if (s.html) page.append(...html(s.html).filter((n) => n.nodeType === 1));
-  if (s.senses) {
-    const list = el('ul', 'senses');
-    for (const x of s.senses) { const li = el('li'), mr = el('p', 'mr', x.mr); mr.lang = 'mr'; li.append(el('p', 'example__en', x.en), el('p', '', x.note), mr, button('Listen', 'listen', () => speak(x.en))); list.append(li); }
-    page.append(list);
-  }
-  if (s.mistakes) {
-    const list = el('ul', 'mistakes');
-    for (const [wrong, right, why, mr] of s.mistakes) { const li = el('li'), w = el('p', 'example__en'), r = el('p', 'example__en'), m = el('p', 'mr', mr); m.lang = 'mr'; w.append(el('del', '', wrong)); r.append(el('ins', '', right)); li.append(w, r, el('p', '', why), m); list.append(li); }
-    page.append(list);
-  }
-  if (s.mr && !s.type) { const box = el('div', 'meaning'); box.lang = 'mr'; box.append(el('h2', '', 'मराठीत समजून घ्या'), el('p', '', s.mr)); page.append(box); }
-
-  if (s.type) question(s); else page.append(button(s.next ?? 'Continue', 'button', () => show(at + 1)));
-  scrollTo(0, 0);
-  if (index) (page.querySelector('input, textarea') ?? page).focus({ preventScroll: true });
+  box.append(el('h3', '', title), el('p', '', intro), list);
+  return box;
 }
 
-function question(s) {
-  const ask = el('div', 'ask');
-  ask.append(el('h2', '', s.ask));
-  if (s.quote) ask.append(el('p', 'quote', s.quote));
-  if (s.marathi) { const m = el('p', 'ask__sentence', s.marathi); m.lang = 'mr'; ask.append(m); }
-  const form = el('form', 'actions'), check = el('button', 'button', s.type === 'write' ? 'Compare with a model answer' : 'Check');
+const words = (label, diff, hide, tag) => { const p = el('p', 'words'); p.append(el('span', 'note', label + ' ')); diff.filter((d) => d.kind !== hide).forEach((d) => p.append(d.kind === 'same' ? d.text : el(tag, '', d.text), ' ')); return p; };
+
+function question(q) {
+  const box = el('section', 'ask');
+  box.append(el('h3', '', q.ask));
+  if (q.quote) box.append(q.quoteMr ? inMr('p', 'quote', q.quote) : el('p', 'quote', q.quote));
+  const answer = el('div', 'answer'); answer.setAttribute('role', 'status');
+  if (q.type === 'choose') {
+    const list = el('div', 'options');
+    q.options.forEach(([text, reason], i) => list.append(button(text, '', () => {
+      const right = i === q.correct;
+      [...list.children].forEach((b, k) => { b.disabled = true; if (k === q.correct) b.classList.add('is-right'); });
+      if (!right) list.children[i].classList.add('is-wrong');
+      answer.append(el('p', `sign sign--${right ? 'good' : 'bad'}`, right ? 'Correct' : 'Not quite'), el('p', '', reason));
+      if (!right) answer.append(el('p', '', `“${q.options[q.correct][0]}” ${q.options[q.correct][1]}`));
+    })));
+    box.append(list, answer);
+    return box;
+  }
+  const form = el('form', 'write'), long = q.type === 'write', input = el(long ? 'textarea' : 'input'), check = el('button', 'button', long ? 'Compare with a model answer' : 'Check');
+  input.setAttribute('aria-label', q.ask); input.setAttribute('autocorrect', 'off');
+  Object.assign(input, { autocapitalize: 'off', autocomplete: 'off', spellcheck: false, lang: 'en' });
   check.disabled = true;
-  let chosen = null, input;
-
-  if (s.type === 'choose') {
-    const box = el('div', 'options');
-    s.options.forEach(([text], i) => { const b = button(text, 'option', () => { chosen = i; check.disabled = false; [...box.children].forEach((c, k) => c.setAttribute('aria-pressed', k === i)); }); b.setAttribute('aria-pressed', 'false'); box.append(b); });
-    form.append(box);
-  } else {
-    input = el(s.type === 'write' ? 'textarea' : 'input', 'answer');
-    Object.assign(input, { autocapitalize: 'off', autocomplete: 'off', spellcheck: false, lang: 'en' });
-    input.setAttribute('aria-label', 'Your answer'); input.setAttribute('autocorrect', 'off');
-    input.oninput = () => { check.disabled = !input.value.trim(); };
-    form.append(input);
-  }
-  form.append(check);
-  page.append(ask, form);
-
+  input.oninput = () => { check.disabled = !input.value.trim(); };
+  form.append(input, check);
   form.onsubmit = (event) => {
     event.preventDefault();
     if (check.disabled) return;
-    check.remove();
-    const result = el('div', 'verdict'), next = button('Continue', 'button', () => show(at + 1)), actions = el('div', 'actions');
-    result.setAttribute('role', 'status');
-    actions.append(next);
-    if (s.type === 'write') {
-      input.readOnly = true; result.classList.add('verdict--good');
-      const list = el('ul', 'check'); s.checks.forEach((c) => list.append(el('li', '', c)));
-      result.append(el('h2', '', 'One good answer'), el('p', '', s.model), el('p', 'quiet', 'Now check your own:'), list);
-    } else {
-      const good = s.type === 'choose' ? chosen === s.correct : s.accepted.some((a) => tidy(a) === tidy(input.value));
-      result.classList.add(good ? 'verdict--good' : 'verdict--bad');
-      result.append(el('h2', '', good ? 'Correct' : 'Not quite'));
-      if (s.type === 'choose') {
-        form.querySelectorAll('.option').forEach((b) => { b.disabled = true; });
-        if (!good) result.append(el('p', '', s.options[chosen][1]), line('Better answer', [[s.options[s.correct][0]]]));
-        result.append(el('p', '', s.options[s.correct][1].replace(good ? /^$/ : /^Right\. /, '')));
-        if (s.mr) { const m = el('p', 'mr', s.mr); m.lang = 'mr'; result.append(m); }
-      } else {
-        input.readOnly = true;
-        if (!good) {
-          const best = s.accepted.map((a) => ({ a, c: compare(input.value, a) })).sort((x, y) => (y.c.shared * 2 - y.a.split(' ').length) - (x.c.shared * 2 - x.a.split(' ').length))[0];
-          result.append(line('Your answer', best.c.left), line('Correct answer', best.c.right));
-          const mine = button('Mine is also correct', 'button button--plain', () => { mine.textContent = 'The full app will save this'; mine.disabled = true; });
-          actions.append(mine);
-        }
-        result.append(el('p', '', s.why));
-      }
+    answer.replaceChildren();
+    if (long) {
+      const list = el('ul'); q.checks.forEach((c) => list.append(el('li', '', c)));
+      answer.append(el('h3', '', 'One good answer'), el('p', 'words', q.model), el('h3', '', 'Now check your own'), list);
+      return;
     }
-    page.append(result, actions);
-    next.focus({ preventScroll: true });
-    result.scrollIntoView({ block: 'nearest' });
+    const r = mark(q, input.value);
+    answer.append(el('p', `sign sign--${r.correct ? 'good' : 'bad'}`, r.correct ? 'Correct' : 'Not quite. Try again, or read why.'));
+    if (!r.correct) answer.append(words('You wrote:', r.diff, 'missing', 'del'), words('Better:', r.diff, 'extra', 'ins'));
+    answer.append(el('p', '', q.reason));
   };
+  box.append(form, answer);
+  return box;
 }
-show(0);
-Object.assign(window, { screens, show }); // for checking the preview
+
+function emailTask(page) {
+  const box = el('section', 'bench'), text = el('div', 'email'), foot = el('div', 'email__foot'), notes = el('div', 'answer');
+  notes.setAttribute('role', 'status');
+  const picks = [];
+  for (const part of page.email) {
+    if (typeof part === 'string') { text.append(part); continue; }
+    const s = el('select'); s.setAttribute('aria-label', `Gap ${part + 1}`);
+    ['?', 'a', 'an', 'the', '–'].forEach((v) => { const o = el('option', '', v === '–' ? 'no word' : v); o.value = v; s.append(o); });
+    s.onchange = () => { s.className = ''; check.disabled = picks.some((p) => p.value === '?'); };
+    picks.push(s); text.append(s);
+  }
+  const check = button('Check my edit', 'button', () => {
+    notes.replaceChildren();
+    const wrong = picks.map((p, i) => [p, page.gaps[i]]).filter(([p, [right]]) => { p.className = p.value === right ? 'is-right' : 'is-wrong'; return p.value !== right; });
+    notes.append(el('p', `sign sign--${wrong.length ? 'bad' : 'good'}`, wrong.length ? `${picks.length - wrong.length} of ${picks.length} right. Fix the red ones and check again.` : 'All correct. Meera has nothing to ask.'));
+    if (wrong.length) { const list = el('ul'); wrong.forEach(([, [, why]]) => list.append(el('li', '', why))); notes.append(list); }
+  });
+  check.disabled = true;
+  foot.append(check, notes); box.append(text, foot);
+  return box;
+}
+
+function show(id) {
+  const at = Math.max(0, pages.findIndex((p) => p.id === id)), page = pages[at];
+  main.replaceChildren(); redraw = null;
+  const h = el('h2');
+  if (page.titleMr) { const [before, after] = page.title.split(page.titleMr), mr = inMr('span', '', page.titleMr); h.append(before, mr, after); } else h.textContent = page.title;
+  main.append(h);
+  if (page.lead) main.append(el('p', 'lead', page.lead));
+  if (page.bench) { const b = bench(page.bench); main.append(b.box); b.draw(); }
+  if (page.saw) {
+    const pair = el('div', 'pair'), a = el('div'), b = el('div');
+    a.append(el('h3', '', 'What you just saw'), el('p', '', page.saw)); b.append(el('h3', '', 'The same idea in Marathi'), inMr('p', '', page.mr));
+    pair.append(a, b); main.append(pair);
+  }
+  if (page.rule) main.append(rule(page.rule));
+  if (page.email) main.append(emailTask(page));
+  if (page.story) { const s = el('div', 'story'); page.story.forEach((t) => s.append(el('p', '', t))); main.append(s); }
+  if (page.asideMr) { const a = el('div', 'aside'); a.append(inMr('h3', '', page.asideMr[0]), inMr('p', '', page.asideMr[1])); main.append(a); }
+  page.ask?.forEach((q) => main.append(question(q)));
+  const next = pages[at + 1], row = el('div', 'next');
+  row.append(button(next ? `Next: ${next.menu}` : 'Finish the preview', 'button', () => { done.add(page.id); if (next) location.hash = next.id; else finish(); }));
+  main.append(row);
+  drawMenu(page);
+}
+
+function finish() {
+  main.replaceChildren(el('h2', '', 'That’s Day 1'), el('p', 'lead', 'In the real app, anything you got wrong would come back tomorrow, then 3 days after that, and then 7 days later.'));
+  const row = el('div', 'next'); row.style.justifyContent = 'flex-start'; row.append(button('Go through it again', 'button', () => { done.clear(); if (location.hash === '#test') show('test'); else location.hash = 'test'; })); main.append(row);
+  drawMenu(); scrollTo(0, 0);
+}
+
+function drawMenu(page) {
+  nav.replaceChildren(el('h1', '', 'Roj English'), el('p', '', 'Day 1: a, an, the, or nothing?'));
+  let list;
+  for (const p of pages) {
+    if (p.group) { list = el('ol'); nav.append(el('h2', '', p.group), list); }
+    const li = el('li', done.has(p.id) ? 'is-done' : ''), a = el('a');
+    a.href = `#${p.id}`; if (p === page) a.setAttribute('aria-current', 'page');
+    a.append(el('i'), el('span', '', p.menu)); li.append(a); list.append(li);
+  }
+  $('b', menu).textContent = page ? page.menu : 'Finished';
+  nav.classList.remove('is-open'); menu.setAttribute('aria-expanded', 'false');
+}
+
+menu.onclick = () => menu.setAttribute('aria-expanded', nav.classList.toggle('is-open'));
+addEventListener('hashchange', () => { show(location.hash.slice(1)); scrollTo(0, 0); main.focus({ preventScroll: true }); });
+addEventListener('resize', () => redraw?.());
+show(location.hash.slice(1));
+document.fonts.ready.then(() => redraw?.());
+Object.assign(window, { pages });
 </script>
 </body>
 </html>
