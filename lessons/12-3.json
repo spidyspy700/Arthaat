@@ -1,0 +1,882 @@
+{
+ "id": "12-3",
+ "chapter": 12,
+ "title": "Disagreeing",
+ "titleMr": "असहमत होताना",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "carrom",
+  "lead": "Two people can disagree for an hour and go home friends. Two others can do it for a minute and not speak until Diwali. What did the first two say differently?",
+  "hook": {
+   "mr": "मला वाटतं, ते बरोबर नाही.",
+   "options": [
+    "I don’t think that’s right.",
+    "I don’t think so that is right."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मला",
+     "वाटतं",
+     "ते",
+     "बरोबर",
+     "नाही"
+    ],
+    "en": [
+     "I",
+     "don’t",
+     "think",
+     "that’s",
+     "right"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "मराठीत “नाही” शेवटी येतं. इंग्रजीत ते पुढे सरकून **“think”** च्या आधी बसतं. “Think so” मध्ये “so” म्हणजे **“तसं”**, म्हणून पुढे परत वाक्य नको."
+  },
+  "whole": {
+   "title": "No, but nobody minds",
+   "lead": "The plan: forty children, one small boat. Aisha is against it. Listen to how she gets there.",
+   "rows": [
+    {
+     "text": "That’s a lovely idea, and I can see why you like it.",
+     "note": "She finds the part that she agrees with."
+    },
+    {
+     "text": "I’m just not sure that a boat is safe with forty children.",
+     "note": "A doubt about the boat, not about Omkar.",
+     "lesson": "6-1"
+    },
+    {
+     "text": "It might rain, too.",
+     "note": "“Might” leaves room for him to answer.",
+     "lesson": "3-3"
+    },
+    {
+     "text": "Could we keep the boat for the teachers, and take the children by train?",
+     "note": "Another plan, as a question.",
+     "lesson": "11-3"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "point",
+    "mark": "I see your point",
+    "en": "Take their point first",
+    "mr": "आधी त्यांचा मुद्दा मान्य करा"
+   },
+   {
+    "idea": "think",
+    "mark": "don’t think",
+    "en": "“I don’t think” is softer than “I think it isn’t”",
+    "mr": "नकार पुढे घ्या"
+   }
+  ],
+  "build": {
+   "en": "I don’t think it’s a good idea to start at five, when half the guests are still at work.",
+   "mr": "मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही, तेव्हा अर्धे पाहुणे अजून कामावर असतात."
+  }
+ },
+ "ideas": [
+  {
+   "id": "point",
+   "menu": "Taking their point",
+   "title": "Take their point first",
+   "titleMr": "आधी त्यांचा मुद्दा मान्य करा",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "It’s cheap, but however it’s far.",
+     "right": "It’s cheap, but it’s far.",
+     "why": "From lesson 33: **one** joining word.",
+     "mr": "ते स्वस्त आहे, पण लांब आहे."
+    },
+    {
+     "wrong": "I’m not agreeing with that.",
+     "right": "I don’t agree with that.",
+     "why": "From lesson 6: it’s a state, so **no “-ing”**.",
+     "mr": "मी त्याच्याशी सहमत नाही."
+    },
+    {
+     "wrong": "Even I don’t like it.",
+     "right": "I don’t like it either.",
+     "why": "“Even I” means that you’re **the last person** they’d expect.",
+     "mr": "मलाही ते आवडत नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I see your point, but the hall is small.",
+     "mr": "तुझा मुद्दा कळतो, पण हॉल लहान आहे."
+    },
+    {
+     "en": "I see your point, but the hall is small for two hundred people.",
+     "add": "for two hundred people",
+     "note": "A fact is **harder to argue with** than a feeling.",
+     "mr": "तुझा मुद्दा कळतो, पण दोनशे लोकांसाठी हॉल लहान आहे."
+    },
+    {
+     "en": "I see your point, but the hall is small for two hundred people, so what about the school ground?",
+     "add": "so what about the school ground",
+     "note": "Don’t take a plan away without **giving one back**.",
+     "mr": "तुझा मुद्दा कळतो, पण दोनशे लोकांसाठी हॉल लहान आहे, तर शाळेचं मैदान कसं वाटतं?"
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Nikhil wants to paint the room black. You don’t. What do you say first?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Nobody paints rooms black.",
+       "reason": "You’ve **taken** everything away."
+      },
+      {
+       "text": "Black does look smart.",
+       "reason": "You’ve **given** him something. Now he’ll listen."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "किमतीबद्दल तुझं बरोबर आहे.",
+     "quoteMr": true,
+     "parts": [
+      "right",
+      "about",
+      "you’re",
+      "the price"
+     ],
+     "accepted": [
+      "You’re right about the price."
+     ],
+     "reason": "बरोबर, for a person, is **“you’re right”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "It’s a good plan, but however it’s late.",
+     "accepted": [
+      "It’s a good plan, but it’s late.",
+      "It’s a good plan. However, it’s late."
+     ],
+     "reason": "**One** joining word is enough."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मलाही ते पटत नाही.",
+     "quoteMr": true,
+     "accepted": [
+      "I don’t agree with it either.",
+      "I don’t agree with that either.",
+      "I do not agree with it either.",
+      "I do not agree with that either.",
+      "I don’t agree either.",
+      "I do not agree either.",
+      "I’m not convinced either.",
+      "I am not convinced either.",
+      "I don’t think so either.",
+      "I do not think so either."
+     ],
+     "reason": "-ही with a “not” is **“either”**, at the end."
+    }
+   ],
+   "model": {
+    "mr": "तुझा मुद्दा कळतो, पण हॉल लहान आहे.",
+    "en": "I see your point, but the hall is small.",
+    "notice": "You “see” a point in English. कळतो, not दिसतो."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तुझा मुद्दा",
+      "कळतो",
+      "पण",
+      "हॉल",
+      "लहान आहे"
+     ],
+     "en": [
+      "I see",
+      "your point",
+      "but",
+      "the hall",
+      "is small"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       4
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“पण” लगेच आलं, की समोरचा ऐकणं थांबवतो. आधी त्याचा **मुद्दा मान्य केला**, की तो तुमचा “पण” ऐकायला तयार होतो. आणि बोलणं **मुद्द्यावर ठेवा**, माणसावर नाही.",
+    "en": "Show that you’ve **heard** them before you answer: “I see your point”, “That’s true”, “You’re right about the price”. Then use **one joining word**, and talk about the hall, the date or the money. “You’re wrong” is about a person, and people **defend** themselves."
+   },
+   "takeaway": [
+    "I see your point, but.",
+    "आधी त्यांचं, मग आपलं."
+   ]
+  },
+  {
+   "id": "think",
+   "menu": "A softer no",
+   "title": "“I don’t think” is softer than “I think it isn’t”",
+   "titleMr": "नकार पुढे घ्या",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "I don’t think so he’ll come.",
+     "right": "I don’t think he’ll come.",
+     "why": "“So” already means **तसं**.",
+     "mr": "मला वाटतं, तो येणार नाही."
+    },
+    {
+     "wrong": "It might be not enough.",
+     "right": "It might not be enough.",
+     "why": "“Not” goes **right after “might”**.",
+     "mr": "ते कदाचित पुरणार नाही."
+    },
+    {
+     "wrong": "I think you’re not understanding.",
+     "right": "I don’t think I’ve explained it well.",
+     "why": "Blame **your words**, and they’ll listen again.",
+     "mr": "मला वाटतं, मी नीट समजावून सांगितलं नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I don’t think it’s a good idea.",
+     "mr": "मला वाटतं, ती चांगली कल्पना नाही."
+    },
+    {
+     "en": "I don’t think it’s a good idea to start at five.",
+     "add": "to start at five",
+     "note": "It’s **one part** of the plan, and not all of it.",
+     "mr": "मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही."
+    },
+    {
+     "en": "I don’t think it’s a good idea to start at five, when half the guests are still at work.",
+     "add": "when half the guests are still at work",
+     "note": "A picture does **the arguing** for you.",
+     "mr": "मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही, तेव्हा अर्धे पाहुणे अजून कामावर असतात."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "The curry has too much salt, and your friend is proud of it. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "It might be a bit salty.",
+       "reason": "He’ll **hear it**, and he’ll cook again."
+      },
+      {
+       "text": "It is really much too salty.",
+       "reason": "True, but now he’s **ordering pizza**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला वाटतं, आज पाऊस पडणार नाही.",
+     "quoteMr": true,
+     "parts": [
+      "it’ll",
+      "rain",
+      "think",
+      "I",
+      "don’t",
+      "today"
+     ],
+     "accepted": [
+      "I don’t think it’ll rain today."
+     ],
+     "reason": "The “not” moves forward, to **“think”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I don’t think so it’s expensive.",
+     "accepted": [
+      "I don’t think it’s expensive.",
+      "I do not think it’s expensive."
+     ],
+     "reason": "No **“so”** when the sentence goes on."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला वाटतं, हे पुरेसं नाही.",
+     "quoteMr": true,
+     "accepted": [
+      "I don’t think this is enough.",
+      "I don’t think it’s enough.",
+      "I don’t think it is enough.",
+      "I don’t think that’s enough.",
+      "I don’t think that is enough.",
+      "I do not think this is enough.",
+      "I do not think it’s enough.",
+      "I do not think it is enough.",
+      "I do not think that’s enough.",
+      "I do not think that is enough.",
+      "I don’t think this will be enough.",
+      "I do not think this will be enough."
+     ],
+     "reason": "नाही moves to **“don’t think”**."
+    }
+   ],
+   "model": {
+    "mr": "मला वाटतं, ती चांगली कल्पना नाही.",
+    "en": "I don’t think it’s a good idea.",
+    "notice": "The “not” has moved forward, next to **“think”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "वाटतं",
+      "ती",
+      "चांगली कल्पना",
+      "नाही"
+     ],
+     "en": [
+      "I",
+      "don’t",
+      "think",
+      "it’s",
+      "a good idea"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "**“I don’t think”** म्हटलं, की नकार आपल्या विचाराला लागतो, त्यांच्या कल्पनेला नाही. अजून हळुवार करायचं असेल, तर **“might”** आणि **“a bit”**: It might be a bit small.",
+    "en": "English likes to be careful with a no. “It’s bad” becomes “I don’t think it’s very good”, and “It’s too small” becomes **“It might be a bit small”**. The words are soft, but everyone **hears the no**."
+   },
+   "takeaway": [
+    "I don’t think it’s right. It might be a bit small.",
+    "नकार “think” ला लावा."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: whose turn is it?",
+  "title": "Whose turn is it?",
+  "art": "bubble",
+  "lead": "It’s Sunday. Tanvi, Sagar and Aaji are playing carrom.",
+  "story": [
+   "“I don’t think it’s your turn,” said Tanvi.",
+   "“I see your point,” said Sagar, “but I might have one more.”",
+   "“You’re right that you had one coming. I’m just not sure that you still do.”",
+   "“That’s a fair question. Could we go back to the moment when the cat walked across the board?”",
+   "They went back to the cat. They agreed about the cat. They thanked each other for listening, and they disagreed beautifully for a quarter of an hour. Neither of them raised a voice.",
+   "Under all this, there was a quiet sound. Tock. Tock. Tock.",
+   "“So it’s my turn after all,” said Sagar at last, and he looked down. There was nothing left on the board.",
+   "“I don’t think it is,” said Aaji. She was counting her coins. “But I did enjoy listening.”"
+  ],
+  "gloss": [
+   [
+    "had one coming",
+    "एक खेळी मिळायची होती"
+   ],
+   [
+    "Neither of them raised a voice",
+    "दोघांपैकी कोणीच आवाज चढवला नाही"
+   ],
+   [
+    "after all",
+    "शेवटी, म्हणजे तसंच"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What was the quiet sound?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The cat was on the board.",
+      "reason": "The cat had gone **long before**."
+     },
+     {
+      "text": "Aaji was playing her shots.",
+      "reason": "Tock, tock, tock, and **the board was empty**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "How did Tanvi and Sagar argue?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "politely, and for much too long",
+      "reason": "They even **thanked** each other."
+     },
+     {
+      "text": "loudly, and with angry words",
+      "reason": "**Neither** of them raised a voice."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "“I don’t think it is.” Why is that line so good?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It shows that she’s a little confused.",
+      "reason": "She has **counted** everything."
+     },
+     {
+      "text": "It’s as polite as theirs, and final.",
+      "reason": "The game is **over**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "तन्वी आणि सागर इतक्या **सभ्यपणे वाद** घालतात, की खेळायचंच विसरतात. आजी एकही शब्द न बोलता **सगळा बोर्ड साफ** करते, आणि शेवटी त्यांच्याच भाषेत म्हणते, मला नाही वाटत."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Which of these would help at a family meeting about a holiday?",
+  "list": [
+   {
+    "en": "it’s your turn",
+    "mr": "तुझी पाळी",
+    "pair": "पाळी is “turn”, and you “take” one.",
+    "place": "the lesson",
+    "seen": "your turn",
+    "example": "It’s your turn to cook."
+   },
+   {
+    "en": "a quarter of an hour",
+    "mr": "पाव तास",
+    "pair": "“Of an” can’t be left out.",
+    "place": "the lesson",
+    "seen": "for a quarter of an hour",
+    "example": "I waited for a quarter of an hour."
+   },
+   {
+    "en": "neither of them",
+    "mr": "दोघांपैकी कोणीच नाही",
+    "pair": "For two people. For more, “none of them”.",
+    "place": "the lesson",
+    "seen": "Neither of them raised a voice",
+    "example": "Neither of them can swim."
+   },
+   {
+    "en": "raise your voice",
+    "mr": "आवाज चढवणं",
+    "pair": "You raise it, and you lower it.",
+    "place": "the lesson",
+    "seen": "raised a voice",
+    "example": "He never raises his voice."
+   },
+   {
+    "en": "after all",
+    "mr": "शेवटी, अखेर",
+    "pair": "The end is different from what someone expected.",
+    "place": "the lesson",
+    "seen": "So it’s my turn after all",
+    "example": "It didn’t rain after all."
+   },
+   {
+    "en": "at last",
+    "mr": "एकदाचं, शेवटी",
+    "pair": "After a long wait. “At least” is कमीत कमी.",
+    "place": "the lesson",
+    "seen": "said Sagar at last",
+    "example": "The bus came at last."
+   },
+   {
+    "en": "nothing left",
+    "mr": "काही उरलं नाही",
+    "pair": "“Left” goes after the thing.",
+    "place": "the lesson",
+    "seen": "nothing left on the board",
+    "example": "There’s no milk left."
+   },
+   {
+    "en": "a fair question",
+    "mr": "रास्त प्रश्न",
+    "pair": "“Fair” is गोरा, योग्य and जत्रा. Here, it’s योग्य.",
+    "place": "the lesson",
+    "seen": "That’s a fair question",
+    "example": "It’s a fair price."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Neither of my two brothers don’t drive.",
+    "accepted": [
+     "Neither of my two brothers drives.",
+     "Neither of my two brothers drive."
+    ],
+    "reason": "“Neither” already carries **the no**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You waited an hour, and here’s the train! What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It’s here at last!",
+      "reason": "एकदाची is **“at last”**."
+     },
+     {
+      "text": "It’s here at least!",
+      "reason": "That’s कमीत कमी, and you sound **disappointed**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आता तुझी पाळी आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "It’s your turn now.",
+     "It is your turn now.",
+     "Now it’s your turn.",
+     "Now it is your turn.",
+     "It’s your turn.",
+     "It is your turn."
+    ],
+    "reason": "पाळी is **“turn”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "The other side",
+  "art": "paper",
+  "lead": "Find an opinion that you can’t stand. Now be so fair to it that its owner would sign your first sentence.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "A friend says that classes should start at seven in the morning. Disagree in four or five sentences.",
+    "model": [
+     "I see your point about seven o’clock. The roads are empty, and the afternoon is free. I just don’t think it would work for people who come by train from Karjat. They’d have to leave home at four, and they might sleep through the first class. What about eight?"
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "A colleague wants a meeting every morning. Disagree in four or five sentences.",
+    "model": [
+     "You’re right that we don’t talk enough, and a daily meeting would change that. I’m just not sure that we’d have something new to say each day. By Wednesday, it might be a bit empty. Could we try Mondays and Thursdays for a month, and then decide?"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "त्यांचं काय बरोबर आहे?",
+    "What are they right about?"
+   ],
+   [
+    "एक शंका, हळुवार.",
+    "One doubt, with “might” or “I don’t think”."
+   ],
+   [
+    "मग तुमचा पर्याय.",
+    "Your own plan, as a question."
+   ]
+  ],
+  "checks": [
+   "Would they say, “Yes, that’s what I meant”?",
+   "Did you argue with the plan, and not with the person?",
+   "Did you give them another plan?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Pineapple",
+  "art": "mic",
+  "lead": "Your best friend says that pineapple belongs on pizza. (Or that it doesn’t. Take the other side.) Disagree, and stay for dinner.",
+  "plan": [
+   [
+    "त्यांचं काय बरोबर?",
+    "Give them one thing."
+   ],
+   [
+    "तुमचं मत, आणि तोडगा.",
+    "Your view, and a way out."
+   ]
+  ],
+  "checks": [
+   "Did you say what’s right before you said what’s wrong?",
+   "Are you still invited?"
+  ],
+  "plain": [
+   "Soft and short",
+   "I see your point, but I don’t think fruit should be hot."
+  ],
+  "polished": [
+   "With a peace offer",
+   "You’re right that it’s sweet, and I do like sweet things. I just don’t think it goes with cheese. Shall we get two small ones?"
+  ],
+  "mr": "दोन्हींत आधी त्यांचं म्हणणं ऐकल्याचं कळतं. दुसऱ्यात शेवटी तोडगाही आहे, म्हणून वाद संपतो आणि जेवण सुरू होतं."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I don’t think so she’s at home.",
+   "accepted": [
+    "I don’t think she’s at home.",
+    "I do not think she’s at home."
+   ],
+   "reason": "No **“so”** when the sentence goes on."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Your boss’s plan has one big hole in it. How do you begin?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I like the start of it.",
+     "reason": "One **true** good thing, and then the hole."
+    },
+    {
+     "text": "I found a big hole.",
+     "reason": "You may be right, but nobody’s **listening** yet."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला वाटतं, तो चुकलेला नाही.",
+   "quoteMr": true,
+   "accepted": [
+    "I don’t think he’s wrong.",
+    "I don’t think he is wrong.",
+    "I do not think he’s wrong.",
+    "I do not think he is wrong.",
+    "I don’t think he was wrong.",
+    "I do not think he was wrong.",
+    "I don’t think he’s made a mistake.",
+    "I don’t think he has made a mistake.",
+    "I do not think he’s made a mistake.",
+    "I do not think he has made a mistake.",
+    "I don’t think he made a mistake.",
+    "I do not think he made a mistake."
+   ],
+   "reason": "नाही moves to **“don’t think”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I will not able to join the call.",
+   "accepted": [
+    "I will not be able to join the call.",
+    "I won’t be able to join the call."
+   ],
+   "reason": "From lesson 55: “able” needs its **“be”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तुम्हाला यादी बघायला जमलं का?",
+   "quoteMr": true,
+   "parts": [
+    "to look at",
+    "had",
+    "a chance",
+    "the list",
+    "have you"
+   ],
+   "accepted": [
+    "Have you had a chance to look at the list?"
+   ],
+   "reason": "From lesson 54: no blame, only **“a chance”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "point",
+    "ask": "What comes before your “but”?",
+    "answer": "Something they’re right about: I see your point.",
+    "mr": "आधी त्यांचं, मग आपलं."
+   },
+   {
+    "id": "r2",
+    "idea": "think",
+    "ask": "Where does the “not” go in मला वाटतं, ते बरोबर नाही?",
+    "answer": "Next to “think”: I don’t think it’s right.",
+    "mr": "नकार “think” ला."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say पाव तास, and दोघांपैकी कोणीच नाही?",
+    "answer": "A quarter of an hour, and neither of them.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "It might be not open today.",
+    "accepted": [
+     "It might not be open today."
+    ],
+    "reason": "“Not” goes **right after “might”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला वाटतं, त्याला ते आवडणार नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "I don’t think he’ll like it.",
+     "I don’t think he’ll like that.",
+     "I don’t think he will like it.",
+     "I don’t think he will like that.",
+     "I do not think he’ll like it.",
+     "I do not think he’ll like that.",
+     "I do not think he will like it.",
+     "I do not think he will like that.",
+     "I don’t think he would like it.",
+     "I don’t think he would like that.",
+     "I do not think he would like it.",
+     "I do not think he would like that."
+    ],
+    "reason": "नाही moves to **“don’t think”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "A friend says, “I don’t enjoy horror films.” Neither do you. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Even I don’t enjoy them.",
+      "reason": "It says that you’re **the last person** to feel that way."
+     },
+     {
+      "text": "I don’t enjoy them either.",
+      "reason": "-ही with a “not” is **“either”**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तुझा मुद्दा कळतो, पण उशीर झालाय.",
+    "quoteMr": true,
+    "parts": [
+     "it’s",
+     "but",
+     "I",
+     "late",
+     "your point",
+     "see"
+    ],
+    "accepted": [
+     "I see your point, but it’s late."
+    ],
+    "reason": "You **“see”** a point, and then you add yours."
+   }
+  ]
+ }
+}

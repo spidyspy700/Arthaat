@@ -1,0 +1,924 @@
+{
+ "id": "12-2",
+ "chapter": 12,
+ "title": "Refusing and giving bad news",
+ "titleMr": "नाही म्हणताना",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "sweets",
+  "lead": "There are two laddoos on your plate, and six inside you. “One more,” says the kindest person in the house. How do you say no to someone you love?",
+  "hook": {
+   "mr": "मला यायला आवडलं असतं, पण जमणार नाही.",
+   "options": [
+    "I’d love to come, but I can’t.",
+    "I’d love to come, but I can’t able to."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मला",
+     "यायला आवडलं असतं",
+     "पण",
+     "जमणार नाही"
+    ],
+    "en": [
+     "I’d",
+     "love to come",
+     "but",
+     "I can’t"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      "key"
+     ],
+     [
+      3,
+      3
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "आधी आपुलकी, मग नकार, आणि दोन्ही जोडणारा **“but”**. “Can’t” मध्ये जमणं आलंच, म्हणून **“able to”** परत नको."
+  },
+  "whole": {
+   "title": "A no that keeps a friend",
+   "lead": "Isha has been asked to judge a cooking competition. Is Rohan going to be hurt?",
+   "rows": [
+    {
+     "text": "Dear Rohan, Thank you for asking me to judge the cooking competition.",
+     "note": "Start with thanks.",
+     "lesson": "7-1"
+    },
+    {
+     "text": "I’d love to, but I’m afraid I can’t this year.",
+     "note": "The no comes early, and it’s clear.",
+     "lesson": "11-1"
+    },
+    {
+     "text": "My exams begin that morning.",
+     "note": "One true reason. One is enough."
+    },
+    {
+     "text": "What I can do is taste anything that you cook after the twentieth.",
+     "note": "From “I can’t” to “I can”.",
+     "lesson": "9-1"
+    },
+    {
+     "text": "My brother has judged before, and he’d be delighted to be asked.",
+     "note": "She leaves him with an answer.",
+     "lesson": "7-1"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "no",
+    "mark": "I’d love to, but",
+    "en": "Warm first, and then a clear no",
+    "mr": "आधी आपुलकी, मग स्पष्ट नाही"
+   },
+   {
+    "idea": "news",
+    "mark": "has been cancelled",
+    "en": "Bad news: early, clear, and what happens next",
+    "mr": "वाईट बातमी: लवकर, स्पष्ट, आणि पुढे काय"
+   }
+  ],
+  "build": {
+   "en": "The trip has been cancelled because of the rain, but you’ll have your money back by Monday.",
+   "mr": "पावसामुळे सहल रद्द झालीये, पण तुम्हाला सोमवारपर्यंत पैसे परत मिळतील."
+  }
+ },
+ "ideas": [
+  {
+   "id": "no",
+   "menu": "A warm, clear no",
+   "title": "Warm first, and then a clear no",
+   "titleMr": "आधी आपुलकी, मग स्पष्ट नाही",
+   "art": "cake",
+   "avoid": [
+    {
+     "wrong": "I will not able to come.",
+     "right": "I won’t be able to come.",
+     "why": "“Able” needs its **“be”**.",
+     "mr": "मला यायला जमणार नाही."
+    },
+    {
+     "wrong": "I’d love helping, but I’m working.",
+     "right": "I’d love to help, but I’m working.",
+     "why": "After “I’d love”, it’s **“to help”**.",
+     "mr": "मला मदत करायला आवडलं असतं, पण मी कामात आहे."
+    },
+    {
+     "wrong": "I’ll try my best to come.",
+     "right": "I’m sorry, I can’t come.",
+     "why": "If you already know, say so. “Try” means that they’ll **keep a chair** for you.",
+     "mr": "माफ कर, मला यायला जमणार नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’d love to, but I can’t this week.",
+     "mr": "मला आवडलं असतं, पण या आठवड्यात जमणार नाही."
+    },
+    {
+     "en": "I’d love to, but I can’t this week, because my parents are here.",
+     "add": "because my parents are here",
+     "note": "**One** reason, and it’s true.",
+     "mr": "मला आवडलं असतं, पण या आठवड्यात जमणार नाही, कारण माझे आई-बाबा आलेत."
+    },
+    {
+     "en": "I’d love to, but I can’t this week, because my parents are here, so how about next Friday?",
+     "add": "so how about next Friday",
+     "note": "A new day proves that you **meant** the first part.",
+     "mr": "मला आवडलं असतं, पण या आठवड्यात जमणार नाही, कारण माझे आई-बाबा आलेत, तर पुढच्या शुक्रवारी चालेल का?"
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "A friend asks you to a play on the night of your exam. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’d love to, but I’ve got an exam.",
+       "reason": "It’s warm, and it’s **a clear no**."
+      },
+      {
+       "text": "I’ll see, but I may not possibly come.",
+       "reason": "He’ll **buy the ticket**, and then wonder."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "या वेळी मला यायला जमणार नाही.",
+     "quoteMr": true,
+     "parts": [
+      "this time",
+      "won’t",
+      "I",
+      "be able to",
+      "come"
+     ],
+     "accepted": [
+      "I won’t be able to come this time."
+     ],
+     "reason": "जमणार नाही is **“won’t be able to”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I’d love joining you, but I’m away.",
+     "accepted": [
+      "I’d love to join you, but I’m away."
+     ],
+     "reason": "After “I’d love”, it’s **“to join”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला मदत करायला आवडलं असतं, पण मी बाहेरगावी आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "I’d love to help, but I’m away.",
+      "I’d love to help, but I’m out of town.",
+      "I’d love to help, but I’m not in town.",
+      "I’d love to help, but I am away.",
+      "I’d love to help, but I am out of town.",
+      "I’d love to help, but I am not in town.",
+      "I would love to help, but I’m away.",
+      "I would love to help, but I’m out of town.",
+      "I would love to help, but I’m not in town.",
+      "I would love to help, but I am away.",
+      "I would love to help, but I am out of town.",
+      "I would love to help, but I am not in town.",
+      "I’d have loved to help, but I’m away.",
+      "I’d have loved to help, but I’m out of town.",
+      "I’d have loved to help, but I’m not in town.",
+      "I’d have loved to help, but I am away.",
+      "I’d have loved to help, but I am out of town.",
+      "I’d have loved to help, but I am not in town.",
+      "I would have loved to help, but I’m away.",
+      "I would have loved to help, but I’m out of town.",
+      "I would have loved to help, but I’m not in town.",
+      "I would have loved to help, but I am away.",
+      "I would have loved to help, but I am out of town.",
+      "I would have loved to help, but I am not in town.",
+      "I’d love to help you, but I’m away.",
+      "I’d love to help you, but I’m out of town.",
+      "I’d love to help you, but I’m not in town.",
+      "I’d love to help you, but I am away.",
+      "I’d love to help you, but I am out of town.",
+      "I’d love to help you, but I am not in town.",
+      "I would love to help you, but I’m away.",
+      "I would love to help you, but I’m out of town.",
+      "I would love to help you, but I’m not in town.",
+      "I would love to help you, but I am away.",
+      "I would love to help you, but I am out of town.",
+      "I would love to help you, but I am not in town.",
+      "I’d like to help, but I’m away.",
+      "I’d like to help, but I’m out of town.",
+      "I’d like to help, but I’m not in town.",
+      "I’d like to help, but I am away.",
+      "I’d like to help, but I am out of town.",
+      "I’d like to help, but I am not in town.",
+      "I would like to help, but I’m away.",
+      "I would like to help, but I’m out of town.",
+      "I would like to help, but I’m not in town.",
+      "I would like to help, but I am away.",
+      "I would like to help, but I am out of town.",
+      "I would like to help, but I am not in town."
+     ],
+     "reason": "आवडलं असतं is **“I’d love to”**."
+    }
+   ],
+   "model": {
+    "mr": "मला आवडलं असतं, पण या आठवड्यात जमणार नाही.",
+    "en": "I’d love to, but I can’t this week.",
+    "notice": "It’s **a real no**, and nobody is hurt."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "आवडलं असतं",
+      "पण",
+      "या आठवड्यात",
+      "जमणार नाही"
+     ],
+     "en": [
+      "I’d",
+      "love to",
+      "but",
+      "I can’t",
+      "this week"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "आपण “बघतो”, “पुढच्या वेळी नक्की” म्हणतो, आणि घरच्यांना त्यातला **नकार कळतो**. इंग्रजीत “I’ll try” म्हटलं, तर ते **खरंच वाट बघतात**. म्हणून आधी आपुलकी, आणि मग स्पष्ट “I can’t”.",
+    "en": "**Three steps**: something warm, a clear no, and one thing that you **can** do. One honest reason is enough. Five reasons sound like a story, and people start to look for the hole in it."
+   },
+   "takeaway": [
+    "I’d love to, but I can’t. What I can do is this.",
+    "आपुलकी, नकार, पर्याय."
+   ]
+  },
+  {
+   "id": "news",
+   "menu": "Giving bad news",
+   "title": "Bad news: early, clear, and what happens next",
+   "titleMr": "वाईट बातमी: लवकर, स्पष्ट, आणि पुढे काय",
+   "art": "envelope",
+   "avoid": [
+    {
+     "wrong": "The show got cancel.",
+     "right": "The show has been cancelled.",
+     "why": "From lesson 30: **“been”**, and the third form.",
+     "mr": "कार्यक्रम रद्द झालाय."
+    },
+    {
+     "wrong": "I’m afraid to say you’re not selected.",
+     "right": "I’m afraid you haven’t been selected.",
+     "why": "“Afraid to say” means that you’re **scared** of saying it.",
+     "mr": "सांगायला वाईट वाटतं, पण तुमची निवड झालेली नाही."
+    },
+    {
+     "wrong": "Mistakes were made with your bill.",
+     "right": "I made a mistake with your bill.",
+     "why": "Everyone can see **who’s hiding**.",
+     "mr": "तुमच्या बिलात माझ्याकडून चूक झाली.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The trip has been cancelled.",
+     "mr": "सहल रद्द झालीये."
+    },
+    {
+     "en": "The trip has been cancelled because of the rain.",
+     "add": "because of the rain",
+     "note": "The reason, in **four words**.",
+     "mr": "पावसामुळे सहल रद्द झालीये."
+    },
+    {
+     "en": "The trip has been cancelled because of the rain, but you’ll have your money back by Monday.",
+     "add": "but you’ll have your money back by Monday",
+     "note": "Now they can **stop worrying**.",
+     "mr": "पावसामुळे सहल रद्द झालीये, पण तुम्हाला सोमवारपर्यंत पैसे परत मिळतील."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You’ve broken your aunt’s favourite cup. How do you tell her?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’m so sorry. I’ve broken your cup.",
+       "reason": "It was you, so it begins with **“I”**."
+      },
+      {
+       "text": "I’m afraid your favourite cup has been broken.",
+       "reason": "By whom? She’ll **ask**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "कार्यक्रम पुढच्या आठवड्यात होणार आहे.",
+     "quoteMr": true,
+     "parts": [
+      "moved",
+      "has been",
+      "next week",
+      "to",
+      "the show"
+     ],
+     "accepted": [
+      "The show has been moved to next week."
+     ],
+     "reason": "The show is **moved**, and nobody is blamed."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The meeting has cancelled.",
+     "accepted": [
+      "The meeting has been cancelled.",
+      "The meeting was cancelled.",
+      "The meeting is cancelled."
+     ],
+     "reason": "A meeting can’t cancel **anything**: “has been cancelled”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "माझ्याकडून चूक झाली.",
+     "quoteMr": true,
+     "accepted": [
+      "I made a mistake.",
+      "I’ve made a mistake.",
+      "I have made a mistake.",
+      "It was my mistake.",
+      "That’s my mistake.",
+      "It’s my mistake.",
+      "It was my fault."
+     ],
+     "reason": "Your own mistake begins with **“I”**, or “my”."
+    }
+   ],
+   "model": {
+    "mr": "सहल रद्द झालीये.",
+    "en": "The trip has been cancelled.",
+    "notice": "Nobody is blamed, because **nobody is named**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "सहल",
+      "रद्द",
+      "झालीये"
+     ],
+     "en": [
+      "The trip",
+      "has been",
+      "cancelled"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत “रद्द झाली” म्हणतो, “मी रद्द केली” नाही. इंग्रजीत तेच काम **“has been cancelled”** करतं. पण चूक आपली असेल, तर लपू नका: **“I made a mistake.”**",
+    "en": "Say it in **the first or second line**. “I’m afraid” makes the landing soft, and **what happens next** is what they’ll ask. If it was your own doing, begin with “I”."
+   },
+   "takeaway": [
+    "It has been cancelled. But: I made a mistake.",
+    "कोणाची चूक नाही: has been. आपली चूक: I."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the seventh laddoo",
+  "title": "The seventh laddoo",
+  "art": "cake",
+  "lead": "Nikhil has come to see Rohan. First, he has to get past Rohan’s Aaji.",
+  "story": [
+   "“Another laddoo?” said Aaji.",
+   "Nobody could get past Rohan’s Aaji without eating. But Nikhil had learnt how to refuse politely. “I’d love to, but I can’t,” he said.",
+   "“He’d love to!” said Aaji, who had stopped listening at the “but”. She put two more on his plate.",
+   "Nikhil ate them. Then he tried the other way. He put on a sad face and lowered his voice. “I’m afraid my stomach has been filled.”",
+   "“By whom?” asked Aaji sharply. “Not by me. You’ve only had six.”",
+   "It took Rohan ten minutes to rescue him. At the door, Aaji held out a steel box. “For the journey,” she said.",
+   "“Aaji, he lives across the road,” said Rohan.",
+   "Aaji looked at the road, and then at the box. “Then he’d better walk slowly,” she said."
+  ],
+  "gloss": [
+   [
+    "asked Aaji sharply",
+    "आजीने तडक विचारलं"
+   ],
+   [
+    "to rescue him",
+    "त्याची सुटका करायला"
+   ],
+   [
+    "he’d better walk slowly",
+    "त्याने हळूच चाललेलं बरं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why did the first refusal fail?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Nikhil forgot to be polite.",
+      "reason": "“I’d love to” is **very** polite."
+     },
+     {
+      "text": "Aaji only heard the warm half.",
+      "reason": "She stopped **at the “but”**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "“By whom?” Why does she ask that?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She has forgotten what he ate.",
+      "reason": "She has **counted**: six."
+     },
+     {
+      "text": "His sentence doesn’t say who did it.",
+      "reason": "“Has been filled” **hides** the person, and Aaji notices."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why should Nikhil walk slowly?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "He needs time to eat the box.",
+      "reason": "The road is short, and **the box is full**."
+     },
+     {
+      "text": "He may fall on the stairs.",
+      "reason": "It isn’t about **safety**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "निखिल दोन्ही सभ्य वाक्यं वापरतो, आणि आजी दोन्हींवर मात करते. “But” नंतरचं तिला **ऐकूच येत नाही**, आणि “has been filled” म्हटल्यावर विचारते, **कोणी भरलं**? मी तर नाही, फक्त सहाच दिलेत!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Which of these could you use at a wedding with four kinds of dessert?",
+  "list": [
+   {
+    "en": "get past someone",
+    "mr": "कोणाला ओलांडून पुढे जाणं",
+    "pair": "For a guard, a dog or a grandmother.",
+    "place": "the lesson",
+    "seen": "get past Rohan’s Aaji",
+    "example": "Nobody gets past our watchman."
+   },
+   {
+    "en": "put on a sad face",
+    "mr": "चेहरा पाडणं, मुद्दाम",
+    "pair": "You “put on” a face as you put on a coat: by choice.",
+    "place": "the lesson",
+    "seen": "put on a sad face",
+    "example": "The dog put on a sad face, and got the biscuit."
+   },
+   {
+    "en": "by whom",
+    "mr": "कोणाकडून? कोणी?",
+    "pair": "Formal, and a little sharp. In a chat: “Who by?”",
+    "place": "the lesson",
+    "seen": "By whom",
+    "example": "It was painted. By whom?"
+   },
+   {
+    "en": "it took him ten minutes to",
+    "mr": "-ला दहा मिनिटं लागली",
+    "pair": "The time comes first, and then “to”.",
+    "place": "the lesson",
+    "seen": "It took Rohan ten minutes to rescue him",
+    "example": "It took me an hour to find the shop."
+   },
+   {
+    "en": "hold something out",
+    "mr": "समोर धरणं",
+    "pair": "You offer it, with your hand stretched.",
+    "place": "the lesson",
+    "seen": "held out a steel box",
+    "example": "He held out his hand."
+   },
+   {
+    "en": "across the road",
+    "mr": "रस्त्याच्या पलीकडे",
+    "pair": "“Opposite” needs no “of”: opposite the bank.",
+    "place": "the lesson",
+    "seen": "across the road",
+    "example": "There’s a chemist across the road."
+   },
+   {
+    "en": "you’d better",
+    "mr": "-लेलं बरं",
+    "pair": "“You’d” is “you had”, and then the short form.",
+    "place": "the lesson",
+    "seen": "he’d better walk slowly",
+    "example": "You’d better take an umbrella."
+   },
+   {
+    "en": "for the journey",
+    "mr": "प्रवासासाठी",
+    "pair": "“Journey” is the travelling, and “trip” is going and coming back.",
+    "place": "the lesson",
+    "seen": "For the journey",
+    "example": "I packed some fruit for the journey."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "You’d better to ask first.",
+    "accepted": [
+     "You’d better ask first.",
+     "You had better ask first."
+    ],
+    "reason": "After “you’d better”, **the short form**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You tried to leave the party, but your uncle was at the door. What happened?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I couldn’t get past him.",
+      "reason": "पुढे जाणं is **“get past”**."
+     },
+     {
+      "text": "I couldn’t get through of him.",
+      "reason": "That would need **a drill**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला ते शोधायला एक तास लागला.",
+    "quoteMr": true,
+    "accepted": [
+     "It took me an hour to find it.",
+     "It took me an hour to find that.",
+     "It took me one hour to find it.",
+     "It took me one hour to find that.",
+     "It took an hour to find it.",
+     "It took an hour to find that.",
+     "It took one hour to find it.",
+     "It took one hour to find that.",
+     "I took an hour to find it.",
+     "I took an hour to find that.",
+     "I took one hour to find it.",
+     "I took one hour to find that."
+    ],
+    "reason": "लागला, for time, is **“it took”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Two noes",
+  "art": "envelope",
+  "lead": "Think of an invitation you never answered. You can still save it.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "A friend has asked you to join a trip that you can’t join. Say no in three or four sentences, and offer something.",
+    "model": [
+     "Thank you for asking me to come to Harihareshwar! I’d love to, but I can’t, because my cousin is getting married that weekend. What I can do is help you to plan the food on Thursday. Please take a photo of the sea, and write my name in the sand."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "You have to tell a customer that something will be late. Give the news in three or four sentences, and say what happens next.",
+    "model": [
+     "I’m afraid your order has been delayed by two days. The road from Nashik is closed, so our van is waiting on the other side. It will reach you on Thursday morning, and I’ll ring you when it leaves. I’m sorry about this, and we won’t charge you for delivery."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी आभार किंवा आपुलकी.",
+    "Begin with something warm."
+   ],
+   [
+    "नकार किंवा बातमी, लवकर.",
+    "The no, or the news, in the first two lines."
+   ],
+   [
+    "पुढे काय?",
+    "What you can do, or what happens next."
+   ]
+  ],
+  "checks": [
+   "Could they misunderstand your no?",
+   "Is there only one reason?",
+   "Do they know what happens next?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Your uncle’s plan",
+  "art": "mic",
+  "lead": "Your uncle wants you to dance at his daughter’s wedding, on a stage, alone. You’d rather eat the chairs. Say no, warmly.",
+  "plan": [
+   [
+    "आधी आभार.",
+    "One warm line."
+   ],
+   [
+    "स्पष्ट नाही, आणि एक पर्याय.",
+    "A clear no, and one offer."
+   ]
+  ],
+  "checks": [
+   "Would your uncle know that it’s a no?",
+   "Did you leave him smiling?"
+  ],
+  "plain": [
+   "Warm and clear",
+   "I’d love to do something, but I can’t dance alone, Kaka. I’d forget how to walk."
+  ],
+  "polished": [
+   "With an offer",
+   "Thank you for thinking of me, Kaka. I can’t dance alone, but what I can do is get ten cousins on the stage and hide in the middle."
+  ],
+  "mr": "पहिल्यात आपुलकी आणि स्पष्ट नकार आहे. दुसऱ्यात एक पर्याय येतो, म्हणून काकांनाही नाही म्हणता येत नाही."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I won’t able to finish it today.",
+   "accepted": [
+    "I won’t be able to finish it today.",
+    "I will not be able to finish it today."
+   ],
+   "reason": "“Able” needs its **“be”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You sent a parcel to the wrong house. What do you write?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I sent it to the wrong house.",
+     "reason": "It was you, so **“I”**."
+    },
+    {
+     "text": "It was sent to the wrong house.",
+     "reason": "True, but it sounds like **hiding**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "फ्लाइट रद्द झालीये.",
+   "quoteMr": true,
+   "accepted": [
+    "The flight has been cancelled.",
+    "The flight was cancelled.",
+    "The flight’s been cancelled.",
+    "The flight is cancelled.",
+    "Our flight has been cancelled.",
+    "My flight has been cancelled.",
+    "Our flight was cancelled.",
+    "My flight was cancelled."
+   ],
+   "reason": "रद्द झालीये is **“has been cancelled”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Please remember me to lock the door.",
+   "accepted": [
+    "Please remind me to lock the door."
+   ],
+   "reason": "From lesson 54: someone does it for you, so **“remind”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मला ते आज खरंच हवंय.",
+   "quoteMr": true,
+   "parts": [
+    "need",
+    "today",
+    "it",
+    "do",
+    "I"
+   ],
+   "accepted": [
+    "I do need it today."
+   ],
+   "reason": "From lesson 54: खरंच is **“do”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "no",
+    "ask": "What are the three steps of a kind refusal?",
+    "answer": "Something warm, a clear no, and what you can do.",
+    "mr": "आपुलकी, नकार, पर्याय."
+   },
+   {
+    "id": "r2",
+    "idea": "news",
+    "ask": "When do you say “It has been cancelled”, and when do you say “I made a mistake”?",
+    "answer": "The first when nobody is to blame, and the second when it was you.",
+    "mr": "आपली चूक: सुरुवात “I” ने."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say समोर धरणं, and रस्त्याच्या पलीकडे?",
+    "answer": "Hold something out, and across the road.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "The date has changed to Friday by the office.",
+    "accepted": [
+     "The date has been changed to Friday by the office.",
+     "The date was changed to Friday by the office.",
+     "The office has changed the date to Friday.",
+     "The office changed the date to Friday."
+    ],
+    "reason": "The office did it, so **“has been changed”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला यायला आवडेल, पण मी आजारी आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "I’d love to come, but I’m ill.",
+     "I’d love to come, but I’m sick.",
+     "I’d love to come, but I’m not well.",
+     "I’d love to come, but I’m unwell.",
+     "I’d love to come, but I am ill.",
+     "I’d love to come, but I am sick.",
+     "I’d love to come, but I am not well.",
+     "I’d love to come, but I am unwell.",
+     "I would love to come, but I’m ill.",
+     "I would love to come, but I’m sick.",
+     "I would love to come, but I’m not well.",
+     "I would love to come, but I’m unwell.",
+     "I would love to come, but I am ill.",
+     "I would love to come, but I am sick.",
+     "I would love to come, but I am not well.",
+     "I would love to come, but I am unwell.",
+     "I’d like to come, but I’m ill.",
+     "I’d like to come, but I’m sick.",
+     "I’d like to come, but I’m not well.",
+     "I’d like to come, but I’m unwell.",
+     "I’d like to come, but I am ill.",
+     "I’d like to come, but I am sick.",
+     "I’d like to come, but I am not well.",
+     "I’d like to come, but I am unwell.",
+     "I would like to come, but I’m ill.",
+     "I would like to come, but I’m sick.",
+     "I would like to come, but I’m not well.",
+     "I would like to come, but I’m unwell.",
+     "I would like to come, but I am ill.",
+     "I would like to come, but I am sick.",
+     "I would like to come, but I am not well.",
+     "I would like to come, but I am unwell."
+    ],
+    "reason": "आवडेल is **“I’d love to”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You already know that you can’t go. What do you tell them?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I’m sorry, but I can’t come.",
+      "reason": "They can **give your chair** to someone."
+     },
+     {
+      "text": "I’ll try my best to come.",
+      "reason": "They’ll **wait** for you."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तू आता निघालेलं बरं.",
+    "quoteMr": true,
+    "parts": [
+     "now",
+     "you’d",
+     "leave",
+     "better"
+    ],
+    "accepted": [
+     "You’d better leave now."
+    ],
+    "reason": "-लेलं बरं is **“you’d better”**."
+   }
+  ]
+ }
+}

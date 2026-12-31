@@ -1,0 +1,924 @@
+{
+ "id": "12-1",
+ "chapter": 12,
+ "title": "Asking and reminding",
+ "titleMr": "आठवण करून देताना",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "neighbours",
+  "lead": "Your ladder went next door in March. It’s June now. How do you ask for it back, and still get asked in for tea?",
+  "hook": {
+   "mr": "तुला ते बघायला वेळ मिळाला का?",
+   "options": [
+    "Did you got the time to see it?",
+    "Have you had a chance to look at it?"
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "तुला",
+     "ते",
+     "बघायला",
+     "वेळ मिळाला का"
+    ],
+    "en": [
+     "Have you had",
+     "a chance",
+     "to look",
+     "at it"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "“वेळ मिळाला का” मध्ये आरोप नाही, **काळजी आहे**. इंग्रजीत तोच सूर **“a chance to”** मध्ये आहे."
+  },
+  "whole": {
+   "title": "A third reminder, and still polite",
+   "lead": "Meera’s wedding cards are late. She’s cross, but would you know it?",
+   "rows": [
+    {
+     "text": "Hi Mr Shah, I’m writing about my wedding cards.",
+     "note": "The subject first, and no blame.",
+     "lesson": "10-1"
+    },
+    {
+     "text": "Have you had a chance to print the corrected one?",
+     "note": "It asks about his time, not about his mistake.",
+     "lesson": "2-3"
+    },
+    {
+     "text": "I know that this is a busy month for you.",
+     "note": "She sees his side."
+    },
+    {
+     "text": "But I do need them by Friday, because my grandmother writes every address by hand.",
+     "note": "Now she’s firm, and there’s a reason.",
+     "lesson": "9-1"
+    },
+    {
+     "text": "If Friday is difficult, could you tell me today?",
+     "note": "An easy way to answer.",
+     "lesson": "8-3"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "chance",
+    "mark": "had a chance",
+    "en": "A reminder with no blame in it",
+    "mr": "आरोप नसलेली आठवण"
+   },
+   {
+    "idea": "firm",
+    "mark": "do need",
+    "en": "“I do need it”: firm and still polite",
+    "mr": "ठाम, पण गोड"
+   }
+  ],
+  "build": {
+   "en": "I do need them by Friday, because the post is slow this month, so please ring me if there’s a problem.",
+   "mr": "मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे, म्हणून काही अडचण असेल तर मला फोन करा."
+  }
+ },
+ "ideas": [
+  {
+   "id": "chance",
+   "menu": "A gentle reminder",
+   "title": "A reminder with no blame in it",
+   "titleMr": "आरोप नसलेली आठवण",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "Please remember me to buy milk.",
+     "right": "Please remind me to buy milk.",
+     "why": "Someone else does it for you: **remind**.",
+     "mr": "मला दूध आणायची आठवण कर."
+    },
+    {
+     "wrong": "I am reminding him since Monday.",
+     "right": "I’ve been reminding him since Monday.",
+     "why": "From lesson 8: it started then, and it’s **still going on**.",
+     "mr": "मी त्याला सोमवारपासून आठवण करून देतेय."
+    },
+    {
+     "wrong": "Gentle reminder! Form pending!",
+     "right": "Just checking: is there anything you need from me for the form?",
+     "why": "“Gentle” doesn’t make it gentle. **An offer** does.",
+     "mr": "फॉर्मसाठी तुम्हाला माझ्याकडून काही हवंय का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Have you had a chance to read the form?",
+     "mr": "तुम्हाला तो फॉर्म वाचायला जमलं का?"
+    },
+    {
+     "en": "Have you had a chance to read the form I sent on Monday?",
+     "add": "I sent on Monday",
+     "note": "It tells them **where to look**.",
+     "mr": "मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का?"
+    },
+    {
+     "en": "Have you had a chance to read the form I sent on Monday, or shall I send it again?",
+     "add": "or shall I send it again",
+     "note": "Now they can say “yes, please” and **lose nothing**.",
+     "mr": "मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का, की परत पाठवू?"
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Rohan borrowed your book in May. You’d like to know about it. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Have you had a chance to finish it?",
+       "reason": "He can say “not yet” without **feeling bad**."
+      },
+      {
+       "text": "Why haven’t you given it back yet?",
+       "reason": "It’s **a charge**, not a question."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी तुम्हाला मीटिंगची आठवण करून द्यायला फोन केला.",
+     "quoteMr": true,
+     "parts": [
+      "to remind",
+      "I’m calling",
+      "the meeting",
+      "about",
+      "you"
+     ],
+     "accepted": [
+      "I’m calling to remind you about the meeting."
+     ],
+     "reason": "You remind **someone about something**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Can you remember me about the tickets?",
+     "accepted": [
+      "Can you remind me about the tickets?",
+      "Could you remind me about the tickets?"
+     ],
+     "reason": "Someone does it **for you**, so “remind”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला उद्या आठवण कर.",
+     "quoteMr": true,
+     "accepted": [
+      "Remind me tomorrow.",
+      "Please remind me tomorrow.",
+      "Can you remind me tomorrow?",
+      "Could you remind me tomorrow?",
+      "Will you remind me tomorrow?",
+      "Remind me about it tomorrow."
+     ],
+     "reason": "आठवण करणं, for somebody else, is **“remind”**."
+    }
+   ],
+   "model": {
+    "mr": "तुम्हाला तो फॉर्म वाचायला जमलं का?",
+    "en": "Have you had a chance to read the form?",
+    "notice": "It asks whether there was **time**, not why it isn’t done."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तुम्हाला",
+      "तो फॉर्म",
+      "वाचायला",
+      "जमलं का"
+     ],
+     "en": [
+      "Have you had",
+      "a chance",
+      "to read",
+      "the form"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“वाचला का नाही” आणि “वाचायला जमलं का” यांत जो फरक आहे, तोच “Did you read it” आणि **“Have you had a chance to read it”** यांत आहे. काम तेच, पण दुसऱ्यात **समोरच्याचा मान** राहतो.",
+    "en": "This line blames the week, and **not the person**, so it’s easy to answer honestly. **“Remember”** happens in your own head. If someone else does it for you, they **remind** you."
+   },
+   "takeaway": [
+    "Have you had a chance to?",
+    "“झालं का नाही” नको, “जमलं का”."
+   ]
+  },
+  {
+   "id": "firm",
+   "menu": "Firm and polite",
+   "title": "“I do need it”: firm and still polite",
+   "titleMr": "ठाम, पण गोड",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "She do need some rest.",
+     "right": "She does need some rest.",
+     "why": "With she, he and it: **“does”**.",
+     "mr": "तिला खरंच विश्रांती हवीये."
+    },
+    {
+     "wrong": "He did told me about it.",
+     "right": "He did tell me about it.",
+     "why": "“Did” carries the past, so **“tell”**.",
+     "mr": "त्याने मला खरंच सांगितलं होतं."
+    },
+    {
+     "wrong": "As I’ve told you three times already, it’s urgent.",
+     "right": "I know you’re busy, but I do need it today.",
+     "why": "Counting makes them **defend themselves**, and not print your cards.",
+     "mr": "मला माहितीये तुम्ही कामात आहात, पण मला ते आज खरंच हवंय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I do need them by Friday.",
+     "mr": "मला त्या शुक्रवारपर्यंत खरंच हव्यात."
+    },
+    {
+     "en": "I do need them by Friday, because the post is slow this month.",
+     "add": "because the post is slow this month",
+     "note": "A firm line needs **a fair reason**.",
+     "mr": "मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे."
+    },
+    {
+     "en": "I do need them by Friday, because the post is slow this month, so please ring me if there’s a problem.",
+     "add": "so please ring me if there’s a problem",
+     "note": "Firm, and still **on their side**.",
+     "mr": "मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे, म्हणून काही अडचण असेल तर मला फोन करा."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "It’s your third reminder, and the hall must be paid for today. Which line works?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I do need the money today, please.",
+       "reason": "Firm, clear and **not one insult**."
+      },
+      {
+       "text": "You always do this to me, Sagar.",
+       "reason": "Now you’re talking about **Sagar**, and not about the hall."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला समजतं, पण मला आज उत्तर हवंय.",
+     "quoteMr": true,
+     "parts": [
+      "today",
+      "but",
+      "I",
+      "understand",
+      "I",
+      "do need",
+      "an answer"
+     ],
+     "accepted": [
+      "I understand, but I do need an answer today."
+     ],
+     "reason": "पण carries on, and **“do”** adds the weight."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "He do know about the party.",
+     "accepted": [
+      "He does know about the party."
+     ],
+     "reason": "With “he”, it’s **“does”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला तुझी मदत खरंच हवीये.",
+     "quoteMr": true,
+     "accepted": [
+      "I do need your help.",
+      "I really need your help.",
+      "I really do need your help.",
+      "I do really need your help."
+     ],
+     "reason": "खरंच is **“do”** or “really”."
+    }
+   ],
+   "model": {
+    "mr": "मला त्या शुक्रवारपर्यंत खरंच हव्यात.",
+    "en": "I do need them by Friday.",
+    "notice": "One small **“do”**, and nobody thinks that it’s only a wish."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "त्या",
+      "शुक्रवारपर्यंत",
+      "खरंच",
+      "हव्यात"
+     ],
+     "en": [
+      "I",
+      "do",
+      "need",
+      "them",
+      "by Friday"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       1,
+       "key"
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत आपण “खरंच” म्हणतो. इंग्रजीत साध्या वाक्यात **“do”** टाकला, की तोच जोर येतो. आवाज चढवायची गरज नाही, **एक शब्द** पुरतो.",
+    "en": "In an ordinary sentence, “do” is silent. Bring it back, say it a little louder, and it means **खरंच**: I do need it, she does know. It takes the ending from the action: **“she does need”**."
+   },
+   "takeaway": [
+    "I do need it. She does know.",
+    "खरंच म्हणजे do, does, did."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the ladder",
+  "title": "The ladder",
+  "art": "bubble",
+  "lead": "Omkar’s ladder went next door in March. In June, he’d like it back.",
+  "story": [
+   "On Monday, Omkar met Mr Deshpande at the gate. “It’s good weather for painting a ceiling,” he said.",
+   "“Very good,” said Mr Deshpande, and he gave him a mango.",
+   "On Wednesday, Omkar tried again. “Have you had a chance to use the ladder?”",
+   "“Every day!” said Mr Deshpande warmly. “How kind of you to ask.”",
+   "“You have to say it,” Isha told him. “You can’t drop a hint through a brick wall.”",
+   "So on Friday, Omkar took a deep breath. “Mr Deshpande, I do need the ladder back by Sunday.”",
+   "“Of course! Why didn’t you say so?” He brought it out at once, and he carried one end as far as Omkar’s door.",
+   "“By the way,” he added, just as kindly, “have you had a chance to use my drill? It’s only been two years.”"
+  ],
+  "gloss": [
+   [
+    "a ceiling",
+    "छत"
+   ],
+   [
+    "drop a hint",
+    "अप्रत्यक्षपणे सुचवणं"
+   ],
+   [
+    "my drill",
+    "माझं ड्रिल मशीन"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why did the first two tries fail?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Mr Deshpande didn’t want to return it.",
+      "reason": "He brought it out **at once**."
+     },
+     {
+      "text": "Omkar never said what he wanted.",
+      "reason": "Mr Deshpande heard **good weather**, and a kind question."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What changed on Friday?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Omkar said it clearly, with a day.",
+      "reason": "**“I do need”** and “by Sunday”."
+     },
+     {
+      "text": "Omkar gave Mr Deshpande a mango.",
+      "reason": "That was **Monday**, and the other way round."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does Mr Deshpande’s last line tell us?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He wants to buy a new drill.",
+      "reason": "He wants **his own** back."
+     },
+     {
+      "text": "He has been waiting much longer.",
+      "reason": "Omkar has had the drill for **two years**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "ओमकार तीन दिवस **शिडी कशी मागू**, या विचारात. आणि शेजारी त्याच गोड सूरात विचारतो, **माझं ड्रिल** वापरायला जमलं का? दोन वर्षं झाली!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Three of these are good for starting a chat over a wall. Which ones?",
+  "list": [
+   {
+    "en": "good weather for",
+    "mr": "-साठी चांगलं हवामान",
+    "pair": "Then a thing or an “-ing”.",
+    "place": "the lesson",
+    "seen": "good weather for painting",
+    "example": "It’s good weather for a walk."
+   },
+   {
+    "en": "how kind of you",
+    "mr": "किती चांगले आहात तुम्ही",
+    "pair": "It’s “of you”, not “from you”.",
+    "place": "the lesson",
+    "seen": "How kind of you to ask",
+    "example": "How kind of you to wait!"
+   },
+   {
+    "en": "drop a hint",
+    "mr": "सूचक बोलणं",
+    "pair": "You “drop” a hint, and someone “takes” it.",
+    "place": "the lesson",
+    "seen": "drop a hint",
+    "example": "I dropped a hint about my birthday."
+   },
+   {
+    "en": "why didn’t you say so",
+    "mr": "आधी का नाही सांगितलंस?",
+    "pair": "“So” stands for the whole thing.",
+    "place": "the lesson",
+    "seen": "Why didn’t you say so",
+    "example": "You’re hungry? Why didn’t you say so?"
+   },
+   {
+    "en": "bring something out",
+    "mr": "बाहेर घेऊन येणं",
+    "pair": "From a room, a bag or a cupboard.",
+    "place": "the lesson",
+    "seen": "brought it out at once",
+    "example": "She brought out the old photos."
+   },
+   {
+    "en": "as far as",
+    "mr": "-पर्यंत (जागा)",
+    "pair": "For a place, “as far as”. For a time, “until”.",
+    "place": "the lesson",
+    "seen": "as far as Omkar’s door",
+    "example": "I’ll walk with you as far as the bank."
+   },
+   {
+    "en": "by the way",
+    "mr": "बाय द वे, अरे हो",
+    "pair": "It brings in a new subject, and it’s often the real one.",
+    "place": "the lesson",
+    "seen": "By the way",
+    "example": "By the way, who won?"
+   },
+   {
+    "en": "it’s only been",
+    "mr": "फक्त इतकेच दिवस झालेत",
+    "pair": "“It’s” is “it has” here.",
+    "place": "the lesson",
+    "seen": "It’s only been two years",
+    "example": "It’s only been a week."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I’ll come with you until the station.",
+    "accepted": [
+     "I’ll come with you as far as the station.",
+     "I’ll come with you to the station."
+    ],
+    "reason": "A place takes **“as far as”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "A stranger holds the door for you. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "How kind of you!",
+      "reason": "It’s **“of you”**."
+     },
+     {
+      "text": "How kind from you!",
+      "reason": "The kindness is **a part of** the person."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तू आधी का नाही सांगितलंस?",
+    "quoteMr": true,
+    "accepted": [
+     "Why didn’t you say so?",
+     "Why didn’t you say so before?",
+     "Why didn’t you say so earlier?",
+     "Why didn’t you tell me?",
+     "Why didn’t you tell me before?",
+     "Why didn’t you tell me earlier?",
+     "Why did you not tell me?",
+     "Why did you not tell me before?",
+     "Why did you not tell me earlier?"
+    ],
+    "reason": "“Say so”, or **“tell me”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Ask for it back",
+  "art": "envelope",
+  "lead": "Think of something that you’ve lent: money, a book, a pressure cooker. Today, you’re going to ask.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "A friend borrowed your notes three weeks ago, and the exam is on Monday. Write a message: gentle first, and then firm.",
+    "model": [
+     "Hi Nikhil, have you had a chance to copy my physics notes? I know that you’ve had a cold, and I’m glad you’re better. I do need them by Saturday, though, because I can’t pass on what I remember. Shall I come and pick them up?"
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Someone hasn’t sent you a figure that you need, and you’ve asked once already. Write a message: gentle first, and then firm.",
+    "model": [
+     "Hi Aisha, have you had a chance to look at the March total? I know it’s the end of the year for you. I do need it by noon tomorrow, because the report goes to print at one. If it’s easier, just tell me the number on the phone."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी: जमलं का?",
+    "Start with “Have you had a chance to”."
+   ],
+   [
+    "त्यांची बाजू.",
+    "Say one kind and true thing about their week."
+   ],
+   [
+    "मग ठाम: do need, आणि कधीपर्यंत.",
+    "Then “I do need”, with a time and a reason."
+   ]
+  ],
+  "checks": [
+   "Is there any line that would make them defend themselves?",
+   "Is there a day or a time?",
+   "Would you be happy to get this message?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "At the door",
+  "art": "mic",
+  "lead": "Your neighbour has had your pressure cooker since Diwali. They open the door, smiling. Your turn.",
+  "plan": [
+   [
+    "आधी एक गोड वाक्य.",
+    "One warm line."
+   ],
+   [
+    "मग नेमकं काय आणि कधी.",
+    "What you need, and by when."
+   ]
+  ],
+  "checks": [
+   "Did you say the word “cooker”?",
+   "Did you give a day?"
+  ],
+  "plain": [
+   "Gentle",
+   "Hello! Have you had a chance to use the cooker?"
+  ],
+  "polished": [
+   "Gentle, then firm",
+   "Hello! I hope the cooker’s been useful. I do need it back by Sunday, though, because my whole family is coming. Shall I take it now?"
+  ],
+  "mr": "पहिलं वाक्य फक्त सुचवतं. समोरच्याला ते कळलं नाही, तर दुसरं वाक्य कामाचं: कारण, दिवस, आणि लगेच न्यायची तयारी."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "choose",
+   "ask": "Which sentence is firm?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I do need an answer by five.",
+     "reason": "**“Do”**, and a time."
+    },
+    {
+     "text": "I would perhaps like some answer soon.",
+     "reason": "It’s so soft that nobody **hears** it."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Please remember Aaji to take her tablet.",
+   "accepted": [
+    "Please remind Aaji to take her tablet."
+   ],
+   "reason": "You’re doing it **for her**, so “remind”."
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तुम्हाला माझा ईमेल वाचायला जमलं का?",
+   "quoteMr": true,
+   "accepted": [
+    "Have you had a chance to read my email?",
+    "Have you had a chance to read my mail?",
+    "Did you get a chance to read my email?",
+    "Did you get a chance to read my mail?",
+    "Have you had time to read my email?",
+    "Have you had time to read my mail?",
+    "Did you have time to read my email?",
+    "Did you have time to read my mail?"
+   ],
+   "reason": "जमलं का is **“have you had a chance to”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The rent has risen with ten per cent.",
+   "accepted": [
+    "The rent has risen by ten per cent."
+   ],
+   "reason": "From lesson 52: the size of a change takes **“by”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी तुला पाच मिनिटांत परत फोन करतो.",
+   "quoteMr": true,
+   "parts": [
+    "in",
+    "I’ll",
+    "five minutes",
+    "call",
+    "you",
+    "back"
+   ],
+   "accepted": [
+    "I’ll call you back in five minutes."
+   ],
+   "reason": "From lesson 51: **“in”**, from this moment."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "chance",
+    "ask": "How do you remind somebody without blaming them?",
+    "answer": "Have you had a chance to read it?",
+    "mr": "“जमलं का”, “झालं का नाही” नाही."
+   },
+   {
+    "id": "r2",
+    "idea": "firm",
+    "ask": "Which small word adds खरंच to “I need it”?",
+    "answer": "“Do”: I do need it.",
+    "mr": "खरंच म्हणजे do."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say -पर्यंत, for a place, and अरे हो?",
+    "answer": "As far as, and by the way.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "My sister do like the colour.",
+    "accepted": [
+     "My sister does like the colour."
+    ],
+    "reason": "With she: **“does”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आईला औषधाची आठवण कर.",
+    "quoteMr": true,
+    "accepted": [
+     "Remind Mum about the medicine.",
+     "Remind Mum about the tablet.",
+     "Remind Mum about the medicines.",
+     "Remind Mom about the medicine.",
+     "Remind Mom about the tablet.",
+     "Remind Mom about the medicines.",
+     "Remind Aai about the medicine.",
+     "Remind Aai about the tablet.",
+     "Remind Aai about the medicines.",
+     "Remind mother about the medicine.",
+     "Remind mother about the tablet.",
+     "Remind mother about the medicines.",
+     "Remind Mother about the medicine.",
+     "Remind Mother about the tablet.",
+     "Remind Mother about the medicines.",
+     "Remind Mum to take her medicine.",
+     "Remind Mum to take her tablet.",
+     "Remind Mum to take her medicines.",
+     "Remind Mum to take the medicine.",
+     "Remind Mum to take the tablet.",
+     "Remind Mum to take the medicines.",
+     "Remind Mom to take her medicine.",
+     "Remind Mom to take her tablet.",
+     "Remind Mom to take her medicines.",
+     "Remind Mom to take the medicine.",
+     "Remind Mom to take the tablet.",
+     "Remind Mom to take the medicines.",
+     "Remind Aai to take her medicine.",
+     "Remind Aai to take her tablet.",
+     "Remind Aai to take her medicines.",
+     "Remind Aai to take the medicine.",
+     "Remind Aai to take the tablet.",
+     "Remind Aai to take the medicines.",
+     "Remind mother to take her medicine.",
+     "Remind mother to take her tablet.",
+     "Remind mother to take her medicines.",
+     "Remind mother to take the medicine.",
+     "Remind mother to take the tablet.",
+     "Remind mother to take the medicines.",
+     "Remind Mother to take her medicine.",
+     "Remind Mother to take her tablet.",
+     "Remind Mother to take her medicines.",
+     "Remind Mother to take the medicine.",
+     "Remind Mother to take the tablet.",
+     "Remind Mother to take the medicines.",
+     "Please remind Mum about the medicine.",
+     "Please remind Mum about the tablet.",
+     "Please remind Mum about the medicines.",
+     "Please remind Mum about her medicine.",
+     "Please remind Mum about her tablet.",
+     "Please remind Mum about her medicines.",
+     "Please remind Mom about the medicine.",
+     "Please remind Mom about the tablet.",
+     "Please remind Mom about the medicines.",
+     "Please remind Mom about her medicine.",
+     "Please remind Mom about her tablet.",
+     "Please remind Mom about her medicines.",
+     "Please remind Aai about the medicine.",
+     "Please remind Aai about the tablet.",
+     "Please remind Aai about the medicines.",
+     "Please remind Aai about her medicine.",
+     "Please remind Aai about her tablet.",
+     "Please remind Aai about her medicines.",
+     "Please remind mother about the medicine.",
+     "Please remind mother about the tablet.",
+     "Please remind mother about the medicines.",
+     "Please remind mother about her medicine.",
+     "Please remind mother about her tablet.",
+     "Please remind mother about her medicines.",
+     "Please remind Mother about the medicine.",
+     "Please remind Mother about the tablet.",
+     "Please remind Mother about the medicines.",
+     "Please remind Mother about her medicine.",
+     "Please remind Mother about her tablet.",
+     "Please remind Mother about her medicines."
+    ],
+    "reason": "You remind **someone about something**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "A colleague hasn’t sent the photos. It’s your first message. How do you ask?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Have you had a chance to choose them?",
+      "reason": "First time, **no blame**."
+     },
+     {
+      "text": "I’m still waiting for those photos, you know.",
+      "reason": "It sounds as if you’ve been **counting the hours**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तो खरंच खूप मेहनत करतो.",
+    "quoteMr": true,
+    "parts": [
+     "hard",
+     "he",
+     "does",
+     "work",
+     "very"
+    ],
+    "accepted": [
+     "He does work very hard."
+    ],
+    "reason": "“Does” carries **खरंच**, so it’s “work”, with no “s”."
+   }
+  ]
+ }
+}

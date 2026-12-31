@@ -1,0 +1,132 @@
+title Asking and reminding | आठवण करून देताना
+scene neighbours
+lead Your ladder went next door in March. It's June now. How do you ask for it back, and still get asked in for tea?
+hook तुला ते बघायला वेळ मिळाला का? | *Have you had a chance to look at it? | Did you got the time to see it?
+hookloom तुला;ते;बघायला;वेळ मिळाला का > Have you had;a chance;to look;at it > 0-0 1-3 2-2 3-1! ^1
+hookwhy "वेळ मिळाला का" मध्ये आरोप नाही, **काळजी आहे**. इंग्रजीत तोच सूर **"a chance to"** मध्ये आहे.
+
++ whole | A third reminder, and still polite | Meera's wedding cards are late. She's cross, but would you know it?
+b Hi Mr Shah, I'm writing about my wedding cards. | The subject first, and no blame. | 10-1
+b Have you had a chance to print the corrected one? | It asks about his time, not about his mistake. | 2-3
+b I know that this is a busy month for you. | She sees his side.
+b But I do need them by Friday, because my grandmother writes every address by hand. | Now she's firm, and there's a reason. | 9-1
+b If Friday is difficult, could you tell me today? | An easy way to answer. | 8-3
+
+= chance | A reminder with no blame in it | आरोप नसलेली आठवण | had a chance | clip | A gentle reminder
+m तुम्हाला तो फॉर्म वाचायला जमलं का? | Have you had a chance to read the form? | It asks whether there was **time**, not why it isn't done.
+l तुम्हाला;तो फॉर्म;वाचायला;जमलं का > Have you had;a chance;to read;the form > 0-0 1-3 2-2 3-1! ^1
+u "वाचला का नाही" आणि "वाचायला जमलं का" यांत जो फरक आहे, तोच "Did you read it" आणि **"Have you had a chance to read it"** यांत आहे. काम तेच, पण दुसऱ्यात **समोरच्याचा मान** राहतो.
+v This line blames the week, and **not the person**, so it's easy to answer honestly. **"Remember"** happens in your own head. If someone else does it for you, they **remind** you.
+k Have you had a chance to? | "झालं का नाही" नको, "जमलं का".
+g Have you had a chance to read the form I sent on Monday? | I sent on Monday | It tells them **where to look**. | मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का?
+g Have you had a chance to read the form I sent on Monday, or shall I send it again? | or shall I send it again | Now they can say "yes, please" and **lose nothing**. | मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का, की परत पाठवू?
+x Please remember me to buy milk. | Please remind me to buy milk. | Someone else does it for you: **remind**. | मला दूध आणायची आठवण कर.
+x I am reminding him since Monday. | I've been reminding him since Monday. | From lesson 8: it started then, and it's **still going on**. | मी त्याला सोमवारपासून आठवण करून देतेय.
+X Gentle reminder! Form pending! | Just checking: is there anything you need from me for the form? | "Gentle" doesn't make it gentle. **An offer** does. | फॉर्मसाठी तुम्हाला माझ्याकडून काही हवंय का?
+c Rohan borrowed your book in May. You'd like to know about it. What do you say?
+* Have you had a chance to finish it? | He can say "not yet" without **feeling bad**.
+- Why haven't you given it back yet? | It's **a charge**, not a question.
+a मी तुम्हाला मीटिंगची आठवण करून द्यायला फोन केला. | I'm calling ; to remind ; you ; about ; the meeting. | You remind **someone about something**.
+f Can you remember me about the tickets? | Can you remind me about the tickets? // Could you remind me about the tickets? | Someone does it **for you**, so "remind".
+s मला उद्या आठवण कर. | Remind me tomorrow. // Please remind me tomorrow. // [Can/Could/Will] you remind me tomorrow? // Remind me about it tomorrow. | आठवण करणं, for somebody else, is **"remind"**.
+no Remember me tomorrow. | Do remember to me tomorrow.
+
+= firm | "I do need it": firm and still polite | ठाम, पण गोड | do need | flag | Firm and polite
+m मला त्या शुक्रवारपर्यंत खरंच हव्यात. | I do need them by Friday. | One small **"do"**, and nobody thinks that it's only a wish.
+l मला;त्या;शुक्रवारपर्यंत;खरंच;हव्यात > I;do;need;them;by Friday > 0-0 1-3 2-4 3-1! 4-2 ^1
+u मराठीत आपण "खरंच" म्हणतो. इंग्रजीत साध्या वाक्यात **"do"** टाकला, की तोच जोर येतो. आवाज चढवायची गरज नाही, **एक शब्द** पुरतो.
+v In an ordinary sentence, "do" is silent. Bring it back, say it a little louder, and it means **खरंच**: I do need it, she does know. It takes the ending from the action: **"she does need"**.
+k I do need it. She does know. | खरंच म्हणजे do, does, did.
+g I do need them by Friday, because the post is slow this month. | because the post is slow this month | A firm line needs **a fair reason**. | मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे.
+g I do need them by Friday, because the post is slow this month, so please ring me if there's a problem. | so please ring me if there's a problem | Firm, and still **on their side**. | मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे, म्हणून काही अडचण असेल तर मला फोन करा.
+x She do need some rest. | She does need some rest. | With she, he and it: **"does"**. | तिला खरंच विश्रांती हवीये.
+x He did told me about it. | He did tell me about it. | "Did" carries the past, so **"tell"**. | त्याने मला खरंच सांगितलं होतं.
+X As I've told you three times already, it's urgent. | I know you're busy, but I do need it today. | Counting makes them **defend themselves**, and not print your cards. | मला माहितीये तुम्ही कामात आहात, पण मला ते आज खरंच हवंय.
+c It's your third reminder, and the hall must be paid for today. Which line works?
+* I do need the money today, please. | Firm, clear and **not one insult**.
+- You always do this to me, Sagar. | Now you're talking about **Sagar**, and not about the hall.
+a मला समजतं, पण मला आज उत्तर हवंय. | I ; understand, ; but ; I ; do need ; an answer ; today. | पण carries on, and **"do"** adds the weight.
+f He do know about the party. | He does know about the party. | With "he", it's **"does"**.
+s मला तुझी मदत खरंच हवीये. | I do need your help. // I really need your help. // I really do need your help. // I do really need your help. | खरंच is **"do"** or "really".
+no I am really needing your help. | I does need your help.
+
++ read | The ladder | bubble | Omkar's ladder went next door in March. In June, he'd like it back.
+p On Monday, Omkar met Mr Deshpande at the gate. "It's good weather for painting a ceiling," he said.
+p "Very good," said Mr Deshpande, and he gave him a mango.
+p On Wednesday, Omkar tried again. "Have you had a chance to use the ladder?"
+p "Every day!" said Mr Deshpande warmly. "How kind of you to ask."
+p "You have to say it," Isha told him. "You can't drop a hint through a brick wall."
+p So on Friday, Omkar took a deep breath. "Mr Deshpande, I do need the ladder back by Sunday."
+p "Of course! Why didn't you say so?" He brought it out at once, and he carried one end as far as Omkar's door.
+p "By the way," he added, just as kindly, "have you had a chance to use my drill? It's only been two years."
+gl a ceiling | छत
+gl drop a hint | अप्रत्यक्षपणे सुचवणं
+gl my drill | माझं ड्रिल मशीन
+c Why did the first two tries fail?
+* Omkar never said what he wanted. | Mr Deshpande heard **good weather**, and a kind question.
+- Mr Deshpande didn't want to return it. | He brought it out **at once**.
+c What changed on Friday?
+* Omkar said it clearly, with a day. | **"I do need"** and "by Sunday".
+- Omkar gave Mr Deshpande a mango. | That was **Monday**, and the other way round.
+c What does Mr Deshpande's last line tell us?
+* He has been waiting much longer. | Omkar has had the drill for **two years**.
+- He wants to buy a new drill. | He wants **his own** back.
+j ओमकार तीन दिवस **शिडी कशी मागू**, या विचारात. आणि शेजारी त्याच गोड सूरात विचारतो, **माझं ड्रिल** वापरायला जमलं का? दोन वर्षं झाली!
+
++ words | Three of these are good for starting a chat over a wall. Which ones?
+w good weather for | -साठी चांगलं हवामान | Then a thing or an "-ing". | good weather for painting | It's good weather for a walk.
+w how kind of you | किती चांगले आहात तुम्ही | It's "of you", not "from you". | How kind of you to ask | How kind of you to wait!
+w drop a hint | सूचक बोलणं | You "drop" a hint, and someone "takes" it. | drop a hint | I dropped a hint about my birthday.
+w why didn't you say so | आधी का नाही सांगितलंस? | "So" stands for the whole thing. | Why didn't you say so | You're hungry? Why didn't you say so?
+w bring something out | बाहेर घेऊन येणं | From a room, a bag or a cupboard. | brought it out at once | She brought out the old photos.
+w as far as | -पर्यंत (जागा) | For a place, "as far as". For a time, "until". | as far as Omkar's door | I'll walk with you as far as the bank.
+w by the way | बाय द वे, अरे हो | It brings in a new subject, and it's often the real one. | By the way | By the way, who won?
+w it's only been | फक्त इतकेच दिवस झालेत | "It's" is "it has" here. | It's only been two years | It's only been a week.
+f I'll come with you until the station. | I'll come with you as far as the station. // I'll come with you to the station. | A place takes **"as far as"**.
+c A stranger holds the door for you. What do you say?
+* How kind of you! | It's **"of you"**.
+- How kind from you! | The kindness is **a part of** the person.
+s तू आधी का नाही सांगितलंस? | Why didn't you say so[/ before/ earlier]? // Why didn't you tell me[/ before/ earlier]? // Why did you not tell me[/ before/ earlier]? | "Say so", or **"tell me"**.
+no Why you didn't told before?
+
++ write | Ask for it back | envelope | Think of something that you've lent: money, a book, a pressure cooker. Today, you're going to ask.
+t College | A friend borrowed your notes three weeks ago, and the exam is on Monday. Write a message: gentle first, and then firm.
+y Hi Nikhil, have you had a chance to copy my physics notes? I know that you've had a cold, and I'm glad you're better. I do need them by Saturday, though, because I can't pass on what I remember. Shall I come and pick them up?
+t Work | Someone hasn't sent you a figure that you need, and you've asked once already. Write a message: gentle first, and then firm.
+y Hi Aisha, have you had a chance to look at the March total? I know it's the end of the year for you. I do need it by noon tomorrow, because the report goes to print at one. If it's easier, just tell me the number on the phone.
+n आधी: जमलं का? | Start with "Have you had a chance to".
+n त्यांची बाजू. | Say one kind and true thing about their week.
+n मग ठाम: do need, आणि कधीपर्यंत. | Then "I do need", with a time and a reason.
+h Is there any line that would make them defend themselves?
+h Is there a day or a time?
+h Would you be happy to get this message?
+
++ speak | At the door | Your neighbour has had your pressure cooker since Diwali. They open the door, smiling. Your turn.
+sp Gentle | Hello! Have you had a chance to use the cooker?
+sq Gentle, then firm | Hello! I hope the cooker's been useful. I do need it back by Sunday, though, because my whole family is coming. Shall I take it now?
+sm पहिलं वाक्य फक्त सुचवतं. समोरच्याला ते कळलं नाही, तर दुसरं वाक्य कामाचं: कारण, दिवस, आणि लगेच न्यायची तयारी.
+n आधी एक गोड वाक्य. | One warm line.
+n मग नेमकं काय आणि कधी. | What you need, and by when.
+h Did you say the word "cooker"?
+h Did you give a day?
+
++ test
+c Which sentence is firm?
+* I do need an answer by five. | **"Do"**, and a time.
+- I would perhaps like some answer soon. | It's so soft that nobody **hears** it.
+f Please remember Aaji to take her tablet. | Please remind Aaji to take her tablet. | You're doing it **for her**, so "remind".
+s तुम्हाला माझा ईमेल वाचायला जमलं का? | Have you had a chance to read my [email/mail]? // Did you get a chance to read my [email/mail]? // Have you had time to read my [email/mail]? // Did you have time to read my [email/mail]? | जमलं का is **"have you had a chance to"**.
+no Did you got chance to read my email?
+f The rent has risen with ten per cent. | The rent has risen by ten per cent. | From lesson 52: the size of a change takes **"by"**.
+a मी तुला पाच मिनिटांत परत फोन करतो. | I'll ; call ; you ; back ; in ; five minutes. | From lesson 51: **"in"**, from this moment.
++ revision
+r chance | How do you remind somebody without blaming them? | Have you had a chance to read it? | "जमलं का", "झालं का नाही" नाही.
+r firm | Which small word adds खरंच to "I need it"? | "Do": I do need it. | खरंच म्हणजे do.
+r words | How do you say -पर्यंत, for a place, and अरे हो? | As far as, and by the way. | दोन्ही वापरून एक वाक्य म्हणा.
+f My sister do like the colour. | My sister does like the colour. | With she: **"does"**.
+s आईला औषधाची आठवण कर. | Remind [Mum/Mom/Aai/mother/Mother] about the [medicine/tablet/medicines]. // Remind [Mum/Mom/Aai/mother/Mother] to take [her/the] [medicine/tablet/medicines]. // Please remind [Mum/Mom/Aai/mother/Mother] about [the/her] [medicine/tablet/medicines]. | You remind **someone about something**.
+no Remember mother the medicine.
+c A colleague hasn't sent the photos. It's your first message. How do you ask?
+* Have you had a chance to choose them? | First time, **no blame**.
+- I'm still waiting for those photos, you know. | It sounds as if you've been **counting the hours**.
+a तो खरंच खूप मेहनत करतो. | He ; does ; work ; very ; hard. | "Does" carries **खरंच**, so it's "work", with no "s".

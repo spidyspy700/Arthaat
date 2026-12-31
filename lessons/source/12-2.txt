@@ -1,0 +1,132 @@
+title Refusing and giving bad news | नाही म्हणताना
+scene sweets
+lead There are two laddoos on your plate, and six inside you. "One more," says the kindest person in the house. How do you say no to someone you love?
+hook मला यायला आवडलं असतं, पण जमणार नाही. | *I'd love to come, but I can't. | I'd love to come, but I can't able to.
+hookloom मला;यायला आवडलं असतं;पण;जमणार नाही > I'd;love to come;but;I can't > 0-0 1-1 2-2! 3-3 ^2
+hookwhy आधी आपुलकी, मग नकार, आणि दोन्ही जोडणारा **"but"**. "Can't" मध्ये जमणं आलंच, म्हणून **"able to"** परत नको.
+
++ whole | A no that keeps a friend | Isha has been asked to judge a cooking competition. Is Rohan going to be hurt?
+b Dear Rohan, Thank you for asking me to judge the cooking competition. | Start with thanks. | 7-1
+b I'd love to, but I'm afraid I can't this year. | The no comes early, and it's clear. | 11-1
+b My exams begin that morning. | One true reason. One is enough.
+b What I can do is taste anything that you cook after the twentieth. | From "I can't" to "I can". | 9-1
+b My brother has judged before, and he'd be delighted to be asked. | She leaves him with an answer. | 7-1
+
+= no | Warm first, and then a clear no | आधी आपुलकी, मग स्पष्ट नाही | I'd love to, but | cake | A warm, clear no
+m मला आवडलं असतं, पण या आठवड्यात जमणार नाही. | I'd love to, but I can't this week. | It's **a real no**, and nobody is hurt.
+l मला;आवडलं असतं;पण;या आठवड्यात;जमणार नाही > I'd;love to;but;I can't;this week > 0-0 1-1! 2-2 3-4 4-3 ^1
+u आपण "बघतो", "पुढच्या वेळी नक्की" म्हणतो, आणि घरच्यांना त्यातला **नकार कळतो**. इंग्रजीत "I'll try" म्हटलं, तर ते **खरंच वाट बघतात**. म्हणून आधी आपुलकी, आणि मग स्पष्ट "I can't".
+v **Three steps**: something warm, a clear no, and one thing that you **can** do. One honest reason is enough. Five reasons sound like a story, and people start to look for the hole in it.
+k I'd love to, but I can't. What I can do is this. | आपुलकी, नकार, पर्याय.
+g I'd love to, but I can't this week, because my parents are here. | because my parents are here | **One** reason, and it's true. | मला आवडलं असतं, पण या आठवड्यात जमणार नाही, कारण माझे आई-बाबा आलेत.
+g I'd love to, but I can't this week, because my parents are here, so how about next Friday? | so how about next Friday | A new day proves that you **meant** the first part. | मला आवडलं असतं, पण या आठवड्यात जमणार नाही, कारण माझे आई-बाबा आलेत, तर पुढच्या शुक्रवारी चालेल का?
+x I will not able to come. | I won't be able to come. | "Able" needs its **"be"**. | मला यायला जमणार नाही.
+x I'd love helping, but I'm working. | I'd love to help, but I'm working. | After "I'd love", it's **"to help"**. | मला मदत करायला आवडलं असतं, पण मी कामात आहे.
+X I'll try my best to come. | I'm sorry, I can't come. | If you already know, say so. "Try" means that they'll **keep a chair** for you. | माफ कर, मला यायला जमणार नाही.
+c A friend asks you to a play on the night of your exam. What do you say?
+* I'd love to, but I've got an exam. | It's warm, and it's **a clear no**.
+- I'll see, but I may not possibly come. | He'll **buy the ticket**, and then wonder.
+a या वेळी मला यायला जमणार नाही. | I ; won't ; be able to ; come ; this time. | जमणार नाही is **"won't be able to"**.
+f I'd love joining you, but I'm away. | I'd love to join you, but I'm away. | After "I'd love", it's **"to join"**.
+s मला मदत करायला आवडलं असतं, पण मी बाहेरगावी आहे. | [I'd/I would] love to help, but [I'm/I am] [away/out of town/not in town]. // [I'd/I would] have loved to help, but [I'm/I am] [away/out of town/not in town]. // [I'd/I would] love to help you, but [I'm/I am] [away/out of town/not in town]. // [I'd/I would] like to help, but [I'm/I am] [away/out of town/not in town]. | आवडलं असतं is **"I'd love to"**.
+no I love helping but I am out of station.
+
+= news | Bad news: early, clear, and what happens next | वाईट बातमी: लवकर, स्पष्ट, आणि पुढे काय | has been cancelled | envelope | Giving bad news
+m सहल रद्द झालीये. | The trip has been cancelled. | Nobody is blamed, because **nobody is named**.
+l सहल;रद्द;झालीये > The trip;has been;cancelled > 0-0 1-2 2-1! ^1
+u मराठीत "रद्द झाली" म्हणतो, "मी रद्द केली" नाही. इंग्रजीत तेच काम **"has been cancelled"** करतं. पण चूक आपली असेल, तर लपू नका: **"I made a mistake."**
+v Say it in **the first or second line**. "I'm afraid" makes the landing soft, and **what happens next** is what they'll ask. If it was your own doing, begin with "I".
+k It has been cancelled. But: I made a mistake. | कोणाची चूक नाही: has been. आपली चूक: I.
+g The trip has been cancelled because of the rain. | because of the rain | The reason, in **four words**. | पावसामुळे सहल रद्द झालीये.
+g The trip has been cancelled because of the rain, but you'll have your money back by Monday. | but you'll have your money back by Monday | Now they can **stop worrying**. | पावसामुळे सहल रद्द झालीये, पण तुम्हाला सोमवारपर्यंत पैसे परत मिळतील.
+x The show got cancel. | The show has been cancelled. | From lesson 30: **"been"**, and the third form. | कार्यक्रम रद्द झालाय.
+x I'm afraid to say you're not selected. | I'm afraid you haven't been selected. | "Afraid to say" means that you're **scared** of saying it. | सांगायला वाईट वाटतं, पण तुमची निवड झालेली नाही.
+X Mistakes were made with your bill. | I made a mistake with your bill. | Everyone can see **who's hiding**. | तुमच्या बिलात माझ्याकडून चूक झाली.
+c You've broken your aunt's favourite cup. How do you tell her?
+* I'm so sorry. I've broken your cup. | It was you, so it begins with **"I"**.
+- I'm afraid your favourite cup has been broken. | By whom? She'll **ask**.
+a कार्यक्रम पुढच्या आठवड्यात होणार आहे. | The show ; has been ; moved ; to ; next week. | The show is **moved**, and nobody is blamed.
+f The meeting has cancelled. | The meeting has been cancelled. // The meeting was cancelled. // The meeting is cancelled. | A meeting can't cancel **anything**: "has been cancelled".
+s माझ्याकडून चूक झाली. | I made a mistake. // [I've/I have] made a mistake. // It was my mistake. // [That's/It's] my mistake. // It was my fault. | Your own mistake begins with **"I"**, or "my".
+no Mistake is happened from me. | From my side mistake happened.
+
++ read | The seventh laddoo | cake | Nikhil has come to see Rohan. First, he has to get past Rohan's Aaji.
+p "Another laddoo?" said Aaji.
+p Nobody could get past Rohan's Aaji without eating. But Nikhil had learnt how to refuse politely. "I'd love to, but I can't," he said.
+p "He'd love to!" said Aaji, who had stopped listening at the "but". She put two more on his plate.
+p Nikhil ate them. Then he tried the other way. He put on a sad face and lowered his voice. "I'm afraid my stomach has been filled."
+p "By whom?" asked Aaji sharply. "Not by me. You've only had six."
+p It took Rohan ten minutes to rescue him. At the door, Aaji held out a steel box. "For the journey," she said.
+p "Aaji, he lives across the road," said Rohan.
+p Aaji looked at the road, and then at the box. "Then he'd better walk slowly," she said.
+gl asked Aaji sharply | आजीने तडक विचारलं
+gl to rescue him | त्याची सुटका करायला
+gl he'd better walk slowly | त्याने हळूच चाललेलं बरं
+c Why did the first refusal fail?
+* Aaji only heard the warm half. | She stopped **at the "but"**.
+- Nikhil forgot to be polite. | "I'd love to" is **very** polite.
+c "By whom?" Why does she ask that?
+* His sentence doesn't say who did it. | "Has been filled" **hides** the person, and Aaji notices.
+- She has forgotten what he ate. | She has **counted**: six.
+c Why should Nikhil walk slowly?
+* He needs time to eat the box. | The road is short, and **the box is full**.
+- He may fall on the stairs. | It isn't about **safety**.
+j निखिल दोन्ही सभ्य वाक्यं वापरतो, आणि आजी दोन्हींवर मात करते. "But" नंतरचं तिला **ऐकूच येत नाही**, आणि "has been filled" म्हटल्यावर विचारते, **कोणी भरलं**? मी तर नाही, फक्त सहाच दिलेत!
+
++ words | Which of these could you use at a wedding with four kinds of dessert?
+w get past someone | कोणाला ओलांडून पुढे जाणं | For a guard, a dog or a grandmother. | get past Rohan's Aaji | Nobody gets past our watchman.
+w put on a sad face | चेहरा पाडणं, मुद्दाम | You "put on" a face as you put on a coat: by choice. | put on a sad face | The dog put on a sad face, and got the biscuit.
+w by whom | कोणाकडून? कोणी? | Formal, and a little sharp. In a chat: "Who by?" | By whom | It was painted. By whom?
+w it took him ten minutes to | -ला दहा मिनिटं लागली | The time comes first, and then "to". | It took Rohan ten minutes to rescue him | It took me an hour to find the shop.
+w hold something out | समोर धरणं | You offer it, with your hand stretched. | held out a steel box | He held out his hand.
+w across the road | रस्त्याच्या पलीकडे | "Opposite" needs no "of": opposite the bank. | across the road | There's a chemist across the road.
+w you'd better | -लेलं बरं | "You'd" is "you had", and then the short form. | he'd better walk slowly | You'd better take an umbrella.
+w for the journey | प्रवासासाठी | "Journey" is the travelling, and "trip" is going and coming back. | For the journey | I packed some fruit for the journey.
+f You'd better to ask first. | You'd better ask first. // You had better ask first. | After "you'd better", **the short form**.
+c You tried to leave the party, but your uncle was at the door. What happened?
+* I couldn't get past him. | पुढे जाणं is **"get past"**.
+- I couldn't get through of him. | That would need **a drill**.
+s मला ते शोधायला एक तास लागला. | It took me [an/one] hour to find [it/that]. // It took [an/one] hour to find [it/that]. // I took [an/one] hour to find [it/that]. | लागला, for time, is **"it took"**.
+no It lagged me one hour to find it. | It took to me one hour for finding it.
+
++ write | Two noes | envelope | Think of an invitation you never answered. You can still save it.
+t College | A friend has asked you to join a trip that you can't join. Say no in three or four sentences, and offer something.
+y Thank you for asking me to come to Harihareshwar! I'd love to, but I can't, because my cousin is getting married that weekend. What I can do is help you to plan the food on Thursday. Please take a photo of the sea, and write my name in the sand.
+t Work | You have to tell a customer that something will be late. Give the news in three or four sentences, and say what happens next.
+y I'm afraid your order has been delayed by two days. The road from Nashik is closed, so our van is waiting on the other side. It will reach you on Thursday morning, and I'll ring you when it leaves. I'm sorry about this, and we won't charge you for delivery.
+n आधी आभार किंवा आपुलकी. | Begin with something warm.
+n नकार किंवा बातमी, लवकर. | The no, or the news, in the first two lines.
+n पुढे काय? | What you can do, or what happens next.
+h Could they misunderstand your no?
+h Is there only one reason?
+h Do they know what happens next?
+
++ speak | Your uncle's plan | Your uncle wants you to dance at his daughter's wedding, on a stage, alone. You'd rather eat the chairs. Say no, warmly.
+sp Warm and clear | I'd love to do something, but I can't dance alone, Kaka. I'd forget how to walk.
+sq With an offer | Thank you for thinking of me, Kaka. I can't dance alone, but what I can do is get ten cousins on the stage and hide in the middle.
+sm पहिल्यात आपुलकी आणि स्पष्ट नकार आहे. दुसऱ्यात एक पर्याय येतो, म्हणून काकांनाही नाही म्हणता येत नाही.
+n आधी आभार. | One warm line.
+n स्पष्ट नाही, आणि एक पर्याय. | A clear no, and one offer.
+h Would your uncle know that it's a no?
+h Did you leave him smiling?
+
++ test
+f I won't able to finish it today. | I won't be able to finish it today. // I will not be able to finish it today. | "Able" needs its **"be"**.
+c You sent a parcel to the wrong house. What do you write?
+* I sent it to the wrong house. | It was you, so **"I"**.
+- It was sent to the wrong house. | True, but it sounds like **hiding**.
+s फ्लाइट रद्द झालीये. | The flight has been cancelled. // The flight was cancelled. // The flight's been cancelled. // The flight is cancelled. // [Our/My] flight has been cancelled. // [Our/My] flight was cancelled. | रद्द झालीये is **"has been cancelled"**.
+no The flight has cancelled. | The flight got cancel.
+f Please remember me to lock the door. | Please remind me to lock the door. | From lesson 54: someone does it for you, so **"remind"**.
+a मला ते आज खरंच हवंय. | I ; do ; need ; it ; today. | From lesson 54: खरंच is **"do"**.
++ revision
+r no | What are the three steps of a kind refusal? | Something warm, a clear no, and what you can do. | आपुलकी, नकार, पर्याय.
+r news | When do you say "It has been cancelled", and when do you say "I made a mistake"? | The first when nobody is to blame, and the second when it was you. | आपली चूक: सुरुवात "I" ने.
+r words | How do you say समोर धरणं, and रस्त्याच्या पलीकडे? | Hold something out, and across the road. | दोन्ही वापरून एक वाक्य म्हणा.
+f The date has changed to Friday by the office. | The date has been changed to Friday by the office. // The date was changed to Friday by the office. // The office has changed the date to Friday. // The office changed the date to Friday. | The office did it, so **"has been changed"**.
+s मला यायला आवडेल, पण मी आजारी आहे. | [I'd/I would] love to come, but [I'm/I am] [ill/sick/not well/unwell]. // [I'd/I would] like to come, but [I'm/I am] [ill/sick/not well/unwell]. | आवडेल is **"I'd love to"**.
+no I would love coming but I have sick.
+c You already know that you can't go. What do you tell them?
+* I'm sorry, but I can't come. | They can **give your chair** to someone.
+- I'll try my best to come. | They'll **wait** for you.
+a तू आता निघालेलं बरं. | You'd ; better ; leave ; now. | -लेलं बरं is **"you'd better"**.

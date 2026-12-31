@@ -1,0 +1,131 @@
+title Disagreeing | असहमत होताना
+scene carrom
+lead Two people can disagree for an hour and go home friends. Two others can do it for a minute and not speak until Diwali. What did the first two say differently?
+hook मला वाटतं, ते बरोबर नाही. | *I don't think that's right. | I don't think so that is right.
+hookloom मला;वाटतं;ते;बरोबर;नाही > I;don't;think;that's;right > 0-0 1-2 2-3 3-4 4-1! ^1
+hookwhy मराठीत "नाही" शेवटी येतं. इंग्रजीत ते पुढे सरकून **"think"** च्या आधी बसतं. "Think so" मध्ये "so" म्हणजे **"तसं"**, म्हणून पुढे परत वाक्य नको.
+
++ whole | No, but nobody minds | The plan: forty children, one small boat. Aisha is against it. Listen to how she gets there.
+b That's a lovely idea, and I can see why you like it. | She finds the part that she agrees with.
+b I'm just not sure that a boat is safe with forty children. | A doubt about the boat, not about Omkar. | 6-1
+b It might rain, too. | "Might" leaves room for him to answer. | 3-3
+b Could we keep the boat for the teachers, and take the children by train? | Another plan, as a question. | 11-3
+
+= point | Take their point first | आधी त्यांचा मुद्दा मान्य करा | I see your point | bubble | Taking their point
+m तुझा मुद्दा कळतो, पण हॉल लहान आहे. | I see your point, but the hall is small. | You "see" a point in English. कळतो, not दिसतो.
+l तुझा मुद्दा;कळतो;पण;हॉल;लहान आहे > I see;your point;but;the hall;is small > 0-1 1-0! 2-2 3-3 4-4 ^0
+u "पण" लगेच आलं, की समोरचा ऐकणं थांबवतो. आधी त्याचा **मुद्दा मान्य केला**, की तो तुमचा "पण" ऐकायला तयार होतो. आणि बोलणं **मुद्द्यावर ठेवा**, माणसावर नाही.
+v Show that you've **heard** them before you answer: "I see your point", "That's true", "You're right about the price". Then use **one joining word**, and talk about the hall, the date or the money. "You're wrong" is about a person, and people **defend** themselves.
+k I see your point, but. | आधी त्यांचं, मग आपलं.
+g I see your point, but the hall is small for two hundred people. | for two hundred people | A fact is **harder to argue with** than a feeling. | तुझा मुद्दा कळतो, पण दोनशे लोकांसाठी हॉल लहान आहे.
+g I see your point, but the hall is small for two hundred people, so what about the school ground? | so what about the school ground | Don't take a plan away without **giving one back**. | तुझा मुद्दा कळतो, पण दोनशे लोकांसाठी हॉल लहान आहे, तर शाळेचं मैदान कसं वाटतं?
+x It's cheap, but however it's far. | It's cheap, but it's far. | From lesson 33: **one** joining word. | ते स्वस्त आहे, पण लांब आहे.
+x I'm not agreeing with that. | I don't agree with that. | From lesson 6: it's a state, so **no "-ing"**. | मी त्याच्याशी सहमत नाही.
+X Even I don't like it. | I don't like it either. | "Even I" means that you're **the last person** they'd expect. | मलाही ते आवडत नाही.
+c Nikhil wants to paint the room black. You don't. What do you say first?
+* Black does look smart. | You've **given** him something. Now he'll listen.
+- Nobody paints rooms black. | You've **taken** everything away.
+a किमतीबद्दल तुझं बरोबर आहे. | You're ; right ; about ; the price. | बरोबर, for a person, is **"you're right"**.
+f It's a good plan, but however it's late. | It's a good plan, but it's late. // It's a good plan. However, it's late. | **One** joining word is enough.
+s मलाही ते पटत नाही. | I [don't/do not] agree with [it/that] either. // I [don't/do not] agree either. // [I'm/I am] not convinced either. // I [don't/do not] think so either. | -ही with a "not" is **"either"**, at the end.
+no Even I don't agree with that. | I also don't agrees.
+
+= think | "I don't think" is softer than "I think it isn't" | नकार पुढे घ्या | don't think | badge | A softer no
+m मला वाटतं, ती चांगली कल्पना नाही. | I don't think it's a good idea. | The "not" has moved forward, next to **"think"**.
+l मला;वाटतं;ती;चांगली कल्पना;नाही > I;don't;think;it's;a good idea > 0-0 1-2 2-3 3-4 4-1! ^1
+u **"I don't think"** म्हटलं, की नकार आपल्या विचाराला लागतो, त्यांच्या कल्पनेला नाही. अजून हळुवार करायचं असेल, तर **"might"** आणि **"a bit"**: It might be a bit small.
+v English likes to be careful with a no. "It's bad" becomes "I don't think it's very good", and "It's too small" becomes **"It might be a bit small"**. The words are soft, but everyone **hears the no**.
+k I don't think it's right. It might be a bit small. | नकार "think" ला लावा.
+g I don't think it's a good idea to start at five. | to start at five | It's **one part** of the plan, and not all of it. | मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही.
+g I don't think it's a good idea to start at five, when half the guests are still at work. | when half the guests are still at work | A picture does **the arguing** for you. | मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही, तेव्हा अर्धे पाहुणे अजून कामावर असतात.
+x I don't think so he'll come. | I don't think he'll come. | "So" already means **तसं**. | मला वाटतं, तो येणार नाही.
+x It might be not enough. | It might not be enough. | "Not" goes **right after "might"**. | ते कदाचित पुरणार नाही.
+X I think you're not understanding. | I don't think I've explained it well. | Blame **your words**, and they'll listen again. | मला वाटतं, मी नीट समजावून सांगितलं नाही.
+c The curry has too much salt, and your friend is proud of it. What do you say?
+* It might be a bit salty. | He'll **hear it**, and he'll cook again.
+- It is really much too salty. | True, but now he's **ordering pizza**.
+a मला वाटतं, आज पाऊस पडणार नाही. | I ; don't ; think ; it'll ; rain ; today. | The "not" moves forward, to **"think"**.
+f I don't think so it's expensive. | I don't think it's expensive. // I do not think it's expensive. | No **"so"** when the sentence goes on.
+s मला वाटतं, हे पुरेसं नाही. | I [don't/do not] think [this is/it's/it is/that's/that is] enough. // I [don't/do not] think this will be enough. | नाही moves to **"don't think"**.
+no I think so this is not enough. | I don't think so this is enough.
+
++ read | Whose turn is it? | bubble | It's Sunday. Tanvi, Sagar and Aaji are playing carrom.
+p "I don't think it's your turn," said Tanvi.
+p "I see your point," said Sagar, "but I might have one more."
+p "You're right that you had one coming. I'm just not sure that you still do."
+p "That's a fair question. Could we go back to the moment when the cat walked across the board?"
+p They went back to the cat. They agreed about the cat. They thanked each other for listening, and they disagreed beautifully for a quarter of an hour. Neither of them raised a voice.
+p Under all this, there was a quiet sound. Tock. Tock. Tock.
+p "So it's my turn after all," said Sagar at last, and he looked down. There was nothing left on the board.
+p "I don't think it is," said Aaji. She was counting her coins. "But I did enjoy listening."
+gl had one coming | एक खेळी मिळायची होती
+gl Neither of them raised a voice | दोघांपैकी कोणीच आवाज चढवला नाही
+gl after all | शेवटी, म्हणजे तसंच
+c What was the quiet sound?
+* Aaji was playing her shots. | Tock, tock, tock, and **the board was empty**.
+- The cat was on the board. | The cat had gone **long before**.
+c How did Tanvi and Sagar argue?
+* politely, and for much too long | They even **thanked** each other.
+- loudly, and with angry words | **Neither** of them raised a voice.
+c "I don't think it is." Why is that line so good?
+* It's as polite as theirs, and final. | The game is **over**.
+- It shows that she's a little confused. | She has **counted** everything.
+j तन्वी आणि सागर इतक्या **सभ्यपणे वाद** घालतात, की खेळायचंच विसरतात. आजी एकही शब्द न बोलता **सगळा बोर्ड साफ** करते, आणि शेवटी त्यांच्याच भाषेत म्हणते, मला नाही वाटत.
+
++ words | Which of these would help at a family meeting about a holiday?
+w it's your turn | तुझी पाळी | पाळी is "turn", and you "take" one. | your turn | It's your turn to cook.
+w a quarter of an hour | पाव तास | "Of an" can't be left out. | for a quarter of an hour | I waited for a quarter of an hour.
+w neither of them | दोघांपैकी कोणीच नाही | For two people. For more, "none of them". | Neither of them raised a voice | Neither of them can swim.
+w raise your voice | आवाज चढवणं | You raise it, and you lower it. | raised a voice | He never raises his voice.
+w after all | शेवटी, अखेर | The end is different from what someone expected. | So it's my turn after all | It didn't rain after all.
+w at last | एकदाचं, शेवटी | After a long wait. "At least" is कमीत कमी. | said Sagar at last | The bus came at last.
+w nothing left | काही उरलं नाही | "Left" goes after the thing. | nothing left on the board | There's no milk left.
+w a fair question | रास्त प्रश्न | "Fair" is गोरा, योग्य and जत्रा. Here, it's योग्य. | That's a fair question | It's a fair price.
+f Neither of my two brothers don't drive. | Neither of my two brothers drives. // Neither of my two brothers drive. | "Neither" already carries **the no**.
+c You waited an hour, and here's the train! What do you say?
+* It's here at last! | एकदाची is **"at last"**.
+- It's here at least! | That's कमीत कमी, and you sound **disappointed**.
+s आता तुझी पाळी आहे. | [It's/It is] your turn now. // Now [it's/it is] your turn. // [It's/It is] your turn. | पाळी is **"turn"**.
+no Now your number is there. | Now is your turn there.
+
++ write | The other side | paper | Find an opinion that you can't stand. Now be so fair to it that its owner would sign your first sentence.
+t College | A friend says that classes should start at seven in the morning. Disagree in four or five sentences.
+y I see your point about seven o'clock. The roads are empty, and the afternoon is free. I just don't think it would work for people who come by train from Karjat. They'd have to leave home at four, and they might sleep through the first class. What about eight?
+t Work | A colleague wants a meeting every morning. Disagree in four or five sentences.
+y You're right that we don't talk enough, and a daily meeting would change that. I'm just not sure that we'd have something new to say each day. By Wednesday, it might be a bit empty. Could we try Mondays and Thursdays for a month, and then decide?
+n त्यांचं काय बरोबर आहे? | What are they right about?
+n एक शंका, हळुवार. | One doubt, with "might" or "I don't think".
+n मग तुमचा पर्याय. | Your own plan, as a question.
+h Would they say, "Yes, that's what I meant"?
+h Did you argue with the plan, and not with the person?
+h Did you give them another plan?
+
++ speak | Pineapple | Your best friend says that pineapple belongs on pizza. (Or that it doesn't. Take the other side.) Disagree, and stay for dinner.
+sp Soft and short | I see your point, but I don't think fruit should be hot.
+sq With a peace offer | You're right that it's sweet, and I do like sweet things. I just don't think it goes with cheese. Shall we get two small ones?
+sm दोन्हींत आधी त्यांचं म्हणणं ऐकल्याचं कळतं. दुसऱ्यात शेवटी तोडगाही आहे, म्हणून वाद संपतो आणि जेवण सुरू होतं.
+n त्यांचं काय बरोबर? | Give them one thing.
+n तुमचं मत, आणि तोडगा. | Your view, and a way out.
+h Did you say what's right before you said what's wrong?
+h Are you still invited?
+
++ test
+f I don't think so she's at home. | I don't think she's at home. // I do not think she's at home. | No **"so"** when the sentence goes on.
+c Your boss's plan has one big hole in it. How do you begin?
+* I like the start of it. | One **true** good thing, and then the hole.
+- I found a big hole. | You may be right, but nobody's **listening** yet.
+s मला वाटतं, तो चुकलेला नाही. | I [don't/do not] think [he's/he is] wrong. // I [don't/do not] think he was wrong. // I [don't/do not] think [he's/he has] made a mistake. // I [don't/do not] think he made a mistake. | नाही moves to **"don't think"**.
+no I think so he is not wrong.
+f I will not able to join the call. | I will not be able to join the call. // I won't be able to join the call. | From lesson 55: "able" needs its **"be"**.
+a तुम्हाला यादी बघायला जमलं का? | Have you ; had ; a chance ; to look at ; the list? | From lesson 54: no blame, only **"a chance"**.
++ revision
+r point | What comes before your "but"? | Something they're right about: I see your point. | आधी त्यांचं, मग आपलं.
+r think | Where does the "not" go in मला वाटतं, ते बरोबर नाही? | Next to "think": I don't think it's right. | नकार "think" ला.
+r words | How do you say पाव तास, and दोघांपैकी कोणीच नाही? | A quarter of an hour, and neither of them. | दोन्ही वापरून एक वाक्य म्हणा.
+f It might be not open today. | It might not be open today. | "Not" goes **right after "might"**.
+s मला वाटतं, त्याला ते आवडणार नाही. | I [don't/do not] think [he'll/he will] like [it/that]. // I [don't/do not] think he would like [it/that]. | नाही moves to **"don't think"**.
+no I don't think so he will like it.
+c A friend says, "I don't enjoy horror films." Neither do you. What do you say?
+* I don't enjoy them either. | -ही with a "not" is **"either"**.
+- Even I don't enjoy them. | It says that you're **the last person** to feel that way.
+a तुझा मुद्दा कळतो, पण उशीर झालाय. | I ; see ; your point, ; but ; it's ; late. | You **"see"** a point, and then you add yours.
