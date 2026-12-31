@@ -68,7 +68,7 @@ found, write a new plan for Chapter 1 as a working site (the old plan's Tasks 4-
 people to try it. Open question: who records natural speech for the listening parts.
 
 ## Files
-- [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the eleven chapters
+- [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the twelve chapters
 - [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — OUT OF DATE after Task 3; kept for Tasks 1-3
 - `tools/make-audio.py 1-1` records new or changed lines (`--redo id` for another take); `tools/check-audio.py 1-1`
   writes down what each one says. Run commands are at the top of each file. Output: `audio/1-1/`
