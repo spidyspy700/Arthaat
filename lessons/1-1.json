@@ -133,19 +133,19 @@
         {
           "wrong": "The report Rohan checked.",
           "right": "Rohan checked the report.",
-          "why": "This is the Marathi order. In English, start with **who**.",
+          "why": "Marathi can put the report first. In English, **who** comes first: Rohan.",
           "mr": "रिपोर्ट रोहनने तपासला."
         },
         {
           "wrong": "My manager the budget has approved.",
           "right": "My manager has approved the budget.",
-          "why": "The action, “has approved”, goes **before the thing**.",
+          "why": "The action, “has approved”, goes **before the thing**, “the budget”.",
           "mr": "माझ्या मॅनेजरने बजेट मंजूर केलं आहे."
         },
         {
           "wrong": "Hindi I can understand.",
           "right": "I can understand Hindi.",
-          "why": "Marathi can start with the topic. English starts with **who**, “I”.",
+          "why": "Marathi can put “Hindi” first. In English, **who** comes first here too: “I”.",
           "mr": "हिंदी मला समजते.",
           "fluent": true
         }
