@@ -7,7 +7,9 @@
 <link rel="stylesheet" href="day-1.css">
 </head>
 <body>
-<main tabindex="-1"></main>
+<button id="menu" type="button" aria-expanded="false" aria-controls="lessons"><b></b><span>All lessons</span></button>
+<aside id="lessons" aria-label="Lessons"></aside>
+<div class="page"><main tabindex="-1"></main></div>
 <script type="module">
 // Preview of Day 1. Answers are checked by the app's real marking code; nothing is saved.
 import { mark } from '../js/marking.js';
@@ -154,7 +156,9 @@ const $ = (s, root = document) => root.querySelector(s);
 const el = (tag, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
 const inMr = (tag, cls, text) => { const n = el(tag, cls, text); n.lang = 'mr'; return n; };
 const button = (text, cls, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
-const main = $('main');
+const main = $('main'), pane = $('aside'), menu = $('#menu');
+const done = new Set();
+const later = [['Day 2', 'Articles with ideas, places and job titles'], ['Day 3', '“I’ve done” or “I did”?'], ['Day 4', 'Verbs that need no preposition'], ['Day 5', 'Indian English that confuses people abroad'], ['Day 6', 'Tricky subjects: is or are?'], ['Day 7', 'Review and test']];
 let redraw = null;
 
 /* The threads between the two languages */
@@ -307,11 +311,11 @@ function emailTask(page) {
 /* Each idea is two short steps: change the sentence yourself, then see the rule in use. */
 const ideas = pages.filter((p) => p.bench);
 const steps = pages.flatMap((p) => {
-  if (!p.bench) return [{ ...p, label: p.menu }];
+  if (!p.bench) return [{ ...p, label: p.menu, page: p.id, last: true }];
   const label = `Idea ${ideas.indexOf(p) + 1} of ${ideas.length}`;
   return [
-    { id: p.id, label, title: p.title, titleMr: p.titleMr, lead: `${p.lead}`, bench: p.bench, saw: p.saw, mr: p.mr },
-    { id: `${p.id}-in-use`, label, title: p.rule[0], lead: p.rule[1], examples: p.rule[2], ask: p.ask },
+    { id: p.id, page: p.id, label, title: p.title, titleMr: p.titleMr, lead: `${p.lead}`, bench: p.bench, saw: p.saw, mr: p.mr },
+    { id: `${p.id}-in-use`, page: p.id, last: true, label, title: p.rule[0], lead: p.rule[1], examples: p.rule[2], ask: p.ask },
   ];
 });
 
@@ -319,6 +323,7 @@ function show(id) {
   const at = Math.max(0, steps.findIndex((s) => s.id === id)), s = steps[at], next = steps[at + 1];
   main.replaceChildren(); redraw = null;
   top(s.label, at);
+  drawPane(s.page);
   const h = el('h1');
   if (s.titleMr) { const [before, after] = s.title.split(s.titleMr); h.append(before, inMr('span', '', s.titleMr), after); } else h.textContent = s.title;
   main.append(h);
@@ -335,7 +340,7 @@ function show(id) {
   if (s.asideMr) { const a = el('div', 'mean'); a.append(inMr('h2', '', s.asideMr[0]), inMr('p', '', s.asideMr[1])); main.append(a); }
   s.ask?.forEach((q) => main.append(question(q)));
   const row = el('div', 'next');
-  row.append(button(next ? 'Continue' : 'Finish', 'button', () => { if (next) location.hash = next.id; else finish(); }));
+  row.append(button(next ? 'Continue' : 'Finish', 'button', () => { if (s.last) done.add(s.page); if (next) location.hash = next.id; else finish(); }));
   main.append(row);
 }
 
@@ -347,11 +352,40 @@ function top(label, at) {
   bar.append(fill); main.append(row, bar);
 }
 
+function drawPane(current) {
+  const at = pages.findIndex((p) => p.id === current), list = el('ol', 'steps'), rest = el('ul', 'later');
+  pages.forEach((p, i) => {
+    const li = el('li', [done.has(p.id) && 'is-done', i > 0 && done.has(pages[i - 1].id) && (done.has(p.id) || i === at) && 'is-reached'].filter(Boolean).join(' ')), a = el('a');
+    a.href = `#${p.id}`;
+    if (i === at) a.setAttribute('aria-current', 'step');
+    a.innerHTML = `<svg viewBox="0 0 19 19" aria-hidden="true"><circle cx="9.5" cy="9.5" r="8"/>${done.has(p.id) ? '<path d="m5.6 9.8 2.7 2.7 5-5.4"/>' : ''}</svg>`;
+    const name = el('span', '', p.menu);
+    if (done.has(p.id)) name.append(el('span', 'unseen', ' (done)'));
+    a.append(name); li.append(a); list.append(li);
+  });
+  later.forEach(([day, title]) => { const li = el('li'); li.append(el('span', '', day), el('span', '', title)); rest.append(li); });
+  const scrolled = pane.scrollTop;
+  pane.replaceChildren(el('p', 'name', 'Roj English'), el('p', '', 'Day 1 of 60'), el('h2', '', 'Today: a, an, the or nothing?'), list, el('h2', '', 'Later this week'), rest);
+  pane.scrollTop = scrolled;
+  $('b', menu).textContent = at < 0 ? 'Day 1: finished' : `Day 1: step ${at + 1} of ${pages.length}`;
+  openPane(false);
+}
+
+function openPane(open) {
+  pane.classList.toggle('is-open', open);
+  menu.setAttribute('aria-expanded', open);
+  $('span', menu).textContent = open ? 'Close' : 'All lessons';
+}
+menu.onclick = () => openPane(!pane.classList.contains('is-open'));
+pane.onclick = (event) => { if (event.target.closest('[aria-current]')) openPane(false); };
+addEventListener('keydown', (event) => { if (event.key === 'Escape' && pane.classList.contains('is-open')) { openPane(false); menu.focus(); } });
+
 function finish() {
   main.replaceChildren();
+  drawPane();
   top('Finished', steps.length);
   main.append(el('h1', '', 'That’s Day 1'), el('p', 'lead', 'In the real app, anything you got wrong would come back tomorrow, then 3 days after that, and then 7 days later.'));
-  const row = el('div', 'next'); row.append(button('Go through it again', 'button', () => { location.hash = steps[0].id; })); main.append(row);
+  const row = el('div', 'next'); row.append(button('Go through it again', 'button', () => { done.clear(); location.hash = steps[0].id; })); main.append(row);
   scrollTo(0, 0);
 }
 

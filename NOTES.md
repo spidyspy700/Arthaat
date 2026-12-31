@@ -22,7 +22,10 @@ syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
   look's colours and system fonts (navy, Marathi magenta, marigold, pale blue paper). Keep those.
 - 2026-12-31 — Fourth look, waiting for the user's yes: the sentence in two languages leads the page. Set the
   situation above it, change the marigold word below it, and see the listener's reply and the Marathi meaning.
-  Each idea is two steps: change the sentence, then examples and a question. No side menu.
+  Each idea is two steps: change the sentence, then examples and a question.
+- 2026-12-31 — The user asked for a side pane that shows which lesson they are on, and for orange in the theme.
+  Pane: today's steps on one thread, then the rest of the week; behind "All lessons" below 600px. Orange means
+  "you": progress, the current step and Continue. Marigold stays for the word being learned.
 
 ## Next steps
 **Resume here:** PAUSED by the user (Tasks 1-3 of the plan are done). Get their yes on the rebuilt Day 1 preview
