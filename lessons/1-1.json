@@ -585,7 +585,7 @@
           "pick": 1
         },
         "mr": "मराठीत “नेहमी” पुढे-मागे केलं, तरी चालतं. इंग्रजीत “always” ची **जागा ठरलेली** आहे: always checks. usually, often, never, just हे शब्दही असेच.",
-        "en": "A few words do this: always, usually, often, never, already, just and also. They go **just before the action**, or **right after a helper** such as “has” or “will”. With “is”, they go after it: Rohan is always careful."
+        "en": "A few words do this: always, usually, often, never, already, just and also. They go **just before the action**, or **right after** “has” or “will”. With “is”, they go after it: Rohan is always careful."
       },
       "takeaway": [
         "“Always”, “already” and “also” go just before the action, and after “has”, “will” or “is”.",
@@ -601,7 +601,7 @@
         {
           "wrong": "We have sent already the invoice.",
           "right": "We have already sent the invoice.",
-          "why": "“Already” goes **right after the helper**, “have”.",
+          "why": "“Already” goes **right after “have”**.",
           "mr": "आम्ही इन्व्हॉइस आधीच पाठवलं आहे."
         },
         {
@@ -625,7 +625,7 @@
             },
             {
               "text": "I’ve already booked the tickets.",
-              "reason": "“Already” goes **right after the helper**, “have”."
+              "reason": "“Already” goes **right after “have”**."
             },
             {
               "text": "Already I’ve booked the tickets.",
@@ -718,7 +718,7 @@
             "I always set out early, but the train's already gone today.",
             "I always set out early, but the train's already departed today."
           ],
-          "reason": "“Always” goes **before the action**, “leave”. “Already” goes **right after the helper**, “has”."
+          "reason": "“Always” goes **before the action**, “leave”. “Already” goes **right after “has”**."
         }
       ],
       "grow": [
@@ -1151,7 +1151,7 @@
         "Mira's already sent the e-mail.",
         "Mira's already sent the mail."
       ],
-      "reason": "The helper is “has”, so: **has already sent**."
+      "reason": "“Already” goes right after “has”: **has already sent**."
     }
   ],
   "revision": {
@@ -1234,11 +1234,11 @@
         "options": [
           {
             "text": "The guests have left just the hotel.",
-            "reason": "“Just” goes **after the helper**, “have”."
+            "reason": "“Just” goes **after “have”**."
           },
           {
             "text": "The guests have just left the hotel.",
-            "reason": "The helper is “have”, so: **have just left**."
+            "reason": "“Just” goes right after “have”: **have just left**."
           }
         ]
       },
