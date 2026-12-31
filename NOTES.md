@@ -88,9 +88,10 @@ the tests check its pattern for every lesson.
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 
-**Test copy online** *(user, 2026-12-31: Cloudflare, to test on a real learner)*: `python tools/build-site.py` makes `site/` (website only, hidden from
-search engines). The user drags `site/` into Cloudflare: Workers & Pages > Create application > Get started > Drag and drop your files. To update: open the
-project > Create a new deployment. Try lesson 1 on one person before building the chapter test: time it, watch where they stop, ask for the three points in Marathi.
+**Test copy online: https://arthaat.pages.dev** *(user, 2026-12-31: Cloudflare, to test on a real learner)*. Cloudflare Pages project `arthaat`, uploaded by hand from the
+browser pane, where the user is signed in. Hidden from search engines. **It doesn't update itself:** run `python tools/build-site.py`, then open the project >
+Create a new deployment > upload `site/` (production). Use Pages, not "Upload your static files": that gives a workers.dev link with the account name in it.
+Try lesson 1 on one person before building the chapter test: time it, watch where they stop, ask for the three points in Marathi.
 
 **Voices are paused** *(user, 2026-12-31: a bottleneck)*: record everything once all chapters are written and checked. 1.1 has its recordings, but
 the new ones haven't been checked by ear or by `check-audio.py`. A lesson with no `audio/<id>/index.json` shows no Listen buttons. 1.1's story
