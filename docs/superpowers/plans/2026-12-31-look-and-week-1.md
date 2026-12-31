@@ -70,7 +70,12 @@
 // Lesson day
 { day, kind: 'lesson', title, titleMr,
   quickTest: [Exercise /* 8 */],
-  rule: [{ textMr, examples: [{ en, mr }] } /* 4-6 */],
+  rule: [{ part: 'rule'|'why'|'forms'|'exceptions'|'mistakes'|'summary', titleMr,
+           textMr: [string],                              // paragraphs
+           link: { mr: [string], en: [string], pairs: [[0, 0]], key: 1 },  // optional, joined words
+           table: { headMr: [string], rows: [[string]] }, // optional
+           examples: [{ en, mr }],
+           mistakes: [{ wrong, right, whyMr }] } /* 8-12 */],
   practice: [Exercise /* 12 */],
   reading: { title, paragraphs: [string], glossary: [{ word, mr }], questions: [Exercise /* 3 */] },
   writing: { promptMr, model: [string /* 3 */], checklistMr: [string /* 3-4 */] } }
@@ -100,9 +105,10 @@
 - [ ] **Step 1:** Run `git init -b main`, then `git switch -c week-1`. If `git config user.email` is empty, set name and email for this repository only, copied from the local config of `C:\claudepro\learning\ipo-drhp`. If that is empty too, ask the user.
 - [ ] **Step 2:** Create `package.json` with `"private": true`, `"type": "module"`, and scripts `start` = `node tools/serve.js`, `test` = `node --test`, `check` = `node tools/check-content.js`.
 - [ ] **Step 3:** Write `tools/serve.js` with `node:http`. Bind to `127.0.0.1:8090`; send explicit MIME types for html, css, js, json, webmanifest, svg and png (Windows can mislabel `.js`, which breaks modules); send `Cache-Control: no-store`; return 404 for missing files and for any path outside the project.
-- [ ] **Step 4:** Build `mockups/look.html` with four static screens stacked at 360 px, using the `frontend-design` skill if available:
+- [ ] **Step 4:** Build `mockups/look.html` with five static screens stacked at 360 px, using the `frontend-design` skill if available:
   - home: the "आजचा धडा सुरू करा" button and the 60-day map with done, open, locked and coming-soon days
-  - rule: one idea, two examples with an audio button
+  - rule: one idea in depth, with the reason and examples with an audio button
+  - rule, continued: positions table, exceptions and common mistakes
   - exercise: arrange the words for "We go to work by train."
   - feedback: a wrong answer with highlighted differences, the reason, and "माझंही बरोबर आहे"
 
@@ -244,7 +250,7 @@ test('choose compares the option index', () => {
   - `loadCourse()`, `loadDay(n)`, `loadPrompts()`, and `loadExercises(ids): Promise<Exercise[]>`, which leaves out ids that no longer exist
 
 - [ ] **Step 1: Write the failing tests**
-  - `checkDay` reports one problem for each of: 7 quick questions, 11 practice exercises, a missing `reasonMr`, a duplicate id, an id with the wrong day, `correct` outside `options`, an option without `reasonMr`, an `arrange` answer that does not use exactly its `words`, a `gap` prompt without `___`, a `fix` prompt that is itself marked correct, and a test question without `covers`.
+  - `checkDay` reports one problem for each of: 7 quick questions, 11 practice exercises, a missing `reasonMr`, 7 rule screens, a lesson without each of the parts `why`, `exceptions`, `mistakes` and `summary`, fewer than 4 `mistakes`, fewer than 15 rule examples, a duplicate id, an id with the wrong day, `correct` outside `options`, an option without `reasonMr`, an `arrange` answer that does not use exactly its `words`, a `gap` prompt without `___`, a `fix` prompt that is itself marked correct, and a test question without `covers`.
   - `buildScreens for a lesson`: 8 quick, 1 offer-skip, all rules, due exercises with `review: true`, 12 practice, 1 reading, 3 reading questions, 1 writing, in that order.
   - `buildScreens for a test`: due exercises, 20 questions, 1 explain.
   - `testResult`: 13 of 20 gives `score` 65 and `repeatDays` listing days where at least half of the questions were wrong; if no day qualifies, the day with most mistakes. 14 of 20 gives 70 and `[]`.
@@ -278,7 +284,9 @@ Rules for every lesson:
 - Reading is 100-150 words, with at least five uses of the day's point.
 - List every reasonable correct answer, including valid articles, tenses and word orders. Rewrite the prompt if there are more than about eight.
 - Do not mark a point before its day. If a sentence before Day 4 needs an article, show it in the prompt or accept every version.
-- Rules start from a Marathi sentence and compare it with the English one. No rule screen has more than 60 Marathi words.
+- **Grammar is taught in full** (user, 2026-12-31: detailed, "not a time-wasting website"). Each lesson has 8-12 rule screens covering all of these: the complete rule, why English works this way, a table of forms or positions, every exception a learner will meet, at least 4 mistakes Marathi speakers make with the reason for each, and a one-screen summary.
+- At least 15 English examples with Marathi meanings in the rule screens of each lesson, from simple to office-level sentences.
+- Rules start from a Marathi sentence and compare it with the English one. No rule screen has more than 120 Marathi words; split longer ones.
 
 ### Task 6: Play a lesson
 

@@ -1,0 +1,261 @@
+/* Roj English
+   Idea: Marathi letters hang from a line, English letters stand on four lines
+   (the चार रेघी school notebook). Threads join the words that mean the same.
+   Marathi words are magenta, English words are ink blue, everywhere. */
+
+:root {
+  --paper: #f5f8fd;
+  --sheet: #ffffff;
+  --ink: #1d2b72;
+  --ink-soft: #4c5787;
+  --marathi: #a01558;
+  --rule-blue: #8fafe8;
+  --rule-red: #e87f8c;
+  --thread: #7f93cf;
+  --marigold: #f4b223;
+  --good: #17694a;
+  --good-wash: #e2f4ea;
+  --bad: #ac1f2d;
+  --bad-wash: #fdebec;
+  --edge: #cdd8f0;
+  --radius: 10px;
+  --gap: 16px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 17px/1.65 "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, p, ol, ul { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+h1 { font-size: 27px; line-height: 1.4; font-weight: 700; }
+h2 { font-size: 20px; line-height: 1.45; font-weight: 700; }
+
+.page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: var(--gap);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.quiet { color: var(--ink-soft); font-size: 15px; }
+.mr { color: var(--marathi); }
+
+/* Buttons */
+.button {
+  display: block;
+  width: 100%;
+  min-height: 54px;
+  padding: 10px 18px;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #fff;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.button:active { transform: translateY(2px); }
+.button--plain { background: transparent; color: var(--ink); }
+.button:disabled { background: #dfe5f3; border-color: #dfe5f3; color: var(--ink-soft); cursor: default; }
+
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; }
+
+/* Four-line writing: each word carries its own piece of the lines, so they
+   join up along the row and still wrap on a narrow screen. */
+.lines { display: flex; flex-wrap: wrap; background: var(--sheet); font-size: 29px; line-height: 1.9; }
+.lines__word, .lines__rest {
+  position: relative;
+  overflow: hidden;
+  padding: 0 .15em;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  white-space: nowrap;
+}
+.lines__word:first-child { padding-left: .45em; }
+.lines__rest { flex: 1 0 0; }
+button.lines__word { cursor: pointer; }
+.lines__word::before, .lines__rest::before {
+  content: "\200b";
+  display: inline-block;
+  width: 0;
+}
+.lines__base {
+  position: relative;
+  display: inline-block;
+  width: 0;
+  height: 0;
+  vertical-align: baseline;
+}
+.lines__base::before {
+  content: "";
+  position: absolute;
+  left: -40em;
+  width: 80em;
+  top: -.75em;
+  height: 1.04em;
+  background:
+    linear-gradient(var(--rule-red), var(--rule-red)) 0 0 / 100% 1px no-repeat,
+    linear-gradient(var(--rule-blue), var(--rule-blue)) 0 .25em / 100% 1px no-repeat,
+    linear-gradient(var(--rule-blue), var(--rule-blue)) 0 .75em / 100% 1px no-repeat,
+    linear-gradient(var(--rule-red), var(--rule-red)) 0 100% / 100% 1px no-repeat;
+}
+.lines__text { position: relative; }
+
+/* The same sentence in both languages, joined by threads */
+.threads { position: relative; }
+.threads__row { display: flex; justify-content: space-between; gap: 8px; }
+.threads__row--mr { color: var(--marathi); font-size: 25px; font-weight: 600; line-height: 1.7; }
+.threads__row--en { font-size: 25px; font-weight: 600; line-height: 1.7; }
+.threads__space { height: 64px; }
+.threads svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.threads path { fill: none; stroke: var(--thread); stroke-width: 2; stroke-linecap: round; }
+.threads path.is-key { stroke: var(--marigold); stroke-width: 5; }
+@media (prefers-reduced-motion: no-preference) {
+  .threads--first path { stroke-dasharray: 1; stroke-dashoffset: 1; stroke-linecap: butt; animation: draw .8s .25s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+}
+
+/* Home */
+.top { display: flex; justify-content: space-between; align-items: center; min-height: 44px; }
+.top__name { font-size: 20px; font-weight: 700; }
+.link {
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.today { display: flex; flex-direction: column; gap: 14px; }
+
+.week__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 0; }
+.week + .week { border-top: 1px solid var(--edge); }
+.week--soon { color: var(--ink-soft); }
+.week--soon h2 { font-size: 17px; font-weight: 500; }
+
+.day {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  line-height: 1.4;
+  text-align: left;
+}
+button.day { cursor: pointer; }
+.day__number {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 2px solid var(--edge);
+  border-radius: 50%;
+  font-weight: 700;
+  line-height: 1;
+}
+.day__state { font-size: 14px; color: var(--ink-soft); }
+.day--done .day__number { background: var(--ink); border-color: var(--ink); color: #fff; }
+.day--skipped .day__number { border-color: var(--ink); }
+.day--open { font-weight: 700; }
+.day--open .day__number { background: var(--marigold); border-color: var(--marigold); }
+.day--open .day__state { color: var(--ink); }
+.day--locked { color: var(--ink-soft); }
+
+/* Lesson */
+.progress { display: grid; gap: 8px; }
+.progress__row { display: flex; justify-content: space-between; align-items: center; }
+.progress__bar { height: 8px; border-radius: 4px; background: #dfe6f6; overflow: hidden; }
+.progress__fill { height: 100%; background: var(--marigold); }
+
+.example { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; }
+.example__en { font-size: 20px; font-weight: 600; line-height: 1.5; }
+.example__mr { color: var(--marathi); }
+.example__listen { grid-row: 1 / span 2; grid-column: 2; }
+.listen {
+  min-width: 64px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 2px solid var(--edge);
+  border-radius: 22px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.ask { display: grid; gap: 4px; }
+.ask__sentence { color: var(--marathi); font-size: 23px; font-weight: 600; line-height: 1.5; }
+
+.bank { display: flex; flex-wrap: wrap; gap: 10px; }
+.word {
+  min-width: 48px;
+  min-height: 48px;
+  padding: 4px 14px;
+  border: 2px solid var(--ink);
+  border-bottom-width: 4px;
+  border-radius: 6px;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+  font-size: 20px;
+  cursor: pointer;
+}
+.word:active { transform: translateY(2px); border-bottom-width: 2px; margin-bottom: 2px; }
+
+/* Feedback */
+.verdict { display: grid; gap: 12px; padding: 16px; border-radius: var(--radius); }
+.verdict--bad { background: var(--bad-wash); }
+.verdict--good { background: var(--good-wash); }
+.verdict h2 { color: var(--bad); }
+.verdict--good h2 { color: var(--good); }
+.verdict__line { font-size: 21px; line-height: 1.7; }
+.verdict__label { display: block; font-size: 14px; line-height: 1.4; color: var(--ink-soft); }
+.verdict del { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 2px; }
+.verdict ins {
+  color: var(--good);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 5px;
+}
+
+.actions { display: grid; gap: 10px; }
+
+/* Detailed rules */
+.slots { width: 100%; border-collapse: collapse; background: var(--sheet); }
+.slots th, .slots td { padding: 9px 8px; border-bottom: 1px solid var(--rule-blue); text-align: left; vertical-align: baseline; line-height: 1.45; }
+.slots tr:first-child > * { border-top: 1px solid var(--rule-red); }
+.slots tr:last-child > * { border-bottom-color: var(--rule-red); }
+.slots th { width: 27%; font-size: 14px; font-weight: 500; color: var(--ink-soft); }
+.slots td[lang="en"] { font-weight: 700; }
+.note { display: grid; gap: 8px; }
+.mistakes { display: grid; gap: 18px; }
+.mistakes del, .mistakes ins { text-decoration: none; }
+.mistakes del { color: var(--bad); }
+.mistakes ins { color: var(--good); }
+.mistakes del::before { content: "\2717\00a0"; }
+.mistakes ins::before { content: "\2713\00a0"; }
+.mistakes li { padding-left: 14px; border-left: 4px solid var(--marigold); }

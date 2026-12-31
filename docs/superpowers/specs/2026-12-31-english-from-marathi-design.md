@@ -30,6 +30,7 @@ It should be an online page that anyone can open.
 - No scoring of pronunciation. Learners can listen and read aloud *(my call)*.
 
 **It has failed if**
+- the grammar is thin, so the learner's time is wasted *(user, 2026-12-31)*
 - it feels like a grammar textbook on a screen
 - it marks a correct answer wrong and gives no way to say so
 - someone who already knows a topic has to sit through it
@@ -55,10 +56,10 @@ beside new answers to the same prompts on Day 30 and Day 60, so progress is visi
 | Time | Step | What happens |
 |---|---|---|
 | 3 min | Quick test | 8 questions on today's topic. 7 or more correct: offer to skip the day |
-| 5 min | The rule | Short explanation in Marathi, one idea per screen, with examples and audio |
-| 12 min | Practice | About 15 exercises, easiest first, including old mistakes that are due |
-| 5 min | Reading | A short story, email or conversation with 3 questions |
-| 5 min | Writing | 3 sentences, then a model answer and a checklist |
+| 10 min | The rule | Detailed explanation in Marathi: the full rule, why it works that way, exceptions, common mistakes and many examples with audio |
+| 10 min | Practice | About 15 exercises, easiest first, including old mistakes that are due |
+| 4 min | Reading | A short story, email or conversation with 3 questions |
+| 3 min | Writing | 3 sentences, then a model answer and a checklist |
 
 **Review and test days** *(my call)* have a different shape: old mistakes that are due (5 min), a mixed
 test of 20 questions (15 min), then the wrong answers explained (10 min). A final test has 40 questions,

@@ -1,0 +1,10 @@
+{
+  "name": "roj-english",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test",
+    "check": "node tools/check-content.js"
+  }
+}
