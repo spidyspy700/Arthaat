@@ -92,5 +92,6 @@ for (const [file, lesson] of lessons) {
     const texts = [...models, ...rows.flatMap(([en, , mr]) => [en, mr]), ...(lesson.speak ? [lesson.speak.plain[1], lesson.speak.polished[1]] : []), ...lesson.words.list.map((w) => w.example)];
     for (const text of texts) assert.ok(index.lines[text] && existsSync(new URL(index.lines[text], home)), text);
     assert.ok(existsSync(new URL(index.story, home)));
+    assert.equal(index.storyText, lesson.read.story.join('\n'), 'the story has changed since it was recorded');
   });
 }

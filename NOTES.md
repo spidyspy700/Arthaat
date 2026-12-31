@@ -74,6 +74,9 @@ Work is on branch `week-1`.
   is now "Word order"; the email version is kept as `lessons/drafts/clear-update.json` for chapter 10.
 - 2026-12-31 — `index.html` is now a landing page (user's request): what it is, what you gain, a one-minute sample taken live
   from lesson 1, the half hour, the chapters, questions, start. Drawings moved to `js/art.js`, shared with the lessons.
+- 2026-12-31 — Lesson 1.1 tested end to end (user: "Test lesson 1 first"). Fixed: good answers that were marked wrong, a wrong
+  story introduction, a "fill in / fill up the form" question that tested the wrong thing. For every lesson, add good and bad
+  answers to `tests/fair-answers.test.js`; the tests also fail when a story has changed since it was recorded.
 
 ## Next steps
 **Waiting for the user:** whether lesson 1.1, "Word order", is clear, best tested with the same person who found the first

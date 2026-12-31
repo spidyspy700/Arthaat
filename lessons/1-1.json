@@ -315,7 +315,8 @@
           ],
           "accepted": [
             "Meera explained the budget in the office yesterday.",
-            "Yesterday Meera explained the budget in the office."
+            "Yesterday Meera explained the budget in the office.",
+            "In the office yesterday, Meera explained the budget."
           ],
           "reason": "Who, action, thing. Then the place, and then the time."
         },
@@ -336,7 +337,68 @@
             "We showed our project at college on Monday.",
             "On Monday, we presented the project in college.",
             "On Monday, we presented our project in college.",
-            "On Monday, we presented our project at college."
+            "On Monday, we presented our project at college.",
+            "We presented the project in the college on Monday.",
+            "We presented the project at the college on Monday.",
+            "We presented our project in the college on Monday.",
+            "We presented our project at the college on Monday.",
+            "We presented a project in college on Monday.",
+            "We presented a project at college on Monday.",
+            "We presented a project in the college on Monday.",
+            "We presented a project at the college on Monday.",
+            "We showed the project in the college on Monday.",
+            "We showed the project at the college on Monday.",
+            "We showed our project in the college on Monday.",
+            "We showed our project at the college on Monday.",
+            "We showed a project in college on Monday.",
+            "We showed a project at college on Monday.",
+            "We showed a project in the college on Monday.",
+            "We showed a project at the college on Monday.",
+            "We demonstrated the project in college on Monday.",
+            "We demonstrated the project at college on Monday.",
+            "We demonstrated the project in the college on Monday.",
+            "We demonstrated the project at the college on Monday.",
+            "We demonstrated our project in college on Monday.",
+            "We demonstrated our project at college on Monday.",
+            "We demonstrated our project in the college on Monday.",
+            "We demonstrated our project at the college on Monday.",
+            "We demonstrated a project in college on Monday.",
+            "We demonstrated a project at college on Monday.",
+            "We demonstrated a project in the college on Monday.",
+            "We demonstrated a project at the college on Monday.",
+            "On Monday, we presented the project at college.",
+            "On Monday, we presented the project in the college.",
+            "On Monday, we presented the project at the college.",
+            "On Monday, we presented our project in the college.",
+            "On Monday, we presented our project at the college.",
+            "On Monday, we presented a project in college.",
+            "On Monday, we presented a project at college.",
+            "On Monday, we presented a project in the college.",
+            "On Monday, we presented a project at the college.",
+            "On Monday, we showed the project in college.",
+            "On Monday, we showed the project at college.",
+            "On Monday, we showed the project in the college.",
+            "On Monday, we showed the project at the college.",
+            "On Monday, we showed our project in college.",
+            "On Monday, we showed our project at college.",
+            "On Monday, we showed our project in the college.",
+            "On Monday, we showed our project at the college.",
+            "On Monday, we showed a project in college.",
+            "On Monday, we showed a project at college.",
+            "On Monday, we showed a project in the college.",
+            "On Monday, we showed a project at the college.",
+            "On Monday, we demonstrated the project in college.",
+            "On Monday, we demonstrated the project at college.",
+            "On Monday, we demonstrated the project in the college.",
+            "On Monday, we demonstrated the project at the college.",
+            "On Monday, we demonstrated our project in college.",
+            "On Monday, we demonstrated our project at college.",
+            "On Monday, we demonstrated our project in the college.",
+            "On Monday, we demonstrated our project at the college.",
+            "On Monday, we demonstrated a project in college.",
+            "On Monday, we demonstrated a project at college.",
+            "On Monday, we demonstrated a project in the college.",
+            "On Monday, we demonstrated a project at the college."
           ],
           "reason": "Who, action, thing: we presented the project. Then the place, and then the time."
         }
@@ -476,7 +538,9 @@
             "we"
           ],
           "accepted": [
-            "We usually meet on Mondays."
+            "We usually meet on Mondays.",
+            "On Mondays we usually meet.",
+            "Usually we meet on Mondays."
           ],
           "reason": "“Usually” goes before the action. The time goes last."
         },
@@ -484,16 +548,15 @@
           "id": "c4",
           "type": "type",
           "ask": "Say this in English. Use “already”.",
-          "quote": "मी फॉर्म आधीच भरला आहे.",
+          "quote": "मी बिल आधीच भरलं आहे.",
           "quoteMr": true,
           "accepted": [
-            "I have already filled in the form.",
-            "I have already filled the form.",
-            "I have already filled out the form.",
-            "I have already filled the form in.",
-            "I have already completed the form."
+            "I have already paid the bill.",
+            "I have paid the bill already.",
+            "I have already paid my bill.",
+            "I already paid the bill."
           ],
-          "reason": "The helper is “have”, so: have already filled in."
+          "reason": "The helper is “have”, so: have already paid."
         }
       ]
     }
@@ -502,9 +565,9 @@
     "menu": "Story: the wrong cake",
     "title": "The wrong cake",
     "art": "cake",
-    "lead": "This is what happens when English words stand in Marathi order. See if you can spot the mistake before Leena does.",
+    "lead": "This is what happens when English words stand in Marathi order: one short sentence, and one wrong cake.",
     "story": [
-      "Rohan had been in his first job for four days when he was asked, at the last minute, to announce the result of the office cricket final. He was tired, he was in a hurry, and he translated straight from Marathi: “Accounts team Sales team defeated yesterday.”",
+      "Rohan had been in his first job for four days when he was asked, at the last minute, to announce the result of the office cricket final. He was tired, he was in a hurry, and he translated straight from Marathi: “Accounts team Sales team yesterday defeated.”",
       "In his head, the sentence made perfect sense. In Marathi, it would have made sense to everyone. But Leena from HR, who hadn’t seen the match, read the first name, noticed the word “defeated”, assumed the rest, and ordered a cake.",
       "The cake arrived at four o’clock. It said, “Well played, Accounts!”",
       "The Accounts team, who had lost by ninety runs, looked at it for a long time. Then their captain, a man known for checking every bill twice, picked up the knife and said that it would be rude to question the paperwork.",
@@ -683,7 +746,9 @@
           "Meera pointed out my mistake.",
           "Meera pointed my mistake out.",
           "Meera pointed out my error.",
-          "Meera pointed out my mistake to me."
+          "Meera pointed out my mistake to me.",
+          "Meera has pointed out my mistake.",
+          "Mira pointed out my mistake."
         ],
         "reason": "“Point out” is polite and exact: she noticed it and told you."
       },
@@ -691,7 +756,7 @@
         "id": "w3",
         "type": "arrange",
         "ask": "Put this in English",
-        "quote": "कंपनीने कालच नवीन ऑफिस जाहीर केलं.",
+        "quote": "कंपनीने काल नवीन ऑफिस जाहीर केलं.",
         "quoteMr": true,
         "parts": [
           "a new office",
@@ -835,8 +900,41 @@
       "quoteMr": true,
       "accepted": [
         "Meera has already sent the email.",
+        "Meera has sent the email already.",
+        "Meera already sent the email.",
+        "Meera has already sent the e-mail.",
+        "Meera has sent the e-mail already.",
+        "Meera already sent the e-mail.",
         "Meera has already sent the mail.",
-        "Meera has already sent an email."
+        "Meera has sent the mail already.",
+        "Meera already sent the mail.",
+        "Meera has already sent an email.",
+        "Meera has sent an email already.",
+        "Meera already sent an email.",
+        "Meera has already sent an e-mail.",
+        "Meera has sent an e-mail already.",
+        "Meera already sent an e-mail.",
+        "Mira has already sent the email.",
+        "Mira has sent the email already.",
+        "Mira already sent the email.",
+        "Mira has already sent the e-mail.",
+        "Mira has sent the e-mail already.",
+        "Mira already sent the e-mail.",
+        "Mira has already sent the mail.",
+        "Mira has sent the mail already.",
+        "Mira already sent the mail.",
+        "Mira has already sent an email.",
+        "Mira has sent an email already.",
+        "Mira already sent an email.",
+        "Mira has already sent an e-mail.",
+        "Mira has sent an e-mail already.",
+        "Mira already sent an e-mail.",
+        "Meera's already sent the email.",
+        "Meera's already sent the e-mail.",
+        "Meera's already sent the mail.",
+        "Mira's already sent the email.",
+        "Mira's already sent the e-mail.",
+        "Mira's already sent the mail."
       ],
       "reason": "The helper is “has”, so: has already sent."
     }
@@ -886,7 +984,8 @@
           "Tanvi"
         ],
         "accepted": [
-          "Tanvi took this photo in Pune."
+          "Tanvi took this photo in Pune.",
+          "In Pune Tanvi took this photo."
         ],
         "reason": "Who, action, thing. Then the place."
       },
@@ -907,7 +1006,8 @@
         "quote": "I drink usually tea in the morning.",
         "accepted": [
           "I usually drink tea in the morning.",
-          "In the morning, I usually drink tea."
+          "In the morning, I usually drink tea.",
+          "Usually, I drink tea in the morning."
         ],
         "reason": "“Usually” goes just before the action, “drink”."
       },
@@ -937,7 +1037,13 @@
           "This sentence doesn't make sense.",
           "This sentence makes no sense.",
           "This sentence doesn't make any sense.",
-          "The sentence doesn't make sense."
+          "The sentence doesn't make sense.",
+          "This sentence doesn't make sense to me.",
+          "This sentence doesn't make any sense to me.",
+          "This sentence makes no sense to me.",
+          "The sentence makes no sense.",
+          "The sentence doesn't make any sense.",
+          "I can't make sense of this sentence."
         ],
         "reason": "“Make sense” does the whole job. You can also say, “This doesn’t make sense to me”, which is softer."
       },

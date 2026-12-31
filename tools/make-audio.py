@@ -93,6 +93,7 @@ def main():
             out, parts = home / f"{k}.mp3", []
             if text == story:
                 index["story"] = out.name
+                index["storyText"] = story  # lets the tests notice when the story has changed since
             else:
                 index["lines"][text] = out.name
             if lang == "mr":
