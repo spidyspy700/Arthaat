@@ -35,7 +35,7 @@ k No choice? "Have to". Later: "will have to". Past: "had to". | पर्या
 g We'll have to fill in the form today because the office is closed tomorrow. | because the office is closed tomorrow | The reason shows **why there's no choice**. | आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे.
 g We'll have to fill in the form today because the office is closed tomorrow and Friday is the last day. | and Friday is the last day | **One rule, two reasons**. Each is a full little sentence. | आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे आणि शुक्रवार शेवटचा दिवस आहे.
 x I must to go now. | I must go now. | After "must", **no "to"**. After "have", there is one: "have to go". | मला आता जायलाच हवं.
-x She have to work on Sundays. | She has to work on Sundays. | One person: **"has to"**, as in lesson 5. | तिला रविवारी काम करावं लागतं.
+x She have to work on Sundays. | She has to work on Sundays. | One person: **"has to"**, as in lesson 6. | तिला रविवारी काम करावं लागतं.
 X I had to went home early. | I had to go home early. | "Had" already shows the past, so the action stays **short: "go"**. | मला लवकर घरी जावं लागलं.
 c The last bus leaves at nine, and it's ten to nine. What do you tell your friends?
 * I have to go now. | **The bus decides**, not you.

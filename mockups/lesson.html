@@ -22,6 +22,7 @@ import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/pr
 import { chapters, lessonNumber, lessons } from '../js/course.js';
 import { allDue, blank, firstWords, keepFirst, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { lessonMenu } from '../js/menu.js';
+import { tenseTable } from '../js/tenses.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
 
 const asked = new URLSearchParams(location.search).get('lesson');
@@ -43,7 +44,7 @@ const progress = (id = here) => everyone()[id];
 const keep = (state, id = here) => { if (rehearsal) rehearsal[id] = state; else { stores[id].progress = state; save(id); } };
 const revisionDay = () => (rehearsal ? tomorrow : today);
 // Old mistakes can come from any lesson, so keep every lesson that has some at hand.
-const exercises = (l) => l.questions ?? [...l.test, ...l.ideas.flatMap((i) => i.try), ...l.read.ask, ...l.words.ask, ...l.revision.fresh, ...l.revision.recall];
+const exercises = (l) => l.questions ?? [...(l.map?.ask ?? []), ...l.test, ...l.ideas.flatMap((i) => i.try), ...l.read.ask, ...l.words.ask, ...l.revision.fresh, ...l.revision.recall];
 const known = new Map([[here, lesson]]);
 await Promise.all(ids.filter((id) => id !== here && (stores[id].progress.mistakes.length || (isTest && id.startsWith(`${lesson.chapter}-`)))).map(async (id) => { try { known.set(id, await load(id)); } catch { /* offline: leave its mistakes for another day */ } }));
 const find = ({ lesson: from, id }) => { const l = known.get(from); return l && exercises(l).find((x) => x.id === id); };
@@ -304,7 +305,7 @@ function speaking(s) {
 const pages = isTest ? [
   { id: 'goal', menu: lesson.goal.menu }, { id: 'questions', menu: lesson.goal.parts[0][0] }, { id: 'write', menu: lesson.write.menu }, { id: 'ways', menu: lesson.ways.menu }, { id: 'result', menu: lesson.result.menu },
 ] : [
-  { id: 'goal', menu: lesson.goal.menu }, ...ideas.map(({ id, menu }) => ({ id, menu })),
+  { id: 'goal', menu: lesson.goal.menu }, ...(lesson.map ? [{ id: 'map', menu: lesson.map.menu }] : []), ...ideas.map(({ id, menu }) => ({ id, menu })),
   { id: 'read', menu: lesson.read.menu }, { id: 'words', menu: lesson.words.menu }, { id: 'write', menu: lesson.write.menu }, ...(lesson.speak ? [{ id: 'speak', menu: lesson.speak.menu }] : []), { id: 'check', menu: 'Check yourself' }, { id: 'minute', menu: 'In one minute' },
 ];
 // The chapter test: its questions, a real message, one thought three ways, and what to do next.
@@ -342,6 +343,7 @@ const understandThenUse = (idea) => [
 ];
 const lessonSteps = isTest ? testSteps() : [
   { id: 'goal', page: 'goal', scene: lesson.goal.scene, label: 'What you’ll learn', title: `${number}. ${lesson.title}`, titleMr: lesson.titleMr, lead: lesson.goal.lead, last: true, body: goalPage },
+  ...(lesson.map ? [{ ...lesson.map, id: 'map', page: 'map', label: 'Understand', last: true, body: () => [tenseTable(), inMr('p', 'gloss', lesson.map.noteMr), section('करून पहा', 'Try'), ...lesson.map.ask.map((q) => question(q))] }] : []),
   ...ideas.flatMap(lesson.compareFirst ? understandThenUse : (idea) => [
     { id: idea.id, page: idea.id, art: idea.art, label: 'Learn', title: idea.title, titleMr: idea.titleMr, body: () => [
       model(idea), spread([section('समजून घ्या', 'Understand'), threads(idea.understand.loom)], [explain(idea.understand), takeaway(idea.takeaway)]),

@@ -12,6 +12,7 @@ One line, one thing. The first word says what it is; ` | ` separates its fields.
 |---|---|
 | `title`, `scene`, `lead` | English and Marathi; a name from `js/scenes*.js` (each used once); the introduction |
 | `hook`, `hookloom`, `hookwhy` | Marathi, `*right`, wrong; threads; the reason in Marathi |
+| `+ map` | lesson 5 only: the tense table (its rows are in `js/tenses.js`). Title, Marathi title, drawing, lead, Marathi note; then its questions |
 | `+ whole`, `b` | chapters 10-14: title, lead; then text, what it does, lesson id |
 | `=` | a step: id, title, Marathi title, marked word, drawing, short name |
 | `m`, `l`, `u`, `v`, `also`, `k` | model (Marathi, English, notice); threads `mr;mr > en;en > 0-1! 1-0 ^1`; reason in Marathi; in English; an exception (English, Marathi); takeaway |

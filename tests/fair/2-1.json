@@ -1,64 +1,34 @@
 {
- "a3": [
-  [
-   "Meera takes the stairs usually."
-  ],
-  [
-   "Meera usually take the stairs."
-  ]
- ],
  "a4": [
+  [],
   [
-   "Our library opens at 9 but the canteen opens at 10"
-  ],
-  [
-   "Our library is opening at nine, but the canteen is opening at ten.",
-   "Our library open at nine, but the canteen open at ten."
+   "I walked when my sandal broke.",
+   "I was walking when my sandal was breaking."
   ]
- ],
- "b3": [
-  [
-   "Please be quiet, the baby is sleeping."
-  ],
-  []
  ],
  "b4": [
+  [],
   [
-   "I usually work from home, but this week I am going to the office."
-  ],
-  [
-   "I usually work from home, but this week I go to the office.",
-   "I’m usually working from home, but this week I’m going to the office."
+   "She had bought a new house.",
+   "She has buy a new house."
   ]
  ],
  "w2": [
   [],
   [
-   "Her mother drives a small school.",
-   "Her mother run a small school."
+   "She learns maths at a college."
   ]
  ],
  "t2": [
   [],
   [
-   "We look for a new house at the moment.",
-   "We’re finding a new house at the moment.",
-   "We looking for a new house."
+   "I had washed all the clothes."
   ]
  ],
- "f1": [
-  [
-   "My brother lives in New Delhi."
-  ],
-  [
-   "My brother live in Delhi.",
-   "My brother is live in Delhi."
-  ]
- ],
- "f5": [
+ "f2": [
   [],
   [
-   "I usually drink tea, but today I drink coffee."
+   "The guests had left."
   ]
  ]
 }

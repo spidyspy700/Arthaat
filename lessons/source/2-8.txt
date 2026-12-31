@@ -2,12 +2,12 @@ kind test
 title Test: tenses | चाचणी: काळ
 scene library
 lead Nikhil and Isha have three weeks to finish their final-year project. Can you help them say where things stand?
-screen Fourteen questions: the project | Say each one aloud first, and then write it. The reason comes after your answer.
+screen Sixteen questions: the project | Say each one aloud first, and then write it. The reason comes after your answer.
 s आम्ही रोज लायब्ररीत काम करतो. | We work [in/at] the library [every day/daily]. // Every day, we work [in/at] the library. | A habit: **the short form, "work"**.
 no We are working in the library every day.
-@ 2-1 habit
+@ 2-2 habit
 f This week, we work at Isha's house because the library is closed. | This week, we're working at Isha's house because the library is closed. // This week, we are working at Isha's house because the library is closed. // We're working at Isha's house this week because the library is closed. | It's **just for now**: "we're working".
-@ 2-1 now
+@ 2-2 now
 s आम्हाला समस्या समजतीये. | We understand the [problem/issue]. // We know what the problem is. | "Understand" is **in the mind**, so there's no "-ing".
 no We are understanding the problem.
 @ 2-2 mind
@@ -25,7 +25,7 @@ no I have wrote the first part. Will you read it?
 s आम्ही जूनपासून यावर काम करतोय. | We've been working on [this/it] since June. // We have been working on [this/it] since June. | It started in June and **it's still going on**: "have been working".
 no We are working on this since June.
 @ 2-4 still
-screen Fourteen questions: the last three weeks
+screen Sixteen questions: the last three weeks
 f We haven't slept properly since four days. | We haven't slept properly for four days. // We have not slept properly for four days. // We haven't slept properly in four days. | Four days is **a length**: "for".
 @ 2-4 sincefor
 c Isha saved the file, and then the laptop died. How does she tell it?
@@ -46,6 +46,16 @@ no I was write everything by hand. | I use to write everything by hand.
 @ 2-7 usedto
 f We practised the talk when the lights went out. | We were practising the talk when the lights went out. // When the lights went out, we were practising the talk. | Practising is **the scene**, and the lights are the event.
 @ 2-7 story
+c Isha wants to ring at nine tonight, but Nikhil's bus leaves at eight. What does he say?
+* I'll be travelling at nine. | At nine, he'll be **in the middle** of the journey.
+- I travel at nine. | That sounds like **a habit**, or a timetable.
+- I was travelling at nine. | "Was" is for **the past**.
+@ 2-1 middle
+c Will the charts be ready on Friday? What does Isha tell their guide?
+* Yes, we'll have finished them. | She looks back **from Friday**: "will have finished".
+- Yes, we had finished them. | That looks back from **a time in the past**.
+- Yes, we were finishing them. | That's the middle of something **in the past**.
+@ 2-1 link
 write Send an update | envelope | Guides, managers and parents all want to know the same three things: what's done, what you're doing now, and what comes next. | Write to your guide or your manager about something you're working on, in 60 to 80 words. Say what you've done and when, what you're doing now, and what happens next.
 y Dear Ms Deshpande,
 y Here's a short update on the project. We've finished the survey, and 120 people have answered it. We closed it on Tuesday, two days later than we had planned, because of the holidays.

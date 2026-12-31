@@ -126,7 +126,7 @@ c You like tea more than coffee. How do you say it?
 s जितका जास्त विचार करतो, तितका जास्त गोंधळ होतो. | The more I think about it, the more confused I [get/am/become/feel]. // The more I think, the more confused I [get/am/become/feel]. // The more I think about it, the more confusing it [gets/is/becomes]. | जितका... तितका... is **"the..., the..."**. And you have the feeling, so "confused".
 no More I think, more I get confused. | The more I think, the more I am confusing.
 f I'm interesting in both jobs. | I'm interested in both jobs. | From lesson 22: you **have the feeling**, so "interested".
-a दरवाजे सात वाजता उघडतात. | The doors ; open ; at ; seven ; every day. | From lesson 5: a habit takes **the short form**. | Every day, the doors open at seven.
+a दरवाजे सात वाजता उघडतात. | The doors ; open ; at ; seven ; every day. | From lesson 6: a habit takes **the short form**. | Every day, the doors open at seven.
 + revision
 r than | How do you compare with a short word and with a long one? Which word do you add for फारच? | Cheaper than, more expensive than. For फारच, "much" or "far". | "-er" किंवा "more", दोन्ही नाही.
 r the | How do you say जितकं लवकर, तितकं बरं? | The earlier, the better. | जितकं... तितकं... : the..., the...

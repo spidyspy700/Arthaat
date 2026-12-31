@@ -1,144 +1,148 @@
-title Every day, or now | रोज, की आत्ता
-scene lift
+title All the tenses on one page | सगळे काळ एका पानावर
+scene kitchen
 order new
-lead You're talking to a friend at work, and your lift is here. You have to go. How would you say it?
-hook मी निघतो. नंतर बोलू. | *I'm leaving. Let's talk later. | I leave. Let's talk later.
-hookloom मी;निघतो > I'm;leaving > 0-0 1-1! ^1
-hookwhy मराठीत "मी रोज आठला निघतो" आणि "मी निघतो, नंतर बोलू" या दोन्हींत शब्द एकच: निघतो. इंग्रजीत मात्र आत्ता घडत असेल, तर **"I'm leaving"**. "I leave" ऐकलं, की **रोजची सवय** वाटते.
+lead In the kitchen, Aaji opens the laddu tin. It's empty, and now she's looking at you. How would you own up?
+hook मी सगळे लाडू खाल्लेत. | *I've eaten all the laddus. | I had eaten all the laddus.
+hookloom मी;सगळे लाडू;खाल्लेत > I've;eaten;all the laddus > 0-0 1-2 2-1! ^1
+hookwhy "खाल्लेत" म्हणजे "खाल्ले आहेत": डबा **आत्ता** रिकामा आहे, म्हणून **"I've eaten"**. "I had eaten" म्हणजे **भूतकाळातल्या एखाद्या क्षणाच्या** आधीच खाल्ले होते.
 
-= habit | Every day: "go" | रोजची गोष्ट: "go" | go | train | Every day
-m आम्ही रोज ट्रेनने जातो. | We go by train every day.
-l आम्ही;रोज;ट्रेनने;जातो > We;go;by train;every day > 0-0 1-3 2-2 3-1! ^1
-u मराठीत "जातो" हे रोजच्या सवयीलाही चालतं, आणि कधीकधी आत्ताच्या गोष्टीलाही. इंग्रजीत **"go" फक्त सवय सांगतो**. "He", "she" किंवा एका व्यक्तीचं नाव असेल, तर **"s" लागतो**: she goes.
-v Use the short form for **habits, routines and facts**. After "he", "she", "it" or one person's name, add an "s": **she goes**, Sagar works. "Usually", "often" and "every day" are signs of a habit.
-k A habit? Use the short form: we go, she goes. | रोजची सवय? साधं रूप: we go, she goes.
-g We go by train every day, but Sagar takes the bus. | but Sagar takes the bus | Sagar is one person, so **"take" becomes "takes"**. | आम्ही रोज ट्रेनने जातो, पण सागर बसने जातो.
-g We go by train every day, but Sagar takes the bus because he lives near the depot. | because he lives near the depot | Where he lives is **a fact**, so the short form again, with **an "s"**: he lives. | आम्ही रोज ट्रेनने जातो, पण सागर बसने जातो, कारण तो डेपोजवळ राहतो.
-x I am going to the gym every morning. | I go to the gym every morning. | "Every morning" shows **a habit**, so use **"go"**. | मी रोज सकाळी जिमला जातो.
-x My sister work in a bank. | My sister works in a bank. | One person, so the action takes **an "s"**. | माझी बहीण बँकेत काम करते.
-X He don't eat meat. | He doesn't eat meat. | With "he", "don't" becomes **"doesn't"**. The "s" moves there, so the action stays **"eat"**. | तो मांसाहार करत नाही.
-c Someone at a party asks what your brother does. What do you say?
-* He teaches maths at a college. | It's his job, so it's **a fact, not one moment**. With "he", "teach" becomes "teaches".
-- He's teaching maths at a college every day. | "Every day" shows a habit, so "He's teaching" **doesn't fit**.
-- He teach maths at a college. | One person, so the action needs **an "s"**: "teaches".
-a माझे आईबाबा रोज सकाळी चालायला जातात. | My parents ; go ; for a walk ; every morning. | A habit, so **"go"**. The time goes last. | Every morning, my parents go for a walk.
-f Meera usually is taking the stairs. | Meera usually takes the stairs. // Usually, Meera takes the stairs. // Meera takes the stairs usually. | "Usually" shows **a habit**, and Meera is one person: **"takes"**.
-ok Meera takes the stairs usually.
-no Meera usually take the stairs.
-s आमची लायब्ररी सकाळी नऊला उघडते, पण कॅन्टीन दहाला उघडतं. | Our library opens at [nine/9/nine in the morning/9 in the morning/nine o'clock/9 am], but the canteen opens at [ten/10/ten o'clock/10 am]. // [In the morning, our/The] library opens at [nine/9], but the canteen opens at [ten/10]. // Our library opens at [nine/9], [but/and] [our/the] canteen opens at [ten/10]. | Both are **facts, true every day**. One library, one canteen: **"opens"** both times.
-ok Our library opens at 9 but the canteen opens at 10
-no Our library is opening at nine, but the canteen is opening at ten. | Our library open at nine, but the canteen open at ten.
++ map | The tense table | काळांचा तक्ता | cards | Every tense answers two questions. When is it: past, present or future? And how do you see it: the whole of it, the middle of it, or looking back from that moment? | जेवलो, जेवत होतो, जेवलो होतो: हा फरक तुम्हाला मराठीत आधीपासून माहीत आहे. इंग्रजीत फक्त त्याची रूपं ओळखायची आहेत.
+c "When you land, I'll be waiting at the gate." Which tense is it?
+* Future continuous | At that moment, you'll be **in the middle** of waiting.
+- Future perfect | That would be "I'll have waited": **looking back** from then.
+- Future simple | "I'll wait" gives **the whole action**, as a promise.
+c मी दोन तासांपासून काम करतोय. Which tense do you need?
+* Present perfect continuous | It started two hours ago, and it's **still going on**: I've been working.
+- Present continuous | "I'm working" doesn't say **when it started**.
+- Past continuous | "I was working" puts it all **in the past**.
 
-= now | Now, or just for now: "are going" | आत्ता, किंवा सध्या: "are going" | going | ticket | Now, or for now
-m या आठवड्यात आम्ही बसने जातोय. | We're going by bus this week.
-l या आठवड्यात;आम्ही;बसने;जातोय > We're;going;by bus;this week > 0-3 1-0 2-2 3-1! ^1
-u "जातोय" म्हणजे "जात आहोत": त्यातही दोन भाग आहेत. इंग्रजीतही तसंच: **"आहोत" म्हणजे "are"**, आणि "जात" म्हणजे "going".
-v Use "am", "is" or "are" with **"-ing"** for something happening now, or **only for now**. Marathi does the same with जात आहोत. In quick Marathi, जातो can do this job too, but in English "go" can't.
-k Now, or just for a while? Use both parts: are going. | आत्ता किंवा सध्यापुरतं? दोन्ही भाग हवेत: are going.
-g We're going by bus this week because the trains are running late. | because the trains are running late | The trains are late **these days, not always**, so "are running". | ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात आम्ही बसने जातोय.
-g We usually go by train, but we're going by bus this week because the trains are running late. | We usually go by train, but | The first half is **the habit**. The second half is **just for now**. | आम्ही सहसा ट्रेनने जातो, पण ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात बसने जातोय.
-x Wait, I look for my keys. | Wait, I'm looking for my keys. | It's happening **at this moment**. | थांब, मी किल्ल्या शोधतोय.
-x She studying for her exams these days. | She's studying for her exams these days. | "-ing" can't stand alone. It needs **"is"**: she's studying. | ती सध्या परीक्षेचा अभ्यास करतेय.
-X I stay with my aunt until I find a room. | I'm staying with my aunt until I find a room. | It's **only for now**. "I stay with my aunt" sounds like every visit, year after year. | खोली मिळेपर्यंत मी मावशीकडे राहतोय.
-c Your friend calls while you're cooking. What do you say?
-* I'm cooking. Can I call you back? | It's happening **right now**: "am" and "cooking".
-- I cook. Can I call you back? | "I cook" is **a habit or a skill**, not this moment.
-- I cooking. Can I call you back? | "Cooking" can't stand alone. It needs **"am"**.
-a तन्वी सध्या जर्मन शिकतेय. | Tanvi ; is ; learning ; German ; at the moment. | सध्या means **just for now**, so "is learning". | At the moment, Tanvi is learning German.
-f Please be quiet. The baby sleeps. | Please be quiet. The baby is sleeping. // Please be quiet. The baby's sleeping. | It's true **at this moment**, so **"is sleeping"**.
-ok Please be quiet, the baby is sleeping.
-s मी सहसा घरून काम करते, पण या आठवड्यात ऑफिसला जातेय. | I usually work from home, but [this week I'm going/I'm going] to [the office/office] [this week/]. // I usually work from home, but I'm going [to the office/into the office/in to the office] this week. // Usually I work from home, but [this week I'm going to the office/I'm going to the office this week]. | First **the habit**: "work". Then **just for now**: "I'm going".
-ok I usually work from home, but this week I am going to the office.
-no I usually work from home, but this week I go to the office. | I'm usually working from home, but this week I'm going to the office.
+= middle | Simple or continuous: the whole, or the middle | अख्खी गोष्ट, की चालू असताना? | were watching | clip | The whole, or the middle
+m आई घरी आली, तेव्हा आम्ही टीव्ही बघत होतो. | We were watching TV when Mum came home.
+l आई घरी आली;तेव्हा;आम्ही;टीव्ही;बघत होतो > We;were watching;TV;when;Mum came home > 0-4 1-3 2-0 3-2 4-1! ^1
+u "बघत होतो" म्हणजे आई आली, तेव्हा आमचं बघणं **चालूच होतं**. "बघितला" म्हटलं असतं, तर **आई आल्यावर** बघितला, असं वाटलं असतं. इंग्रजीतही हाच फरक आहे: were watching, watched.
+v The continuous puts you **in the middle** of an action: we were watching. The simple gives you **the whole action**, or a habit: we watched a film, we watch TV every evening. It works the same way in the past, the present and the future.
+k In the middle of it? Continuous: were watching. The whole of it, or a habit? Simple: watched. | क्रिया चालू असताना? were watching. अख्खी गोष्ट, किंवा सवय? watched.
+g We were watching TV when Mum came home, so we hid the crisps. | so we hid the crisps | Hiding them is **a whole action**, quick and finished: "hid". | आई घरी आली, तेव्हा आम्ही टीव्ही बघत होतो, म्हणून आम्ही वेफर्स लपवले.
+g We were watching TV when Mum came home, so we hid the crisps and opened our books. | and opened our books | Another **whole action**. When things happen one after the other, they all take the simple. | आई घरी आली, तेव्हा आम्ही टीव्ही बघत होतो, म्हणून आम्ही वेफर्स लपवले आणि पुस्तकं उघडली.
+x When I rang, she studied. | When I rang, she was studying. | It sounds as if she **began because you rang**. | मी फोन केला, तेव्हा ती अभ्यास करत होती.
+x Yesterday, I was buying a shirt. | Yesterday, I bought a shirt. | You have the shirt now, so tell it as **a whole action**. | काल मी एक शर्ट घेतला.
+X Don't ring at nine. I'll have dinner. | Don't ring at nine. I'll be having dinner. | It sounds as if you'll **start at nine**. At nine, you'll be in the middle of it. | नऊला फोन करू नकोस. मी जेवत असेन. | better
+c Your friend rang at eight, and you missed the call. What do you say?
+* Sorry, I was cooking when you rang. | The call came **in the middle** of your cooking.
+- Sorry, I cooked when you rang. | This sounds as if you **started cooking** because of the call.
+- Sorry, I cooking when you rang. | "Cooking" can't stand alone. It needs **"was"**.
+a उद्या या वेळी मी प्रवास करत असेन. | This time tomorrow, ; I'll ; be ; travelling. | At that time, you'll be **in the middle** of the journey: "will be" and "-ing". | I'll be travelling this time tomorrow.
+f Look! The bus comes. | Look! The bus is coming. // Look, the bus is coming. | You can see it **on its way**, so it's the present continuous: "is coming".
+s मी चालत होते, तेव्हा माझी चप्पल तुटली. | I was walking when my [sandal/slipper/chappal/flip-flop/shoe] broke. // When I was walking, my [sandal/slipper/chappal/flip-flop/shoe] broke. // While I was walking, my [sandal/slipper/chappal/flip-flop/shoe] broke. // My [sandal/slipper/chappal/flip-flop/shoe] broke [when/while] I was walking. | Walking is **going on**. The sandal breaks once: **"broke"**.
+no I walked when my sandal broke. | I was walking when my sandal was breaking.
 
-+ read | What do you do? | badge | One small question, in a lift, on Sagar's first day at work.
-p It's Sagar's first day at a large company in Pune. He usually wears a T-shirt, but today he's wearing his brother's suit. The sleeves are a little long.
-p He takes a deep breath and steps into the lift. A tall woman in a blue sari is already there. Her photo hangs on the wall behind the reception desk, but Sagar didn't look at the wall.
-p "Good morning," she says. "So, what do you do?"
-p In his head, Sagar hears तू काय करतोयस? He looks at the buttons. "I'm going to the fourth floor," he says.
-p The woman thinks about this. "Every day?"
-p "Every day," says Sagar proudly. "Except Sunday."
-p "Good," she says. "We need people who know where they're going." The doors open, and she gets out at the top floor.
-p At lunch, Sagar tells his new manager about the friendly woman in the lift. His manager stops eating. "She runs the company," he says. "What did you tell her?" Sagar puts down his spoon. "The truth," he says.
-gl take a deep breath | खोल श्वास घेणं
-gl the reception desk | स्वागतकक्षातलं टेबल
-gl She runs the company | कंपनी तीच चालवते
-c What did the woman want to know?
-* What is your job here? | "What do you do?" asks about **your work in general**.
-- What are you doing in this lift? | That would be **"What are you doing?"**. Sagar answered this one.
-- Which floor do you want? | She never asked that. He **told her** the floor.
-c Why does the story say "he's wearing his brother's suit", and not "he wears"?
-* It's only for today. | He **usually wears a T-shirt**. The suit is for one day.
-- He wears a suit every day. | The story says he usually wears **a T-shirt**.
-- The suit belongs to him. | It's **his brother's**, and the grammar doesn't tell us that.
-c How do we know that the woman enjoyed his answer?
-* She played along with it. | "Every day?" and "We need people who know where they're going" are **gentle jokes**.
-- She got out at the fourth floor. | She got out at **the top floor**.
-- She told his manager about it. | **Sagar** told his manager.
-j "What do you do?" म्हणजे **तू काय काम करतोस?** सागरने ऐकलं, "तू आत्ता काय करतोयस?" म्हणून त्याने मजल्याचा नंबर सांगितला. तिने चूक दाखवली नाही, तर **त्याच्या उत्तरातच गंमत केली**: आपल्याला कुठे जायचंय, हे माहीत असलेली माणसं हवीच असतात!
+= link | Perfect: looking back from a moment | पूर्ण काळ: त्या क्षणातून मागे पाहणं | had left | lens | Looking back
+m मी फोन केला, तेव्हा ती निघाली होती. | She had left when I called.
+l मी;फोन केला;तेव्हा;ती;निघाली होती > She;had left;when;I;called > 0-3 1-4 2-2 3-0 4-1! ^1
+u "निघाली होती" म्हणजे फोनच्या क्षणातून **मागे पाहिलं**, तर ती आधीच निघालेली. आत्ताच्या क्षणातून मागे पाहिलं, तर "निघालीये": **has left**. पुढच्या एखाद्या क्षणातून पाहिलं, तर "निघालेली असेल": **will have left**.
+v Every perfect tense stands at one moment and **looks back**. "Had" looks back from the past, **"have" or "has" from now**, and "will have" from a time that's still to come. After all three comes the third form: left, eaten, gone.
+also Started earlier, and still going on at that moment? Join the two: **have been waiting**, had been waiting. | आधी सुरू झालं, आणि त्या क्षणीही चालूच आहे? दोन्ही जोडा: **have been waiting**, had been waiting.
+k Where are you looking back from? The past: had left. Now: has left. The future: will have left. | कुठून मागे पाहताय? भूतकाळातून: had left. वर्तमानातून: has left. भविष्यातून: will have left.
+g She had left when I called, so I sent her a message. | so I sent her a message | Sending it came **after the call**, so it's the past simple: "sent". | मी फोन केला, तेव्हा ती निघाली होती, म्हणून मी तिला मेसेज केला.
+g She had left when I called, so I sent her a message, and she has just replied. | and she has just replied | "Just" brings us to **now**, so it's the present perfect: "has replied". | मी फोन केला, तेव्हा ती निघाली होती, म्हणून मी तिला मेसेज केला, आणि तिचं उत्तर आत्ताच आलंय.
+x We got to the shop at nine, but it has closed. | We got to the shop at nine, but it had closed. | You're looking back **from nine o'clock**, in the past, so it's "had". | आम्ही नऊला दुकानात पोहोचलो, पण ते बंद झालं होतं.
+x Rohan isn't here. He had gone home. | Rohan isn't here. He has gone home. | You're looking back **from now**, so it's "has". गेलाय is गेला आहे. | रोहन इथे नाही. तो घरी गेलाय.
+X By Friday, I'll finish this book. | By Friday, I'll have finished this book. | Stand on Friday and **look back**: the book is already finished. | शुक्रवारपर्यंत माझं हे पुस्तक वाचून झालेलं असेल. | better
+c At three, someone offers you lunch. You ate at one. What do you say?
+* Thanks, but I've already had lunch. | You're looking back **from now**: "have had".
+- Thanks, but I'd already had lunch. | That looks back from **a time in the past**, not from now.
+- Thanks, but I'll have had lunch. | That looks back from **a time to come**.
+a मी पोहोचलो, तेव्हा सगळं संपलं होतं. | Everything ; had ; finished ; when ; I ; arrived. | You're looking back from **the moment you arrived**: "had finished". | When I arrived, everything had finished.
+f When the police came, the thief has run away. | When the police came, the thief had run away. // When the police came, the thief had already run away. // The thief had run away when the police came. | You're looking back from **when the police came**: "had run".
+s तिने नवीन घर घेतलंय. | She's [bought/got/purchased/taken] a new [house/home/flat/place]. // She has [bought/got/purchased/taken] a new [house/home/flat/place]. | The house is **hers now**, so look back from now: "has bought".
+no She had bought a new house. | She has buy a new house.
+
++ read | The kitchen tap | cards | Omkar has a small job to do, and Aaji is listening to his grammar.
+p On Monday, Aaji's kitchen tap starts to leak. Her grandson Omkar promises to fix it.
+p On Tuesday morning, she asks him about it. "I'll fix it tonight," he says. On Wednesday, he says, "I'm going to buy the parts."
+p On Thursday, she finds him on the sofa with his phone. "I'm working on it, Aaji. I'm watching a video about taps. By Sunday, I'll have finished."
+p Aaji used to teach English. She listens carefully, and then she goes back to her newspaper.
+p On Sunday evening, Omkar walks into the kitchen with a shiny new spanner. He hasn't gone near the sink all week. The tap isn't leaking. "Who fixed it?" he asks.
+p "I did," says Aaji. "On Tuesday night."
+p "But you've been asking me about it all week!"
+p "Your present was lovely, and your future was even better," she says. "I was waiting for the past."
+gl leak | गळणं
+gl a spanner | पाना
+gl the sink | भांडी घासायची जागा
+c When did Aaji fix the tap?
+* On Tuesday night. | She says so herself, with the past simple: **"I did."**
+- On Sunday evening. | By then, the tap **had stopped leaking**.
+- She didn't. Omkar did. | He brought a spanner, but the work **was already done**.
+c Omkar says, "By Sunday, I'll have finished." What is he doing?
+* Looking back from Sunday. | It's the future perfect: he stands on Sunday, and **the work is behind him**.
+- Talking about a habit. | A habit takes **the present simple**.
+- Saying that it's done. | It isn't done yet. He's talking about **Sunday**.
+c Why was Aaji "waiting for the past"?
+* She wanted to hear "I fixed it". | The past simple gives you **the whole action**, finished.
+- She likes stories about old times. | She's talking about **his grammar**, not about history.
+- She wanted to teach him some history. | She used to teach **English**.
+j ओंकारने आजीला वर्तमानकाळ ऐकवला, भविष्यकाळही ऐकवला: **करतोय, करेन, झालेलं असेल**. फक्त **"केलं"** हा भूतकाळ कधीच आला नाही. आजी इंग्रजीची शिक्षिका होती, म्हणून काम झालं नाही, हे तिने व्याकरणातूनच सांगितलं.
 
 + words
-w take a deep breath | खोल श्वास घेणं | Both languages "take" a breath: घेणं. The English word for खोल here is "deep". | takes a deep breath | Take a deep breath before you begin.
-w first day at work | कामाचा पहिला दिवस | In Marathi, the first day is "of" work. In English, it's "at" work, with no "the". | first day at a | How was your first day at work?
-w get out of the lift | लिफ्टमधून बाहेर पडणं | बाहेर पडणं is "get out". For a bus or a train, English says "get off". | she gets out | We got out of the lift on the wrong floor.
-w wear a suit | सूट घालणं | घालणं is the action of putting it on, and also having it on. English has two: "put on", then "wear". | he's wearing | Do I have to wear a suit?
-w run a company | कंपनी चालवणं | You चालवणं a car and a company in Marathi. In English, you drive a car but run a company. | runs the company | Her family runs a small hotel.
-w tell the truth | खरं सांगणं | You "tell" the truth. You don't "say" it. | "The truth," | To tell the truth, I forgot.
-w look at | -कडे बघणं | -कडे means "towards". In English, you look at something. | look at the wall | Look at this photo.
-w every day | रोज | रोज is one word. As a time, "every day" is two. "Everyday" in one word describes a thing: everyday clothes. | Every day | She calls her mother every day.
-c Which sentence is correct?
-* We got off the bus at Dadar. | For a bus or a train, it's **"get off"**.
-- We got out of the bus at Dadar. | People will understand, but for a bus, English says **"get off"**.
-- We got down from the bus at Dadar. | This is उतरलो, word for word. English says **"get off"**.
-s तिची आई एक छोटी शाळा चालवते. | Her mother runs a small school. // Her [mum/mom] runs a small school. // Her mother [manages/runs] a [small/little] school. | A school, a shop or a company: English says **"run"**.
-no Her mother drives a small school. | Her mother run a small school.
-a खरं सांगायचं, तर मला भूक नाही. | To tell ; the truth, ; I'm not hungry. | खरं सांगणं is **"tell the truth"**.
+w fix a tap | नळ दुरुस्त करणं | दुरुस्त करणं is "fix" or "repair". In everyday speech, it's "fix". | fix it tonight | Can you fix a tap, or shall we call someone?
+w start to leak | गळायला लागणं | गळायला लागणं becomes "start" and "to leak": the start comes first. | starts to leak | The roof started to leak in July.
+w buy the parts | सुटे भाग घेणं | घेणं is both "take" and "buy". In a shop, it's "buy". | buy the parts | We'll buy the parts and do it ourselves.
+w a video about | -चा व्हिडिओ | Marathi has a video "of" taps. English has a video "about" them. | a video about taps | I watched a video about trains.
+w by Sunday | रविवारपर्यंत | -पर्यंत has two partners: "by" for a deadline, and "until" for something that goes on. | By Sunday | Please send it by Sunday.
+w listen carefully | लक्ष देऊन ऐकणं | लक्ष देऊन is two words. In English, one is enough: "carefully". | listens carefully | Listen carefully to the last line.
+w teach English | इंग्रजी शिकवणं | शिकणं and शिकवणं are close in Marathi. In English, they're two words: "learn" and "teach". | teach English | My aunt teaches English at a college.
+w go near the sink | सिंकच्या जवळ जाणं | "Near" needs nothing after it: go near the sink, sit near me. | gone near the sink | The cat won't go near the sink.
+c Which sentence means "six o'clock, or earlier"?
+* I'll reply by six. | "By" gives **the last possible time**.
+- I'll reply until six. | This would mean replying **again and again**, up to six.
+- I'll reply from six. | "From six" is when it **starts**.
+s ती कॉलेजमध्ये गणित शिकवते. | She teaches [maths/math/mathematics] [at/in] [a college/college/the college]. | शिकवणं is **"teach"**. "Learn" is शिकणं.
+no She learns maths at a college.
+a पाइप गळायला लागलाय. | The pipe ; has ; started ; to leak. | लागलाय is लागला आहे, so look back from now: **"has started"**.
 
-+ write | Two sentences about you | envelope | One about your usual week, and one about this week. That contrast makes you sound natural when people ask, "So, what are you doing these days?"
-t College | Write one sentence about what you usually do, and one about what is different at the moment. Join them with "but" if you can.
-y I usually study in the library, but this month I'm studying at home because my cousin is staying with us.
-y I'm also learning to cook. So far, nobody has asked for more.
-t Work | Write one sentence about what you usually do at work, and one about what is different at the moment. Join them with "but" if you can.
-y I usually look after two clients, but this week I'm helping with a third because Meera is on leave.
-y I'm drinking a lot of coffee, too.
-n सवय: साधं रूप. | The habit: "I usually" and the short form.
-n सध्या: am, is, are आणि -ing. | For now: "this week" or "at the moment", with "am", "is" or "are" and "-ing".
-n शक्य असेल, तर कारण जोडा. | If you can, add the reason with "because".
-h The habit is in its short form, with an "s" after "he", "she" or one name.
-h Every "-ing" has "am", "is" or "are" before it.
-h You've said both aloud, without looking.
++ write | Done, doing, and done by then | envelope | One small piece of news in three tenses. It's what people want to know when they ask, "How's it going?"
+t Learning | Write two or three sentences about something you're learning. Say what you've done, what you're doing now, and what you'll have done by the end of the month.
+y I've finished two units of my German course, and I'm working on the third. By the end of the month, I'll have learned how to order coffee.
+y I won't understand the reply, of course.
+t Home | Write two or three sentences about a job at home. Say what you've done, what you're doing now, and what you'll have done by Sunday.
+y I've painted two rooms, and I'm painting the third this week. By Sunday, I'll have finished all four.
+y My back finished on Friday.
+n काय झालंय: have आणि तिसरं रूप. | What's done: "I've" and the third form.
+n आत्ता काय चालू आहे: am, is, are आणि -ing. | What's going on: "I'm" and "-ing".
+n तोपर्यंत काय झालेलं असेल: will have. | What will be done by then: "I'll have" and the third form.
+h What's done has "have" or "has" and the third form.
+h What's going on has "am", "is" or "are" before the "-ing".
+h The last part has a time with "by", and "will have".
 
-+ speak | A usual day, and this week | An old friend rings and asks, "So what's life like these days?" Say what you usually do, and what's different this week.
-sp In two lines | I usually cook at home. This week, I'm eating at my sister's.
-sq With a reason | I usually cook at home, but this week, I'm eating at my sister's, because I'm painting my kitchen. It's going well. Only half of the paint is on me.
-sm सवय: "I cook". या आठवड्यापुरतं: "I'm eating". दुसऱ्या उत्तरात कारण आल्यामुळे मित्राला पुढे विचारायला काहीतरी मिळतं.
-n रोज काय करता? | What you usually do.
-n या आठवड्यात वेगळं काय? | What's different at the moment.
-h Did the habit have the short form?
-h Did this week have "-ing"?
++ speak | How's it going? | A friend asks about some work you've been doing. Say what's done, what's going on, and what you'll have done by the weekend.
+sp In two lines | I've finished the first half. I'm working on the second.
+sq With an end in sight | I've finished the first half, and I'm working on the second now. By Saturday, I'll have finished everything, including the biscuits.
+sm झालंय: "I've finished". चालू आहे: "I'm working". शनिवारपर्यंत झालेलं असेल: "I'll have finished". तिन्ही काळांमुळे ऐकणाऱ्याला **काम कुठवर आलंय**, ते लगेच कळतं.
+n काय झालंय? | What's done.
+n आत्ता काय चालू आहे? | What's going on now.
+n शनिवारपर्यंत काय झालेलं असेल? | What will be done by Saturday.
+h Did you use a different tense for each part?
+h Did "by" come with "will have"?
 
 + test
-f Sagar work on Saturdays. | Sagar works on Saturdays. // On Saturdays, Sagar works. | One person and a habit: **"works"**.
-s आम्ही सध्या नवीन घर शोधतोय. | We're looking for a new [house/home/flat/place] [at the moment/these days/right now/now/at present/currently/]. // [At the moment,/These days,/Right now,/Currently,/At present,] we're looking for a new [house/home/flat/place]. // We're currently looking for a new [house/home/flat/place]. // We're searching for a new [house/home/flat] [at the moment/these days/right now/now]. | सध्या: **just for now**. So "are looking". शोधणं is **"look for"**.
-no We look for a new house at the moment. | We're finding a new house at the moment. | We looking for a new house.
-c Your friend is on the phone in the next room. Someone asks for her. What do you say?
-* She's talking to her mother. | It's happening **now**, so "is" and "talking".
-- She talks to her mother. | This is **a habit**, not this moment.
-- She talking to her mother. | "Talking" needs **"is"**.
-f Could you tell me where does she work? | Could you tell me where she works? | From lesson 3: "Could you" does the asking, so **the plain order** follows, and **"works"** has its "s".
-a पार्किंगला जागा नाही. | There's ; no space ; in ; the car park. | From lesson 2: जागा नाही starts with **"there's"**.
+f Please don't knock at ten. I'll sleep. | Please don't knock at ten. I'll be sleeping. // Please don't knock at ten. I will be sleeping. // Please don't knock at ten. I'll be asleep. | At ten, you'll be **in the middle** of it: "will be sleeping".
+s मी सगळे कपडे धुतलेत. | I've washed all [the/my/] clothes. // I have washed all [the/my/] clothes. // I've washed all of the clothes. // I've done all the [laundry/washing]. // I have done all the [laundry/washing]. | They're clean **now**, so look back from now: "have washed".
+no I had washed all the clothes.
+c You opened your book at two. It's four, and you haven't stopped. What do you say?
+* I've been reading for two hours. | It started earlier, and it's **still going on**.
+- I'm reading for two hours. | "I'm reading" has **no beginning** in it.
+- I had been reading for two hours. | That looks back from **a time in the past**.
+f Do you know where is the key? | Do you know where the key is? | From lesson 3: "Do you know" does the asking, so **the plain order** follows.
+a बाहेर खूप गरम आहे. | It's ; very ; hot ; outside. | From lesson 2: nobody is doing anything, so start with **"it"**.
 + revision
-r habit | You go by train every day. This week, you're on the bus. Say both in one sentence. | We usually go by train, but this week we're going by bus. | सवय: go. सध्या: are going.
-r now | In जातोय, which part does the work of "are"? What happens if you leave "are" out? | The end of the word, from आहोत. Without "are", "We going" isn't complete. | "are" आणि "going": दोन्ही भाग हवेत.
-r words | Which word partners say कंपनी चालवणं, खरं सांगणं and रोज? Use each in a sentence of your own. | Run a company, tell the truth and every day. For example: "My aunt runs a small company. To tell the truth, she works every day." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
-s माझा भाऊ दिल्लीत राहतो. | My brother lives in [Delhi/New Delhi]. | True in general, not only now, so **"lives"**.
-ok My brother lives in New Delhi.
-no My brother live in Delhi. | My brother is live in Delhi.
-f Why do you laugh? What's so funny? | Why are you laughing? What's so funny? | It's happening **now**, so **"are you laughing"**.
-c Which one is about this week only?
-* Aisha is working from Nashik. | "Is working" can mean **just for now**.
-- Aisha works from Nashik. | This sounds like **her usual place**.
-- Aisha always works from Nashik. | "Always" makes it **a habit**.
-a बाहेर पाऊस पडतोय. | It's ; raining ; outside. | It's happening **now**. And from lesson 2, the sentence starts with **"it"**.
-s मी सहसा चहा पितो, पण आज कॉफी पितोय. | I usually drink tea, but [today I'm drinking coffee/I'm drinking coffee today/today I'm having coffee/I'm having coffee today]. // I usually have tea, but [today I'm having coffee/I'm having coffee today/today I'm drinking coffee]. // Usually I drink tea, but [today I'm drinking coffee/I'm drinking coffee today]. | **The habit** first, and then **today only**.
-no I usually drink tea, but today I drink coffee.
+r middle | आई घरी आली, तेव्हा आम्ही टीव्ही बघत होतो. Say it in English. Why isn't it "we watched"? | We were watching TV when Mum came home. We were in the middle of it. | क्रिया चालू असताना: were watching.
+r link | Say these three in English: ती निघाली होती, ती निघालीये, ती निघालेली असेल. | She had left. She has left. She will have left. | कुठून मागे पाहताय? भूतकाळातून, वर्तमानातून, की भविष्यातून?
+r words | Which word partners say नळ दुरुस्त करणं, लक्ष देऊन ऐकणं and रविवारपर्यंत? Use each in a sentence of your own. | Fix a tap, listen carefully and by Sunday. For example: "I listened carefully, and I'll fix the tap by Sunday." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f At this time yesterday, I drove to Nashik. | At this time yesterday, I was driving to Nashik. // I was driving to Nashik at this time yesterday. | At that time, you were **in the middle** of the drive: "was driving".
+s पाहुणे गेलेत. | The [guests/visitors] have [left/gone]. // The [guests/visitors] have just left. // Our [guests/visitors] have [left/gone]. | They aren't here **now**, so look back from now: "have left".
+no The guests had left.
+c Which one looks back from a time that's still to come?
+* By May, I'll have saved enough. | You stand in **May** and look back.
+- By now, I've saved quite enough. | This looks back from **now**.
+- By May, I had saved enough. | That May is **in the past**.
+a उद्या दहाला मी परीक्षा देत असेन. | At ten tomorrow, ; I'll ; be ; taking ; my exam. | You'll be **in the middle** of it. And परीक्षा देणं is "take an exam". | I'll be taking my exam at ten tomorrow.

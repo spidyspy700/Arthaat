@@ -264,3 +264,17 @@ main .whole li:first-child { border-bottom: 1px solid var(--line); padding-block
 
 /* Lesson 60: the writing from lesson 1, above the new one */
 .before { margin-bottom: 1.75rem; }
+
+/* The tense table: one block for each way of seeing an action, with past, present and future side by side */
+.tenses { margin-top: 26px; border-top: 2px solid var(--ink); }
+.tenses__row { padding: 18px 0 20px; border-bottom: 1px solid var(--line); }
+.tenses__head h2 { font: 400 25px/1.35 var(--book); }
+.tenses__head h2 span { margin-left: 4px; font-size: 18px; font-weight: 600; }
+.tenses__head p { color: var(--quiet); font-size: 16px; line-height: 1.5; }
+.tenses__head p[lang="mr"] { color: var(--ink); font-size: 17px; }
+.tenses .tenses__made { display: inline-block; margin-top: 6px; padding: 1px 10px; border-radius: 4px; background: var(--wash); color: var(--ink); }
+.tenses ul { display: grid; gap: 8px; margin-top: 12px; }
+.tenses li { padding: 10px 14px; border-left: 3px solid var(--tint); background: #fff; }
+.tenses li b { color: var(--spot-text); font-size: 14.5px; font-weight: 600; }
+.tenses .tenses__en { font: 400 21px/1.35 var(--book); }
+@media (min-width: 900px) { .tenses ul { grid-template-columns: repeat(3, 1fr); gap: 12px; } .tenses__head { display: grid; grid-template-columns: 1fr auto; gap: 0 20px; } .tenses__head p { grid-column: 1; } .tenses .tenses__made { grid-column: 2; grid-row: 1; margin: 0; align-self: center; } }

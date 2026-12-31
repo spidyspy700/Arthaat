@@ -10,9 +10,9 @@
   "lead": "Nikhil and Isha have three weeks to finish their final-year project. Can you help them say where things stand?",
   "parts": [
    [
-    "Fourteen questions",
+    "Sixteen questions",
     "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
-    "14 min"
+    "16 min"
    ],
    [
     "A real task",
@@ -48,7 +48,7 @@
    ],
    "reason": "A habit: **the short form, “work”**.",
    "checks": [
-    "2-1",
+    "2-2",
     "habit"
    ]
   },
@@ -64,7 +64,7 @@
    ],
    "reason": "It’s **just for now**: “we’re working”.",
    "checks": [
-    "2-1",
+    "2-2",
     "now"
    ]
   },
@@ -429,12 +429,60 @@
     "2-7",
     "story"
    ]
+  },
+  {
+   "id": "q15",
+   "type": "choose",
+   "ask": "Isha wants to ring at nine tonight, but Nikhil’s bus leaves at eight. What does he say?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "I was travelling at nine.",
+     "reason": "“Was” is for **the past**."
+    },
+    {
+     "text": "I travel at nine.",
+     "reason": "That sounds like **a habit**, or a timetable."
+    },
+    {
+     "text": "I’ll be travelling at nine.",
+     "reason": "At nine, he’ll be **in the middle** of the journey."
+    }
+   ],
+   "checks": [
+    "2-1",
+    "middle"
+   ]
+  },
+  {
+   "id": "q16",
+   "type": "choose",
+   "ask": "Will the charts be ready on Friday? What does Isha tell their guide?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "Yes, we were finishing them.",
+     "reason": "That’s the middle of something **in the past**."
+    },
+    {
+     "text": "Yes, we’ll have finished them.",
+     "reason": "She looks back **from Friday**: “will have finished”."
+    },
+    {
+     "text": "Yes, we had finished them.",
+     "reason": "That looks back from **a time in the past**."
+    }
+   ],
+   "checks": [
+    "2-1",
+    "link"
+   ]
   }
  ],
  "screens": [
   {
    "id": "questions",
-   "title": "Fourteen questions: the project",
+   "title": "Sixteen questions: the project",
    "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
    "questions": [
     "q1",
@@ -448,7 +496,7 @@
   },
   {
    "id": "questions-2",
-   "title": "Fourteen questions: the last three weeks",
+   "title": "Sixteen questions: the last three weeks",
    "questions": [
     "q8",
     "q9",
@@ -456,7 +504,9 @@
     "q11",
     "q12",
     "q13",
-    "q14"
+    "q14",
+    "q15",
+    "q16"
    ]
   }
  ],

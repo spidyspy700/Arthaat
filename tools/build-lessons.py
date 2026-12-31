@@ -171,7 +171,10 @@ def lesson(s):
                 here['heard']['rows'].append(g)
             elif k == '+':
                 part = f[0]
-                if part == 'whole':
+                if part == 'map':  # the tense table (js/tenses.js): title, Marathi title, drawing, lead, Marathi note; then questions
+                    d['map'] = {'menu': g[1], 'title': g[1], 'titleMr': g[2], 'art': f[3], 'lead': g[4], 'noteMr': g[5], 'ask': []}
+                    q_home, prefix = d['map']['ask'], 'm'
+                elif part == 'whole':
                     goal['whole'] = {'title': g[1], 'lead': g[2], 'rows': []}
                 elif part == 'read':
                     d['read'] = {'menu': f'Story: {low(g[1])}', 'title': g[1], 'art': f[2], 'lead': g[3], 'story': [], 'gloss': [], 'ask': []}
@@ -230,7 +233,7 @@ def lesson(s):
     goal['can'] = [{'idea': i['id'], 'mark': i.pop('_mark'), 'en': i['title'], 'mr': i['titleMr']} for i in ideas]
     best = ideas[-1]['grow'][-1]
     goal['build'] = {'en': best['en'], 'mr': best['mr']}
-    order = ['id', 'chapter', 'compareFirst', 'title', 'titleMr', 'goal', 'ideas', 'read', 'words', 'write', 'speak', 'testLead', 'test', 'revision']
+    order = ['id', 'chapter', 'compareFirst', 'title', 'titleMr', 'goal', 'map', 'ideas', 'read', 'words', 'write', 'speak', 'testLead', 'test', 'revision']
     d['ideas'] = ideas
     return {k: d[k] for k in order if k in d}
 

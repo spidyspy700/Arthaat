@@ -1,0 +1,141 @@
+title Know, have, want | माहीत असणं, असणं, हवं असणं
+scene kitchen
+order new
+lead In the kitchen, somebody mentions a cousin's new husband. You know the face, but not the name. How would you say it?
+hook मला त्याचं नाव आठवत नाहीये. | *I don't remember his name. | I'm not remembering his name.
+hookloom मला;त्याचं नाव;आठवत नाहीये > I;don't remember;his name > 0-0 1-2 2-1! ^1
+hookwhy "आठवत नाहीये" ऐकलं, की आत्ता काहीतरी चालू आहे असं वाटतं. इंग्रजीत आठवणं ही कृती नाही, ती **मनाची अवस्था** आहे. म्हणून आत्तासाठीही साधंच रूप: **"I don't remember"**.
+
+= mind | Know, want, understand: no "-ing" | मनातल्या गोष्टी: "-ing" नको | understand | bubble | In your mind
+m मला समजतंय. | I understand.
+l मला;समजतंय > I;understand > 0-0 1-1! ^1
+u समजणं, माहीत असणं, हवं असणं, आठवणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. मराठीत तरीही "समजतंय" म्हणता येतं, इंग्रजीत नाही.
+v You can't stop and start understanding, the way you stop and start eating. So "know", "understand", "want", "need", "believe", "remember" and "like" **keep their short form**, even for this very moment.
+also "Think" can be both. An opinion: **"I think"** it's good. An activity: wait, **"I'm thinking"**. | "Think" दोन्ही प्रकारे येतो. मत असेल तर **"I think"**. विचार करणं चालू असेल तर **"I'm thinking"**.
+k It's in your mind, not in your hands? No "-ing". | मनातली गोष्ट? "-ing" नको.
+g I understand why you want to wait. | why you want to wait | "Want" is in the mind too, so it's **"you want"**. | तुला का थांबायचंय, ते मला समजतंय.
+g I understand why you want to wait, but I don't know when they close. | but I don't know when they close | "Know" stays **short**. And from lesson 3, **the plain order**: when they close. | तुला का थांबायचंय, ते मला समजतंय, पण ते कधी बंद करतात, ते मला माहीत नाही.
+x I'm not knowing the answer. | I don't know the answer. | Knowing isn't an activity, so it's **"don't know"**. | मला उत्तर माहीत नाहीये.
+x She is wanting a glass of water. | She wants a glass of water. | "Want" keeps its **short form**, with an "s" after "she". | तिला ग्लासभर पाणी हवंय.
+X I'm loving this song! | I love this song! | You'll see "I'm loving it" in **advertisements and chats**. In careful English, it's "I love". | मला हे गाणं खूप आवडतंय!
+c Your friend explains a card game, and now it's clear. What do you say?
+* OK, I understand now. | "Now" is fine, but "understand" still has **no "-ing"**.
+- OK, I'm understanding now. | Understanding is **in the mind**. It doesn't take "-ing".
+- OK, I'm understand now. | "I'm" can't stand beside **"understand"**. "I understand" is enough.
+a तुला काय हवंय? | What ; do ; you ; want? | "Want" stays **short**, so the question uses "do", as in lesson 3.
+f I'm not believing this story. | I don't believe this story. // I do not believe this story. | "Believe" is **in the mind**: "I don't believe".
+s मला आत्ता तुझी मदत हवीये. | I need your help [now/right now/just now]. // Right now, I need your help. // I want your help [now/right now]. | हवीये is about this moment, but "need" still keeps its **short form**.
+ok I need your help right now
+no I'm needing your help now. | I am wanting your help right now.
+
+= have | "Have": when you own it, no "-ing" | "असणं" साठी "have": "-ing" नको | have | clip | "Have" for आहे
+m माझ्याकडे दोन तिकिटं आहेत. | I have two tickets.
+l माझ्याकडे;दोन तिकिटं;आहेत > I;have;two tickets > 0-0 1-2 2-1! ^1
+u मराठीत "माझ्याकडे आहेत", म्हणजे वाक्य तिकिटांबद्दल असतं. इंग्रजीत वाक्य **माझ्यापासून सुरू होतं**: "I have".
+v Use **"have"** for things you own, people in your family, time, and problems: I have two sisters, we have ten minutes. "Having" is only for **things you do**: having lunch, having a good time.
+k You own it? "Have". You're doing it? "Having" is fine. | मालकी? "have". कृती? "having" चालेल: having lunch.
+g I have two tickets for Saturday. | for Saturday | The new part goes after "tickets". **"Have" doesn't change**. | माझ्याकडे शनिवारची दोन तिकिटं आहेत.
+g I have two tickets for Saturday, but I don't know whether we have enough time. | but I don't know whether we have enough time | आपल्याकडे वेळ आहे is **"we have time"**. "Whether" does the work of का, as in lesson 3. | माझ्याकडे शनिवारची दोन तिकिटं आहेत, पण आपल्याकडे पुरेसा वेळ आहे का, ते मला माहीत नाही.
+x I am having two brothers. | I have two brothers. | Brothers aren't an activity. For **family**, it's **"have"**. | मला दोन भाऊ आहेत.
+x Near me there is no pen. | I don't have a pen. | माझ्याकडे isn't "near me". Start with **"I"**. | माझ्याकडे पेन नाहीये.
+X Are you having any questions? | Do you have any questions? | Questions are **something you have**, not something you do. | तुमचे काही प्रश्न आहेत का?
+c You want to know whether your friend can lend you a charger. What do you ask?
+* Do you have a charger? | You're asking about **something your friend owns**, so "do" and "have".
+- Are you having a charger? | "Having" is for things you do, **like having lunch**.
+- Is a charger near you? | This asks **where a charger is**. तुझ्याकडे is "you have".
+a आपल्याकडे फक्त दहा मिनिटं आहेत. | We ; have ; only ; ten minutes. | Time is **something you have**. | We only have ten minutes.
+f We are having a problem with the printer every Monday. | We have a problem with the printer every Monday. // Every Monday, we have a problem with the printer. | A problem is **something you have**, and "every Monday" is a habit too.
+s तिला एक मोठी बहीण आहे. ती दिल्लीत राहते. | She has an [older/elder] sister. She lives in [Delhi/New Delhi]. // She has an [older/elder] sister, and she lives in [Delhi/New Delhi]. // She has an [older/elder] sister who lives in [Delhi/New Delhi]. // She has a big sister. She lives in [Delhi/New Delhi]. // She has a big sister who lives in [Delhi/New Delhi]. | Family: **"has"**, because it's "she". The second fact is a habit: **"lives"**.
+ok She has an older sister who lives in Delhi.
+no She is having an elder sister. She lives in Delhi. | She has an older sister. She live in Delhi.
+
++ read | A pinch of salt | cake | Tanvi is in Bengaluru, and her grandmother's dal is on a video call.
+p Tanvi lives alone in Bengaluru now, and tonight she wants her grandmother's dal. She has a cooker, a phone and a lot of confidence. She calls home.
+p "How much salt do I need?" she asks.
+p "Enough," says Aaji.
+p "How much is enough, Aaji?"
+p "When you taste it, you know."
+p Tanvi writes this down. "And how long does it take?"
+p "It takes as long as it takes," says Aaji. "I'm watching my serial. Do you have any other questions?"
+p Tanvi has eleven, but she doesn't want to disturb the serial. She guesses the salt, and she guesses the time. An hour later, she takes a photo and sends it to the family group. "I have no words," her father writes. Her mother sends a heart. Aaji looks at the photo for a long time.
+p "It looks lovely, dear," she replies. "I don't recognise it, but it looks lovely. What is it?"
+gl a pinch of salt | चिमूटभर मीठ
+gl a lot of confidence | भरपूर आत्मविश्वास
+gl It takes as long as it takes | जेवढा वेळ लागतो, तेवढा लागतो
+gl disturb the serial | सीरियलमध्ये व्यत्यय आणणं
+c Why does Tanvi stop asking questions?
+* She doesn't want to disturb Aaji's serial. | She still **has eleven questions**. She's being polite.
+- She understands everything about the dal now. | She **guesses** the salt and the time, so she doesn't.
+- She has no more questions. | The story says that she **has eleven**.
+c Aaji says, "I'm watching my serial." Why not "I watch my serial"?
+* She's doing it at that moment. | Watching is **an activity**, and it's going on **now**.
+- She does it every evening. | Perhaps she does, but that would be **"I watch"**.
+- "Watch" is a word of the mind. | It isn't. Watching is something **you do**.
+c What does Aaji really think about the dal in the photo?
+* It doesn't look like dal at all. | She says it looks lovely, but she asks **"What is it?"**
+- It looks better than her own. | She **doesn't recognise it**, which isn't praise.
+- It needs more salt. | You can't see salt in **a photo**.
+j आजी आधी कौतुक करते: "It looks lovely, dear." आणि मग विचारते, **"What is it?"** म्हणजे तिला ती डाळ आहे, हेच ओळखता आलं नाही! **आधी गोड बोलून शेवटी खरं सांगितलं**, की विनोद जास्त रंगतो.
+
++ words
+w a pinch of salt | चिमूटभर मीठ | चिमूटभर is one word. English measures it: a pinch of salt, a spoonful of sugar. | A pinch of salt | Add a pinch of salt at the end.
+w live alone | एकटं राहणं | "Alone" says that nobody else is there. "Lonely" says that you're sad about it. | lives alone | He lives alone, but he isn't lonely.
+w write something down | लिहून ठेवणं | ठेवणं is "keep" in Marathi. In English, the small word is "down". | writes this down | Let me write down your number.
+w have a question | प्रश्न असणं | In Marathi, a question "is" yours: माझा प्रश्न आहे. In English, you have it. | have any other questions | I have a question about the fees.
+w take a photo | फोटो काढणं | In Marathi, you काढणं a photo and a drawing. In English, you take a photo but draw a picture. | takes a photo | Could you take a photo of us?
+w for a long time | बराच वेळ | बराच वेळ needs no extra word. In English, the time starts with "for". | for a long time | We talked for a long time.
+w have no words | शब्द नसणं | माझ्याकडे शब्द नाहीत becomes "I have no words". It can mean very happy, or very shocked. | I have no words | I have no words. Thank you.
+w send a message to the group | ग्रुपवर पाठवणं | -वर is usually "on". Here, English says "to": you send it to the group. | sends it to the family group | Please send the photos to the group.
+c Which sentence is correct?
+* Could you take a photo of my grandmother? | फोटो काढणं is **"take a photo"**.
+- Could you remove a photo of my grandmother? | "Remove" is काढणं, but in the sense of **taking something away**.
+- Could you draw a photo of my grandmother? | You draw **a picture**, by hand.
+s थांब, मी पत्ता लिहून घेतो. | Wait, [I'll/let me] write down the address. // Wait, [I'll/let me] write the address down. // Wait, I'm writing down the address. // [Hold on/One moment/Just a moment], [I'll/let me] write down the address. | लिहून घेणं is **"write down"**. "Write the address down" is correct too.
+ok Wait, let me write the address down.
+a माझा एक छोटा प्रश्न आहे. | I ; have ; a small ; question. | In English, **you have** a question.
+
++ write | Two things about right now | bubble | Say what's in your mind today. These are the sentences that people most often want to get exactly right.
+t College | Write one sentence about something you understand, want or need this week. Then write one about something you have, or don't have.
+y I understand the theory, but I don't know how to use it in the project.
+y I have three assignments and one weekend.
+t Work | Write one sentence about something you understand, want or need this week. Then write one about something you have, or don't have.
+y I know what the client wants, but I need two more days.
+y We have a good plan. We don't have a printer that works.
+n मनातली गोष्ट: "-ing" नको. | Something in your mind: "I know", "I want", "I need", with no "-ing".
+n असलेली गोष्ट: "I have". | Something you have: "I have" or "I don't have".
+h "Know", "want", "need" and "understand" have no "-ing".
+h "Have" is there for things, people, time and problems.
+h Neither sentence starts with "Near me".
+
++ speak | The menu | You're in a restaurant with friends, and nobody can decide. Say what you know, what you want, and what you don't understand on the menu.
+sp Quick | I want something hot. I don't know what this one is.
+sq The one who decides | I know this place, and I love their dal. I don't understand half of this menu, but I want whatever that table is having.
+sm "Know", "want", "love", "understand" या मनातल्या गोष्टी, म्हणून साधं रूप. पण "having" इथे चालतं, कारण ते खातायत.
+n काय हवंय? | What you want.
+n काय कळलं नाही? | What you don't understand.
+h Did "know" and "want" stay without "-ing"?
+h Would the waiter know what to bring?
+
++ test
+f I'm not understanding the last question. | I don't understand the last question. // I do not understand the last question. | "Understand" is **in the mind**, so it's **"I don't understand"**.
+c You're at a meeting, and you want to ask something. What do you say?
+* I have a question about the dates. | A question is **something you have**.
+- I'm having a question about the dates. | "Having" is for **things you do**.
+- My one question is there about the dates. | This is माझा एक प्रश्न आहे, word for word. Start with **"I have"**.
+s मला त्याचं नाव माहीत आहे, पण त्याचा नंबर माझ्याकडे नाही. | I know his name, but I don't have his [number/phone number]. // I know his name but I do not have his [number/phone number]. // I know his name, but I haven't got his [number/phone number]. | माहीत आहे: **"know"**. माझ्याकडे नाही: **"don't have"**. Neither takes "-ing".
+no I'm knowing his name, but I don't have his number. | I know his name, but his number is not near me.
+f She work from home, but today she's at the office. | She works from home, but today she's at the office. | From lesson 5: a habit and one person, so **"works"**.
+a तिला मराठी येते का, माहीत नाही. | I don't know ; whether ; she ; speaks ; Marathi. | From lesson 3: का becomes **"whether"**, and then comes the plain order.
++ revision
+r mind | Say मला समजतंय and मला आठवत नाहीये in English. Why is there no "-ing"? | I understand. I don't remember. They're in the mind, and they aren't things you do. | मनातली गोष्ट ही कृती नाही.
+r have | माझ्याकडे वेळ नाहीये. How does the English sentence begin? | With "I": I don't have time. Not "near me". | "माझ्याकडे" म्हणजे "I have".
+r words | Which word partners say फोटो काढणं, लिहून ठेवणं and बराच वेळ? Use each in a sentence of your own. | Take a photo, write something down and for a long time. For example: "I looked at the board for a long time. Then I took a photo and wrote nothing down." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f I'm not liking this colour. | I don't like this colour. // I do not like this colour. | "Like" is **in the mind**: "I don't like".
+s तुझ्याकडे छत्री आहे का? | Do you have an umbrella? // Have you got an umbrella? | तुझ्याकडे आहे का is **"do you have"**.
+no Are you having an umbrella? | Is an umbrella near you?
+c Your cousin is at a wedding and sounds happy. What does she say?
+* I'm having a great time! | Enjoying a wedding is **something you do**, so "having" is right here.
+- I have a great time! | For **this evening**, use "I'm having".
+- I'm have a great time! | After "I'm", it's **"having"**.
+s मला आत्ता कॉफी नकोय. | I don't want [coffee/any coffee/a coffee] [now/right now/just now/at the moment]. // I don't want [coffee/any coffee] just yet. | नकोय is about now, but **"want" stays short**.
+no I'm not wanting coffee now. | I not want coffee now.

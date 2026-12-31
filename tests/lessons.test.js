@@ -6,7 +6,7 @@ import { parts } from '../js/ui.js';
 
 const folder = new URL('../lessons/', import.meta.url);
 const lessons = readdirSync(folder).filter((f) => f.endsWith('.json')).map((f) => [f, JSON.parse(readFileSync(new URL(f, folder), 'utf8'))]).filter(([, l]) => l.kind !== 'test'); // chapter tests have their own checks
-const exercises = (lesson) => [...lesson.test, ...lesson.ideas.flatMap((i) => i.try), ...lesson.read.ask, ...lesson.words.ask, ...lesson.revision.fresh];
+const exercises = (lesson) => [...(lesson.map?.ask ?? []), ...lesson.test, ...lesson.ideas.flatMap((i) => i.try), ...lesson.read.ask, ...lesson.words.ask, ...lesson.revision.fresh];
 const bare = (text) => text.toLowerCase().replace(/[.,?!]/g, '').split(/\s+/).sort().join(' ');
 
 test('there is at least one lesson', () => assert.ok(lessons.length));

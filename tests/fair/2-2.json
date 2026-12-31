@@ -1,5 +1,37 @@
 {
+ "a3": [
+  [
+   "Meera takes the stairs usually."
+  ],
+  [
+   "Meera usually take the stairs."
+  ]
+ ],
  "a4": [
+  [
+   "Our library opens at 9 but the canteen opens at 10"
+  ],
+  [
+   "Our library is opening at nine, but the canteen is opening at ten.",
+   "Our library open at nine, but the canteen open at ten."
+  ]
+ ],
+ "b3": [
+  [
+   "Please be quiet, the baby is sleeping."
+  ],
+  []
+ ],
+ "b4": [
+  [
+   "I usually work from home, but this week I am going to the office."
+  ],
+  [
+   "I usually work from home, but this week I go to the office.",
+   "I’m usually working from home, but this week I’m going to the office."
+  ]
+ ],
+ "c4": [
   [
    "I need your help right now"
   ],
@@ -8,7 +40,7 @@
    "I am wanting your help right now."
   ]
  ],
- "b4": [
+ "g4": [
   [
    "She has an older sister who lives in Delhi."
   ],
@@ -18,30 +50,33 @@
   ]
  ],
  "w2": [
+  [],
   [
-   "Wait, let me write the address down."
+   "Her mother drives a small school.",
+   "Her mother run a small school."
+  ]
+ ],
+ "t2": [
+  [],
+  [
+   "We look for a new house at the moment.",
+   "We’re finding a new house at the moment.",
+   "We looking for a new house."
+  ]
+ ],
+ "f1": [
+  [
+   "My brother lives in New Delhi."
   ],
-  []
- ],
- "t3": [
-  [],
   [
-   "I’m knowing his name, but I don’t have his number.",
-   "I know his name, but his number is not near me."
+   "My brother live in Delhi.",
+   "My brother is live in Delhi."
   ]
  ],
- "f2": [
+ "f5": [
   [],
   [
-   "Are you having an umbrella?",
-   "Is an umbrella near you?"
-  ]
- ],
- "f4": [
-  [],
-  [
-   "I’m not wanting coffee now.",
-   "I not want coffee now."
+   "I usually drink tea, but today I drink coffee."
   ]
  ]
 }

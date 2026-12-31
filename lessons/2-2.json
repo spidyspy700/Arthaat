@@ -2,29 +2,27 @@
  "id": "2-2",
  "chapter": 2,
  "compareFirst": true,
- "title": "Know, have, want",
- "titleMr": "माहीत असणं, असणं, हवं असणं",
+ "title": "Present simple and continuous",
+ "titleMr": "साधा आणि चालू वर्तमानकाळ",
  "goal": {
   "menu": "What you’ll learn",
-  "scene": "kitchen",
-  "lead": "In the kitchen, somebody mentions a cousin’s new husband. You know the face, but not the name. How would you say it?",
+  "scene": "lift",
+  "lead": "You’re talking to a friend at work, and your lift is here. You have to go. How would you say it?",
   "hook": {
-   "mr": "मला त्याचं नाव आठवत नाहीये.",
+   "mr": "मी निघतो. नंतर बोलू.",
    "options": [
-    "I don’t remember his name.",
-    "I’m not remembering his name."
+    "I’m leaving. Let’s talk later.",
+    "I leave. Let’s talk later."
    ],
    "correct": 0,
    "loom": {
     "mr": [
-     "मला",
-     "त्याचं नाव",
-     "आठवत नाहीये"
+     "मी",
+     "निघतो"
     ],
     "en": [
-     "I",
-     "don’t remember",
-     "his name"
+     "I’m",
+     "leaving"
     ],
     "pairs": [
      [
@@ -33,19 +31,27 @@
      ],
      [
       1,
-      2
-     ],
-     [
-      2,
       1,
       "key"
      ]
     ],
     "pick": 1
    },
-   "why": "“आठवत नाहीये” ऐकलं, की आत्ता काहीतरी चालू आहे असं वाटतं. इंग्रजीत आठवणं ही कृती नाही, ती **मनाची अवस्था** आहे. म्हणून आत्तासाठीही साधंच रूप: **“I don’t remember”**."
+   "why": "मराठीत “मी रोज आठला निघतो” आणि “मी निघतो, नंतर बोलू” या दोन्हींत शब्द एकच: निघतो. इंग्रजीत मात्र आत्ता घडत असेल, तर **“I’m leaving”**. “I leave” ऐकलं, की **रोजची सवय** वाटते."
   },
   "can": [
+   {
+    "idea": "habit",
+    "mark": "go",
+    "en": "Every day: “go”",
+    "mr": "रोजची गोष्ट: “go”"
+   },
+   {
+    "idea": "now",
+    "mark": "going",
+    "en": "Now, or just for now: “are going”",
+    "mr": "आत्ता, किंवा सध्या: “are going”"
+   },
    {
     "idea": "mind",
     "mark": "understand",
@@ -65,6 +71,370 @@
   }
  },
  "ideas": [
+  {
+   "id": "habit",
+   "menu": "Every day",
+   "title": "Every day: “go”",
+   "titleMr": "रोजची गोष्ट: “go”",
+   "art": "train",
+   "avoid": [
+    {
+     "wrong": "I am going to the gym every morning.",
+     "right": "I go to the gym every morning.",
+     "why": "“Every morning” shows **a habit**, so use **“go”**.",
+     "mr": "मी रोज सकाळी जिमला जातो."
+    },
+    {
+     "wrong": "My sister work in a bank.",
+     "right": "My sister works in a bank.",
+     "why": "One person, so the action takes **an “s”**.",
+     "mr": "माझी बहीण बँकेत काम करते."
+    },
+    {
+     "wrong": "He don’t eat meat.",
+     "right": "He doesn’t eat meat.",
+     "why": "With “he”, “don’t” becomes **“doesn’t”**. The “s” moves there, so the action stays **“eat”**.",
+     "mr": "तो मांसाहार करत नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We go by train every day.",
+     "mr": "आम्ही रोज ट्रेनने जातो."
+    },
+    {
+     "en": "We go by train every day, but Sagar takes the bus.",
+     "add": "but Sagar takes the bus",
+     "note": "Sagar is one person, so **“take” becomes “takes”**.",
+     "mr": "आम्ही रोज ट्रेनने जातो, पण सागर बसने जातो."
+    },
+    {
+     "en": "We go by train every day, but Sagar takes the bus because he lives near the depot.",
+     "add": "because he lives near the depot",
+     "note": "Where he lives is **a fact**, so the short form again, with **an “s”**: he lives.",
+     "mr": "आम्ही रोज ट्रेनने जातो, पण सागर बसने जातो, कारण तो डेपोजवळ राहतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Someone at a party asks what your brother does. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "He teaches maths at a college.",
+       "reason": "It’s his job, so it’s **a fact, not one moment**. With “he”, “teach” becomes “teaches”."
+      },
+      {
+       "text": "He teach maths at a college.",
+       "reason": "One person, so the action needs **an “s”**: “teaches”."
+      },
+      {
+       "text": "He’s teaching maths at a college every day.",
+       "reason": "“Every day” shows a habit, so “He’s teaching” **doesn’t fit**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "माझे आईबाबा रोज सकाळी चालायला जातात.",
+     "quoteMr": true,
+     "parts": [
+      "every morning",
+      "for a walk",
+      "go",
+      "my parents"
+     ],
+     "accepted": [
+      "My parents go for a walk every morning.",
+      "Every morning, my parents go for a walk."
+     ],
+     "reason": "A habit, so **“go”**. The time goes last."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Meera usually is taking the stairs.",
+     "accepted": [
+      "Meera usually takes the stairs.",
+      "Usually, Meera takes the stairs.",
+      "Meera takes the stairs usually."
+     ],
+     "reason": "“Usually” shows **a habit**, and Meera is one person: **“takes”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आमची लायब्ररी सकाळी नऊला उघडते, पण कॅन्टीन दहाला उघडतं.",
+     "quoteMr": true,
+     "accepted": [
+      "Our library opens at nine, but the canteen opens at ten.",
+      "Our library opens at nine, but the canteen opens at 10.",
+      "Our library opens at nine, but the canteen opens at ten o’clock.",
+      "Our library opens at nine, but the canteen opens at 10 am.",
+      "Our library opens at 9, but the canteen opens at ten.",
+      "Our library opens at 9, but the canteen opens at 10.",
+      "Our library opens at 9, but the canteen opens at ten o’clock.",
+      "Our library opens at 9, but the canteen opens at 10 am.",
+      "Our library opens at nine in the morning, but the canteen opens at ten.",
+      "Our library opens at nine in the morning, but the canteen opens at 10.",
+      "Our library opens at nine in the morning, but the canteen opens at ten o’clock.",
+      "Our library opens at nine in the morning, but the canteen opens at 10 am.",
+      "Our library opens at 9 in the morning, but the canteen opens at ten.",
+      "Our library opens at 9 in the morning, but the canteen opens at 10.",
+      "Our library opens at 9 in the morning, but the canteen opens at ten o’clock.",
+      "Our library opens at 9 in the morning, but the canteen opens at 10 am.",
+      "Our library opens at nine o’clock, but the canteen opens at ten.",
+      "Our library opens at nine o’clock, but the canteen opens at 10.",
+      "Our library opens at nine o’clock, but the canteen opens at ten o’clock.",
+      "Our library opens at nine o’clock, but the canteen opens at 10 am.",
+      "Our library opens at 9 am, but the canteen opens at ten.",
+      "Our library opens at 9 am, but the canteen opens at 10.",
+      "Our library opens at 9 am, but the canteen opens at ten o’clock.",
+      "Our library opens at 9 am, but the canteen opens at 10 am.",
+      "In the morning, our library opens at nine, but the canteen opens at ten.",
+      "In the morning, our library opens at nine, but the canteen opens at 10.",
+      "In the morning, our library opens at 9, but the canteen opens at ten.",
+      "In the morning, our library opens at 9, but the canteen opens at 10.",
+      "The library opens at nine, but the canteen opens at ten.",
+      "The library opens at nine, but the canteen opens at 10.",
+      "The library opens at 9, but the canteen opens at ten.",
+      "The library opens at 9, but the canteen opens at 10.",
+      "Our library opens at nine, but our canteen opens at ten.",
+      "Our library opens at nine, but our canteen opens at 10.",
+      "Our library opens at nine, and our canteen opens at ten.",
+      "Our library opens at nine, and our canteen opens at 10.",
+      "Our library opens at nine, and the canteen opens at ten.",
+      "Our library opens at nine, and the canteen opens at 10.",
+      "Our library opens at 9, but our canteen opens at ten.",
+      "Our library opens at 9, but our canteen opens at 10.",
+      "Our library opens at 9, and our canteen opens at ten.",
+      "Our library opens at 9, and our canteen opens at 10.",
+      "Our library opens at 9, and the canteen opens at ten.",
+      "Our library opens at 9, and the canteen opens at 10."
+     ],
+     "reason": "Both are **facts, true every day**. One library, one canteen: **“opens”** both times."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही रोज ट्रेनने जातो.",
+    "en": "We go by train every day."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "रोज",
+      "ट्रेनने",
+      "जातो"
+     ],
+     "en": [
+      "We",
+      "go",
+      "by train",
+      "every day"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत “जातो” हे रोजच्या सवयीलाही चालतं, आणि कधीकधी आत्ताच्या गोष्टीलाही. इंग्रजीत **“go” फक्त सवय सांगतो**. “He”, “she” किंवा एका व्यक्तीचं नाव असेल, तर **“s” लागतो**: she goes.",
+    "en": "Use the short form for **habits, routines and facts**. After “he”, “she”, “it” or one person’s name, add an “s”: **she goes**, Sagar works. “Usually”, “often” and “every day” are signs of a habit."
+   },
+   "takeaway": [
+    "A habit? Use the short form: we go, she goes.",
+    "रोजची सवय? साधं रूप: we go, she goes."
+   ]
+  },
+  {
+   "id": "now",
+   "menu": "Now, or for now",
+   "title": "Now, or just for now: “are going”",
+   "titleMr": "आत्ता, किंवा सध्या: “are going”",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "Wait, I look for my keys.",
+     "right": "Wait, I’m looking for my keys.",
+     "why": "It’s happening **at this moment**.",
+     "mr": "थांब, मी किल्ल्या शोधतोय."
+    },
+    {
+     "wrong": "She studying for her exams these days.",
+     "right": "She’s studying for her exams these days.",
+     "why": "“-ing” can’t stand alone. It needs **“is”**: she’s studying.",
+     "mr": "ती सध्या परीक्षेचा अभ्यास करतेय."
+    },
+    {
+     "wrong": "I stay with my aunt until I find a room.",
+     "right": "I’m staying with my aunt until I find a room.",
+     "why": "It’s **only for now**. “I stay with my aunt” sounds like every visit, year after year.",
+     "mr": "खोली मिळेपर्यंत मी मावशीकडे राहतोय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We’re going by bus this week.",
+     "mr": "या आठवड्यात आम्ही बसने जातोय."
+    },
+    {
+     "en": "We’re going by bus this week because the trains are running late.",
+     "add": "because the trains are running late",
+     "note": "The trains are late **these days, not always**, so “are running”.",
+     "mr": "ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात आम्ही बसने जातोय."
+    },
+    {
+     "en": "We usually go by train, but we’re going by bus this week because the trains are running late.",
+     "add": "We usually go by train, but",
+     "note": "The first half is **the habit**. The second half is **just for now**.",
+     "mr": "आम्ही सहसा ट्रेनने जातो, पण ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात बसने जातोय."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your friend calls while you’re cooking. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’m cooking. Can I call you back?",
+       "reason": "It’s happening **right now**: “am” and “cooking”."
+      },
+      {
+       "text": "I cooking. Can I call you back?",
+       "reason": "“Cooking” can’t stand alone. It needs **“am”**."
+      },
+      {
+       "text": "I cook. Can I call you back?",
+       "reason": "“I cook” is **a habit or a skill**, not this moment."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तन्वी सध्या जर्मन शिकतेय.",
+     "quoteMr": true,
+     "parts": [
+      "is",
+      "learning",
+      "at the moment",
+      "German",
+      "Tanvi"
+     ],
+     "accepted": [
+      "Tanvi is learning German at the moment.",
+      "At the moment, Tanvi is learning German."
+     ],
+     "reason": "सध्या means **just for now**, so “is learning”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Please be quiet. The baby sleeps.",
+     "accepted": [
+      "Please be quiet. The baby is sleeping.",
+      "Please be quiet. The baby’s sleeping."
+     ],
+     "reason": "It’s true **at this moment**, so **“is sleeping”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी सहसा घरून काम करते, पण या आठवड्यात ऑफिसला जातेय.",
+     "quoteMr": true,
+     "accepted": [
+      "I usually work from home, but this week I’m going to the office this week.",
+      "I usually work from home, but this week I’m going to the office.",
+      "I usually work from home, but this week I’m going to office this week.",
+      "I usually work from home, but this week I’m going to office.",
+      "I usually work from home, but I’m going to the office this week.",
+      "I usually work from home, but I’m going to the office.",
+      "I usually work from home, but I’m going to office this week.",
+      "I usually work from home, but I’m going to office.",
+      "I usually work from home, but I’m going into the office this week.",
+      "I usually work from home, but I’m going in to the office this week.",
+      "Usually I work from home, but this week I’m going to the office.",
+      "Usually I work from home, but I’m going to the office this week."
+     ],
+     "reason": "First **the habit**: “work”. Then **just for now**: “I’m going”."
+    }
+   ],
+   "model": {
+    "mr": "या आठवड्यात आम्ही बसने जातोय.",
+    "en": "We’re going by bus this week."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "या आठवड्यात",
+      "आम्ही",
+      "बसने",
+      "जातोय"
+     ],
+     "en": [
+      "We’re",
+      "going",
+      "by bus",
+      "this week"
+     ],
+     "pairs": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“जातोय” म्हणजे “जात आहोत”: त्यातही दोन भाग आहेत. इंग्रजीतही तसंच: **“आहोत” म्हणजे “are”**, आणि “जात” म्हणजे “going”.",
+    "en": "Use “am”, “is” or “are” with **“-ing”** for something happening now, or **only for now**. Marathi does the same with जात आहोत. In quick Marathi, जातो can do this job too, but in English “go” can’t."
+   },
+   "takeaway": [
+    "Now, or just for a while? Use both parts: are going.",
+    "आत्ता किंवा सध्यापुरतं? दोन्ही भाग हवेत: are going."
+   ]
+  },
   {
    "id": "mind",
    "menu": "In your mind",
@@ -112,18 +482,18 @@
    ],
    "try": [
     {
-     "id": "a1",
+     "id": "c1",
      "type": "choose",
      "ask": "Your friend explains a card game, and now it’s clear. What do you say?",
      "correct": 2,
      "options": [
       {
-       "text": "OK, I’m understanding now.",
-       "reason": "Understanding is **in the mind**. It doesn’t take “-ing”."
-      },
-      {
        "text": "OK, I’m understand now.",
        "reason": "“I’m” can’t stand beside **“understand”**. “I understand” is enough."
+      },
+      {
+       "text": "OK, I’m understanding now.",
+       "reason": "Understanding is **in the mind**. It doesn’t take “-ing”."
       },
       {
        "text": "OK, I understand now.",
@@ -132,7 +502,7 @@
      ]
     },
     {
-     "id": "a2",
+     "id": "c2",
      "type": "arrange",
      "ask": "Put this in English",
      "quote": "तुला काय हवंय?",
@@ -140,8 +510,8 @@
      "parts": [
       "want",
       "you",
-      "do",
-      "what"
+      "what",
+      "do"
      ],
      "accepted": [
       "What do you want?"
@@ -149,7 +519,7 @@
      "reason": "“Want” stays **short**, so the question uses “do”, as in lesson 3."
     },
     {
-     "id": "a3",
+     "id": "c3",
      "type": "type",
      "ask": "Correct this sentence",
      "quote": "I’m not believing this story.",
@@ -160,7 +530,7 @@
      "reason": "“Believe” is **in the mind**: “I don’t believe”."
     },
     {
-     "id": "a4",
+     "id": "c4",
      "type": "type",
      "ask": "Say this in English",
      "quote": "मला आत्ता तुझी मदत हवीये.",
@@ -262,11 +632,15 @@
    ],
    "try": [
     {
-     "id": "b1",
+     "id": "g1",
      "type": "choose",
      "ask": "You want to know whether your friend can lend you a charger. What do you ask?",
-     "correct": 1,
+     "correct": 2,
      "options": [
+      {
+       "text": "Is a charger near you?",
+       "reason": "This asks **where a charger is**. तुझ्याकडे is “you have”."
+      },
       {
        "text": "Are you having a charger?",
        "reason": "“Having” is for things you do, **like having lunch**."
@@ -274,23 +648,19 @@
       {
        "text": "Do you have a charger?",
        "reason": "You’re asking about **something your friend owns**, so “do” and “have”."
-      },
-      {
-       "text": "Is a charger near you?",
-       "reason": "This asks **where a charger is**. तुझ्याकडे is “you have”."
       }
      ]
     },
     {
-     "id": "b2",
+     "id": "g2",
      "type": "arrange",
      "ask": "Put this in English",
      "quote": "आपल्याकडे फक्त दहा मिनिटं आहेत.",
      "quoteMr": true,
      "parts": [
+      "only",
       "ten minutes",
       "have",
-      "only",
       "we"
      ],
      "accepted": [
@@ -300,7 +670,7 @@
      "reason": "Time is **something you have**."
     },
     {
-     "id": "b3",
+     "id": "g3",
      "type": "type",
      "ask": "Correct this sentence",
      "quote": "We are having a problem with the printer every Monday.",
@@ -311,7 +681,7 @@
      "reason": "A problem is **something you have**, and “every Monday” is a habit too."
     },
     {
-     "id": "b4",
+     "id": "g4",
      "type": "type",
      "ask": "Say this in English",
      "quote": "तिला एक मोठी बहीण आहे. ती दिल्लीत राहते.",
@@ -380,102 +750,97 @@
   }
  ],
  "read": {
-  "menu": "Story: a pinch of salt",
-  "title": "A pinch of salt",
-  "art": "cake",
-  "lead": "Tanvi is in Bengaluru, and her grandmother’s dal is on a video call.",
+  "menu": "Story: what do you do?",
+  "title": "What do you do?",
+  "art": "badge",
+  "lead": "One small question, in a lift, on Sagar’s first day at work.",
   "story": [
-   "Tanvi lives alone in Bengaluru now, and tonight she wants her grandmother’s dal. She has a cooker, a phone and a lot of confidence. She calls home.",
-   "“How much salt do I need?” she asks.",
-   "“Enough,” says Aaji.",
-   "“How much is enough, Aaji?”",
-   "“When you taste it, you know.”",
-   "Tanvi writes this down. “And how long does it take?”",
-   "“It takes as long as it takes,” says Aaji. “I’m watching my serial. Do you have any other questions?”",
-   "Tanvi has eleven, but she doesn’t want to disturb the serial. She guesses the salt, and she guesses the time. An hour later, she takes a photo and sends it to the family group. “I have no words,” her father writes. Her mother sends a heart. Aaji looks at the photo for a long time.",
-   "“It looks lovely, dear,” she replies. “I don’t recognise it, but it looks lovely. What is it?”"
+   "It’s Sagar’s first day at a large company in Pune. He usually wears a T-shirt, but today he’s wearing his brother’s suit. The sleeves are a little long.",
+   "He takes a deep breath and steps into the lift. A tall woman in a blue sari is already there. Her photo hangs on the wall behind the reception desk, but Sagar didn’t look at the wall.",
+   "“Good morning,” she says. “So, what do you do?”",
+   "In his head, Sagar hears तू काय करतोयस? He looks at the buttons. “I’m going to the fourth floor,” he says.",
+   "The woman thinks about this. “Every day?”",
+   "“Every day,” says Sagar proudly. “Except Sunday.”",
+   "“Good,” she says. “We need people who know where they’re going.” The doors open, and she gets out at the top floor.",
+   "At lunch, Sagar tells his new manager about the friendly woman in the lift. His manager stops eating. “She runs the company,” he says. “What did you tell her?” Sagar puts down his spoon. “The truth,” he says."
   ],
   "gloss": [
    [
-    "a pinch of salt",
-    "चिमूटभर मीठ"
+    "take a deep breath",
+    "खोल श्वास घेणं"
    ],
    [
-    "a lot of confidence",
-    "भरपूर आत्मविश्वास"
+    "the reception desk",
+    "स्वागतकक्षातलं टेबल"
    ],
    [
-    "It takes as long as it takes",
-    "जेवढा वेळ लागतो, तेवढा लागतो"
-   ],
-   [
-    "disturb the serial",
-    "सीरियलमध्ये व्यत्यय आणणं"
+    "She runs the company",
+    "कंपनी तीच चालवते"
    ]
   ],
   "ask": [
    {
     "id": "d1",
     "type": "choose",
-    "ask": "Why does Tanvi stop asking questions?",
-    "correct": 1,
+    "ask": "What did the woman want to know?",
+    "correct": 0,
     "options": [
      {
-      "text": "She understands everything about the dal now.",
-      "reason": "She **guesses** the salt and the time, so she doesn’t."
+      "text": "What is your job here?",
+      "reason": "“What do you do?” asks about **your work in general**."
      },
      {
-      "text": "She doesn’t want to disturb Aaji’s serial.",
-      "reason": "She still **has eleven questions**. She’s being polite."
+      "text": "Which floor do you want?",
+      "reason": "She never asked that. He **told her** the floor."
      },
      {
-      "text": "She has no more questions.",
-      "reason": "The story says that she **has eleven**."
+      "text": "What are you doing in this lift?",
+      "reason": "That would be **“What are you doing?”**. Sagar answered this one."
      }
     ]
    },
    {
     "id": "d2",
     "type": "choose",
-    "ask": "Aaji says, “I’m watching my serial.” Why not “I watch my serial”?",
+    "ask": "Why does the story say “he’s wearing his brother’s suit”, and not “he wears”?",
     "correct": 2,
     "options": [
      {
-      "text": "“Watch” is a word of the mind.",
-      "reason": "It isn’t. Watching is something **you do**."
+      "text": "He wears a suit every day.",
+      "reason": "The story says he usually wears **a T-shirt**."
      },
      {
-      "text": "She does it every evening.",
-      "reason": "Perhaps she does, but that would be **“I watch”**."
+      "text": "The suit belongs to him.",
+      "reason": "It’s **his brother’s**, and the grammar doesn’t tell us that."
      },
      {
-      "text": "She’s doing it at that moment.",
-      "reason": "Watching is **an activity**, and it’s going on **now**."
+      "text": "It’s only for today.",
+      "reason": "He **usually wears a T-shirt**. The suit is for one day."
      }
     ]
    },
    {
     "id": "d3",
     "type": "choose",
-    "ask": "What does Aaji really think about the dal in the photo?",
-    "correct": 0,
+    "ask": "How do we know that the woman enjoyed his answer?",
+    "correct": 1,
     "options": [
      {
-      "text": "It doesn’t look like dal at all.",
-      "reason": "She says it looks lovely, but she asks **“What is it?”**"
+      "text": "She got out at the fourth floor.",
+      "reason": "She got out at **the top floor**."
      },
      {
-      "text": "It looks better than her own.",
-      "reason": "She **doesn’t recognise it**, which isn’t praise."
+      "text": "She played along with it.",
+      "reason": "“Every day?” and “We need people who know where they’re going” are **gentle jokes**."
      },
      {
-      "text": "It needs more salt.",
-      "reason": "You can’t see salt in **a photo**."
+      "text": "She told his manager about it.",
+      "reason": "**Sagar** told his manager."
      }
     ]
    }
   ],
-  "jokeMr": "आजी आधी कौतुक करते: “It looks lovely, dear.” आणि मग विचारते, **“What is it?”** म्हणजे तिला ती डाळ आहे, हेच ओळखता आलं नाही! **आधी गोड बोलून शेवटी खरं सांगितलं**, की विनोद जास्त रंगतो."
+  "jokeMr": "“What do you do?” म्हणजे **तू काय काम करतोस?** सागरने ऐकलं, “तू आत्ता काय करतोयस?” म्हणून त्याने मजल्याचा नंबर सांगितला. तिने चूक दाखवली नाही, तर **त्याच्या उत्तरातच गंमत केली**: आपल्याला कुठे जायचंय, हे माहीत असलेली माणसं हवीच असतात!"
  },
  "words": {
   "menu": "Eight word partners",
@@ -484,68 +849,68 @@
   "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
   "list": [
    {
-    "en": "a pinch of salt",
-    "mr": "चिमूटभर मीठ",
-    "pair": "चिमूटभर is one word. English measures it: a pinch of salt, a spoonful of sugar.",
+    "en": "take a deep breath",
+    "mr": "खोल श्वास घेणं",
+    "pair": "Both languages “take” a breath: घेणं. The English word for खोल here is “deep”.",
     "place": "the lesson",
-    "seen": "A pinch of salt",
-    "example": "Add a pinch of salt at the end."
+    "seen": "takes a deep breath",
+    "example": "Take a deep breath before you begin."
    },
    {
-    "en": "live alone",
-    "mr": "एकटं राहणं",
-    "pair": "“Alone” says that nobody else is there. “Lonely” says that you’re sad about it.",
+    "en": "first day at work",
+    "mr": "कामाचा पहिला दिवस",
+    "pair": "In Marathi, the first day is “of” work. In English, it’s “at” work, with no “the”.",
     "place": "the lesson",
-    "seen": "lives alone",
-    "example": "He lives alone, but he isn’t lonely."
+    "seen": "first day at a",
+    "example": "How was your first day at work?"
    },
    {
-    "en": "write something down",
-    "mr": "लिहून ठेवणं",
-    "pair": "ठेवणं is “keep” in Marathi. In English, the small word is “down”.",
+    "en": "get out of the lift",
+    "mr": "लिफ्टमधून बाहेर पडणं",
+    "pair": "बाहेर पडणं is “get out”. For a bus or a train, English says “get off”.",
     "place": "the lesson",
-    "seen": "writes this down",
-    "example": "Let me write down your number."
+    "seen": "she gets out",
+    "example": "We got out of the lift on the wrong floor."
    },
    {
-    "en": "have a question",
-    "mr": "प्रश्न असणं",
-    "pair": "In Marathi, a question “is” yours: माझा प्रश्न आहे. In English, you have it.",
+    "en": "wear a suit",
+    "mr": "सूट घालणं",
+    "pair": "घालणं is the action of putting it on, and also having it on. English has two: “put on”, then “wear”.",
     "place": "the lesson",
-    "seen": "have any other questions",
-    "example": "I have a question about the fees."
+    "seen": "he’s wearing",
+    "example": "Do I have to wear a suit?"
    },
    {
-    "en": "take a photo",
-    "mr": "फोटो काढणं",
-    "pair": "In Marathi, you काढणं a photo and a drawing. In English, you take a photo but draw a picture.",
+    "en": "run a company",
+    "mr": "कंपनी चालवणं",
+    "pair": "You चालवणं a car and a company in Marathi. In English, you drive a car but run a company.",
     "place": "the lesson",
-    "seen": "takes a photo",
-    "example": "Could you take a photo of us?"
+    "seen": "runs the company",
+    "example": "Her family runs a small hotel."
    },
    {
-    "en": "for a long time",
-    "mr": "बराच वेळ",
-    "pair": "बराच वेळ needs no extra word. In English, the time starts with “for”.",
+    "en": "tell the truth",
+    "mr": "खरं सांगणं",
+    "pair": "You “tell” the truth. You don’t “say” it.",
     "place": "the lesson",
-    "seen": "for a long time",
-    "example": "We talked for a long time."
+    "seen": "“The truth,”",
+    "example": "To tell the truth, I forgot."
    },
    {
-    "en": "have no words",
-    "mr": "शब्द नसणं",
-    "pair": "माझ्याकडे शब्द नाहीत becomes “I have no words”. It can mean very happy, or very shocked.",
+    "en": "look at",
+    "mr": "-कडे बघणं",
+    "pair": "-कडे means “towards”. In English, you look at something.",
     "place": "the lesson",
-    "seen": "I have no words",
-    "example": "I have no words. Thank you."
+    "seen": "look at the wall",
+    "example": "Look at this photo."
    },
    {
-    "en": "send a message to the group",
-    "mr": "ग्रुपवर पाठवणं",
-    "pair": "-वर is usually “on”. Here, English says “to”: you send it to the group.",
+    "en": "every day",
+    "mr": "रोज",
+    "pair": "रोज is one word. As a time, “every day” is two. “Everyday” in one word describes a thing: everyday clothes.",
     "place": "the lesson",
-    "seen": "sends it to the family group",
-    "example": "Please send the photos to the group."
+    "seen": "Every day",
+    "example": "She calls her mother every day."
    }
   ],
   "ask": [
@@ -556,16 +921,16 @@
     "correct": 0,
     "options": [
      {
-      "text": "Could you take a photo of my grandmother?",
-      "reason": "फोटो काढणं is **“take a photo”**."
+      "text": "We got off the bus at Dadar.",
+      "reason": "For a bus or a train, it’s **“get off”**."
      },
      {
-      "text": "Could you draw a photo of my grandmother?",
-      "reason": "You draw **a picture**, by hand."
+      "text": "We got down from the bus at Dadar.",
+      "reason": "This is उतरलो, word for word. English says **“get off”**."
      },
      {
-      "text": "Could you remove a photo of my grandmother?",
-      "reason": "“Remove” is काढणं, but in the sense of **taking something away**."
+      "text": "We got out of the bus at Dadar.",
+      "reason": "People will understand, but for a bus, English says **“get off”**."
      }
     ]
    },
@@ -573,109 +938,107 @@
     "id": "w2",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "थांब, मी पत्ता लिहून घेतो.",
+    "quote": "तिची आई एक छोटी शाळा चालवते.",
     "quoteMr": true,
     "accepted": [
-     "Wait, I’ll write down the address.",
-     "Wait, let me write down the address.",
-     "Wait, I’ll write the address down.",
-     "Wait, let me write the address down.",
-     "Wait, I’m writing down the address.",
-     "Hold on, I’ll write down the address.",
-     "Hold on, let me write down the address.",
-     "One moment, I’ll write down the address.",
-     "One moment, let me write down the address.",
-     "Just a moment, I’ll write down the address.",
-     "Just a moment, let me write down the address."
+     "Her mother runs a small school.",
+     "Her mum runs a small school.",
+     "Her mom runs a small school.",
+     "Her mother manages a small school.",
+     "Her mother manages a little school.",
+     "Her mother runs a little school."
     ],
-    "reason": "लिहून घेणं is **“write down”**. “Write the address down” is correct too."
+    "reason": "A school, a shop or a company: English says **“run”**."
    },
    {
     "id": "w3",
     "type": "arrange",
     "ask": "Put this in English",
-    "quote": "माझा एक छोटा प्रश्न आहे.",
+    "quote": "खरं सांगायचं, तर मला भूक नाही.",
     "quoteMr": true,
     "parts": [
-     "question",
-     "have",
-     "I",
-     "a small"
+     "I’m not hungry",
+     "the truth",
+     "to tell"
     ],
     "accepted": [
-     "I have a small question."
+     "To tell the truth, I’m not hungry."
     ],
-    "reason": "In English, **you have** a question."
+    "reason": "खरं सांगणं is **“tell the truth”**."
    }
   ]
  },
  "write": {
   "menu": "Your own words",
-  "title": "Two things about right now",
-  "art": "bubble",
-  "lead": "Say what’s in your mind today. These are the sentences that people most often want to get exactly right.",
+  "title": "Two sentences about you",
+  "art": "envelope",
+  "lead": "One about your usual week, and one about this week. That contrast makes you sound natural when people ask, “So, what are you doing these days?”",
   "versions": [
    {
     "name": "College",
-    "task": "Write one sentence about something you understand, want or need this week. Then write one about something you have, or don’t have.",
+    "task": "Write one sentence about what you usually do, and one about what is different at the moment. Join them with “but” if you can.",
     "model": [
-     "I understand the theory, but I don’t know how to use it in the project.",
-     "I have three assignments and one weekend."
+     "I usually study in the library, but this month I’m studying at home because my cousin is staying with us.",
+     "I’m also learning to cook. So far, nobody has asked for more."
     ]
    },
    {
     "name": "Work",
-    "task": "Write one sentence about something you understand, want or need this week. Then write one about something you have, or don’t have.",
+    "task": "Write one sentence about what you usually do at work, and one about what is different at the moment. Join them with “but” if you can.",
     "model": [
-     "I know what the client wants, but I need two more days.",
-     "We have a good plan. We don’t have a printer that works."
+     "I usually look after two clients, but this week I’m helping with a third because Meera is on leave.",
+     "I’m drinking a lot of coffee, too."
     ]
    }
   ],
   "plan": [
    [
-    "मनातली गोष्ट: “-ing” नको.",
-    "Something in your mind: “I know”, “I want”, “I need”, with no “-ing”."
+    "सवय: साधं रूप.",
+    "The habit: “I usually” and the short form."
    ],
    [
-    "असलेली गोष्ट: “I have”.",
-    "Something you have: “I have” or “I don’t have”."
+    "सध्या: am, is, are आणि -ing.",
+    "For now: “this week” or “at the moment”, with “am”, “is” or “are” and “-ing”."
+   ],
+   [
+    "शक्य असेल, तर कारण जोडा.",
+    "If you can, add the reason with “because”."
    ]
   ],
   "checks": [
-   "“Know”, “want”, “need” and “understand” have no “-ing”.",
-   "“Have” is there for things, people, time and problems.",
-   "Neither sentence starts with “Near me”."
+   "The habit is in its short form, with an “s” after “he”, “she” or one name.",
+   "Every “-ing” has “am”, “is” or “are” before it.",
+   "You’ve said both aloud, without looking."
   ]
  },
  "speak": {
   "menu": "Say it aloud",
-  "title": "The menu",
+  "title": "A usual day, and this week",
   "art": "mic",
-  "lead": "You’re in a restaurant with friends, and nobody can decide. Say what you know, what you want, and what you don’t understand on the menu.",
+  "lead": "An old friend rings and asks, “So what’s life like these days?” Say what you usually do, and what’s different this week.",
   "plan": [
    [
-    "काय हवंय?",
-    "What you want."
+    "रोज काय करता?",
+    "What you usually do."
    ],
    [
-    "काय कळलं नाही?",
-    "What you don’t understand."
+    "या आठवड्यात वेगळं काय?",
+    "What’s different at the moment."
    ]
   ],
   "checks": [
-   "Did “know” and “want” stay without “-ing”?",
-   "Would the waiter know what to bring?"
+   "Did the habit have the short form?",
+   "Did this week have “-ing”?"
   ],
   "plain": [
-   "Quick",
-   "I want something hot. I don’t know what this one is."
+   "In two lines",
+   "I usually cook at home. This week, I’m eating at my sister’s."
   ],
   "polished": [
-   "The one who decides",
-   "I know this place, and I love their dal. I don’t understand half of this menu, but I want whatever that table is having."
+   "With a reason",
+   "I usually cook at home, but this week, I’m eating at my sister’s, because I’m painting my kitchen. It’s going well. Only half of the paint is on me."
   ],
-  "mr": "“Know”, “want”, “love”, “understand” या मनातल्या गोष्टी, म्हणून साधं रूप. पण “having” इथे चालतं, कारण ते खातायत."
+  "mr": "सवय: “I cook”. या आठवड्यापुरतं: “I’m eating”. दुसऱ्या उत्तरात कारण आल्यामुळे मित्राला पुढे विचारायला काहीतरी मिळतं."
  },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [
@@ -683,99 +1046,170 @@
    "id": "t1",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "I’m not understanding the last question.",
+   "quote": "Sagar work on Saturdays.",
    "accepted": [
-    "I don’t understand the last question.",
-    "I do not understand the last question."
+    "Sagar works on Saturdays.",
+    "On Saturdays, Sagar works."
    ],
-   "reason": "“Understand” is **in the mind**, so it’s **“I don’t understand”**."
+   "reason": "One person and a habit: **“works”**."
   },
   {
    "id": "t2",
-   "type": "choose",
-   "ask": "You’re at a meeting, and you want to ask something. What do you say?",
-   "correct": 0,
-   "options": [
-    {
-     "text": "I have a question about the dates.",
-     "reason": "A question is **something you have**."
-    },
-    {
-     "text": "My one question is there about the dates.",
-     "reason": "This is माझा एक प्रश्न आहे, word for word. Start with **“I have”**."
-    },
-    {
-     "text": "I’m having a question about the dates.",
-     "reason": "“Having” is for **things you do**."
-    }
-   ]
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही सध्या नवीन घर शोधतोय.",
+   "quoteMr": true,
+   "accepted": [
+    "We’re looking for a new house at the moment.",
+    "We’re looking for a new house these days.",
+    "We’re looking for a new house right now.",
+    "We’re looking for a new house now.",
+    "We’re looking for a new house at present.",
+    "We’re looking for a new house currently.",
+    "We’re looking for a new house.",
+    "We’re looking for a new home at the moment.",
+    "We’re looking for a new home these days.",
+    "We’re looking for a new home right now.",
+    "We’re looking for a new home now.",
+    "We’re looking for a new home at present.",
+    "We’re looking for a new home currently.",
+    "We’re looking for a new home.",
+    "We’re looking for a new flat at the moment.",
+    "We’re looking for a new flat these days.",
+    "We’re looking for a new flat right now.",
+    "We’re looking for a new flat now.",
+    "We’re looking for a new flat at present.",
+    "We’re looking for a new flat currently.",
+    "We’re looking for a new flat.",
+    "We’re looking for a new place at the moment.",
+    "We’re looking for a new place these days.",
+    "We’re looking for a new place right now.",
+    "We’re looking for a new place now.",
+    "We’re looking for a new place at present.",
+    "We’re looking for a new place currently.",
+    "We’re looking for a new place.",
+    "At the moment, we’re looking for a new house.",
+    "At the moment, we’re looking for a new home.",
+    "At the moment, we’re looking for a new flat.",
+    "At the moment, we’re looking for a new place.",
+    "These days, we’re looking for a new house.",
+    "These days, we’re looking for a new home.",
+    "These days, we’re looking for a new flat.",
+    "These days, we’re looking for a new place.",
+    "Right now, we’re looking for a new house.",
+    "Right now, we’re looking for a new home.",
+    "Right now, we’re looking for a new flat.",
+    "Right now, we’re looking for a new place.",
+    "Currently, we’re looking for a new house.",
+    "Currently, we’re looking for a new home.",
+    "Currently, we’re looking for a new flat.",
+    "Currently, we’re looking for a new place.",
+    "At present, we’re looking for a new house.",
+    "At present, we’re looking for a new home.",
+    "At present, we’re looking for a new flat.",
+    "At present, we’re looking for a new place.",
+    "We’re currently looking for a new house.",
+    "We’re currently looking for a new home.",
+    "We’re currently looking for a new flat.",
+    "We’re currently looking for a new place.",
+    "We’re searching for a new house at the moment.",
+    "We’re searching for a new house these days.",
+    "We’re searching for a new house right now.",
+    "We’re searching for a new house now.",
+    "We’re searching for a new home at the moment.",
+    "We’re searching for a new home these days.",
+    "We’re searching for a new home right now.",
+    "We’re searching for a new home now.",
+    "We’re searching for a new flat at the moment.",
+    "We’re searching for a new flat these days.",
+    "We’re searching for a new flat right now.",
+    "We’re searching for a new flat now."
+   ],
+   "reason": "सध्या: **just for now**. So “are looking”. शोधणं is **“look for”**."
   },
   {
    "id": "t3",
-   "type": "type",
-   "ask": "Say this in English",
-   "quote": "मला त्याचं नाव माहीत आहे, पण त्याचा नंबर माझ्याकडे नाही.",
-   "quoteMr": true,
-   "accepted": [
-    "I know his name, but I don’t have his number.",
-    "I know his name, but I don’t have his phone number.",
-    "I know his name but I do not have his number.",
-    "I know his name but I do not have his phone number.",
-    "I know his name, but I haven’t got his number.",
-    "I know his name, but I haven’t got his phone number."
-   ],
-   "reason": "माहीत आहे: **“know”**. माझ्याकडे नाही: **“don’t have”**. Neither takes “-ing”."
+   "type": "choose",
+   "ask": "Your friend is on the phone in the next room. Someone asks for her. What do you say?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "She talking to her mother.",
+     "reason": "“Talking” needs **“is”**."
+    },
+    {
+     "text": "She’s talking to her mother.",
+     "reason": "It’s happening **now**, so “is” and “talking”."
+    },
+    {
+     "text": "She talks to her mother.",
+     "reason": "This is **a habit**, not this moment."
+    }
+   ]
   },
   {
    "id": "t4",
    "type": "type",
    "ask": "Correct this sentence",
-   "quote": "She work from home, but today she’s at the office.",
+   "quote": "Could you tell me where does she work?",
    "accepted": [
-    "She works from home, but today she’s at the office."
+    "Could you tell me where she works?"
    ],
-   "reason": "From lesson 5: a habit and one person, so **“works”**."
+   "reason": "From lesson 3: “Could you” does the asking, so **the plain order** follows, and **“works”** has its “s”."
   },
   {
    "id": "t5",
    "type": "arrange",
    "ask": "Put this in English",
-   "quote": "तिला मराठी येते का, माहीत नाही.",
+   "quote": "पार्किंगला जागा नाही.",
    "quoteMr": true,
    "parts": [
-    "Marathi",
-    "she",
-    "speaks",
-    "I don’t know",
-    "whether"
+    "in",
+    "the car park",
+    "no space",
+    "there’s"
    ],
    "accepted": [
-    "I don’t know whether she speaks Marathi."
+    "There’s no space in the car park."
    ],
-   "reason": "From lesson 3: का becomes **“whether”**, and then comes the plain order."
+   "reason": "From lesson 2: जागा नाही starts with **“there’s”**."
   }
  ],
  "revision": {
   "recall": [
    {
     "id": "r1",
+    "idea": "habit",
+    "ask": "You go by train every day. This week, you’re on the bus. Say both in one sentence.",
+    "answer": "We usually go by train, but this week we’re going by bus.",
+    "mr": "सवय: go. सध्या: are going."
+   },
+   {
+    "id": "r2",
+    "idea": "now",
+    "ask": "In जातोय, which part does the work of “are”? What happens if you leave “are” out?",
+    "answer": "The end of the word, from आहोत. Without “are”, “We going” isn’t complete.",
+    "mr": "“are” आणि “going”: दोन्ही भाग हवेत."
+   },
+   {
+    "id": "r3",
     "idea": "mind",
     "ask": "Say मला समजतंय and मला आठवत नाहीये in English. Why is there no “-ing”?",
     "answer": "I understand. I don’t remember. They’re in the mind, and they aren’t things you do.",
     "mr": "मनातली गोष्ट ही कृती नाही."
    },
    {
-    "id": "r2",
+    "id": "r4",
     "idea": "have",
     "ask": "माझ्याकडे वेळ नाहीये. How does the English sentence begin?",
     "answer": "With “I”: I don’t have time. Not “near me”.",
     "mr": "“माझ्याकडे” म्हणजे “I have”."
    },
    {
-    "id": "r3",
+    "id": "r5",
     "idea": "words",
-    "ask": "Which word partners say फोटो काढणं, लिहून ठेवणं and बराच वेळ? Use each in a sentence of your own.",
-    "answer": "Take a photo, write something down and for a long time. For example: “I looked at the board for a long time. Then I took a photo and wrote nothing down.”",
+    "ask": "Which word partners say कंपनी चालवणं, खरं सांगणं and रोज? Use each in a sentence of your own.",
+    "answer": "Run a company, tell the truth and every day. For example: “My aunt runs a small company. To tell the truth, she works every day.”",
     "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
    }
   ],
@@ -783,69 +1217,79 @@
    {
     "id": "f1",
     "type": "type",
-    "ask": "Correct this sentence",
-    "quote": "I’m not liking this colour.",
+    "ask": "Say this in English",
+    "quote": "माझा भाऊ दिल्लीत राहतो.",
+    "quoteMr": true,
     "accepted": [
-     "I don’t like this colour.",
-     "I do not like this colour."
+     "My brother lives in Delhi.",
+     "My brother lives in New Delhi."
     ],
-    "reason": "“Like” is **in the mind**: “I don’t like”."
+    "reason": "True in general, not only now, so **“lives”**."
    },
    {
     "id": "f2",
     "type": "type",
-    "ask": "Say this in English",
-    "quote": "तुझ्याकडे छत्री आहे का?",
-    "quoteMr": true,
+    "ask": "Correct this sentence",
+    "quote": "Why do you laugh? What’s so funny?",
     "accepted": [
-     "Do you have an umbrella?",
-     "Have you got an umbrella?"
+     "Why are you laughing? What’s so funny?"
     ],
-    "reason": "तुझ्याकडे आहे का is **“do you have”**."
+    "reason": "It’s happening **now**, so **“are you laughing”**."
    },
    {
     "id": "f3",
     "type": "choose",
-    "ask": "Your cousin is at a wedding and sounds happy. What does she say?",
+    "ask": "Which one is about this week only?",
     "correct": 1,
     "options": [
      {
-      "text": "I’m have a great time!",
-      "reason": "After “I’m”, it’s **“having”**."
+      "text": "Aisha works from Nashik.",
+      "reason": "This sounds like **her usual place**."
      },
      {
-      "text": "I’m having a great time!",
-      "reason": "Enjoying a wedding is **something you do**, so “having” is right here."
+      "text": "Aisha is working from Nashik.",
+      "reason": "“Is working” can mean **just for now**."
      },
      {
-      "text": "I have a great time!",
-      "reason": "For **this evening**, use “I’m having”."
+      "text": "Aisha always works from Nashik.",
+      "reason": "“Always” makes it **a habit**."
      }
     ]
    },
    {
     "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "बाहेर पाऊस पडतोय.",
+    "quoteMr": true,
+    "parts": [
+     "raining",
+     "outside",
+     "it’s"
+    ],
+    "accepted": [
+     "It’s raining outside."
+    ],
+    "reason": "It’s happening **now**. And from lesson 2, the sentence starts with **“it”**."
+   },
+   {
+    "id": "f5",
     "type": "type",
     "ask": "Say this in English",
-    "quote": "मला आत्ता कॉफी नकोय.",
+    "quote": "मी सहसा चहा पितो, पण आज कॉफी पितोय.",
     "quoteMr": true,
     "accepted": [
-     "I don’t want coffee now.",
-     "I don’t want coffee right now.",
-     "I don’t want coffee just now.",
-     "I don’t want coffee at the moment.",
-     "I don’t want any coffee now.",
-     "I don’t want any coffee right now.",
-     "I don’t want any coffee just now.",
-     "I don’t want any coffee at the moment.",
-     "I don’t want a coffee now.",
-     "I don’t want a coffee right now.",
-     "I don’t want a coffee just now.",
-     "I don’t want a coffee at the moment.",
-     "I don’t want coffee just yet.",
-     "I don’t want any coffee just yet."
+     "I usually drink tea, but today I’m drinking coffee.",
+     "I usually drink tea, but I’m drinking coffee today.",
+     "I usually drink tea, but today I’m having coffee.",
+     "I usually drink tea, but I’m having coffee today.",
+     "I usually have tea, but today I’m having coffee.",
+     "I usually have tea, but I’m having coffee today.",
+     "I usually have tea, but today I’m drinking coffee.",
+     "Usually I drink tea, but today I’m drinking coffee.",
+     "Usually I drink tea, but I’m drinking coffee today."
     ],
-    "reason": "नकोय is about now, but **“want” stays short**."
+    "reason": "**The habit** first, and then **today only**."
    }
   ]
  }
