@@ -15,12 +15,16 @@ aside h2 span { margin-left: 6px; color: var(--quiet); font: 400 14.5px/1.4 var(
 .explain--mr [lang="mr"] { font-size: 20px; }
 
 .avoid { display: grid; margin-top: 6px; }
-.avoid li { display: grid; gap: 2px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.avoid li { display: grid; gap: 10px; padding: 22px 0; border-bottom: 1px solid var(--line); }
 .avoid__mr { font-size: 20px; line-height: 1.6; }
-.avoid__line { margin-top: 10px; font: 400 21px/1.4 var(--book); }
-.avoid__line--no { color: var(--quiet); }
-.avoid__why--no > b:first-child { color: var(--bad); }
-.avoid__why--yes > b { color: var(--good); }
+.avoid__box { display: grid; gap: 4px; padding: 12px 16px 14px; }
+.avoid__box--no { background: var(--bad-wash); box-shadow: inset 3px 0 var(--bad); }
+.avoid__box--weak { background: color-mix(in srgb, var(--tint) 35%, transparent); box-shadow: inset 3px 0 var(--spot); }
+.avoid__box--yes { background: var(--good-wash); box-shadow: inset 3px 0 var(--good); }
+.avoid__verdict { font-weight: 600; }
+.avoid__box--no .avoid__verdict { color: var(--bad); }
+.avoid__box--yes .avoid__verdict { color: var(--good); }
+.avoid__line { font: 400 21px/1.4 var(--book); }
 
 .tiles { display: grid; gap: 10px; margin-top: 12px; }
 .tiles__line { display: flex; flex-wrap: wrap; gap: 8px; min-height: 61px; padding: 8px 0; border-bottom: 1.5px solid var(--control); }

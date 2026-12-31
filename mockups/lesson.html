@@ -97,15 +97,14 @@ function examples(rows) {
   return list;
 }
 
-// The Marathi thought, then each English sentence with its verdict and its reason right under it.
+// The Marathi thought, then two boxes. Each box opens with its verdict, so a verdict can't be read as the next sentence's.
 function mistakes(rows) {
   const list = el('ul', 'avoid');
   for (const m of rows) {
-    const li = el('li'), [no, yes] = m.labels ?? ['Wrong', 'Right'], why = el('p', 'avoid__why avoid__why--no');
-    why.append(el('b', '', `${m.labels ? '' : '✗ '}${no}. `), m.fluent ? 'Even fluent speakers say this. ' : '', ...el('span', '', m.why).childNodes);
-    const good = el('p', 'avoid__why avoid__why--yes'); good.append(el('b', '', `✓ ${yes}`));
-    li.append(inMr('p', 'avoid__mr', m.mr), el('p', 'avoid__line avoid__line--no', m.wrong), why, el('p', 'avoid__line', m.right), good);
-    list.append(li);
+    const li = el('li'), [no, yes] = m.labels ?? ['Wrong', 'Right'], first = el('div', `avoid__box avoid__box--${m.labels ? 'weak' : 'no'}`), second = el('div', 'avoid__box avoid__box--yes');
+    first.append(el('p', 'avoid__verdict', `${m.labels ? '' : '✗ '}${no}${m.fluent && !m.labels ? ', though even fluent speakers say it' : ''}`), el('p', 'avoid__line', m.wrong), el('p', '', m.why));
+    second.append(el('p', 'avoid__verdict', `✓ ${yes}`), el('p', 'avoid__line', m.right));
+    li.append(inMr('p', 'avoid__mr', m.mr), first, second); list.append(li);
   }
   return list;
 }
