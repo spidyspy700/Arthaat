@@ -107,7 +107,7 @@ device and is never saved *(my call)*.
   "Sounds good", "You coming?", "should've", "gonna", joined-up words, then slang and accents.
 - Scenes are written for this course. Real songs and shows are copyrighted, so never quote them.
 - **Voices** *(user, 2026-12-31: the device voice did not sound natural; it should have a Marathi feel)*: every line with a
-  Listen button is a ready-made recording. The same two Marathi speakers, Sunita and Sanjay, read the English and the
+  Listen button is a ready-made recording. One Marathi speaker, Sanjay (the user's choice), reads the English and the
   Marathi. Made once on this computer with AI4Bharat Indic Parler-TTS (Apache 2.0), so the site itself uses no AI.
   Research supports a familiar accent for listeners ([Weber and Bali, 2009](https://www.isca-archive.org/interspeech_2009/weber09_interspeech.pdf)).
 - Fast, joined-up speech and other accents still need real people or carefully chosen voices, from Chapter 2 *(open)*.
@@ -174,6 +174,9 @@ articles, agreement, relative clauses, "to do or doing", linking and emphasis ar
 
 ## 7. Language rules for lessons *(my calls unless marked)*
 
+- **Every example passes one test** *(user, 2026-12-31: examples must be natural and keep the core idea)*: would a final-year
+  student or a new joiner really say, write or hear this? No textbook sentences ("It's raining", who won a match).
+- **Every idea says why it matters** in one line (कशासाठी?), before the examples.
 - **Main language:** English, for the whole site: buttons, headings, explanations and instructions
   *(user, 2026-12-31)*.
 - **Marathi, in ample portions** *(user, 2026-12-31)*: everyday spoken Marathi in Devanagari, visible

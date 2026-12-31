@@ -44,8 +44,8 @@ let redraw = null;
 /* ---------- our own drawings, in the two inks ---------- */
 const wash = '<path class="w" d="M26 82C16 44 58 18 106 24s94 2 98 42-24 56-84 56S36 120 26 82Z"/>';
 const art = {
-  cup: '<path class="p l" d="M78 24h60v30c0 20-12 34-30 34S78 74 78 54Z"/><path class="s" d="M78 46h60v8c0 20-12 34-30 34S78 74 78 54Z"/><path class="l" d="M78 24h60v30c0 20-12 34-30 34S78 74 78 54ZM78 34H60c0 22 8 32 21 34M138 34h18c0 22-8 32-21 34M108 88v14"/><path class="p l" d="M86 102h44v12H86Z"/>',
-  umbrella: '<path class="p l" d="M50 68c4-34 30-50 58-50s54 16 58 50c-8-7-20-7-29 0-8-7-21-7-29 0-8-7-21-7-29 0-9-7-21-7-29 0Z"/><path class="s" d="M79 68c2-26 12-44 29-50 17 6 27 24 29 50-8-7-21-7-29 0-8-7-21-7-29 0Z"/><path class="l" d="M79 68c2-26 12-44 29-50 17 6 27 24 29 50-8-7-21-7-29 0-8-7-21-7-29 0ZM108 18v-7M108 66v40c0 13 19 13 19 0M34 34l-5 13M44 82l-5 13M182 34l-5 13M174 82l-5 13M70 88l-5 13M152 90l-5 13"/>',
+  badge: '<path class="p l" d="M68 40h80v74H68Z"/><path class="s" d="M78 56h28v34H78Z"/><path class="l" d="M82 8l22 26M134 8l-22 26M102 32h12v14h-12ZM78 56h28v34H78ZM92 63a6 6 0 1 1 0 12a6 6 0 1 1 0-12M82 90c0-14 20-14 20 0M116 62h22M116 74h22M78 102h60"/>',
+  chair: '<path class="s" d="M82 14h52v42H82Z"/><path class="p l" d="M74 66h68v13H74Z"/><path class="l" d="M82 14h52v42H82ZM90 56v10M126 56v10M80 79v36M136 79v36M80 98h56"/>',
   clip: '<path class="p l" d="M60 24h80l18 18v76H60Z"/><path class="s" d="M74 64h32v13H74ZM109 64h35v13h-35Z"/><path class="l" d="M140 24v18h18M74 64h32v13H74ZM109 64h35v13h-35ZM74 92h70M74 104h48M100 52V22c0-13-20-13-20 0v28c0 21 30 21 30 0V28"/>',
   cake: '<path class="p l" d="M58 72h100v38H58Z"/><path class="s" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0Z"/><path class="l" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0ZM40 110h136"/><path class="p l" d="M104 38h8v20h-8Z"/><path class="l" d="M108 20c7 8 5 14 0 14s-7-6 0-14Z"/>',
   envelope: '<path class="p l" d="M54 36h108v74H54Z"/><path class="l" d="m54 36 54 44 54-44M54 110l40-41M162 110l-40-41"/><circle class="s" cx="108" cy="80" r="10"/><circle class="l" cx="108" cy="80" r="10"/>',
@@ -78,10 +78,9 @@ function loom(spec) {
 
 /* ---------- listening: recordings first, the device's own voice only if one is missing ---------- */
 const sounds = await fetch(`../audio/${lesson.id}/index.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-const voices = { sunita: 'Sunita', sanjay: 'Sanjay' };
 const canSpeak = 'speechSynthesis' in window, player = new Audio();
 let playing = null;
-const recording = (text) => sounds?.voices[store.voice ?? 'sunita']?.[text];
+const recording = (text) => sounds?.lines[text];
 const canHear = (text) => Boolean(recording(text) || (canSpeak && !/[\u0900-\u097f]/.test(text)));
 function hush() { player.pause(); if (canSpeak) speechSynthesis.cancel(); if (playing) { playing.textContent = playing.dataset.name; playing = null; } }
 player.onended = hush;
@@ -106,15 +105,6 @@ function hear(text, name = 'Listen') {
   b.dataset.name = name; b.setAttribute('aria-label', `${name}: ${text}`);
   if (name !== 'Listen') b.lang = 'mr';
   return b;
-}
-function voicePick() {
-  const field = el('fieldset', 'dial voices'), row = el('div');
-  field.append(el('legend', '', 'Voice'), row);
-  for (const [id, name] of Object.entries(voices)) {
-    const b = button(name, '', () => { hush(); store.voice = id; save(); [...row.children].forEach((x) => x.setAttribute('aria-pressed', x === b)); });
-    b.setAttribute('aria-pressed', id === (store.voice ?? 'sunita')); row.append(b);
-  }
-  return field;
 }
 
 function examples(rows) {
@@ -302,7 +292,7 @@ function speaking(s) {
   });
   rec.append(start, status);
   const note = el('div', 'gloss'); note.append(inMr('p', '', s.mr));
-  box.append(...(sounds ? [voicePick()] : []), two, section('फरक कुठे आहे?', 'What’s the difference?'), note, section('आधी विचार करा', 'Plan it'), planList(s.plan), section('आता बोला', 'Say it'), rec, after);
+  box.append(two, section('फरक कुठे आहे?', 'What’s the difference?'), note, section('आधी विचार करा', 'Plan it'), planList(s.plan), section('आता बोला', 'Say it'), rec, after);
   return box;
 }
 
@@ -315,8 +305,8 @@ const pages = [
 const lessonSteps = [
   { id: 'test', page: 'test', label: label.test, title: 'What do you know already?', lead: 'Five questions. If you get all five right, you can skip the ideas.', last: true, body: quickTest },
   ...ideas.flatMap((idea, i) => [
-    { id: idea.id, page: idea.id, art: idea.art, label: `Idea ${i + 1} of ${ideas.length}: see and understand`, title: idea.title, lead: idea.lead, body: () => [
-      ...(sounds ? [voicePick()] : []), examples(idea.see), section('समजून घ्या', 'Understand'), loom(idea.understand.loom), explain(idea.understand)] },
+    { id: idea.id, page: idea.id, art: idea.art, label: `Idea ${i + 1} of ${ideas.length}: see and understand`, title: idea.title, lead: idea.lead, why: idea.why, body: () => [
+      examples(idea.see), section('समजून घ्या', 'Understand'), loom(idea.understand.loom), explain(idea.understand)] },
     { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Idea ${i + 1} of ${ideas.length}: avoid and try`, title: 'Where it goes wrong', body: () => [
       section('टाळा', 'Avoid'), mistakes(idea.avoid),
       ...(idea.heard ? [section('ऐका', 'In serials, you’ll hear'), el('p', 'lead', idea.heard.lead), examples(idea.heard.rows)] : []),
@@ -387,6 +377,7 @@ function show(id) {
   drawPane(revising ? 'revision' : s.page);
   main.append(heading(s, steps));
   if (s.lead) main.append(el('p', 'lead', s.lead));
+  if (s.why) { const why = el('p', 'why'), mr = el('b', '', 'कशासाठी?'); mr.lang = 'mr'; why.append(mr, ` ${s.why}`); main.append(why); }
   main.append(...s.body());
   const row = el('div', 'next');
   row.append(button(next ? 'Continue' : 'Finish', 'button', () => {
