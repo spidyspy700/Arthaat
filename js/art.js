@@ -1,5 +1,6 @@
 // Our own drawings, in the two inks: a warm brown-black and one soft tint.
-const wash = '<path class="w" d="M26 82C16 44 58 18 106 24s94 2 98 42-24 56-84 56S36 120 26 82Z"/>';
+import { brush, scenes } from './scenes.js';
+const wash = brush(14, 34, 196, 5, 16);
 export const art = {
   flag: '<path class="p l" d="M58 24h92v84H58Z"/><path class="s" d="M70 38h68v18H70Z"/><path class="l" d="M70 38h68v18H70ZM70 72h68M70 84h68M70 96h40"/>',
   bubble: '<path class="p l" d="M46 24h92v52H84l-16 16V76H46Z"/><path class="s" d="M104 60h66v36h-10v14l-15-14h-41Z"/><path class="l" d="M104 60h66v36h-10v14l-15-14h-41ZM60 40h62M60 54h32M118 78h38"/>',
@@ -17,9 +18,20 @@ export const art = {
   mic: '<path class="p l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0Z"/><path class="s" d="M92 48h32v16a16 16 0 0 1-32 0Z"/><path class="l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0ZM92 48h32M78 60c0 38 60 38 60 0M108 89v23M86 112h44M60 38c-7 8-7 20 0 28M156 38c7 8 7 20 0 28"/>',
 };
 
-export function drawing(name) {
-  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.setAttribute('class', 'art'); svg.setAttribute('viewBox', '0 0 220 128'); svg.setAttribute('aria-hidden', 'true');
-  svg.innerHTML = wash + art[name];
+// Printed the old way: a dry brush for the tint, and an ink line that is never quite even.
+let count = 0;
+const press = (id, cover) => `<defs>
+  <filter id="dry${id}" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035 .11" numOctaves="3" seed="7" result="edge"/><feDisplacementMap in="SourceGraphic" in2="edge" scale="22" xChannelSelector="R" yChannelSelector="G" result="rough"/><feTurbulence type="fractalNoise" baseFrequency=".009 .3" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 0 0 0 ${cover}"/><feComposite in="rough" operator="in"/></filter>
+  <filter id="ink${id}" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter></defs>`;
+function print(box, body, cls) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), id = ++count, end = body.indexOf('</g>') + 4;
+  svg.setAttribute('class', cls); svg.setAttribute('viewBox', box); svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML = `${press(id, cls === 'art' ? 6 : 4.7)}<g filter="url(#dry${id})">${body.slice(0, end)}</g><g filter="url(#ink${id})">${body.slice(end)}</g>`;
+  return svg;
+}
+export const drawing = (name) => print('0 0 220 128', wash + art[name], 'art');
+export function scene(name) {
+  const svg = print(scenes[name].box, scenes[name].body, 'art scene');
+  svg.removeAttribute('aria-hidden'); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', scenes[name].name);
   return svg;
 }

@@ -158,3 +158,28 @@ aside a.name:hover { text-decoration: underline; text-underline-offset: 5px; }
 .plate .answer .sign { font-size: 16.5px; }
 main > .plate { max-width: 620px; margin-top: 16px; }
 @container (min-width: 660px) { .plate { padding: 20px 26px 22px; } }
+
+/* ---------- touches from the old readers ---------- */
+/* cloth of a bound cover, on the name of the book */
+.mast, #menu, aside .name { background-color: var(--tint); background-image: repeating-linear-gradient(0deg, rgb(255 255 255 / .22) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgb(143 74 12 / .07) 0 1px, transparent 1px 3px); }
+.mast span, #menu span { color: var(--ink); }
+aside a.name { display: block; margin: -22px -18px 12px; padding: 18px 18px 16px; border-bottom: 2px solid var(--ink); }
+#menu { border-bottom: 2px solid var(--ink); }
+/* a block-printed panel beside the lesson's name */
+.head--box h1 { border-left: 26px solid var(--wash); background: var(--wash); border-image: none; position: relative; }
+.head--box h1::before { content: ""; position: absolute; inset: -1px auto -1px -26px; width: 26px; background: #f9e8cb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cg fill='%23c98a35'%3E%3Cpath d='M13 2c4 4 4 7 0 10-4-3-4-6 0-10ZM13 24c4-4 4-7 0-10-4 3-4 6 0 10ZM2 13c4-4 7-4 10 0-3 4-6 4-10 0ZM24 13c-4-4-7-4-10 0 3 4 6 4 10 0Z'/%3E%3Ccircle cx='0' cy='0' r='3.4'/%3E%3Ccircle cx='26' cy='0' r='3.4'/%3E%3Ccircle cx='0' cy='26' r='3.4'/%3E%3Ccircle cx='26' cy='26' r='3.4'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 26px 26px; }
+.head--scene { grid-template-columns: none; }
+.head--scene h1 { justify-self: start; }
+/* word partners in joined boxes */
+.words8 .strip { justify-self: start; display: flex; flex-wrap: wrap; margin-bottom: 4px; border: 1px solid var(--ink); background: var(--wash); font-size: 21px; line-height: 1.3; }
+.strip span { padding: 3px 10px 5px; }
+.strip span + span { border-left: 1px solid var(--ink); }
+/* a small square before each exercise */
+.ask > h2::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 10px; background: var(--spot); vertical-align: .08em; }
+/* the short rule that closes a page */
+.next { position: relative; border: 0; }
+.next::before { content: ""; position: absolute; top: 0; left: 50%; width: 84px; margin-left: -42px; border-top: 1.5px solid var(--ink); }
+@container (min-width: 660px) {
+  .head--scene { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 30px; align-items: center; }
+  .head--scene .scene { grid-column: 2; grid-row: 1; }
+}

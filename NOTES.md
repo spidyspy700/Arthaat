@@ -38,6 +38,12 @@ Work is on branch `week-1`.
   Tint = ochre-orange. Serif for the language studied, system sans for the teacher. The drawings are ours: never
   use Balbharati's artwork, logo or name on the site.
 
+- 2026-12-31 — More Balbharati (user: "it still doesn't look balbharti vibe"). Looked again at full pages from 1968-2006 on
+  balbharatibook.blogspot.com. Added: scenes with people opening the start page and every lesson (`js/scenes.js`, our own drawings; each
+  lesson needs its own `goal.scene`), dry-brush tint and uneven ink on all drawings, a cloth cover band, a block-print panel beside
+  titles, word partners in joined boxes, square marks before exercises, "शब्दार्थ व टिपा" and "प्रश्न व स्वाध्याय". Colours and fonts unchanged.
+- 2026-12-31 — Audience widened by the user: anyone who knows English but isn't yet polished at speaking and writing at an advanced
+  level, jokes included; not only final-year students. Still not for beginners. Examples come from everyday life, not only the office.
 - 2026-12-31 — The "a, an, the" preview confused the user; the earlier sample with four similar sentences together was
   easy. Every idea now goes See, Understand, Avoid, Try. Rule after examples; one thing to change at a time.
 - 2026-12-31 — Chapters in a logical order replace the two 30-day parts, and strong basics are IN (this reverses "No

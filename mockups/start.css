@@ -66,3 +66,18 @@ main { max-width: none; padding: 18px 18px 56px; }
 .toc .toc__half h3 { font-size: 25px; }
 .toc .toc__half p { font: 500 18px/1.6 "Noto Serif Deva", serif; }
 @container (max-width: 759px) { .toc li > p:not([lang]) { display: none; } } /* the names say enough on a phone */
+
+/* the cover: a cloth band with the name, then the scene */
+.mast { margin: -18px calc(50% - 50vw) 0; padding: 14px max(18px, calc(50vw - 50%)) 12px; border-bottom: 2px solid var(--ink); }
+html { overflow-x: clip; }
+.mast span { color: var(--ink); }
+.mast p { font-size: 28px; }
+@container (max-width: 759px) { .open { margin-top: 16px; gap: 22px; } .open__scene { margin-bottom: -4px; } }
+@container (min-width: 760px) {
+  .mast { margin-top: -30px; }
+  .open { margin-top: 40px; grid-template-rows: auto auto 1fr; }
+  .open > div:nth-child(2) { grid-area: 1 / 1; }
+  .open .open__go { grid-area: 2 / 1; }
+  .open .open__scene { grid-area: 3 / 1; align-self: end; margin-top: 26px; }
+  .open .plate { grid-area: 1 / 2 / 4 / 3; }
+}

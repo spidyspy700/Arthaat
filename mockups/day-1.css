@@ -201,3 +201,19 @@ h1 [lang="mr"] { font-weight: 500; font-size: .94em; }
   .email { font-size: 23px; }
   .next .button { width: auto; min-width: 220px; }
 }
+
+/* Scenes: heavy ink over a dry brush, the way the old readers were printed */
+.art .brush path { fill: none; stroke: var(--tint); }
+.scene { display: block; width: 100%; }
+.scene .p { fill: var(--paper); }
+.scene .t { fill: #f9e8cb; }
+.scene .s { fill: #e3a552; }
+.scene .k { fill: var(--ink); stroke: none; }
+.scene .l { stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.scene .l:not(.p, .s, .t, .k) { fill: none; }
+.scene .h { fill: none; stroke: var(--ink); stroke-width: 1.1; stroke-linecap: round; }
+.scene .limb { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; }
+.scene .limb--p { stroke: var(--paper); }
+.scene .braid { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 3 3.6; }
+.scene .border { fill: none; stroke: var(--ink); stroke-width: 3; }
+.scene text { font: 600 17px "Noto Serif Deva", serif; text-anchor: middle; fill: var(--ink); }

@@ -14,6 +14,7 @@
   <header class="mast"><p>Arthaat <b lang="mr">अर्थात</b></p><span>Say exactly what you mean</span></header>
 
   <div class="open">
+    <div class="open__scene" id="scene"></div>
     <div>
       <h1>What if you could learn advanced English through Marathi?</h1>
       <p class="lead" lang="mr">इंग्रजीचे नियम इंग्रजीतच वाचले, की पाठ होतात, पण समजतातच असं नाही. तेच आपल्या भाषेत कुणी समजावलं, की सहज कळतात. इथे कारण मराठीत समजून घ्या आणि सराव इंग्रजीत करा. हे एक उदाहरण पहा.</p>
@@ -58,7 +59,7 @@
   </div>
 </main></div>
 <script type="module">
-import { drawing } from './js/art.js';
+import { drawing, scene } from './js/art.js';
 import { $, challenge, el, inMr, section } from './js/ui.js';
 import { chapters, halves, lessonNumber, lessonRange, lessons } from './js/course.js';
 import { localDate } from './js/progress.js';
@@ -69,6 +70,7 @@ const redraw = () => looms.forEach((l) => l.redraw());
 addEventListener('resize', redraw);
 document.fonts.ready.then(redraw);
 
+$('#scene').append(scene('paar'));
 $('#plate').replaceWith(challenge({
   mr: 'मीटिंग कधी आहे, ते सांगाल का?', ask: 'शब्द तेच, क्रम वेगळा. बरोबर कोणतं?',
   options: ['Could you tell me when is the meeting?', 'Could you tell me when the meeting is?'], correct: 1,
