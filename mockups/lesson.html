@@ -76,20 +76,56 @@ function loom(spec) {
   return box;
 }
 
-/* ---------- listening ---------- */
-let voice;
-const findVoice = () => { const all = speechSynthesis.getVoices(); voice = ['en-IN', 'en-GB', 'en'].map((l) => all.find((v) => v.lang.replace('_', '-').startsWith(l))).find(Boolean); };
-const canSpeak = 'speechSynthesis' in window;
-if (canSpeak) { findVoice(); speechSynthesis.onvoiceschanged = findVoice; }
-const say = (text) => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); if (voice) u.voice = voice; u.lang = voice?.lang ?? 'en-IN'; u.rate = 0.95; speechSynthesis.speak(u); };
-function hear(text) { const b = button('Listen', 'hear', () => say(text)); b.setAttribute('aria-label', `Listen: ${text}`); return b; }
+/* ---------- listening: recordings first, the device's own voice only if one is missing ---------- */
+const sounds = await fetch(`../audio/${lesson.id}/index.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const voices = { sunita: 'Sunita', sanjay: 'Sanjay' };
+const canSpeak = 'speechSynthesis' in window, player = new Audio();
+let playing = null;
+const recording = (text) => sounds?.voices[store.voice ?? 'sunita']?.[text];
+const canHear = (text) => Boolean(recording(text) || (canSpeak && !/[\u0900-\u097f]/.test(text)));
+function hush() { player.pause(); if (canSpeak) speechSynthesis.cancel(); if (playing) { playing.textContent = playing.dataset.name; playing = null; } }
+player.onended = hush;
+function play(b, file, text) {
+  const again = playing === b;
+  hush();
+  if (again) return;
+  playing = b; b.textContent = 'Stop';
+  const deviceVoice = () => {
+    if (!text || !canSpeak || playing !== b) return hush();
+    const u = new SpeechSynthesisUtterance(text), all = speechSynthesis.getVoices();
+    const v = ['en-IN', 'en-GB', 'en'].map((l) => all.find((x) => x.lang.replace('_', '-').startsWith(l))).find(Boolean);
+    if (v) u.voice = v; u.lang = v?.lang ?? 'en-IN'; u.rate = 0.95; u.onend = () => { if (playing === b) hush(); };
+    speechSynthesis.speak(u);
+  };
+  if (!file) return deviceVoice();
+  player.src = `../audio/${lesson.id}/${file}`;
+  player.play().catch((error) => { if (error.name !== 'AbortError') deviceVoice(); });
+}
+function hear(text, name = 'Listen') {
+  const b = button(name, 'hear', () => play(b, recording(text), text));
+  b.dataset.name = name; b.setAttribute('aria-label', `${name}: ${text}`);
+  if (name !== 'Listen') b.lang = 'mr';
+  return b;
+}
+function voicePick() {
+  const field = el('fieldset', 'dial voices'), row = el('div');
+  field.append(el('legend', '', 'Voice'), row);
+  for (const [id, name] of Object.entries(voices)) {
+    const b = button(name, '', () => { hush(); store.voice = id; save(); [...row.children].forEach((x) => x.setAttribute('aria-pressed', x === b)); });
+    b.setAttribute('aria-pressed', id === (store.voice ?? 'sunita')); row.append(b);
+  }
+  return field;
+}
 
 function examples(rows) {
   const list = el('ul', 'examples');
   for (const [en, note, mr] of rows) {
     const li = el('li');
     li.append(el('p', 'en', en), el('p', 'note', note), inMr('p', '', mr));
-    if (canSpeak) li.append(hear(en));
+    const both = el('div', 'hears');
+    if (canHear(en)) both.append(hear(en));
+    if (canHear(mr)) both.append(hear(mr, 'मराठी'));
+    li.append(both);
     list.append(li);
   }
   return list;
@@ -238,7 +274,7 @@ function writing(w) {
 let stopRecording = () => {};
 function speaking(s) {
   const box = el('div'), two = el('div', 'answers');
-  for (const [name, text] of [s.plain, s.polished]) { const one = el('div'); one.append(el('p', 'note', name), el('p', 'spoken', text)); if (canSpeak) one.append(hear(text)); two.append(one); }
+  for (const [name, text] of [s.plain, s.polished]) { const one = el('div'); one.append(el('p', 'note', name), el('p', 'spoken', text)); if (canHear(text)) one.append(hear(text)); two.append(one); }
   const rec = el('div', 'record'), status = el('p', 'note', 'Up to one minute. The recording stays on this device and is gone when you leave the page.'), after = el('div', 'answer');
   status.setAttribute('role', 'status');
   const done = () => { if (!$('.checks', after)) after.append(checklist(s.checks)); };
@@ -251,7 +287,7 @@ function speaking(s) {
       status.textContent = 'The microphone isn’t available. Say your answer aloud anyway, then use the list below.';
       return done();
     }
-    if (canSpeak) speechSynthesis.cancel();
+    hush();
     const parts = [], recorder = new MediaRecorder(mic), from = Date.now();
     const clock = setInterval(() => { const sec = Math.floor((Date.now() - from) / 1000); status.textContent = `Recording: ${sec} seconds`; if (sec >= 60) stopRecording(); }, 250);
     stopRecording = () => { clearInterval(clock); if (recorder.state !== 'inactive') recorder.stop(); mic.getTracks().forEach((t) => t.stop()); stopRecording = () => {}; };
@@ -266,7 +302,7 @@ function speaking(s) {
   });
   rec.append(start, status);
   const note = el('div', 'gloss'); note.append(inMr('p', '', s.mr));
-  box.append(two, section('फरक कुठे आहे?', 'What’s the difference?'), note, section('आधी विचार करा', 'Plan it'), planList(s.plan), section('आता बोला', 'Say it'), rec, after);
+  box.append(...(sounds ? [voicePick()] : []), two, section('फरक कुठे आहे?', 'What’s the difference?'), note, section('आधी विचार करा', 'Plan it'), planList(s.plan), section('आता बोला', 'Say it'), rec, after);
   return box;
 }
 
@@ -280,7 +316,7 @@ const lessonSteps = [
   { id: 'test', page: 'test', label: label.test, title: 'What do you know already?', lead: 'Five questions. If you get all five right, you can skip the ideas.', last: true, body: quickTest },
   ...ideas.flatMap((idea, i) => [
     { id: idea.id, page: idea.id, art: idea.art, label: `Idea ${i + 1} of ${ideas.length}: see and understand`, title: idea.title, lead: idea.lead, body: () => [
-      examples(idea.see), section('समजून घ्या', 'Understand'), loom(idea.understand.loom), explain(idea.understand)] },
+      ...(sounds ? [voicePick()] : []), examples(idea.see), section('समजून घ्या', 'Understand'), loom(idea.understand.loom), explain(idea.understand)] },
     { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Idea ${i + 1} of ${ideas.length}: avoid and try`, title: 'Where it goes wrong', body: () => [
       section('टाळा', 'Avoid'), mistakes(idea.avoid),
       ...(idea.heard ? [section('ऐका', 'In serials, you’ll hear'), el('p', 'lead', idea.heard.lead), examples(idea.heard.rows)] : []),
@@ -316,7 +352,9 @@ function reading() {
   lesson.read.gloss.forEach(([en, mr]) => { const d = el('div'); d.append(el('dt', '', en), inMr('dd', '', mr)); gloss.append(d); });
   joke.append(inMr('p', '', lesson.read.jokeMr));
   more.append(el('summary', '', 'Where’s the joke? Answer the questions first.'), joke);
-  return [story, section('शब्दार्थ', 'Meanings'), gloss, section('स्वाध्याय', 'Exercises'), ...lesson.read.ask.map((q) => question(q)), more];
+  const listen = [];
+  if (sounds?.story) { const b = button('Listen to the story', 'button', () => play(b, sounds.story)); b.dataset.name = 'Listen to the story'; const row = el('div', 'storyplay'); row.append(b); listen.push(row); }
+  return [...listen, story, section('शब्दार्थ', 'Meanings'), gloss, section('स्वाध्याय', 'Exercises'), ...lesson.read.ask.map((q) => question(q)), more];
 }
 function summary() { const list = el('ol', 'plan plan--big'); revision.summary.forEach(([en, mr], i) => { const li = el('li'), t = el('div'); t.append(el('p', '', en), inMr('p', '', mr)); li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li); }); return list; }
 const plural = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
@@ -335,7 +373,7 @@ function finishLesson() { if (!store.finishedOn) { store.finishedOn = today; } i
 
 /* ---------- showing a step ---------- */
 function show(id) {
-  stopRecording(); if (canSpeak) speechSynthesis.cancel();
+  stopRecording(); hush();
   if (id === 'finished') return finished();
   if (id === 'revised') return revised();
   const revising = revisionSteps.some((s) => s.id === id), steps = revising ? revisionSteps : lessonSteps;

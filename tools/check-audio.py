@@ -1,0 +1,23 @@
+"""Write down what each recording says and list the ones that differ from the lesson.
+  hyperframes-ai-video-generation/.venv/Scripts/python.exe tools/check-audio.py 1-1"""
+import json, re, subprocess, sys
+from difflib import SequenceMatcher
+from pathlib import Path
+import numpy as np
+from faster_whisper import WhisperModel
+
+sys.stdout.reconfigure(encoding="utf-8")
+home = Path(__file__).resolve().parent.parent / "audio" / sys.argv[1]
+index = json.loads((home / "index.json").read_text(encoding="utf-8"))
+model = WhisperModel("small", device="cpu", compute_type="int8", download_root=r"D:\video-editing\models\whisper", local_files_only=True)
+bare = lambda t: re.sub(r"[^\w\u0900-\u097f]", "", t.lower())
+for voice, files in index["voices"].items():
+    for text, name in files.items():
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(home / name), "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True).stdout
+        x = np.frombuffer(raw, np.float32)
+        lang = "mr" if re.search(r"[\u0900-\u097f]", text) else "en"
+        heard = " ".join(s.text.strip() for s in model.transcribe(x, language=lang, beam_size=5)[0])
+        same, seconds = SequenceMatcher(None, bare(text), bare(heard)).ratio(), len(x) / 16000
+        pace = len(bare(text)) / max(seconds, .1)
+        flag = "LOOK" if same < (.86 if lang == "en" else .7) or not 5 < pace < 22 else "ok  "
+        print(f"{flag} {same:.2f} {seconds:4.1f}s {pace:4.1f}/s {name[:-4]} | {text} | {heard}", flush=True)

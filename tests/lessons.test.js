@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { mark } from '../js/marking.js';
 
 const folder = new URL('../lessons/', import.meta.url);
@@ -52,5 +52,15 @@ for (const [file, lesson] of lessons) {
   test(`${file}: revision never repeats a sentence from the lesson`, () => {
     const seen = new Set([...lesson.test, ...lesson.ideas.flatMap((i) => i.try)].flatMap((x) => [x.quote, x.ask, ...(x.accepted ?? [])]));
     for (const x of lesson.revision.fresh) for (const text of [x.quote, ...(x.accepted ?? [])]) assert.ok(!text || !seen.has(text), `${x.id}: ${text}`);
+  });
+
+  test(`${file}: every Listen button has a recording in every voice`, () => {
+    const home = new URL(`../audio/${lesson.id}/`, import.meta.url);
+    const index = JSON.parse(readFileSync(new URL('index.json', home), 'utf8'));
+    const rows = lesson.ideas.flatMap((i) => [...i.see, ...(i.heard?.rows ?? [])]);
+    const texts = [...rows.flatMap(([en, , mr]) => [en, mr]), lesson.speak.plain[1], lesson.speak.polished[1]];
+    assert.ok(Object.keys(index.voices).length >= 2);
+    for (const [voice, files] of Object.entries(index.voices)) for (const text of texts) assert.ok(files[text] && existsSync(new URL(files[text], home)), `${voice}: ${text}`);
+    assert.ok(existsSync(new URL(index.story, home)));
   });
 }

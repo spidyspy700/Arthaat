@@ -15,6 +15,7 @@ before(async () => {
   await writeFile(path.join(base, 'site', '.hidden'), 'secret');
   await writeFile(path.join(base, 'site', 'index.html'), '<h1>home</h1>');
   await writeFile(path.join(base, 'site', 'js', 'app.js'), 'export {}');
+  await writeFile(path.join(base, 'site', 'hello.mp3'), 'sound');
   server = createSiteServer(path.join(base, 'site'));
   await new Promise((done) => server.listen(0, '127.0.0.1', done));
   port = server.address().port;
@@ -58,4 +59,8 @@ test('files outside the site, hidden files and broken addresses give 404', async
     assert.equal(res.status, 404, p);
     assert.doesNotMatch(res.body, /secret/, p);
   }
+});
+
+test('recordings are served as audio', async () => {
+  assert.equal((await get('/hello.mp3')).headers['content-type'], 'audio/mpeg');
 });

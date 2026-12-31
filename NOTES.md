@@ -44,8 +44,17 @@ Work is on branch `week-1`.
   basic grammar" above) — user's decision; a study of Marathi-speaking MBA students in Pune supports it.
 - 2026-12-31 — Main learner: final year to first job, any field. Revision opens first on the next visit. The course
   must teach complex emails, sophisticated speech, better reading, and following serials and songs.
+- 2026-12-31 — The device's own voice "doesn't sound natural"; it should have a Marathi feel (user). Listen now plays
+  recordings: two Marathi speakers (Sunita, Sanjay) read both the English and the Marathi, made once with Indic Parler-TTS
+  (Apache 2.0). Made files, so still no AI in the site. Indic-Speak, the newer model, was not used: sign-up needed, 3.78 B
+  parameters against this laptop's 4 GB graphics card, own licence with hosting terms.
+- 2026-12-31 — Recording is slow (user: "taking too much time"): lesson 1.1 took about 17 minutes for 65 recordings plus
+  about 5 to load. Use one voice for later lessons once the user has picked it, and record several lessons in one run.
 
 ## Next steps
+**Waiting for the user:** which voice (Sunita or Sanjay), whether the Marathi sounds right (the speech checker is poor at
+Marathi, so only a person can judge), and a yes or no to the proposed syllabus changes in the design, section 6.
+
 **Resume here:** the user tries lesson 1.1 (`mockups/lesson.html`, content in `lessons/1-1.json`). Then fix what they
 found, write a new plan for Chapter 1 as a working site (the old plan's Tasks 4-9 are out of date), and find 3-5
 people to try it. Open question: who records natural speech for the listening parts.
@@ -53,6 +62,8 @@ people to try it. Open question: who records natural speech for the listening pa
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the eleven chapters
 - [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — OUT OF DATE after Task 3; kept for Tasks 1-3
+- `tools/make-audio.py 1-1` records new or changed lines (`--redo voice/id` for another take); `tools/check-audio.py 1-1`
+  writes down what each one says. Run commands are at the top of each file. Output: `audio/1-1/`
 
 ## Open notes from the user
 - 2026-12-31 — The user's own sentences were only an example. Keep the course aimed at making good speakers

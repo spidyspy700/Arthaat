@@ -106,8 +106,11 @@ device and is never saved *(my call)*.
 - Every chapter has a short "In serials, you'll hear" part on how its grammar sounds or shrinks in fast speech:
   "Sounds good", "You coming?", "should've", "gonna", joined-up words, then slang and accents.
 - Scenes are written for this course. Real songs and shows are copyrighted, so never quote them.
-- The device's voice is too clear and even to train the ear for fast speech. Real recordings by people are needed
-  before the listening part can keep its promise. Decide who records them before Chapter 2 *(open)*.
+- **Voices** *(user, 2026-12-31: the device voice did not sound natural; it should have a Marathi feel)*: every line with a
+  Listen button is a ready-made recording. The same two Marathi speakers, Sunita and Sanjay, read the English and the
+  Marathi. Made once on this computer with AI4Bharat Indic Parler-TTS (Apache 2.0), so the site itself uses no AI.
+  Research supports a familiar accent for listeners ([Weber and Bali, 2009](https://www.isca-archive.org/interspeech_2009/weber09_interspeech.pdf)).
+- Fast, joined-up speech and other accents still need real people or carefully chosen voices, from Chapter 2 *(open)*.
 - Promise to learners: follow many serials with English subtitles, and need them less over time. Songs stay harder.
 
 **End of a chapter:** a test on the whole chapter and one real final-year or first-job task. Below 70%, the site suggests
@@ -155,6 +158,20 @@ Each chapter uses the ones before it. The last portion of each chapter is its te
 | 10. College to office | 7 | Emails to professors and managers · Statements of purpose and cover letters · Interviews · Vivas and seminars · Meetings · Explaining numbers · Test |
 | 11. Style and wit | 6 | Exact words · Cutting · Rhythm and strong endings · Understatement and comparison · Wordplay and a funny story · Final test and the first writing prompts again |
 
+### Proposed changes after checking recognised syllabuses *(proposal, 2026-12-31: waiting for the user's yes)*
+
+Compared with the contents of *English Grammar in Use* (supplementary exercises, 5th ed.), *Advanced Grammar in Use*
+(3rd ed.) and Fergusson College's first-year English course. Tenses, modals, conditions, passive, reported speech,
+articles, agreement, relative clauses, "to do or doing", linking and emphasis are covered. Missing or thin:
+
+- **New chapter "Describing and comparing"**, 3 portions, after chapter 4: bored or boring, adjective and adverb position, "far
+  better than", "the more..., the more...".
+- **Chapter 5 to include** prepositions of time and place, and phrasal verbs. **Chapter 2:** used to, would. **Chapter 3:** "I
+  wish". **Chapter 7:** "have it done", inversion ("Not only did...").
+- To stay at 60 portions: chapters 6, 10 and 11 lose one portion each.
+- **Words, in every lesson:** 8 useful words or natural pairs, learned inside sentences and brought back in revision. Films and
+  TV need roughly the 3,000 most common word families for 95% coverage.
+
 ## 7. Language rules for lessons *(my calls unless marked)*
 
 - **Main language:** English, for the whole site: buttons, headings, explanations and instructions
@@ -182,8 +199,7 @@ Each chapter uses the ones before it. The last portion of each chapter is its te
 - Lesson content sits in separate data files, one per lesson, so fixing a sentence never touches the code.
 - Progress is saved in the browser. Because there is no login, the settings page can save progress to a
   file and load it on another device.
-- English audio uses the device's built-in voice, preferring Indian then British English. If there is
-  no English voice, the audio button is hidden.
+- Audio is played from recorded files (see "Listening"). The device's own voice is only a fallback for a missing file.
 - Free hosting. The choice of host and address waits until the site is ready to share, and nothing is
   made public without the user's yes.
 

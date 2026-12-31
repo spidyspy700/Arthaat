@@ -13,6 +13,7 @@ const TYPES = {
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.woff': 'font/woff',
+  '.mp3': 'audio/mpeg',
 };
 
 function resolveFile(root, url) {
