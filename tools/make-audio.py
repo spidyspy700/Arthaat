@@ -1,27 +1,29 @@
-"""Record a lesson's sentences once, as ordinary audio files, with AI4Bharat Indic Parler-TTS (Apache 2.0, runs on
-this computer). The site only plays the files. One Marathi speaker, Sanjay, reads the English and the Marathi.
+"""Record a lesson's sentences once, as ordinary audio files, on this computer. The site only plays the files.
+English: Emma, from Kokoro (Apache 2.0). Marathi: Sanjay, from Indic Parler-TTS (Apache 2.0), through sanjay.py.
 
-  D:/video-editing/envs/indic-tts/Scripts/python.exe tools/make-audio.py 1-1 1-2        new or changed lines only
-  ... tools/make-audio.py 1-1 --redo 3f2a91c0de,77ab...       another take of these; a story sentence has its own id
+  ../../hyperframes-ai-video-generation/.venv/Scripts/python.exe tools/make-audio.py 1-1 1-2     new or changed lines only
+  ... tools/make-audio.py 1-1 --redo 3f2a91c0de,77ab...     another take of these Marathi lines
+  ... tools/make-audio.py 1-1 1-2 --sounds                  only show how each English line will be pronounced
 
-Loading the voice takes minutes, a line takes seconds: give several lessons at once.
-Then check what was said:  hyperframes venv python tools/check-audio.py 1-1
+Then check pauses and words:  same python, tools/check-audio.py 1-1
 """
-import argparse, hashlib, json, os, re, subprocess, sys, time
+import argparse, hashlib, json, os, re, subprocess, sys, tempfile, warnings
 from pathlib import Path
 
-os.environ.setdefault("HF_HOME", "D:/video-editing/hf-cache")
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
+warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parent.parent
-MODEL = "ai4bharat/indic-parler-tts"
-STYLE = (" speaks in a warm, natural, conversational tone at a slightly slow, clear pace, with slight expressivity."
-         " The recording is of very high quality, with the voice sounding clear and very close up, with no background noise.")
-VOICE = "Sanjay"
-PARTS = ROOT / ".recordings"  # untouched takes, one per sentence, not in git
+PARTS = ROOT / ".recordings"  # untouched takes, not in git
+MARATHI = "D:/video-editing/envs/indic-tts/Scripts/python.exe"
+VOICE, SPEED = "bf_emma", 0.86
+EMMA = f"{VOICE}{SPEED}"  # part of each file name, so a new voice or speed records everything again
+# Words the English voice doesn't know or says in an old-fashioned way, in its own sound letters.
+NAMES = {"Rohan": "ɹˈQhən", "Satara": "sɑːtˈɑːɹɑː", "Sagar": "sˈɑːɡə", "Pawar": "pəwˈɑː", "Meera": "mˈɪəɹə", "Aisha": "ɑːˈiːʃə",
+         "Leena": "lˈiːnə", "Pune": "pˈuːnA", "Sameer": "səmˈɪə", "HR": "ˌAʧˈɑː", "assumed": "əsˈuːmd", "assume": "əsˈuːm"}
 
 
-def key(text):
-    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:10]
+def key(text, voice=""):
+    return hashlib.sha1((voice + text).encode("utf-8")).hexdigest()[:10]
 
 
 def lines(lesson):
@@ -41,8 +43,8 @@ def sentences(paragraph):
 
 
 def spoken(text):
-    text = re.sub(r"\bHR\b", "H. R.", text)  # the voice garbles it as one word
-    return text.replace("’", "'").replace("“", "").replace("”", "").strip()
+    text = text.replace("’", "'").replace("“", "").replace("”", "").replace("-ला", "[la](/lˈɑː/)").strip()
+    return re.sub(r"\b(" + "|".join(NAMES) + r")\b", lambda m: f"[{m[0]}](/{NAMES[m[0]]}/)", text)
 
 
 def ff(*args):
@@ -52,28 +54,18 @@ def ff(*args):
 TRIM = "silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse"
 
 
-class Speaker:
-    def __init__(self):
-        import torch
-        from parler_tts import ParlerTTSForConditionalGeneration
-        from transformers import AutoTokenizer
-        self.torch, self.dev = torch, "cuda" if torch.cuda.is_available() else "cpu"
-        self.model = ParlerTTSForConditionalGeneration.from_pretrained(
-            MODEL, torch_dtype=torch.float16 if self.dev == "cuda" else torch.float32).to(self.dev)
-        self.words = AutoTokenizer.from_pretrained(MODEL)
-        self.style = AutoTokenizer.from_pretrained(self.model.config.text_encoder._name_or_path)
+class Emma:
+    def __init__(self, aloud=True):
+        from kokoro import KPipeline
+        self.read = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M", model=aloud)
 
-    def wav(self, text, seed, out):
-        import soundfile
-        self.torch.manual_seed(seed)
-        d = self.style(VOICE + STYLE, return_tensors="pt").to(self.dev)
-        p = self.words(spoken(text), return_tensors="pt").to(self.dev)
-        with self.torch.no_grad():
-            a = self.model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask,
-                                    prompt_input_ids=p.input_ids, prompt_attention_mask=p.attention_mask)
-        sound = a.float().cpu().numpy().squeeze()
-        soundfile.write(str(out), sound, self.model.config.sampling_rate)
-        return len(sound) / self.model.config.sampling_rate
+    def sounds(self, text):
+        sounds = " ".join(r.phonemes for r in self.read(spoken(text), voice=None))
+        return sounds + ("    <-- UNKNOWN: add it to NAMES" if re.search(r"[❓()]", sounds) else "")
+
+    def wav(self, text, out):
+        import numpy, soundfile
+        soundfile.write(str(out), numpy.concatenate([r.audio.numpy() for r in self.read(spoken(text), voice=VOICE, speed=SPEED)]), 24000)
 
 
 def main():
@@ -81,54 +73,69 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("lessons", nargs="+")
     ap.add_argument("--redo", default="")
+    ap.add_argument("--sounds", action="store_true")
     a = ap.parse_args()
-    redo, speaker = set(filter(None, a.redo.split(","))), None
+    redo, emma, marathi, work = set(filter(None, a.redo.split(","))), None, [], []
     PARTS.mkdir(exist_ok=True)
     for name in a.lessons:
         lesson = json.loads((ROOT / "lessons" / f"{name}.json").read_text(encoding="utf-8"))
         home = ROOT / "audio" / name
         home.mkdir(parents=True, exist_ok=True)
-        index_file = home / "index.json"
-        takes = json.loads(index_file.read_text(encoding="utf-8"))["takes"] if index_file.exists() else {}
-        index = {"lines": {}, "story": None, "takes": takes}
-        jobs = [(text, [[text]]) for _, text in lines(lesson)]
+        old = json.loads((home / "index.json").read_text(encoding="utf-8")) if (home / "index.json").exists() else {}
+        index = {"lines": {}, "story": None, "takes": old.get("takes", {})}
         story = "\n".join(lesson["read"]["story"])
-        jobs.append((story, [sentences(p) for p in lesson["read"]["story"]]))
-        for text, paragraphs in jobs:
-            out = home / f"{key(text)}.mp3"
+        jobs = [(lang, text, [[text]] if lang == "mr" else [sentences(text)]) for lang, text in lines(lesson)]
+        jobs.append(("en", story, [sentences(p) for p in lesson["read"]["story"]]))
+        for lang, text, paragraphs in jobs:
+            k = key(text, EMMA if lang == "en" else "")
+            out, parts = home / f"{k}.mp3", []
             if text == story:
                 index["story"] = out.name
             else:
                 index["lines"][text] = out.name
-            if out.exists() and not redo & {key(s) for p in paragraphs for s in p}:
-                continue
-            began, inputs, joins = time.time(), [], []
-            for paragraph in paragraphs:
-                for sentence in paragraph:
-                    k = key(sentence)
-                    if k in redo:
-                        takes[k] = takes.get(k, 0) + 1
-                        redo.discard(k)
-                    part = PARTS / f"{k}-{takes.get(k, 0)}.wav"
-                    if not part.exists():
-                        speaker = speaker or Speaker()
-                        for again in range(4):  # a line that ends too early was cut off: try once more
-                            seconds = speaker.wav(sentence, 7 + 101 * takes.get(k, 0) + 1009 * again, part)
-                            if len(re.sub(r"[\s.,:;?!“”‘’'-]", "", sentence)) / seconds < 15.5:
-                                break
-                        print(f"  {k} {sentence[:70]}", flush=True)
-                    gap = 0.12 if text != story else 0.75 if sentence == paragraph[-1] else 0.35
-                    joins.append(f"[{len(joins)}:a]{TRIM},aresample=44100,apad=pad_dur={gap}[p{len(joins)}]")
-                    inputs += ["-i", part]
-            n = len(joins)
-            graph = ";".join(joins) + ";" + "".join(f"[p{i}]" for i in range(n))
-            graph += f"concat=n={n}:v=0:a=1,loudnorm=I=-17:TP=-1.5:LRA=11[out]"
-            ff(*inputs, "-filter_complex", graph, "-map", "[out]", "-ar", 44100, "-ac", 1, "-b:a", "64k", out)
-            print(f"{name}/{out.stem} {time.time() - began:.0f}s", flush=True)
-            index_file.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
-        for old in set(home.glob("*.mp3")) - {home / f for f in [index["story"], *index["lines"].values()]}:
-            old.unlink()  # its sentence is no longer in the lesson
-        index_file.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+            if lang == "mr":
+                if k in redo:
+                    index["takes"][k] = index["takes"].get(k, 0) + 1
+                take = index["takes"].get(k, 0)
+                part = PARTS / f"{k}-{take}.wav"
+                if (not out.exists() or k in redo) and not part.exists():
+                    marathi.append([text, take, str(part)])
+                parts.append((part, 0.12))
+            else:
+                for paragraph in paragraphs:
+                    for sentence in paragraph:
+                        part = PARTS / f"{key(sentence, EMMA)}-emma-{key(spoken(sentence))}.wav"
+                        if a.sounds:
+                            emma = emma or Emma(aloud=False)
+                            print(f"{sentence}\n    {emma.sounds(sentence)}")
+                        elif not part.exists():
+                            emma = emma or Emma()
+                            emma.wav(sentence, part)
+                            out.unlink(missing_ok=True)
+                        ends = sentence == paragraph[-1]
+                        parts.append((part, 0.12 if len(paragraphs) == 1 and ends else 0.7 if ends else 0.4))
+            if not out.exists() or k in redo:
+                work.append((out, parts))
+        work.append((home, index))
+    if a.sounds:
+        return
+    if marathi:
+        with tempfile.TemporaryDirectory() as t:
+            jobs = Path(t) / "jobs.json"
+            jobs.write_text(json.dumps(marathi, ensure_ascii=False), encoding="utf-8")
+            subprocess.run([MARATHI, str(ROOT / "tools" / "sanjay.py"), str(jobs)], check=True)
+    for out, parts in work:
+        if out.is_dir():
+            for stale in set(out.glob("*.mp3")) - {out / f for f in [parts["story"], *parts["lines"].values()]}:
+                stale.unlink()  # its sentence is no longer in the lesson
+            (out / "index.json").write_text(json.dumps(parts, ensure_ascii=False, indent=1), encoding="utf-8")
+            continue
+        inputs = [x for part, _ in parts for x in ("-i", part)]
+        graph = "".join(f"[{i}:a]{TRIM},aresample=44100,apad=pad_dur={gap}[p{i}];" for i, (_, gap) in enumerate(parts))
+        graph += "".join(f"[p{i}]" for i in range(len(parts)))
+        graph += f"concat=n={len(parts)}:v=0:a=1,loudnorm=I=-17:TP=-1.5:LRA=11[out]"
+        ff(*inputs, "-filter_complex", graph, "-map", "[out]", "-ar", 44100, "-ac", 1, "-b:a", "64k", out)
+        print(f"{out.parent.name}/{out.stem}", flush=True)
     print("done")
 
 

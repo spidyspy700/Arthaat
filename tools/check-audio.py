@@ -23,5 +23,8 @@ for kind, files in jobs:
         moves = SequenceMatcher(None, bare(text), bare(heard), autojunk=False).get_opcodes()
         dropped = max([b - a - (d - c) for _, a, b, c, d in moves], default=0)  # longest run of letters nobody said
         pace = len(bare(text)) / max(seconds, .1)
-        flag = "LOOK" if same < (.86 if lang == "en" else .7) or not 5 < pace < 22 or (lang == "en" and dropped > 10) else "ok  "
-        print(f"{flag} {same:.2f} {seconds:4.1f}s {pace:4.1f}/s {name[:-4]} | {text[:200]} | {heard}", flush=True)
+        stops = re.findall(r"silence_duration: ([\d.]+)", subprocess.run(["ffmpeg", "-hide_banner", "-i", str(home / name), "-af",
+                           "silencedetect=noise=-38dB:d=0.2", "-f", "null", "-"], capture_output=True, text=True).stderr)
+        marks = len(re.findall(r"[,.;:?!…”](?=\s|$)", text)) + 1
+        flag = "LOOK" if (lang == "en" and len(stops) > marks) or same < (.86 if lang == "en" else .7) or not 5 < pace < 22 or (lang == "en" and dropped > 10) else "ok  "
+        print(f"{flag} {same:.2f} {seconds:4.1f}s {pace:4.1f}/s {name[:-4]} | pauses {len(stops)}, marks {marks} | {text[:200]} | {heard}", flush=True)

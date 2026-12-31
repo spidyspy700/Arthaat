@@ -1,0 +1,226 @@
+{
+  "id": "1-2",
+  "chapter": 1,
+  "title": "Questions inside sentences",
+  "test": [
+    { "id": "t1", "type": "choose", "ask": "Which sentence can go into an email as it is?", "correct": 1, "options": [
+      { "text": "Could you tell me when is the deadline?", "reason": "“Could you tell me” is already the question, so “is” doesn’t need to move forward." },
+      { "text": "Could you tell me when the deadline is?", "reason": "After “when”, the order is normal: the deadline is." }] },
+    { "id": "t2", "type": "type", "ask": "Fix the mistake", "quote": "I don’t remember where did I keep the receipt.", "accepted": ["I don't remember where I kept the receipt.", "I can't remember where I kept the receipt.", "I don't remember where I put the receipt."], "reason": "“Did” belongs to a direct question. Inside a sentence, it goes, and “keep” becomes “kept”." },
+    { "id": "t3", "type": "choose", "ask": "Complete the sentence: We’re still discussing ___ to move the launch.", "correct": 0, "options": [
+      { "text": "whether", "reason": "“Whether” works before “to”: move it, or not?" },
+      { "text": "if", "reason": "“If” can’t stand before “to”." }] },
+    { "id": "t4", "type": "type", "ask": "Say this in English", "quote": "फॉर्ममध्ये दोन चुका आहेत.", "quoteMr": true, "accepted": ["There are two mistakes in the form.", "There are two errors in the form.", "There are two mistakes on the form.", "There are two errors on the form.", "The form has two mistakes.", "The form has two errors."], "reason": "The mistakes are news to the reader, so “there are” brings them in." },
+    { "id": "t5", "type": "choose", "ask": "The client doesn’t know about the problem yet. Which line do you write?", "correct": 0, "options": [
+      { "text": "There’s a problem with the payment.", "reason": "“There’s a” introduces something new." },
+      { "text": "The problem is with the payment.", "reason": "This sounds as if you’ve already discussed the problem. The client will ask, “What problem?”" }] }
+  ],
+  "ideas": [
+    {
+      "id": "asking", "menu": "Ask it politely", "title": "Only a direct question turns the words around", "art": "bubble",
+      "lead": "All four sentences are about the same file. Watch what happens to “did”.",
+      "why": "This is how you ask for something in an email without sounding abrupt.",
+      "see": [
+        ["Where did you save the file?", "A direct question. “Did” comes before “you”.", "फाइल कुठे सेव्ह केली?"],
+        ["Could you tell me where you saved the file?", "Now the question sits inside a sentence. “Did” has gone, and “save” is “saved”.", "फाइल कुठे सेव्ह केली, सांगाल का?"],
+        ["I’ve forgotten where I saved the file.", "Nobody is asking anything, but “where I saved the file” keeps the same shape.", "फाइल कुठे सेव्ह केली, ते मी विसरलो."],
+        ["Where you save the file doesn’t matter, as long as the team can find it.", "The whole question has become the doer of the sentence.", "फाइल कुठे सेव्ह करता, याने फरक पडत नाही. टीमला ती सापडली म्हणजे झालं."]
+      ],
+      "understand": {
+        "loom": { "mr": ["फाइल", "कुठे", "सेव्ह केली"], "en": ["where", "you saved", "the file"], "pairs": [[0, 2], [1, 0, "key"], [2, 1]], "pick": 0 },
+        "mr": "मराठीत प्रश्न असो वा साधं वाक्य, शब्दांची जागा तीच राहते: “फाइल कुठे सेव्ह केली?” आणि “फाइल कुठे सेव्ह केली, ते आठवत नाही.” इंग्रजीत फक्त थेट प्रश्नात जागा बदलते: “Where did you save it?” तोच प्रश्न मोठ्या वाक्यात गेला, की “did” जातो आणि नेहमीचा क्रम परत येतो.",
+        "en": "English turns the words around for one reason: to show that a question starts here. In a longer sentence, “Could you tell me” or “I’ve forgotten” comes first, so there’s nothing left to show. “Did” goes, its past tense moves into “saved”, and the order is normal again."
+      },
+      "avoid": [
+        { "wrong": "I don’t know why did the client cancel.", "right": "I don’t know why the client cancelled.", "why": "This isn’t a question at all, so “did” has no work here. “Cancelled” carries the past.", "mr": "क्लायंटने का रद्द केलं, मला माहीत नाही." },
+        { "wrong": "Can you explain how does this work?", "right": "Can you explain how this works?", "why": "When “does” goes, its “s” moves to the action: works.", "mr": "हे कसं चालतं, समजावून सांगाल का?" },
+        { "wrong": "Could you let me know what is the status of my application?", "right": "Could you let me know what the status of my application is?", "why": "The longer the middle part, the easier it is to miss this. If the ending feels heavy, there’s a neater way: “Could you tell me the status of my application?”", "mr": "माझ्या अर्जाचं काय झालं, कळवाल का?", "fluent": true }
+      ],
+      "try": [
+        { "id": "a1", "type": "arrange", "ask": "Put this in English", "quote": "त्याने नोकरी का सोडली, कोणालाच माहीत नाही.", "quoteMr": true, "parts": ["he left the job", "nobody", "why", "knows"], "accepted": ["Nobody knows why he left the job."], "reason": "The main sentence comes first: nobody knows. Then “why”, and then the normal order: he left the job." },
+        { "id": "a2", "type": "type", "ask": "Fix the mistake", "quote": "Do you know how much does the course cost?", "accepted": ["Do you know how much the course costs?"], "reason": "“Does” goes, and “cost” becomes “costs”." },
+        { "id": "a3", "type": "type", "ask": "Make this polite. Start with “Could you tell me”.", "quote": "When does the viva start?", "accepted": ["Could you tell me when the viva starts?", "Could you tell me when the viva will start?", "Could you tell me when the viva is starting?", "Could you please tell me when the viva starts?"], "reason": "The question moves inside, “does” goes, and “start” becomes “starts”." },
+        { "id": "a4", "type": "choose", "ask": "The client hasn’t replied for a week. Which line keeps the door open?", "correct": 2, "options": [
+          { "text": "Why have you not approved the design?", "reason": "The grammar is fine, but it sounds like an accusation." },
+          { "text": "Could you tell me what do you think of the design?", "reason": "The right idea. But inside the sentence, it should be “what you think”." },
+          { "text": "Could you tell me what you think of the design?", "reason": "It’s polite, it’s easy to answer, and nobody is being blamed." }] }
+      ]
+    },
+    {
+      "id": "whether", "menu": "Whether and if", "title": "“Whether” is का, moved to the front", "art": "fork",
+      "lead": "Marathi asks a yes-or-no question with का, at the end. See where English puts it.",
+      "why": "It lets you be honest about a doubt and still sound in control.",
+      "see": [
+        ["Has the client approved the design?", "A direct question. The answer is yes or no.", "क्लायंटने डिझाइन मंजूर केलं का?"],
+        ["I’ll check whether the client has approved the design.", "“Whether” does the work of का, but it comes first.", "क्लायंटने डिझाइन मंजूर केलं का, ते मी बघतो."],
+        ["I’m not sure whether to call or email.", "A choice between two things. Marathi uses की here.", "फोन करावा की ईमेल, ते ठरत नाहीये."],
+        ["Whether we hire a designer depends on the budget.", "The question is now the doer. This is common in reports.", "डिझायनर घ्यायचा की नाही, हे बजेटवर अवलंबून आहे."]
+      ],
+      "understand": {
+        "loom": { "mr": ["क्लायंट", "येणार", "का"], "en": ["whether", "the client", "is coming"], "pairs": [[0, 1], [1, 2], [2, 0, "key"]], "pick": 0 },
+        "mr": "“क्लायंट येणार का, ते बघतो.” मराठीत “का” शेवटी येतो. इंग्रजीत “whether” आधीच सांगतो, की पुढे “हो की नाही” असा प्रश्न आहे. “फोन करावा की ईमेल” यातल्या “की” चं कामही तोच करतो.",
+        "en": "In everyday English, “if” can do the same job after check, know, see and ask: “I’ll check if he’s coming.” Choose “whether” before “to”, after words like “about” and “on”, at the start of a sentence, and in formal writing."
+      },
+      "avoid": [
+        { "wrong": "Please confirm are you coming tomorrow.", "right": "Please confirm whether you’re coming tomorrow.", "why": "Two sentences have been pushed together. “Whether” joins them, and the order becomes normal: you’re coming.", "mr": "उद्या येणार का, कृपया कळवा." },
+        { "wrong": "We talked about if we should extend the deadline.", "right": "We talked about whether we should extend the deadline.", "why": "After “about”, “on” and “of”, use “whether”.", "mr": "मुदत वाढवायची का, यावर आम्ही बोललो." },
+        { "wrong": "Let me know if you need the report.", "right": "Let me know whether you need the report.", "why": "The first is correct, but it has two meanings. Many people will reply only if they need it. “Whether” asks for an answer either way.", "mr": "रिपोर्ट हवा आहे की नको, ते कळवा.", "fluent": true, "labels": ["Unclear", "Clear"] }
+      ],
+      "heard": {
+        "lead": "The same shape, with the first words dropped. Friends talk like this, so you’ll hear it often. In an email, write the full sentence.",
+        "rows": [
+          ["Wonder what he wants.", "I wonder what he wants.", "त्याला काय हवंय, कोण जाणे."],
+          ["No idea where she is.", "I have no idea where she is.", "ती कुठे आहे, काही कल्पना नाही."],
+          ["Not sure if it’ll work.", "I’m not sure if it will work.", "जमेल का, माहीत नाही."]
+        ]
+      },
+      "try": [
+        { "id": "b1", "type": "arrange", "ask": "Put this in English", "quote": "प्रोजेक्ट वेळेवर संपेल का, याची मला खात्री नाही.", "quoteMr": true, "parts": ["whether", "on time", "I’m not sure", "the project will finish"], "accepted": ["I’m not sure whether the project will finish on time."], "reason": "Start with your doubt, then “whether”, then the normal order: the project will finish." },
+        { "id": "b2", "type": "type", "ask": "Join these. Start with “I’ll find out”.", "quote": "Did the bank approve the loan? I’ll find out.", "accepted": ["I'll find out whether the bank approved the loan.", "I'll find out if the bank approved the loan.", "I'll find out whether the bank has approved the loan.", "I'll find out if the bank has approved the loan.", "I'll find out whether or not the bank approved the loan."], "reason": "“Did” goes, “whether” or “if” comes in, and “approve” becomes “approved”." },
+        { "id": "b3", "type": "choose", "ask": "Complete the sentence: She hasn’t decided ___ to accept the offer.", "correct": 1, "options": [
+          { "text": "if", "reason": "“If” doesn’t go before “to”." },
+          { "text": "whether", "reason": "“Whether to accept” is short for “whether she should accept”." },
+          { "text": "that", "reason": "“That” introduces something settled. Here, nothing is settled yet." }] },
+        { "id": "b4", "type": "choose", "ask": "You’re ordering lunch for a meeting, so you need a reply from everyone. What do you write?", "correct": 1, "options": [
+          { "text": "Let me know if you’re coming.", "reason": "People who aren’t coming may simply not reply, and you’ll be left counting plates." },
+          { "text": "Let me know whether you’re coming.", "reason": "It asks for an answer either way: yes or no." },
+          { "text": "Let me know that you’re coming.", "reason": "This assumes that everyone is coming." }] }
+      ]
+    },
+    {
+      "id": "there", "menu": "There is, there are", "title": "New things come in with “there is”", "art": "lens",
+      "lead": "You’ve found something wrong in an invoice. Read each sentence and ask: does the reader already know about the mistake?",
+      "why": "It lets you raise a problem without pointing at anyone.",
+      "see": [
+        ["There’s a mistake in the invoice.", "This is news. The reader is hearing about the mistake for the first time.", "इन्व्हॉइसमध्ये एक चूक आहे."],
+        ["The mistake is in the invoice.", "The reader knows about the mistake. You’re only saying where it is.", "चूक इन्व्हॉइसमध्ये आहे."],
+        ["There seem to be two mistakes in the invoice.", "“Seem to be” makes it softer. Two mistakes, so “seem”, not “seems”.", "इन्व्हॉइसमध्ये दोन चुका दिसताहेत."],
+        ["There’s no need to send it again.", "A pattern worth keeping: there’s no need to, there’s no point in, there’s no doubt that.", "ते पुन्हा पाठवायची गरज नाही."]
+      ],
+      "understand": {
+        "loom": { "mr": ["इन्व्हॉइसमध्ये", "एक चूक", "आहे"], "en": ["there’s", "a mistake", "in the invoice"], "pairs": [[0, 2], [1, 1], [2, 0, "key"]], "pick": 0 },
+        "mr": "“इन्व्हॉइसमध्ये एक चूक आहे” आणि “चूक इन्व्हॉइसमध्ये आहे.” पहिल्या वाक्यात चूक ही नवी बातमी आहे. दुसऱ्यात ती आधीच माहीत आहे. मराठी हा फरक शब्दांची जागा बदलून दाखवते. इंग्रजी नव्या गोष्टीची ओळख “there is” ने करून देते.",
+        "en": "“There” isn’t a place here. Like “it” in lesson 1, it fills the first position so that the news can come after it. Use it when you mention something for the first time. After that, say “the mistake” or “it”."
+      },
+      "avoid": [
+        { "wrong": "There is many reasons for the delay.", "right": "There are many reasons for the delay.", "why": "“There” has no number of its own. Look at what follows: many reasons, so “are”. In speech you’ll hear “there’s many”, but don’t write it.", "mr": "उशिराची अनेक कारणं आहेत." },
+        { "wrong": "There are many people want this job.", "right": "There are many people who want this job.", "why": "“Are” and “want” can’t share one sentence without “who”. Or make it shorter: “Many people want this job.”", "mr": "ही नोकरी अनेकांना हवी आहे." },
+        { "wrong": "There are three issues that need to be discussed by us.", "right": "We need to discuss three issues.", "why": "The first is correct, but heavy. If you know who will act, start with them. Keep “there is” for real news.", "mr": "आपल्याला तीन मुद्द्यांवर बोलायचं आहे.", "fluent": true, "labels": ["Heavy", "Clear"] }
+      ],
+      "try": [
+        { "id": "c1", "type": "arrange", "ask": "Put this in English", "quote": "या प्लॅनमध्ये एक मोठी अडचण आहे.", "quoteMr": true, "parts": ["with this plan", "one big problem", "there is"], "accepted": ["There is one big problem with this plan."], "reason": "The problem is news, so “there is” brings it in. The plan comes last." },
+        { "id": "c2", "type": "type", "ask": "Fix the mistake", "quote": "There are some students need more time.", "accepted": ["There are some students who need more time.", "There are some students that need more time.", "Some students need more time."], "reason": "Add “who”, or begin with the students: “Some students need more time.”" },
+        { "id": "c3", "type": "choose", "ask": "Complete the sentence: There ___ to be two versions of this file.", "correct": 0, "options": [
+          { "text": "seem", "reason": "Two versions, so “seem”." },
+          { "text": "seems", "reason": "“Seems” goes with one thing: “There seems to be a second version.”" },
+          { "text": "is seeming", "reason": "“Seem” isn’t used this way in English." }] },
+        { "id": "c4", "type": "choose", "ask": "Your manager is about to present, and you notice a wrong figure. What do you say?", "correct": 1, "options": [
+          { "text": "You’ve made a mistake on slide four.", "reason": "It’s true, but it’s about the person, not the slide." },
+          { "text": "There seems to be a wrong figure on slide four.", "reason": "The figure is wrong, and nobody is to blame. The manager can fix it and thank you." },
+          { "text": "The wrong figure is on slide four.", "reason": "This sounds as if you’ve already talked about a wrong figure." }] }
+      ]
+    }
+  ],
+  "read": {
+    "menu": "Read: the exact answer", "title": "The man who answered exactly", "art": "paper",
+    "lead": "Watch the questions in this story. Some are direct, and some sit inside a sentence.",
+    "story": [
+      "On the first morning of his internship, Sagar reached the office ten minutes early. There was nobody in the lobby except a security guard, who was reading a newspaper with great concentration.",
+      "“Excuse me,” said Sagar. “Do you know where the accounts department is?” “Yes,” said the guard, and turned the page.",
+      "Sagar waited. He wondered whether the guard had misunderstood him, so he tried again, more carefully. “Could you tell me where it is?” “I could,” said the guard.",
+      "Sagar gave up on politeness. “Where is the accounts department?” “Third floor,” the guard replied at once. “But there’s no point in going up now. Nobody comes in until ten.”",
+      "“Why didn’t you tell me that earlier?” asked Sagar. The guard folded his newspaper. “I wasn’t sure whether you wanted to know,” he said.",
+      "At ten o’clock, a cheerful woman from accounts came down to meet him. Sagar asked her who the guard was. “That’s Mr Pawar,” she said. “He used to teach English.”"
+    ],
+    "gloss": [["with great concentration", "अगदी एकाग्रतेने"], ["at once", "लगेच"], ["folded", "घडी घातली"], ["cheerful", "हसतमुख"]],
+    "ask": [
+      { "id": "d1", "type": "choose", "ask": "“Do you know where the accounts department is?” What did Sagar really want?", "correct": 1, "options": [
+        { "text": "To find out how much the guard knew", "reason": "That’s what the words say. It’s also how the guard chose to hear them." },
+        { "text": "To be told the way", "reason": "Everyone understands this as a polite “Where is it?” Everyone except Mr Pawar." },
+        { "text": "To start a conversation", "reason": "He tried hard enough, but no. He only wanted the way." }] },
+      { "id": "d2", "type": "choose", "ask": "“He wondered whether the guard had misunderstood him.” What was the question in Sagar’s head?", "correct": 0, "options": [
+        { "text": "“Has he misunderstood me?”", "reason": "Yes: a yes-or-no question. Inside the sentence, it becomes “whether the guard had misunderstood him”." },
+        { "text": "“Why has he misunderstood me?”", "reason": "Then the sentence would say “why”, not “whether”." },
+        { "text": "“He has misunderstood me.”", "reason": "That would be a fact. “Wondered whether” shows that he wasn’t sure." }] },
+      { "id": "d3", "type": "choose", "ask": "What’s the guard doing when he says, “I wasn’t sure whether you wanted to know”?", "correct": 2, "options": [
+        { "text": "Apologising for a mistake", "reason": "There’s no apology in it. Read it again, slowly." },
+        { "text": "Asking Sagar a question", "reason": "There’s a question inside, but he isn’t asking it." },
+        { "text": "Enjoying himself, politely", "reason": "Every word is polite, and he knew the answer all along." }] }
+    ],
+    "jokeMr": "“Do you know where it is?” याचं शब्दशः उत्तर “Yes” हेच आहे. व्याकरण बरोबर, पण उपयोग शून्य! आपणही मराठीत म्हणतो, “वेळ सांगता येईल का?” आणि एखादा म्हणतो, “हो, येईल.” शेवटच्या वाक्यात कळतं, की पवार सर इंग्रजीचे शिक्षक होते. म्हणजे त्यांना सगळं आधीपासूनच कळत होतं."
+  },
+  "words": {
+    "menu": "Eight useful words", "title": "Words you know, ready to use", "art": "cards",
+    "lead": "Four from the story, and four from the email you’ll write next. Say each example aloud, then try the exercises.",
+    "list": [
+      { "en": "wonder", "mr": "मनात प्रश्न पडणं", "place": "the story", "seen": "He wondered whether", "example": "I wonder what the interviewer wanted to hear." },
+      { "en": "misunderstand", "mr": "गैरसमज होणं", "place": "the story", "seen": "had misunderstood him", "example": "I think I misunderstood your question." },
+      { "en": "give up on", "mr": "नाद सोडणं", "place": "the story", "seen": "gave up on politeness", "example": "Don’t give up on the idea yet." },
+      { "en": "no point in", "mr": "काही अर्थ नसणं", "place": "the story", "seen": "there’s no point in going up now", "example": "There’s no point in arguing about the price." },
+      { "en": "follow up on", "mr": "पाठपुरावा करणं", "place": "the next email", "seen": "to follow up on my application", "example": "I’ll follow up on this next week." },
+      { "en": "clarify", "mr": "स्पष्ट करणं", "place": "the next email", "seen": "I’d like to clarify", "example": "Could you clarify the last point?" },
+      { "en": "go ahead with", "mr": "ठरल्याप्रमाणे सुरू करणं", "place": "the next email", "seen": "we can go ahead with printing", "example": "We’ve decided to go ahead with the event." },
+      { "en": "on schedule", "mr": "ठरल्या वेळेप्रमाणे", "place": "the next email", "seen": "stay on schedule", "example": "So far, everything is on schedule." }
+    ],
+    "ask": [
+      { "id": "w1", "type": "choose", "ask": "Complete the sentence: ___ calling him now. His phone is switched off.", "correct": 2, "options": [
+        { "text": "There’s no meaning in", "reason": "This is a straight translation of अर्थ नाही. In English, words have meaning, and actions have a point." },
+        { "text": "There’s no point to", "reason": "Close. Before an action, it’s “no point in calling”." },
+        { "text": "There’s no point in", "reason": "काही अर्थ नाही: it won’t help." }] },
+      { "id": "w2", "type": "type", "ask": "Say this in English. Use “go ahead with”.", "quote": "आपण हा प्लॅन सुरू करू शकतो.", "quoteMr": true, "accepted": ["We can go ahead with this plan.", "We can go ahead with the plan."], "reason": "“Go ahead with” says that nothing is stopping you now." },
+      { "id": "w3", "type": "arrange", "ask": "Build one sentence", "parts": ["to follow up on", "I’m writing", "our conversation", "last Tuesday’s meeting", "after"], "accepted": ["I’m writing to follow up on our conversation after last Tuesday’s meeting."], "reason": "A strong first line for an email: it says why you’re writing and what about." },
+      { "id": "w4", "type": "choose", "ask": "Your teammate’s message could mean two things. What do you reply?", "correct": 0, "options": [
+        { "text": "Could you clarify whether you need this today?", "reason": "It names the exact doubt, so the answer will be quick." },
+        { "text": "What do you mean?", "reason": "In writing, this can sound like a challenge." },
+        { "text": "Could you clear whether you need this today?", "reason": "You clear a table, or an exam. You clarify a message." }] }
+    ]
+  },
+  "write": {
+    "menu": "Write an email", "title": "Ask for an answer without sounding impatient", "art": "envelope",
+    "lead": "Choose your situation. Write 4 to 6 sentences.",
+    "versions": [
+      { "name": "College", "task": "You applied for a summer internship two weeks ago and haven’t heard anything. Write to Ms Joshi. Ask what’s happening, and correct one thing in your form: you’re free from 1 July, not 15 July.",
+        "model": ["Subject: Following up on my internship application", "Dear Ms Joshi,", "I’m writing to follow up on my application for the summer internship, which I sent on 3 June. Could you tell me whether the shortlist is ready, and when the interviews are likely to be?", "I’d like to clarify one point in my form: I’m free from 1 July, not from 15 July.", "If there’s anything else you need, I can send it the same day.", "Regards,\nSagar"] },
+      { "name": "Work", "task": "Mrs Deshmukh, a client, hasn’t replied about a brochure you sent last week. It has to be printed before her launch on Monday. You also don’t know which phone number she wants on it. Write to her.",
+        "model": ["Subject: Your approval for the brochure", "Dear Mrs Deshmukh,", "Could you let me know whether you’re happy with the brochure we sent last week? Once you approve it, we can go ahead with printing and stay on schedule for Monday’s launch.", "There’s one point I’d like to clarify. We weren’t sure which phone number you wanted on the back cover, so we’ve used the office number for now.", "If you’d like any changes, please tell me by Thursday, and we’ll send you a new version the next morning.", "Regards,\nRohan"] }
+    ],
+    "plan": [["काय हवंय ते नम्रपणे विचारा: “Could you tell me whether…”", "First, your question, inside a polite sentence."], ["मग नवी गोष्ट मांडा: “There’s one point…”", "Then bring in the new point."], ["पुढे काय होईल ते सांगा.", "Then, what happens next, and by when."]],
+    "checks": ["My main question is in the first two sentences.", "After “where”, “when”, “which” or “whether”, the order is normal.", "I used “there is” only for something new.", "Nobody could read it as a complaint.", "I used at least one of today’s eight words."]
+  },
+  "speak": {
+    "menu": "Speak: your questions", "title": "“Do you have any questions for us?”", "art": "mic",
+    "lead": "Most interviews end with this. Listen to two answers, then record your own in under a minute.",
+    "plain": ["Correct, but abrupt", "Yes. What is the salary? When will I get the result? Is there any training?"],
+    "polished": ["Curious and confident", "Yes, two. I’d like to know what a new joiner usually works on in the first three months. And could you tell me whether there’s someone I can learn from in the beginning? I learn fastest when I can ask questions."],
+    "mr": "पहिल्या उत्तरातले प्रश्न चुकीचे नाहीत. पण एकामागोमाग एक आल्याने ते चौकशीसारखे वाटतात. दुसऱ्या उत्तरात प्रश्न वाक्याच्या आत आहेत, आणि प्रत्येक प्रश्नातून कामाबद्दलची उत्सुकता दिसते. पगाराचा प्रश्न जरूर विचारा, पण तो ऑफर आल्यावर जास्त चांगला वाटतो.",
+    "plan": [["आधी सांगा, किती प्रश्न आहेत.", "Say how many questions you have."], ["पहिला प्रश्न कामाबद्दल.", "Ask first about the work."], ["शेवटी, हे का विचारलं ते सांगा.", "End with why it matters to you."]],
+    "checks": ["I asked two questions, not five.", "I put at least one question inside a sentence.", "After “what”, “when” or “whether”, the order was normal.", "I sounded curious, not worried."]
+  },
+  "revision": {
+    "summary": [
+      ["Inside a sentence, a question goes back to the normal order.", "मोठ्या वाक्यात “do”, “does”, “did” नको."],
+      ["For yes or no, use “whether”, and put it first.", "शेवटचा “का” इंग्रजीत आधी येतो."],
+      ["Bring in new things with “there is”.", "नव्या गोष्टीची ओळख “there is” ने."]
+    ],
+    "recall": [
+      { "id": "r1", "idea": "asking", "ask": "Why does “did” disappear when “Where did you save it?” goes inside “I’ve forgotten…”?", "answer": "“Did” only shows that a direct question is starting. Inside a sentence there’s nothing to show, so it goes: “I’ve forgotten where I saved it.”", "mr": "थेट प्रश्न संपला, की “did” चं काम संपलं." },
+      { "id": "r2", "idea": "whether", "ask": "What’s the difference between “Let me know if you need it” and “Let me know whether you need it”?", "answer": "The first can mean “write to me only if you need it”. The second asks for an answer either way.", "mr": "“Whether” म्हणजे: हवं असो वा नको, उत्तर द्या." },
+      { "id": "r3", "idea": "there", "ask": "When do you say “There’s a mistake”, and when “The mistake is…”?", "answer": "“There’s a mistake” is for news. “The mistake is…” is for a mistake that both of you already know about.", "mr": "नवी बातमी: “there is a”. माहीत असलेली गोष्ट: “the”." },
+      { "id": "r4", "idea": "words", "ask": "Which of the eight words say पाठपुरावा करणं, स्पष्ट करणं and काही अर्थ नसणं? Use each in a sentence about your own week.", "answer": "Follow up on, clarify and no point in. For example: “There was no point in waiting, so I called to follow up on my order.”", "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा." }
+    ],
+    "fresh": [
+      { "id": "f1", "type": "type", "ask": "Fix the mistake", "quote": "Could you tell me how long does the process take?", "accepted": ["Could you tell me how long the process takes?", "Could you tell me how long the process will take?"], "reason": "“Does” goes, and “take” becomes “takes”." },
+      { "id": "f2", "type": "type", "ask": "Say this in English", "quote": "ती येणार का, मला माहीत नाही.", "quoteMr": true, "accepted": ["I don't know whether she's coming.", "I don't know if she's coming.", "I don't know whether she is coming.", "I don't know if she is coming.", "I don't know whether she will come.", "I don't know if she will come.", "I don't know whether she'll come.", "I don't know if she'll come."], "reason": "का becomes “whether” or “if”, and moves to the front." },
+      { "id": "f3", "type": "arrange", "ask": "Put this in English", "quote": "क्लायंटकडून तीन नवे मेसेज आले आहेत.", "quoteMr": true, "parts": ["three new messages", "from the client", "are", "there"], "accepted": ["There are three new messages from the client."], "reason": "The messages are news, so “there are” brings them in." },
+      { "id": "f4", "type": "choose", "ask": "You’re the first to notice water on the server room floor. What do you say?", "correct": 0, "options": [
+        { "text": "There’s a leak in the server room.", "reason": "It’s news, and it’s clear in seven words." },
+        { "text": "The leak is in the server room.", "reason": "This sounds as if everyone is already looking for a leak." }] },
+      { "id": "f5", "type": "type", "ask": "Say this in English. Use “misunderstand”.", "quote": "मला वाटतं, त्यांचा माझ्या ईमेलबद्दल गैरसमज झाला.", "quoteMr": true, "accepted": ["I think they misunderstood my email.", "I think that they misunderstood my email.", "I think they have misunderstood my email.", "I think they've misunderstood my email."], "reason": "In English, the person does the misunderstanding: they misunderstood it." },
+      { "id": "f6", "type": "choose", "ask": "Complete the sentence: Two people were away, but the project is still ___.", "correct": 1, "options": [
+        { "text": "in schedule", "reason": "The word is right, but it goes with “on”." },
+        { "text": "on schedule", "reason": "ठरल्या वेळेप्रमाणे: nothing is late." },
+        { "text": "on the schedule", "reason": "This means that it’s written in the timetable." }] },
+      { "id": "f7", "type": "type", "ask": "From lesson 1: fix the mistake", "quote": "I corrected the draft and sent to the client.", "accepted": ["I corrected the draft and sent it to the client."], "reason": "Sent what? Fill the place with “it”." }
+    ]
+  }
+}

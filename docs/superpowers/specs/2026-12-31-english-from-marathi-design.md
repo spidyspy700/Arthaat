@@ -121,8 +121,9 @@ device and is never saved *(my call)*.
   "Sounds good", "You coming?", "should've", "gonna", joined-up words, then slang and accents.
 - Scenes are written for this course. Real songs and shows are copyrighted, so never quote them.
 - **Voices** *(user, 2026-12-31: the device voice did not sound natural; it should have a Marathi feel)*: every line with a
-  Listen button is a ready-made recording. One Marathi speaker, Sanjay (the user's choice), reads the English and the
-  Marathi. Made once on this computer with AI4Bharat Indic Parler-TTS (Apache 2.0), so the site itself uses no AI.
+  Listen button is a ready-made recording. Sanjay reads the Marathi (Indic Parler-TTS) and
+  Emma reads the English (Kokoro, British): each language in a voice made for it *(user, 2026-12-31)*. Pauses fall only at
+  punctuation, and names are said the Marathi way. Made once on this computer (both Apache 2.0), so the site itself uses no AI.
   Research supports a familiar accent for listeners ([Weber and Bali, 2009](https://www.isca-archive.org/interspeech_2009/weber09_interspeech.pdf)).
 - Fast, joined-up speech and other accents still need real people or carefully chosen voices, from Chapter 2 *(open)*.
 - Promise to learners: follow many serials with English subtitles, and need them less over time. Songs stay harder.

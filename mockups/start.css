@@ -59,3 +59,6 @@ main { max-width: none; padding: 18px 18px 56px; }
   .versions .changed { grid-column: 1 / -1; }
   .toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; }
 }
+.toc .toc__lessons { grid-column: 2 / -1; margin-top: 4px; }
+.toc .toc__lessons li { display: block; padding: 0; border: 0; }
+.toc__lessons a { display: inline-block; padding: 9px 0; color: var(--ink); font-size: 16px; text-underline-offset: 4px; }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arthaat: Place decides meaning</title>
+<title>Arthaat: lesson</title>
 <link rel="stylesheet" href="day-1.css">
 <link rel="stylesheet" href="lesson.css">
 </head>
@@ -12,25 +12,35 @@
 <aside id="lessons" aria-label="Contents"></aside>
 <div class="page"><main tabindex="-1"></main></div>
 <script type="module">
-// Trial of lesson 1.1. The words live in lessons/1-1.json; marking and revision dates use the app's real code.
+// Shows any lesson: lesson.html?lesson=1-2. The words live in lessons/*.json; marking and revision dates use the app's real code.
 import { mark } from '../js/marking.js';
-import { addDays, addDispute, dueMistakes, localDate, newState, recordAnswer } from '../js/progress.js';
-import { chapters } from '../js/course.js';
+import { addDays, addDispute, localDate, recordAnswer } from '../js/progress.js';
+import { chapters, lessonNumber, lessons } from '../js/course.js';
+import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { $, button, el, inMr, loom, section, toMr } from '../js/ui.js';
 
-const lesson = await (await fetch('../lessons/1-1.json')).json();
+const ids = lessons.map((l) => l.id), today = localDate(), tomorrow = addDays(today, 1);
+const asked = new URLSearchParams(location.search).get('lesson'), here = ids.includes(asked) ? asked : ids[0];
+const load = async (id) => (await fetch(`../lessons/${id}.json`)).json();
+const lesson = await load(here), number = lessonNumber(here);
 const { ideas, revision } = lesson;
+document.title = `Arthaat: ${lesson.title}`;
 
-/* ---------- what the learner has done ---------- */
-const KEY = 'roj-lesson-1-1', today = localDate(), tomorrow = addDays(today, 1);
-const fresh = () => ({ progress: newState(today), done: [], finishedOn: null, revisedOn: null, spot: null, drafts: {} });
-let store = fresh(), rehearsal = null; // rehearsal = tomorrow's revision tried today; never saved
-try { store = { ...store, ...JSON.parse(localStorage.getItem(KEY)) }; } catch { /* damaged or blocked storage: start again */ }
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch { /* private window: carry on without saving */ } };
-const progress = () => rehearsal ?? store.progress;
-const keep = (state) => { if (rehearsal) rehearsal = state; else { store.progress = state; save(); } };
+/* ---------- what the learner has done, lesson by lesson ---------- */
+let storage = null;
+try { storage = localStorage; } catch { /* blocked: carry on without saving */ }
+const stores = Object.fromEntries(ids.map((id) => [id, readStore(storage, id, today)])), store = stores[here];
+let rehearsal = null; // tomorrow's revision tried today, lesson by lesson; never saved
+const save = (id = here) => { try { storage.setItem(storeKey(id), JSON.stringify(stores[id])); } catch { /* private window: carry on without saving */ } };
+const everyone = () => rehearsal ?? Object.fromEntries(ids.map((id) => [id, stores[id].progress]));
+const progress = (id = here) => everyone()[id];
+const keep = (state, id = here) => { if (rehearsal) rehearsal[id] = state; else { stores[id].progress = state; save(id); } };
 const revisionDay = () => (rehearsal ? tomorrow : today);
-const byId = new Map([...lesson.test, ...ideas.flatMap((i) => i.try), ...lesson.read.ask, ...lesson.words.ask, ...revision.fresh, ...revision.recall].map((x) => [x.id, x]));
+// Old mistakes can come from any lesson, so keep every lesson that has some at hand.
+const exercises = (l) => [...l.test, ...l.ideas.flatMap((i) => i.try), ...l.read.ask, ...l.words.ask, ...l.revision.fresh, ...l.revision.recall];
+const known = new Map([[here, lesson]]);
+await Promise.all(ids.filter((id) => id !== here && stores[id].progress.mistakes.length).map(async (id) => { try { known.set(id, await load(id)); } catch { /* offline: leave its mistakes for another day */ } }));
+const find = ({ lesson: from, id }) => { const l = known.get(from); return l && exercises(l).find((x) => x.id === id); };
 
 /* ---------- small helpers ---------- */
 const letters = ['अ', 'आ', 'इ', 'ई'];
@@ -40,6 +50,10 @@ let redraw = null;
 /* ---------- our own drawings, in the two inks ---------- */
 const wash = '<path class="w" d="M26 82C16 44 58 18 106 24s94 2 98 42-24 56-84 56S36 120 26 82Z"/>';
 const art = {
+  bubble: '<path class="p l" d="M46 24h92v52H84l-16 16V76H46Z"/><path class="s" d="M104 60h66v36h-10v14l-15-14h-41Z"/><path class="l" d="M104 60h66v36h-10v14l-15-14h-41ZM60 40h62M60 54h32M118 78h38"/>',
+  fork: '<path class="l" d="M108 118V28"/><path class="p l" d="M108 28h48l14 12-14 12h-48Z"/><path class="s" d="M108 62H60L46 74l14 12h48Z"/><path class="l" d="M108 62H60L46 74l14 12h48ZM122 40h26M68 74h26M88 118h40"/>',
+  lens: '<path class="p l" d="M58 22h74v92H58Z"/><path class="l" d="M72 40h46M72 54h28M72 68h20M72 96h34"/><circle class="s" cx="128" cy="70" r="22"/><circle class="l" cx="128" cy="70" r="22"/><path class="l" d="m144 86 20 22M128 60v13M128 80v1"/>',
+  paper: '<path class="p l" d="M50 30h58v78H50Z"/><path class="p l" d="M108 30h58v78h-58Z"/><path class="s" d="M60 42h38v24H60Z"/><path class="l" d="M60 42h38v24H60ZM60 78h38M60 90h38M118 42h38M118 54h38M118 66h38M118 78h38M118 90h24"/>',
   badge: '<path class="p l" d="M68 40h80v74H68Z"/><path class="s" d="M78 56h28v34H78Z"/><path class="l" d="M82 8l22 26M134 8l-22 26M102 32h12v14h-12ZM78 56h28v34H78ZM92 63a6 6 0 1 1 0 12a6 6 0 1 1 0-12M82 90c0-14 20-14 20 0M116 62h22M116 74h22M78 102h60"/>',
   chair: '<path class="s" d="M82 14h52v42H82Z"/><path class="p l" d="M74 66h68v13H74Z"/><path class="l" d="M82 14h52v42H82ZM90 56v10M126 56v10M80 79v36M136 79v36M80 98h56"/>',
   clip: '<path class="p l" d="M60 24h80l18 18v76H60Z"/><path class="s" d="M74 64h32v13H74ZM109 64h35v13h-35Z"/><path class="l" d="M140 24v18h18M74 64h32v13H74ZM109 64h35v13h-35ZM74 92h70M74 104h48M100 52V22c0-13-20-13-20 0v28c0 21 30 21 30 0V28"/>',
@@ -110,16 +124,16 @@ function mistakes(rows) {
 /* ---------- exercises ---------- */
 const words = (label, diff, hide, tag) => { const p = el('p', 'words'); p.append(el('span', '', `${label} `)); diff.filter((d) => d.kind !== hide).forEach((d) => p.append(d.kind === 'same' ? d.text : el(tag, '', d.text), ' ')); return p; };
 
-function question(q, { review = false, after = () => {} } = {}) {
+function question(q, { review = false, from = here, after = () => {} } = {}) {
   const box = el('section', 'ask'), answer = el('div', 'answer');
   let first = true;
-  const record = (correct) => { if (!first) return; first = false; keep(recordAnswer(progress(), q.id, correct, { review, today: revisionDay() })); after(correct); };
+  const record = (correct) => { if (!first) return; first = false; keep(recordAnswer(progress(from), q.id, correct, { review, today: revisionDay() }), from); after(correct); };
   answer.setAttribute('role', 'status');
   box.append(el('h2', '', q.ask));
   if (q.quote) box.append(q.quoteMr ? inMr('p', 'quote', q.quote) : el('p', 'quote', q.quote));
   if (q.type === 'choose') box.append(choices(q, answer, record));
   else if (q.type === 'arrange') box.append(tiles(q, answer, record));
-  else box.append(typed(q, answer, record));
+  else box.append(typed(q, answer, record, from));
   box.append(answer);
   return box;
 }
@@ -161,7 +175,7 @@ function tiles(q, answer, record) {
   return box;
 }
 
-function typed(q, answer, record) {
+function typed(q, answer, record, from) {
   const form = el('form', 'write'), input = el('input'), check = el('button', 'button', 'Check');
   input.setAttribute('aria-label', q.ask); input.setAttribute('autocorrect', 'off');
   Object.assign(input, { autocapitalize: 'off', autocomplete: 'off', spellcheck: false, lang: 'en' });
@@ -177,20 +191,20 @@ function typed(q, answer, record) {
     answer.append(el('p', '', q.reason));
     record(r.correct);
     if (!r.correct) answer.append(button('Mine is also correct', 'link', () => {
-      const p = progress();
-      keep(addDispute({ ...p, mistakes: p.mistakes.filter((m) => m.id !== q.id) }, q.id, mine, revisionDay()));
+      const p = progress(from);
+      keep(addDispute({ ...p, mistakes: p.mistakes.filter((m) => m.id !== q.id) }, q.id, mine, revisionDay()), from);
       answer.replaceChildren(el('p', 'sign sign--good', 'Counted as correct'), el('p', '', 'It won’t come back in your revision.'));
     }));
   };
   return form;
 }
 
-function recall(r) {
+function recall(r, from = here) {
   const box = el('section', 'ask recall'), answer = el('div', 'answer');
   answer.setAttribute('role', 'status');
   const show = button('Show the answer', 'button', () => {
     show.remove();
-    const row = el('div', 'pair'), rate = (knew) => { keep(recordAnswer(progress(), r.id, knew, { review: true, today: revisionDay() })); row.replaceWith(el('p', 'sign', knew ? 'Good.' : 'Fine. This one will come back tomorrow.')); };
+    const row = el('div', 'pair'), rate = (knew) => { keep(recordAnswer(progress(from), r.id, knew, { review: true, today: revisionDay() }), from); row.replaceWith(el('p', 'sign', knew ? 'Good.' : 'Fine. This one will come back tomorrow.')); };
     row.append(button('I remembered', 'button', () => rate(true)), button('I’d forgotten', 'button', () => rate(false)));
     answer.append(el('p', '', r.answer), inMr('p', '', r.mr), row);
   });
@@ -292,9 +306,9 @@ const lessonSteps = [
   { id: 'minute', page: 'minute', label: 'In one minute', title: 'The whole lesson in three lines', last: true, body: oneMinute },
 ];
 const revisionSteps = [
-  { id: 'revision', label: 'Revision 1 of 3', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map(recall)] },
+  { id: 'revision', label: 'Revision 1 of 3', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map((r) => recall(r))] },
   { id: 'revision-fresh', label: 'Revision 2 of 3', title: 'The same ideas in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
-  { id: 'revision-mistakes', label: 'Revision 3 of 3', title: 'Your own mistakes, once more', body: oldMistakes },
+  { id: 'revision-mistakes', label: 'Revision 3 of 3', title: 'Your own mistakes, once more', lead: 'From this lesson and the ones before it.', body: oldMistakes },
 ];
 
 function quickTest() {
@@ -340,9 +354,9 @@ function oneMinute() {
   return [summary(), section('उजळणी', 'Revision'), box, go];
 }
 function oldMistakes() {
-  const known = new Set(byId.keys()), due = dueMistakes(progress(), revisionDay()).filter((id) => known.has(id));
+  const due = allDue(everyone(), revisionDay()).map((m) => [m.lesson, find(m)]).filter(([, q]) => q);
   if (!due.length) return [el('p', 'lead', 'Nothing is due today. Mistakes from your lessons will appear here on the day they’re due.')];
-  return due.map((id) => { const q = byId.get(id); return q.answer ? recall(q) : question(q, { review: true }); });
+  return due.map(([from, q]) => (q.answer ? recall(q, from) : question(q, { review: true, from })));
 }
 function finishLesson() { if (!store.finishedOn) { store.finishedOn = today; } if (!store.done.includes('minute')) store.done.push('minute'); save(); }
 
@@ -353,7 +367,7 @@ function show(id) {
   if (id === 'revised') return revised();
   const revising = revisionSteps.some((s) => s.id === id), steps = revising ? revisionSteps : lessonSteps;
   if (!revising) rehearsal = null;
-  else if (!rehearsal && (!store.finishedOn || store.finishedOn === today)) rehearsal = structuredClone(store.progress);
+  else if (!rehearsal && id !== 'revision-mistakes' && (!store.finishedOn || store.finishedOn === today)) rehearsal = structuredClone(everyone());
   const at = Math.max(0, steps.findIndex((s) => s.id === id)), s = steps[at], next = steps[at + 1];
   if (!revising) { store.spot = s.id; save(); }
   main.replaceChildren(); redraw = null;
@@ -404,18 +418,24 @@ function drawPane(current) {
   });
   const li = el('li'), a = el('a'); a.href = '#revision'; if (current === 'revision') a.setAttribute('aria-current', 'step');
   a.append(el('i'), el('span', '', '5-minute revision')); li.append(a); rev.append(li);
-  chapters.forEach(([title, parts], i) => { const row = el('li', i ? '' : 'is-now'); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${parts} parts`)); book.append(row); });
+  chapters.forEach(([title, parts], i) => { const row = el('li', i + 1 === lesson.chapter ? 'is-now' : ''); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${parts} parts`)); book.append(row);
+    for (const l of lessons.filter((x) => x.id.startsWith(`${i + 1}-`))) {
+      const li = el('li', 'part'), a = el('a', '', `${lessonNumber(l.id)}. ${l.title}`); a.href = `?lesson=${l.id}`;
+      if (l.id === here) a.setAttribute('aria-current', 'page');
+      li.append(a); book.append(li);
+    }
+  });
   const head = (mr, en) => { const h = inMr('h2', '', mr), note = el('span', '', en); note.lang = 'en'; h.append(note); return h; };
   const scrolled = pane.scrollTop;
   const home = el('a', 'name', 'Arthaat '); home.href = '../'; home.append(inMr('b', '', 'अर्थात'));
-  pane.replaceChildren(home, el('p', '', `Chapter 1, lesson 1: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All chapters'), book);
+  pane.replaceChildren(home, el('p', '', `Chapter ${lesson.chapter}, lesson ${number}: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All chapters'), book);
   pane.scrollTop = scrolled;
-  $('b', menu).textContent = current === 'revision' ? 'Revision' : at < 0 ? 'Lesson 1' : `Lesson 1: part ${at + 1} of ${pages.length}`;
+  $('b', menu).textContent = current === 'revision' ? 'Revision' : at < 0 ? `Lesson ${number}` : `Lesson ${number}: part ${at + 1} of ${pages.length}`;
   openPane(false);
 }
 function openPane(open) { pane.classList.toggle('is-open', open); menu.setAttribute('aria-expanded', open); $('span', menu).textContent = open ? 'Close' : 'Contents'; }
 menu.onclick = () => openPane(!pane.classList.contains('is-open'));
-pane.onclick = (event) => { if (event.target.closest('[aria-current]')) openPane(false); };
+pane.onclick = (event) => { if (event.target.closest('[aria-current="step"]')) openPane(false); };
 addEventListener('keydown', (event) => { if (event.key === 'Escape' && pane.classList.contains('is-open')) { openPane(false); menu.focus(); } });
 
 function ending(title, lead, ...rows) {
@@ -423,24 +443,31 @@ function ending(title, lead, ...rows) {
   main.append(el('h1', 'end', title), el('p', 'lead', lead));
   const row = el('div', 'next pair'); row.append(...rows); main.append(row);
 }
+const open = (id, hash = '') => { location.href = `?lesson=${id}${hash}`; };
 function finished() {
-  ending('Lesson 1 is done', 'Come back tomorrow and the site will open with your revision. The next lesson, on questions inside sentences, isn’t written yet.',
+  const after = lessons[ids.indexOf(here) + 1];
+  ending(`Lesson ${number} is done`, after ? `Lesson ${lessonNumber(after.id)}, “${after.title}”, is ready. You can start it now, or come back tomorrow: the site will open with your revision first.` : 'Come back tomorrow and the site will open with your revision. The next lesson isn’t written yet.',
+    ...(after ? [button(`Go to lesson ${lessonNumber(after.id)}`, 'button', () => open(after.id))] : []),
     button('Try tomorrow’s revision now', 'button', () => { location.hash = 'revision'; }),
-    button('Start this lesson again', 'button', () => { store = fresh(); save(); location.hash = 'test'; }));
+    button('Start this lesson again', 'button', () => { Object.assign(store, blank(today)); save(); location.hash = 'test'; }));
 }
 function revised() {
-  const left = progress().mistakes, early = Boolean(rehearsal);
+  const left = Object.values(everyone()).flatMap((p) => p.mistakes), early = Boolean(rehearsal), next = nextUp(ids, stores, today);
   ending('Revision done', left.length ? `${plural(left.length, 'question')} will come back on ${left.length === 1 ? 'its' : 'their'} next day.` + (early ? ' This was a rehearsal, so tomorrow you’ll still get the real one.' : '') : 'You have no old mistakes left.',
+    ...(!early && ['start', 'continue'].includes(next.kind) ? [button(`Go to lesson ${lessonNumber(next.id)}`, 'button', () => (next.id === here ? (location.hash = store.spot ?? 'test') : open(next.id)))] : []),
     button('Back to the lesson', 'button', () => { location.hash = 'minute'; }));
   rehearsal = null;
 }
 
-const start = () => location.hash.slice(1) || (store.finishedOn && store.finishedOn < today && store.revisedOn !== today ? 'revision' : store.spot ?? 'test');
-addEventListener('hashchange', () => { show(location.hash.slice(1)); scrollTo(0, 0); main.focus({ preventScroll: true }); });
+function start() {
+  const next = nextUp(ids, stores, today), revise = { revise: 'revision', mistakes: 'revision-mistakes' }[next.kind];
+  return location.hash.slice(1) || (next.id === here && revise) || (store.spot ?? 'test');
+}
+addEventListener('hashchange', () => { show(location.hash.slice(1) || start()); scrollTo(0, 0); main.focus({ preventScroll: true }); });
 addEventListener('resize', () => redraw?.());
 show(start());
 document.fonts.ready.then(() => redraw?.());
-Object.assign(window, { trial: { lesson, lessonSteps, revisionSteps, progress, KEY } }); // for checking the trial
+Object.assign(window, { trial: { lesson, lessonSteps, revisionSteps, progress, stores } }); // for checking the trial
 </script>
 </body>
 </html>

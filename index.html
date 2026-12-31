@@ -53,15 +53,16 @@
   <div id="honest"></div>
   <div class="prose">
     <p>The 60 parts add up to about 30 hours. That’s time enough to make your writing clearer, your long sentences steadier and your English more like you. An advanced level also needs what no course can do for you: reading, watching and speaking English in your own life.</p>
-    <p>Lesson 1 is ready to try. The others are being written.</p>
+    <p id="ready"></p>
     <p>Your answers and recordings stay on your device.</p>
   </div>
   <p class="go"><a class="button" href="mockups/lesson.html">Start lesson 1</a></p>
 </main></div>
 <script type="module">
 import { $, button, el, inMr, loom, section, toMr } from './js/ui.js';
-import { chapters } from './js/course.js';
+import { chapters, lessonNumber, lessons } from './js/course.js';
 import { localDate } from './js/progress.js';
+import { nextUp, readStore } from './js/shelf.js';
 
 const plate = loom({ mr: ['मला', 'दोन दिवस', 'लागले'], en: ['It', 'took me', 'two days'], pairs: [[0, 1], [1, 2], [2, 1]], pick: 0 });
 $('#plate').prepend(plate);
@@ -90,24 +91,35 @@ shown.setAttribute('aria-live', 'polite');
 box.append(pick, shown);
 use(situations[0]);
 
+const page = (id, hash = '') => `mockups/lesson.html?lesson=${id}${hash}`;
 chapters.forEach(([title, parts, does], i) => {
   const li = el('li');
   li.append(inMr('span', '', `${toMr(i + 1)}.`), el('h3', '', title), el('span', '', `${parts} parts`), el('p', '', does));
+  const ready = lessons.filter((l) => l.id.startsWith(`${i + 1}-`));
+  if (ready.length) {
+    const list = el('ul', 'toc__lessons');
+    for (const l of ready) { const row = el('li'), a = el('a', '', `Lesson ${lessonNumber(l.id)}: ${l.title}`); a.href = page(l.id); row.append(a); list.append(row); }
+    li.append(list);
+  }
   $('#toc').append(li);
 });
 
-// Someone who has been here before goes straight to where they stopped.
-let been = null;
-try { been = JSON.parse(localStorage.getItem('roj-lesson-1-1')); } catch { /* blocked or damaged storage: treat as a first visit */ }
-if (been?.finishedOn && been.finishedOn < localDate() && been.revisedOn !== localDate()) {
-  $('#go').textContent = 'Start today’s revision'; $('#where').textContent = 'Five minutes on what you learned last time.';
-} else if (been?.finishedOn) {
-  $('#go').textContent = 'Open lesson 1 again'; $('#where').textContent = 'You’ve finished lesson 1. Your revision will be ready tomorrow.';
-  if (been.revisedOn === localDate()) $('#where').textContent = 'Today’s revision is done.';
-} else if (been?.done?.length) {
-  $('#go').textContent = 'Continue lesson 1'; $('#where').textContent = 'It opens where you stopped.';
-}
-for (const b of document.querySelectorAll('.go .button')) b.textContent = $('#go').textContent;
+$('#ready').textContent = `Ready now: ${lessons.map((l) => `lesson ${lessonNumber(l.id)}`).join(' and ')}. The others are being written.`;
+
+// Someone who has been here before goes straight to what comes next.
+const ids = lessons.map((l) => l.id), today = localDate();
+let storage = null;
+try { storage = localStorage; } catch { /* blocked: treat as a first visit */ }
+const stores = Object.fromEntries(ids.map((id) => [id, readStore(storage, id, today)])), next = nextUp(ids, stores, today), n = lessonNumber(next.id);
+const [go, where, hash = ''] = {
+  start: [`Start lesson ${n}`, next.id === ids[0] ? 'About half an hour. Free, with no sign-up.' : `Lesson ${n - 1} is done. This one takes about half an hour.`],
+  continue: [`Continue lesson ${n}`, 'It opens where you stopped.'],
+  revise: ['Start today’s revision', `Five minutes on lesson ${n}.`, '#revision'],
+  mistakes: ['Start today’s revision', 'A few questions from earlier are back.', '#revision-mistakes'],
+  again: [`Open lesson ${n} again`, 'You’ve finished every lesson that’s ready.'],
+}[next.kind];
+$('#where').textContent = where;
+for (const b of document.querySelectorAll('.go .button')) { b.textContent = go; b.href = page(next.id, hash); }
 </script>
 </body>
 </html>

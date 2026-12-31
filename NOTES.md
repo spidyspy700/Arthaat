@@ -61,20 +61,28 @@ Work is on branch `week-1`.
 - 2026-12-31 — Name: Arthaat (user's final choice; Nemka was used briefly, Dhaga was the third idea), with "Say exactly what you mean." The folder, the preview
   name `roj-english` and the saved-progress key `roj-lesson-1-1` keep the old name on purpose. Before going public: check web
   addresses and trademarks; only a quick web search has been done.
+- 2026-12-31 — Voices: the user heard wrong pronunciation and missing pauses in Sanjay's English (he stopped mid-phrase, up to
+  1.1 s), but liked his Marathi. So Sanjay reads only Marathi, and Emma (Kokoro `bf_emma`, British, Apache 2.0) reads all
+  English. Names and odd words get their sounds in `NAMES` in `make-audio.py`. This replaces "Sanjay reads both" above.
+- 2026-12-31 — One page shows every lesson (`mockups/lesson.html?lesson=1-2`). `js/shelf.js` decides what comes next: one revision
+  a day, of the lesson finished last, with due mistakes from all lessons; then the first unfinished lesson.
 
 ## Next steps
-**Waiting for the user:** what they think of the starter page (`index.html`, opens at http://127.0.0.1:8090/) and upgraded
-lesson 1.1, and whether Sanjay's Marathi sounds right (the speech checker is poor at Marathi, so only a person can judge).
+**Waiting for the user:** how Emma's English and Sanjay's Marathi sound to them (the checker measures words and pauses, not
+how natural a reading feels), and what they think of lesson 1.2.
 
-**Resume here:** write lesson 1.2, "Questions inside sentences, and there is", in the same shape as `lessons/1-1.json`. Lesson 1.2
-needs the lesson page to load any lesson, not only 1.1 (the page is still `mockups/lesson.html`). Then the rest of Chapter 1, and
-3-5 people to try it. The old plan's Tasks 4-9 are out of date. Open question: who records natural speech for listening.
+**STOPPED 2026-12-31:** the user tested the lessons with one person, who found them difficult to follow and confusing. Rethink how
+a lesson teaches, with the user, before writing or recording anything else. Lesson 1.2 has no recordings yet.
+
+**After the rethink:** lesson 1.3 of Chapter 1, in the same shape as `lessons/1-2.json`, then the chapter test. For a new lesson: write
+the file, add it to `lessons` in `js/course.js`, run `make-audio.py <id> --sounds` and read the pronunciations, record, check.
+Then 3-5 people to try it. The old plan's Tasks 4-9 are out of date. Open question: who records natural speech for listening.
 
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the twelve chapters
 - [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — OUT OF DATE after Task 3; kept for Tasks 1-3
-- `tools/make-audio.py 1-1` records new or changed lines (`--redo id` for another take); `tools/check-audio.py 1-1`
-  writes down what each one says. Run commands are at the top of each file. Output: `audio/1-1/`
+- `tools/make-audio.py 1-1` records new or changed lines, English with Emma and Marathi through `tools/sanjay.py`;
+  `tools/check-audio.py 1-1` writes down what each one says and flags pauses with no punctuation. Run commands are at the top of each file. Output: `audio/1-1/`
 
 ## Open notes from the user
 - 2026-12-31 — The user's own sentences were only an example. Keep the course aimed at making good speakers

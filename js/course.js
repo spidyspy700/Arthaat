@@ -13,3 +13,10 @@ export const chapters = [
   ['College to office', 6, 'Handle interviews, vivas, meetings and difficult emails.'],
   ['Style and wit', 5, 'Be exact, be brief and, when the moment is right, be funny.'],
 ];
+
+// The lessons that are written, in order. An id is chapter-part.
+export const lessons = [
+  { id: '1-1', title: 'Place decides meaning' },
+  { id: '1-2', title: 'Questions inside sentences' },
+];
+export const lessonNumber = (id) => id.split('-')[1];
