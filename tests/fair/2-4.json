@@ -1,0 +1,47 @@
+{
+ "a4": [
+  [
+   "I have been learning German for six months and I am enjoying it."
+  ],
+  [
+   "I’m learning German since six months, and I’m enjoying it.",
+   "I have been learning German since six months, and I’m enjoying it."
+  ]
+ ],
+ "b4": [
+  [
+   "My grandmother has lived in this house for forty years."
+  ],
+  [
+   "My grandmother is living in the house since forty years.",
+   "My grandmother has been living in this house since forty years."
+  ]
+ ],
+ "w1": [
+  [],
+  [
+   "She is seeing very tired.",
+   "She look very tired."
+  ]
+ ],
+ "t3": [
+  [],
+  [
+   "It is raining since morning.",
+   "It has been raining for morning."
+  ]
+ ],
+ "t4": [
+  [
+   "Last night I finished the book."
+  ],
+  []
+ ],
+ "f2": [
+  [],
+  [
+   "I am ill since last week.",
+   "I’m sick from last week."
+  ]
+ ]
+}

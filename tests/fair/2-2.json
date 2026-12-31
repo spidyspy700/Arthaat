@@ -1,0 +1,47 @@
+{
+ "a4": [
+  [
+   "I need your help right now"
+  ],
+  [
+   "I’m needing your help now.",
+   "I am wanting your help right now."
+  ]
+ ],
+ "b4": [
+  [
+   "She has an older sister who lives in Delhi."
+  ],
+  [
+   "She is having an elder sister. She lives in Delhi.",
+   "She has an older sister. She live in Delhi."
+  ]
+ ],
+ "w2": [
+  [
+   "Wait, let me write the address down."
+  ],
+  []
+ ],
+ "t3": [
+  [],
+  [
+   "I’m knowing his name, but I don’t have his number.",
+   "I know his name, but his number is not near me."
+  ]
+ ],
+ "f2": [
+  [],
+  [
+   "Are you having an umbrella?",
+   "Is an umbrella near you?"
+  ]
+ ],
+ "f4": [
+  [],
+  [
+   "I’m not wanting coffee now.",
+   "I not want coffee now."
+  ]
+ ]
+}

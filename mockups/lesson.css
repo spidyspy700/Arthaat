@@ -243,3 +243,12 @@ main .hour [lang="mr"], p.lead[lang="mr"] { font-size: 18px; line-height: 1.7; }
 
 /* ---------- the words of an explanation that matter most: plain strong ink, as school readers print them ---------- */
 .focus { color: var(--ink); font-weight: 700; }
+
+/* the finished email or answer that opens a situation lesson: the text on paper, and beside each part what it does */
+.whole { max-width: 900px; margin: 14px 0 34px; padding: 8px 20px 14px; border: 1px solid var(--line); background: #fff; }
+main .whole li { display: grid; gap: 2px 26px; padding: 9px 0; }
+.whole__title { margin-top: 14px; }
+.whole__text { font: 400 18.5px/1.6 var(--book); white-space: pre-line; }
+.whole__note { padding-left: 12px; border-left: 3px solid var(--spot); color: var(--quiet); font-size: 16px; line-height: 1.5; }
+.whole__note a { color: var(--ink); white-space: nowrap; }
+@container (min-width: 760px) { main .whole li { grid-template-columns: 1.7fr 1fr; align-items: start; } }

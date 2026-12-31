@@ -1,0 +1,133 @@
+title Sent, or have sent | "पाठवला", की "पाठवला आहे"
+scene latework
+lead You already make this choice in Marathi: पाठवला or पाठवला आहे. English makes it too, with one strict rule about time. This lesson gives you that rule.
+hook मी तिला कालच फोन केलाय. | *I called her yesterday. | I have called her yesterday.
+hookloom मी;तिला;कालच;फोन केलाय > I;called;her;yesterday > 0-0 1-2 2-3 3-1! ^1
+hookwhy मराठीत "कालच फोन केलाय" हे अगदी नैसर्गिक आहे. इंग्रजीत मात्र "yesterday" सारखी **संपलेली वेळ** सांगितली, की "have called" चालत नाही. वेळ सांगितली, तर **"I called"**.
+
+= when | You say when: "sent" | कधी ते सांगितलं: "sent" | sent | envelope | Saying when
+m मी तो काल पाठवला. | I sent it yesterday. | "Yesterday" is **over**, so it's simply **"sent"**.
+l मी;तो;काल;पाठवला > I;sent;it;yesterday > 0-0 1-2 2-3 3-1! ^1
+u काल, गेल्या आठवड्यात, सकाळी नऊला: ही **वेळ संपलेली आहे**. अशी वेळ सांगितली, की इंग्रजीत साधा भूतकाळ येतो: sent, called, met. मराठीत "काल पाठवलाय" चालतं, इंग्रजीत **"have sent yesterday" चालत नाही**.
+v Name a time that's finished, and use the **simple past**: sent, called, went. "Yesterday", "last week", "in 2019", "at nine" and "two days ago" all do this. "When" in a question does it too: **When did you send it?**
+k Yesterday, last week, at nine? Simple past: sent. | काल, गेल्या आठवड्यात, नऊला? साधा भूतकाळ: sent.
+g I sent it to Meera yesterday. | to Meera | Who it went to comes **before the time**, as in lesson 1. | मी तो काल मीराला पाठवला.
+g I sent it to Meera yesterday, and she called me at nine. | and she called me at nine | **A second finished time**, "at nine", so "called" and not "has called". | मी तो काल मीराला पाठवला, आणि तिने मला नऊला फोन केला.
+x I have met him last week. | I met him last week. | "Last week" is **finished**, so there's **no "have"**. | मी त्याला गेल्या आठवड्यात भेटलो.
+x When have you joined the college? | When did you join the college? | "When" asks for **a time**, so use **"did"**. | तू कॉलेजला कधी प्रवेश घेतलास?
+X I have completed my degree in 2022. | I completed my degree in 2022. | Many CVs say this. The year is **a finished time**, so it's **"completed"**. | मी २०२२ मध्ये पदवी पूर्ण केली.
+c Someone asks when you moved to Pune. What do you say?
+* I moved here two years ago. | "Two years ago" is **a finished time**: "moved".
+- I've moved here two years ago. | "Ago" and **"have" don't go together**.
+- I'm moving here two years ago. | "Am moving" is for **now or later**, not for the past.
+a तिने गेल्या वर्षी नोकरी बदलली. | She ; changed ; jobs ; last year. | "Last year" is **finished**, so it's "changed". English says "jobs": the old one and the new one. | Last year, she changed jobs.
+f We have seen that film on Sunday. | We saw that film on Sunday. // On Sunday, we saw that film. | "On Sunday" names **a finished time**: **"saw"**.
+ok On Sunday we saw that film.
+s मी परवा डॉक्टरांना भेटलो. त्यांनी मला विश्रांती घ्यायला सांगितलं. | I [saw/met/went to/visited] the doctor the day before yesterday. [He/She/They] told me to [rest/take rest/get some rest/take some rest]. // I [saw/met/went to/visited] the doctor the day before yesterday, and [he/she/they] told me to [rest/take rest/get some rest/take some rest]. // I [saw/met/went to/visited] the doctor two days ago. [He/She/They] told me to [rest/take rest/get some rest/take some rest]. // I [saw/met/went to/visited] the doctor two days ago, and [he/she/they] told me to [rest/take rest/get some rest/take some rest]. | परवा is **a finished time**, so "saw" and "told". In English, you "see" a doctor.
+no I have seen the doctor the day before yesterday. He told me to rest.
+
+= result | It matters now: "have sent" | आत्ता महत्त्वाचं: "have sent" | have sent | clip | It matters now
+m मी रिपोर्ट पाठवला आहे. | I have sent the report. | No time, only **the result: it's with you now**. "Have" does the work of आहे.
+l मी;रिपोर्ट;पाठवला;आहे > I;have;sent;the report > 0-0 1-3 2-2 3-1! ^1
+u "पाठवला आहे" म्हणजे काम झालं, आणि **त्याचा परिणाम आत्ता आहे**. ह्या "आहे" चं काम इंग्रजीत **"have" करतं**: I have sent. कधी पाठवला, हे इथे सांगितलेलं नाही.
+v Use **"have"** or "has" when you **don't say when**, and it matters now: I've sent it, so please check. "Already", "just", "yet" and "ever" often come with it. In speech, "I have" becomes **"I've"**.
+k No time, but it matters now? "Have sent", like पाठवला आहे. | वेळ नाही, पण परिणाम आत्ता? "have sent".
+g I have sent the report, and Meera is checking it. | and Meera is checking it | You see **the result now**: she's checking it at this moment. | मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय.
+g I have sent the report, and Meera is checking it because the client called at nine. | because the client called at nine | "At nine" is a finished time, so **"called"** needs no "have". One sentence, **both forms**. | मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय, कारण क्लायंटने नऊला फोन केला.
+x I lost my keys. Can you help me look for them? | I've lost my keys. Can you help me look for them? | They're **still lost**, so "have" makes the link to now. In American English, you'll hear "I lost" too. | माझ्या किल्ल्या हरवल्यायत. शोधायला मदत करशील का?
+x She has went home. | She has gone home. | After "has", use **the third form**: go, went, **gone**. | ती घरी गेलीये.
+X Did you eat lunch yet? | Have you had lunch yet? | "Yet" asks **about now**. In films, you'll hear "Did you eat?", but in careful English it's **"Have you"**. | तू जेवलास का?
+hd In speech, "have" almost disappears. Listen for the small sound.
+hr I've done it. | "I have" becomes one sound: "ive". | मी केलंय.
+hr She's gone. | Here, "she's" means "she has". | ती गेलीये.
+c A friend offers you lunch, but you aren't hungry. What do you say?
+* Thanks, but I've just had lunch. | The result matters **now: you aren't hungry**. "Just" goes with "have".
+- Thanks, but I'm just having lunch. | This says that you're **eating at this moment**.
+- Thanks, but I've just have lunch. | After "I've", use **the third form: "had"**.
+a आम्ही नवीन घर घेतलंय. | We ; have bought ; a new ; house. | घेतलंय: the result is **here now**, and there's no time. So "have bought".
+f He has forget his password again. | He has forgotten his password again. // He's forgotten his password again. | After "has", **the third form**: forget, forgot, **forgotten**.
+s मी फॉर्म भरला आहे, पण फी अजून भरलेली नाही. | I've [filled in/filled out/completed] the form, but I haven't paid the [fee/fees] yet. // I've [filled in/filled out/completed] the form, but I [haven't yet paid/still haven't paid] the [fee/fees]. | Both matter **now**, and there's no time, so **"have"** in both halves. अजून नाही is "not yet".
+ok I have filled in the form, but I have not paid the fees yet.
+no I filled the form, but I didn't paid the fees yet. | I have fill in the form, but I haven't paid the fee yet.
+
++ read | Have you seen it? | envelope | An email, a small word, and a long evening at the office.
+p At ten in the morning, Omkar got an email from his manager: "Have you sent the file to the client?" He hadn't. But it was only ten o'clock, so he wrote, "I'm sending it now," and went to get some coffee.
+p He met Sagar at the coffee machine, and they talked about cricket. Then there was a meeting. Then it was somebody's birthday, and there was cake.
+p At four, another email came. "The client has called twice. Have you sent the file?" Omkar opened his laptop and sent it at once. He took a deep breath. "I've sent it," he wrote.
+p His manager replied in one minute. "Great. When did you send it?"
+p It was a short question, and every word was correct. Omkar looked at it for a long time. "I have sent it recently," he wrote.
+p "How recently?"
+p Omkar looked at the clock. "Before your last email," he typed. Then he deleted it. "After your last email," he typed. "But before this one."
+gl He hadn't | त्याने पाठवली नव्हती
+gl at once | लगेच
+gl recently | अलीकडेच, नुकतंच
+gl he deleted it | त्याने ते खोडलं
+c At ten, what was true?
+* The file was still with Omkar. | "He **hadn't**" means that he hadn't sent it.
+- The client already had the file. | Then the client **wouldn't have called twice**.
+- Omkar was sending the file. | He **said so**, but he went to get coffee.
+c Why was "When did you send it?" harder than "Have you sent it?"
+* It asks for the exact time. | "When did" wants **a finished time**. "Have you" only asks about the result.
+- It has a grammar mistake in it. | The story says that **every word was correct**.
+- It asks about a different file. | It's **the same file**.
+c What did Omkar's last answer tell his manager?
+* He sent it only after being asked again. | "After your last email" says so, **politely but clearly**.
+- He sent it at ten in the morning. | At ten, he **went to get coffee**.
+- He hasn't sent it at all. | He has. He sent it **at four**.
+j "I've sent it" म्हटलं, की **कधी ते सांगावं लागत नाही**. म्हणून ओमकारने तेच लिहिलं. पण मॅनेजरने "When did you send it?" विचारलं, आणि **वेळ सांगणं भाग पडलं**. शेवटी त्याने घड्याळातली वेळ न सांगता ईमेलच्या आधी आणि नंतर अशी वेळ सांगितली!
+
++ words
+w reply in one minute | एका मिनिटात उत्तर देणं | -त is "in": the reply takes one minute or less. "After one minute" means that nothing happens before that. | replied in one minute | She replied in five minutes.
+w get an email | ईमेल येणं | In Marathi, the email comes to you: ईमेल आला. In English, you usually get it. | got an email | Did you get my email?
+w call twice | दोनदा फोन करणं | दोनदा is one word, and so is "twice". For three or more, say "three times". | has called twice | I've called him twice today.
+w at once | लगेच | "At once" is लगेच. "All at once" means all together, or suddenly. | at once | Please come at once.
+w get some coffee | कॉफी आणणं | "Get" is आणणं here. "Some" makes it easy and friendly. | get some coffee | Shall I get some water?
+w talk about cricket | क्रिकेटबद्दल बोलणं | -बद्दल is "about". But "discuss" takes no "about": we discussed cricket. | talked about cricket | We talked about the trip.
+w look at the clock | घड्याळ बघणं | In Marathi, you see the clock. In English, you look at it. | looked at the clock | He kept looking at the clock.
+w a short question | छोटा प्रश्न | छोटा has two words in English. A question or a visit is short. A room or a bag is small. | a short question | It was a short visit.
+s मला अजून तिचा ईमेल आलेला नाही. | I haven't [got/received/had] her email yet. // I [still haven't/haven't yet] [got/received] her email. // I haven't [got/received/had] [an/any] email from her yet. // I haven't gotten her email yet. | ईमेल येणं is **"get an email"**. अजून नाही is "not yet".
+ok I have not received her email yet.
+no Her email has not come to me yet.
+c Which sentence is correct?
+* I've seen this film three times. | "Twice" is for two. For three or more, **"three times"**.
+- I've seen this film three time. | More than one: **"times"**.
+- I've seen this film thrice time. | "Thrice" is an old word, and it doesn't take **"time"**.
+a आम्ही मीटिंगबद्दल बोललो. | We ; talked ; about ; the meeting. | -बद्दल is **"about"**.
+
++ write | What's done, and when | clip | This is the sentence that every manager, guide and parent asks for: what have you done, and when did you do it?
+t College | Write two sentences about your week. In the first, say what you've done, with no time. In the second, say when you did one part of it.
+y I've finished the first chapter of my project.
+y I showed it to my guide on Tuesday, and she liked the graphs.
+t Work | Write two sentences about your week. In the first, say what you've done, with no time. In the second, say when you did one part of it.
+y I've updated the price list and sent it to the team.
+y I checked the figures with Meera on Thursday.
+n परिणाम आत्ता महत्त्वाचा: have. | The result, with no time: "I've finished", "I've sent".
+n वेळ सांगताना: साधा भूतकाळ. | The time: "on Tuesday", "yesterday", with the simple past.
+h The sentence with "have" doesn't name a finished time.
+h The sentence with a time has no "have".
+h After "have", you've used the third form: "done", "gone", "written".
+
++ test
+f I have spoken to her yesterday. | I spoke to her yesterday. // I [talked to/spoke with] her yesterday. // Yesterday, I spoke to her. | "Yesterday" is **finished**: "spoke".
+s तू कधी गोव्याला गेलायस का? | Have you ever been to Goa? // Have you ever gone to Goa? // Have you ever visited Goa? // Have you been to Goa? | कधी here means "at any time in your life", so **"have you ever"**. "Been to" means that you went and came back.
+no Did you ever went to Goa? | When did you go to Goa?
+c You're in a hurry, but your colleague can't start without the key. What do you tell her?
+* I've left the key with Aisha. | The result matters **now: the key is there**.
+- I'm leaving the key with Aisha. | This says that you're doing it **now or later**.
+- I've leave the key with Aisha. | After "I've", use **the third form: "left"**.
+f I am having two exams next week. | I have two exams next week. // Next week, I have two exams. | From lesson 6: exams are **something you have**.
+ok Next week I have two exams.
+a मुंबईला जायला तीन तास लागले. | It took ; three hours ; to get ; to Mumbai. | From lesson 2: लागले starts with **"it"**. The time is finished, so "took".
++ revision
+r when | मी तो काल पाठवला. Why can't you say "I have sent it yesterday"? | "Yesterday" names a finished time. So: I sent it yesterday. | वेळ सांगितली, की साधा भूतकाळ.
+r result | Which English word does the work of आहे in पाठवला आहे? When do you use it? | "Have". When you don't say when, and the result matters now: I have sent the report. | वेळ नाही, परिणाम आत्ता: have.
+r words | Which word partners say लगेच, ईमेल येणं and दोनदा फोन करणं? Use each in a sentence of your own. | At once, get an email and call twice. For example: "I got an email from the bank, so I called them at once. I called twice." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f My father has retired in 2020. | My father retired in 2020. // In 2020, my father retired. | "In 2020" is **a finished time**.
+s आत्या आली आहे. | [My/] [aunt/auntie/aunty] [has come/has arrived/is here]. // [My/] [aunt/auntie/aunty]'s [here/arrived/come]. | आली आहे: she's **here now**, so "has come" or "has arrived".
+no My aunt have come. | My aunt has came.
+c Your roommate can't find the milk. You drank it this morning. What do you say?
+* Sorry, I finished it this morning. | "This morning" is **over**, so "finished".
+- Sorry, I've finished it at eight this morning. | "At eight" names **a finished time**, so there's no "have".
+- Sorry, I'm finishing it this morning. | "I'm finishing" isn't for **the past**.
+a तू जेवलास का? | Have ; you ; had ; lunch? | No time, and it matters **now**: are you hungry? "Have" goes first.
+f We didn't went to the wedding. | We didn't go to the wedding. // We did not go to the wedding. | From lesson 3: "didn't" shows the past, so the action stays **"go"**.

@@ -1,0 +1,824 @@
+{
+ "id": "2-2",
+ "chapter": 2,
+ "title": "Know, have, want",
+ "titleMr": "माहीत असणं, असणं, हवं असणं",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "kitchen",
+  "lead": "मला कळतंय, मला आठवतंय, मला हवंय: in Marathi, these sound like things that are going on right now. English doesn’t treat them as actions at all, so they never take “-ing”.",
+  "hook": {
+   "mr": "मला त्याचं नाव आठवत नाहीये.",
+   "options": [
+    "I don’t remember his name.",
+    "I’m not remembering his name."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मला",
+     "त्याचं नाव",
+     "आठवत नाहीये"
+    ],
+    "en": [
+     "I",
+     "don’t remember",
+     "his name"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "“आठवत नाहीये” ऐकलं, की आत्ता काहीतरी चालू आहे असं वाटतं. इंग्रजीत आठवणं ही कृती नाही, ती **मनाची अवस्था** आहे. म्हणून आत्तासाठीही साधंच रूप: **“I don’t remember”**."
+  },
+  "can": [
+   {
+    "idea": "mind",
+    "mark": "understand",
+    "en": "Know, want, understand: no “-ing”",
+    "mr": "मनातल्या गोष्टी: “-ing” नको"
+   },
+   {
+    "idea": "have",
+    "mark": "have",
+    "en": "“Have”: when you own it, no “-ing”",
+    "mr": "“असणं” साठी “have”: “-ing” नको"
+   }
+  ],
+  "build": {
+   "en": "I have two tickets for Saturday, but I don’t know whether we have enough time.",
+   "mr": "माझ्याकडे शनिवारची दोन तिकिटं आहेत, पण आपल्याकडे पुरेसा वेळ आहे का, ते मला माहीत नाही."
+  }
+ },
+ "ideas": [
+  {
+   "id": "mind",
+   "menu": "In your mind",
+   "title": "Know, want, understand: no “-ing”",
+   "titleMr": "मनातल्या गोष्टी: “-ing” नको",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "I’m not knowing the answer.",
+     "right": "I don’t know the answer.",
+     "why": "Knowing isn’t an activity, so it’s **“don’t know”**.",
+     "mr": "मला उत्तर माहीत नाहीये."
+    },
+    {
+     "wrong": "She is wanting a glass of water.",
+     "right": "She wants a glass of water.",
+     "why": "“Want” keeps its **short form**, with an “s” after “she”.",
+     "mr": "तिला ग्लासभर पाणी हवंय."
+    },
+    {
+     "wrong": "I’m loving this song!",
+     "right": "I love this song!",
+     "why": "You’ll see “I’m loving it” in **advertisements and chats**. In careful English, it’s “I love”.",
+     "mr": "मला हे गाणं खूप आवडतंय!",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I understand.",
+     "mr": "मला समजतंय."
+    },
+    {
+     "en": "I understand why you want to wait.",
+     "add": "why you want to wait",
+     "note": "“Want” is in the mind too, so it’s **“you want”**.",
+     "mr": "तुला का थांबायचंय, ते मला समजतंय."
+    },
+    {
+     "en": "I understand why you want to wait, but I don’t know when they close.",
+     "add": "but I don’t know when they close",
+     "note": "“Know” stays **short**. And from lesson 3, **the plain order**: when they close.",
+     "mr": "तुला का थांबायचंय, ते मला समजतंय, पण ते कधी बंद करतात, ते मला माहीत नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Your friend explains a card game, and now it’s clear. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "OK, I’m understanding now.",
+       "reason": "Understanding is **in the mind**. It doesn’t take “-ing”."
+      },
+      {
+       "text": "OK, I’m understand now.",
+       "reason": "“I’m” can’t stand beside **“understand”**. “I understand” is enough."
+      },
+      {
+       "text": "OK, I understand now.",
+       "reason": "“Now” is fine, but “understand” still has **no “-ing”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तुला काय हवंय?",
+     "quoteMr": true,
+     "parts": [
+      "want",
+      "you",
+      "do",
+      "what"
+     ],
+     "accepted": [
+      "What do you want?"
+     ],
+     "reason": "“Want” stays **short**, so the question uses “do”, as in lesson 3."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I’m not believing this story.",
+     "accepted": [
+      "I don’t believe this story.",
+      "I do not believe this story."
+     ],
+     "reason": "“Believe” is **in the mind**: “I don’t believe”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला आत्ता तुझी मदत हवीये.",
+     "quoteMr": true,
+     "accepted": [
+      "I need your help now.",
+      "I need your help right now.",
+      "I need your help just now.",
+      "Right now, I need your help.",
+      "I want your help now.",
+      "I want your help right now."
+     ],
+     "reason": "हवीये is about this moment, but “need” still keeps its **short form**."
+    }
+   ],
+   "model": {
+    "mr": "मला समजतंय.",
+    "en": "I understand.",
+    "notice": "It’s happening now, but **“understand” stays as it is**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "समजतंय"
+     ],
+     "en": [
+      "I",
+      "understand"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "समजणं, माहीत असणं, हवं असणं, आठवणं: ह्या **करायच्या गोष्टी नाहीत, त्या मनात असतात**. मराठीत “समजतंय” म्हणता येतं. इंग्रजीत अशा शब्दांना “-ing” लागत नाही, **आत्ताची गोष्ट असली तरी**.",
+    "en": "You can’t stop and start understanding, the way you stop and start eating. So “know”, “understand”, “want”, “need”, “believe”, “remember” and “like” **keep their short form**, even for this very moment.",
+    "also": [
+     "“Think” can be both. An opinion: **“I think”** it’s good. An activity: wait, **“I’m thinking”**.",
+     "“Think” दोन्ही प्रकारे येतो. मत असेल तर **“I think”**. विचार करणं चालू असेल तर **“I’m thinking”**."
+    ]
+   },
+   "takeaway": [
+    "It’s in your mind, not in your hands? No “-ing”.",
+    "मनातली गोष्ट? “-ing” नको."
+   ]
+  },
+  {
+   "id": "have",
+   "menu": "“Have” for आहे",
+   "title": "“Have”: when you own it, no “-ing”",
+   "titleMr": "“असणं” साठी “have”: “-ing” नको",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I am having two brothers.",
+     "right": "I have two brothers.",
+     "why": "Brothers aren’t an activity. For **family**, it’s **“have”**.",
+     "mr": "मला दोन भाऊ आहेत."
+    },
+    {
+     "wrong": "Near me there is no pen.",
+     "right": "I don’t have a pen.",
+     "why": "माझ्याकडे isn’t “near me”. Start with **“I”**.",
+     "mr": "माझ्याकडे पेन नाहीये."
+    },
+    {
+     "wrong": "Are you having any questions?",
+     "right": "Do you have any questions?",
+     "why": "Even teachers and managers say this. Questions are **something you have**, not something you do.",
+     "mr": "तुमचे काही प्रश्न आहेत का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I have two tickets.",
+     "mr": "माझ्याकडे दोन तिकिटं आहेत."
+    },
+    {
+     "en": "I have two tickets for Saturday.",
+     "add": "for Saturday",
+     "note": "The new part goes after “tickets”. **“Have” doesn’t change**.",
+     "mr": "माझ्याकडे शनिवारची दोन तिकिटं आहेत."
+    },
+    {
+     "en": "I have two tickets for Saturday, but I don’t know whether we have enough time.",
+     "add": "but I don’t know whether we have enough time",
+     "note": "आपल्याकडे वेळ आहे is **“we have time”**. “Whether” does the work of का, as in lesson 3.",
+     "mr": "माझ्याकडे शनिवारची दोन तिकिटं आहेत, पण आपल्याकडे पुरेसा वेळ आहे का, ते मला माहीत नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You want to know whether your friend can lend you a charger. What do you ask?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Are you having a charger?",
+       "reason": "“Having” is for things you do, **like having lunch**."
+      },
+      {
+       "text": "Do you have a charger?",
+       "reason": "You’re asking about **something your friend owns**, so “do” and “have”."
+      },
+      {
+       "text": "Is a charger near you?",
+       "reason": "This asks **where a charger is**. तुझ्याकडे is “you have”."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आपल्याकडे फक्त दहा मिनिटं आहेत.",
+     "quoteMr": true,
+     "parts": [
+      "ten minutes",
+      "have",
+      "only",
+      "we"
+     ],
+     "accepted": [
+      "We have only ten minutes.",
+      "We only have ten minutes."
+     ],
+     "reason": "Time is **something you have**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We are having a problem with the printer every Monday.",
+     "accepted": [
+      "We have a problem with the printer every Monday.",
+      "Every Monday, we have a problem with the printer."
+     ],
+     "reason": "A problem is **something you have**, and “every Monday” is a habit too."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तिला एक मोठी बहीण आहे. ती दिल्लीत राहते.",
+     "quoteMr": true,
+     "accepted": [
+      "She has an older sister. She lives in Delhi.",
+      "She has an older sister. She lives in New Delhi.",
+      "She has an elder sister. She lives in Delhi.",
+      "She has an elder sister. She lives in New Delhi.",
+      "She has an older sister, and she lives in Delhi.",
+      "She has an older sister, and she lives in New Delhi.",
+      "She has an elder sister, and she lives in Delhi.",
+      "She has an elder sister, and she lives in New Delhi.",
+      "She has an older sister who lives in Delhi.",
+      "She has an older sister who lives in New Delhi.",
+      "She has an elder sister who lives in Delhi.",
+      "She has an elder sister who lives in New Delhi.",
+      "She has a big sister. She lives in Delhi.",
+      "She has a big sister. She lives in New Delhi.",
+      "She has a big sister who lives in Delhi.",
+      "She has a big sister who lives in New Delhi."
+     ],
+     "reason": "Family: **“has”**, because it’s “she”. The second fact is a habit: **“lives”**."
+    }
+   ],
+   "model": {
+    "mr": "माझ्याकडे दोन तिकिटं आहेत.",
+    "en": "I have two tickets.",
+    "notice": "In Marathi, the tickets are “near you”. In English, **you have them**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "माझ्याकडे",
+      "दोन तिकिटं",
+      "आहेत"
+     ],
+     "en": [
+      "I",
+      "have",
+      "two tickets"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत “माझ्याकडे आहेत”, म्हणजे वाक्य तिकिटांबद्दल असतं. इंग्रजीत वाक्य **माझ्यापासून सुरू होतं**: “I have”. ही मालकी आहे, कृती नाही, म्हणून **“I’m having two tickets” होत नाही**.",
+    "en": "Use **“have”** for things you own, people in your family, time, and problems: I have two sisters, we have ten minutes. “Having” is only for **things you do**: having lunch, having a good time."
+   },
+   "takeaway": [
+    "You own it? “Have”. You’re doing it? “Having” is fine.",
+    "मालकी? “have”. कृती? “having” चालेल: having lunch."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: a pinch of salt",
+  "title": "A pinch of salt",
+  "art": "cake",
+  "lead": "Tanvi is in Bengaluru, and her grandmother’s dal is on a video call.",
+  "story": [
+   "Tanvi lives alone in Bengaluru now, and tonight she wants her grandmother’s dal. She has a cooker, a phone and a lot of confidence. She calls home.",
+   "“How much salt do I need?” she asks.",
+   "“Enough,” says Aaji.",
+   "“How much is enough, Aaji?”",
+   "“When you taste it, you know.”",
+   "Tanvi writes this down. “And how long does it take?”",
+   "“It takes as long as it takes,” says Aaji. “I’m watching my serial. Do you have any other questions?”",
+   "Tanvi has eleven, but she doesn’t want to disturb the serial. She guesses the salt, and she guesses the time. An hour later, she takes a photo and sends it to the family group. “I have no words,” her father writes. Her mother sends a heart. Aaji looks at the photo for a long time.",
+   "“It looks lovely, dear,” she replies. “I don’t recognise it, but it looks lovely. What is it?”"
+  ],
+  "gloss": [
+   [
+    "a pinch of salt",
+    "चिमूटभर मीठ"
+   ],
+   [
+    "a lot of confidence",
+    "भरपूर आत्मविश्वास"
+   ],
+   [
+    "It takes as long as it takes",
+    "जेवढा वेळ लागतो, तेवढा लागतो"
+   ],
+   [
+    "disturb the serial",
+    "सीरियलमध्ये व्यत्यय आणणं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why does Tanvi stop asking questions?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She understands everything about the dal now.",
+      "reason": "She **guesses** the salt and the time, so she doesn’t."
+     },
+     {
+      "text": "She doesn’t want to disturb Aaji’s serial.",
+      "reason": "She still **has eleven questions**. She’s being polite."
+     },
+     {
+      "text": "She has no more questions.",
+      "reason": "The story says that she **has eleven**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Aaji says, “I’m watching my serial.” Why not “I watch my serial”?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "“Watch” is a word of the mind.",
+      "reason": "It isn’t. Watching is something **you do**."
+     },
+     {
+      "text": "She does it every evening.",
+      "reason": "Perhaps she does, but that would be **“I watch”**."
+     },
+     {
+      "text": "She’s doing it at that moment.",
+      "reason": "Watching is **an activity**, and it’s going on **now**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does Aaji really think about the dal in the photo?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It doesn’t look like dal at all.",
+      "reason": "She says it looks lovely, but she asks **“What is it?”**"
+     },
+     {
+      "text": "It looks better than her own.",
+      "reason": "She **doesn’t recognise it**, which isn’t praise."
+     },
+     {
+      "text": "It needs more salt.",
+      "reason": "You can’t see salt in **a photo**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "आजी आधी कौतुक करते: “It looks lovely, dear.” आणि मग विचारते, **“What is it?”** म्हणजे तिला ती डाळ आहे, हेच ओळखता आलं नाही! **आधी गोड बोलून शेवटी खरं सांगितलं**, की विनोद जास्त रंगतो."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "a pinch of salt",
+    "mr": "चिमूटभर मीठ",
+    "pair": "चिमूटभर is one word. English measures it: a pinch of salt, a spoonful of sugar.",
+    "place": "the lesson",
+    "seen": "A pinch of salt",
+    "example": "Add a pinch of salt at the end."
+   },
+   {
+    "en": "live alone",
+    "mr": "एकटं राहणं",
+    "pair": "“Alone” says that nobody else is there. “Lonely” says that you’re sad about it.",
+    "place": "the lesson",
+    "seen": "lives alone",
+    "example": "He lives alone, but he isn’t lonely."
+   },
+   {
+    "en": "write something down",
+    "mr": "लिहून ठेवणं",
+    "pair": "ठेवणं is “keep” in Marathi. In English, the small word is “down”.",
+    "place": "the lesson",
+    "seen": "writes this down",
+    "example": "Let me write down your number."
+   },
+   {
+    "en": "have a question",
+    "mr": "प्रश्न असणं",
+    "pair": "In Marathi, a question “is” yours: माझा प्रश्न आहे. In English, you have it.",
+    "place": "the lesson",
+    "seen": "have any other questions",
+    "example": "I have a question about the fees."
+   },
+   {
+    "en": "take a photo",
+    "mr": "फोटो काढणं",
+    "pair": "In Marathi, you काढणं a photo and a drawing. In English, you take a photo but draw a picture.",
+    "place": "the lesson",
+    "seen": "takes a photo",
+    "example": "Could you take a photo of us?"
+   },
+   {
+    "en": "for a long time",
+    "mr": "बराच वेळ",
+    "pair": "बराच वेळ needs no extra word. In English, the time starts with “for”.",
+    "place": "the lesson",
+    "seen": "for a long time",
+    "example": "We talked for a long time."
+   },
+   {
+    "en": "have no words",
+    "mr": "शब्द नसणं",
+    "pair": "माझ्याकडे शब्द नाहीत becomes “I have no words”. It can mean very happy, or very shocked.",
+    "place": "the lesson",
+    "seen": "I have no words",
+    "example": "I have no words. Thank you."
+   },
+   {
+    "en": "send a message to the group",
+    "mr": "ग्रुपवर पाठवणं",
+    "pair": "-वर is usually “on”. Here, English says “to”: you send it to the group.",
+    "place": "the lesson",
+    "seen": "sends it to the family group",
+    "example": "Please send the photos to the group."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "Which sentence is correct?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Could you take a photo of my grandmother?",
+      "reason": "फोटो काढणं is **“take a photo”**."
+     },
+     {
+      "text": "Could you draw a photo of my grandmother?",
+      "reason": "You draw **a picture**, by hand."
+     },
+     {
+      "text": "Could you remove a photo of my grandmother?",
+      "reason": "“Remove” is काढणं, but in the sense of **taking something away**."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "थांब, मी पत्ता लिहून घेतो.",
+    "quoteMr": true,
+    "accepted": [
+     "Wait, I’ll write down the address.",
+     "Wait, let me write down the address.",
+     "Wait, I’ll write the address down.",
+     "Wait, let me write the address down.",
+     "Wait, I’m writing down the address.",
+     "Hold on, I’ll write down the address.",
+     "Hold on, let me write down the address.",
+     "One moment, I’ll write down the address.",
+     "One moment, let me write down the address.",
+     "Just a moment, I’ll write down the address.",
+     "Just a moment, let me write down the address."
+    ],
+    "reason": "लिहून घेणं is **“write down”**. “Write the address down” is correct too."
+   },
+   {
+    "id": "w3",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "माझा एक छोटा प्रश्न आहे.",
+    "quoteMr": true,
+    "parts": [
+     "question",
+     "have",
+     "I",
+     "a small"
+    ],
+    "accepted": [
+     "I have a small question."
+    ],
+    "reason": "In English, **you have** a question."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Two things about right now",
+  "art": "bubble",
+  "lead": "Say what’s in your mind today. These are the sentences that people most often want to get exactly right.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write one sentence about something you understand, want or need this week. Then write one about something you have, or don’t have.",
+    "model": [
+     "I understand the theory, but I don’t know how to use it in the project.",
+     "I have three assignments and one weekend."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write one sentence about something you understand, want or need this week. Then write one about something you have, or don’t have.",
+    "model": [
+     "I know what the client wants, but I need two more days.",
+     "We have a good plan. We don’t have a printer that works."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "मनातली गोष्ट: “-ing” नको.",
+    "Something in your mind: “I know”, “I want”, “I need”, with no “-ing”."
+   ],
+   [
+    "असलेली गोष्ट: “I have”.",
+    "Something you have: “I have” or “I don’t have”."
+   ]
+  ],
+  "checks": [
+   "“Know”, “want”, “need” and “understand” have no “-ing”.",
+   "“Have” is there for things, people, time and problems.",
+   "Neither sentence starts with “Near me”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’m not understanding the last question.",
+   "accepted": [
+    "I don’t understand the last question.",
+    "I do not understand the last question."
+   ],
+   "reason": "“Understand” is **in the mind**, so it’s **“I don’t understand”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You’re at a meeting, and you want to ask something. What do you say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I have a question about the dates.",
+     "reason": "A question is **something you have**."
+    },
+    {
+     "text": "My one question is there about the dates.",
+     "reason": "This is माझा एक प्रश्न आहे, word for word. Start with **“I have”**."
+    },
+    {
+     "text": "I’m having a question about the dates.",
+     "reason": "“Having” is for **things you do**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला त्याचं नाव माहीत आहे, पण त्याचा नंबर माझ्याकडे नाही.",
+   "quoteMr": true,
+   "accepted": [
+    "I know his name, but I don’t have his number.",
+    "I know his name, but I don’t have his phone number.",
+    "I know his name but I do not have his number.",
+    "I know his name but I do not have his phone number.",
+    "I know his name, but I haven’t got his number.",
+    "I know his name, but I haven’t got his phone number."
+   ],
+   "reason": "माहीत आहे: **“know”**. माझ्याकडे नाही: **“don’t have”**. Neither takes “-ing”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She work from home, but today she’s at the office.",
+   "accepted": [
+    "She works from home, but today she’s at the office."
+   ],
+   "reason": "From lesson 5: a habit and one person, so **“works”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तिला मराठी येते का, माहीत नाही.",
+   "quoteMr": true,
+   "parts": [
+    "Marathi",
+    "she",
+    "speaks",
+    "I don’t know",
+    "whether"
+   ],
+   "accepted": [
+    "I don’t know whether she speaks Marathi."
+   ],
+   "reason": "From lesson 3: का becomes **“whether”**, and then comes the plain order."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "mind",
+    "ask": "Say मला समजतंय and मला आठवत नाहीये in English. Why is there no “-ing”?",
+    "answer": "I understand. I don’t remember. They’re in the mind, and they aren’t things you do.",
+    "mr": "मनातली गोष्ट ही कृती नाही."
+   },
+   {
+    "id": "r2",
+    "idea": "have",
+    "ask": "माझ्याकडे वेळ नाहीये. How does the English sentence begin?",
+    "answer": "With “I”: I don’t have time. Not “near me”.",
+    "mr": "“माझ्याकडे” म्हणजे “I have”."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say फोटो काढणं, लिहून ठेवणं and बराच वेळ? Use each in a sentence of your own.",
+    "answer": "Take a photo, write something down and for a long time. For example: “I looked at the board for a long time. Then I took a photo and wrote nothing down.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I’m not liking this colour.",
+    "accepted": [
+     "I don’t like this colour.",
+     "I do not like this colour."
+    ],
+    "reason": "“Like” is **in the mind**: “I don’t like”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तुझ्याकडे छत्री आहे का?",
+    "quoteMr": true,
+    "accepted": [
+     "Do you have an umbrella?",
+     "Have you got an umbrella?"
+    ],
+    "reason": "तुझ्याकडे आहे का is **“do you have”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your cousin is at a wedding and sounds happy. What does she say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "I’m have a great time!",
+      "reason": "After “I’m”, it’s **“having”**."
+     },
+     {
+      "text": "I’m having a great time!",
+      "reason": "Enjoying a wedding is **something you do**, so “having” is right here."
+     },
+     {
+      "text": "I have a great time!",
+      "reason": "For **this evening**, use “I’m having”."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला आत्ता कॉफी नकोय.",
+    "quoteMr": true,
+    "accepted": [
+     "I don’t want coffee now.",
+     "I don’t want coffee right now.",
+     "I don’t want coffee just now.",
+     "I don’t want coffee at the moment.",
+     "I don’t want any coffee now.",
+     "I don’t want any coffee right now.",
+     "I don’t want any coffee just now.",
+     "I don’t want any coffee at the moment.",
+     "I don’t want a coffee now.",
+     "I don’t want a coffee right now.",
+     "I don’t want a coffee just now.",
+     "I don’t want a coffee at the moment.",
+     "I don’t want coffee just yet.",
+     "I don’t want any coffee just yet."
+    ],
+    "reason": "नकोय is about now, but **“want” stays short**."
+   }
+  ]
+ }
+}

@@ -1,0 +1,854 @@
+{
+ "id": "2-4",
+ "chapter": 2,
+ "title": "Since and for",
+ "titleMr": "पासून आणि इतका वेळ",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "lane",
+  "lead": "Even confident speakers say “I am living here since three years”. It’s word for word from Marathi, where one -पासून does all the work. English divides that work in two.",
+  "hook": {
+   "mr": "ती सकाळपासून वाट बघतेय.",
+   "options": [
+    "She’s been waiting since morning.",
+    "She’s waiting since morning."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "ती",
+     "सकाळपासून",
+     "वाट बघतेय"
+    ],
+    "en": [
+     "She’s",
+     "been waiting",
+     "since morning"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "मराठीत “वाट बघतेय” हे आत्तासाठी आणि सकाळपासून दोन्हीला चालतं. इंग्रजीत गोष्ट **आधी सुरू होऊन अजून चालू** असेल, तर एक शब्द जास्त लागतो: **“been”**."
+  },
+  "can": [
+   {
+    "idea": "still",
+    "mark": "have been living",
+    "en": "Started before, still going on",
+    "mr": "आधी सुरू झालं, अजून चालू"
+   },
+   {
+    "idea": "sincefor",
+    "mark": "since",
+    "en": "“Since” a point, “for” a length",
+    "mr": "“since” सुरुवात, “for” कालावधी"
+   }
+  ],
+  "build": {
+   "en": "I have known Meera since school, and we have been friends for fifteen years, but she still doesn’t remember my birthday.",
+   "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही."
+  }
+ },
+ "ideas": [
+  {
+   "id": "still",
+   "menu": "Still going on",
+   "title": "Started before, still going on",
+   "titleMr": "आधी सुरू झालं, अजून चालू",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "I am working here for two years.",
+     "right": "I have been working here for two years.",
+     "why": "It started two years ago, so **“am” isn’t enough**.",
+     "mr": "मी दोन वर्षांपासून इथे काम करतोय."
+    },
+    {
+     "wrong": "She has been learn the violin since May.",
+     "right": "She has been learning the violin since May.",
+     "why": "After “has been”, the action takes **“-ing”**.",
+     "mr": "ती मे महिन्यापासून व्हायोलिन शिकतेय."
+    },
+    {
+     "wrong": "How long are you waiting?",
+     "right": "How long have you been waiting?",
+     "why": "किती वेळापासून asks about **the whole time until now**: “have you been”.",
+     "mr": "तू किती वेळापासून थांबलायस?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We have been living in Pune for three years.",
+     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय."
+    },
+    {
+     "en": "We have been living in Pune for three years, but we still get lost.",
+     "add": "but we still get lost",
+     "note": "“Get lost” is a habit, so it keeps the **short form**.",
+     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण अजूनही रस्ता चुकतो."
+    },
+    {
+     "en": "We have been living in Pune for three years, but we still get lost in the old city.",
+     "add": "in the old city",
+     "note": "The place comes **after the action**, as in lesson 1.",
+     "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण जुन्या शहरात अजूनही रस्ता चुकतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "The bus is late, and you arrived an hour ago. What do you tell your friend?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’ve been waiting for an hour.",
+       "reason": "You **started an hour ago**, and you’re **still waiting**."
+      },
+      {
+       "text": "I waited for an hour.",
+       "reason": "This says that the waiting **is over**."
+      },
+      {
+       "text": "I’m waiting for an hour.",
+       "reason": "This doesn’t cover **the time before now**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तो दोन तासांपासून फोनवर बोलतोय.",
+     "quoteMr": true,
+     "parts": [
+      "on the phone",
+      "for two hours",
+      "he",
+      "has been talking"
+     ],
+     "accepted": [
+      "He has been talking on the phone for two hours.",
+      "He has been talking for two hours on the phone.",
+      "For two hours, he has been talking on the phone."
+     ],
+     "reason": "He began two hours ago and **hasn’t stopped**: “has been talking”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "They are building this bridge for ten years.",
+     "accepted": [
+      "They have been building this bridge for ten years.",
+      "They’ve been building this bridge for ten years.",
+      "This bridge has been under construction for ten years."
+     ],
+     "reason": "Ten years ago until now: **“have been building”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी सहा महिन्यांपासून जर्मन शिकतोय, आणि मला मजा येतेय.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ve been learning German for six months, and I’m enjoying it.",
+      "I’ve been learning German for six months, and it’s fun.",
+      "I’ve been learning German for six months, and I’m having fun.",
+      "I’ve been learning German for six months, and I love it.",
+      "I’ve been learning German for six months, and I like it.",
+      "I’ve been learning German for 6 months, and I’m enjoying it.",
+      "I’ve been learning German for 6 months, and it’s fun.",
+      "I’ve been learning German for 6 months, and I’m having fun.",
+      "I’ve been learning German for 6 months, and I love it.",
+      "I’ve been learning German for 6 months, and I like it.",
+      "I’ve been studying German for six months, and I’m enjoying it.",
+      "I’ve been studying German for six months, and it’s fun.",
+      "I’ve been studying German for six months, and I’m having fun.",
+      "I’ve been studying German for 6 months, and I’m enjoying it.",
+      "I’ve been studying German for 6 months, and it’s fun.",
+      "I’ve been studying German for 6 months, and I’m having fun."
+     ],
+     "reason": "Six months until now: **“have been learning”**. The fun is now: “I’m enjoying it”."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही तीन वर्षांपासून पुण्यात राहतोय.",
+    "en": "We have been living in Pune for three years.",
+    "notice": "It **started three years ago**, and it’s **still true**. So “have been”, and then “-ing”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "तीन वर्षांपासून",
+      "पुण्यात",
+      "राहतोय"
+     ],
+     "en": [
+      "We",
+      "have been living",
+      "in Pune",
+      "for three years"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“राहतोय” एकटं असेल, तर “are living”. पण “तीन वर्षांपासून” आलं, की इंग्रजीत **भूतकाळ आणि वर्तमान दोन्ही जोडावे लागतात**: have been living. मराठीत हे काम **-पासून एकटाच करतो**.",
+    "en": "Something began in the past and hasn’t stopped: use **“have been”** or “has been” with **“-ing”**. “Are living” is only about now, and “lived” says that it’s over. “Have been living” covers **the whole time**."
+   },
+   "takeaway": [
+    "Started before and still going on? Have been doing.",
+    "आधी सुरू, अजून चालू? have been doing."
+   ]
+  },
+  {
+   "id": "sincefor",
+   "menu": "“Since” or “for”",
+   "title": "“Since” a point, “for” a length",
+   "titleMr": "“since” सुरुवात, “for” कालावधी",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "I’ve been here since two hours.",
+     "right": "I’ve been here for two hours.",
+     "why": "Two hours is **a length**, so **“for”**.",
+     "mr": "मी दोन तासांपासून इथे आहे."
+    },
+    {
+     "wrong": "She has been ill for Monday.",
+     "right": "She has been ill since Monday.",
+     "why": "Monday is **when it began**, so **“since”**.",
+     "mr": "ती सोमवारपासून आजारी आहे."
+    },
+    {
+     "wrong": "I am knowing him from childhood.",
+     "right": "I’ve known him since childhood.",
+     "why": "From -पासून, many people say “from”. For a start that reaches now, English says **“since”**.",
+     "mr": "मी त्याला लहानपणापासून ओळखतो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I have known Meera since school.",
+     "mr": "मी मीराला शाळेपासून ओळखतो."
+    },
+    {
+     "en": "I have known Meera since school, and we have been friends for fifteen years.",
+     "add": "and we have been friends for fifteen years",
+     "note": "School is **a point**. Fifteen years is **a length**.",
+     "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत."
+    },
+    {
+     "en": "I have known Meera since school, and we have been friends for fifteen years, but she still doesn’t remember my birthday.",
+     "add": "but she still doesn’t remember my birthday",
+     "note": "“Remember” is in the mind, so **no “-ing”**, as in lesson 6.",
+     "mr": "मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You joined your company in January. What do you write?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’ve been here since January.",
+       "reason": "January is **the point where it began**."
+      },
+      {
+       "text": "I’ve been here for January.",
+       "reason": "“For” needs **a length**: for six months."
+      },
+      {
+       "text": "I’ve been here from January.",
+       "reason": "For something still going on, it’s **“since”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी २०१९ पासून हाच फोन वापरतोय.",
+     "quoteMr": true,
+     "parts": [
+      "the same phone",
+      "I",
+      "have been using",
+      "since 2019"
+     ],
+     "accepted": [
+      "I have been using the same phone since 2019.",
+      "Since 2019, I have been using the same phone."
+     ],
+     "reason": "2019 is **a point**: “since”. And you still use it: “have been using”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We haven’t met since five years.",
+     "accepted": [
+      "We haven’t met for five years.",
+      "We have not met for five years.",
+      "We haven’t met in five years."
+     ],
+     "reason": "Five years is **a length**, so **“for”**. You’ll hear “in five years” too."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आजी चाळीस वर्षांपासून या घरात राहतेय.",
+     "quoteMr": true,
+     "accepted": [
+      "Grandmother has been living in this house for forty years.",
+      "Grandmother has been living in this house for 40 years.",
+      "Grandmother has lived in this house for forty years.",
+      "Grandmother has lived in this house for 40 years.",
+      "Grandma has been living in this house for forty years.",
+      "Grandma has been living in this house for 40 years.",
+      "Grandma has lived in this house for forty years.",
+      "Grandma has lived in this house for 40 years.",
+      "My grandmother has been living in this house for forty years.",
+      "My grandmother has been living in this house for 40 years.",
+      "My grandmother has lived in this house for forty years.",
+      "My grandmother has lived in this house for 40 years.",
+      "My grandma has been living in this house for forty years.",
+      "My grandma has been living in this house for 40 years.",
+      "My grandma has lived in this house for forty years.",
+      "My grandma has lived in this house for 40 years.",
+      "Aaji has been living in this house for forty years.",
+      "Aaji has been living in this house for 40 years.",
+      "Aaji has lived in this house for forty years.",
+      "Aaji has lived in this house for 40 years.",
+      "Granny has been living in this house for forty years.",
+      "Granny has been living in this house for 40 years.",
+      "Granny has lived in this house for forty years.",
+      "Granny has lived in this house for 40 years.",
+      "Our grandmother has been living in this house for forty years.",
+      "Our grandmother has been living in this house for 40 years.",
+      "Our grandmother has lived in this house for forty years.",
+      "Our grandmother has lived in this house for 40 years."
+     ],
+     "reason": "Forty years is **a length**: “for”. And she still lives there: **“has been living”** or “has lived”."
+    }
+   ],
+   "model": {
+    "mr": "मी मीराला शाळेपासून ओळखतो.",
+    "en": "I have known Meera since school.",
+    "notice": "School is **when it began**, so **“since”**. “Know” takes no “-ing”, so it’s “have known”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "मीराला",
+      "शाळेपासून",
+      "ओळखतो"
+     ],
+     "en": [
+      "I",
+      "have known",
+      "Meera",
+      "since school"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "-पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. सुरुवात सांगितली, तर “since”: since Monday, since school. कालावधी सांगितला, तर “for”: for two days, for ten years.",
+    "en": "Ask yourself: is it **a point or a length**? A point on the calendar takes **“since”**: since 2019, since Monday, since I was ten. A length of time takes **“for”**: for a week, for ages."
+   },
+   "takeaway": [
+    "Since Monday. For two days.",
+    "सोमवारपासून: since. दोन दिवसांपासून: for."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the new neighbour",
+  "title": "The new neighbour",
+  "art": "cake",
+  "lead": "Everyone in the lane has been there for a long time. Some of them mention it.",
+  "story": [
+   "Neha moved into the old lane in March. On her first evening, she met Mr Joshi, who was watering his plants. “New?” he asked. “Yes,” said Neha. “And you? How long have you been living here?”",
+   "“Since 1974,” said Mr Joshi, and he stood a little straighter. “I’ve been watering this tree since it was this small.” He held up one finger.",
+   "Neha was impressed. She told Mrs Patil about it the next morning. “1974?” said Mrs Patil. “We’ve been here since 1971. He’s new.”",
+   "For the next month, Neha heard about it from everyone. The milkman had been coming since 1980. The tailor had been cutting trousers in the same shop for thirty-five years, and his scissors were older than Neha.",
+   "In June, a young couple moved into the flat upstairs. They had two suitcases and one plant, and they looked a little lost. “Have you been living here long?” the woman asked.",
+   "Neha looked at the lane. She thought about Mr Joshi, Mrs Patil and the scissors. She stood a little straighter. “Since March,” she said."
+  ],
+  "gloss": [
+   [
+    "moved into the old lane",
+    "जुन्या गल्लीत रहायला आली"
+   ],
+   [
+    "He held up one finger",
+    "त्याने एक बोट वर केलं"
+   ],
+   [
+    "Neha was impressed",
+    "नेहावर छाप पडली"
+   ],
+   [
+    "they looked a little lost",
+    "ते थोडे गोंधळलेले दिसत होते"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why does Mrs Patil call Mr Joshi “new”?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "He waters the plants every evening.",
+      "reason": "That’s true, but it **isn’t the reason**."
+     },
+     {
+      "text": "He moved in with Neha in March.",
+      "reason": "**Neha** moved in in March. He came in 1974."
+     },
+     {
+      "text": "She came to the lane before him.",
+      "reason": "She has been there **since 1971**. He came **three years later**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Which one is a length of time?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "thirty-five years",
+      "reason": "How long? **For thirty-five years**."
+     },
+     {
+      "text": "1980",
+      "reason": "That’s **a point**: since 1980."
+     },
+     {
+      "text": "March",
+      "reason": "That’s **a point** too: since March."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why does Neha stand “a little straighter” at the end?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "She feels like one of the old neighbours.",
+      "reason": "She does **just what Mr Joshi did**, after only three months."
+     },
+     {
+      "text": "She has lived there for many years.",
+      "reason": "She came in March, and **now it’s June**."
+     },
+     {
+      "text": "She is taller than the young woman.",
+      "reason": "The story **doesn’t compare** them."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "श्री. जोशी “Since 1974” म्हणताना ताठ उभे राहतात. शेवटी नेहाही **तसंच करते, पण म्हणते, “Since March”**! फक्त तीन महिने झालेत. वाक्य तेच, अभिमान तोच, **फक्त आकडा छोटा**. त्यातच गंमत आहे."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "move into a flat",
+    "mr": "फ्लॅटमध्ये रहायला जाणं",
+    "pair": "रहायला जाणं is “move into”. You “move out of” the old one.",
+    "place": "the lesson",
+    "seen": "moved into the flat",
+    "example": "They moved into a bigger flat."
+   },
+   {
+    "en": "water the plants",
+    "mr": "झाडांना पाणी घालणं",
+    "pair": "In English, “water” can be the action too: you water the plants.",
+    "place": "the lesson",
+    "seen": "watering his plants",
+    "example": "Could you water the plants while I’m away?"
+   },
+   {
+    "en": "the next morning",
+    "mr": "दुसऱ्या दिवशी सकाळी",
+    "pair": "दुसरा is “second”, but for time English says “next”.",
+    "place": "the lesson",
+    "seen": "the next morning",
+    "example": "We left the next morning."
+   },
+   {
+    "en": "hear about something",
+    "mr": "-बद्दल ऐकणं, कळणं",
+    "pair": "मला कळलं often becomes “I heard about it”.",
+    "place": "the lesson",
+    "seen": "heard about it",
+    "example": "I heard about your new job."
+   },
+   {
+    "en": "hold up a finger",
+    "mr": "बोट वर करणं",
+    "pair": "“Hold up” means to raise something and keep it there, so that people can see.",
+    "place": "the lesson",
+    "seen": "held up one finger",
+    "example": "She held up her ticket."
+   },
+   {
+    "en": "look lost",
+    "mr": "गोंधळलेला दिसणं",
+    "pair": "दिसतो is “looks”, with no “is”: he looks lost.",
+    "place": "the lesson",
+    "seen": "they looked a little lost",
+    "example": "You look tired."
+   },
+   {
+    "en": "older than",
+    "mr": "पेक्षा जुना, मोठा",
+    "pair": "-पेक्षा is “than”. It comes after “older”, not before.",
+    "place": "the lesson",
+    "seen": "older than Neha",
+    "example": "This house is older than my father."
+   },
+   {
+    "en": "be impressed",
+    "mr": "छाप पडणं, कौतुक वाटणं",
+    "pair": "In Marathi, a छाप falls on you. In English, you are impressed.",
+    "place": "the lesson",
+    "seen": "Neha was impressed",
+    "example": "The whole team was impressed."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "ती खूप थकलेली दिसतेय.",
+    "quoteMr": true,
+    "accepted": [
+     "She looks very tired.",
+     "She looks really tired.",
+     "She looks so tired.",
+     "She’s looking very tired.",
+     "She’s looking really tired.",
+     "She’s looking so tired."
+    ],
+    "reason": "दिसणं is **“look”**. “She looks tired” is the most common, even for now."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You’re going on holiday, and your plants need water. What do you ask your neighbour?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Could you water my plants?",
+      "reason": "“Water” is **the action** here."
+     },
+     {
+      "text": "Could you put water my plants?",
+      "reason": "This needs **“water” alone**, or “give my plants some water”."
+     },
+     {
+      "text": "Could you pour my plants?",
+      "reason": "You pour **water**, not plants."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "आम्ही दुसऱ्या दिवशी सकाळी निघालो.",
+    "quoteMr": true,
+    "parts": [
+     "left",
+     "we",
+     "the next",
+     "morning"
+    ],
+    "accepted": [
+     "We left the next morning.",
+     "The next morning, we left."
+    ],
+    "reason": "दुसऱ्या दिवशी is **“the next”** day."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "How long have you been doing it?",
+  "art": "flag",
+  "lead": "People ask this at interviews, at weddings and in the lift. Have two good answers ready.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write one sentence with “since” and one with “for”: about a place, a hobby or a friend. Both things are still true today.",
+    "model": [
+     "I’ve been playing the tabla since I was eight, and my neighbours have been very patient.",
+     "I’ve known my best friend for eleven years."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write one sentence with “since” and one with “for”: about a job, a skill or a colleague. Both things are still true today.",
+    "model": [
+     "I’ve been working with this team since August.",
+     "I’ve been trying to clear my inbox for three weeks."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "अजून चालू आहे ना? have been + -ing.",
+    "Is it still going on? “I’ve been” and “-ing”."
+   ],
+   [
+    "सुरुवात: since. कालावधी: for.",
+    "A starting point takes “since”. A length takes “for”."
+   ]
+  ],
+  "checks": [
+   "Both sentences have “have” or “has”.",
+   "“Since” is followed by a point: a day, a year or an event.",
+   "“For” is followed by a length: days, months or years."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She is teaching here since 2015.",
+   "accepted": [
+    "She has been teaching here since 2015.",
+    "She’s been teaching here since 2015.",
+    "She has taught here since 2015."
+   ],
+   "reason": "She started in 2015 and **still teaches**: “has been teaching”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "How long is one semester? You began in July, and now it’s September. What do you say?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "I’m studying here for two months.",
+     "reason": "This doesn’t cover **the time from July until now**."
+    },
+    {
+     "text": "I’ve been studying here since two months.",
+     "reason": "“Since” needs **a point**: since July."
+    },
+    {
+     "text": "I’ve been studying here for two months.",
+     "reason": "Two months is **a length**, and you’re still there."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "पाऊस सकाळपासून पडतोय.",
+   "quoteMr": true,
+   "accepted": [
+    "It’s been raining since this morning.",
+    "It’s been raining since morning.",
+    "It’s been raining since the morning.",
+    "It has been raining since this morning.",
+    "It has been raining since morning.",
+    "It has been raining since the morning.",
+    "It has rained since this morning.",
+    "It has rained since morning.",
+    "It’s been raining all morning."
+   ],
+   "reason": "It started in the morning and **hasn’t stopped**. And from lesson 2, the sentence starts with **“it”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I have finished the book last night.",
+   "accepted": [
+    "I finished the book last night.",
+    "Last night, I finished the book."
+   ],
+   "reason": "From lesson 7: “last night” is **finished**, so no “have”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तिच्याकडे माझी चावी आहे.",
+   "quoteMr": true,
+   "parts": [
+    "my",
+    "has",
+    "she",
+    "key"
+   ],
+   "accepted": [
+    "She has my key."
+   ],
+   "reason": "From lesson 6: तिच्याकडे आहे is **“she has”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "still",
+    "ask": "आम्ही तीन वर्षांपासून पुण्यात राहतोय. Which small English word is missing in “We have living in Pune”?",
+    "answer": "“Been”: We have been living in Pune for three years.",
+    "mr": "आधी सुरू, अजून चालू: have been living."
+   },
+   {
+    "id": "r2",
+    "idea": "sincefor",
+    "ask": "When does -पासून become “since”, and when does it become “for”?",
+    "answer": "“Since” for a starting point: since Monday. “For” for a length: for two days.",
+    "mr": "सोमवारपासून: since. दोन दिवसांपासून: for."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say झाडांना पाणी घालणं, दुसऱ्या दिवशी सकाळी and रहायला जाणं? Use each in a sentence of your own.",
+    "answer": "Water the plants, the next morning and move into. For example: “We moved into the flat at night. The next morning, my mother was already watering the plants.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "How long do you know him?",
+    "accepted": [
+     "How long have you known him?"
+    ],
+    "reason": "From the past until now: **“have you known”**. “Know” takes no “-ing”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी गेल्या आठवड्यापासून आजारी आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "I’ve been ill since last week.",
+     "I’ve been sick since last week.",
+     "I’ve been unwell since last week."
+    ],
+    "reason": "Last week is **the point where it began**: “since”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your friend is on the phone and won’t stop. What do you tell the others?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He’s talking since an hour.",
+      "reason": "An hour is **a length**, and “is talking” doesn’t reach back."
+     },
+     {
+      "text": "He’s been talking for an hour.",
+      "reason": "He started an hour ago, and it’s **still going on**."
+     },
+     {
+      "text": "He talked for an hour.",
+      "reason": "This says that he **has stopped**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "आम्ही वर्षानुवर्षं इथेच जेवतो.",
+    "quoteMr": true,
+    "parts": [
+     "for years",
+     "we’ve",
+     "here",
+     "been eating"
+    ],
+    "accepted": [
+     "We’ve been eating here for years."
+    ],
+    "reason": "वर्षानुवर्षं is **a length**: “for years”."
+   }
+  ]
+ }
+}

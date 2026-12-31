@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import { mark } from '../js/marking.js';
 
 // Good English that a learner could fairly give, and wrong answers that must stay wrong.
@@ -54,6 +54,9 @@ const fair = {
     q10: [['When you leave, let me know.', 'Please let me know when you leave.', 'Let me know as soon as you leave.', 'Let me know once you’ve left.', 'Tell me when you leave.'], ['Let me know when you will leave.', 'Let know me when you leave.', 'Leave and me let know.']],
   },
 };
+
+// Later lessons keep theirs beside the exercise, in lessons/source/; tools/build-lessons.py puts them here.
+for (const f of await readdir('tests/fair')) fair[f.slice(0, -5)] = JSON.parse(await readFile(`tests/fair/${f}`, 'utf8'));
 
 for (const [id, cases] of Object.entries(fair)) {
   const l = JSON.parse(await readFile(`lessons/${id}.json`, 'utf8'));

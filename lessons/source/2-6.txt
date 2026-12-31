@@ -1,0 +1,135 @@
+title The future | पुढची गोष्ट
+scene busstand
+lead Marathi can use जातो, जातोय or जाणार for tomorrow. English also has several ways, and each one tells the listener something extra: is it already arranged, or did you decide just now?
+hook फोन वाजतोय. मी घेतो! | *The phone's ringing. I'll get it! | The phone's ringing. I get it!
+hookloom फोन वाजतोय;मी;घेतो > The phone's ringing;I'll;get it > 0-0 1-1 2-2! 2-1! ^1
+hookwhy मराठीत "घेतो" म्हटलं, की पुरेसं आहे. इंग्रजीत हे आत्ताच ठरवलं, हे **"I'll" मुळे कळतं**. नुसतं "I get it" म्हणजे **"मला समजलं"**!
+
+= arranged | Already arranged: "I'm going" | आधीच ठरलेलं: "I'm going" | I'm going | ticket | Already arranged
+m मी उद्या मुंबईला जातोय. | I'm going to Mumbai tomorrow. | The ticket is booked. It's **arranged**, so **"I'm going"** works for tomorrow too.
+l मी;उद्या;मुंबईला;जातोय > I'm;going;to Mumbai;tomorrow > 0-0 1-3 2-2 3-1! ^1
+u "उद्या जातोय" म्हणजे गोष्ट **आधीच ठरलेली आहे**: तिकीट काढलंय, कोणाला सांगितलंय. इंग्रजीतही तसंच: "I'm going tomorrow". इथे मराठी आणि इंग्रजी **अगदी एकसारखं** चालतं.
+v Use "am", "is" or "are" with "-ing" and **a time in the future** when the thing is **already arranged**: I'm meeting her on Monday. If you only intend to do it, say **"I'm going to"**: I'm going to learn to swim this year.
+also Timetables use the short form: the train **leaves at six** tomorrow. The railway decided it, not you. | वेळापत्रकासाठी साधं रूप: the train **leaves at six** tomorrow.
+k Ticket booked, people told? I'm going tomorrow. | ठरलंय? "I'm going tomorrow", जसं "जातोय".
+g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch. | and I'm meeting my cousin for lunch | You've **fixed it with your cousin**, so "I'm meeting". | मी उद्या मुंबईला जातोय, आणि बहिणीला जेवायला भेटतोय.
+g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch before my interview at three. | before my interview at three | The exact time comes **last**, as in lesson 1. | मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय.
+x I will going to Pune on Friday. | I'm going to Pune on Friday. | "Will" and "going" are **two different ways**. Don't mix them. | मी शुक्रवारी पुण्याला जातोय.
+x What do you do tonight? | What are you doing tonight? | You're asking about **a plan**, so "are you doing". | आज रात्री काय करतोयस?
+X I will be going to a wedding tomorrow, so I can't come. | I'm going to a wedding tomorrow, so I can't come. | It isn't wrong, but it's **longer than it needs to be**. "I'm going" is clear and natural. | मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही.
+c Your friend asks about Saturday. You've already bought the tickets for a play. What do you say?
+* I'm seeing a play on Saturday. | The tickets are bought, so it's **arranged**.
+- I see a play on Saturday. | The short form is for **habits and timetables**.
+- I'll seeing a play on Saturday. | After "I'll" comes the **short form: "see"**. Don't mix the two.
+a आम्ही पुढच्या महिन्यात नवीन घरात रहायला जातोय. | We're ; moving into ; a new flat ; next month. | It's already **arranged**: "we're moving into". | Next month, we're moving into a new flat.
+f Aisha is come for dinner tonight. | Aisha is coming for dinner tonight. // Tonight, Aisha is coming for dinner. // Aisha is coming to dinner tonight. | After "is", the action takes **"-ing"**: "coming".
+s मी सोमवारी डॉक्टरांना भेटतोय. | I'm [seeing/meeting/visiting/going to see] the doctor on Monday. // On Monday, I'm [seeing/meeting/visiting/going to see] the doctor. // I'm going to the doctor on Monday. | You have an appointment, so it's **arranged**: "I'm seeing".
+no I see the doctor on Monday. | I will seeing the doctor on Monday.
+
+= decided | Decided right now: "I'll" | आत्ताच ठरवलं: "I'll" | I'll help | badge | Decided right now
+m थांबा, मी मदत करतो. | Wait, I'll help. | You decided **this very second**, because you saw the need: **"I'll"**.
+l थांबा;मी;मदत करतो > Wait;I'll;help > 0-0 1-1! 2-2 2-1! ^1
+u "मी मदत करतो" हे रोजच्या सवयीलाही चालतं आणि आत्ताच्या निर्णयालाही. इंग्रजीत **आत्ता ठरवलेली गोष्ट**, मदतीची तयारी किंवा वचन असेल, तर **"I'll" लागतं**. "I help" म्हटलं, की रोजची सवय वाटते.
+v Use **"I'll"** for a decision you make **as you speak**, for an offer and for a promise: I'll carry that, I'll call you tonight. "Will" is also for what you believe about the future: it'll be fine. For "no", it's **"won't"**.
+k Offering, promising, deciding right now? I'll. | आत्ताच ठरवलं? मदत? वचन? "I'll".
+g Wait, I'll help you with those bags. | you with those bags | "Help" takes **the person** first, and then **"with"** and the thing. | थांबा, मी तुम्हाला त्या बॅगांसाठी मदत करतो.
+g Wait, I'll help you with those bags as soon as I find my keys. | as soon as I find my keys | After "as soon as", there's **no "will"**, though it's still to come: "I find". | थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो.
+x Don't worry, I tell him tomorrow. | Don't worry, I'll tell him tomorrow. | It's **a promise**, so **"I'll"**. | काळजी करू नकोस, मी त्याला उद्या सांगतो.
+x I'll call you when I will reach home. | I'll call you when I get home. | After "when", **no "will"**. One "will" does the work for the whole sentence. | घरी पोहोचलो, की तुला फोन करतो.
+X I will not be able to come, I think so. | I don't think I'll be able to come. | मला वाटतं comes at the end in Marathi. In English, **"I don't think" goes first**, and then "I'll". | मला येता येणार नाही असं वाटतं.
+hd In serials, "going to" often sounds like "gonna". Understand it, but don't write it.
+hr I'm gonna call her. | "I'm going to call her." | मी तिला फोन करणार आहे.
+hr It'll be fine. | "It will" becomes one quick word. | सगळं ठीक होईल.
+c At a restaurant, the waiter is ready for your order. What do you say?
+* I'll have the masala dosa, please. | You're **deciding now**, so "I'll". This is how people order.
+- I have the masala dosa, please. | This says that **it's already in front of you**.
+- I'm having the masala dosa every day, please. | He asked about **now**, not about your habits.
+a काळजी करू नकोस, मी कोणाला सांगणार नाही. | Don't worry, ; I ; won't ; tell ; anyone. | A promise not to: **"won't"**, and then the short form "tell".
+f The door is locked, but don't worry. I open it. | The door is locked, but don't worry. I'll open it. // The door is locked, but don't worry. I will open it. | It's **an offer**, made right now: **"I'll"**.
+ok The door is locked but don't worry, I'll open it.
+s जागा सापडली, की मी तुला मेसेज करतो. | I'll [message/text] you [as soon as/when/once] I find [a place/a seat/the place/a spot/a room]. // [As soon as/When/Once] I find [a place/a seat/the place/a spot/a room], I'll [message/text] you. // I'll send you a message [as soon as/when/once] I find [a place/a seat/the place]. | A promise: **"I'll"**. After "as soon as", **no "will"**: "I find".
+no I'll message you as soon as I will find a place. | I message you when I find a place.
+
++ read | I'll do it | mic | One wedding, one uncle, and one very useful word.
+p Priya is getting married in December. On Sunday, the whole family meets to divide the work, and her uncle Shyam arrives first.
+p "Who's booking the hall?" asks Priya's mother.
+p "I'll do it," says Shyam Kaka.
+p "And who's talking to the caterers?"
+p "I'll talk to them," he says, and he takes another laddoo.
+p By four o'clock, Shyam Kaka is booking the hall, choosing the band, ordering the flowers and meeting the photographer. Everybody claps. Priya's mother writes his name nine times.
+p Two weeks later, she calls him. "Kaka, what's happening with the hall?"
+p "I'll call them today," he says warmly.
+p "And the band?"
+p "I'll see what I can do."
+p Priya takes the phone. She has learned something about grammar this month. "Kaka," she says, "don't tell me what you'll do. Tell me what you're doing."
+p There's a silence. "Right now?" says Shyam Kaka. "I'm eating a laddoo."
+gl divide the work | कामं वाटून घेणं
+gl the caterers | केटरिंगवाले
+gl he says warmly | तो आपुलकीने म्हणतो
+gl I'll see what I can do | बघतो, काय करता येईल
+c Why does everybody clap on Sunday?
+* He offers to do everything. | "I'll" is **an offer or a promise**, and he makes nine.
+- He has already booked the hall. | Two weeks later, he **still hasn't called them**.
+- He brings laddoos for the family. | He **eats** them.
+c What does Priya mean by "Tell me what you're doing"?
+* She wants to hear about real arrangements. | "I'm meeting them on Monday" would show that it's **arranged**.
+- She wants to know what he's eating. | That's how he **chooses to hear it**.
+- She wants him to speak more politely. | He's **very polite** already.
+c What does "I'll see what I can do" usually promise?
+* Almost nothing | It sounds helpful, but it **promises no action**.
+- A quick result | There's **no time** in it.
+- A clear "no" | It's softer than "no", and it **leaves the door open**.
+j प्रियाला विचारायचं होतं, **लग्नाची कोणती कामं चालू आहेत?** पण "What are you doing?" चा अर्थ "आत्ता काय करतोयस?" असाही होतो. काकांनी **सोयीचा अर्थ घेतला**, आणि खरं उत्तर दिलं: लाडू खातोय!
+
++ words
+w get married | लग्न होणं | लग्न होणं is "get married". After it, "to" and the person: she got married to Nikhil. | getting married | They got married in May.
+w divide the work | कामं वाटून घेणं | वाटून घेणं is "divide" for work and "share" for food. | divide the work | Let's divide the work.
+w see what I can do | बघतो, काय करता येईल | बघतो is "I'll see" here, not "I'll look". | see what I can do | I can't promise, but I'll see what I can do.
+w take another | अजून एक घेणं | "Another" means one more, so it goes with one thing: another cup, but two more cups. | another laddoo | Would you like another cup of tea?
+w order flowers | फुलांची ऑर्डर देणं | In Marathi, you give an order. In English, you simply order something. | ordering the flowers | We ordered two coffees.
+w talk to the caterers | केटरर्सशी बोलणं | -शी is "to": talk to someone. "Talk with" is also fine. | talking to the caterers | I'll talk to him tomorrow.
+w what's happening with | -चं काय झालं? | A friendly way to ask for an update, without blaming anyone. | what's happening with | What's happening with the tickets?
+w two weeks later | दोन आठवड्यांनी | -नी is "after". In a story, English says "two weeks later". From now, it's "in two weeks". | Two weeks later | Two weeks later, they opened the shop.
+s माझी बहीण पुढच्या वर्षी लग्न करतेय. | My sister is [getting married/going to get married] next year. // Next year, my sister is [getting married/going to get married]. // My sister's getting married next year. | It's arranged: "is getting". लग्न करणं is **"get married"**.
+no My sister is doing marriage next year. | My sister is marrying next year with.
+c You'd like one more cup of tea. What do you say?
+* Could I have another cup, please? | अजून एक is **"another"**, for one thing.
+- Could I have another two cup, please? | For more than one, it's **"two more cups"**.
+- Could I have one another cup, please? | "Another" already means **"one more"**.
+f Let's give an order for two pizzas. | Let's order two pizzas. | In English, you simply **"order"** something.
+
++ write | Tomorrow, and a promise | clip | These two sentences are in almost every message that people send at the end of a day.
+t College | Write one sentence about something that's already arranged this week. Then write one promise to a friend.
+y I'm meeting my guide on Thursday at two.
+y I'll send you my notes as soon as I finish the last chapter.
+t Work | Write one sentence about something that's already arranged this week. Then write one promise to a colleague.
+y We're presenting the new design to the client on Wednesday.
+y I'll call you as soon as the meeting is over.
+n ठरलेलं: I'm + -ing आणि वेळ. | Already arranged: "I'm meeting", and the time.
+n वचन: I'll, आणि "as soon as" नंतर "will" नको. | A promise: "I'll". After "as soon as", no "will".
+h The arrangement has "am", "is" or "are", an "-ing" and a time.
+h The promise has "I'll" and then the short form.
+h There's no "will" after "when" or "as soon as".
+
++ test
+f Sit down, please. I make some tea. | Sit down, please. I'll make some tea. // Sit down, please. I will make some tea. | **An offer**, made right now: **"I'll make"**.
+s आम्ही शनिवारी नवीन गाडी घेतोय. | We're [buying/getting] a new car on Saturday. // On Saturday, we're [buying/getting] a new car. // We're going to buy a new car on Saturday. | It's **arranged**, with a day: "we're buying".
+no We buy a new car on Saturday. | We will buying a new car on Saturday.
+c Which sentence is correct?
+* I'll tell you when I know the date. | After "when", **no "will"**.
+- I'll tell you when I will know the date. | One "will" is enough: **"when I know"**.
+- I tell you when I'll know the date. | The promise needs **"I'll"**, and "when" doesn't.
+f By the time we got home, the ice cream melted. | By the time we got home, the ice cream had melted. | From lesson 9: it melted **before you got home**: "had melted".
+a ती तीन महिन्यांपासून ही नोकरी शोधतेय. | She ; has been looking for ; this job ; for three months. | From lesson 8: started before, **still going on**, and "for" with a length. | For three months, she has been looking for this job.
++ revision
+r arranged | मी उद्या मुंबईला जातोय. What does "I'm going" tell the listener that "I'll go" doesn't? | It's already arranged: the ticket is booked, or somebody knows. | ठरलेलं: I'm going.
+r decided | Someone's hands are full. Offer to open the door in English. Why not "I open the door"? | I'll open the door for you. "I open" sounds like a habit. "I'll" is an offer. | आत्ता ठरवलं: I'll.
+r words | Which word partners say लग्न होणं, अजून एक and दोन आठवड्यांनी? Use each in a sentence of your own. | Get married, another and two weeks later. For example: "They got married in Goa. Two weeks later, there was another party in Pune." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f I'll wait here until you will finish. | I'll wait here until you finish. // I'll wait here until you've finished. // I will wait here until you finish. | After "until", **no "will"**, just as after "when".
+s मी ते उचलतो. ते जड आहे. | I'll [carry/lift/take/pick up] [it/that]. It's heavy. // I'll [carry/lift] [it/that], it's heavy. // Let me [carry/lift/take] [it/that]. It's heavy. // I'll pick [it/that] up. It's heavy. | You're **offering right now**: "I'll carry it".
+no I carry it. It's heavy. | I am carry it. It's heavy.
+c Your brother asks about your plans for tonight. You're meeting friends at eight. What do you say?
+* I'm meeting some friends at eight. | It's **arranged**, and it has a time.
+- I meet some friends at eight. | This sounds like **every evening**.
+- I'll meeting some friends at eight. | "Will" and "-ing" **don't go together** like this.
+a ती घरी आली, की मी तुला सांगतो. | I'll ; tell ; you ; when ; she ; gets home. | A promise: "I'll tell". After "when", **no "will"**. | When she gets home, I'll tell you.

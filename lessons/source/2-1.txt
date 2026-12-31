@@ -1,0 +1,134 @@
+title Every day, or now | रोज, की आत्ता
+scene lift
+lead Marathi often uses the same word for a daily habit and for this very moment. English uses two different forms, and the listener hears the difference at once.
+hook मी निघतो. नंतर बोलू. | *I'm leaving. Let's talk later. | I leave. Let's talk later.
+hookloom मी;निघतो > I'm;leaving > 0-0 1-1! ^1
+hookwhy मराठीत "मी रोज आठला निघतो" आणि "मी निघतो, नंतर बोलू" या दोन्हींत शब्द एकच: निघतो. इंग्रजीत मात्र आत्ता घडत असेल, तर **"I'm leaving"**. "I leave" ऐकलं, की **रोजची सवय** वाटते.
+
+= habit | Every day: "go" | रोजची गोष्ट: "go" | go | train | Every day
+m आम्ही रोज ट्रेनने जातो. | We go by train every day. | This is a habit, so the action is in its **short form: "go"**.
+l आम्ही;रोज;ट्रेनने;जातो > We;go;by train;every day > 0-0 1-3 2-2 3-1! ^1
+u "जातो" इथे आत्ताची गोष्ट सांगत नाही, तर **रोजची सवय** सांगतो. इंग्रजीत सवयीसाठी क्रियापदाचं साधं रूप येतं: we go, they work. "He", "she" किंवा एका व्यक्तीचं नाव असेल, तर **"s" लागतो**: she goes.
+v Use the short form for **habits, routines and facts**. After "he", "she", "it" or one person's name, add an "s": **she goes**, Sagar works. "Usually", "often" and "every day" are signs of a habit.
+k A habit? Use the short form: we go, she goes. | रोजची सवय? साधं रूप: we go, she goes.
+g We go by train every day, but Sagar takes the bus. | but Sagar takes the bus | Sagar is one person, so **"take" becomes "takes"**. | आम्ही रोज ट्रेनने जातो, पण सागर बसने जातो.
+g We go by train every day, but Sagar takes the bus because he lives near the depot. | because he lives near the depot | Where he lives is **a fact**, so the short form again, with **an "s"**: he lives. | आम्ही रोज ट्रेनने जातो, पण सागर बसने जातो, कारण तो डेपोजवळ राहतो.
+x I am going to the gym every morning. | I go to the gym every morning. | "Every morning" shows **a habit**, so use **"go"**. | मी रोज सकाळी जिमला जातो.
+x My sister work in a bank. | My sister works in a bank. | One person, so the action takes **an "s"**. | माझी बहीण बँकेत काम करते.
+X He don't eat meat. | He doesn't eat meat. | With "he", "don't" becomes **"doesn't"**. The "s" moves there, so the action stays **"eat"**. | तो मांसाहार करत नाही.
+c Someone at a party asks what your brother does. What do you say?
+* He teaches maths at a college. | It's his job, so it's **a fact, not one moment**. With "he", "teach" becomes "teaches".
+- He's teaching maths at a college every day. | "Every day" shows a habit, so "He's teaching" **doesn't fit**.
+- He teach maths at a college. | One person, so the action needs **an "s"**: "teaches".
+a माझे आईबाबा रोज सकाळी चालायला जातात. | My parents ; go ; for a walk ; every morning. | A habit, so **"go"**. The time goes last. | Every morning, my parents go for a walk.
+f Meera usually is taking the stairs. | Meera usually takes the stairs. // Usually, Meera takes the stairs. // Meera takes the stairs usually. | "Usually" shows **a habit**, and Meera is one person: **"takes"**.
+ok Meera takes the stairs usually.
+no Meera usually take the stairs.
+s आमची लायब्ररी सकाळी नऊला उघडते, पण कॅन्टीन दहाला उघडतं. | Our library opens at [nine/9/nine in the morning/9 in the morning/nine o'clock/9 am], but the canteen opens at [ten/10/ten o'clock/10 am]. // [In the morning, our/The] library opens at [nine/9], but the canteen opens at [ten/10]. // Our library opens at [nine/9], [but/and] [our/the] canteen opens at [ten/10]. | Both are **facts, true every day**. One library, one canteen: **"opens"** both times.
+ok Our library opens at 9 but the canteen opens at 10
+no Our library is opening at nine, but the canteen is opening at ten. | Our library open at nine, but the canteen open at ten.
+
+= now | Now, or just for now: "are going" | आत्ता, किंवा सध्या: "are going" | going | ticket | Now, or for now
+m या आठवड्यात आम्ही बसने जातोय. | We're going by bus this week. | "This week" means **just for now**, so it's **"are" and "going"** together.
+l या आठवड्यात;आम्ही;बसने;जातोय > We're;going;by bus;this week > 0-3 1-0 2-2 3-1! ^1
+u "जातोय" म्हणजे "जात आहोत": गोष्ट **आत्ता किंवा सध्यापुरती** चालू आहे. इंग्रजीतही दोन भाग लागतात: "are" आणि "going". दोन्हींपैकी **एकही गाळायचा नाही**.
+v Use "am", "is" or "are" with **"-ing"** for something happening now, or **only for now**. Marathi does the same with जात आहोत. In quick Marathi, जातो can do this job too, but in English "go" can't.
+k Now, or just for a while? Use both parts: are going. | आत्ता किंवा सध्यापुरतं? दोन्ही भाग: are going.
+g We're going by bus this week because the trains are running late. | because the trains are running late | The trains are late **these days, not always**, so "are running". | ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात आम्ही बसने जातोय.
+g We usually go by train, but we're going by bus this week because the trains are running late. | We usually go by train, but | The first half is **the habit**. The second half is **just for now**. | आम्ही सहसा ट्रेनने जातो, पण ट्रेन उशिरा धावतायत, म्हणून या आठवड्यात बसने जातोय.
+x Wait, I look for my keys. | Wait, I'm looking for my keys. | It's happening **at this moment**. | थांब, मी किल्ल्या शोधतोय.
+x She studying for her exams these days. | She's studying for her exams these days. | "-ing" can't stand alone. It needs **"is"**: she's studying. | ती सध्या परीक्षेचा अभ्यास करतेय.
+X I stay with my aunt until I find a room. | I'm staying with my aunt until I find a room. | It's **only for now**. "I stay with my aunt" sounds like every visit, year after year. | खोली मिळेपर्यंत मी मावशीकडे राहतोय.
+c Your friend calls while you're cooking. What do you say?
+* I'm cooking. Can I call you back? | It's happening **right now**: "am" and "cooking".
+- I cook. Can I call you back? | "I cook" is **a habit or a skill**, not this moment.
+- I cooking. Can I call you back? | "Cooking" can't stand alone. It needs **"am"**.
+a तन्वी सध्या जर्मन शिकतेय. | Tanvi ; is ; learning ; German ; at the moment. | सध्या means **just for now**, so "is learning". | At the moment, Tanvi is learning German.
+f Please be quiet. The baby sleeps. | Please be quiet. The baby is sleeping. // Please be quiet. The baby's sleeping. | It's true **at this moment**, so **"is sleeping"**.
+ok Please be quiet, the baby is sleeping.
+s मी सहसा घरून काम करते, पण या आठवड्यात ऑफिसला जातेय. | I usually work from home, but [this week I'm going/I'm going] to [the office/office] [this week/]. // I usually work from home, but I'm going [to the office/into the office/in to the office] this week. // Usually I work from home, but [this week I'm going to the office/I'm going to the office this week]. | First **the habit**: "work". Then **just for now**: "I'm going".
+ok I usually work from home, but this week I am going to the office.
+no I usually work from home, but this week I go to the office. | I'm usually working from home, but this week I'm going to the office.
+
++ read | What do you do? | badge | One small question, in a lift, on Sagar's first day at work.
+p It's Sagar's first day at a large company in Pune. He usually wears a T-shirt, but today he's wearing his brother's suit. The sleeves are a little long.
+p He takes a deep breath and steps into the lift. A tall woman in a blue sari is already there. Her photo hangs on the wall behind the reception desk, but Sagar didn't look at the wall.
+p "Good morning," she says. "So, what do you do?"
+p In his head, Sagar hears तू काय करतोयस? He looks at the buttons. "I'm going to the fourth floor," he says.
+p The woman thinks about this. "Every day?"
+p "Every day," says Sagar proudly. "Except Sunday."
+p "Good," she says. "We need people who know where they're going." The doors open, and she gets out at the top floor.
+p At lunch, Sagar tells his new manager about the friendly woman in the lift. His manager stops eating. "She runs the company," he says. "What did you tell her?" Sagar puts down his spoon. "The truth," he says.
+gl take a deep breath | खोल श्वास घेणं
+gl the reception desk | स्वागतकक्षातलं टेबल
+gl She runs the company | कंपनी तीच चालवते
+c What did the woman want to know?
+* What is your job here? | "What do you do?" asks about **your work in general**.
+- What are you doing in this lift? | That would be **"What are you doing?"**. Sagar answered this one.
+- Which floor do you want? | She never asked that. He **told her** the floor.
+c Why does the story say "he's wearing his brother's suit", and not "he wears"?
+* It's only for today. | He **usually wears a T-shirt**. The suit is for one day.
+- He wears a suit every day. | The story says he usually wears **a T-shirt**.
+- The suit belongs to him. | It's **his brother's**, and the grammar doesn't tell us that.
+c How do we know that the woman enjoyed his answer?
+* She played along with it. | "Every day?" and "We need people who know where they're going" are **gentle jokes**.
+- She got out at the fourth floor. | She got out at **the top floor**.
+- She told his manager about it. | **Sagar** told his manager.
+j "What do you do?" म्हणजे **तू काय काम करतोस?** सागरने ऐकलं, "तू आत्ता काय करतोयस?" म्हणून त्याने मजल्याचा नंबर सांगितला. तिने चूक दाखवली नाही, तर **त्याच्या उत्तरातच गंमत केली**: आपल्याला कुठे जायचंय, हे माहीत असलेली माणसं हवीच असतात!
+
++ words
+w take a deep breath | खोल श्वास घेणं | Both languages "take" a breath: घेणं. The English word for खोल here is "deep". | takes a deep breath | Take a deep breath before you begin.
+w first day at work | कामाचा पहिला दिवस | In Marathi, the first day is "of" work. In English, it's "at" work, with no "the". | first day at a | How was your first day at work?
+w get out of the lift | लिफ्टमधून बाहेर पडणं | बाहेर पडणं is "get out". For a bus or a train, English says "get off". | she gets out | We got out of the lift on the wrong floor.
+w wear a suit | सूट घालणं | घालणं is the action of putting it on, and also having it on. English has two: "put on", then "wear". | he's wearing | Do I have to wear a suit?
+w run a company | कंपनी चालवणं | You चालवणं a car and a company in Marathi. In English, you drive a car but run a company. | runs the company | Her family runs a small hotel.
+w tell the truth | खरं सांगणं | You "tell" the truth. You don't "say" it. | "The truth," | To tell the truth, I forgot.
+w look at | -कडे बघणं | -कडे means "towards". In English, you look at something. | look at the wall | Look at this photo.
+w every day | रोज | रोज is one word. As a time, "every day" is two. "Everyday" in one word describes a thing: everyday clothes. | Every day | She calls her mother every day.
+c Which sentence is correct?
+* We got off the bus at Dadar. | For a bus or a train, it's **"get off"**.
+- We got out of the bus at Dadar. | People will understand, but for a bus, English says **"get off"**.
+- We got down from the bus at Dadar. | This is उतरलो, word for word. English says **"get off"**.
+s तिची आई एक छोटी शाळा चालवते. | Her mother runs a small school. // Her [mum/mom] runs a small school. // Her mother [manages/runs] a [small/little] school. | A school, a shop or a company: English says **"run"**.
+no Her mother drives a small school. | Her mother run a small school.
+a खरं सांगायचं, तर मला भूक नाही. | To tell ; the truth, ; I'm not hungry. | खरं सांगणं is **"tell the truth"**.
+
++ write | Two sentences about you | envelope | One about your usual week, and one about this week. That contrast makes you sound natural when people ask, "So, what are you doing these days?"
+t College | Write one sentence about what you usually do, and one about what is different at the moment. Join them with "but" if you can.
+y I usually study in the library, but this month I'm studying at home because my cousin is staying with us.
+y I'm also learning to cook. So far, nobody has asked for more.
+t Work | Write one sentence about what you usually do at work, and one about what is different at the moment. Join them with "but" if you can.
+y I usually look after two clients, but this week I'm helping with a third because Meera is on leave.
+y I'm drinking a lot of coffee, too.
+n सवय: साधं रूप. | The habit: "I usually" and the short form.
+n सध्या: am, is, are आणि -ing. | For now: "this week" or "at the moment", with "am", "is" or "are" and "-ing".
+n शक्य असेल, तर कारण जोडा. | If you can, add the reason with "because".
+h The habit is in its short form, with an "s" after "he", "she" or one name.
+h Every "-ing" has "am", "is" or "are" before it.
+h You've said both aloud, without looking.
+
++ test
+f Sagar work on Saturdays. | Sagar works on Saturdays. // On Saturdays, Sagar works. | One person and a habit: **"works"**.
+s आम्ही सध्या नवीन घर शोधतोय. | We're looking for a new [house/home/flat/place] [at the moment/these days/right now/now/at present/currently/]. // [At the moment,/These days,/Right now,/Currently,/At present,] we're looking for a new [house/home/flat/place]. // We're currently looking for a new [house/home/flat/place]. // We're searching for a new [house/home/flat] [at the moment/these days/right now/now]. | सध्या: **just for now**. So "are looking". शोधणं is **"look for"**.
+no We look for a new house at the moment. | We're finding a new house at the moment. | We looking for a new house.
+c Your friend is on the phone in the next room. Someone asks for her. What do you say?
+* She's talking to her mother. | It's happening **now**, so "is" and "talking".
+- She talks to her mother. | This is **a habit**, not this moment.
+- She talking to her mother. | "Talking" needs **"is"**.
+f Could you tell me where does she work? | Could you tell me where she works? | From lesson 3: "Could you" does the asking, so **the plain order** follows, and **"works"** has its "s".
+a पार्किंगला जागा नाही. | There's ; no space ; in ; the car park. | From lesson 2: जागा नाही starts with **"there's"**.
++ revision
+r habit | You go by train every day. This week, you're on the bus. Say both in one sentence. | We usually go by train, but this week we're going by bus. | सवय: go. सध्या: are going.
+r now | In जातोय, which part does the work of "are"? What happens if you leave "are" out? | The end of the word, from आहोत. Without "are", "We going" isn't complete. | "are" आणि "going": दोन्ही भाग हवेत.
+r words | Which word partners say कंपनी चालवणं, खरं सांगणं and रोज? Use each in a sentence of your own. | Run a company, tell the truth and every day. For example: "My aunt runs a small company. To tell the truth, she works every day." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+s माझा भाऊ दिल्लीत राहतो. | My brother lives in [Delhi/New Delhi]. | True in general, not only now, so **"lives"**.
+ok My brother lives in New Delhi.
+no My brother live in Delhi. | My brother is live in Delhi.
+f Why do you laugh? What's so funny? | Why are you laughing? What's so funny? | It's happening **now**, so **"are you laughing"**.
+c Which one is about this week only?
+* Aisha is working from Nashik. | "Is working" can mean **just for now**.
+- Aisha works from Nashik. | This sounds like **her usual place**.
+- Aisha always works from Nashik. | "Always" makes it **a habit**.
+a बाहेर पाऊस पडतोय. | It's ; raining ; outside. | It's happening **now**. And from lesson 2, the sentence starts with **"it"**.
+s मी सहसा चहा पितो, पण आज कॉफी पितोय. | I usually drink tea, but [today I'm drinking coffee/I'm drinking coffee today/today I'm having coffee/I'm having coffee today]. // I usually have tea, but [today I'm having coffee/I'm having coffee today/today I'm drinking coffee]. // Usually I drink tea, but [today I'm drinking coffee/I'm drinking coffee today]. | **The habit** first, and then **today only**.
+no I usually drink tea, but today I drink coffee.

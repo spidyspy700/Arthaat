@@ -1,0 +1,1086 @@
+{
+ "id": "2-3",
+ "chapter": 2,
+ "title": "Sent, or have sent",
+ "titleMr": "“पाठवला”, की “पाठवला आहे”",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "latework",
+  "lead": "You already make this choice in Marathi: पाठवला or पाठवला आहे. English makes it too, with one strict rule about time. This lesson gives you that rule.",
+  "hook": {
+   "mr": "मी तिला कालच फोन केलाय.",
+   "options": [
+    "I called her yesterday.",
+    "I have called her yesterday."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मी",
+     "तिला",
+     "कालच",
+     "फोन केलाय"
+    ],
+    "en": [
+     "I",
+     "called",
+     "her",
+     "yesterday"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "मराठीत “कालच फोन केलाय” हे अगदी नैसर्गिक आहे. इंग्रजीत मात्र “yesterday” सारखी **संपलेली वेळ** सांगितली, की “have called” चालत नाही. वेळ सांगितली, तर **“I called”**."
+  },
+  "can": [
+   {
+    "idea": "when",
+    "mark": "sent",
+    "en": "You say when: “sent”",
+    "mr": "कधी ते सांगितलं: “sent”"
+   },
+   {
+    "idea": "result",
+    "mark": "have sent",
+    "en": "It matters now: “have sent”",
+    "mr": "आत्ता महत्त्वाचं: “have sent”"
+   }
+  ],
+  "build": {
+   "en": "I have sent the report, and Meera is checking it because the client called at nine.",
+   "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय, कारण क्लायंटने नऊला फोन केला."
+  }
+ },
+ "ideas": [
+  {
+   "id": "when",
+   "menu": "Saying when",
+   "title": "You say when: “sent”",
+   "titleMr": "कधी ते सांगितलं: “sent”",
+   "art": "envelope",
+   "avoid": [
+    {
+     "wrong": "I have met him last week.",
+     "right": "I met him last week.",
+     "why": "“Last week” is **finished**, so there’s **no “have”**.",
+     "mr": "मी त्याला गेल्या आठवड्यात भेटलो."
+    },
+    {
+     "wrong": "When have you joined the college?",
+     "right": "When did you join the college?",
+     "why": "“When” asks for **a time**, so use **“did”**.",
+     "mr": "तू कॉलेजला कधी प्रवेश घेतलास?"
+    },
+    {
+     "wrong": "I have completed my degree in 2022.",
+     "right": "I completed my degree in 2022.",
+     "why": "Many CVs say this. The year is **a finished time**, so it’s **“completed”**.",
+     "mr": "मी २०२२ मध्ये पदवी पूर्ण केली.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I sent it yesterday.",
+     "mr": "मी तो काल पाठवला."
+    },
+    {
+     "en": "I sent it to Meera yesterday.",
+     "add": "to Meera",
+     "note": "Who it went to comes **before the time**, as in lesson 1.",
+     "mr": "मी तो काल मीराला पाठवला."
+    },
+    {
+     "en": "I sent it to Meera yesterday, and she called me at nine.",
+     "add": "and she called me at nine",
+     "note": "**A second finished time**, “at nine”, so “called” and not “has called”.",
+     "mr": "मी तो काल मीराला पाठवला, आणि तिने मला नऊला फोन केला."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Someone asks when you moved to Pune. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I’m moving here two years ago.",
+       "reason": "“Am moving” is for **now or later**, not for the past."
+      },
+      {
+       "text": "I’ve moved here two years ago.",
+       "reason": "“Ago” and **“have” don’t go together**."
+      },
+      {
+       "text": "I moved here two years ago.",
+       "reason": "“Two years ago” is **a finished time**: “moved”."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तिने गेल्या वर्षी नोकरी बदलली.",
+     "quoteMr": true,
+     "parts": [
+      "last year",
+      "changed",
+      "she",
+      "jobs"
+     ],
+     "accepted": [
+      "She changed jobs last year.",
+      "Last year, she changed jobs."
+     ],
+     "reason": "“Last year” is **finished**, so it’s “changed”. English says “jobs”: the old one and the new one."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We have seen that film on Sunday.",
+     "accepted": [
+      "We saw that film on Sunday.",
+      "On Sunday, we saw that film."
+     ],
+     "reason": "“On Sunday” names **a finished time**: **“saw”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी परवा डॉक्टरांना भेटलो. त्यांनी मला विश्रांती घ्यायला सांगितलं.",
+     "quoteMr": true,
+     "accepted": [
+      "I saw the doctor the day before yesterday. He told me to rest.",
+      "I saw the doctor the day before yesterday. He told me to take rest.",
+      "I saw the doctor the day before yesterday. He told me to get some rest.",
+      "I saw the doctor the day before yesterday. He told me to take some rest.",
+      "I saw the doctor the day before yesterday. She told me to rest.",
+      "I saw the doctor the day before yesterday. She told me to take rest.",
+      "I saw the doctor the day before yesterday. She told me to get some rest.",
+      "I saw the doctor the day before yesterday. She told me to take some rest.",
+      "I saw the doctor the day before yesterday. They told me to rest.",
+      "I saw the doctor the day before yesterday. They told me to take rest.",
+      "I saw the doctor the day before yesterday. They told me to get some rest.",
+      "I saw the doctor the day before yesterday. They told me to take some rest.",
+      "I met the doctor the day before yesterday. He told me to rest.",
+      "I met the doctor the day before yesterday. He told me to take rest.",
+      "I met the doctor the day before yesterday. He told me to get some rest.",
+      "I met the doctor the day before yesterday. He told me to take some rest.",
+      "I met the doctor the day before yesterday. She told me to rest.",
+      "I met the doctor the day before yesterday. She told me to take rest.",
+      "I met the doctor the day before yesterday. She told me to get some rest.",
+      "I met the doctor the day before yesterday. She told me to take some rest.",
+      "I met the doctor the day before yesterday. They told me to rest.",
+      "I met the doctor the day before yesterday. They told me to take rest.",
+      "I met the doctor the day before yesterday. They told me to get some rest.",
+      "I met the doctor the day before yesterday. They told me to take some rest.",
+      "I went to the doctor the day before yesterday. He told me to rest.",
+      "I went to the doctor the day before yesterday. He told me to take rest.",
+      "I went to the doctor the day before yesterday. He told me to get some rest.",
+      "I went to the doctor the day before yesterday. He told me to take some rest.",
+      "I went to the doctor the day before yesterday. She told me to rest.",
+      "I went to the doctor the day before yesterday. She told me to take rest.",
+      "I went to the doctor the day before yesterday. She told me to get some rest.",
+      "I went to the doctor the day before yesterday. She told me to take some rest.",
+      "I went to the doctor the day before yesterday. They told me to rest.",
+      "I went to the doctor the day before yesterday. They told me to take rest.",
+      "I went to the doctor the day before yesterday. They told me to get some rest.",
+      "I went to the doctor the day before yesterday. They told me to take some rest.",
+      "I visited the doctor the day before yesterday. He told me to rest.",
+      "I visited the doctor the day before yesterday. He told me to take rest.",
+      "I visited the doctor the day before yesterday. He told me to get some rest.",
+      "I visited the doctor the day before yesterday. He told me to take some rest.",
+      "I visited the doctor the day before yesterday. She told me to rest.",
+      "I visited the doctor the day before yesterday. She told me to take rest.",
+      "I visited the doctor the day before yesterday. She told me to get some rest.",
+      "I visited the doctor the day before yesterday. She told me to take some rest.",
+      "I visited the doctor the day before yesterday. They told me to rest.",
+      "I visited the doctor the day before yesterday. They told me to take rest.",
+      "I visited the doctor the day before yesterday. They told me to get some rest.",
+      "I visited the doctor the day before yesterday. They told me to take some rest.",
+      "I saw the doctor the day before yesterday, and he told me to rest.",
+      "I saw the doctor the day before yesterday, and he told me to take rest.",
+      "I saw the doctor the day before yesterday, and he told me to get some rest.",
+      "I saw the doctor the day before yesterday, and he told me to take some rest.",
+      "I saw the doctor the day before yesterday, and she told me to rest.",
+      "I saw the doctor the day before yesterday, and she told me to take rest.",
+      "I saw the doctor the day before yesterday, and she told me to get some rest.",
+      "I saw the doctor the day before yesterday, and she told me to take some rest.",
+      "I saw the doctor the day before yesterday, and they told me to rest.",
+      "I saw the doctor the day before yesterday, and they told me to take rest.",
+      "I saw the doctor the day before yesterday, and they told me to get some rest.",
+      "I saw the doctor the day before yesterday, and they told me to take some rest.",
+      "I met the doctor the day before yesterday, and he told me to rest.",
+      "I met the doctor the day before yesterday, and he told me to take rest.",
+      "I met the doctor the day before yesterday, and he told me to get some rest.",
+      "I met the doctor the day before yesterday, and he told me to take some rest.",
+      "I met the doctor the day before yesterday, and she told me to rest.",
+      "I met the doctor the day before yesterday, and she told me to take rest.",
+      "I met the doctor the day before yesterday, and she told me to get some rest.",
+      "I met the doctor the day before yesterday, and she told me to take some rest.",
+      "I met the doctor the day before yesterday, and they told me to rest.",
+      "I met the doctor the day before yesterday, and they told me to take rest.",
+      "I met the doctor the day before yesterday, and they told me to get some rest.",
+      "I met the doctor the day before yesterday, and they told me to take some rest.",
+      "I went to the doctor the day before yesterday, and he told me to rest.",
+      "I went to the doctor the day before yesterday, and he told me to take rest.",
+      "I went to the doctor the day before yesterday, and he told me to get some rest.",
+      "I went to the doctor the day before yesterday, and he told me to take some rest.",
+      "I went to the doctor the day before yesterday, and she told me to rest.",
+      "I went to the doctor the day before yesterday, and she told me to take rest.",
+      "I went to the doctor the day before yesterday, and she told me to get some rest.",
+      "I went to the doctor the day before yesterday, and she told me to take some rest.",
+      "I went to the doctor the day before yesterday, and they told me to rest.",
+      "I went to the doctor the day before yesterday, and they told me to take rest.",
+      "I went to the doctor the day before yesterday, and they told me to get some rest.",
+      "I went to the doctor the day before yesterday, and they told me to take some rest.",
+      "I visited the doctor the day before yesterday, and he told me to rest.",
+      "I visited the doctor the day before yesterday, and he told me to take rest.",
+      "I visited the doctor the day before yesterday, and he told me to get some rest.",
+      "I visited the doctor the day before yesterday, and he told me to take some rest.",
+      "I visited the doctor the day before yesterday, and she told me to rest.",
+      "I visited the doctor the day before yesterday, and she told me to take rest.",
+      "I visited the doctor the day before yesterday, and she told me to get some rest.",
+      "I visited the doctor the day before yesterday, and she told me to take some rest.",
+      "I visited the doctor the day before yesterday, and they told me to rest.",
+      "I visited the doctor the day before yesterday, and they told me to take rest.",
+      "I visited the doctor the day before yesterday, and they told me to get some rest.",
+      "I visited the doctor the day before yesterday, and they told me to take some rest.",
+      "I saw the doctor two days ago. He told me to rest.",
+      "I saw the doctor two days ago. He told me to take rest.",
+      "I saw the doctor two days ago. He told me to get some rest.",
+      "I saw the doctor two days ago. He told me to take some rest.",
+      "I saw the doctor two days ago. She told me to rest.",
+      "I saw the doctor two days ago. She told me to take rest.",
+      "I saw the doctor two days ago. She told me to get some rest.",
+      "I saw the doctor two days ago. She told me to take some rest.",
+      "I saw the doctor two days ago. They told me to rest.",
+      "I saw the doctor two days ago. They told me to take rest.",
+      "I saw the doctor two days ago. They told me to get some rest.",
+      "I saw the doctor two days ago. They told me to take some rest.",
+      "I met the doctor two days ago. He told me to rest.",
+      "I met the doctor two days ago. He told me to take rest.",
+      "I met the doctor two days ago. He told me to get some rest.",
+      "I met the doctor two days ago. He told me to take some rest.",
+      "I met the doctor two days ago. She told me to rest.",
+      "I met the doctor two days ago. She told me to take rest.",
+      "I met the doctor two days ago. She told me to get some rest.",
+      "I met the doctor two days ago. She told me to take some rest.",
+      "I met the doctor two days ago. They told me to rest.",
+      "I met the doctor two days ago. They told me to take rest.",
+      "I met the doctor two days ago. They told me to get some rest.",
+      "I met the doctor two days ago. They told me to take some rest.",
+      "I went to the doctor two days ago. He told me to rest.",
+      "I went to the doctor two days ago. He told me to take rest.",
+      "I went to the doctor two days ago. He told me to get some rest.",
+      "I went to the doctor two days ago. He told me to take some rest.",
+      "I went to the doctor two days ago. She told me to rest.",
+      "I went to the doctor two days ago. She told me to take rest.",
+      "I went to the doctor two days ago. She told me to get some rest.",
+      "I went to the doctor two days ago. She told me to take some rest.",
+      "I went to the doctor two days ago. They told me to rest.",
+      "I went to the doctor two days ago. They told me to take rest.",
+      "I went to the doctor two days ago. They told me to get some rest.",
+      "I went to the doctor two days ago. They told me to take some rest.",
+      "I visited the doctor two days ago. He told me to rest.",
+      "I visited the doctor two days ago. He told me to take rest.",
+      "I visited the doctor two days ago. He told me to get some rest.",
+      "I visited the doctor two days ago. He told me to take some rest.",
+      "I visited the doctor two days ago. She told me to rest.",
+      "I visited the doctor two days ago. She told me to take rest.",
+      "I visited the doctor two days ago. She told me to get some rest.",
+      "I visited the doctor two days ago. She told me to take some rest.",
+      "I visited the doctor two days ago. They told me to rest.",
+      "I visited the doctor two days ago. They told me to take rest.",
+      "I visited the doctor two days ago. They told me to get some rest.",
+      "I visited the doctor two days ago. They told me to take some rest.",
+      "I saw the doctor two days ago, and he told me to rest.",
+      "I saw the doctor two days ago, and he told me to take rest.",
+      "I saw the doctor two days ago, and he told me to get some rest.",
+      "I saw the doctor two days ago, and he told me to take some rest.",
+      "I saw the doctor two days ago, and she told me to rest.",
+      "I saw the doctor two days ago, and she told me to take rest.",
+      "I saw the doctor two days ago, and she told me to get some rest.",
+      "I saw the doctor two days ago, and she told me to take some rest.",
+      "I saw the doctor two days ago, and they told me to rest.",
+      "I saw the doctor two days ago, and they told me to take rest.",
+      "I saw the doctor two days ago, and they told me to get some rest.",
+      "I saw the doctor two days ago, and they told me to take some rest.",
+      "I met the doctor two days ago, and he told me to rest.",
+      "I met the doctor two days ago, and he told me to take rest.",
+      "I met the doctor two days ago, and he told me to get some rest.",
+      "I met the doctor two days ago, and he told me to take some rest.",
+      "I met the doctor two days ago, and she told me to rest.",
+      "I met the doctor two days ago, and she told me to take rest.",
+      "I met the doctor two days ago, and she told me to get some rest.",
+      "I met the doctor two days ago, and she told me to take some rest.",
+      "I met the doctor two days ago, and they told me to rest.",
+      "I met the doctor two days ago, and they told me to take rest.",
+      "I met the doctor two days ago, and they told me to get some rest.",
+      "I met the doctor two days ago, and they told me to take some rest.",
+      "I went to the doctor two days ago, and he told me to rest.",
+      "I went to the doctor two days ago, and he told me to take rest.",
+      "I went to the doctor two days ago, and he told me to get some rest.",
+      "I went to the doctor two days ago, and he told me to take some rest.",
+      "I went to the doctor two days ago, and she told me to rest.",
+      "I went to the doctor two days ago, and she told me to take rest.",
+      "I went to the doctor two days ago, and she told me to get some rest.",
+      "I went to the doctor two days ago, and she told me to take some rest.",
+      "I went to the doctor two days ago, and they told me to rest.",
+      "I went to the doctor two days ago, and they told me to take rest.",
+      "I went to the doctor two days ago, and they told me to get some rest.",
+      "I went to the doctor two days ago, and they told me to take some rest.",
+      "I visited the doctor two days ago, and he told me to rest.",
+      "I visited the doctor two days ago, and he told me to take rest.",
+      "I visited the doctor two days ago, and he told me to get some rest.",
+      "I visited the doctor two days ago, and he told me to take some rest.",
+      "I visited the doctor two days ago, and she told me to rest.",
+      "I visited the doctor two days ago, and she told me to take rest.",
+      "I visited the doctor two days ago, and she told me to get some rest.",
+      "I visited the doctor two days ago, and she told me to take some rest.",
+      "I visited the doctor two days ago, and they told me to rest.",
+      "I visited the doctor two days ago, and they told me to take rest.",
+      "I visited the doctor two days ago, and they told me to get some rest.",
+      "I visited the doctor two days ago, and they told me to take some rest."
+     ],
+     "reason": "परवा is **a finished time**, so “saw” and “told”. In English, you “see” a doctor."
+    }
+   ],
+   "model": {
+    "mr": "मी तो काल पाठवला.",
+    "en": "I sent it yesterday.",
+    "notice": "“Yesterday” is **over**, so it’s simply **“sent”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "तो",
+      "काल",
+      "पाठवला"
+     ],
+     "en": [
+      "I",
+      "sent",
+      "it",
+      "yesterday"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "काल, गेल्या आठवड्यात, सकाळी नऊला: ही **वेळ संपलेली आहे**. अशी वेळ सांगितली, की इंग्रजीत साधा भूतकाळ येतो: sent, called, met. मराठीत “काल पाठवलाय” चालतं, इंग्रजीत **“have sent yesterday” चालत नाही**.",
+    "en": "Name a time that’s finished, and use the **simple past**: sent, called, went. “Yesterday”, “last week”, “in 2019”, “at nine” and “two days ago” all do this. “When” in a question does it too: **When did you send it?**"
+   },
+   "takeaway": [
+    "Yesterday, last week, at nine? Simple past: sent.",
+    "काल, गेल्या आठवड्यात, नऊला? साधा भूतकाळ: sent."
+   ]
+  },
+  {
+   "id": "result",
+   "menu": "It matters now",
+   "title": "It matters now: “have sent”",
+   "titleMr": "आत्ता महत्त्वाचं: “have sent”",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I lost my keys. Can you help me look for them?",
+     "right": "I’ve lost my keys. Can you help me look for them?",
+     "why": "They’re **still lost**, so “have” makes the link to now. In American English, you’ll hear “I lost” too.",
+     "mr": "माझ्या किल्ल्या हरवल्यायत. शोधायला मदत करशील का?"
+    },
+    {
+     "wrong": "She has went home.",
+     "right": "She has gone home.",
+     "why": "After “has”, use **the third form**: go, went, **gone**.",
+     "mr": "ती घरी गेलीये."
+    },
+    {
+     "wrong": "Did you eat lunch yet?",
+     "right": "Have you had lunch yet?",
+     "why": "“Yet” asks **about now**. In films, you’ll hear “Did you eat?”, but in careful English it’s **“Have you”**.",
+     "mr": "तू जेवलास का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I have sent the report.",
+     "mr": "मी रिपोर्ट पाठवला आहे."
+    },
+    {
+     "en": "I have sent the report, and Meera is checking it.",
+     "add": "and Meera is checking it",
+     "note": "You see **the result now**: she’s checking it at this moment.",
+     "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय."
+    },
+    {
+     "en": "I have sent the report, and Meera is checking it because the client called at nine.",
+     "add": "because the client called at nine",
+     "note": "“At nine” is a finished time, so **“called”** needs no “have”. One sentence, **both forms**.",
+     "mr": "मी रिपोर्ट पाठवला आहे, आणि मीरा तो तपासतेय, कारण क्लायंटने नऊला फोन केला."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "A friend offers you lunch, but you aren’t hungry. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "Thanks, but I’m just having lunch.",
+       "reason": "This says that you’re **eating at this moment**."
+      },
+      {
+       "text": "Thanks, but I’ve just have lunch.",
+       "reason": "After “I’ve”, use **the third form: “had”**."
+      },
+      {
+       "text": "Thanks, but I’ve just had lunch.",
+       "reason": "The result matters **now: you aren’t hungry**. “Just” goes with “have”."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आम्ही नवीन घर घेतलंय.",
+     "quoteMr": true,
+     "parts": [
+      "have bought",
+      "a new",
+      "we",
+      "house"
+     ],
+     "accepted": [
+      "We have bought a new house."
+     ],
+     "reason": "घेतलंय: the result is **here now**, and there’s no time. So “have bought”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "He has forget his password again.",
+     "accepted": [
+      "He has forgotten his password again.",
+      "He’s forgotten his password again."
+     ],
+     "reason": "After “has”, **the third form**: forget, forgot, **forgotten**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी फॉर्म भरला आहे, पण फी अजून भरलेली नाही.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ve filled in the form, but I haven’t paid the fee yet.",
+      "I’ve filled in the form, but I haven’t paid the fees yet.",
+      "I’ve filled out the form, but I haven’t paid the fee yet.",
+      "I’ve filled out the form, but I haven’t paid the fees yet.",
+      "I’ve completed the form, but I haven’t paid the fee yet.",
+      "I’ve completed the form, but I haven’t paid the fees yet.",
+      "I’ve filled in the form, but I haven’t yet paid the fee.",
+      "I’ve filled in the form, but I haven’t yet paid the fees.",
+      "I’ve filled in the form, but I still haven’t paid the fee.",
+      "I’ve filled in the form, but I still haven’t paid the fees.",
+      "I’ve filled out the form, but I haven’t yet paid the fee.",
+      "I’ve filled out the form, but I haven’t yet paid the fees.",
+      "I’ve filled out the form, but I still haven’t paid the fee.",
+      "I’ve filled out the form, but I still haven’t paid the fees.",
+      "I’ve completed the form, but I haven’t yet paid the fee.",
+      "I’ve completed the form, but I haven’t yet paid the fees.",
+      "I’ve completed the form, but I still haven’t paid the fee.",
+      "I’ve completed the form, but I still haven’t paid the fees."
+     ],
+     "reason": "Both matter **now**, and there’s no time, so **“have”** in both halves. अजून नाही is “not yet”."
+    }
+   ],
+   "model": {
+    "mr": "मी रिपोर्ट पाठवला आहे.",
+    "en": "I have sent the report.",
+    "notice": "No time, only **the result: it’s with you now**. “Have” does the work of आहे."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "रिपोर्ट",
+      "पाठवला",
+      "आहे"
+     ],
+     "en": [
+      "I",
+      "have",
+      "sent",
+      "the report"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“पाठवला आहे” म्हणजे काम झालं, आणि **त्याचा परिणाम आत्ता आहे**. ह्या “आहे” चं काम इंग्रजीत **“have” करतं**: I have sent. कधी पाठवला, हे इथे सांगितलेलं नाही.",
+    "en": "Use **“have”** or “has” when you **don’t say when**, and it matters now: I’ve sent it, so please check. “Already”, “just”, “yet” and “ever” often come with it. In speech, “I have” becomes **“I’ve”**."
+   },
+   "takeaway": [
+    "No time, but it matters now? “Have sent”, like पाठवला आहे.",
+    "वेळ नाही, पण परिणाम आत्ता? “have sent”."
+   ],
+   "heard": {
+    "lead": "In speech, “have” almost disappears. Listen for the small sound.",
+    "rows": [
+     [
+      "I’ve done it.",
+      "“I have” becomes one sound: “ive”.",
+      "मी केलंय."
+     ],
+     [
+      "She’s gone.",
+      "Here, “she’s” means “she has”.",
+      "ती गेलीये."
+     ]
+    ]
+   }
+  }
+ ],
+ "read": {
+  "menu": "Story: have you seen it?",
+  "title": "Have you seen it?",
+  "art": "envelope",
+  "lead": "An email, a small word, and a long evening at the office.",
+  "story": [
+   "At ten in the morning, Omkar got an email from his manager: “Have you sent the file to the client?” He hadn’t. But it was only ten o’clock, so he wrote, “I’m sending it now,” and went to get some coffee.",
+   "He met Sagar at the coffee machine, and they talked about cricket. Then there was a meeting. Then it was somebody’s birthday, and there was cake.",
+   "At four, another email came. “The client has called twice. Have you sent the file?” Omkar opened his laptop and sent it at once. He took a deep breath. “I’ve sent it,” he wrote.",
+   "His manager replied in one minute. “Great. When did you send it?”",
+   "It was a short question, and every word was correct. Omkar looked at it for a long time. “I have sent it recently,” he wrote.",
+   "“How recently?”",
+   "Omkar looked at the clock. “Before your last email,” he typed. Then he deleted it. “After your last email,” he typed. “But before this one.”"
+  ],
+  "gloss": [
+   [
+    "He hadn’t",
+    "त्याने पाठवली नव्हती"
+   ],
+   [
+    "at once",
+    "लगेच"
+   ],
+   [
+    "recently",
+    "अलीकडेच, नुकतंच"
+   ],
+   [
+    "he deleted it",
+    "त्याने ते खोडलं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "At ten, what was true?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "Omkar was sending the file.",
+      "reason": "He **said so**, but he went to get coffee."
+     },
+     {
+      "text": "The client already had the file.",
+      "reason": "Then the client **wouldn’t have called twice**."
+     },
+     {
+      "text": "The file was still with Omkar.",
+      "reason": "“He **hadn’t**“ means that he hadn’t sent it."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why was “When did you send it?” harder than “Have you sent it?”",
+    "correct": 2,
+    "options": [
+     {
+      "text": "It has a grammar mistake in it.",
+      "reason": "The story says that **every word was correct**."
+     },
+     {
+      "text": "It asks about a different file.",
+      "reason": "It’s **the same file**."
+     },
+     {
+      "text": "It asks for the exact time.",
+      "reason": "“When did” wants **a finished time**. “Have you” only asks about the result."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What did Omkar’s last answer tell his manager?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "He sent it at ten in the morning.",
+      "reason": "At ten, he **went to get coffee**."
+     },
+     {
+      "text": "He hasn’t sent it at all.",
+      "reason": "He has. He sent it **at four**."
+     },
+     {
+      "text": "He sent it only after being asked again.",
+      "reason": "“After your last email” says so, **politely but clearly**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "“I’ve sent it” म्हटलं, की **कधी ते सांगावं लागत नाही**. म्हणून ओमकारने तेच लिहिलं. पण मॅनेजरने “When did you send it?” विचारलं, आणि **वेळ सांगणं भाग पडलं**. शेवटी त्याने घड्याळातली वेळ न सांगता ईमेलच्या आधी आणि नंतर अशी वेळ सांगितली!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "reply in one minute",
+    "mr": "एका मिनिटात उत्तर देणं",
+    "pair": "-त is “in”: the reply takes one minute or less. “After one minute” means that nothing happens before that.",
+    "place": "the lesson",
+    "seen": "replied in one minute",
+    "example": "She replied in five minutes."
+   },
+   {
+    "en": "get an email",
+    "mr": "ईमेल येणं",
+    "pair": "In Marathi, the email comes to you: ईमेल आला. In English, you usually get it.",
+    "place": "the lesson",
+    "seen": "got an email",
+    "example": "Did you get my email?"
+   },
+   {
+    "en": "call twice",
+    "mr": "दोनदा फोन करणं",
+    "pair": "दोनदा is one word, and so is “twice”. For three or more, say “three times”.",
+    "place": "the lesson",
+    "seen": "has called twice",
+    "example": "I’ve called him twice today."
+   },
+   {
+    "en": "at once",
+    "mr": "लगेच",
+    "pair": "“At once” is लगेच. “All at once” means all together, or suddenly.",
+    "place": "the lesson",
+    "seen": "at once",
+    "example": "Please come at once."
+   },
+   {
+    "en": "get some coffee",
+    "mr": "कॉफी आणणं",
+    "pair": "“Get” is आणणं here. “Some” makes it easy and friendly.",
+    "place": "the lesson",
+    "seen": "get some coffee",
+    "example": "Shall I get some water?"
+   },
+   {
+    "en": "talk about cricket",
+    "mr": "क्रिकेटबद्दल बोलणं",
+    "pair": "-बद्दल is “about”. But “discuss” takes no “about”: we discussed cricket.",
+    "place": "the lesson",
+    "seen": "talked about cricket",
+    "example": "We talked about the trip."
+   },
+   {
+    "en": "look at the clock",
+    "mr": "घड्याळ बघणं",
+    "pair": "In Marathi, you see the clock. In English, you look at it.",
+    "place": "the lesson",
+    "seen": "looked at the clock",
+    "example": "He kept looking at the clock."
+   },
+   {
+    "en": "a short question",
+    "mr": "छोटा प्रश्न",
+    "pair": "छोटा has two words in English. A question or a visit is short. A room or a bag is small.",
+    "place": "the lesson",
+    "seen": "a short question",
+    "example": "It was a short visit."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला अजून तिचा ईमेल आलेला नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "I haven’t got her email yet.",
+     "I haven’t received her email yet.",
+     "I haven’t had her email yet.",
+     "I still haven’t got her email.",
+     "I still haven’t received her email.",
+     "I haven’t yet got her email.",
+     "I haven’t yet received her email.",
+     "I haven’t got an email from her yet.",
+     "I haven’t got any email from her yet.",
+     "I haven’t received an email from her yet.",
+     "I haven’t received any email from her yet.",
+     "I haven’t had an email from her yet.",
+     "I haven’t had any email from her yet.",
+     "I haven’t gotten her email yet."
+    ],
+    "reason": "ईमेल येणं is **“get an email”**. अजून नाही is “not yet”."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Which sentence is correct?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "I’ve seen this film three time.",
+      "reason": "More than one: **“times”**."
+     },
+     {
+      "text": "I’ve seen this film thrice time.",
+      "reason": "“Thrice” is an old word, and it doesn’t take **“time”**."
+     },
+     {
+      "text": "I’ve seen this film three times.",
+      "reason": "“Twice” is for two. For three or more, **“three times”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "आम्ही मीटिंगबद्दल बोललो.",
+    "quoteMr": true,
+    "parts": [
+     "about",
+     "we",
+     "talked",
+     "the meeting"
+    ],
+    "accepted": [
+     "We talked about the meeting."
+    ],
+    "reason": "-बद्दल is **“about”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "What’s done, and when",
+  "art": "clip",
+  "lead": "This is the sentence that every manager, guide and parent asks for: what have you done, and when did you do it?",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write two sentences about your week. In the first, say what you’ve done, with no time. In the second, say when you did one part of it.",
+    "model": [
+     "I’ve finished the first chapter of my project.",
+     "I showed it to my guide on Tuesday, and she liked the graphs."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write two sentences about your week. In the first, say what you’ve done, with no time. In the second, say when you did one part of it.",
+    "model": [
+     "I’ve updated the price list and sent it to the team.",
+     "I checked the figures with Meera on Thursday."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "परिणाम आत्ता महत्त्वाचा: have.",
+    "The result, with no time: “I’ve finished”, “I’ve sent”."
+   ],
+   [
+    "वेळ सांगताना: साधा भूतकाळ.",
+    "The time: “on Tuesday”, “yesterday”, with the simple past."
+   ]
+  ],
+  "checks": [
+   "The sentence with “have” doesn’t name a finished time.",
+   "The sentence with a time has no “have”.",
+   "After “have”, you’ve used the third form: “done”, “gone”, “written”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I have spoken to her yesterday.",
+   "accepted": [
+    "I spoke to her yesterday.",
+    "I talked to her yesterday.",
+    "I spoke with her yesterday.",
+    "Yesterday, I spoke to her."
+   ],
+   "reason": "“Yesterday” is **finished**: “spoke”."
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तू कधी गोव्याला गेलायस का?",
+   "quoteMr": true,
+   "accepted": [
+    "Have you ever been to Goa?",
+    "Have you ever gone to Goa?",
+    "Have you ever visited Goa?",
+    "Have you been to Goa?"
+   ],
+   "reason": "कधी here means “at any time in your life”, so **“have you ever”**. “Been to” means that you went and came back."
+  },
+  {
+   "id": "t3",
+   "type": "choose",
+   "ask": "You’re in a hurry, but your colleague can’t start without the key. What do you tell her?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "I’m leaving the key with Aisha.",
+     "reason": "This says that you’re doing it **now or later**."
+    },
+    {
+     "text": "I’ve leave the key with Aisha.",
+     "reason": "After “I’ve”, use **the third form: “left”**."
+    },
+    {
+     "text": "I’ve left the key with Aisha.",
+     "reason": "The result matters **now: the key is there**."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I am having two exams next week.",
+   "accepted": [
+    "I have two exams next week.",
+    "Next week, I have two exams."
+   ],
+   "reason": "From lesson 6: exams are **something you have**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मुंबईला जायला तीन तास लागले.",
+   "quoteMr": true,
+   "parts": [
+    "three hours",
+    "it took",
+    "to get",
+    "to Mumbai"
+   ],
+   "accepted": [
+    "It took three hours to get to Mumbai."
+   ],
+   "reason": "From lesson 2: लागले starts with **“it”**. The time is finished, so “took”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "when",
+    "ask": "मी तो काल पाठवला. Why can’t you say “I have sent it yesterday”?",
+    "answer": "“Yesterday” names a finished time. So: I sent it yesterday.",
+    "mr": "वेळ सांगितली, की साधा भूतकाळ."
+   },
+   {
+    "id": "r2",
+    "idea": "result",
+    "ask": "Which English word does the work of आहे in पाठवला आहे? When do you use it?",
+    "answer": "“Have”. When you don’t say when, and the result matters now: I have sent the report.",
+    "mr": "वेळ नाही, परिणाम आत्ता: have."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say लगेच, ईमेल येणं and दोनदा फोन करणं? Use each in a sentence of your own.",
+    "answer": "At once, get an email and call twice. For example: “I got an email from the bank, so I called them at once. I called twice.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "My father has retired in 2020.",
+    "accepted": [
+     "My father retired in 2020.",
+     "In 2020, my father retired."
+    ],
+    "reason": "“In 2020” is **a finished time**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आत्या आली आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "My aunt has come.",
+     "My aunt has arrived.",
+     "My aunt is here.",
+     "My auntie has come.",
+     "My auntie has arrived.",
+     "My auntie is here.",
+     "My aunty has come.",
+     "My aunty has arrived.",
+     "My aunty is here.",
+     "Aunt has come.",
+     "Aunt has arrived.",
+     "Aunt is here.",
+     "Auntie has come.",
+     "Auntie has arrived.",
+     "Auntie is here.",
+     "Aunty has come.",
+     "Aunty has arrived.",
+     "Aunty is here.",
+     "My aunt’s here.",
+     "My aunt’s arrived.",
+     "My aunt’s come.",
+     "My auntie’s here.",
+     "My auntie’s arrived.",
+     "My auntie’s come.",
+     "My aunty’s here.",
+     "My aunty’s arrived.",
+     "My aunty’s come.",
+     "Aunt’s here.",
+     "Aunt’s arrived.",
+     "Aunt’s come.",
+     "Auntie’s here.",
+     "Auntie’s arrived.",
+     "Auntie’s come.",
+     "Aunty’s here.",
+     "Aunty’s arrived.",
+     "Aunty’s come."
+    ],
+    "reason": "आली आहे: she’s **here now**, so “has come” or “has arrived”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your roommate can’t find the milk. You drank it this morning. What do you say?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "Sorry, I’ve finished it at eight this morning.",
+      "reason": "“At eight” names **a finished time**, so there’s no “have”."
+     },
+     {
+      "text": "Sorry, I’m finishing it this morning.",
+      "reason": "“I’m finishing” isn’t for **the past**."
+     },
+     {
+      "text": "Sorry, I finished it this morning.",
+      "reason": "“This morning” is **over**, so “finished”."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तू जेवलास का?",
+    "quoteMr": true,
+    "parts": [
+     "you",
+     "have",
+     "had",
+     "lunch"
+    ],
+    "accepted": [
+     "Have you had lunch?"
+    ],
+    "reason": "No time, and it matters **now**: are you hungry? “Have” goes first."
+   },
+   {
+    "id": "f5",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We didn’t went to the wedding.",
+    "accepted": [
+     "We didn’t go to the wedding.",
+     "We did not go to the wedding."
+    ],
+    "reason": "From lesson 3: “didn’t” shows the past, so the action stays **“go”**."
+   }
+  ]
+ }
+}

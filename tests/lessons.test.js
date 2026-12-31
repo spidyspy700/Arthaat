@@ -16,6 +16,7 @@ for (const [file, lesson] of lessons) {
     const ids = [...exercises(lesson), ...lesson.revision.recall].map((x) => x.id);
     assert.equal(new Set(ids).size, ids.length);
     assert.ok(ids.every(Boolean));
+    assert.ok(lesson.test.length === 5 && lesson.revision.fresh.length >= 4 && lesson.read.ask.length === 3 && lesson.words.ask.length >= 3);
     for (const x of exercises(lesson)) {
       if (x.type === 'choose') {
         assert.ok(x.options[x.correct], x.id);
@@ -106,7 +107,7 @@ for (const [file, lesson] of lessons) {
   });
 
   test(`${file}: eight word partners, each met in the lesson, with Marathi, how the two differ, and an example, and remembered in revision`, () => {
-    const text = [...lesson.read.story, ...lesson.write.versions.flatMap((v) => v.model)].join('\n');
+    const text = [lesson.read.title, ...lesson.read.story, ...lesson.write.versions.flatMap((v) => v.model), ...(lesson.goal.whole?.rows ?? []).map((b) => b.text)].join('\n');
     assert.equal(lesson.words.list.length, 8);
     for (const w of lesson.words.list) {
       assert.ok(w.en && w.mr && w.pair && w.place && w.example, w.en);

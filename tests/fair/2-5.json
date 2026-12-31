@@ -1,0 +1,39 @@
+{
+ "a4": [
+  [
+   "When I called, she’d left home."
+  ],
+  [
+   "She left home when I called.",
+   "When I called, she has left home."
+  ]
+ ],
+ "b4": [
+  [],
+  [
+   "Until we reached the station, the rain had stopped.",
+   "By the time we reached to the station, the rain has stopped."
+  ]
+ ],
+ "w2": [
+  [],
+  [
+   "I’ll come in half hour.",
+   "I’ll come after half hour."
+  ]
+ ],
+ "t3": [
+  [],
+  [
+   "Till I woke up, my mother had made breakfast.",
+   "By the time I woke up, my mother made the breakfast ready."
+  ]
+ ],
+ "f2": [
+  [],
+  [
+   "When he came, we ate.",
+   "We have eaten when he came."
+  ]
+ ]
+}

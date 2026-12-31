@@ -276,13 +276,14 @@ function speaking(s) {
 
 /* ---------- the pages ---------- */
 const pages = isTest ? [
-  { id: 'goal', menu: lesson.goal.menu }, { id: 'questions', menu: 'Ten questions' }, { id: 'write', menu: lesson.write.menu }, { id: 'ways', menu: lesson.ways.menu }, { id: 'result', menu: lesson.result.menu },
+  { id: 'goal', menu: lesson.goal.menu }, { id: 'questions', menu: lesson.goal.parts[0][0] }, { id: 'write', menu: lesson.write.menu }, { id: 'ways', menu: lesson.ways.menu }, { id: 'result', menu: lesson.result.menu },
 ] : [
   { id: 'goal', menu: lesson.goal.menu }, ...ideas.map(({ id, menu }) => ({ id, menu })),
   { id: 'read', menu: lesson.read.menu }, { id: 'words', menu: lesson.words.menu }, { id: 'write', menu: lesson.write.menu }, ...(lesson.speak ? [{ id: 'speak', menu: lesson.speak.menu }] : []), { id: 'check', menu: 'Check yourself' }, { id: 'minute', menu: 'In one minute' },
 ];
-// The chapter test: ten questions, a real message, one thought three ways, and what to do next.
+// The chapter test: its questions, a real message, one thought three ways, and what to do next.
 const asQuestion = (id) => question(lesson.questions.find((q) => q.id === id), { after: (correct) => { (store.results ??= {})[id] = correct; save(); } });
+const counted = ['', 'one', 'two', 'three', 'four'][ideas.length];
 const testSteps = () => [
   { id: 'goal', page: 'goal', scene: lesson.goal.scene, label: 'Before you start', title: `${number}. ${lesson.title}`, titleMr: lesson.titleMr, lead: lesson.goal.lead, last: true, body: testGoal },
   ...lesson.screens.map((s, i) => ({ id: s.id, page: 'questions', art: 'clip', label: 'Say it', title: s.title, lead: s.lead, last: i === lesson.screens.length - 1, body: () => s.questions.map(asQuestion) })),
@@ -318,13 +319,13 @@ const lessonSteps = isTest ? testSteps() : [
   { ...lesson.words, id: 'words', page: 'words', label: 'Words', last: true, body: wordsPage },
   { ...lesson.write, id: 'write', page: 'write', label: 'Write', last: true, body: () => [writing(lesson.write)] },
   ...(lesson.speak ? [{ ...lesson.speak, id: 'speak', page: 'speak', label: 'Speak', last: true, body: () => [speaking(lesson.speak)] }] : []),
-  { id: 'check', page: 'check', label: 'Check yourself', title: 'Five quick questions', lead: lesson.testLead ?? 'One look back at the three things you’ve learned.', last: true, body: () => lesson.test.map((q) => question(q)) },
-  { id: 'minute', page: 'minute', label: 'In one minute', title: 'The whole lesson in three lines', last: true, body: oneMinute },
+  { id: 'check', page: 'check', label: 'Check yourself', title: 'Five quick questions', lead: lesson.testLead ?? 'One look back at the things you’ve learned.', last: true, body: () => lesson.test.map((q) => question(q)) },
+  { id: 'minute', page: 'minute', label: 'In one minute', title: `The whole lesson in ${counted} lines`, last: true, body: oneMinute },
 ];
 const oldOnes = { id: 'revision-mistakes', label: 'Revision', title: 'A few questions from earlier', lead: 'Some you missed, and some are back to see whether you still know them.', body: oldMistakes };
 const revisionSteps = isTest ? [oldOnes] : [
   { id: 'revision', label: 'Revision', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map((r) => recall(r))] },
-  { id: 'revision-fresh', label: 'Revision', title: 'The same three things in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
+  { id: 'revision-fresh', label: 'Revision', title: `The same ${counted} things in new sentences`, body: () => revision.fresh.map((q) => question(q, { review: true })) },
   oldOnes,
 ];
 
@@ -340,7 +341,17 @@ function goalPage() {
   const build = el('div', 'build');
   build.append(el('p', 'build__en', lesson.goal.build.en), inMr('p', '', lesson.goal.build.mr));
   const first = challenge(lesson.goal.hook, (threads) => { redraw = threads.redraw; redraw(); });
-  return [section('आधी हे करून पहा', 'Try this first'), first, section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
+  return [...(lesson.goal.whole ? wholeThing(lesson.goal.whole) : []), section('आधी हे करून पहा', 'Try this first'), first, section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
+}
+// From chapter 10 a lesson opens with the finished thing, an email or an answer. The note beside a part says what it does, with a link to the grammar behind it.
+function wholeThing({ title, lead, rows }) {
+  const list = el('ol', 'whole');
+  for (const { text, note, lesson: from } of rows) {
+    const li = el('li', note ? 'whole__part' : ''), side = el('p', 'whole__note', note);
+    if (from && ids.includes(from)) { const a = el('a', '', `Lesson ${lessonNumber(from)}`); a.href = `?lesson=${from}`; side.append(' ', a); }
+    li.append(el('p', 'whole__text', text), ...(note ? [side] : [])); list.append(li);
+  }
+  return [section('आधी पूर्ण पहा', 'See the whole thing'), el('h2', 'whole__title', title), el('p', 'lead', lead), list];
 }
 function model({ model: m }) {
   const box = el('div', 'model'), hears = el('div', 'model__hears');
@@ -411,7 +422,7 @@ function summary() { const list = el('ol', 'plan plan--big'); ideas.map((idea) =
 const plural = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
 function oneMinute() {
   const n = store.progress.mistakes.length, box = el('div', 'gloss');
-  box.append(el('p', '', `When you come back tomorrow, the site opens with 5 minutes of revision: the three things and the new words from memory, ${revision.fresh.length} new sentences, and ${n ? plural(n, 'question') + ' you got wrong today' : 'nothing from today’s mistakes, because you haven’t made any'}. Mistakes come back after 1 day, then 3 days, then 7.`));
+  box.append(el('p', '', `When you come back tomorrow, the site opens with 5 minutes of revision: the ${counted} things and the new words from memory, ${revision.fresh.length} new sentences, and ${n ? plural(n, 'question') + ' you got wrong today' : 'nothing from today’s mistakes, because you haven’t made any'}. Mistakes come back after 1 day, then 3 days, then 7.`));
   const go = button('Try tomorrow’s revision now', 'button', () => { finishLesson(); location.hash = 'revision'; });
   return [summary(), section('उजळणी', 'Revision'), box, go];
 }
@@ -541,7 +552,7 @@ function finished() {
     return ending('You’ve reached the end of the chapter', (after ? `The next chapter is “${chapter}”.` : `The next chapter is “${chapter}”. It’s being written, and it will appear on the start page when it’s ready.`) + aim(),
       onward, ...rest, ['Take the test again', again({ results: {}, skipRevision: false })]);
   }
-  ending(`Lesson ${number} is done`, (after ? `Next is lesson ${lessonNumber(after.id)}: ${after.title}. Go on now, or come back tomorrow for five minutes of revision first.` : 'The next lesson is being written. Come back tomorrow for five minutes of revision.') + aim(),
+  ending(`Lesson ${number} is done`, (after ? `Next is lesson ${lessonNumber(after.id)}: ${after.title}. Go on now, or come back tomorrow for five minutes of revision first.` : 'That was the last lesson of the course. Come back tomorrow for five minutes of revision, and keep saying your Marathi thoughts in English.') + aim(),
     onward, ...rest, ['Do this lesson again', again()]);
 }
 function revised() {

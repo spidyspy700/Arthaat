@@ -1,0 +1,923 @@
+{
+ "id": "2-6",
+ "chapter": 2,
+ "title": "The future",
+ "titleMr": "पुढची गोष्ट",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "busstand",
+  "lead": "Marathi can use जातो, जातोय or जाणार for tomorrow. English also has several ways, and each one tells the listener something extra: is it already arranged, or did you decide just now?",
+  "hook": {
+   "mr": "फोन वाजतोय. मी घेतो!",
+   "options": [
+    "The phone’s ringing. I get it!",
+    "The phone’s ringing. I’ll get it!"
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "फोन वाजतोय",
+     "मी",
+     "घेतो"
+    ],
+    "en": [
+     "The phone’s ringing",
+     "I’ll",
+     "get it"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      "key"
+     ],
+     [
+      2,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "मराठीत “घेतो” म्हटलं, की पुरेसं आहे. इंग्रजीत हे आत्ताच ठरवलं, हे **“I’ll” मुळे कळतं**. नुसतं “I get it” म्हणजे **“मला समजलं”**!"
+  },
+  "can": [
+   {
+    "idea": "arranged",
+    "mark": "I’m going",
+    "en": "Already arranged: “I’m going”",
+    "mr": "आधीच ठरलेलं: “I’m going”"
+   },
+   {
+    "idea": "decided",
+    "mark": "I’ll help",
+    "en": "Decided right now: “I’ll”",
+    "mr": "आत्ताच ठरवलं: “I’ll”"
+   }
+  ],
+  "build": {
+   "en": "Wait, I’ll help you with those bags as soon as I find my keys.",
+   "mr": "थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+  }
+ },
+ "ideas": [
+  {
+   "id": "arranged",
+   "menu": "Already arranged",
+   "title": "Already arranged: “I’m going”",
+   "titleMr": "आधीच ठरलेलं: “I’m going”",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "I will going to Pune on Friday.",
+     "right": "I’m going to Pune on Friday.",
+     "why": "“Will” and “going” are **two different ways**. Don’t mix them.",
+     "mr": "मी शुक्रवारी पुण्याला जातोय."
+    },
+    {
+     "wrong": "What do you do tonight?",
+     "right": "What are you doing tonight?",
+     "why": "You’re asking about **a plan**, so “are you doing”.",
+     "mr": "आज रात्री काय करतोयस?"
+    },
+    {
+     "wrong": "I will be going to a wedding tomorrow, so I can’t come.",
+     "right": "I’m going to a wedding tomorrow, so I can’t come.",
+     "why": "It isn’t wrong, but it’s **longer than it needs to be**. “I’m going” is clear and natural.",
+     "mr": "मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’m going to Mumbai tomorrow.",
+     "mr": "मी उद्या मुंबईला जातोय."
+    },
+    {
+     "en": "I’m going to Mumbai tomorrow, and I’m meeting my cousin for lunch.",
+     "add": "and I’m meeting my cousin for lunch",
+     "note": "You’ve **fixed it with your cousin**, so “I’m meeting”.",
+     "mr": "मी उद्या मुंबईला जातोय, आणि बहिणीला जेवायला भेटतोय."
+    },
+    {
+     "en": "I’m going to Mumbai tomorrow, and I’m meeting my cousin for lunch before my interview at three.",
+     "add": "before my interview at three",
+     "note": "The exact time comes **last**, as in lesson 1.",
+     "mr": "मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Your friend asks about Saturday. You’ve already bought the tickets for a play. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I’m seeing a play on Saturday.",
+       "reason": "The tickets are bought, so it’s **arranged**."
+      },
+      {
+       "text": "I see a play on Saturday.",
+       "reason": "The short form is for **habits and timetables**."
+      },
+      {
+       "text": "I’ll seeing a play on Saturday.",
+       "reason": "After “I’ll” comes the **short form: “see”**. Don’t mix the two."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आम्ही पुढच्या महिन्यात नवीन घरात रहायला जातोय.",
+     "quoteMr": true,
+     "parts": [
+      "a new flat",
+      "we’re",
+      "moving into",
+      "next month"
+     ],
+     "accepted": [
+      "We’re moving into a new flat next month.",
+      "Next month, we’re moving into a new flat."
+     ],
+     "reason": "It’s already **arranged**: “we’re moving into”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Aisha is come for dinner tonight.",
+     "accepted": [
+      "Aisha is coming for dinner tonight.",
+      "Tonight, Aisha is coming for dinner.",
+      "Aisha is coming to dinner tonight."
+     ],
+     "reason": "After “is”, the action takes **“-ing”**: “coming”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी सोमवारी डॉक्टरांना भेटतोय.",
+     "quoteMr": true,
+     "accepted": [
+      "I’m seeing the doctor on Monday.",
+      "I’m meeting the doctor on Monday.",
+      "I’m visiting the doctor on Monday.",
+      "I’m going to see the doctor on Monday.",
+      "On Monday, I’m seeing the doctor.",
+      "On Monday, I’m meeting the doctor.",
+      "On Monday, I’m visiting the doctor.",
+      "On Monday, I’m going to see the doctor.",
+      "I’m going to the doctor on Monday."
+     ],
+     "reason": "You have an appointment, so it’s **arranged**: “I’m seeing”."
+    }
+   ],
+   "model": {
+    "mr": "मी उद्या मुंबईला जातोय.",
+    "en": "I’m going to Mumbai tomorrow.",
+    "notice": "The ticket is booked. It’s **arranged**, so **“I’m going”** works for tomorrow too."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "उद्या",
+      "मुंबईला",
+      "जातोय"
+     ],
+     "en": [
+      "I’m",
+      "going",
+      "to Mumbai",
+      "tomorrow"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“उद्या जातोय” म्हणजे गोष्ट **आधीच ठरलेली आहे**: तिकीट काढलंय, कोणाला सांगितलंय. इंग्रजीतही तसंच: “I’m going tomorrow”. इथे मराठी आणि इंग्रजी **अगदी एकसारखं** चालतं.",
+    "en": "Use “am”, “is” or “are” with “-ing” and **a time in the future** when the thing is **already arranged**: I’m meeting her on Monday. If you only intend to do it, say **“I’m going to”**: I’m going to learn to swim this year.",
+    "also": [
+     "Timetables use the short form: the train **leaves at six** tomorrow. The railway decided it, not you.",
+     "वेळापत्रकासाठी साधं रूप: the train **leaves at six** tomorrow."
+    ]
+   },
+   "takeaway": [
+    "Ticket booked, people told? I’m going tomorrow.",
+    "ठरलंय? “I’m going tomorrow”, जसं “जातोय”."
+   ]
+  },
+  {
+   "id": "decided",
+   "menu": "Decided right now",
+   "title": "Decided right now: “I’ll”",
+   "titleMr": "आत्ताच ठरवलं: “I’ll”",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "Don’t worry, I tell him tomorrow.",
+     "right": "Don’t worry, I’ll tell him tomorrow.",
+     "why": "It’s **a promise**, so **“I’ll”**.",
+     "mr": "काळजी करू नकोस, मी त्याला उद्या सांगतो."
+    },
+    {
+     "wrong": "I’ll call you when I will reach home.",
+     "right": "I’ll call you when I get home.",
+     "why": "After “when”, **no “will”**. One “will” does the work for the whole sentence.",
+     "mr": "घरी पोहोचलो, की तुला फोन करतो."
+    },
+    {
+     "wrong": "I will not be able to come, I think so.",
+     "right": "I don’t think I’ll be able to come.",
+     "why": "मला वाटतं comes at the end in Marathi. In English, **“I don’t think” goes first**, and then “I’ll”.",
+     "mr": "मला येता येणार नाही असं वाटतं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Wait, I’ll help.",
+     "mr": "थांबा, मी मदत करतो."
+    },
+    {
+     "en": "Wait, I’ll help you with those bags.",
+     "add": "you with those bags",
+     "note": "“Help” takes **the person** first, and then **“with”** and the thing.",
+     "mr": "थांबा, मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+    },
+    {
+     "en": "Wait, I’ll help you with those bags as soon as I find my keys.",
+     "add": "as soon as I find my keys",
+     "note": "After “as soon as”, there’s **no “will”**, though it’s still to come: “I find”.",
+     "mr": "थांबा, मला किल्ल्या मिळाल्या, की लगेच मी तुम्हाला त्या बॅगांसाठी मदत करतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "At a restaurant, the waiter is ready for your order. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I have the masala dosa, please.",
+       "reason": "This says that **it’s already in front of you**."
+      },
+      {
+       "text": "I’m having the masala dosa every day, please.",
+       "reason": "He asked about **now**, not about your habits."
+      },
+      {
+       "text": "I’ll have the masala dosa, please.",
+       "reason": "You’re **deciding now**, so “I’ll”. This is how people order."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "काळजी करू नकोस, मी कोणाला सांगणार नाही.",
+     "quoteMr": true,
+     "parts": [
+      "tell",
+      "won’t",
+      "anyone",
+      "don’t worry",
+      "I"
+     ],
+     "accepted": [
+      "Don’t worry, I won’t tell anyone."
+     ],
+     "reason": "A promise not to: **“won’t”**, and then the short form “tell”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The door is locked, but don’t worry. I open it.",
+     "accepted": [
+      "The door is locked, but don’t worry. I’ll open it.",
+      "The door is locked, but don’t worry. I will open it."
+     ],
+     "reason": "It’s **an offer**, made right now: **“I’ll”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "जागा सापडली, की मी तुला मेसेज करतो.",
+     "quoteMr": true,
+     "accepted": [
+      "I’ll message you as soon as I find a place.",
+      "I’ll message you as soon as I find a seat.",
+      "I’ll message you as soon as I find the place.",
+      "I’ll message you as soon as I find a spot.",
+      "I’ll message you as soon as I find a room.",
+      "I’ll message you when I find a place.",
+      "I’ll message you when I find a seat.",
+      "I’ll message you when I find the place.",
+      "I’ll message you when I find a spot.",
+      "I’ll message you when I find a room.",
+      "I’ll message you once I find a place.",
+      "I’ll message you once I find a seat.",
+      "I’ll message you once I find the place.",
+      "I’ll message you once I find a spot.",
+      "I’ll message you once I find a room.",
+      "I’ll text you as soon as I find a place.",
+      "I’ll text you as soon as I find a seat.",
+      "I’ll text you as soon as I find the place.",
+      "I’ll text you as soon as I find a spot.",
+      "I’ll text you as soon as I find a room.",
+      "I’ll text you when I find a place.",
+      "I’ll text you when I find a seat.",
+      "I’ll text you when I find the place.",
+      "I’ll text you when I find a spot.",
+      "I’ll text you when I find a room.",
+      "I’ll text you once I find a place.",
+      "I’ll text you once I find a seat.",
+      "I’ll text you once I find the place.",
+      "I’ll text you once I find a spot.",
+      "I’ll text you once I find a room.",
+      "As soon as I find a place, I’ll message you.",
+      "As soon as I find a place, I’ll text you.",
+      "As soon as I find a seat, I’ll message you.",
+      "As soon as I find a seat, I’ll text you.",
+      "As soon as I find the place, I’ll message you.",
+      "As soon as I find the place, I’ll text you.",
+      "As soon as I find a spot, I’ll message you.",
+      "As soon as I find a spot, I’ll text you.",
+      "As soon as I find a room, I’ll message you.",
+      "As soon as I find a room, I’ll text you.",
+      "When I find a place, I’ll message you.",
+      "When I find a place, I’ll text you.",
+      "When I find a seat, I’ll message you.",
+      "When I find a seat, I’ll text you.",
+      "When I find the place, I’ll message you.",
+      "When I find the place, I’ll text you.",
+      "When I find a spot, I’ll message you.",
+      "When I find a spot, I’ll text you.",
+      "When I find a room, I’ll message you.",
+      "When I find a room, I’ll text you.",
+      "Once I find a place, I’ll message you.",
+      "Once I find a place, I’ll text you.",
+      "Once I find a seat, I’ll message you.",
+      "Once I find a seat, I’ll text you.",
+      "Once I find the place, I’ll message you.",
+      "Once I find the place, I’ll text you.",
+      "Once I find a spot, I’ll message you.",
+      "Once I find a spot, I’ll text you.",
+      "Once I find a room, I’ll message you.",
+      "Once I find a room, I’ll text you.",
+      "I’ll send you a message as soon as I find a place.",
+      "I’ll send you a message as soon as I find a seat.",
+      "I’ll send you a message as soon as I find the place.",
+      "I’ll send you a message when I find a place.",
+      "I’ll send you a message when I find a seat.",
+      "I’ll send you a message when I find the place.",
+      "I’ll send you a message once I find a place.",
+      "I’ll send you a message once I find a seat.",
+      "I’ll send you a message once I find the place."
+     ],
+     "reason": "A promise: **“I’ll”**. After “as soon as”, **no “will”**: “I find”."
+    }
+   ],
+   "model": {
+    "mr": "थांबा, मी मदत करतो.",
+    "en": "Wait, I’ll help.",
+    "notice": "You decided **this very second**, because you saw the need: **“I’ll”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "थांबा",
+      "मी",
+      "मदत करतो"
+     ],
+     "en": [
+      "Wait",
+      "I’ll",
+      "help"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“मी मदत करतो” हे रोजच्या सवयीलाही चालतं आणि आत्ताच्या निर्णयालाही. इंग्रजीत **आत्ता ठरवलेली गोष्ट**, मदतीची तयारी किंवा वचन असेल, तर **“I’ll” लागतं**. “I help” म्हटलं, की रोजची सवय वाटते.",
+    "en": "Use **“I’ll”** for a decision you make **as you speak**, for an offer and for a promise: I’ll carry that, I’ll call you tonight. “Will” is also for what you believe about the future: it’ll be fine. For “no”, it’s **“won’t”**."
+   },
+   "takeaway": [
+    "Offering, promising, deciding right now? I’ll.",
+    "आत्ताच ठरवलं? मदत? वचन? “I’ll”."
+   ],
+   "heard": {
+    "lead": "In serials, “going to” often sounds like “gonna”. Understand it, but don’t write it.",
+    "rows": [
+     [
+      "I’m gonna call her.",
+      "“I’m going to call her.”",
+      "मी तिला फोन करणार आहे."
+     ],
+     [
+      "It’ll be fine.",
+      "“It will” becomes one quick word.",
+      "सगळं ठीक होईल."
+     ]
+    ]
+   }
+  }
+ ],
+ "read": {
+  "menu": "Story: I’ll do it",
+  "title": "I’ll do it",
+  "art": "mic",
+  "lead": "One wedding, one uncle, and one very useful word.",
+  "story": [
+   "Priya is getting married in December. On Sunday, the whole family meets to divide the work, and her uncle Shyam arrives first.",
+   "“Who’s booking the hall?” asks Priya’s mother.",
+   "“I’ll do it,” says Shyam Kaka.",
+   "“And who’s talking to the caterers?”",
+   "“I’ll talk to them,” he says, and he takes another laddoo.",
+   "By four o’clock, Shyam Kaka is booking the hall, choosing the band, ordering the flowers and meeting the photographer. Everybody claps. Priya’s mother writes his name nine times.",
+   "Two weeks later, she calls him. “Kaka, what’s happening with the hall?”",
+   "“I’ll call them today,” he says warmly.",
+   "“And the band?”",
+   "“I’ll see what I can do.”",
+   "Priya takes the phone. She has learned something about grammar this month. “Kaka,” she says, “don’t tell me what you’ll do. Tell me what you’re doing.”",
+   "There’s a silence. “Right now?” says Shyam Kaka. “I’m eating a laddoo.”"
+  ],
+  "gloss": [
+   [
+    "divide the work",
+    "कामं वाटून घेणं"
+   ],
+   [
+    "the caterers",
+    "केटरिंगवाले"
+   ],
+   [
+    "he says warmly",
+    "तो आपुलकीने म्हणतो"
+   ],
+   [
+    "I’ll see what I can do",
+    "बघतो, काय करता येईल"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why does everybody clap on Sunday?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He brings laddoos for the family.",
+      "reason": "He **eats** them."
+     },
+     {
+      "text": "He offers to do everything.",
+      "reason": "“I’ll” is **an offer or a promise**, and he makes nine."
+     },
+     {
+      "text": "He has already booked the hall.",
+      "reason": "Two weeks later, he **still hasn’t called them**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What does Priya mean by “Tell me what you’re doing”?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She wants to know what he’s eating.",
+      "reason": "That’s how he **chooses to hear it**."
+     },
+     {
+      "text": "She wants to hear about real arrangements.",
+      "reason": "“I’m meeting them on Monday” would show that it’s **arranged**."
+     },
+     {
+      "text": "She wants him to speak more politely.",
+      "reason": "He’s **very polite** already."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does “I’ll see what I can do” usually promise?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "A quick result",
+      "reason": "There’s **no time** in it."
+     },
+     {
+      "text": "A clear “no”",
+      "reason": "It’s softer than “no”, and it **leaves the door open**."
+     },
+     {
+      "text": "Almost nothing",
+      "reason": "It sounds helpful, but it **promises no action**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "प्रियाला विचारायचं होतं, **लग्नाची कोणती कामं चालू आहेत?** पण “What are you doing?” चा अर्थ “आत्ता काय करतोयस?” असाही होतो. काकांनी **सोयीचा अर्थ घेतला**, आणि खरं उत्तर दिलं: लाडू खातोय!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "get married",
+    "mr": "लग्न होणं",
+    "pair": "लग्न होणं is “get married”. After it, “to” and the person: she got married to Nikhil.",
+    "place": "the lesson",
+    "seen": "getting married",
+    "example": "They got married in May."
+   },
+   {
+    "en": "divide the work",
+    "mr": "कामं वाटून घेणं",
+    "pair": "वाटून घेणं is “divide” for work and “share” for food.",
+    "place": "the lesson",
+    "seen": "divide the work",
+    "example": "Let’s divide the work."
+   },
+   {
+    "en": "see what I can do",
+    "mr": "बघतो, काय करता येईल",
+    "pair": "बघतो is “I’ll see” here, not “I’ll look”.",
+    "place": "the lesson",
+    "seen": "see what I can do",
+    "example": "I can’t promise, but I’ll see what I can do."
+   },
+   {
+    "en": "take another",
+    "mr": "अजून एक घेणं",
+    "pair": "“Another” means one more, so it goes with one thing: another cup, but two more cups.",
+    "place": "the lesson",
+    "seen": "another laddoo",
+    "example": "Would you like another cup of tea?"
+   },
+   {
+    "en": "order flowers",
+    "mr": "फुलांची ऑर्डर देणं",
+    "pair": "In Marathi, you give an order. In English, you simply order something.",
+    "place": "the lesson",
+    "seen": "ordering the flowers",
+    "example": "We ordered two coffees."
+   },
+   {
+    "en": "talk to the caterers",
+    "mr": "केटरर्सशी बोलणं",
+    "pair": "-शी is “to”: talk to someone. “Talk with” is also fine.",
+    "place": "the lesson",
+    "seen": "talking to the caterers",
+    "example": "I’ll talk to him tomorrow."
+   },
+   {
+    "en": "what’s happening with",
+    "mr": "-चं काय झालं?",
+    "pair": "A friendly way to ask for an update, without blaming anyone.",
+    "place": "the lesson",
+    "seen": "what’s happening with",
+    "example": "What’s happening with the tickets?"
+   },
+   {
+    "en": "two weeks later",
+    "mr": "दोन आठवड्यांनी",
+    "pair": "-नी is “after”. In a story, English says “two weeks later”. From now, it’s “in two weeks”.",
+    "place": "the lesson",
+    "seen": "Two weeks later",
+    "example": "Two weeks later, they opened the shop."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "माझी बहीण पुढच्या वर्षी लग्न करतेय.",
+    "quoteMr": true,
+    "accepted": [
+     "My sister is getting married next year.",
+     "My sister is going to get married next year.",
+     "Next year, my sister is getting married.",
+     "Next year, my sister is going to get married.",
+     "My sister’s getting married next year."
+    ],
+    "reason": "It’s arranged: “is getting”. लग्न करणं is **“get married”**."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You’d like one more cup of tea. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Could I have another two cup, please?",
+      "reason": "For more than one, it’s **“two more cups”**."
+     },
+     {
+      "text": "Could I have another cup, please?",
+      "reason": "अजून एक is **“another”**, for one thing."
+     },
+     {
+      "text": "Could I have one another cup, please?",
+      "reason": "“Another” already means **“one more”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Let’s give an order for two pizzas.",
+    "accepted": [
+     "Let’s order two pizzas."
+    ],
+    "reason": "In English, you simply **“order”** something."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Tomorrow, and a promise",
+  "art": "clip",
+  "lead": "These two sentences are in almost every message that people send at the end of a day.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write one sentence about something that’s already arranged this week. Then write one promise to a friend.",
+    "model": [
+     "I’m meeting my guide on Thursday at two.",
+     "I’ll send you my notes as soon as I finish the last chapter."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write one sentence about something that’s already arranged this week. Then write one promise to a colleague.",
+    "model": [
+     "We’re presenting the new design to the client on Wednesday.",
+     "I’ll call you as soon as the meeting is over."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "ठरलेलं: I’m + -ing आणि वेळ.",
+    "Already arranged: “I’m meeting”, and the time."
+   ],
+   [
+    "वचन: I’ll, आणि “as soon as” नंतर “will” नको.",
+    "A promise: “I’ll”. After “as soon as”, no “will”."
+   ]
+  ],
+  "checks": [
+   "The arrangement has “am”, “is” or “are”, an “-ing” and a time.",
+   "The promise has “I’ll” and then the short form.",
+   "There’s no “will” after “when” or “as soon as”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Sit down, please. I make some tea.",
+   "accepted": [
+    "Sit down, please. I’ll make some tea.",
+    "Sit down, please. I will make some tea."
+   ],
+   "reason": "**An offer**, made right now: **“I’ll make”**."
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही शनिवारी नवीन गाडी घेतोय.",
+   "quoteMr": true,
+   "accepted": [
+    "We’re buying a new car on Saturday.",
+    "We’re getting a new car on Saturday.",
+    "On Saturday, we’re buying a new car.",
+    "On Saturday, we’re getting a new car.",
+    "We’re going to buy a new car on Saturday."
+   ],
+   "reason": "It’s **arranged**, with a day: “we’re buying”."
+  },
+  {
+   "id": "t3",
+   "type": "choose",
+   "ask": "Which sentence is correct?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "I’ll tell you when I will know the date.",
+     "reason": "One “will” is enough: **“when I know”**."
+    },
+    {
+     "text": "I’ll tell you when I know the date.",
+     "reason": "After “when”, **no “will”**."
+    },
+    {
+     "text": "I tell you when I’ll know the date.",
+     "reason": "The promise needs **“I’ll”**, and “when” doesn’t."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "By the time we got home, the ice cream melted.",
+   "accepted": [
+    "By the time we got home, the ice cream had melted."
+   ],
+   "reason": "From lesson 9: it melted **before you got home**: “had melted”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "ती तीन महिन्यांपासून ही नोकरी शोधतेय.",
+   "quoteMr": true,
+   "parts": [
+    "for three months",
+    "this job",
+    "she",
+    "has been looking for"
+   ],
+   "accepted": [
+    "She has been looking for this job for three months.",
+    "For three months, she has been looking for this job."
+   ],
+   "reason": "From lesson 8: started before, **still going on**, and “for” with a length."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "arranged",
+    "ask": "मी उद्या मुंबईला जातोय. What does “I’m going” tell the listener that “I’ll go” doesn’t?",
+    "answer": "It’s already arranged: the ticket is booked, or somebody knows.",
+    "mr": "ठरलेलं: I’m going."
+   },
+   {
+    "id": "r2",
+    "idea": "decided",
+    "ask": "Someone’s hands are full. Offer to open the door in English. Why not “I open the door”?",
+    "answer": "I’ll open the door for you. “I open” sounds like a habit. “I’ll” is an offer.",
+    "mr": "आत्ता ठरवलं: I’ll."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say लग्न होणं, अजून एक and दोन आठवड्यांनी? Use each in a sentence of your own.",
+    "answer": "Get married, another and two weeks later. For example: “They got married in Goa. Two weeks later, there was another party in Pune.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I’ll wait here until you will finish.",
+    "accepted": [
+     "I’ll wait here until you finish.",
+     "I’ll wait here until you’ve finished.",
+     "I will wait here until you finish."
+    ],
+    "reason": "After “until”, **no “will”**, just as after “when”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी ते उचलतो. ते जड आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "I’ll carry it. It’s heavy.",
+     "I’ll carry that. It’s heavy.",
+     "I’ll lift it. It’s heavy.",
+     "I’ll lift that. It’s heavy.",
+     "I’ll take it. It’s heavy.",
+     "I’ll take that. It’s heavy.",
+     "I’ll pick up it. It’s heavy.",
+     "I’ll pick up that. It’s heavy.",
+     "I’ll carry it, it’s heavy.",
+     "I’ll carry that, it’s heavy.",
+     "I’ll lift it, it’s heavy.",
+     "I’ll lift that, it’s heavy.",
+     "Let me carry it. It’s heavy.",
+     "Let me carry that. It’s heavy.",
+     "Let me lift it. It’s heavy.",
+     "Let me lift that. It’s heavy.",
+     "Let me take it. It’s heavy.",
+     "Let me take that. It’s heavy.",
+     "I’ll pick it up. It’s heavy.",
+     "I’ll pick that up. It’s heavy."
+    ],
+    "reason": "You’re **offering right now**: “I’ll carry it”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your brother asks about your plans for tonight. You’re meeting friends at eight. What do you say?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "I meet some friends at eight.",
+      "reason": "This sounds like **every evening**."
+     },
+     {
+      "text": "I’ll meeting some friends at eight.",
+      "reason": "“Will” and “-ing” **don’t go together** like this."
+     },
+     {
+      "text": "I’m meeting some friends at eight.",
+      "reason": "It’s **arranged**, and it has a time."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "ती घरी आली, की मी तुला सांगतो.",
+    "quoteMr": true,
+    "parts": [
+     "you",
+     "tell",
+     "when",
+     "she",
+     "I’ll",
+     "gets home"
+    ],
+    "accepted": [
+     "I’ll tell you when she gets home.",
+     "When she gets home, I’ll tell you."
+    ],
+    "reason": "A promise: “I’ll tell”. After “when”, **no “will”**."
+   }
+  ]
+ }
+}

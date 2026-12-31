@@ -1,0 +1,127 @@
+title Since and for | पासून आणि इतका वेळ
+scene lane
+lead Even confident speakers say "I am living here since three years". It's word for word from Marathi, where one -पासून does all the work. English divides that work in two.
+hook ती सकाळपासून वाट बघतेय. | *She's been waiting since morning. | She's waiting since morning.
+hookloom ती;सकाळपासून;वाट बघतेय > She's;been waiting;since morning > 0-0 1-2 2-1! ^1
+hookwhy मराठीत "वाट बघतेय" हे आत्तासाठी आणि सकाळपासून दोन्हीला चालतं. इंग्रजीत गोष्ट **आधी सुरू होऊन अजून चालू** असेल, तर एक शब्द जास्त लागतो: **"been"**.
+
+= still | Started before, still going on | आधी सुरू झालं, अजून चालू | have been living | flag | Still going on
+m आम्ही तीन वर्षांपासून पुण्यात राहतोय. | We have been living in Pune for three years. | It **started three years ago**, and it's **still true**. So "have been", and then "-ing".
+l आम्ही;तीन वर्षांपासून;पुण्यात;राहतोय > We;have been living;in Pune;for three years > 0-0 1-3 2-2 3-1! ^1
+u "राहतोय" एकटं असेल, तर "are living". पण "तीन वर्षांपासून" आलं, की इंग्रजीत **भूतकाळ आणि वर्तमान दोन्ही जोडावे लागतात**: have been living. मराठीत हे काम **-पासून एकटाच करतो**.
+v Something began in the past and hasn't stopped: use **"have been"** or "has been" with **"-ing"**. "Are living" is only about now, and "lived" says that it's over. "Have been living" covers **the whole time**.
+k Started before and still going on? Have been doing. | आधी सुरू, अजून चालू? have been doing.
+g We have been living in Pune for three years, but we still get lost. | but we still get lost | "Get lost" is a habit, so it keeps the **short form**. | आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण अजूनही रस्ता चुकतो.
+g We have been living in Pune for three years, but we still get lost in the old city. | in the old city | The place comes **after the action**, as in lesson 1. | आम्ही तीन वर्षांपासून पुण्यात राहतोय, पण जुन्या शहरात अजूनही रस्ता चुकतो.
+x I am working here for two years. | I have been working here for two years. | It started two years ago, so **"am" isn't enough**. | मी दोन वर्षांपासून इथे काम करतोय.
+x She has been learn the violin since May. | She has been learning the violin since May. | After "has been", the action takes **"-ing"**. | ती मे महिन्यापासून व्हायोलिन शिकतेय.
+X How long are you waiting? | How long have you been waiting? | किती वेळापासून asks about **the whole time until now**: "have you been". | तू किती वेळापासून थांबलायस?
+c The bus is late, and you arrived an hour ago. What do you tell your friend?
+* I've been waiting for an hour. | You **started an hour ago**, and you're **still waiting**.
+- I'm waiting for an hour. | This doesn't cover **the time before now**.
+- I waited for an hour. | This says that the waiting **is over**.
+a तो दोन तासांपासून फोनवर बोलतोय. | He ; has been talking ; on the phone ; for two hours. | He began two hours ago and **hasn't stopped**: "has been talking". | He has been talking for two hours on the phone. // For two hours, he has been talking on the phone.
+f They are building this bridge for ten years. | They have been building this bridge for ten years. // They've been building this bridge for ten years. // This bridge has been under construction for ten years. | Ten years ago until now: **"have been building"**.
+s मी सहा महिन्यांपासून जर्मन शिकतोय, आणि मला मजा येतेय. | I've been learning German for [six/6] months, and [I'm enjoying it/it's fun/I'm having fun/I love it/I like it]. // I've been studying German for [six/6] months, and [I'm enjoying it/it's fun/I'm having fun]. | Six months until now: **"have been learning"**. The fun is now: "I'm enjoying it".
+ok I have been learning German for six months and I am enjoying it.
+no I'm learning German since six months, and I'm enjoying it. | I have been learning German since six months, and I'm enjoying it.
+
+= sincefor | "Since" a point, "for" a length | "since" सुरुवात, "for" कालावधी | since | ticket | "Since" or "for"
+m मी मीराला शाळेपासून ओळखतो. | I have known Meera since school. | School is **when it began**, so **"since"**. "Know" takes no "-ing", so it's "have known".
+l मी;मीराला;शाळेपासून;ओळखतो > I;have known;Meera;since school > 0-0 1-2 2-3! 3-1 ^3
+u -पासून दोन प्रश्नांची उत्तरं देतो: **कधी सुरू झालं** आणि **किती वेळ झाला**. सुरुवात सांगितली, तर "since": since Monday, since school. कालावधी सांगितला, तर "for": for two days, for ten years.
+v Ask yourself: is it **a point or a length**? A point on the calendar takes **"since"**: since 2019, since Monday, since I was ten. A length of time takes **"for"**: for a week, for ages.
+k Since Monday. For two days. | सोमवारपासून: since. दोन दिवसांपासून: for.
+g I have known Meera since school, and we have been friends for fifteen years. | and we have been friends for fifteen years | School is **a point**. Fifteen years is **a length**. | मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत.
+g I have known Meera since school, and we have been friends for fifteen years, but she still doesn't remember my birthday. | but she still doesn't remember my birthday | "Remember" is in the mind, so **no "-ing"**, as in lesson 6. | मी मीराला शाळेपासून ओळखतो, आणि आम्ही पंधरा वर्षांपासून मित्र आहोत, पण तिला अजूनही माझा वाढदिवस आठवत नाही.
+x I've been here since two hours. | I've been here for two hours. | Two hours is **a length**, so **"for"**. | मी दोन तासांपासून इथे आहे.
+x She has been ill for Monday. | She has been ill since Monday. | Monday is **when it began**, so **"since"**. | ती सोमवारपासून आजारी आहे.
+X I am knowing him from childhood. | I've known him since childhood. | From -पासून, many people say "from". For a start that reaches now, English says **"since"**. | मी त्याला लहानपणापासून ओळखतो.
+c You joined your company in January. What do you write?
+* I've been here since January. | January is **the point where it began**.
+- I've been here for January. | "For" needs **a length**: for six months.
+- I've been here from January. | For something still going on, it's **"since"**.
+a मी २०१९ पासून हाच फोन वापरतोय. | I ; have been using ; the same phone ; since 2019. | 2019 is **a point**: "since". And you still use it: "have been using". | Since 2019, I have been using the same phone.
+f We haven't met since five years. | We haven't met for five years. // We have not met for five years. // We haven't met in five years. | Five years is **a length**, so **"for"**. You'll hear "in five years" too.
+s आजी चाळीस वर्षांपासून या घरात राहतेय. | [Grandmother/Grandma/My grandmother/My grandma/Aaji/Granny/Our grandmother] has [been living/lived] in this house for [forty/40] years. | Forty years is **a length**: "for". And she still lives there: **"has been living"** or "has lived".
+ok My grandmother has lived in this house for forty years.
+no My grandmother is living in the house since forty years. | My grandmother has been living in this house since forty years.
+
++ read | The new neighbour | cake | Everyone in the lane has been there for a long time. Some of them mention it.
+p Neha moved into the old lane in March. On her first evening, she met Mr Joshi, who was watering his plants. "New?" he asked. "Yes," said Neha. "And you? How long have you been living here?"
+p "Since 1974," said Mr Joshi, and he stood a little straighter. "I've been watering this tree since it was this small." He held up one finger.
+p Neha was impressed. She told Mrs Patil about it the next morning. "1974?" said Mrs Patil. "We've been here since 1971. He's new."
+p For the next month, Neha heard about it from everyone. The milkman had been coming since 1980. The tailor had been cutting trousers in the same shop for thirty-five years, and his scissors were older than Neha.
+p In June, a young couple moved into the flat upstairs. They had two suitcases and one plant, and they looked a little lost. "Have you been living here long?" the woman asked.
+p Neha looked at the lane. She thought about Mr Joshi, Mrs Patil and the scissors. She stood a little straighter. "Since March," she said.
+gl moved into the old lane | जुन्या गल्लीत रहायला आली
+gl He held up one finger | त्याने एक बोट वर केलं
+gl Neha was impressed | नेहावर छाप पडली
+gl they looked a little lost | ते थोडे गोंधळलेले दिसत होते
+c Why does Mrs Patil call Mr Joshi "new"?
+* She came to the lane before him. | She has been there **since 1971**. He came **three years later**.
+- He moved in with Neha in March. | **Neha** moved in in March. He came in 1974.
+- He waters the plants every evening. | That's true, but it **isn't the reason**.
+c Which one is a length of time?
+* thirty-five years | How long? **For thirty-five years**.
+- 1980 | That's **a point**: since 1980.
+- March | That's **a point** too: since March.
+c Why does Neha stand "a little straighter" at the end?
+* She feels like one of the old neighbours. | She does **just what Mr Joshi did**, after only three months.
+- She is taller than the young woman. | The story **doesn't compare** them.
+- She has lived there for many years. | She came in March, and **now it's June**.
+j श्री. जोशी "Since 1974" म्हणताना ताठ उभे राहतात. शेवटी नेहाही **तसंच करते, पण म्हणते, "Since March"**! फक्त तीन महिने झालेत. वाक्य तेच, अभिमान तोच, **फक्त आकडा छोटा**. त्यातच गंमत आहे.
+
++ words
+w move into a flat | फ्लॅटमध्ये रहायला जाणं | रहायला जाणं is "move into". You "move out of" the old one. | moved into the flat | They moved into a bigger flat.
+w water the plants | झाडांना पाणी घालणं | In English, "water" can be the action too: you water the plants. | watering his plants | Could you water the plants while I'm away?
+w the next morning | दुसऱ्या दिवशी सकाळी | दुसरा is "second", but for time English says "next". | the next morning | We left the next morning.
+w hear about something | -बद्दल ऐकणं, कळणं | मला कळलं often becomes "I heard about it". | heard about it | I heard about your new job.
+w hold up a finger | बोट वर करणं | "Hold up" means to raise something and keep it there, so that people can see. | held up one finger | She held up her ticket.
+w look lost | गोंधळलेला दिसणं | दिसतो is "looks", with no "is": he looks lost. | they looked a little lost | You look tired.
+w older than | पेक्षा जुना, मोठा | -पेक्षा is "than". It comes after "older", not before. | older than Neha | This house is older than my father.
+w be impressed | छाप पडणं, कौतुक वाटणं | In Marathi, a छाप falls on you. In English, you are impressed. | Neha was impressed | The whole team was impressed.
+s ती खूप थकलेली दिसतेय. | She looks [very/really/so] tired. // She's looking [very/really/so] tired. | दिसणं is **"look"**. "She looks tired" is the most common, even for now.
+no She is seeing very tired. | She look very tired.
+c You're going on holiday, and your plants need water. What do you ask your neighbour?
+* Could you water my plants? | "Water" is **the action** here.
+- Could you put water my plants? | This needs **"water" alone**, or "give my plants some water".
+- Could you pour my plants? | You pour **water**, not plants.
+a आम्ही दुसऱ्या दिवशी सकाळी निघालो. | We ; left ; the next ; morning. | दुसऱ्या दिवशी is **"the next"** day. | The next morning, we left.
+
++ write | How long have you been doing it? | flag | People ask this at interviews, at weddings and in the lift. Have two good answers ready.
+t College | Write one sentence with "since" and one with "for": about a place, a hobby or a friend. Both things are still true today.
+y I've been playing the tabla since I was eight, and my neighbours have been very patient.
+y I've known my best friend for eleven years.
+t Work | Write one sentence with "since" and one with "for": about a job, a skill or a colleague. Both things are still true today.
+y I've been working with this team since August.
+y I've been trying to clear my inbox for three weeks.
+n अजून चालू आहे ना? have been + -ing. | Is it still going on? "I've been" and "-ing".
+n सुरुवात: since. कालावधी: for. | A starting point takes "since". A length takes "for".
+h Both sentences have "have" or "has".
+h "Since" is followed by a point: a day, a year or an event.
+h "For" is followed by a length: days, months or years.
+
++ test
+f She is teaching here since 2015. | She has been teaching here since 2015. // She's been teaching here since 2015. // She has taught here since 2015. | She started in 2015 and **still teaches**: "has been teaching".
+c How long is one semester? You began in July, and now it's September. What do you say?
+* I've been studying here for two months. | Two months is **a length**, and you're still there.
+- I've been studying here since two months. | "Since" needs **a point**: since July.
+- I'm studying here for two months. | This doesn't cover **the time from July until now**.
+s पाऊस सकाळपासून पडतोय. | It's been raining since [this morning/morning/the morning]. // It has been raining since [this morning/morning/the morning]. // It has rained since [this morning/morning]. // It's been raining all morning. | It started in the morning and **hasn't stopped**. And from lesson 2, the sentence starts with **"it"**.
+no It is raining since morning. | It has been raining for morning.
+f I have finished the book last night. | I finished the book last night. // Last night, I finished the book. | From lesson 7: "last night" is **finished**, so no "have".
+ok Last night I finished the book.
+a तिच्याकडे माझी चावी आहे. | She ; has ; my ; key. | From lesson 6: तिच्याकडे आहे is **"she has"**.
++ revision
+r still | आम्ही तीन वर्षांपासून पुण्यात राहतोय. Which small English word is missing in "We have living in Pune"? | "Been": We have been living in Pune for three years. | आधी सुरू, अजून चालू: have been living.
+r sincefor | When does -पासून become "since", and when does it become "for"? | "Since" for a starting point: since Monday. "For" for a length: for two days. | सोमवारपासून: since. दोन दिवसांपासून: for.
+r words | Which word partners say झाडांना पाणी घालणं, दुसऱ्या दिवशी सकाळी and रहायला जाणं? Use each in a sentence of your own. | Water the plants, the next morning and move into. For example: "We moved into the flat at night. The next morning, my mother was already watering the plants." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f How long do you know him? | How long have you known him? | From the past until now: **"have you known"**. "Know" takes no "-ing".
+s मी गेल्या आठवड्यापासून आजारी आहे. | I've been [ill/sick/unwell] since last week. | Last week is **the point where it began**: "since".
+no I am ill since last week. | I'm sick from last week.
+c Your friend is on the phone and won't stop. What do you tell the others?
+* He's been talking for an hour. | He started an hour ago, and it's **still going on**.
+- He's talking since an hour. | An hour is **a length**, and "is talking" doesn't reach back.
+- He talked for an hour. | This says that he **has stopped**.
+a आम्ही वर्षानुवर्षं इथेच जेवतो. | We've ; been eating ; here ; for years. | वर्षानुवर्षं is **a length**: "for years".
