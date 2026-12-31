@@ -26,7 +26,11 @@
         "en": "“Always” and “already” go with the action",
         "mr": "“always” आणि “already” क्रियेजवळ"
       }
-    ]
+    ],
+    "build": {
+      "en": "Rohan always checks the report before the morning meeting, and today he has already sent it to the client.",
+      "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो, आणि आज त्याने तो क्लायंटला आधीच पाठवला आहे."
+    }
   },
   "ideas": [
     {
@@ -69,29 +73,12 @@
           ],
           "pick": 1
         },
-        "mr": "मराठीत क्रिया शेवटी येते: रोहनने रिपोर्ट तपासला. इंग्रजीत ती मधे येते: Rohan checked the report. मराठीत “रिपोर्ट रोहनने तपासला” असंही चालतं, कारण “-ने” सांगतं, कोणी तपासला. इंग्रजीत “-ने” नाही, म्हणून हा क्रमच सांगतो, कोणी काय केलं.",
+        "mr": "मराठीत क्रिया शेवटी येते, आणि “-ने” सांगतं, कोणी तपासला. इंग्रजीत “-ने” नाही, म्हणून शब्दाची जागाच हे सांगते. त्यामुळे क्रम ठरलेला आहे: आधी कोणी, मग क्रिया, मग काय.",
         "en": "Marathi keeps the action for the end. English puts it in the middle, between the person and the thing. That order tells the reader who did it, so it stays the same however long the sentence gets."
       },
       "takeaway": [
         "Who comes first, then the action, then the thing.",
         "आधी कोणी, मग क्रिया, मग काय."
-      ],
-      "see": [
-        [
-          "Rohan’s team checked the report.",
-          "The “who” is longer now. The order is the same.",
-          "रोहनच्या टीमने रिपोर्ट तपासला."
-        ],
-        [
-          "Rohan’s team is checking the report.",
-          "The action has two words now: “is checking”. The order is the same.",
-          "रोहनची टीम रिपोर्ट तपासत आहे."
-        ],
-        [
-          "Rohan’s team is checking all the reports from last year.",
-          "The “thing” is longer now. The order is still the same.",
-          "रोहनची टीम गेल्या वर्षीचे सगळे रिपोर्ट तपासत आहे."
-        ]
       ],
       "avoid": [
         {
@@ -107,10 +94,11 @@
           "mr": "माझ्या मॅनेजरने बजेट मंजूर केलं आहे."
         },
         {
-          "wrong": "English I speak at work.",
-          "right": "I speak English at work.",
-          "why": "Start with who, “I”, even when English is the topic.",
-          "mr": "ऑफिसमध्ये मी इंग्रजी बोलतो."
+          "wrong": "Hindi I can understand.",
+          "right": "I can understand Hindi.",
+          "why": "Starting with the topic works in Marathi: हिंदी मला समजते. English starts with who, “I”.",
+          "mr": "हिंदी मला समजते.",
+          "fluent": true
         }
       ],
       "try": [
@@ -161,20 +149,116 @@
           "reason": "The action, “has approved”, goes before the thing, “my project”."
         },
         {
-          "id": "a4",
-          "type": "arrange",
-          "ask": "Put this in English",
-          "quote": "आमच्या कॉलेजच्या टीमने दोन मोठ्या स्पर्धा जिंकल्या.",
+          "id": "a5",
+          "type": "type",
+          "ask": "Say this in English",
+          "quote": "माझ्या टीममधल्या दोघांनी सगळे आकडे तपासले.",
           "quoteMr": true,
-          "parts": [
-            "two big competitions",
-            "our college team",
-            "won"
-          ],
           "accepted": [
-            "Our college team won two big competitions."
+            "Two people from my team checked all the figures.",
+            "Two people from my team checked all of the figures.",
+            "Two people from my team checked every figure.",
+            "Two people from my team checked all the numbers.",
+            "Two people from my team checked all of the numbers.",
+            "Two people from my team checked every number.",
+            "Two people from my team have checked all the figures.",
+            "Two people from my team have checked all of the figures.",
+            "Two people from my team have checked every figure.",
+            "Two people from my team have checked all the numbers.",
+            "Two people from my team have checked all of the numbers.",
+            "Two people from my team have checked every number.",
+            "Two people in my team checked all the figures.",
+            "Two people in my team checked all of the figures.",
+            "Two people in my team checked every figure.",
+            "Two people in my team checked all the numbers.",
+            "Two people in my team checked all of the numbers.",
+            "Two people in my team checked every number.",
+            "Two people in my team have checked all the figures.",
+            "Two people in my team have checked all of the figures.",
+            "Two people in my team have checked every figure.",
+            "Two people in my team have checked all the numbers.",
+            "Two people in my team have checked all of the numbers.",
+            "Two people in my team have checked every number.",
+            "Two people on my team checked all the figures.",
+            "Two people on my team checked all of the figures.",
+            "Two people on my team checked every figure.",
+            "Two people on my team checked all the numbers.",
+            "Two people on my team checked all of the numbers.",
+            "Two people on my team checked every number.",
+            "Two people on my team have checked all the figures.",
+            "Two people on my team have checked all of the figures.",
+            "Two people on my team have checked every figure.",
+            "Two people on my team have checked all the numbers.",
+            "Two people on my team have checked all of the numbers.",
+            "Two people on my team have checked every number.",
+            "Two members of my team checked all the figures.",
+            "Two members of my team checked all of the figures.",
+            "Two members of my team checked every figure.",
+            "Two members of my team checked all the numbers.",
+            "Two members of my team checked all of the numbers.",
+            "Two members of my team checked every number.",
+            "Two members of my team have checked all the figures.",
+            "Two members of my team have checked all of the figures.",
+            "Two members of my team have checked every figure.",
+            "Two members of my team have checked all the numbers.",
+            "Two members of my team have checked all of the numbers.",
+            "Two members of my team have checked every number.",
+            "Two of my teammates checked all the figures.",
+            "Two of my teammates checked all of the figures.",
+            "Two of my teammates checked every figure.",
+            "Two of my teammates checked all the numbers.",
+            "Two of my teammates checked all of the numbers.",
+            "Two of my teammates checked every number.",
+            "Two of my teammates have checked all the figures.",
+            "Two of my teammates have checked all of the figures.",
+            "Two of my teammates have checked every figure.",
+            "Two of my teammates have checked all the numbers.",
+            "Two of my teammates have checked all of the numbers.",
+            "Two of my teammates have checked every number.",
+            "Two of my team members checked all the figures.",
+            "Two of my team members checked all of the figures.",
+            "Two of my team members checked every figure.",
+            "Two of my team members checked all the numbers.",
+            "Two of my team members checked all of the numbers.",
+            "Two of my team members checked every number.",
+            "Two of my team members have checked all the figures.",
+            "Two of my team members have checked all of the figures.",
+            "Two of my team members have checked every figure.",
+            "Two of my team members have checked all the numbers.",
+            "Two of my team members have checked all of the numbers.",
+            "Two of my team members have checked every number.",
+            "Two from my team checked all the figures.",
+            "Two from my team checked all of the figures.",
+            "Two from my team checked every figure.",
+            "Two from my team checked all the numbers.",
+            "Two from my team checked all of the numbers.",
+            "Two from my team checked every number.",
+            "Two from my team have checked all the figures.",
+            "Two from my team have checked all of the figures.",
+            "Two from my team have checked every figure.",
+            "Two from my team have checked all the numbers.",
+            "Two from my team have checked all of the numbers.",
+            "Two from my team have checked every number."
           ],
-          "reason": "The parts are longer, but the order is the same: our college team, won, two big competitions."
+          "reason": "The “who” is long: two people from my team. Then the action, and then the thing."
+        }
+      ],
+      "grow": [
+        {
+          "en": "Rohan checked the report.",
+          "mr": "रोहनने रिपोर्ट तपासला."
+        },
+        {
+          "en": "Rohan and two people from his team checked the report.",
+          "add": "and two people from his team",
+          "note": "The “who” is longer. The action still comes right after it.",
+          "mr": "रोहन आणि त्याच्या टीममधल्या दोघांनी रिपोर्ट तपासला."
+        },
+        {
+          "en": "Rohan and two people from his team checked every figure in the report.",
+          "add": "every figure in",
+          "note": "Now the “thing” is longer too. The order hasn’t moved.",
+          "mr": "रोहन आणि त्याच्या टीममधल्या दोघांनी रिपोर्टमधला प्रत्येक आकडा तपासला."
         }
       ]
     },
@@ -224,29 +308,12 @@
           ],
           "pick": 3
         },
-        "mr": "मराठीत वेळ आणि जागा सहसा मधे येतात: रोहनने काल रात्री रिपोर्ट तपासला. इंग्रजीत क्रिया आणि वस्तू शेजारी राहतात: checked the report. त्यांच्या मधे काही येत नाही. म्हणून “last night” शेवटी जातं.",
-        "en": "In English, the action and the thing stay side by side: checked the report. So the place and the time wait until after the thing."
+        "mr": "मराठीत वेळ आणि जागा सहसा मधे येतात. इंग्रजीत क्रिया आणि वस्तू शेजारी राहतात, त्यांच्या मधे काही येत नाही: checked the report. म्हणून “last night” शेवटी जातं.",
+        "en": "In English, the action and the thing stay side by side: checked the report. So the place and the time wait until after the thing. You can also begin with the time: Last night, Rohan checked the report."
       },
       "takeaway": [
         "Place and time go after the thing. If you have both, say the place first.",
         "जागा आणि वेळ शेवटी. दोन्ही असतील, तर आधी जागा, मग वेळ."
-      ],
-      "see": [
-        [
-          "Rohan checked the report at home.",
-          "A place goes in the same position, after the thing.",
-          "रोहनने घरी रिपोर्ट तपासला."
-        ],
-        [
-          "Rohan checked the report at home last night.",
-          "Both together: first the place, then the time.",
-          "रोहनने काल रात्री घरी रिपोर्ट तपासला."
-        ],
-        [
-          "Last night, Rohan checked the report at home.",
-          "You can also begin with the time. The rest keeps its order.",
-          "काल रात्री रोहनने घरी रिपोर्ट तपासला."
-        ]
       ],
       "avoid": [
         {
@@ -256,10 +323,11 @@
           "mr": "रोहनने काल रात्री रिपोर्ट तपासला."
         },
         {
-          "wrong": "We discussed in the meeting the budget.",
-          "right": "We discussed the budget in the meeting.",
-          "why": "The place goes after the thing.",
-          "mr": "आम्ही मीटिंगमध्ये बजेटवर चर्चा केली."
+          "wrong": "I’ll send by evening the file.",
+          "right": "I’ll send the file by evening.",
+          "why": "“Send” and “the file” stay side by side.",
+          "mr": "मी संध्याकाळपर्यंत फाइल पाठवतो.",
+          "fluent": true
         },
         {
           "wrong": "I met yesterday in college my professor.",
@@ -290,17 +358,6 @@
           ]
         },
         {
-          "id": "b2",
-          "type": "type",
-          "ask": "Put the words in the right order",
-          "quote": "Please send by Friday the signed form.",
-          "accepted": [
-            "Please send the signed form by Friday.",
-            "By Friday, please send the signed form."
-          ],
-          "reason": "“Send” and “the signed form” stay side by side. The time goes last."
-        },
-        {
           "id": "b3",
           "type": "arrange",
           "ask": "Put this in English",
@@ -319,6 +376,17 @@
             "In the office yesterday, Meera explained the budget."
           ],
           "reason": "Who, action, thing. Then the place, and then the time."
+        },
+        {
+          "id": "b2",
+          "type": "type",
+          "ask": "Put the words in the right order",
+          "quote": "Please send by Friday the signed form.",
+          "accepted": [
+            "Please send the signed form by Friday.",
+            "By Friday, please send the signed form."
+          ],
+          "reason": "“Send” and “the signed form” stay side by side. The time goes last."
         },
         {
           "id": "b4",
@@ -402,6 +470,24 @@
           ],
           "reason": "Who, action, thing: we presented the project. Then the place, and then the time."
         }
+      ],
+      "grow": [
+        {
+          "en": "Rohan checked the report last night.",
+          "mr": "रोहनने काल रात्री रिपोर्ट तपासला."
+        },
+        {
+          "en": "Rohan checked the report at home last night.",
+          "add": "at home",
+          "note": "Place and time together: the place comes first.",
+          "mr": "रोहनने काल रात्री घरी रिपोर्ट तपासला."
+        },
+        {
+          "en": "Rohan checked the report at home last night, so it was ready before the morning meeting.",
+          "add": "so it was ready before the morning meeting",
+          "note": "The second half has its time at the end too.",
+          "mr": "रोहनने काल रात्री घरी रिपोर्ट तपासला, म्हणून तो सकाळच्या मीटिंगआधी तयार होता."
+        }
       ]
     },
     {
@@ -450,29 +536,12 @@
           ],
           "pick": 1
         },
-        "mr": "“always” हे वेळेसारखं वाटतं, पण ते शेवटी जात नाही. ते क्रियेच्या अगदी आधी येतं: always checks. “has” किंवा “will” असेल, तर त्याच्या लगेच नंतर येतं: has already checked. असं वागणारे शब्द थोडेच आहेत: always, usually, often, never, already, just, also.",
-        "en": "Only a small group of words does this: always, usually, often, never, already, just and also. They go just before the action. If the action has a helper, such as “has” or “will”, they go right after the helper."
+        "mr": "मराठीत “नेहमी” पुढे-मागे केलं, तरी चालतं. इंग्रजीत “always” ची जागा ठरलेली आहे, क्रियेच्या अगदी आधी: always checks. “has” किंवा “will” असेल, तर त्याच्या लगेच नंतर: has already checked.",
+        "en": "A few words do this: always, usually, often, never, already, just and also. They go just before the action, or right after a helper such as “has” or “will”. With “is”, they go after it: Rohan is always careful."
       },
       "takeaway": [
         "“Always”, “already” and “also” go just before the action, and after “has”, “will” or “is”.",
         "“always”, “already”, “also” क्रियेच्या आधी, पण “has”, “will”, “is” च्या नंतर."
-      ],
-      "see": [
-        [
-          "Rohan has already checked the report.",
-          "The helper is “has”, so: has already checked.",
-          "रोहनने रिपोर्ट आधीच तपासला आहे."
-        ],
-        [
-          "Rohan will also check the invoice.",
-          "The helper is “will”, so: will also check.",
-          "रोहन इन्व्हॉइससुद्धा तपासेल."
-        ],
-        [
-          "Rohan is always careful.",
-          "With “is”, it goes after “is”.",
-          "रोहन नेहमी काळजी घेतो."
-        ]
       ],
       "avoid": [
         {
@@ -488,10 +557,11 @@
           "mr": "आम्ही इन्व्हॉइस आधीच पाठवलं आहे."
         },
         {
-          "wrong": "The train comes usually on time.",
-          "right": "The train usually comes on time.",
-          "why": "“Usually” goes before the action, “comes”.",
-          "mr": "ट्रेन सहसा वेळेवर येते."
+          "wrong": "He comes always late.",
+          "right": "He always comes late.",
+          "why": "“Always” goes before the action, “comes”.",
+          "mr": "तो नेहमी उशिरा येतो.",
+          "fluent": true
         }
       ],
       "try": [
@@ -516,16 +586,6 @@
           ]
         },
         {
-          "id": "c2",
-          "type": "type",
-          "ask": "Put the words in the right order",
-          "quote": "She checks always the figures twice.",
-          "accepted": [
-            "She always checks the figures twice."
-          ],
-          "reason": "“Always” goes just before the action, “checks”."
-        },
-        {
           "id": "c3",
           "type": "arrange",
           "ask": "Put this in English",
@@ -545,18 +605,90 @@
           "reason": "“Usually” goes before the action. The time goes last."
         },
         {
-          "id": "c4",
+          "id": "c2",
           "type": "type",
-          "ask": "Say this in English. Use “already”.",
-          "quote": "मी बिल आधीच भरलं आहे.",
+          "ask": "Put the words in the right order",
+          "quote": "She checks always the figures twice.",
+          "accepted": [
+            "She always checks the figures twice."
+          ],
+          "reason": "“Always” goes just before the action, “checks”."
+        },
+        {
+          "id": "c5",
+          "type": "type",
+          "ask": "Say this in English. Use “always” and “already”.",
+          "quote": "मी नेहमी लवकर निघतो, पण आज ट्रेन आधीच गेली आहे.",
           "quoteMr": true,
           "accepted": [
-            "I have already paid the bill.",
-            "I have paid the bill already.",
-            "I have already paid my bill.",
-            "I already paid the bill."
+            "I always leave early, but today the train has already left.",
+            "I always leave early, but today the train has already gone.",
+            "I always leave early, but today the train has already departed.",
+            "I always leave early, but today the train's already left.",
+            "I always leave early, but today the train's already gone.",
+            "I always leave early, but today the train's already departed.",
+            "I always leave early, but the train has already left today.",
+            "I always leave early, but the train has already gone today.",
+            "I always leave early, but the train has already departed today.",
+            "I always leave early, but the train's already left today.",
+            "I always leave early, but the train's already gone today.",
+            "I always leave early, but the train's already departed today.",
+            "I always start early, but today the train has already left.",
+            "I always start early, but today the train has already gone.",
+            "I always start early, but today the train has already departed.",
+            "I always start early, but today the train's already left.",
+            "I always start early, but today the train's already gone.",
+            "I always start early, but today the train's already departed.",
+            "I always start early, but the train has already left today.",
+            "I always start early, but the train has already gone today.",
+            "I always start early, but the train has already departed today.",
+            "I always start early, but the train's already left today.",
+            "I always start early, but the train's already gone today.",
+            "I always start early, but the train's already departed today.",
+            "I always set off early, but today the train has already left.",
+            "I always set off early, but today the train has already gone.",
+            "I always set off early, but today the train has already departed.",
+            "I always set off early, but today the train's already left.",
+            "I always set off early, but today the train's already gone.",
+            "I always set off early, but today the train's already departed.",
+            "I always set off early, but the train has already left today.",
+            "I always set off early, but the train has already gone today.",
+            "I always set off early, but the train has already departed today.",
+            "I always set off early, but the train's already left today.",
+            "I always set off early, but the train's already gone today.",
+            "I always set off early, but the train's already departed today.",
+            "I always set out early, but today the train has already left.",
+            "I always set out early, but today the train has already gone.",
+            "I always set out early, but today the train has already departed.",
+            "I always set out early, but today the train's already left.",
+            "I always set out early, but today the train's already gone.",
+            "I always set out early, but today the train's already departed.",
+            "I always set out early, but the train has already left today.",
+            "I always set out early, but the train has already gone today.",
+            "I always set out early, but the train has already departed today.",
+            "I always set out early, but the train's already left today.",
+            "I always set out early, but the train's already gone today.",
+            "I always set out early, but the train's already departed today."
           ],
-          "reason": "The helper is “have”, so: have already paid."
+          "reason": "“Always” goes before the action, “leave”. “Already” goes right after the helper, “has”."
+        }
+      ],
+      "grow": [
+        {
+          "en": "Rohan always checks the report.",
+          "mr": "रोहन नेहमी रिपोर्ट तपासतो."
+        },
+        {
+          "en": "Rohan always checks the report before the morning meeting.",
+          "add": "before the morning meeting",
+          "note": "“Always” stays with the action. The time goes to the end.",
+          "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो."
+        },
+        {
+          "en": "Rohan always checks the report before the morning meeting, and today he has already sent it to the client.",
+          "add": "and today he has already sent it to the client",
+          "note": "“Already” comes right after “has”. This is the sentence from the first page.",
+          "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो, आणि आज त्याने तो क्लायंटला आधीच पाठवला आहे."
         }
       ]
     }
@@ -653,66 +785,74 @@
     "jokeMr": "हा माणूस प्रत्येक बिल दोनदा तपासतो. पण फुकटचा केक समोर आल्यावर म्हणतो, “कागदपत्रांवर शंका घेणं बरं दिसत नाही.” गंभीर चेहऱ्याने केलेल्या अशा विनोदाला इंग्रजीत “deadpan” म्हणतात. हसू न येता बोललं, की जास्त हसू येतं."
   },
   "words": {
-    "menu": "Eight useful words",
-    "title": "Eight useful words",
+    "menu": "Eight word partners",
+    "title": "Eight word partners",
     "art": "cards",
-    "lead": "All eight are from the story. Say each example aloud, then try the exercises.",
+    "lead": "These words go together in English. In many of them, Marathi picks a different partner. All eight are from the story.",
     "list": [
       {
         "en": "at the last minute",
         "mr": "ऐनवेळी",
         "place": "the story",
         "seen": "at the last minute",
-        "example": "The client changed the date at the last minute."
+        "example": "The client changed the date at the last minute.",
+        "pair": "ऐनवेळी is one word. In English it takes four, and the first is “at”."
       },
       {
         "en": "make sense",
         "mr": "अर्थ लागणं, पटणं",
         "place": "the story",
         "seen": "made perfect sense",
-        "example": "Does this paragraph make sense to you?"
+        "example": "Does this paragraph make sense to you?",
+        "pair": "In Marathi, अर्थ लागतो. In English, something makes sense."
       },
       {
         "en": "in a hurry",
         "mr": "घाईत",
         "place": "the story",
         "seen": "he was in a hurry",
-        "example": "I made a mistake because I was in a hurry."
+        "example": "I made a mistake because I was in a hurry.",
+        "pair": "In Marathi, घाई असते. In English, you are in a hurry."
       },
       {
-        "en": "assume",
+        "en": "assume that",
         "mr": "गृहीत धरणं",
         "place": "the story",
         "seen": "assumed the rest",
-        "example": "I assumed that the meeting was online."
+        "example": "I assumed that the meeting was online.",
+        "pair": "In Marathi, you “hold” it: गृहीत धरतो. English has one word, “assume”."
       },
       {
         "en": "known for",
         "mr": "त्यासाठी ओळखला जाणारा",
         "place": "the story",
         "seen": "a man known for checking",
-        "example": "Our college is known for its library."
+        "example": "Our college is known for its library.",
+        "pair": "ग्रंथालयासाठी becomes “for its library”. Here Marathi and English agree."
       },
       {
-        "en": "question something",
+        "en": "question a bill",
         "mr": "एखाद्या गोष्टीवर शंका घेणं",
         "place": "the story",
         "seen": "question the paperwork",
-        "example": "Nobody questioned the final figure."
+        "example": "Nobody questioned the final figure.",
+        "pair": "In Marathi, शंका घेतो. In English, you question it. You don’t “take a doubt”."
       },
       {
-        "en": "point out",
+        "en": "point out a mistake",
         "mr": "लक्षात आणून देणं",
         "place": "the story",
         "seen": "she pointed out",
-        "example": "Thank you for pointing out the mistake."
+        "example": "Thank you for pointing out the mistake.",
+        "pair": "In Marathi, चूक दाखवतो. “Point out” is softer than “show”."
       },
       {
-        "en": "announce",
+        "en": "announce the results",
         "mr": "जाहीर करणं",
         "place": "the story",
         "seen": "to announce the result",
-        "example": "The college will announce the results on Monday."
+        "example": "The college will announce the results on Monday.",
+        "pair": "In Marathi, निकाल लागतो. In English, someone announces the results."
       }
     ],
     "ask": [
@@ -835,7 +975,8 @@
       "Each sentence starts with who, or with the time.",
       "The action and the thing are side by side.",
       "The place comes before the time.",
-      "“Usually”, “always” or “already” is just before the action, or after “has”, “have” or “will”."
+      "“Usually”, “always” or “already” is just before the action, or after “has”, “have” or “will”.",
+      "You’ve said all three aloud."
     ]
   },
   "test": [

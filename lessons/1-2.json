@@ -1,0 +1,1346 @@
+{
+  "id": "1-2",
+  "chapter": 1,
+  "title": "“It” and “there”",
+  "titleMr": "“it” आणि “there”",
+  "goal": {
+    "menu": "What you’ll learn",
+    "art": "ticket",
+    "lead": "Marathi can leave out a few small words that English always needs. This lesson shows you where they go, so that nobody has to guess what you mean.",
+    "can": [
+      {
+        "idea": "it",
+        "mark": "It",
+        "en": "No one doing the action? Start with “it”",
+        "mr": "कोणीच करत नाही? “it” ने सुरुवात"
+      },
+      {
+        "idea": "there",
+        "mark": "There’s",
+        "en": "Something new? Start with “there”",
+        "mr": "नवीन गोष्ट? “there” ने सुरुवात"
+      },
+      {
+        "idea": "again",
+        "mark": "it",
+        "en": "Don’t drop “it” or “them”",
+        "mr": "“it” किंवा “them” सोडू नका"
+      }
+    ],
+    "build": {
+      "en": "It takes three hours to get to Mumbai, so it’s better to leave early.",
+      "mr": "मुंबईला जायला तीन तास लागतात, म्हणून लवकर निघालेलं बरं."
+    }
+  },
+  "ideas": [
+    {
+      "id": "it",
+      "menu": "Starting with “it”",
+      "title": "No one doing the action? Start with “it”",
+      "titleMr": "कोणीच करत नाही? “it” ने सुरुवात",
+      "art": "train",
+      "model": {
+        "mr": "तीन तास लागतात.",
+        "en": "It takes three hours.",
+        "notice": "Nobody is doing anything here, so “it” takes the place of “who”."
+      },
+      "understand": {
+        "loom": {
+          "mr": [
+            "तीन तास",
+            "लागतात"
+          ],
+          "en": [
+            "It",
+            "takes",
+            "three hours"
+          ],
+          "pairs": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "pick": 0
+        },
+        "mr": "मराठीत “तीन तास लागतात” एवढं पुरतं. इंग्रजी वाक्याला मात्र सुरुवातीला “कोणी” लागतंच. कोणीच काही करत नसेल, तर ती रिकामी जागा “it” भरतं: It takes three hours.",
+        "en": "In the picture above, no Marathi word is joined to “it”. An English sentence needs something in the “who” place, even when nobody is doing anything. So use “it” for time, distance and weather, and in sentences like “It’s better to wait”."
+      },
+      "takeaway": [
+        "If nobody is doing the action, start with “it”.",
+        "कोणीच काही करत नसेल, तर सुरुवात “it” ने."
+      ],
+      "grow": [
+        {
+          "en": "It takes three hours.",
+          "mr": "तीन तास लागतात."
+        },
+        {
+          "en": "It takes three hours to get to Mumbai.",
+          "add": "to get to Mumbai",
+          "note": "“It” stays at the start. The new part says what takes three hours.",
+          "mr": "मुंबईला जायला तीन तास लागतात."
+        },
+        {
+          "en": "It takes three hours to get to Mumbai, so it’s better to leave early.",
+          "add": "so it’s better to leave early",
+          "note": "The second half needs its own “it”. This is the sentence from the first page.",
+          "mr": "मुंबईला जायला तीन तास लागतात, म्हणून लवकर निघालेलं बरं."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "Takes three hours to get to Mumbai.",
+          "right": "It takes three hours to get to Mumbai.",
+          "why": "The Marathi sentence is complete without a “who”. The English one isn’t.",
+          "mr": "मुंबईला जायला तीन तास लागतात."
+        },
+        {
+          "wrong": "Is difficult to find a seat on Mondays.",
+          "right": "It’s difficult to find a seat on Mondays.",
+          "why": "“Difficult” describes the whole job of finding a seat, so “it” begins the sentence.",
+          "mr": "सोमवारी सीट मिळणं कठीण असतं."
+        },
+        {
+          "wrong": "In Pune is very hot today.",
+          "right": "It’s very hot in Pune today.",
+          "why": "Sentences about the weather start with “it”. The place goes later.",
+          "mr": "आज पुण्यात खूप गरम आहे.",
+          "fluent": true
+        }
+      ],
+      "try": [
+        {
+          "id": "a1",
+          "type": "choose",
+          "ask": "Which sentence is complete?",
+          "correct": 1,
+          "options": [
+            {
+              "text": "Is raining in Mumbai.",
+              "reason": "“It” is missing. An English sentence needs a word before “is”."
+            },
+            {
+              "text": "It’s raining in Mumbai.",
+              "reason": "Sentences about the weather start with “it”: it’s raining, it’s hot, it’s windy."
+            },
+            {
+              "text": "In Mumbai is raining.",
+              "reason": "“It” is missing. A place such as “in Mumbai” can’t stand in for it."
+            }
+          ]
+        },
+        {
+          "id": "a2",
+          "type": "arrange",
+          "ask": "Put this in English",
+          "quote": "स्टेशनला पोहोचायला वीस मिनिटं लागतात.",
+          "quoteMr": true,
+          "parts": [
+            "to get to the station",
+            "twenty minutes",
+            "it takes"
+          ],
+          "accepted": [
+            "It takes twenty minutes to get to the station.",
+            "To get to the station, it takes twenty minutes."
+          ],
+          "reason": "“It” comes first, then how long, and then for what."
+        },
+        {
+          "id": "a3",
+          "type": "type",
+          "ask": "Add the missing word",
+          "quote": "Is better to book early.",
+          "accepted": [
+            "It's better to book early."
+          ],
+          "reason": "“Better” describes booking early, so “it” begins the sentence."
+        },
+        {
+          "id": "a4",
+          "type": "type",
+          "ask": "Say this in English. Use “difficult” and “better”.",
+          "quote": "रात्री टॅक्सी मिळणं कठीण असतं, म्हणून लवकर निघालेलं बरं.",
+          "quoteMr": true,
+          "accepted": [
+            "It's difficult to get a taxi at night, so it's better to leave early.",
+            "It's difficult to get a taxi at night, so it's better to start early.",
+            "It's difficult to get a taxi at night, so it's better to set off early.",
+            "It's difficult to get a taxi at night, so it's better to set out early.",
+            "It's difficult to get a taxi at night, so it's better to go early.",
+            "It's difficult to get a taxi at night, so it's best to leave early.",
+            "It's difficult to get a taxi at night, so it's best to start early.",
+            "It's difficult to get a taxi at night, so it's best to set off early.",
+            "It's difficult to get a taxi at night, so it's best to set out early.",
+            "It's difficult to get a taxi at night, so it's best to go early.",
+            "It's difficult to get a cab at night, so it's better to leave early.",
+            "It's difficult to get a cab at night, so it's better to start early.",
+            "It's difficult to get a cab at night, so it's better to set off early.",
+            "It's difficult to get a cab at night, so it's better to set out early.",
+            "It's difficult to get a cab at night, so it's better to go early.",
+            "It's difficult to get a cab at night, so it's best to leave early.",
+            "It's difficult to get a cab at night, so it's best to start early.",
+            "It's difficult to get a cab at night, so it's best to set off early.",
+            "It's difficult to get a cab at night, so it's best to set out early.",
+            "It's difficult to get a cab at night, so it's best to go early.",
+            "It's difficult to get taxis at night, so it's better to leave early.",
+            "It's difficult to get taxis at night, so it's better to start early.",
+            "It's difficult to get taxis at night, so it's better to set off early.",
+            "It's difficult to get taxis at night, so it's better to set out early.",
+            "It's difficult to get taxis at night, so it's better to go early.",
+            "It's difficult to get taxis at night, so it's best to leave early.",
+            "It's difficult to get taxis at night, so it's best to start early.",
+            "It's difficult to get taxis at night, so it's best to set off early.",
+            "It's difficult to get taxis at night, so it's best to set out early.",
+            "It's difficult to get taxis at night, so it's best to go early.",
+            "It's difficult to find a taxi at night, so it's better to leave early.",
+            "It's difficult to find a taxi at night, so it's better to start early.",
+            "It's difficult to find a taxi at night, so it's better to set off early.",
+            "It's difficult to find a taxi at night, so it's better to set out early.",
+            "It's difficult to find a taxi at night, so it's better to go early.",
+            "It's difficult to find a taxi at night, so it's best to leave early.",
+            "It's difficult to find a taxi at night, so it's best to start early.",
+            "It's difficult to find a taxi at night, so it's best to set off early.",
+            "It's difficult to find a taxi at night, so it's best to set out early.",
+            "It's difficult to find a taxi at night, so it's best to go early.",
+            "It's difficult to find a cab at night, so it's better to leave early.",
+            "It's difficult to find a cab at night, so it's better to start early.",
+            "It's difficult to find a cab at night, so it's better to set off early.",
+            "It's difficult to find a cab at night, so it's better to set out early.",
+            "It's difficult to find a cab at night, so it's better to go early.",
+            "It's difficult to find a cab at night, so it's best to leave early.",
+            "It's difficult to find a cab at night, so it's best to start early.",
+            "It's difficult to find a cab at night, so it's best to set off early.",
+            "It's difficult to find a cab at night, so it's best to set out early.",
+            "It's difficult to find a cab at night, so it's best to go early.",
+            "It's difficult to find taxis at night, so it's better to leave early.",
+            "It's difficult to find taxis at night, so it's better to start early.",
+            "It's difficult to find taxis at night, so it's better to set off early.",
+            "It's difficult to find taxis at night, so it's better to set out early.",
+            "It's difficult to find taxis at night, so it's better to go early.",
+            "It's difficult to find taxis at night, so it's best to leave early.",
+            "It's difficult to find taxis at night, so it's best to start early.",
+            "It's difficult to find taxis at night, so it's best to set off early.",
+            "It's difficult to find taxis at night, so it's best to set out early.",
+            "It's difficult to find taxis at night, so it's best to go early.",
+            "It's hard to get a taxi at night, so it's better to leave early.",
+            "It's hard to get a taxi at night, so it's better to start early.",
+            "It's hard to get a taxi at night, so it's better to set off early.",
+            "It's hard to get a taxi at night, so it's better to set out early.",
+            "It's hard to get a taxi at night, so it's better to go early.",
+            "It's hard to get a taxi at night, so it's best to leave early.",
+            "It's hard to get a taxi at night, so it's best to start early.",
+            "It's hard to get a taxi at night, so it's best to set off early.",
+            "It's hard to get a taxi at night, so it's best to set out early.",
+            "It's hard to get a taxi at night, so it's best to go early.",
+            "It's hard to get a cab at night, so it's better to leave early.",
+            "It's hard to get a cab at night, so it's better to start early.",
+            "It's hard to get a cab at night, so it's better to set off early.",
+            "It's hard to get a cab at night, so it's better to set out early.",
+            "It's hard to get a cab at night, so it's better to go early.",
+            "It's hard to get a cab at night, so it's best to leave early.",
+            "It's hard to get a cab at night, so it's best to start early.",
+            "It's hard to get a cab at night, so it's best to set off early.",
+            "It's hard to get a cab at night, so it's best to set out early.",
+            "It's hard to get a cab at night, so it's best to go early.",
+            "It's hard to get taxis at night, so it's better to leave early.",
+            "It's hard to get taxis at night, so it's better to start early.",
+            "It's hard to get taxis at night, so it's better to set off early.",
+            "It's hard to get taxis at night, so it's better to set out early.",
+            "It's hard to get taxis at night, so it's better to go early.",
+            "It's hard to get taxis at night, so it's best to leave early.",
+            "It's hard to get taxis at night, so it's best to start early.",
+            "It's hard to get taxis at night, so it's best to set off early.",
+            "It's hard to get taxis at night, so it's best to set out early.",
+            "It's hard to get taxis at night, so it's best to go early.",
+            "It's hard to find a taxi at night, so it's better to leave early.",
+            "It's hard to find a taxi at night, so it's better to start early.",
+            "It's hard to find a taxi at night, so it's better to set off early.",
+            "It's hard to find a taxi at night, so it's better to set out early.",
+            "It's hard to find a taxi at night, so it's better to go early.",
+            "It's hard to find a taxi at night, so it's best to leave early.",
+            "It's hard to find a taxi at night, so it's best to start early.",
+            "It's hard to find a taxi at night, so it's best to set off early.",
+            "It's hard to find a taxi at night, so it's best to set out early.",
+            "It's hard to find a taxi at night, so it's best to go early.",
+            "It's hard to find a cab at night, so it's better to leave early.",
+            "It's hard to find a cab at night, so it's better to start early.",
+            "It's hard to find a cab at night, so it's better to set off early.",
+            "It's hard to find a cab at night, so it's better to set out early.",
+            "It's hard to find a cab at night, so it's better to go early.",
+            "It's hard to find a cab at night, so it's best to leave early.",
+            "It's hard to find a cab at night, so it's best to start early.",
+            "It's hard to find a cab at night, so it's best to set off early.",
+            "It's hard to find a cab at night, so it's best to set out early.",
+            "It's hard to find a cab at night, so it's best to go early.",
+            "It's hard to find taxis at night, so it's better to leave early.",
+            "It's hard to find taxis at night, so it's better to start early.",
+            "It's hard to find taxis at night, so it's better to set off early.",
+            "It's hard to find taxis at night, so it's better to set out early.",
+            "It's hard to find taxis at night, so it's better to go early.",
+            "It's hard to find taxis at night, so it's best to leave early.",
+            "It's hard to find taxis at night, so it's best to start early.",
+            "It's hard to find taxis at night, so it's best to set off early.",
+            "It's hard to find taxis at night, so it's best to set out early.",
+            "It's hard to find taxis at night, so it's best to go early.",
+            "It's tough to get a taxi at night, so it's better to leave early.",
+            "It's tough to get a taxi at night, so it's better to start early.",
+            "It's tough to get a taxi at night, so it's better to set off early.",
+            "It's tough to get a taxi at night, so it's better to set out early.",
+            "It's tough to get a taxi at night, so it's better to go early.",
+            "It's tough to get a taxi at night, so it's best to leave early.",
+            "It's tough to get a taxi at night, so it's best to start early.",
+            "It's tough to get a taxi at night, so it's best to set off early.",
+            "It's tough to get a taxi at night, so it's best to set out early.",
+            "It's tough to get a taxi at night, so it's best to go early.",
+            "It's tough to get a cab at night, so it's better to leave early.",
+            "It's tough to get a cab at night, so it's better to start early.",
+            "It's tough to get a cab at night, so it's better to set off early.",
+            "It's tough to get a cab at night, so it's better to set out early.",
+            "It's tough to get a cab at night, so it's better to go early.",
+            "It's tough to get a cab at night, so it's best to leave early.",
+            "It's tough to get a cab at night, so it's best to start early.",
+            "It's tough to get a cab at night, so it's best to set off early.",
+            "It's tough to get a cab at night, so it's best to set out early.",
+            "It's tough to get a cab at night, so it's best to go early.",
+            "It's tough to get taxis at night, so it's better to leave early.",
+            "It's tough to get taxis at night, so it's better to start early.",
+            "It's tough to get taxis at night, so it's better to set off early.",
+            "It's tough to get taxis at night, so it's better to set out early.",
+            "It's tough to get taxis at night, so it's better to go early.",
+            "It's tough to get taxis at night, so it's best to leave early.",
+            "It's tough to get taxis at night, so it's best to start early.",
+            "It's tough to get taxis at night, so it's best to set off early.",
+            "It's tough to get taxis at night, so it's best to set out early.",
+            "It's tough to get taxis at night, so it's best to go early.",
+            "It's tough to find a taxi at night, so it's better to leave early.",
+            "It's tough to find a taxi at night, so it's better to start early.",
+            "It's tough to find a taxi at night, so it's better to set off early.",
+            "It's tough to find a taxi at night, so it's better to set out early.",
+            "It's tough to find a taxi at night, so it's better to go early.",
+            "It's tough to find a taxi at night, so it's best to leave early.",
+            "It's tough to find a taxi at night, so it's best to start early.",
+            "It's tough to find a taxi at night, so it's best to set off early.",
+            "It's tough to find a taxi at night, so it's best to set out early.",
+            "It's tough to find a taxi at night, so it's best to go early.",
+            "It's tough to find a cab at night, so it's better to leave early.",
+            "It's tough to find a cab at night, so it's better to start early.",
+            "It's tough to find a cab at night, so it's better to set off early.",
+            "It's tough to find a cab at night, so it's better to set out early.",
+            "It's tough to find a cab at night, so it's better to go early.",
+            "It's tough to find a cab at night, so it's best to leave early.",
+            "It's tough to find a cab at night, so it's best to start early.",
+            "It's tough to find a cab at night, so it's best to set off early.",
+            "It's tough to find a cab at night, so it's best to set out early.",
+            "It's tough to find a cab at night, so it's best to go early.",
+            "It's tough to find taxis at night, so it's better to leave early.",
+            "It's tough to find taxis at night, so it's better to start early.",
+            "It's tough to find taxis at night, so it's better to set off early.",
+            "It's tough to find taxis at night, so it's better to set out early.",
+            "It's tough to find taxis at night, so it's better to go early.",
+            "It's tough to find taxis at night, so it's best to leave early.",
+            "It's tough to find taxis at night, so it's best to start early.",
+            "It's tough to find taxis at night, so it's best to set off early.",
+            "It's tough to find taxis at night, so it's best to set out early.",
+            "It's tough to find taxis at night, so it's best to go early."
+          ],
+          "reason": "Both halves need “it”: it’s difficult, and it’s better."
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "menu": "“There” for something new",
+      "title": "Something new? Start with “there”",
+      "titleMr": "नवीन गोष्ट? “there” ने सुरुवात",
+      "art": "fork",
+      "model": {
+        "mr": "सहा वाजता एक ट्रेन आहे.",
+        "en": "There’s a train at six.",
+        "notice": "The train is news to the listener, so the sentence starts with “there’s”."
+      },
+      "understand": {
+        "loom": {
+          "mr": [
+            "सहा वाजता",
+            "एक ट्रेन",
+            "आहे"
+          ],
+          "en": [
+            "There’s",
+            "a train",
+            "at six"
+          ],
+          "pairs": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              "key"
+            ]
+          ],
+          "pick": 0
+        },
+        "mr": "मराठीत “आहे” शेवटी येतं, आणि तेवढं पुरतं. इंग्रजीत एखादी गोष्ट पहिल्यांदा सांगताना ते सुरुवातीला येतं, “there” बरोबर: There’s a train at six. एकासाठी “there’s”, जास्त असतील तर “there are”.",
+        "en": "“There” tells the listener that something new is coming. After that, they know the thing, so you can call it “it”: There’s a train at six. It’s direct."
+      },
+      "takeaway": [
+        "Telling someone about a thing for the first time? Start with “there’s” or “there are”.",
+        "एखादी गोष्ट पहिल्यांदा सांगताना सुरुवात “there’s” किंवा “there are” ने."
+      ],
+      "grow": [
+        {
+          "en": "There’s a train at six.",
+          "mr": "सहा वाजता एक ट्रेन आहे."
+        },
+        {
+          "en": "There’s a direct train at six.",
+          "add": "direct",
+          "note": "The thing gets longer. “There’s” stays at the start.",
+          "mr": "सहा वाजता एक थेट ट्रेन आहे."
+        },
+        {
+          "en": "There’s a direct train at six, but there are only two seats left.",
+          "add": "but there are only two seats left",
+          "note": "One train, so “there’s”. Two seats, so “there are”.",
+          "mr": "सहा वाजता एक थेट ट्रेन आहे, पण दोनच सीट शिल्लक आहेत."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "At six one train is.",
+          "right": "There’s a train at six.",
+          "why": "This is the Marathi order, with आहे at the end. English opens with “there’s”.",
+          "mr": "सहा वाजता एक ट्रेन आहे."
+        },
+        {
+          "wrong": "There is two seats left.",
+          "right": "There are two seats left.",
+          "why": "Look at what comes next. Two seats, so “there are”.",
+          "mr": "दोन सीट शिल्लक आहेत."
+        },
+        {
+          "wrong": "In our office one cafeteria is there.",
+          "right": "There’s a cafeteria in our office.",
+          "why": "“There” opens the sentence, and the place goes to the end.",
+          "mr": "आमच्या ऑफिसमध्ये एक कॅफेटेरिया आहे.",
+          "fluent": true
+        }
+      ],
+      "try": [
+        {
+          "id": "b1",
+          "type": "choose",
+          "ask": "A new café has opened near your college. How do you tell a friend?",
+          "correct": 1,
+          "options": [
+            {
+              "text": "A new café is there near our college.",
+              "reason": "This puts “there” where Marathi puts आहे. In English, it opens the sentence."
+            },
+            {
+              "text": "There’s a new café near our college.",
+              "reason": "The café is news to your friend, so “there’s” comes first."
+            },
+            {
+              "text": "It’s a new café near our college.",
+              "reason": "“It’s” is for something your friend already knows about."
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "type": "arrange",
+          "ask": "Put this in English",
+          "quote": "या रस्त्यावर दोन बँका आहेत.",
+          "quoteMr": true,
+          "parts": [
+            "on this road",
+            "two banks",
+            "there are"
+          ],
+          "accepted": [
+            "There are two banks on this road.",
+            "On this road, there are two banks."
+          ],
+          "reason": "Two banks, so “there are”. The place goes to the end."
+        },
+        {
+          "id": "b3",
+          "type": "type",
+          "ask": "Correct one word",
+          "quote": "There is three trains before noon.",
+          "accepted": [
+            "There are three trains before noon.",
+            "Before noon, there are three trains."
+          ],
+          "reason": "Three trains, so “there are”."
+        },
+        {
+          "id": "b4",
+          "type": "type",
+          "ask": "Say this in English",
+          "quote": "पाच वाजता एक बस आहे, पण एकच सीट शिल्लक आहे.",
+          "quoteMr": true,
+          "accepted": [
+            "There's a bus at five, but there's only one seat left.",
+            "There's a bus at five, but there's just one seat left.",
+            "There's a bus at five, but only one seat is left.",
+            "There's a bus at five, but there's only one seat remaining.",
+            "There's a bus at five, but only one seat is remaining.",
+            "There's a bus at five, but there's only a single seat left.",
+            "There's a bus at 5, but there's only one seat left.",
+            "There's a bus at 5, but there's just one seat left.",
+            "There's a bus at 5, but only one seat is left.",
+            "There's a bus at 5, but there's only one seat remaining.",
+            "There's a bus at 5, but only one seat is remaining.",
+            "There's a bus at 5, but there's only a single seat left.",
+            "There's a bus at five o'clock, but there's only one seat left.",
+            "There's a bus at five o'clock, but there's just one seat left.",
+            "There's a bus at five o'clock, but only one seat is left.",
+            "There's a bus at five o'clock, but there's only one seat remaining.",
+            "There's a bus at five o'clock, but only one seat is remaining.",
+            "There's a bus at five o'clock, but there's only a single seat left.",
+            "There's a bus at 5 o'clock, but there's only one seat left.",
+            "There's a bus at 5 o'clock, but there's just one seat left.",
+            "There's a bus at 5 o'clock, but only one seat is left.",
+            "There's a bus at 5 o'clock, but there's only one seat remaining.",
+            "There's a bus at 5 o'clock, but only one seat is remaining.",
+            "There's a bus at 5 o'clock, but there's only a single seat left.",
+            "There is one bus at five, but there's only one seat left.",
+            "There is one bus at five, but there's just one seat left.",
+            "There is one bus at five, but only one seat is left.",
+            "There is one bus at five, but there's only one seat remaining.",
+            "There is one bus at five, but only one seat is remaining.",
+            "There is one bus at five, but there's only a single seat left.",
+            "There is one bus at 5, but there's only one seat left.",
+            "There is one bus at 5, but there's just one seat left.",
+            "There is one bus at 5, but only one seat is left.",
+            "There is one bus at 5, but there's only one seat remaining.",
+            "There is one bus at 5, but only one seat is remaining.",
+            "There is one bus at 5, but there's only a single seat left.",
+            "There is one bus at five o'clock, but there's only one seat left.",
+            "There is one bus at five o'clock, but there's just one seat left.",
+            "There is one bus at five o'clock, but only one seat is left.",
+            "There is one bus at five o'clock, but there's only one seat remaining.",
+            "There is one bus at five o'clock, but only one seat is remaining.",
+            "There is one bus at five o'clock, but there's only a single seat left.",
+            "There is one bus at 5 o'clock, but there's only one seat left.",
+            "There is one bus at 5 o'clock, but there's just one seat left.",
+            "There is one bus at 5 o'clock, but only one seat is left.",
+            "There is one bus at 5 o'clock, but there's only one seat remaining.",
+            "There is one bus at 5 o'clock, but only one seat is remaining.",
+            "There is one bus at 5 o'clock, but there's only a single seat left."
+          ],
+          "reason": "One bus and one seat, so “there’s” both times."
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "menu": "Don’t drop “it”",
+      "title": "Don’t drop “it” or “them”",
+      "titleMr": "“it” किंवा “them” सोडू नका",
+      "art": "ticket",
+      "model": {
+        "mr": "मी तिकीट काढून मीराला पाठवलं.",
+        "en": "I booked the ticket and sent it to Meera.",
+        "notice": "Sent what? English has to say it: “it”, the ticket."
+      },
+      "understand": {
+        "loom": {
+          "mr": [
+            "तिकीट काढून",
+            "मीराला",
+            "पाठवलं"
+          ],
+          "en": [
+            "booked the ticket",
+            "and sent",
+            "it",
+            "to Meera"
+          ],
+          "pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "pick": 2
+        },
+        "mr": "मराठीत तिकीट एकदा सांगितलं, की पुढच्या क्रियेला ते पुन्हा सांगावं लागत नाही. इंग्रजीत send, receive, like अशा प्रत्येक क्रियेला तिची वस्तू लागते: booked the ticket, sent it. एकच असेल तर “it”, जास्त असतील तर “them”.",
+        "en": "Here too, no Marathi word is joined to “it”. Marathi names the ticket once, and the second action understands it. In English, actions such as send, receive, find and like need their thing every time."
+      },
+      "takeaway": [
+        "After the action, say what: “it” for one, “them” for more.",
+        "क्रियेनंतर काय, ते सांगा: एकासाठी “it”, जास्त असतील तर “them”."
+      ],
+      "grow": [
+        {
+          "en": "I booked the ticket and sent it to Meera.",
+          "mr": "मी तिकीट काढून मीराला पाठवलं."
+        },
+        {
+          "en": "I booked the ticket last night and sent it to Meera.",
+          "add": "last night",
+          "note": "The time goes after the thing, as in lesson 1. “It” stays right after “sent”.",
+          "mr": "मी काल रात्री तिकीट काढून मीराला पाठवलं."
+        },
+        {
+          "en": "I booked the ticket last night and sent it to Meera, but she can’t find it.",
+          "add": "but she can’t find it",
+          "note": "Find what? A new action, so “it” comes again.",
+          "mr": "मी काल रात्री तिकीट काढून मीराला पाठवलं, पण तिला ते सापडत नाही."
+        }
+      ],
+      "avoid": [
+        {
+          "wrong": "I booked the ticket and sent to Meera.",
+          "right": "I booked the ticket and sent it to Meera.",
+          "why": "Sent what? Say it again, in one small word.",
+          "mr": "मी तिकीट काढून मीराला पाठवलं."
+        },
+        {
+          "wrong": "The photos are lovely. Where did you take?",
+          "right": "The photos are lovely. Where did you take them?",
+          "why": "More than one photo, so “them”.",
+          "mr": "फोटो छान आहेत. कुठे काढलेस?"
+        },
+        {
+          "wrong": "Yes, I received.",
+          "right": "Yes, I received it.",
+          "why": "In Marathi, हो, मिळालं is a full answer. In English, “received” needs its thing.",
+          "mr": "हो, मिळालं.",
+          "fluent": true
+        }
+      ],
+      "try": [
+        {
+          "id": "c1",
+          "type": "choose",
+          "ask": "Meera asks, “Did you get my message?” Which answer is complete?",
+          "correct": 1,
+          "options": [
+            {
+              "text": "Yes, I got.",
+              "reason": "Got what? “Got” needs its thing."
+            },
+            {
+              "text": "Yes, I got it.",
+              "reason": "One message, so “it”."
+            },
+            {
+              "text": "Yes, I got them.",
+              "reason": "There’s only one message, so “it”, not “them”."
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "type": "arrange",
+          "ask": "Put this in English",
+          "quote": "तिने फॉर्म भरून कॉलेजला पाठवला.",
+          "quoteMr": true,
+          "parts": [
+            "sent it",
+            "she",
+            "and",
+            "filled in the form",
+            "to the college"
+          ],
+          "accepted": [
+            "She filled in the form and sent it to the college."
+          ],
+          "reason": "Two actions, and each has its thing: the form, it."
+        },
+        {
+          "id": "c3",
+          "type": "type",
+          "ask": "Add the missing word",
+          "quote": "I bought two books and left on the train.",
+          "accepted": [
+            "I bought two books and left them on the train."
+          ],
+          "reason": "Left what? Two books, so “them”."
+        },
+        {
+          "id": "c4",
+          "type": "type",
+          "ask": "Say this in English",
+          "quote": "मी काल फोटो काढले आणि मीराला पाठवले, पण तिने ते पाहिले नाहीत.",
+          "quoteMr": true,
+          "accepted": [
+            "I took the photos yesterday and sent them to Meera, but she hasn't seen them.",
+            "I took the photos yesterday and sent them to Meera, but she didn't see them.",
+            "I took the photos yesterday and sent them to Meera, but she hasn't seen them yet.",
+            "I took the photos yesterday and sent them to Meera, but she hasn't looked at them.",
+            "I took the photos yesterday and sent them to Meera, but she didn't look at them.",
+            "I took the photos yesterday and sent them to Mira, but she hasn't seen them.",
+            "I took the photos yesterday and sent them to Mira, but she didn't see them.",
+            "I took the photos yesterday and sent them to Mira, but she hasn't seen them yet.",
+            "I took the photos yesterday and sent them to Mira, but she hasn't looked at them.",
+            "I took the photos yesterday and sent them to Mira, but she didn't look at them.",
+            "Yesterday, I took the photos and sent them to Meera, but she hasn't seen them.",
+            "Yesterday, I took the photos and sent them to Meera, but she didn't see them.",
+            "Yesterday, I took the photos and sent them to Meera, but she hasn't seen them yet.",
+            "Yesterday, I took the photos and sent them to Meera, but she hasn't looked at them.",
+            "Yesterday, I took the photos and sent them to Meera, but she didn't look at them.",
+            "Yesterday, I took the photos and sent them to Mira, but she hasn't seen them.",
+            "Yesterday, I took the photos and sent them to Mira, but she didn't see them.",
+            "Yesterday, I took the photos and sent them to Mira, but she hasn't seen them yet.",
+            "Yesterday, I took the photos and sent them to Mira, but she hasn't looked at them.",
+            "Yesterday, I took the photos and sent them to Mira, but she didn't look at them.",
+            "I took photos yesterday and sent them to Meera, but she hasn't seen them.",
+            "I took photos yesterday and sent them to Meera, but she didn't see them.",
+            "I took photos yesterday and sent them to Meera, but she hasn't seen them yet.",
+            "I took photos yesterday and sent them to Meera, but she hasn't looked at them.",
+            "I took photos yesterday and sent them to Meera, but she didn't look at them.",
+            "I took photos yesterday and sent them to Mira, but she hasn't seen them.",
+            "I took photos yesterday and sent them to Mira, but she didn't see them.",
+            "I took photos yesterday and sent them to Mira, but she hasn't seen them yet.",
+            "I took photos yesterday and sent them to Mira, but she hasn't looked at them.",
+            "I took photos yesterday and sent them to Mira, but she didn't look at them.",
+            "Yesterday, I took photos and sent them to Meera, but she hasn't seen them.",
+            "Yesterday, I took photos and sent them to Meera, but she didn't see them.",
+            "Yesterday, I took photos and sent them to Meera, but she hasn't seen them yet.",
+            "Yesterday, I took photos and sent them to Meera, but she hasn't looked at them.",
+            "Yesterday, I took photos and sent them to Meera, but she didn't look at them.",
+            "Yesterday, I took photos and sent them to Mira, but she hasn't seen them.",
+            "Yesterday, I took photos and sent them to Mira, but she didn't see them.",
+            "Yesterday, I took photos and sent them to Mira, but she hasn't seen them yet.",
+            "Yesterday, I took photos and sent them to Mira, but she hasn't looked at them.",
+            "Yesterday, I took photos and sent them to Mira, but she didn't look at them.",
+            "I took some photos yesterday and sent them to Meera, but she hasn't seen them.",
+            "I took some photos yesterday and sent them to Meera, but she didn't see them.",
+            "I took some photos yesterday and sent them to Meera, but she hasn't seen them yet.",
+            "I took some photos yesterday and sent them to Meera, but she hasn't looked at them.",
+            "I took some photos yesterday and sent them to Meera, but she didn't look at them.",
+            "I took some photos yesterday and sent them to Mira, but she hasn't seen them.",
+            "I took some photos yesterday and sent them to Mira, but she didn't see them.",
+            "I took some photos yesterday and sent them to Mira, but she hasn't seen them yet.",
+            "I took some photos yesterday and sent them to Mira, but she hasn't looked at them.",
+            "I took some photos yesterday and sent them to Mira, but she didn't look at them.",
+            "Yesterday, I took some photos and sent them to Meera, but she hasn't seen them.",
+            "Yesterday, I took some photos and sent them to Meera, but she didn't see them.",
+            "Yesterday, I took some photos and sent them to Meera, but she hasn't seen them yet.",
+            "Yesterday, I took some photos and sent them to Meera, but she hasn't looked at them.",
+            "Yesterday, I took some photos and sent them to Meera, but she didn't look at them.",
+            "Yesterday, I took some photos and sent them to Mira, but she hasn't seen them.",
+            "Yesterday, I took some photos and sent them to Mira, but she didn't see them.",
+            "Yesterday, I took some photos and sent them to Mira, but she hasn't seen them yet.",
+            "Yesterday, I took some photos and sent them to Mira, but she hasn't looked at them.",
+            "Yesterday, I took some photos and sent them to Mira, but she didn't look at them.",
+            "I took the pictures yesterday and sent them to Meera, but she hasn't seen them.",
+            "I took the pictures yesterday and sent them to Meera, but she didn't see them.",
+            "I took the pictures yesterday and sent them to Meera, but she hasn't seen them yet.",
+            "I took the pictures yesterday and sent them to Meera, but she hasn't looked at them.",
+            "I took the pictures yesterday and sent them to Meera, but she didn't look at them.",
+            "I took the pictures yesterday and sent them to Mira, but she hasn't seen them.",
+            "I took the pictures yesterday and sent them to Mira, but she didn't see them.",
+            "I took the pictures yesterday and sent them to Mira, but she hasn't seen them yet.",
+            "I took the pictures yesterday and sent them to Mira, but she hasn't looked at them.",
+            "I took the pictures yesterday and sent them to Mira, but she didn't look at them.",
+            "Yesterday, I took the pictures and sent them to Meera, but she hasn't seen them.",
+            "Yesterday, I took the pictures and sent them to Meera, but she didn't see them.",
+            "Yesterday, I took the pictures and sent them to Meera, but she hasn't seen them yet.",
+            "Yesterday, I took the pictures and sent them to Meera, but she hasn't looked at them.",
+            "Yesterday, I took the pictures and sent them to Meera, but she didn't look at them.",
+            "Yesterday, I took the pictures and sent them to Mira, but she hasn't seen them.",
+            "Yesterday, I took the pictures and sent them to Mira, but she didn't see them.",
+            "Yesterday, I took the pictures and sent them to Mira, but she hasn't seen them yet.",
+            "Yesterday, I took the pictures and sent them to Mira, but she hasn't looked at them.",
+            "Yesterday, I took the pictures and sent them to Mira, but she didn't look at them.",
+            "I took pictures yesterday and sent them to Meera, but she hasn't seen them.",
+            "I took pictures yesterday and sent them to Meera, but she didn't see them.",
+            "I took pictures yesterday and sent them to Meera, but she hasn't seen them yet.",
+            "I took pictures yesterday and sent them to Meera, but she hasn't looked at them.",
+            "I took pictures yesterday and sent them to Meera, but she didn't look at them.",
+            "I took pictures yesterday and sent them to Mira, but she hasn't seen them.",
+            "I took pictures yesterday and sent them to Mira, but she didn't see them.",
+            "I took pictures yesterday and sent them to Mira, but she hasn't seen them yet.",
+            "I took pictures yesterday and sent them to Mira, but she hasn't looked at them.",
+            "I took pictures yesterday and sent them to Mira, but she didn't look at them.",
+            "Yesterday, I took pictures and sent them to Meera, but she hasn't seen them.",
+            "Yesterday, I took pictures and sent them to Meera, but she didn't see them.",
+            "Yesterday, I took pictures and sent them to Meera, but she hasn't seen them yet.",
+            "Yesterday, I took pictures and sent them to Meera, but she hasn't looked at them.",
+            "Yesterday, I took pictures and sent them to Meera, but she didn't look at them.",
+            "Yesterday, I took pictures and sent them to Mira, but she hasn't seen them.",
+            "Yesterday, I took pictures and sent them to Mira, but she didn't see them.",
+            "Yesterday, I took pictures and sent them to Mira, but she hasn't seen them yet.",
+            "Yesterday, I took pictures and sent them to Mira, but she hasn't looked at them.",
+            "Yesterday, I took pictures and sent them to Mira, but she didn't look at them.",
+            "I took some pictures yesterday and sent them to Meera, but she hasn't seen them.",
+            "I took some pictures yesterday and sent them to Meera, but she didn't see them.",
+            "I took some pictures yesterday and sent them to Meera, but she hasn't seen them yet.",
+            "I took some pictures yesterday and sent them to Meera, but she hasn't looked at them.",
+            "I took some pictures yesterday and sent them to Meera, but she didn't look at them.",
+            "I took some pictures yesterday and sent them to Mira, but she hasn't seen them.",
+            "I took some pictures yesterday and sent them to Mira, but she didn't see them.",
+            "I took some pictures yesterday and sent them to Mira, but she hasn't seen them yet.",
+            "I took some pictures yesterday and sent them to Mira, but she hasn't looked at them.",
+            "I took some pictures yesterday and sent them to Mira, but she didn't look at them.",
+            "Yesterday, I took some pictures and sent them to Meera, but she hasn't seen them.",
+            "Yesterday, I took some pictures and sent them to Meera, but she didn't see them.",
+            "Yesterday, I took some pictures and sent them to Meera, but she hasn't seen them yet.",
+            "Yesterday, I took some pictures and sent them to Meera, but she hasn't looked at them.",
+            "Yesterday, I took some pictures and sent them to Meera, but she didn't look at them.",
+            "Yesterday, I took some pictures and sent them to Mira, but she hasn't seen them.",
+            "Yesterday, I took some pictures and sent them to Mira, but she didn't see them.",
+            "Yesterday, I took some pictures and sent them to Mira, but she hasn't seen them yet.",
+            "Yesterday, I took some pictures and sent them to Mira, but she hasn't looked at them.",
+            "Yesterday, I took some pictures and sent them to Mira, but she didn't look at them."
+          ],
+          "reason": "Three actions, and each has its thing: the photos, them, them."
+        }
+      ]
+    }
+  ],
+  "read": {
+    "menu": "Story: booked and sent",
+    "title": "Booked and sent",
+    "art": "bubble",
+    "lead": "This is what happens when a message leaves out its small words.",
+    "story": [
+      "Meera had an interview in Mumbai on Monday, and her cousin Rohan had promised to book a ticket for her. It takes three hours to get to Mumbai from Pune, and there’s only one direct train before seven. By Sunday evening, there were only two seats left.",
+      "At nine that night, her phone buzzed. “Booked and sent,” said Rohan’s message. Booked what? Sent it to whom? Meera checked her email, and then she checked it again. There was nothing there. She rang him four times, but Rohan, who was very pleased with his work, was already asleep.",
+      "On the other side of Pune, their aunt was wide awake. Her name was Meera, too, and she had just received a ticket to Mumbai by mistake. She had no idea why. She read it twice, decided that it was a lovely surprise, and started packing.",
+      "In the morning, Meera ran out of time to ask questions. She didn’t want to miss the train, so she bought an ordinary ticket at the station, caught the train with a minute to spare, and walked through three coaches. There were people everywhere, but there wasn’t a single empty seat.",
+      "Then she saw her aunt, sitting by the window in the seat that Rohan had booked, with two bags and a box of laddoos.",
+      "“There’s room for one more,” said her aunt, and she moved a bag. “Your cousin is such a thoughtful boy. Get off at Dadar with me, and we’ll have lunch.”"
+    ],
+    "gloss": [
+      [
+        "buzzed",
+        "व्हायब्रेट झाला"
+      ],
+      [
+        "wide awake",
+        "टक्क जागी"
+      ],
+      [
+        "a minute to spare",
+        "एक मिनिट हातात ठेवून"
+      ],
+      [
+        "thoughtful",
+        "दुसऱ्यांचा विचार करणारा"
+      ]
+    ],
+    "ask": [
+      {
+        "id": "d1",
+        "type": "choose",
+        "ask": "What did Rohan’s message leave out?",
+        "correct": 0,
+        "options": [
+          {
+            "text": "What he booked, and who he sent it to.",
+            "reason": "“Booked and sent” has two actions, and no thing or person after them."
+          },
+          {
+            "text": "That he had booked something.",
+            "reason": "He did say that: “booked”."
+          },
+          {
+            "text": "When Meera’s interview was.",
+            "reason": "Meera already knew that."
+          }
+        ]
+      },
+      {
+        "id": "d2",
+        "type": "choose",
+        "ask": "“Rohan, who was very pleased with his work, was already asleep.” Why was he pleased?",
+        "correct": 1,
+        "options": [
+          {
+            "text": "He knew about the mistake.",
+            "reason": "He found nothing wrong. That’s why he slept so well."
+          },
+          {
+            "text": "He thought that Meera had her ticket.",
+            "reason": "He had booked it and sent it. He didn’t notice which Meera got it."
+          },
+          {
+            "text": "He had an interview, too.",
+            "reason": "Only Meera had an interview."
+          }
+        ]
+      },
+      {
+        "id": "d3",
+        "type": "choose",
+        "ask": "Her aunt says, “Your cousin is such a thoughtful boy.” Why is that funny?",
+        "correct": 2,
+        "options": [
+          {
+            "text": "She’s angry with him, and means the opposite.",
+            "reason": "She isn’t angry at all. She has a seat and a box of laddoos."
+          },
+          {
+            "text": "She thinks that Rohan is on the train.",
+            "reason": "Nothing in the story says so."
+          },
+          {
+            "text": "She thinks that the ticket was a present, but we know it was a mistake.",
+            "reason": "We know something that she doesn’t. That’s where the joke is."
+          }
+        ]
+      }
+    ],
+    "jokeMr": "आत्याला वाटतं, रोहनने तिकीट मुद्दाम पाठवलं. आपल्याला माहीत आहे, की ती चूक होती. जे वाचणाऱ्याला माहीत असतं, पण गोष्टीतल्या माणसाला नसतं, त्यातून हा विनोद होतो. इंग्रजीत त्याला “dramatic irony” म्हणतात."
+  },
+  "words": {
+    "menu": "Eight word partners",
+    "title": "Eight word partners",
+    "art": "cards",
+    "lead": "These words go together in English. In many of them, Marathi picks a different partner. All eight are from the story.",
+    "list": [
+      {
+        "en": "take three hours",
+        "mr": "तीन तास लागणं",
+        "pair": "In Marathi, वेळ लागतो. In English, something takes time.",
+        "place": "the story",
+        "seen": "It takes three hours",
+        "example": "It takes an hour to cook this."
+      },
+      {
+        "en": "book a ticket",
+        "mr": "तिकीट काढणं",
+        "pair": "In Marathi, तिकीट काढतो. In English, you book it or buy it. काढतो doesn’t mean “remove” here.",
+        "place": "the story",
+        "seen": "to book a ticket",
+        "example": "I’ve booked a ticket for Friday."
+      },
+      {
+        "en": "catch a train",
+        "mr": "ट्रेन पकडणं",
+        "pair": "Here Marathi and English agree: पकडतो, catch.",
+        "place": "the story",
+        "seen": "caught the train",
+        "example": "We caught the last train home."
+      },
+      {
+        "en": "miss a train",
+        "mr": "ट्रेन चुकणं",
+        "pair": "In Marathi, the train does it: ट्रेन चुकते. In English, you do it: you miss the train.",
+        "place": "the story",
+        "seen": "miss the train",
+        "example": "Hurry, or we’ll miss the bus."
+      },
+      {
+        "en": "get off",
+        "mr": "उतरणं",
+        "pair": "You get off a train or a bus, but you get out of a car. Marathi has one word for both: उतरतो.",
+        "place": "the story",
+        "seen": "Get off at Dadar",
+        "example": "We got off at the wrong stop."
+      },
+      {
+        "en": "run out of time",
+        "mr": "वेळ संपणं",
+        "pair": "In Marathi, वेळ संपतो. In English, you run out of it.",
+        "place": "the story",
+        "seen": "ran out of time",
+        "example": "We ran out of time in the exam."
+      },
+      {
+        "en": "by mistake",
+        "mr": "चुकून",
+        "pair": "चुकून is one word. In English it’s two, and the first is “by”.",
+        "place": "the story",
+        "seen": "by mistake",
+        "example": "I took your umbrella by mistake."
+      },
+      {
+        "en": "have no idea",
+        "mr": "काहीच कल्पना नसणं",
+        "pair": "In Marathi, कल्पना नाही. In English, you have no idea.",
+        "place": "the story",
+        "seen": "She had no idea",
+        "example": "I have no idea where the keys are."
+      }
+    ],
+    "ask": [
+      {
+        "id": "w1",
+        "type": "choose",
+        "ask": "Complete the sentence: We were late, and we ___ the last bus.",
+        "correct": 2,
+        "options": [
+          {
+            "text": "lost",
+            "reason": "You lose something that you own, such as an umbrella."
+          },
+          {
+            "text": "left",
+            "reason": "“Left” means that you went away from it."
+          },
+          {
+            "text": "missed",
+            "reason": "बस चुकली: in English, you miss it."
+          }
+        ]
+      },
+      {
+        "id": "w2",
+        "type": "type",
+        "ask": "Say this in English. Use “by mistake”.",
+        "quote": "मी चुकून तुझी बॅग घेतली.",
+        "quoteMr": true,
+        "accepted": [
+          "I took your bag by mistake.",
+          "By mistake, I took your bag.",
+          "I picked up your bag by mistake.",
+          "I picked your bag up by mistake.",
+          "I've taken your bag by mistake.",
+          "I have picked up your bag by mistake.",
+          "I took your bag away by mistake."
+        ],
+        "reason": "चुकून is “by mistake”. It usually goes at the end."
+      },
+      {
+        "id": "w3",
+        "type": "arrange",
+        "ask": "Put this in English",
+        "quote": "मीटिंगमध्ये आमचा वेळ संपला.",
+        "quoteMr": true,
+        "parts": [
+          "in the meeting",
+          "we",
+          "time",
+          "ran out of"
+        ],
+        "accepted": [
+          "We ran out of time in the meeting.",
+          "In the meeting, we ran out of time."
+        ],
+        "reason": "In Marathi, the time ends. In English, you run out of it."
+      },
+      {
+        "id": "w4",
+        "type": "choose",
+        "ask": "Someone asks where the projector is, and you don’t know at all. What do you say?",
+        "correct": 1,
+        "options": [
+          {
+            "text": "I’m not sure.",
+            "reason": "This means that you have some idea, but you may be wrong."
+          },
+          {
+            "text": "I have no idea.",
+            "reason": "काहीच कल्पना नाही: you don’t know at all."
+          },
+          {
+            "text": "I have no ideas.",
+            "reason": "This means that you can’t think of a plan."
+          }
+        ]
+      }
+    ]
+  },
+  "write": {
+    "menu": "Your own sentences",
+    "title": "Write three sentences of your own",
+    "art": "envelope",
+    "lead": "One for each thing you’ve learned. Write about a journey you know well, so that they’re easy to remember.",
+    "versions": [
+      {
+        "name": "College",
+        "task": "Write about your way to college, or a college trip: how long it takes, what there is on the way, and something you booked, bought or sent.",
+        "model": [
+          "It takes forty minutes to get to college by bus.",
+          "There’s a good tea stall near the gate.",
+          "I took some photos there and sent them to my sister."
+        ]
+      },
+      {
+        "name": "Work",
+        "task": "Write about your way to work, or a work trip: how long it takes, what there is on the way, and something you booked, bought or sent.",
+        "model": [
+          "It takes an hour to get to our Mumbai office from the station.",
+          "There are two good hotels near it.",
+          "I booked a room last week and sent the bill to my manager, but she hasn’t approved it."
+        ]
+      }
+    ],
+    "plan": [
+      [
+        "कोणीच करत नाही? “it”.",
+        "Sentence 1: how long it takes, or how easy it is. Start with “it”."
+      ],
+      [
+        "पहिल्यांदा सांगताय? “there”.",
+        "Sentence 2: something on the way. Start with “there’s” or “there are”."
+      ],
+      [
+        "क्रियेनंतर काय? “it” किंवा “them”.",
+        "Sentence 3: two actions with the same thing. After the second one, say “it” or “them”."
+      ]
+    ],
+    "checks": [
+      "No sentence starts with “is” or “takes”.",
+      "It’s “there’s” for one thing, and “there are” for more.",
+      "Every action such as “sent”, “bought” or “liked” says what.",
+      "The place and the time are at the end, or the time is at the start.",
+      "You’ve said all three aloud."
+    ]
+  },
+  "testLead": "Three from today, and two from “Word order”.",
+  "test": [
+    {
+      "id": "t1",
+      "type": "type",
+      "ask": "Add the missing word",
+      "quote": "Is raining, so take an umbrella.",
+      "accepted": [
+        "It's raining, so take an umbrella."
+      ],
+      "reason": "Sentences about the weather start with “it”."
+    },
+    {
+      "id": "t2",
+      "type": "arrange",
+      "ask": "Put this in English",
+      "quote": "त्यांनी रविवारी बागेत एक चित्रपट दाखवला.",
+      "quoteMr": true,
+      "parts": [
+        "on Sunday",
+        "a film",
+        "they showed",
+        "in the park"
+      ],
+      "accepted": [
+        "They showed a film in the park on Sunday.",
+        "On Sunday, they showed a film in the park."
+      ],
+      "reason": "From lesson 1: who, action, thing. Then the place, and then the time."
+    },
+    {
+      "id": "t3",
+      "type": "choose",
+      "ask": "A visitor is looking for a lift, and doesn’t know if you have one. What do you say?",
+      "correct": 0,
+      "options": [
+        {
+          "text": "There’s a lift behind the stairs.",
+          "reason": "The lift is news to the visitor, so “there’s” comes first."
+        },
+        {
+          "text": "A lift is there behind the stairs.",
+          "reason": "This is the Marathi order. “There” opens the sentence."
+        },
+        {
+          "text": "Is a lift behind the stairs.",
+          "reason": "“There” is missing. An English sentence needs a word before “is”."
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "type",
+      "ask": "Put the words in the right order",
+      "quote": "She has finished just her lunch.",
+      "accepted": [
+        "She has just finished her lunch."
+      ],
+      "reason": "From lesson 1: “just” goes right after the helper, “has”."
+    },
+    {
+      "id": "t5",
+      "type": "type",
+      "ask": "Say this in English",
+      "quote": "मी चावी शोधली, पण सापडली नाही.",
+      "quoteMr": true,
+      "accepted": [
+        "I looked for the key, but I couldn't find it.",
+        "I looked for the key, but I didn't find it.",
+        "I looked for the key, but couldn't find it.",
+        "I looked for the key, but didn't find it.",
+        "I looked for the key, but I haven't found it.",
+        "I searched for the key, but I couldn't find it.",
+        "I searched for the key, but I didn't find it.",
+        "I searched for the key, but couldn't find it.",
+        "I searched for the key, but didn't find it.",
+        "I searched for the key, but I haven't found it.",
+        "I looked for my key, but I couldn't find it.",
+        "I looked for my key, but I didn't find it.",
+        "I looked for my key, but couldn't find it.",
+        "I looked for my key, but didn't find it.",
+        "I looked for my key, but I haven't found it.",
+        "I searched for my key, but I couldn't find it.",
+        "I searched for my key, but I didn't find it.",
+        "I searched for my key, but couldn't find it.",
+        "I searched for my key, but didn't find it.",
+        "I searched for my key, but I haven't found it.",
+        "I looked for the keys, but I couldn't find them.",
+        "I looked for the keys, but I didn't find them.",
+        "I looked for the keys, but couldn't find them.",
+        "I looked for the keys, but didn't find them.",
+        "I looked for the keys, but I haven't found them.",
+        "I searched for the keys, but I couldn't find them.",
+        "I searched for the keys, but I didn't find them.",
+        "I searched for the keys, but couldn't find them.",
+        "I searched for the keys, but didn't find them.",
+        "I searched for the keys, but I haven't found them.",
+        "I looked for my keys, but I couldn't find them.",
+        "I looked for my keys, but I didn't find them.",
+        "I looked for my keys, but couldn't find them.",
+        "I looked for my keys, but didn't find them.",
+        "I looked for my keys, but I haven't found them.",
+        "I searched for my keys, but I couldn't find them.",
+        "I searched for my keys, but I didn't find them.",
+        "I searched for my keys, but couldn't find them.",
+        "I searched for my keys, but didn't find them.",
+        "I searched for my keys, but I haven't found them."
+      ],
+      "reason": "Find what? “It”, the key. Marathi leaves it out."
+    }
+  ],
+  "revision": {
+    "recall": [
+      {
+        "id": "r1",
+        "idea": "it",
+        "ask": "Say तीन तास लागतात in English. Which English word isn’t in the Marathi sentence, and why is it there?",
+        "answer": "“It”: It takes three hours. Nobody is doing the action, so the sentence starts with “it”.",
+        "mr": "कोणीच करत नाही, म्हणून “it”."
+      },
+      {
+        "id": "r2",
+        "idea": "there",
+        "ask": "Your friend doesn’t know that your building has a lift. How do you begin? And what do you call the lift after that?",
+        "answer": "“There’s a lift.” After that, “it”: “It’s behind the stairs.”",
+        "mr": "पहिल्यांदा “there”, नंतर “it”."
+      },
+      {
+        "id": "r3",
+        "idea": "again",
+        "ask": "“I bought two books and gave to Meera.” What’s missing?",
+        "answer": "“Them”: I bought two books and gave them to Meera.",
+        "mr": "क्रियेनंतर काय, ते सांगा."
+      },
+      {
+        "id": "r4",
+        "idea": "words",
+        "ask": "Which word partners say ट्रेन चुकते, वेळ संपतो and चुकून? Use each in a sentence about your own week.",
+        "answer": "Miss a train, run out of time and by mistake. For example: “I got on the wrong bus by mistake, and I missed my train.”",
+        "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+      }
+    ],
+    "fresh": [
+      {
+        "id": "f1",
+        "type": "arrange",
+        "ask": "Put this in English",
+        "quote": "ऑफिसला पोहोचायला एक तास लागला.",
+        "quoteMr": true,
+        "parts": [
+          "to get to the office",
+          "an hour",
+          "it took"
+        ],
+        "accepted": [
+          "It took an hour to get to the office.",
+          "To get to the office, it took an hour."
+        ],
+        "reason": "The same “it”, about the past: it took."
+      },
+      {
+        "id": "f2",
+        "type": "type",
+        "ask": "Add the missing word",
+        "quote": "Is important to read the question twice.",
+        "accepted": [
+          "It's important to read the question twice."
+        ],
+        "reason": "“Important” describes reading the question, so “it” begins the sentence."
+      },
+      {
+        "id": "f3",
+        "type": "choose",
+        "ask": "Which one is right?",
+        "correct": 1,
+        "options": [
+          {
+            "text": "There is two messages for you.",
+            "reason": "Two messages, so “there are”."
+          },
+          {
+            "text": "There are two messages for you.",
+            "reason": "More than one, so “there are”."
+          },
+          {
+            "text": "Two messages are there for you.",
+            "reason": "“There” opens the sentence."
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "type": "type",
+        "ask": "Add the missing word",
+        "quote": "The mangoes were sweet, so I bought for my mother.",
+        "accepted": [
+          "The mangoes were sweet, so I bought them for my mother.",
+          "The mangoes were sweet, so I bought some for my mother."
+        ],
+        "reason": "Bought what? “Them”, or “some” if you didn’t buy them all."
+      },
+      {
+        "id": "f5",
+        "type": "type",
+        "ask": "Say this in English. Use “no idea”.",
+        "quote": "मीटिंग कुठे आहे, मला काहीच कल्पना नाही.",
+        "quoteMr": true,
+        "accepted": [
+          "I have no idea where the meeting is.",
+          "I've no idea where the meeting is.",
+          "I have no idea where the meeting is being held.",
+          "I have no idea where the meeting is happening.",
+          "I don't have any idea where the meeting is.",
+          "I haven't any idea where the meeting is.",
+          "I have no idea about where the meeting is."
+        ],
+        "reason": "काहीच कल्पना नाही is “I have no idea”."
+      },
+      {
+        "id": "f6",
+        "type": "choose",
+        "ask": "From “Word order”: which one is in the usual order?",
+        "correct": 0,
+        "options": [
+          {
+            "text": "I’ll send the photos tomorrow.",
+            "reason": "The action and the thing side by side, and then the time."
+          },
+          {
+            "text": "I’ll send tomorrow the photos.",
+            "reason": "“Send” and “the photos” should stay side by side."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -35,7 +35,7 @@
   <ol class="hour">
     <li><b>5 min</b><p>Revision of the last lesson.</p></li>
     <li><b>15 min</b><p>One grammar topic or one real situation, in two or three steps like the one above.</p></li>
-    <li><b>5 min</b><p>A short story that uses it, and eight useful words.</p></li>
+    <li><b>5 min</b><p>A short story that uses it, and eight word partners from it.</p></li>
     <li><b>5 min</b><p>Your turn: a few sentences of your own.</p></li>
   </ol>
 
@@ -78,15 +78,16 @@ for (const [id, [mr, en]] of Object.entries(heads)) $(`#${id}`).append(section(m
 // What people gain, each shown as a thought in Marathi and the English it becomes.
 const gains = [
   { art: 'fork', can: 'Choose the right tense, and know why', mr: 'आम्ही तीन वर्षांपासून पुण्यात राहतोय.', en: 'We’ve been living in Pune for three years.' },
-  { art: 'envelope', can: 'Write emails that get a quick answer', mr: 'रिपोर्ट द्यायला अजून दोन दिवस लागतील.', en: 'Could I send the report on Wednesday? I’d like to check the final figures first.' },
-  { art: 'chair', can: 'Give interview answers that people remember', mr: 'या प्रोजेक्टमधून मला खूप शिकायला मिळालं.', en: 'That project taught me to ask why before I ask how.' },
-  { art: 'bubble', can: 'Disagree and keep the goodwill', mr: 'मला हे पटत नाही.', en: 'I can see why that’s appealing, but I’m not sure the numbers support it.' },
-  { art: 'lens', can: 'Catch what serials and songs really mean', mr: 'मला काय सांगतोस!', en: 'You’re telling me!' },
-  { art: 'cards', can: 'Be brief, and funny when it suits', mr: 'ही मीटिंग उगाच झाली.', en: 'That meeting could have been an email. A short one.' },
+  { art: 'envelope', can: 'Write emails that get a quick answer', mr: 'रिपोर्टला अजून दोन दिवस मिळतील का? आकडे पुन्हा तपासायचे आहेत.', en: 'Could I have two more days for the report? I’d like to check the figures again.' },
+  { art: 'chair', can: 'Give interview answers that people remember', mr: 'त्या प्रोजेक्टमुळे मी कामाचं नियोजन शिकले, आणि आम्ही एक आठवडा आधी काम संपवलं.', en: 'That project taught me to plan my work, and we finished a week early.' },
+  { art: 'bubble', can: 'Disagree politely', mr: 'कल्पना छान आहे, पण खर्चाची काळजी वाटते.', en: 'I like the idea, but I’m worried about the cost.' },
+  { art: 'lens', can: 'Understand what people say in serials and songs', heard: true, mr: 'शब्दशः अर्थ “पाय मोड”. खरा अर्थ “तुला शुभेच्छा!”', en: '“Break a leg!”' },
+  { art: 'cards', can: 'Be brief, and funny when it suits', mr: 'या मीटिंगऐवजी एक ईमेल पुरला असता. तोही छोटा.', en: 'That meeting could have been an email. A short one.' },
 ];
 for (const g of gains) {
   const li = el('li'), t = el('div');
-  t.append(el('h3', '', g.can), inMr('p', '', g.mr), el('p', 'gains__en', g.en));
+  const lines = [inMr('p', '', g.mr), el('p', 'gains__en', g.en)];
+  t.append(el('h3', '', g.can), ...(g.heard ? lines.reverse() : lines)); // in a serial, the English comes first
   li.append(drawing(g.art), t);
   $('#gains').append(li);
 }
@@ -131,7 +132,7 @@ chapters.forEach(([title, parts, does, mr], i) => {
   $('#toc').append(li);
 });
 
-$('#ready').textContent = `${lessons.length === 1 ? 'Lesson 1 is' : `Lessons 1 to ${lessons.length} are`} ready now. The others are being written, and each will appear here when it’s done.`;
+$('#ready').textContent = `${lessons.length === 1 ? 'Lesson 1 is' : `Lessons 1 ${lessons.length === 2 ? 'and' : 'to'} ${lessons.length} are`} ready now. The others are being written, and each will appear here when it’s done.`;
 
 // Someone who has been here before goes straight to what comes next.
 const ids = lessons.map((l) => l.id), today = localDate();

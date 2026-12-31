@@ -2,7 +2,7 @@
 
 ← Back to [project notes](../../../NOTES.md) · Full design: [design](2026-12-31-english-from-marathi-design.md)
 
-**Status:** proposal of 2026-12-31, waiting for the user's yes. Nothing here is built yet.
+**Status:** approved by the user on 2026-12-31. Lessons 1.1 and 1.2 follow it ([outline of 1.2](outline-1-2-it-and-there.md)).
 
 ## 1. The core idea
 
@@ -18,12 +18,12 @@ That gives every lesson one job: **show one difference between Marathi and Engli
 **It fails if** a lesson could have been written for any country (no Marathi in the reason), if it stays at a beginner's level,
 or if a reader can't say afterwards, in their own words, what they learned.
 
-## 2. What lesson 1 taught us
+## 2. What the first version of lesson 1 taught us
 
 | What we saw | What the plan does |
 |---|---|
 | A real reader was confused by the aim, the examples and the names | Plain names, the takeaways on the first page, one set of examples |
-| Lesson 1 is now clear, but partly because it is easy | **Every step grows its sentence**, from four words to an advanced one |
+| Lesson 1 was then clear, but partly because it was easy | **Every step grows its sentence**, from four words to an advanced one |
 | Good answers were marked wrong | Every lesson gets a list of other correct answers, checked automatically |
 | Whole lessons were rewritten several times | The plan of a lesson is agreed before it is written |
 
@@ -85,7 +85,7 @@ About 30 minutes, the length the user approved.
 
 1. It takes three hours. (तीन तास लागतात.)
 2. It takes three hours **to get to Mumbai**. (मुंबईला जायला तीन तास लागतात.)
-3. It **usually** takes three hours to get to Mumbai, **so it's better to leave early**. (मुंबईला जायला सहसा तीन तास लागतात, म्हणून लवकर निघालेलं बरं.)
+3. It takes three hours to get to Mumbai, **so it's better to leave early**. (मुंबईला जायला तीन तास लागतात, म्हणून लवकर निघालेलं बरं.)
 
 ## 6. Rules for easy content
 
@@ -99,6 +99,8 @@ About 30 minutes, the length the user approved.
 8. **End advanced:** the last example and the last exercise of every step are at the level the learner wants to reach.
 9. **Practise one thing, then mix.** Inside a step, all four exercises are on its point. The end of the lesson mixes it with older ones.
 10. **Show respect.** A slip is shown as "Marathi says it this way, English says it that way", never as a mistake that "people like you" make.
+11. **Clear on its own.** Before a line goes on a page, read it alone, as someone who sees only that line. Do the Marathi and the English say the
+    same thing? Is an idiom explained beside it? Is every "it" and "this" obvious? If not, rewrite it *(user, 2026-12-31, about "You're telling me!")*.
 
 ## 7. Every grammar lesson
 
@@ -109,8 +111,8 @@ its lesson. Each chapter ends in a test that mixes its lessons, and **one real p
 ### Chapter 1. Sentences and questions (4)
 | Lesson | Marathi | English | Grows to | Take away |
 |---|---|---|---|---|
-| 1. Word order | रोहनने रिपोर्ट तपासला. | Rohan checked the report. | Rohan carefully checked the whole report before the meeting yesterday. | The place of a word shows who did it. |
-| 2. "It" and "there" | तीन तास लागतात. | It takes three hours. | It usually takes three hours to get to Mumbai, so it's better to leave early. | Marathi can leave these words out. English can't. |
+| 1. Word order | रोहनने रिपोर्ट तपासला. | Rohan checked the report. | Rohan always checks the report before the morning meeting, and today he has already sent it to the client. | The place of a word shows who did it. |
+| 2. "It" and "there" | तीन तास लागतात. | It takes three hours. | It takes three hours to get to Mumbai, so it's better to leave early. | Marathi can leave these words out. English can't. |
 | 3. Questions | स्टेशन कुठे आहे, ते सांगाल का? | Could you tell me where the station is? | Could you tell me where the station is and how long it takes to get there? | Turn the words around in the main question only. |
 | 4. Test | | | **Real use:** Write a message to arrange a trip with a friend, asking two things politely | |
 
@@ -200,7 +202,8 @@ grammar lesson behind it. The learner then writes or says their own.
 ## 9. How we make sure each lesson works
 
 1. **Plan:** one table like those above, with the growing sentences. The user says yes or corrects it.
-2. **Write and check:** other correct answers accepted, Marathi and English match, sound recorded, phone and laptop checked.
+2. **Write and check:** other correct answers accepted, Marathi and English match, phone and laptop checked. **Voices come last:** they are
+   recorded in one go when all the chapters are written and checked *(user, 2026-12-31)*. Until then a new lesson shows no Listen buttons.
 3. **The user reads the Marathi.** Nothing goes out before that.
 4. **Three real readers, once a chapter,** from the main audience, one at a time:
    - **Before:** "Tell me about the last time you had to write or say something important in English. What was hard?"

@@ -12,8 +12,8 @@ export const chapters = [
   ['Emphasis and punctuation', 3, 'Stress the right part, and put commas where they help.', 'भर आणि विरामचिन्हं'],
   ['Emails and writing', 5, 'Emails, applications and reports that people read to the end.', 'ईमेल आणि लेखन'],
   ['Interviews, meetings and calls', 6, 'Answer, ask, explain and present with ease.', 'इंटरव्ह्यू, मीटिंग आणि कॉल'],
-  ['Tone', 3, 'Refuse, remind and disagree without losing goodwill.', 'योग्य सूर'],
-  ['Following serials and songs', 2, 'Hear what fast, everyday English does to words.', 'सीरियल आणि गाणी'],
+  ['Tone', 3, 'Refuse, remind and disagree politely.', 'योग्य सूर'],
+  ['Following serials and songs', 2, 'Follow fast, everyday English, and what idioms really mean.', 'सीरियल आणि गाणी'],
   ['Style and humour', 2, 'Be brief, be exact and, when the moment is right, be funny.', 'शैली आणि विनोद'],
 ];
 // The two halves of the course: name, Marathi name, first chapter.
@@ -22,5 +22,6 @@ export const halves = [['First, grammar', 'आधी व्याकरण', 1],
 // The lessons that are ready, in order. An id is chapter-part. Drafts wait in lessons/drafts/.
 export const lessons = [
   { id: '1-1', title: 'Word order' },
+  { id: '1-2', title: '“It” and “there”' },
 ];
 export const lessonNumber = (id) => id.split('-')[1];

@@ -53,7 +53,8 @@ const sounds = await fetch(`../audio/${lesson.id}/index.json`).then((r) => (r.ok
 const canSpeak = 'speechSynthesis' in window, player = new Audio();
 let playing = null;
 const recording = (text) => sounds?.lines[text];
-const canHear = (text) => Boolean(recording(text) || (canSpeak && !/[\u0900-\u097f]/.test(text)));
+// A lesson that isn't recorded yet shows no Listen buttons at all.
+const canHear = (text) => Boolean(sounds && (recording(text) || (canSpeak && !/[\u0900-\u097f]/.test(text))));
 function hush() { player.pause(); if (canSpeak) speechSynthesis.cancel(); if (playing) { playing.textContent = playing.dataset.name; playing = null; } }
 player.onended = hush;
 function play(b, file, text) {
@@ -278,7 +279,7 @@ const lessonSteps = [
   ...ideas.flatMap((idea, i) => [
     { id: idea.id, page: idea.id, art: idea.art, label: `Step ${i + 1} of ${ideas.length}: learn it`, title: idea.title, titleMr: idea.titleMr, body: () => [
       model(idea), section('समजून घ्या', 'Understand'), threads(idea.understand.loom), explain(idea.understand), takeaway(idea.takeaway),
-      section('आणखी उदाहरणं', 'More examples'), examples(idea.see)] },
+      section('वाक्य वाढवा', 'Grow the sentence'), grow(idea.grow)] },
     { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Step ${i + 1} of ${ideas.length}: practise it`, title: `Practise: ${idea.menu.charAt(0).toLowerCase()}${idea.menu.slice(1)}`, body: () => [
       section('फरक पहा', 'Compare'), mistakes(idea.avoid),
       ...(idea.heard ? [section('ऐका', 'In serials, you’ll hear'), el('p', 'lead', idea.heard.lead), examples(idea.heard.rows)] : []),
@@ -288,7 +289,7 @@ const lessonSteps = [
   { ...lesson.words, id: 'words', page: 'words', label: 'Words', last: true, body: wordsPage },
   { ...lesson.write, id: 'write', page: 'write', label: 'Write', last: true, body: () => [writing(lesson.write)] },
   ...(lesson.speak ? [{ ...lesson.speak, id: 'speak', page: 'speak', label: 'Speak', last: true, body: () => [speaking(lesson.speak)] }] : []),
-  { id: 'check', page: 'check', label: 'Check yourself', title: 'Five quick questions', lead: 'One look back at the three things you’ve learned.', last: true, body: () => lesson.test.map((q) => question(q)) },
+  { id: 'check', page: 'check', label: 'Check yourself', title: 'Five quick questions', lead: lesson.testLead ?? 'One look back at the three things you’ve learned.', last: true, body: () => lesson.test.map((q) => question(q)) },
   { id: 'minute', page: 'minute', label: 'In one minute', title: 'The whole lesson in three lines', last: true, body: oneMinute },
 ];
 const revisionSteps = [
@@ -306,16 +307,40 @@ function goalPage() {
     t.append(el('h2', '', c.en), inMr('p', 'goal__what', c.mr), marked(m.en, c.mark), inMr('p', 'goal__mr', m.mr));
     li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li);
   });
-  return [section('या धड्यात', 'What you’ll take away'), list];
+  const build = el('div', 'build');
+  build.append(el('p', 'build__en', lesson.goal.build.en), inMr('p', '', lesson.goal.build.mr));
+  return [section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
 }
 function model({ model: m }) {
   const box = el('div', 'model'), hears = el('div', 'model__hears');
   if (canHear(m.en)) hears.append(hear(m.en));
   if (canHear(m.mr)) hears.append(hear(m.mr, 'मराठी'));
-  box.append(inMr('p', 'model__mr', m.mr), el('p', 'model__en', m.en), hears, el('p', '', m.notice));
+  box.append(inMr('p', 'model__mr', m.mr), el('p', 'model__en', m.en), ...(hears.children.length ? [hears] : []), el('p', '', m.notice));
   return box;
 }
 function takeaway([en, mr]) { const box = el('div', 'takeaway'), h = inMr('h2', '', 'लक्षात ठेवा'), note = el('span', '', 'Take away'); note.lang = 'en'; h.append(note); box.append(h, el('p', '', en), inMr('p', '', mr)); return box; }
+// One sentence, three times: only the marked part is new. Then the learner covers the English and says it from the Marathi.
+function grow(rows) {
+  const box = el('div', 'grow'), list = el('ol');
+  for (const { en, add, note, mr } of rows) {
+    const li = el('li'), text = el('p', 'grow__en'), at = add ? en.indexOf(add) : -1, hears = el('div', 'model__hears');
+    if (add) text.append(en.slice(0, at), el('mark', '', add), en.slice(at + add.length)); else text.textContent = en;
+    if (canHear(en)) hears.append(hear(en));
+    if (canHear(mr)) hears.append(hear(mr, 'मराठी'));
+    li.append(inMr('p', 'grow__mr', mr), text);
+    if (note) li.append(el('p', 'note', note));
+    if (hears.children.length) li.append(hears);
+    list.append(li);
+  }
+  const say = el('p', '', `${sounds ? 'Listen to each one' : 'Say each one aloud'}. Then cover the English, and say it from the Marathi.`);
+  const cover = button('Cover the English', 'button', () => {
+    const covered = box.classList.toggle('is-covered');
+    cover.textContent = covered ? 'Show the English' : 'Cover the English';
+    list.querySelectorAll('.grow__en, .note').forEach((p) => p.setAttribute('aria-hidden', covered));
+  });
+  box.append(list, say, cover);
+  return box;
+}
 function threads(spec) { const box = loom(spec); redraw = box.redraw; return box; }
 function explain({ en, mr }) { const both = el('div', 'explain explain--mr'); both.append(inMr('p', '', mr), el('p', '', en)); return both; }
 function reading() {
@@ -332,7 +357,7 @@ function wordsPage() {
   const list = el('ol', 'words8');
   for (const w of lesson.words.list) {
     const li = el('li');
-    li.append(el('h2', '', w.en), inMr('p', 'words8__mr', w.mr), el('p', 'words8__use', w.example), el('p', 'note', `In ${w.place}: “${w.seen}”`));
+    li.append(el('h2', '', w.en), inMr('p', 'words8__mr', w.mr), el('p', 'words8__pair', w.pair), el('p', 'words8__use', w.example), el('p', 'note', `In ${w.place}: “${w.seen}”`));
     if (canHear(w.example)) li.append(hear(w.example));
     list.append(li);
   }

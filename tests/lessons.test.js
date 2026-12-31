@@ -42,11 +42,30 @@ for (const [file, lesson] of lessons) {
 
   test(`${file}: every idea has all four steps, with Marathi, and a question to remember it by`, () => {
     for (const idea of lesson.ideas) {
-      assert.ok(idea.see.length >= 3 && idea.avoid.length >= 3 && idea.try.length >= 4, idea.id);
-      assert.ok(idea.understand.en && idea.understand.mr, idea.id);
-      assert.ok(idea.see.every((row) => row.length === 3 && row.every(Boolean)), idea.id);
+      assert.equal(idea.avoid.length, 3, idea.id);
+      assert.equal(idea.avoid.filter((m) => m.fluent).length, 1, `${idea.id}: one slip that fluent speakers make`);
+      for (const text of [idea.understand.en, idea.understand.mr]) assert.ok(text && text.match(/[.?!](?=\s|$)/g).length <= 3, `${idea.id}: at most three sentences: ${text}`);
       assert.ok(lesson.revision.recall.some((r) => r.idea === idea.id), idea.id);
     }
+  });
+
+  test(`${file}: every step's sentence grows twice, one part at a time, up to the sentence promised at the start`, () => {
+    const plain = (text) => text.toLowerCase().replace(/[.,?!]/g, '').replace(/\s+/g, ' ').trim();
+    for (const { id, grow, model } of lesson.ideas) {
+      assert.equal(grow?.length, 3, id);
+      assert.equal(grow[0].en, model.en, id);
+      grow.forEach((row, i) => {
+        assert.ok(row.mr, row.en);
+        if (!i) return;
+        assert.ok(row.note && row.en.includes(row.add), row.en);
+        assert.equal(plain(row.en.replace(row.add, '')), plain(grow[i - 1].en), `${id}: only the marked part is new`);
+      });
+    }
+    assert.ok(lesson.ideas.some((i) => i.grow[2].en === lesson.goal.build?.en && i.grow[2].mr === lesson.goal.build.mr));
+  });
+
+  test(`${file}: practice gives less help each time: choose, arrange, correct, then say it from Marathi`, () => {
+    for (const idea of lesson.ideas) assert.deepEqual(idea.try.map((x) => (x.type === 'type' ? (x.quoteMr ? 'say' : 'correct') : x.type)), ['choose', 'arrange', 'correct', 'say'], idea.id);
   });
 
   test(`${file}: opens by showing what each step teaches, in the same order`, () => {
@@ -74,20 +93,21 @@ for (const [file, lesson] of lessons) {
     for (const x of lesson.revision.fresh) for (const text of [x.quote, ...(x.accepted ?? [])]) assert.ok(!text || !seen.has(text), `${x.id}: ${text}`);
   });
 
-  test(`${file}: eight words, each met in the lesson, with Marathi and an example, and remembered in revision`, () => {
+  test(`${file}: eight word partners, each met in the lesson, with Marathi, how the two differ, and an example, and remembered in revision`, () => {
     const text = [...lesson.read.story, ...lesson.write.versions.flatMap((v) => v.model)].join('\n');
     assert.equal(lesson.words.list.length, 8);
     for (const w of lesson.words.list) {
-      assert.ok(w.en && w.mr && w.place && w.example, w.en);
+      assert.ok(w.en && w.mr && w.pair && w.place && w.example, w.en);
       assert.ok(text.includes(w.seen), w.seen);
     }
     assert.ok(lesson.revision.recall.some((r) => r.idea === 'words'));
   });
 
-  test(`${file}: every Listen button has a recording`, () => {
-    const home = new URL(`../audio/${lesson.id}/`, import.meta.url);
+  // Voices are recorded once all the chapters are written, so a lesson may have none. It may not have only some.
+  const home = new URL(`../audio/${lesson.id}/`, import.meta.url);
+  test(`${file}: every Listen button has a recording`, { skip: !existsSync(new URL('index.json', home)) && 'not recorded yet' }, () => {
     const index = JSON.parse(readFileSync(new URL('index.json', home), 'utf8'));
-    const rows = lesson.ideas.flatMap((i) => [...i.see, ...(i.heard?.rows ?? [])]);
+    const rows = lesson.ideas.flatMap((i) => [...i.grow.map((g) => [g.en, '', g.mr]), ...(i.heard?.rows ?? [])]);
     const models = lesson.ideas.flatMap((i) => [i.model.en, i.model.mr]);
     const texts = [...models, ...rows.flatMap(([en, , mr]) => [en, mr]), ...(lesson.speak ? [lesson.speak.plain[1], lesson.speak.polished[1]] : []), ...lesson.words.list.map((w) => w.example)];
     for (const text of texts) assert.ok(index.lines[text] && existsSync(new URL(index.lines[text], home)), text);

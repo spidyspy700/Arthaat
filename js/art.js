@@ -12,6 +12,8 @@ export const art = {
   cake: '<path class="p l" d="M58 72h100v38H58Z"/><path class="s" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0Z"/><path class="l" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0ZM40 110h136"/><path class="p l" d="M104 38h8v20h-8Z"/><path class="l" d="M108 20c7 8 5 14 0 14s-7-6 0-14Z"/>',
   envelope: '<path class="p l" d="M54 36h108v74H54Z"/><path class="l" d="m54 36 54 44 54-44M54 110l40-41M162 110l-40-41"/><circle class="s" cx="108" cy="80" r="10"/><circle class="l" cx="108" cy="80" r="10"/>',
   cards: '<path class="p l" d="m64 44 58-20 24 66-58 20Z"/><path class="s" d="M82 40h70v66H82Z"/><path class="l" d="M82 40h70v66H82ZM94 58h30M94 72h46M94 86h38"/>',
+  train: '<path class="p l" d="M74 18h68a12 12 0 0 1 12 12v58a10 10 0 0 1-10 10H72a10 10 0 0 1-10-10V30a12 12 0 0 1 12-12Z"/><path class="s" d="M74 36h68v28H74Z"/><path class="l" d="M74 36h68v28H74ZM108 36v28M96 27h24M82 98l-14 18M134 98l14 18M74 109h68"/><circle class="l" cx="80" cy="81" r="5"/><circle class="l" cx="136" cy="81" r="5"/>',
+  ticket: '<path class="p l" d="M46 36h124v18a9 9 0 0 0 0 18v18H46V72a9 9 0 0 0 0-18Z"/><path class="s" d="M130 48h24v30h-24Z"/><path class="l" d="M130 48h24v30h-24ZM118 42v6M118 54v6M118 66v6M118 78v6M66 50h38M66 63h28M66 76h18"/>',
   mic: '<path class="p l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0Z"/><path class="s" d="M92 48h32v16a16 16 0 0 1-32 0Z"/><path class="l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0ZM92 48h32M78 60c0 38 60 38 60 0M108 89v23M86 112h44M60 38c-7 8-7 20 0 28M156 38c7 8 7 20 0 28"/>',
 };
 

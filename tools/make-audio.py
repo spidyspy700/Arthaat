@@ -31,7 +31,7 @@ def lines(lesson):
     for idea in lesson["ideas"]:
         yield "en", idea["model"]["en"]
         yield "mr", idea["model"]["mr"]
-        for en, _, mr in idea["see"] + idea.get("heard", {}).get("rows", []):
+        for en, mr in [(g["en"], g["mr"]) for g in idea["grow"][1:]] + [(r[0], r[2]) for r in idea.get("heard", {}).get("rows", [])]:
             yield "en", en
             yield "mr", mr
     for name in ("plain", "polished") if "speak" in lesson else ():

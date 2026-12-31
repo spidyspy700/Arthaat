@@ -79,15 +79,18 @@ Work is on branch `week-1`.
   answers to `tests/fair-answers.test.js`; the tests also fail when a story has changed since it was recorded.
 
 ## Next steps
-**First:** the [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md) is waiting for the user's yes: one pattern ("one thought, growing"),
-all 60 parts with the advanced sentence each grows to, one real piece of writing per chapter, and a test with three readers per chapter. Lesson 1 would be raised to it. Agree each lesson's plan before writing it.
+**Done:** lessons 1.1 "Word order" and 1.2 "It" and "there" follow the approved [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md);
+the tests check its pattern for every lesson.
 
-**Waiting for the user:** whether lesson 1.1, "Word order", is clear, best tested with the same person who found the first
-version confusing. Also how Emma's English and Sanjay's Marathi sound.
+**Resume here:** show the user the outline of 1.3, Questions (material in `lessons/drafts/1-2.json`); write it after their yes. Then the chapter
+test and three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
+`tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 
-**Resume here, after their yes:** lesson 1.2, "It" and "there", on the same pattern (`lessons/drafts/1-2.json`, about questions,
-has material for 1.3). New lesson: write the file, add it to `lessons` in `js/course.js`, `make-audio.py <id> --sounds`, record,
-check. Open: who records natural speech.
+**Voices are paused** *(user, 2026-12-31: a bottleneck)*: record everything once all chapters are written and checked. 1.1 has its recordings, but
+the new ones haven't been checked by ear or by `check-audio.py`. A lesson with no `audio/<id>/index.json` shows no Listen buttons. If 1.1's sentences change before
+then, delete `audio/1-1/`. `make-audio.py --sounds` last failed with a disk read error in the video studio's `.venv`; try it again first.
+
+**Waiting for the user:** whether the Marathi in 1.2 sounds natural. Open: who records natural speech for chapter 13.
 
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and the chapters
