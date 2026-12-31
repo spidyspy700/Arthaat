@@ -19,7 +19,7 @@ import { nextSteps, ownTurn, threeWays } from '../js/chapter-test.js';
 import { nextMilestone } from '../js/story.js';
 import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/progress.js';
 import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
-import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
+import { allDue, blank, firstWords, keepFirst, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
 
 const asked = new URLSearchParams(location.search).get('lesson');
@@ -216,6 +216,17 @@ function checklist(items) {
   return box;
 }
 
+// Lesson 60 opens with what the learner wrote in lesson 1. On a new device there's nothing, so it lends them three sentences.
+function before(borrowed) {
+  const own = firstWords(stores[ids[0]]), box = el('div');
+  box.append(section('पहिल्या धड्यात', own.length ? 'What you wrote in lesson 1' : 'Three sentences to start from'));
+  if (!own.length) box.append(el('p', 'note', 'Your sentences from lesson 1 aren’t on this device. If you remember them, use them. If not, borrow these.'));
+  for (const text of own.length ? own.map(([, t]) => t) : [borrowed.join('\n')]) {
+    const letter = el('div', 'letter letter--plain'); text.split('\n').filter((t) => t.trim()).forEach((t) => letter.append(el('p', '', t))); box.append(letter);
+  }
+  return box;
+}
+
 function writing(w) {
   const box = el('div'), pick = el('fieldset', 'dial'), row = el('div'), task = el('p', 'task'), form = el('form', 'write'), area = el('textarea'), check = el('button', 'button', 'See an example'), after = el('div', 'answer');
   let now = w.versions[0];
@@ -235,7 +246,7 @@ function writing(w) {
     const model = el('div', now.model[0].startsWith('Subject') ? 'letter' : 'letter letter--plain'); now.model.forEach((t) => model.append(el('p', '', t)));
     after.replaceChildren(el('h2', '', 'One example'), model, checklist(w.checks));
   };
-  box.append(...(w.versions.length > 1 ? [pick] : []), task, spread([section('आता लिहा', 'Write it'), form], [section('आधी विचार करा', 'Plan it'), planList(w.plan)], true), after);
+  box.append(...(w.before ? [before(w.before)] : []), ...(w.versions.length > 1 ? [pick] : []), task, spread([section('आता लिहा', 'Write it'), form], [section('आधी विचार करा', 'Plan it'), planList(w.plan)], true), after);
   use(now);
   return box;
 }
@@ -457,6 +468,7 @@ const lastPage = pages.at(-1).id;
 function finishLesson() {
   if (!store.finishedOn && isTest) { store.skipRevision = true; store.progress = comeBack(store.progress, lesson.later, addDays(today, 7)); }
   store.finishedOn ??= today;
+  if (here === ids[0]) keepFirst(store);
   if (!store.done.includes(lastPage)) store.done.push(lastPage);
   save();
 }
@@ -576,7 +588,7 @@ function finished() {
     return ending('You’ve reached the end of the chapter', (after ? `The next chapter is “${chapter}”.` : `The next chapter is “${chapter}”. It’s being written, and it will appear on the start page when it’s ready.`) + aim(),
       onward, ...rest, ['Take the test again', again({ results: {}, skipRevision: false })]);
   }
-  ending(`Lesson ${number} is done`, (after ? `Next is lesson ${lessonNumber(after.id)}: ${after.title}. Go on now, or come back tomorrow for five minutes of revision first.` : 'That was the last lesson of the course. Come back tomorrow for five minutes of revision, and keep saying your Marathi thoughts in English.') + aim(),
+  ending(after ? `Lesson ${number} is done` : 'You’ve finished Arthaat', (after ? `Next is lesson ${lessonNumber(after.id)}: ${after.title}. Go on now, or come back tomorrow for five minutes of revision first.` : 'That was the last lesson. You came with the thoughts, and now you have the words. Come back tomorrow for five minutes of revision, and tell somebody your story tonight.') + aim(),
     onward, ...rest, ['Do this lesson again', again()]);
 }
 function revised() {

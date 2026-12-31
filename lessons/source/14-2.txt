@@ -1,0 +1,135 @@
+title Make them laugh | हसवताना
+scene mehfil
+lead Somebody hands you the mic. You don't have to be a funny person. You only need something that really happened, told in the right order.
+hook मी इतका हसलो, की रडूच आलं. | *I laughed so much that I cried. | I laughed too much that I cried.
+hookloom मी;इतका;हसलो;की;रडूच आलं > I;laughed;so much;that;I cried > 0-0 1-2! 2-1 3-3 4-4 ^2
+hookwhy "इतका... की" म्हणजे **"so much that"**. "Too much" म्हणजे **जरुरीपेक्षा जास्त**, आणि हसणं कधीच जास्त नसतं.
+
++ whole | Thirty seconds on a stage | Read it aloud. Where would you stop and wait?
+b My uncle bought a running machine in January. | One person and one thing. We can see it already.
+b He told us that he was going to run every day. | A promise. The whole room knows what's coming. | 7-2
+b In February, he moved it nearer the window. In March, he hung one shirt on it. | Small, exact steps. Nobody says "he never used it". | 14-1
+b If you ever need to dry a wedding sari, | It begins far away from the joke. | 8-3
+b it's the best machine in Kolhapur. | The surprise comes last. Then he stops. | 9-1
+
+= last | The surprise goes last | गंमत शेवटी | his mother | cards | Saving the surprise
+m त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली. | He packed a tent, a stove and his mother. | Two ordinary things, and then **one that isn't**.
+l त्याने;तंबू;स्टोव्ह;आणि आई;सोबत घेतली > He;packed;a tent;a stove;and his mother > 0-0 1-2 2-3 3-4! 4-1 ^4
+u मराठी वाक्यात शेवटची जागा क्रियापदाची. इंग्रजीत ती जागा **मोकळी असते**, आणि गंमत तिथेच बसते. दोन साध्या गोष्टी सांगा, आणि **तिसरी अनपेक्षित**.
+v Two things make a pattern, and **the third breaks it**. Put the surprise in the very last words, and then stop. Don't explain it, and don't laugh **before they do**.
+k Ordinary, ordinary, surprise. Then stop. | साधं, साधं, अनपेक्षित. मग थांबा.
+g He packed a tent, a stove and his mother, who had packed a fridge. | who had packed a fridge | From lesson 34: **"who"** brings in a second surprise. | त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली, आणि आईने फ्रिज सोबत घेतला होता.
+g He packed a tent, a stove and his mother, who had packed a fridge and two neighbours. | and two neighbours | Each new thing is **stranger** than the last. Now stop. | त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली, आणि आईने फ्रिज आणि दोन शेजारी सोबत घेतले होते.
+x She can sing, dance and burning toast. | She can sing, dance and burn toast. | From lesson 39: the surprise must **match** the others, or people hear a mistake and miss the joke. | तिला गाता येतं, नाचता येतं आणि टोस्ट जाळता येतो.
+x It was so funny story. | It was such a funny story. | Before a thing, it's **"such a"**. | ती इतकी मजेशीर गोष्ट होती.
+X This is so funny, you'll die laughing! | Something happened to me on the train. | Promise a joke, and they'll fold their arms. Promise **a story**, and they'll lean in. | ट्रेनमध्ये माझ्यासोबत एक गोष्ट घडली.
+c Omkar had a bad day. Which order gets the laugh?
+* He lost his pen, his phone and his car. | How do you lose **a car**?
+- He lost his car, his phone and his pen. | After the car, nobody cares about **the pen**.
+a त्याला क्रिकेट, पाऊस आणि माझी बिर्याणी आवडते. | He ; loves ; cricket, ; rain ; and my biryani. | The one that says something about you goes **last**.
+f It was so long film that I slept twice. | It was such a long film that I slept twice. // The film was so long that I slept twice. | Before a thing, it's **"such a"**.
+s मी इतका थकलो होतो, की ट्रेनमध्ये झोपलो. | I was so tired that I [slept/fell asleep] [in/on] the train. // I was so exhausted that I [slept/fell asleep] [in/on] the train. | इतका... की is **"so ... that"**.
+no I was too tired that I slept in the train. | I was such tired that I slept in train.
+
+= small | Big trouble, small voice | मोठा गोंधळ, छोटा आवाज | slightly | badge | Saying it smaller
+m केक जरासा पेटला होता. | The cake was slightly on fire. | Nothing can be "slightly" on fire. **That's the joke.**
+l केक;जरासा;पेटला;होता > The cake;was;slightly;on fire > 0-0 1-2! 2-3 3-1 ^2
+u "काल घरी **जरा** बोलणं झालं" म्हणजे काय, ते आपल्याला बरोबर कळतं! इंग्रजीतही मोठ्या गोंधळाला छोटा शब्द लावतात: **slightly, a little, not exactly**. जेवढा गोंधळ मोठा, तेवढा आवाज छोटा.
+v Say it calmly, and let **them** see the size of it. The joke is safest when **it's on you**: your cooking, your singing, your map. Someone's looks, money or accent is never the joke.
+k Big trouble, small word. And laugh at yourself first. | मोठा गोंधळ, छोटा शब्द. आधी स्वतःवर हसा.
+g The cake was slightly on fire when the guests arrived. | when the guests arrived | Everything is worse **with guests**. | पाहुणे आले, तेव्हा केक जरासा पेटला होता.
+g The cake was slightly on fire when the guests arrived, so we sang a little faster. | so we sang a little faster | A calm answer to a big problem: **the second laugh**. | पाहुणे आले, तेव्हा केक जरासा पेटला होता, म्हणून आम्ही जरा भरभर गाणं म्हटलं.
+x I don't know to cook. | I don't know how to cook. | "Know" needs **"how to"**. | मला स्वयंपाक येत नाही.
+x They made fun on my hat. | They made fun of my hat. | You make fun **"of"** something. | त्यांनी माझ्या टोपीची चेष्टा केली.
+X I was just joking! Why are you so serious? | I'm sorry. That came out wrong. | If it hurt, it wasn't a joke for them. **An apology** saves the evening. | माफ कर. मला तसं म्हणायचं नव्हतं.
+c You left the tap on, and the kitchen is a lake. Which line is the funny one?
+* The kitchen is slightly wet. | A lake, in **a small voice**.
+- The kitchen is completely flooded. | It's true, and it needs **a mop**.
+a शेजाऱ्यांना माझं गाणं फारसं आवडत नाही. | The neighbours ; aren't ; exactly ; fans of ; my singing. | "Not exactly" is a **very small** way to say "not at all".
+f I don't know to swim. | I don't know how to swim. // I can't swim. // I do not know how to swim. | "Know" needs **"how to"**.
+s मला जरासा उशीर झाला. | I was slightly late. // I was a little late. // I was a bit late. // [I'm/I am] slightly late. // [I'm/I am] a little late. // [I'm/I am] a bit late. // I got a little late. // I got a bit late. | जरासा is **"slightly"**, or "a little".
+no I was few late. | It became slightly late to me.
+
++ read | I've got you | mic | It's Meera's wedding. Her brother Rohan has the mic, and eleven jokes on a piece of paper.
+p Rohan told the first joke. Somebody coughed. He told the second one, and a baby began to cry.
+p He put the paper in his pocket.
+p "When I was seven," he said, "Meera taught me to ride a bicycle. She held the back and ran behind me. ‘I've got you,’ she said. ‘I won't let go.’"
+p The hall went quiet.
+p "She let go. I went through a gate, a garden and a wedding."
+p There was the first laugh. Rohan waited for it to finish. "It was much like this one," he said. "The bride was very kind about the cake."
+p Now the whole hall was laughing, and Meera most of all. Rohan turned to the groom. "So when she says, ‘I've got you,’" he said, "look behind you."
+p Meera took the mic from him. "It's all true," she said. "But I only let go because he was ready."
+gl coughed | खोकलं
+gl I won't let go | मी सोडणार नाही
+gl the groom | नवरा मुलगा
+c Why did the story work when the jokes didn't?
+* It was true, and his own. | Nobody else could **tell it**.
+- It was longer than the jokes. | Long isn't **funny**.
+c "The bride was very kind about the cake." What had happened?
+* He'd ridden straight into it. | A big accident, **in a small voice**.
+- He'd eaten a piece of it. | On a bicycle, through **a gate**?
+c "Look behind you." Why does the hall laugh?
+* She may not be there. | That's what "I've got you" meant **last time**.
+- He may fall off the stage. | It's about **her promise**.
+j गोष्ट खरी आहे, आणि विनोद **रोहनवरच** आहे. गेट, बाग आणि **चक्क एक लग्न**, हा तिसरा शब्द अनपेक्षित. केकचं काय झालं, ते तो सांगतच नाही. आणि शेवटची ओळ मीराची: तो **तयार होता**, म्हणूनच सोडलं.
+
++ words | The last eight. Which one would you like someone to say to you?
+w ride a bicycle | सायकल चालवणं | You "ride" a cycle, and you "drive" a car. | ride a bicycle | She rides a bicycle to work.
+w I've got you | मी आहे ना, धरलंय तुला | It's for holding someone, with hands or with words. | I've got you | Jump! I've got you.
+w let go | सोडून देणं | "Let go of" the rope, the hand or the past. | I won't let go | Don't let go of the string!
+w go quiet | शांत होणं | "Go" means "become" here: go quiet, go red, go bad. | The hall went quiet | The phone went quiet.
+w much like | बरंचसं -सारखं | A little more careful than "just like". | much like this one | It tastes much like jaggery.
+w be kind about | एखाद्या चुकीबद्दल समजूतदार असणं | "Kind to" a person, "kind about" what they did. | very kind about the cake | She was kind about my late reply.
+w most of all | सगळ्यात जास्त | It goes last, where the weight is. | Meera most of all | I miss the trees most of all.
+w be ready | तयार असणं | Ready "for" a thing, and ready "to" do something. | because he was ready | You're ready for the stage.
+f I drive a bicycle to the station. | I ride a bicycle to the station. // I cycle to the station. | You **"ride"** a bicycle.
+c The little girl is on the last step of the ladder, and she's scared. What do you say?
+* Come on. I've got you. | मी आहे ना is **"I've got you"**.
+- Come on. I'm having you. | "Having" someone is for **dinner**.
+s दोरी सोडू नकोस. | [Don't/Do not] let go of the rope. // [Don't/Do not] let the rope go. // [Don't/Do not] let go the rope. // [Don't/Do not] leave the rope. | सोडणं, for something in your hand, is **"let go of"**.
+no Don't left the rope.
+
++ write | Your first sentences, once more | envelope | In lesson 1, you wrote three sentences. You've come a long way since then, so what would you do with them now?
+from Our team finished the survey. | I presented the results in the seminar hall on Tuesday. | I've already started the report.
+t College | Write the same thoughts again, in three or four sentences. Join two of them, cut the packing, use one exact word, and put a small surprise at the end.
+y Having finished the survey, we presented the results on Tuesday to a full hall and one sleeping professor. What surprised everyone was how few students eat breakfast. I've already started the report, although I've been asked to keep it shorter than the breakfast queue.
+t Work | Write the same thoughts again, in three or four sentences. Join two of them, cut the packing, use one exact word, and put a small surprise at the end.
+y Once my manager had approved the budget, we met on Wednesday to choose a design. I'd checked the figures twice, as I usually do. So I can say with confidence that we can afford a new logo, a new sign or lunch.
+n दोन वाक्यं जोडा. | Join two of them: having, who, although, once.
+n एक नेमका शब्द, आणि वेष्टण नको. | One exact word, and no packing.
+n गंमत शेवटी. | The surprise goes last.
+h Is it still what you meant in lesson 1?
+h Is there a sentence here that you wouldn't have written then?
+h Did you smile at least once?
+
++ speak | The mic is yours | Tell something true that went wrong: a trip, a recipe, a haircut. You have a minute. The joke is on you.
+sp Short | I cut my own hair last year. It was slightly shorter on the left. I wore a cap to three weddings.
+sq With a scene | Last year, I decided to cut my own hair. I had scissors, a mirror and a lot of confidence. By the end, I still had the scissors. My mother looked at me for a long time, and then she said, "Well, it'll grow." She was slightly more hopeful than the hairdresser.
+sm पहिल्यात "slightly" आणि तीन लग्नं. दुसऱ्यात तीन गोष्टींची यादी, आईचं वाक्य आणि शेवटी छोटा आवाज. दोन्हींत विनोद स्वतःवर आहे, म्हणून सगळे सोबत हसतात.
+n कोण, कुठे, काय करायचं होतं? | One person, one place, one plan.
+n काय बिघडलं? छोट्या आवाजात. | What went wrong, in a small voice.
+n शेवटची ओळ, आणि थांबा. | The last line. Then stop.
+h Did the surprise come last?
+h Did you stop, and not explain it?
+h Is the joke on you?
+
++ test
+c Which line keeps the surprise for the end?
+* He came with flowers, cake and a lawyer. | **The lawyer** is the last thing we hear.
+- He came with a lawyer, flowers and cake. | The surprise is over **too early**.
+f We had so good time in Goa. | We had such a good time in Goa. // We had a very good time in Goa. // We had so good a time in Goa. | Before a thing, it's **"such a"**.
+s माझा भात जरासा जळला. | My rice was slightly burnt. // My rice is slightly burnt. // My rice was a little burnt. // My rice was a bit burnt. // My rice got slightly burnt. // My rice got a little burnt. // My rice got a bit burnt. // I burnt my rice slightly. // I slightly burnt my rice. // I burnt my rice a little. // I burnt the rice a little. // I burnt the rice slightly. | जरासा is **"slightly"**.
+no My rice was few burnt. | My rice burnted slightly.
+f I was very furious with myself. | I was furious with myself. // I was absolutely furious with myself. // I was very angry with myself. | From lesson 59: "furious" takes **no "very"**.
+a मला फक्त एक संधी हवी आहे. | What ; I ; need ; is ; one chance. | From lesson 40: **"What I need is"** puts the weight on the end.
++ revision
+r last | Where does the surprise go, and what do you do after it? | In the last words. Then you stop. | साधं, साधं, अनपेक्षित.
+r small | How do you tell people about a big disaster? | With a small word, such as "slightly". | मोठा गोंधळ, छोटा आवाज.
+r words | How do you say मी आहे ना, and सोडून देणं? | I've got you, and let go. | दोन्ही वापरून एक वाक्य म्हणा.
+f He is such funny that everyone likes him. | He is so funny that everyone likes him. // He's so funny that everyone likes him. // He is such a funny man that everyone likes him. | Before "funny" alone, it's **"so"**.
+s मला गाडी चालवता येत नाही. | I [don't/do not] know how to drive. // I [can't/cannot] drive. // I [don't/do not] know how to drive a car. // I [can't/cannot] drive a car. | येत नाही is **"don't know how to"**, or simply "can't".
+no I don't know to drive.
+c Your friend didn't laugh at your joke, and looks hurt. What do you say?
+* I'm sorry. That came out wrong. | It's short, and it **saves the evening**.
+- It was only a joke, you know. | Now the friend is hurt, and **wrong** too.
+a गोष्ट इतकी छान होती, की कोणीच हललं नाही. | The story ; was ; so good ; that ; nobody ; moved. | इतकी... की is **"so ... that"**.

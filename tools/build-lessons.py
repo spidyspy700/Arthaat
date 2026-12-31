@@ -202,6 +202,8 @@ def lesson(s):
                 d['read']['jokeMr'] = g[0]
             elif k == 'w':
                 d['words']['list'].append({'en': g[0], 'mr': g[1], 'pair': g[2], 'place': 'the lesson', 'seen': g[3], 'example': g[4]})
+            elif k == 'from':  # lesson 60: starts from what was written in lesson 1, or from these if nothing is saved
+                d['write']['before'] = g
             elif k == 't':
                 d['write']['versions'].append({'name': g[0], 'task': g[1], 'model': []})
             elif k == 'y':

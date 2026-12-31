@@ -1,0 +1,891 @@
+{
+ "id": "14-2",
+ "chapter": 14,
+ "title": "Make them laugh",
+ "titleMr": "हसवताना",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "mehfil",
+  "lead": "Somebody hands you the mic. You don’t have to be a funny person. You only need something that really happened, told in the right order.",
+  "hook": {
+   "mr": "मी इतका हसलो, की रडूच आलं.",
+   "options": [
+    "I laughed so much that I cried.",
+    "I laughed too much that I cried."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मी",
+     "इतका",
+     "हसलो",
+     "की",
+     "रडूच आलं"
+    ],
+    "en": [
+     "I",
+     "laughed",
+     "so much",
+     "that",
+     "I cried"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2,
+      "key"
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“इतका... की” म्हणजे **“so much that”**. “Too much” म्हणजे **जरुरीपेक्षा जास्त**, आणि हसणं कधीच जास्त नसतं."
+  },
+  "whole": {
+   "title": "Thirty seconds on a stage",
+   "lead": "Read it aloud. Where would you stop and wait?",
+   "rows": [
+    {
+     "text": "My uncle bought a running machine in January.",
+     "note": "One person and one thing. We can see it already."
+    },
+    {
+     "text": "He told us that he was going to run every day.",
+     "note": "A promise. The whole room knows what’s coming.",
+     "lesson": "7-2"
+    },
+    {
+     "text": "In February, he moved it nearer the window. In March, he hung one shirt on it.",
+     "note": "Small, exact steps. Nobody says “he never used it”.",
+     "lesson": "14-1"
+    },
+    {
+     "text": "If you ever need to dry a wedding sari,",
+     "note": "It begins far away from the joke.",
+     "lesson": "8-3"
+    },
+    {
+     "text": "it’s the best machine in Kolhapur.",
+     "note": "The surprise comes last. Then he stops.",
+     "lesson": "9-1"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "last",
+    "mark": "his mother",
+    "en": "The surprise goes last",
+    "mr": "गंमत शेवटी"
+   },
+   {
+    "idea": "small",
+    "mark": "slightly",
+    "en": "Big trouble, small voice",
+    "mr": "मोठा गोंधळ, छोटा आवाज"
+   }
+  ],
+  "build": {
+   "en": "The cake was slightly on fire when the guests arrived, so we sang a little faster.",
+   "mr": "पाहुणे आले, तेव्हा केक जरासा पेटला होता, म्हणून आम्ही जरा भरभर गाणं म्हटलं."
+  }
+ },
+ "ideas": [
+  {
+   "id": "last",
+   "menu": "Saving the surprise",
+   "title": "The surprise goes last",
+   "titleMr": "गंमत शेवटी",
+   "art": "cards",
+   "avoid": [
+    {
+     "wrong": "She can sing, dance and burning toast.",
+     "right": "She can sing, dance and burn toast.",
+     "why": "From lesson 39: the surprise must **match** the others, or people hear a mistake and miss the joke.",
+     "mr": "तिला गाता येतं, नाचता येतं आणि टोस्ट जाळता येतो."
+    },
+    {
+     "wrong": "It was so funny story.",
+     "right": "It was such a funny story.",
+     "why": "Before a thing, it’s **“such a”**.",
+     "mr": "ती इतकी मजेशीर गोष्ट होती."
+    },
+    {
+     "wrong": "This is so funny, you’ll die laughing!",
+     "right": "Something happened to me on the train.",
+     "why": "Promise a joke, and they’ll fold their arms. Promise **a story**, and they’ll lean in.",
+     "mr": "ट्रेनमध्ये माझ्यासोबत एक गोष्ट घडली.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "He packed a tent, a stove and his mother.",
+     "mr": "त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली."
+    },
+    {
+     "en": "He packed a tent, a stove and his mother, who had packed a fridge.",
+     "add": "who had packed a fridge",
+     "note": "From lesson 34: **“who”** brings in a second surprise.",
+     "mr": "त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली, आणि आईने फ्रिज सोबत घेतला होता."
+    },
+    {
+     "en": "He packed a tent, a stove and his mother, who had packed a fridge and two neighbours.",
+     "add": "and two neighbours",
+     "note": "Each new thing is **stranger** than the last. Now stop.",
+     "mr": "त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली, आणि आईने फ्रिज आणि दोन शेजारी सोबत घेतले होते."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Omkar had a bad day. Which order gets the laugh?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "He lost his pen, his phone and his car.",
+       "reason": "How do you lose **a car**?"
+      },
+      {
+       "text": "He lost his car, his phone and his pen.",
+       "reason": "After the car, nobody cares about **the pen**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "त्याला क्रिकेट, पाऊस आणि माझी बिर्याणी आवडते.",
+     "quoteMr": true,
+     "parts": [
+      "loves",
+      "and my biryani",
+      "cricket",
+      "he",
+      "rain"
+     ],
+     "accepted": [
+      "He loves cricket, rain and my biryani."
+     ],
+     "reason": "The one that says something about you goes **last**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "It was so long film that I slept twice.",
+     "accepted": [
+      "It was such a long film that I slept twice.",
+      "The film was so long that I slept twice."
+     ],
+     "reason": "Before a thing, it’s **“such a”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी इतका थकलो होतो, की ट्रेनमध्ये झोपलो.",
+     "quoteMr": true,
+     "accepted": [
+      "I was so tired that I slept in the train.",
+      "I was so tired that I slept on the train.",
+      "I was so tired that I fell asleep in the train.",
+      "I was so tired that I fell asleep on the train.",
+      "I was so exhausted that I slept in the train.",
+      "I was so exhausted that I slept on the train.",
+      "I was so exhausted that I fell asleep in the train.",
+      "I was so exhausted that I fell asleep on the train."
+     ],
+     "reason": "इतका... की is **“so ... that”**."
+    }
+   ],
+   "model": {
+    "mr": "त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली.",
+    "en": "He packed a tent, a stove and his mother.",
+    "notice": "Two ordinary things, and then **one that isn’t**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "त्याने",
+      "तंबू",
+      "स्टोव्ह",
+      "आणि आई",
+      "सोबत घेतली"
+     ],
+     "en": [
+      "He",
+      "packed",
+      "a tent",
+      "a stove",
+      "and his mother"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4,
+       "key"
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     "pick": 4
+    },
+    "mr": "मराठी वाक्यात शेवटची जागा क्रियापदाची. इंग्रजीत ती जागा **मोकळी असते**, आणि गंमत तिथेच बसते. दोन साध्या गोष्टी सांगा, आणि **तिसरी अनपेक्षित**.",
+    "en": "Two things make a pattern, and **the third breaks it**. Put the surprise in the very last words, and then stop. Don’t explain it, and don’t laugh **before they do**."
+   },
+   "takeaway": [
+    "Ordinary, ordinary, surprise. Then stop.",
+    "साधं, साधं, अनपेक्षित. मग थांबा."
+   ]
+  },
+  {
+   "id": "small",
+   "menu": "Saying it smaller",
+   "title": "Big trouble, small voice",
+   "titleMr": "मोठा गोंधळ, छोटा आवाज",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "I don’t know to cook.",
+     "right": "I don’t know how to cook.",
+     "why": "“Know” needs **“how to”**.",
+     "mr": "मला स्वयंपाक येत नाही."
+    },
+    {
+     "wrong": "They made fun on my hat.",
+     "right": "They made fun of my hat.",
+     "why": "You make fun **“of”** something.",
+     "mr": "त्यांनी माझ्या टोपीची चेष्टा केली."
+    },
+    {
+     "wrong": "I was just joking! Why are you so serious?",
+     "right": "I’m sorry. That came out wrong.",
+     "why": "If it hurt, it wasn’t a joke for them. **An apology** saves the evening.",
+     "mr": "माफ कर. मला तसं म्हणायचं नव्हतं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The cake was slightly on fire.",
+     "mr": "केक जरासा पेटला होता."
+    },
+    {
+     "en": "The cake was slightly on fire when the guests arrived.",
+     "add": "when the guests arrived",
+     "note": "Everything is worse **with guests**.",
+     "mr": "पाहुणे आले, तेव्हा केक जरासा पेटला होता."
+    },
+    {
+     "en": "The cake was slightly on fire when the guests arrived, so we sang a little faster.",
+     "add": "so we sang a little faster",
+     "note": "A calm answer to a big problem: **the second laugh**.",
+     "mr": "पाहुणे आले, तेव्हा केक जरासा पेटला होता, म्हणून आम्ही जरा भरभर गाणं म्हटलं."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "You left the tap on, and the kitchen is a lake. Which line is the funny one?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "The kitchen is completely flooded.",
+       "reason": "It’s true, and it needs **a mop**."
+      },
+      {
+       "text": "The kitchen is slightly wet.",
+       "reason": "A lake, in **a small voice**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "शेजाऱ्यांना माझं गाणं फारसं आवडत नाही.",
+     "quoteMr": true,
+     "parts": [
+      "fans of",
+      "exactly",
+      "aren’t",
+      "my singing",
+      "the neighbours"
+     ],
+     "accepted": [
+      "The neighbours aren’t exactly fans of my singing."
+     ],
+     "reason": "“Not exactly” is a **very small** way to say “not at all”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I don’t know to swim.",
+     "accepted": [
+      "I don’t know how to swim.",
+      "I can’t swim.",
+      "I do not know how to swim."
+     ],
+     "reason": "“Know” needs **“how to”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला जरासा उशीर झाला.",
+     "quoteMr": true,
+     "accepted": [
+      "I was slightly late.",
+      "I was a little late.",
+      "I was a bit late.",
+      "I’m slightly late.",
+      "I am slightly late.",
+      "I’m a little late.",
+      "I am a little late.",
+      "I’m a bit late.",
+      "I am a bit late.",
+      "I got a little late.",
+      "I got a bit late."
+     ],
+     "reason": "जरासा is **“slightly”**, or “a little”."
+    }
+   ],
+   "model": {
+    "mr": "केक जरासा पेटला होता.",
+    "en": "The cake was slightly on fire.",
+    "notice": "Nothing can be “slightly” on fire. **That’s the joke.**"
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "केक",
+      "जरासा",
+      "पेटला",
+      "होता"
+     ],
+     "en": [
+      "The cake",
+      "was",
+      "slightly",
+      "on fire"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "“काल घरी **जरा** बोलणं झालं” म्हणजे काय, ते आपल्याला बरोबर कळतं! इंग्रजीतही मोठ्या गोंधळाला छोटा शब्द लावतात: **slightly, a little, not exactly**. जेवढा गोंधळ मोठा, तेवढा आवाज छोटा.",
+    "en": "Say it calmly, and let **them** see the size of it. The joke is safest when **it’s on you**: your cooking, your singing, your map. Someone’s looks, money or accent is never the joke."
+   },
+   "takeaway": [
+    "Big trouble, small word. And laugh at yourself first.",
+    "मोठा गोंधळ, छोटा शब्द. आधी स्वतःवर हसा."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: I’ve got you",
+  "title": "I’ve got you",
+  "art": "mic",
+  "lead": "It’s Meera’s wedding. Her brother Rohan has the mic, and eleven jokes on a piece of paper.",
+  "story": [
+   "Rohan told the first joke. Somebody coughed. He told the second one, and a baby began to cry.",
+   "He put the paper in his pocket.",
+   "“When I was seven,” he said, “Meera taught me to ride a bicycle. She held the back and ran behind me. ‘I’ve got you,’ she said. ‘I won’t let go.’”",
+   "The hall went quiet.",
+   "“She let go. I went through a gate, a garden and a wedding.”",
+   "There was the first laugh. Rohan waited for it to finish. “It was much like this one,” he said. “The bride was very kind about the cake.”",
+   "Now the whole hall was laughing, and Meera most of all. Rohan turned to the groom. “So when she says, ‘I’ve got you,’” he said, “look behind you.”",
+   "Meera took the mic from him. “It’s all true,” she said. “But I only let go because he was ready.”"
+  ],
+  "gloss": [
+   [
+    "coughed",
+    "खोकलं"
+   ],
+   [
+    "I won’t let go",
+    "मी सोडणार नाही"
+   ],
+   [
+    "the groom",
+    "नवरा मुलगा"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why did the story work when the jokes didn’t?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It was longer than the jokes.",
+      "reason": "Long isn’t **funny**."
+     },
+     {
+      "text": "It was true, and his own.",
+      "reason": "Nobody else could **tell it**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "“The bride was very kind about the cake.” What had happened?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "He’d ridden straight into it.",
+      "reason": "A big accident, **in a small voice**."
+     },
+     {
+      "text": "He’d eaten a piece of it.",
+      "reason": "On a bicycle, through **a gate**?"
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "“Look behind you.” Why does the hall laugh?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "She may not be there.",
+      "reason": "That’s what “I’ve got you” meant **last time**."
+     },
+     {
+      "text": "He may fall off the stage.",
+      "reason": "It’s about **her promise**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "गोष्ट खरी आहे, आणि विनोद **रोहनवरच** आहे. गेट, बाग आणि **चक्क एक लग्न**, हा तिसरा शब्द अनपेक्षित. केकचं काय झालं, ते तो सांगतच नाही. आणि शेवटची ओळ मीराची: तो **तयार होता**, म्हणूनच सोडलं."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "The last eight. Which one would you like someone to say to you?",
+  "list": [
+   {
+    "en": "ride a bicycle",
+    "mr": "सायकल चालवणं",
+    "pair": "You “ride” a cycle, and you “drive” a car.",
+    "place": "the lesson",
+    "seen": "ride a bicycle",
+    "example": "She rides a bicycle to work."
+   },
+   {
+    "en": "I’ve got you",
+    "mr": "मी आहे ना, धरलंय तुला",
+    "pair": "It’s for holding someone, with hands or with words.",
+    "place": "the lesson",
+    "seen": "I’ve got you",
+    "example": "Jump! I’ve got you."
+   },
+   {
+    "en": "let go",
+    "mr": "सोडून देणं",
+    "pair": "“Let go of” the rope, the hand or the past.",
+    "place": "the lesson",
+    "seen": "I won’t let go",
+    "example": "Don’t let go of the string!"
+   },
+   {
+    "en": "go quiet",
+    "mr": "शांत होणं",
+    "pair": "“Go” means “become” here: go quiet, go red, go bad.",
+    "place": "the lesson",
+    "seen": "The hall went quiet",
+    "example": "The phone went quiet."
+   },
+   {
+    "en": "much like",
+    "mr": "बरंचसं -सारखं",
+    "pair": "A little more careful than “just like”.",
+    "place": "the lesson",
+    "seen": "much like this one",
+    "example": "It tastes much like jaggery."
+   },
+   {
+    "en": "be kind about",
+    "mr": "एखाद्या चुकीबद्दल समजूतदार असणं",
+    "pair": "“Kind to” a person, “kind about” what they did.",
+    "place": "the lesson",
+    "seen": "very kind about the cake",
+    "example": "She was kind about my late reply."
+   },
+   {
+    "en": "most of all",
+    "mr": "सगळ्यात जास्त",
+    "pair": "It goes last, where the weight is.",
+    "place": "the lesson",
+    "seen": "Meera most of all",
+    "example": "I miss the trees most of all."
+   },
+   {
+    "en": "be ready",
+    "mr": "तयार असणं",
+    "pair": "Ready “for” a thing, and ready “to” do something.",
+    "place": "the lesson",
+    "seen": "because he was ready",
+    "example": "You’re ready for the stage."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I drive a bicycle to the station.",
+    "accepted": [
+     "I ride a bicycle to the station.",
+     "I cycle to the station."
+    ],
+    "reason": "You **“ride”** a bicycle."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "The little girl is on the last step of the ladder, and she’s scared. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Come on. I’m having you.",
+      "reason": "“Having” someone is for **dinner**."
+     },
+     {
+      "text": "Come on. I’ve got you.",
+      "reason": "मी आहे ना is **“I’ve got you”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "दोरी सोडू नकोस.",
+    "quoteMr": true,
+    "accepted": [
+     "Don’t let go of the rope.",
+     "Do not let go of the rope.",
+     "Don’t let the rope go.",
+     "Do not let the rope go.",
+     "Don’t let go the rope.",
+     "Do not let go the rope.",
+     "Don’t leave the rope.",
+     "Do not leave the rope."
+    ],
+    "reason": "सोडणं, for something in your hand, is **“let go of”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Your first sentences, once more",
+  "art": "envelope",
+  "lead": "In lesson 1, you wrote three sentences. You’ve come a long way since then, so what would you do with them now?",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write the same thoughts again, in three or four sentences. Join two of them, cut the packing, use one exact word, and put a small surprise at the end.",
+    "model": [
+     "Having finished the survey, we presented the results on Tuesday to a full hall and one sleeping professor. What surprised everyone was how few students eat breakfast. I’ve already started the report, although I’ve been asked to keep it shorter than the breakfast queue."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write the same thoughts again, in three or four sentences. Join two of them, cut the packing, use one exact word, and put a small surprise at the end.",
+    "model": [
+     "Once my manager had approved the budget, we met on Wednesday to choose a design. I’d checked the figures twice, as I usually do. So I can say with confidence that we can afford a new logo, a new sign or lunch."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "दोन वाक्यं जोडा.",
+    "Join two of them: having, who, although, once."
+   ],
+   [
+    "एक नेमका शब्द, आणि वेष्टण नको.",
+    "One exact word, and no packing."
+   ],
+   [
+    "गंमत शेवटी.",
+    "The surprise goes last."
+   ]
+  ],
+  "checks": [
+   "Is it still what you meant in lesson 1?",
+   "Is there a sentence here that you wouldn’t have written then?",
+   "Did you smile at least once?"
+  ],
+  "before": [
+   "Our team finished the survey.",
+   "I presented the results in the seminar hall on Tuesday.",
+   "I’ve already started the report."
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "The mic is yours",
+  "art": "mic",
+  "lead": "Tell something true that went wrong: a trip, a recipe, a haircut. You have a minute. The joke is on you.",
+  "plan": [
+   [
+    "कोण, कुठे, काय करायचं होतं?",
+    "One person, one place, one plan."
+   ],
+   [
+    "काय बिघडलं? छोट्या आवाजात.",
+    "What went wrong, in a small voice."
+   ],
+   [
+    "शेवटची ओळ, आणि थांबा.",
+    "The last line. Then stop."
+   ]
+  ],
+  "checks": [
+   "Did the surprise come last?",
+   "Did you stop, and not explain it?",
+   "Is the joke on you?"
+  ],
+  "plain": [
+   "Short",
+   "I cut my own hair last year. It was slightly shorter on the left. I wore a cap to three weddings."
+  ],
+  "polished": [
+   "With a scene",
+   "Last year, I decided to cut my own hair. I had scissors, a mirror and a lot of confidence. By the end, I still had the scissors. My mother looked at me for a long time, and then she said, “Well, it’ll grow.” She was slightly more hopeful than the hairdresser."
+  ],
+  "mr": "पहिल्यात “slightly” आणि तीन लग्नं. दुसऱ्यात तीन गोष्टींची यादी, आईचं वाक्य आणि शेवटी छोटा आवाज. दोन्हींत विनोद स्वतःवर आहे, म्हणून सगळे सोबत हसतात."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "choose",
+   "ask": "Which line keeps the surprise for the end?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "He came with a lawyer, flowers and cake.",
+     "reason": "The surprise is over **too early**."
+    },
+    {
+     "text": "He came with flowers, cake and a lawyer.",
+     "reason": "**The lawyer** is the last thing we hear."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We had so good time in Goa.",
+   "accepted": [
+    "We had such a good time in Goa.",
+    "We had a very good time in Goa.",
+    "We had so good a time in Goa."
+   ],
+   "reason": "Before a thing, it’s **“such a”**."
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "माझा भात जरासा जळला.",
+   "quoteMr": true,
+   "accepted": [
+    "My rice was slightly burnt.",
+    "My rice is slightly burnt.",
+    "My rice was a little burnt.",
+    "My rice was a bit burnt.",
+    "My rice got slightly burnt.",
+    "My rice got a little burnt.",
+    "My rice got a bit burnt.",
+    "I burnt my rice slightly.",
+    "I slightly burnt my rice.",
+    "I burnt my rice a little.",
+    "I burnt the rice a little.",
+    "I burnt the rice slightly."
+   ],
+   "reason": "जरासा is **“slightly”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I was very furious with myself.",
+   "accepted": [
+    "I was furious with myself.",
+    "I was absolutely furious with myself.",
+    "I was very angry with myself."
+   ],
+   "reason": "From lesson 59: “furious” takes **no “very”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मला फक्त एक संधी हवी आहे.",
+   "quoteMr": true,
+   "parts": [
+    "is",
+    "I",
+    "what",
+    "one chance",
+    "need"
+   ],
+   "accepted": [
+    "What I need is one chance."
+   ],
+   "reason": "From lesson 40: **“What I need is”** puts the weight on the end."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "last",
+    "ask": "Where does the surprise go, and what do you do after it?",
+    "answer": "In the last words. Then you stop.",
+    "mr": "साधं, साधं, अनपेक्षित."
+   },
+   {
+    "id": "r2",
+    "idea": "small",
+    "ask": "How do you tell people about a big disaster?",
+    "answer": "With a small word, such as “slightly”.",
+    "mr": "मोठा गोंधळ, छोटा आवाज."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say मी आहे ना, and सोडून देणं?",
+    "answer": "I’ve got you, and let go.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He is such funny that everyone likes him.",
+    "accepted": [
+     "He is so funny that everyone likes him.",
+     "He’s so funny that everyone likes him.",
+     "He is such a funny man that everyone likes him."
+    ],
+    "reason": "Before “funny” alone, it’s **“so”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मला गाडी चालवता येत नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "I don’t know how to drive.",
+     "I do not know how to drive.",
+     "I can’t drive.",
+     "I cannot drive.",
+     "I don’t know how to drive a car.",
+     "I do not know how to drive a car.",
+     "I can’t drive a car.",
+     "I cannot drive a car."
+    ],
+    "reason": "येत नाही is **“don’t know how to”**, or simply “can’t”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your friend didn’t laugh at your joke, and looks hurt. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It was only a joke, you know.",
+      "reason": "Now the friend is hurt, and **wrong** too."
+     },
+     {
+      "text": "I’m sorry. That came out wrong.",
+      "reason": "It’s short, and it **saves the evening**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "गोष्ट इतकी छान होती, की कोणीच हललं नाही.",
+    "quoteMr": true,
+    "parts": [
+     "moved",
+     "was",
+     "nobody",
+     "that",
+     "so good",
+     "the story"
+    ],
+    "accepted": [
+     "The story was so good that nobody moved."
+    ],
+    "reason": "इतकी... की is **“so ... that”**."
+   }
+  ]
+ }
+}

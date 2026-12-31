@@ -46,5 +46,5 @@ three `way` (Marathi, plain, question, `polished` or `witty`) with `wp`, `ww` (l
 
 - Everyday people: Rohan, Aisha, Meera, Sagar, Omkar, Tanvi, Nikhil, Isha, Aaji. British spelling. No long dashes. The joke in the story comes from the grammar point itself.
 - The first question of a story is never harder than the story. The last two test questions, and one or more in revision, come from earlier lessons ("From lesson 18: ...", counted 1 to 60).
-- Openings still free (`js/scenes.js`): tailor, mehfil for 14.
+- Every opening scene is used. A new lesson needs a new drawing in `js/scenes.js`.
 - Style (from Codex's pilots, 2027-01-01): short, situation-first leads; brief reasons; a `+ speak` in every lesson: a plain answer, a fuller one that uses the lesson's grammar, and why the second works.

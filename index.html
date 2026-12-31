@@ -56,8 +56,8 @@
       <details class="fold" open><summary>Who is it for?</summary><p>Anyone who speaks Marathi, already uses English and wants more from it: students, new graduates and people at work, in any field.</p></details>
       <details class="fold"><summary>Why Marathi?</summary><p lang="mr">विनोद, आदर, टोमणा, आग्रह: मराठीत यांतला फरक तुम्हाला एका शब्दावरून कळतो. इथे तीच जाण इंग्रजीसाठी वापरली आहे.</p></details>
       <details class="fold"><summary>What does it cost?</summary><p>Nothing. There’s no sign-up either, and your answers stay on your device.</p></details>
-      <details class="fold"><summary>What if I know some of it already?</summary><p>Every chapter ends with a test, and it’s open from the start. If a chapter feels familiar, <a class="plainlink" href="mockups/lesson.html?lesson=1-4">take its test first</a>.</p></details>
-      <details class="fold"><summary>Which lessons are ready?</summary><p id="ready"></p></details>
+      <details class="fold"><summary>What if I know some of it already?</summary><p>Most chapters end with a test, and every test is open from the start. If a chapter feels familiar, <a class="plainlink" href="mockups/lesson.html?lesson=1-4">take its test first</a>.</p></details>
+      <details class="fold"><summary>Can I start anywhere?</summary><p id="ready"></p></details>
     </div>
   </section>
 
@@ -89,7 +89,7 @@ const [go, title, text, hash = ''] = {
   continue: [`Continue lesson ${n}`, `Carry on with lesson ${n}: ${name}`, 'It opens where you stopped.'],
   revise: ['Start today’s revision', 'First, five minutes to make it stick', `A quick look back at lesson ${n}, so that you don’t lose what you’ve learned. Then you can go on.`, '#revision'],
   mistakes: ['Start today’s revision', 'First, a few questions from earlier', 'Try them once more. Then you can go on.', '#revision-mistakes'],
-  again: [`Open lesson ${n} again`, 'You’ve finished every lesson that’s ready', 'The next one is being written. It will appear here when it’s done.'],
+  again: [`Open lesson ${n} again`, `You’ve finished all ${lessons.length} lessons`, 'Old questions will still come back on their day. Until then, open any lesson you liked, or tell somebody a story in English.'],
 }[next.kind];
 for (const b of document.querySelectorAll('[data-go]')) { b.textContent = go; b.href = page(next.id, hash); }
 $('[data-where]').textContent = first ? 'No sign-up. The first lesson takes about half an hour.' : text;
@@ -105,8 +105,8 @@ if (first || location.hash === '#story') {
   const aim = nextMilestone(done);
   $('#back').hidden = false;
   $('#back-title').textContent = title; $('#back-text').textContent = text;
-  $('#back-aim').textContent = `By the end of lesson ${aim.lesson}, you can ${aim.can[0].toLowerCase()}${aim.can.slice(1)}.`;
-  $('#path-title').textContent = 'You’re on your way';
+  if (aim) $('#back-aim').textContent = `By the end of lesson ${aim.lesson}, you can ${aim.can[0].toLowerCase()}${aim.can.slice(1)}.`;
+  $('#path-title').textContent = aim ? 'You’re on your way' : 'What you can do now';
   fetch(`lessons/${next.id}.json`).then((r) => r.json()).then((l) => $('#back-scene').append(scene(l.goal.scene)));
 }
 new IntersectionObserver(([e]) => document.body.classList.toggle('is-past', !e.isIntersecting && e.boundingClientRect.top < 0)).observe($('#film').hidden ? $('#back') : $('#film'));
@@ -151,7 +151,7 @@ chapters.forEach(([title, , does, mr], i) => {
   }
   $('#toc').append(li);
 });
-$('#ready').textContent = `${lessons.length === 1 ? 'Lesson 1 is' : `Lessons 1 ${lessons.length === 2 ? 'and' : 'to'} ${lessons.length} are`} ready now. The others are being written, and each will appear here when it’s done.`;
+$('#ready').textContent = `All ${lessons.length}. Start with lesson 1, or open any lesson from the list above.`;
 </script>
 </body>
 </html>

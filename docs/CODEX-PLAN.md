@@ -9,7 +9,7 @@ Codex wrote this plan in its chat (2027-01-01), never as a file. The user gave i
 | 5 | Refine laptop and phone design | the pilots' lesson page is in. The wider redesign is only a sketch, and the look is approved: don't change it without a preview |
 | 6 | Marathi-speaking learners try it (3 per chapter; 2 of 3 can explain it a week later) | not started |
 | 7 | Apply the improvements to chapters 1-8 | speaking step: in every lesson. Shorter openings and "try before you learn": 1.1 and 2.4 only |
-| 8 | Chapters 9-14 | 9-13 written, 14 next |
+| 8 | Chapters 9-14 | done |
 | 9 | Notebook, mistakes, writing | not built (below) |
 | 10 | Audio | paused by the user until the writing is finished and checked |
 | 11 | Final check and launch | not started. Ask before every upload |
@@ -17,8 +17,8 @@ Codex wrote this plan in its chat (2027-01-01), never as a file. The user gave i
 
 ## Fixes it found
 - A strict marking mode for commas in `f` and `s` exercises (the marker ignores them; chapter 9 uses choices instead): open.
-- The end of the course (the last test asks for a chapter 15; the start page always says that more is coming): do it with chapter 14.
-- Keep the learner's first writing safe, so that lesson 60 can show then and now; needs a fallback for a new device or a skipped chapter 1: with chapter 14.
+- The end of the course: done with chapter 14.
+- The first writing is kept, and lesson 60 brings it back; on a new device it lends three sentences: done.
 - A way to back up progress and bring it back: open. `npm run check` pointed at a missing file: removed.
 
 ## Features (P1 first)

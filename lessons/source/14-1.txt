@@ -1,0 +1,133 @@
+title Say it in fewer words | कमी शब्दांत सांगा
+scene tailor
+lead A good tailor doesn't add cloth. He cuts, until the coat fits. What could you cut from the last thing you wrote?
+hook आपण पुढच्या आठवड्यात परत भेटू. | *Let's meet again next week. | Let's again meet back in the next week.
+hookloom आपण;पुढच्या आठवड्यात;परत;भेटू > Let's;meet;again;next week > 0-0 1-3 2-2! 3-1 ^2
+hookwhy "परत" साठी एकच शब्द पुरतो: **"again"**. आणि "next week" च्या आधी **"in the"** लागत नाही.
+
++ whole | A notice that people read | It was a full page once. This is what was left when the tailor had finished.
+b The water will be off on Friday from ten to four. | The news, with nothing standing in front of it. | 10-1
+b Please fill your buckets tonight. | What to do, in five words.
+b The plumber has promised to finish on time. | "Promised" does the work of "has told us that he definitely will".
+b We've believed him before. | Four words: a warning and a smile. | 2-3
+
+= cut | Take the packing off | वेष्टण काढून टाका | because of | clip | Cutting the packing
+m पावसामुळे आम्हाला उशीर झाला. | We're late because of the rain. | -मुळे is one small ending. **"Because of"** is nearly as small.
+l पावसामुळे;आम्हाला;उशीर झाला > We're;late;because of;the rain > 0-2! 0-3 1-0 2-1 ^2
+u मराठीत **"-मुळे"** एवढंच पुरतं. इंग्रजीत काहीजण "due to the fact that it was raining" लिहितात, आणि वाटतं, हे भारी आहे. ते भारी नसतं, फक्त **वेष्टण** असतं.
+v Some phrases are only **packing**. "In order to" is "to", "at this point in time" is "now", and "in spite of the fact that" is "although". Open the packing, and keep **what's inside**.
+k In order to: to. At this point in time: now. | वेष्टण काढा, वस्तू ठेवा.
+g We're late because of the rain and one very slow cow. | and one very slow cow | Fewer words leave room for **a better detail**. | पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला.
+g We're late because of the rain and one very slow cow, so please start without us. | so please start without us | The news, the reason and the request: **nothing else**. | पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला, म्हणून आमच्याशिवाय सुरुवात करा.
+x I returned back on Monday. | I returned on Monday. | "Return" already means **परत येणं**. | मी सोमवारी परत आलो.
+x The reason is because I was ill. | The reason is that I was ill. | "Reason" and "because" say **the same thing**. | कारण म्हणजे मी आजारी होतो.
+X Please be informed that the office is closed. | The office is closed. | They're informed **as soon as** they read it. | ऑफिस बंद आहे.
+c You're writing a sign for a broken door. Which one works?
+* Please use the other door. | It's read **in one second**.
+- You are kindly informed to use the other door. | By then, somebody has **pulled the handle off**.
+a पैसे वाचवायला आम्ही बसने आलो. | We ; came ; by bus ; to save ; money. | **"To save"** is enough, with no "in order".
+f Can you repeat the number again? | Can you repeat the number? // Can you say the number again? // Could you repeat the number? // Could you say the number again? | "Repeat" already has **"again"** inside.
+s ट्रॅफिकमुळे आम्हाला उशीर झाला. | We were late because of [the/] traffic. // [We're/We are] late because of [the/] traffic. // We got late because of [the/] traffic. // We were late due to [the/] traffic. // [The/] traffic made us late. | -मुळे is **"because of"**.
+no We were late because the traffic. | Due to the traffic reason we are late.
+
+= exact | One exact word, not "very" | "खूप" नको, नेमका शब्द | exhausted | lens | The exact word
+m संध्याकाळपर्यंत आम्ही पार थकलो होतो. | We were exhausted by evening. | पार थकणं is **one word**.
+l संध्याकाळपर्यंत;आम्ही;पार थकलो;होतो > We;were;exhausted;by evening > 0-3 1-0 2-2! 3-1 ^2
+u आपण "खूप खाल्लं" म्हणत नाही, **"फस्त केलं"** म्हणतो, आणि चित्र उभं राहतं. इंग्रजीतही "very tired" च्या जागी **"exhausted"** आला, की तेच होतं. नेमका शब्द "खूप" पेक्षा जास्त बोलतो.
+v "Very" often props up a word that's **too weak**. Very tired is exhausted, very angry is furious, very funny is hilarious. These are already at the top, so they take **"absolutely"**, and never "very".
+k Very tired: exhausted. Very angry: furious. Very cold: freezing. | खूप + शब्द? एक नेमका शब्द शोधा.
+g We were exhausted by evening, but nobody wanted to go home. | but nobody wanted to go home | The exact word makes this part **stronger**. | संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं.
+g We were exhausted by evening, but nobody wanted to go home, because the jalebis had just arrived. | because the jalebis had just arrived | "Jalebis", and not "food": **the exact thing**. | संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं, कारण जिलब्या नुकत्याच आल्या होत्या.
+x I was very exhausted. | I was absolutely exhausted. | It's at the top already, so **"absolutely"**. | मी अगदी पार थकलो होतो.
+x The tea is very boiling. | The tea is boiling hot. | "Boiling" is already **as hot as it gets**. | चहा उकळता गरम आहे.
+X She walked very slowly and quietly to the cot. | She tiptoed to the cot. | One **exact action** does the work of five words. | ती चवड्यांवर पाळण्यापाशी गेली.
+c Aaji's favourite vase is in pieces. How does she feel?
+* She's absolutely furious. | Top of the scale: **"absolutely"**.
+- She's very much furious. | "Furious" has **"very"** inside it.
+a नाटक भन्नाट विनोदी होतं. | The play ; was ; absolutely ; hilarious. | भन्नाट विनोदी is **"hilarious"**.
+f The water was very freezing. | The water was freezing. // The water was absolutely freezing. // The water was very cold. | "Freezing" is at the top, so **no "very"**.
+s ती खूप चिडली होती. | She was furious. // She was very angry. // She was really angry. // She was absolutely furious. // She was so angry. | "Very angry" is right, and **"furious"** is sharper.
+no She was very furious. | She was very much anger.
+
++ read | Twelve pages | paper | Mr Rao is leaving after thirty years. He'd like to say a few words.
+p Mr Rao was retiring, and he had written a speech. It was twelve pages long.
+p "Is it too short?" he asked.
+p Tanvi took a pencil. She cut the weather, the history of the building and four jokes about trains.
+p "What's left?" asked Mr Rao.
+p "The best part," said Tanvi.
+p On Friday, he stood up and read it out. "Thank you. I've loved this work, and I've loved it because of you. Lunch is ready."
+p For a moment, nobody moved. Then the whole room rose and clapped. Two people were in tears.
+p Mr Rao sat down beside Tanvi. "You were right," he whispered. "They adored it! I'm coming back on Monday to read them the other eleven pages."
+gl retiring | निवृत्त होत होते
+gl the whole room rose | सगळे उभे राहिले
+gl They adored it | त्यांना ते प्रचंड आवडलं
+c What did Tanvi keep?
+* the part that he really meant | Three short sentences, and **every one is true**.
+- the part about trains and weather | Those were the **first to go**.
+c Why was the speech such a success?
+* Nothing stood in its way. | It was short, so **people felt it**.
+- Everybody was very hungry. | Hungry people don't usually **cry**.
+c What has Mr Rao learnt?
+* nothing at all | He wants to read out **the rest**.
+- to keep it short | Listen to **his last line**.
+j तन्वीने बारा पानांतून **तीन वाक्यं** ठेवली, म्हणून लोक रडले. आणि राव साहेबांचा निष्कर्ष काय? एक पान एवढं आवडलं, तर **उरलेली अकरा** वाचायलाच हवीत!
+
++ words | Three of these belong in a farewell speech. Which ones?
+w retire | निवृत्त होणं | You retire "from" a job. | Mr Rao was retiring | My father retires in May.
+w twelve pages long | बारा पानांचं | The number, the thing, and then "long". | It was twelve pages long | The queue was two hours long.
+w the history of | -चा इतिहास | "History" for the past, and "story" for गोष्ट. | the history of the building | Do you know the history of this temple?
+w a joke about | -वरचा विनोद | "On" is from Marathi. In English, it's "about". | jokes about trains | He told a joke about a goat.
+w the best part | सगळ्यात छान भाग | It's for films, days and samosas. | The best part | The best part was the ending.
+w read something out | मोठ्याने वाचून दाखवणं | "Out" says that others can hear it. | read it out | She read out the names.
+w be in tears | डोळ्यांत पाणी येणं | It can be from sadness, joy or laughing. | were in tears | We were in tears by the end.
+w the other eleven | उरलेले अकरा | "The other" means all that are left. | the other eleven pages | One is here. Where are the other two?
+f He told a joke on lawyers. | He told a joke about lawyers. | A joke is **"about"** something.
+c The teacher wants everybody to hear your answer. What does she say?
+* Read it out, please. | मोठ्याने वाचणं is **"read out"**.
+- Read it off, please. | That's for **a screen or a list**.
+s रांग एक किलोमीटर लांब होती. | The queue was [a/one] [kilometre/kilometer/km] long. // The line was [a/one] [kilometre/kilometer/km] long. // It was [a/one] [kilometre/kilometer/km] long queue. | The number comes first, and then **"long"**.
+no The queue was long one kilometre.
+
++ write | Half the length | paper | Find something you've written: a message, an email, a caption. Today, you're the tailor.
+t College | Take a message or an answer of yours. Write it again in half the words, and change one "very" to an exact word.
+y Before: I am writing this in order to tell you that the trip was very good and that we were all very tired at the end of the day because of the fact that we had walked a lot.
+y After: The trip was wonderful. We walked all day, and by evening, we were exhausted.
+t Work | Take an email of yours. Write it again in half the words, and change one "very" to an exact word.
+y Before: Please be informed that, due to the fact that the hall is very small, it has been decided that the meeting will be held in the canteen at this point in time.
+y After: The hall is tiny, so we'll meet in the canteen.
+n वेष्टण कुठे आहे? | Circle the packing.
+n "very" च्या जागी काय? | Find an exact word for one "very".
+n परत वाचा. काय हरवलं? | Read it again. Is anything missing?
+h Is it about half as long?
+h Is everything that matters still there?
+h Did you keep one good detail?
+
++ speak | Ten seconds | Your friend's phone is about to die. You have ten seconds to say where to meet, when, and what to bring.
+sp Bare | The bank, six o'clock. Bring the tickets.
+sq Bare, with one detail | The bank, six o'clock, under the big clock. Bring the tickets, and please bring the right ones.
+sm पहिल्यात जागा, वेळ, काम, एवढंच. दुसऱ्यात एक नेमका तपशील जास्त, म्हणून शोधाशोध नको, आणि मागच्या वेळची गंमतही आठवते.
+n जागा, वेळ. | Place and time.
+n काय आणायचं? | What to bring. Stop there.
+h Did it fit into ten seconds?
+h Would your friend turn up at the right place?
+
++ test
+c Which sentence has no packing?
+* We moved to save money. | **"To"** does it all.
+- We moved in order to save money. | "In order" is **packing**.
+f We were very starving after the match. | We were starving after the match. // We were absolutely starving after the match. // We were very hungry after the match. | "Starving" is **at the top** already.
+s धुक्यामुळे ट्रेनला उशीर झाला. | The train was late because of [the/] fog. // The train is late because of [the/] fog. // The train was delayed because of [the/] fog. // The train was delayed by [the/] fog. // The train was late due to [the/] fog. | -मुळे is **"because of"**.
+no The train was late because the fog. | Due to fog reason train late.
+f You should of rung the bell. | You should have rung the bell. // You should've rung the bell. | From lesson 57: it sounds like "of", but it's **"have"**.
+a आजच्यापुरतं पुरे करूया का? | Shall ; we ; call ; it ; a day? | From lesson 58: आजच्यापुरतं पुरे is **"call it a day"**.
++ revision
+r cut | What's inside "in order to" and "at this point in time"? | To, and now. | वेष्टण काढा, वस्तू ठेवा.
+r exact | Give one exact word for very tired, and one for very angry. | Exhausted, and furious. | "खूप" च्या जागी नेमका शब्द.
+r words | How do you say मोठ्याने वाचून दाखवणं, and डोळ्यांत पाणी येणं? | Read something out, and be in tears. | दोन्ही वापरून एक वाक्य म्हणा.
+f She came back again to home. | She came back home. // She came home again. | "Come back" and "again" say **the same thing**.
+s आम्ही पार थकलोय. | [We're/We are] exhausted. // [We're/We are] absolutely exhausted. // [We're/We are] completely exhausted. // [We're/We are] worn out. | पार थकणं is **"exhausted"**.
+no We are very exhausted.
+c Which line would you put on a cake for someone who's leaving?
+* We'll miss you, Meera. | It fits on the cake, and **it's true**.
+- We would hereby like to miss you, Meera. | You'd need **a longer cake**.
+a खोली अगदी छोटीशी आहे. | The room ; is ; absolutely ; tiny. | "Tiny" is **very small**, so it takes "absolutely".

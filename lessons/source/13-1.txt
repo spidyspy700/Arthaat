@@ -86,7 +86,7 @@ p The hero looked at the clock. "I gotta go," he said, and he went.
 p "Where's Gotta?" asked Aaji.
 p Isha didn't look up from her phone. "What?"
 p "He says it every night. I Gotta go, I Gotta go. Is it far?"
-p Isha paused the serial. "It isn't a place, Aaji. It's 'got to'. He has to leave. They just say it fast."
+p Isha paused the serial. "It isn't a place, Aaji. It's ‘got to’. He has to leave. They just say it fast."
 p "Ah," said Aaji. "So they swallow half of it, as we do." Isha was very proud of her.
 p They went on watching. At the airport, the heroine took the hero's hand. "I'm gonna miss you," she said.
 p Aaji shook her head sadly. "Poor girl," she said. "He's off to Gotta, and she's only got a ticket to Gonna."

@@ -8,6 +8,11 @@ export function readStore(storage, id, today) {
   try { return { ...blank(today), ...JSON.parse(storage.getItem(storeKey(id))) }; } catch { return blank(today); } // damaged or blocked
 }
 
+// What people wrote in lesson 1, kept as it was, so that lesson 60 can show how far they've come.
+const written = (texts = {}) => Object.entries(texts).filter(([, text]) => typeof text === 'string' && text.trim());
+export function keepFirst(store) { if (!store.first && written(store.drafts).length) store.first = { ...store.drafts }; }
+export const firstWords = (store) => written(store.first ?? store.drafts);
+
 // One revision a day: the lesson finished last, or else old mistakes that are due. Then the first unfinished lesson.
 // A chapter test sets skipRevision: it has no revision of its own, only questions that come back.
 const revised = (s) => s.revisedOn && s.revisedOn > s.finishedOn; // going over mistakes before finishing doesn't count

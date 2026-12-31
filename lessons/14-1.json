@@ -1,0 +1,866 @@
+{
+ "id": "14-1",
+ "chapter": 14,
+ "title": "Say it in fewer words",
+ "titleMr": "कमी शब्दांत सांगा",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "tailor",
+  "lead": "A good tailor doesn’t add cloth. He cuts, until the coat fits. What could you cut from the last thing you wrote?",
+  "hook": {
+   "mr": "आपण पुढच्या आठवड्यात परत भेटू.",
+   "options": [
+    "Let’s again meet back in the next week.",
+    "Let’s meet again next week."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "आपण",
+     "पुढच्या आठवड्यात",
+     "परत",
+     "भेटू"
+    ],
+    "en": [
+     "Let’s",
+     "meet",
+     "again",
+     "next week"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      2,
+      "key"
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“परत” साठी एकच शब्द पुरतो: **“again”**. आणि “next week” च्या आधी **“in the”** लागत नाही."
+  },
+  "whole": {
+   "title": "A notice that people read",
+   "lead": "It was a full page once. This is what was left when the tailor had finished.",
+   "rows": [
+    {
+     "text": "The water will be off on Friday from ten to four.",
+     "note": "The news, with nothing standing in front of it.",
+     "lesson": "10-1"
+    },
+    {
+     "text": "Please fill your buckets tonight.",
+     "note": "What to do, in five words."
+    },
+    {
+     "text": "The plumber has promised to finish on time.",
+     "note": "“Promised” does the work of “has told us that he definitely will”."
+    },
+    {
+     "text": "We’ve believed him before.",
+     "note": "Four words: a warning and a smile.",
+     "lesson": "2-3"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "cut",
+    "mark": "because of",
+    "en": "Take the packing off",
+    "mr": "वेष्टण काढून टाका"
+   },
+   {
+    "idea": "exact",
+    "mark": "exhausted",
+    "en": "One exact word, not “very”",
+    "mr": "“खूप” नको, नेमका शब्द"
+   }
+  ],
+  "build": {
+   "en": "We were exhausted by evening, but nobody wanted to go home, because the jalebis had just arrived.",
+   "mr": "संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं, कारण जिलब्या नुकत्याच आल्या होत्या."
+  }
+ },
+ "ideas": [
+  {
+   "id": "cut",
+   "menu": "Cutting the packing",
+   "title": "Take the packing off",
+   "titleMr": "वेष्टण काढून टाका",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I returned back on Monday.",
+     "right": "I returned on Monday.",
+     "why": "“Return” already means **परत येणं**.",
+     "mr": "मी सोमवारी परत आलो."
+    },
+    {
+     "wrong": "The reason is because I was ill.",
+     "right": "The reason is that I was ill.",
+     "why": "“Reason” and “because” say **the same thing**.",
+     "mr": "कारण म्हणजे मी आजारी होतो."
+    },
+    {
+     "wrong": "Please be informed that the office is closed.",
+     "right": "The office is closed.",
+     "why": "They’re informed **as soon as** they read it.",
+     "mr": "ऑफिस बंद आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We’re late because of the rain.",
+     "mr": "पावसामुळे आम्हाला उशीर झाला."
+    },
+    {
+     "en": "We’re late because of the rain and one very slow cow.",
+     "add": "and one very slow cow",
+     "note": "Fewer words leave room for **a better detail**.",
+     "mr": "पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला."
+    },
+    {
+     "en": "We’re late because of the rain and one very slow cow, so please start without us.",
+     "add": "so please start without us",
+     "note": "The news, the reason and the request: **nothing else**.",
+     "mr": "पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला, म्हणून आमच्याशिवाय सुरुवात करा."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’re writing a sign for a broken door. Which one works?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Please use the other door.",
+       "reason": "It’s read **in one second**."
+      },
+      {
+       "text": "You are kindly informed to use the other door.",
+       "reason": "By then, somebody has **pulled the handle off**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "पैसे वाचवायला आम्ही बसने आलो.",
+     "quoteMr": true,
+     "parts": [
+      "money",
+      "by bus",
+      "we",
+      "came",
+      "to save"
+     ],
+     "accepted": [
+      "We came by bus to save money."
+     ],
+     "reason": "**“To save”** is enough, with no “in order”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Can you repeat the number again?",
+     "accepted": [
+      "Can you repeat the number?",
+      "Can you say the number again?",
+      "Could you repeat the number?",
+      "Could you say the number again?"
+     ],
+     "reason": "“Repeat” already has **“again”** inside."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ट्रॅफिकमुळे आम्हाला उशीर झाला.",
+     "quoteMr": true,
+     "accepted": [
+      "We were late because of the traffic.",
+      "We were late because of traffic.",
+      "We’re late because of the traffic.",
+      "We’re late because of traffic.",
+      "We are late because of the traffic.",
+      "We are late because of traffic.",
+      "We got late because of the traffic.",
+      "We got late because of traffic.",
+      "We were late due to the traffic.",
+      "We were late due to traffic.",
+      "The traffic made us late.",
+      "Traffic made us late."
+     ],
+     "reason": "-मुळे is **“because of”**."
+    }
+   ],
+   "model": {
+    "mr": "पावसामुळे आम्हाला उशीर झाला.",
+    "en": "We’re late because of the rain.",
+    "notice": "-मुळे is one small ending. **“Because of”** is nearly as small."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "पावसामुळे",
+      "आम्हाला",
+      "उशीर झाला"
+     ],
+     "en": [
+      "We’re",
+      "late",
+      "because of",
+      "the rain"
+     ],
+     "pairs": [
+      [
+       0,
+       2,
+       "key"
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत **“-मुळे”** एवढंच पुरतं. इंग्रजीत काहीजण “due to the fact that it was raining” लिहितात, आणि वाटतं, हे भारी आहे. ते भारी नसतं, फक्त **वेष्टण** असतं.",
+    "en": "Some phrases are only **packing**. “In order to” is “to”, “at this point in time” is “now”, and “in spite of the fact that” is “although”. Open the packing, and keep **what’s inside**."
+   },
+   "takeaway": [
+    "In order to: to. At this point in time: now.",
+    "वेष्टण काढा, वस्तू ठेवा."
+   ]
+  },
+  {
+   "id": "exact",
+   "menu": "The exact word",
+   "title": "One exact word, not “very”",
+   "titleMr": "“खूप” नको, नेमका शब्द",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "I was very exhausted.",
+     "right": "I was absolutely exhausted.",
+     "why": "It’s at the top already, so **“absolutely”**.",
+     "mr": "मी अगदी पार थकलो होतो."
+    },
+    {
+     "wrong": "The tea is very boiling.",
+     "right": "The tea is boiling hot.",
+     "why": "“Boiling” is already **as hot as it gets**.",
+     "mr": "चहा उकळता गरम आहे."
+    },
+    {
+     "wrong": "She walked very slowly and quietly to the cot.",
+     "right": "She tiptoed to the cot.",
+     "why": "One **exact action** does the work of five words.",
+     "mr": "ती चवड्यांवर पाळण्यापाशी गेली.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We were exhausted by evening.",
+     "mr": "संध्याकाळपर्यंत आम्ही पार थकलो होतो."
+    },
+    {
+     "en": "We were exhausted by evening, but nobody wanted to go home.",
+     "add": "but nobody wanted to go home",
+     "note": "The exact word makes this part **stronger**.",
+     "mr": "संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं."
+    },
+    {
+     "en": "We were exhausted by evening, but nobody wanted to go home, because the jalebis had just arrived.",
+     "add": "because the jalebis had just arrived",
+     "note": "“Jalebis”, and not “food”: **the exact thing**.",
+     "mr": "संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं, कारण जिलब्या नुकत्याच आल्या होत्या."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Aaji’s favourite vase is in pieces. How does she feel?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "She’s absolutely furious.",
+       "reason": "Top of the scale: **“absolutely”**."
+      },
+      {
+       "text": "She’s very much furious.",
+       "reason": "“Furious” has **“very”** inside it."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "नाटक भन्नाट विनोदी होतं.",
+     "quoteMr": true,
+     "parts": [
+      "hilarious",
+      "was",
+      "the play",
+      "absolutely"
+     ],
+     "accepted": [
+      "The play was absolutely hilarious."
+     ],
+     "reason": "भन्नाट विनोदी is **“hilarious”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The water was very freezing.",
+     "accepted": [
+      "The water was freezing.",
+      "The water was absolutely freezing.",
+      "The water was very cold."
+     ],
+     "reason": "“Freezing” is at the top, so **no “very”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ती खूप चिडली होती.",
+     "quoteMr": true,
+     "accepted": [
+      "She was furious.",
+      "She was very angry.",
+      "She was really angry.",
+      "She was absolutely furious.",
+      "She was so angry."
+     ],
+     "reason": "“Very angry” is right, and **“furious”** is sharper."
+    }
+   ],
+   "model": {
+    "mr": "संध्याकाळपर्यंत आम्ही पार थकलो होतो.",
+    "en": "We were exhausted by evening.",
+    "notice": "पार थकणं is **one word**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "संध्याकाळपर्यंत",
+      "आम्ही",
+      "पार थकलो",
+      "होतो"
+     ],
+     "en": [
+      "We",
+      "were",
+      "exhausted",
+      "by evening"
+     ],
+     "pairs": [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "आपण “खूप खाल्लं” म्हणत नाही, **“फस्त केलं”** म्हणतो, आणि चित्र उभं राहतं. इंग्रजीतही “very tired” च्या जागी **“exhausted”** आला, की तेच होतं. नेमका शब्द “खूप” पेक्षा जास्त बोलतो.",
+    "en": "“Very” often props up a word that’s **too weak**. Very tired is exhausted, very angry is furious, very funny is hilarious. These are already at the top, so they take **“absolutely”**, and never “very”."
+   },
+   "takeaway": [
+    "Very tired: exhausted. Very angry: furious. Very cold: freezing.",
+    "खूप + शब्द? एक नेमका शब्द शोधा."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: twelve pages",
+  "title": "Twelve pages",
+  "art": "paper",
+  "lead": "Mr Rao is leaving after thirty years. He’d like to say a few words.",
+  "story": [
+   "Mr Rao was retiring, and he had written a speech. It was twelve pages long.",
+   "“Is it too short?” he asked.",
+   "Tanvi took a pencil. She cut the weather, the history of the building and four jokes about trains.",
+   "“What’s left?” asked Mr Rao.",
+   "“The best part,” said Tanvi.",
+   "On Friday, he stood up and read it out. “Thank you. I’ve loved this work, and I’ve loved it because of you. Lunch is ready.”",
+   "For a moment, nobody moved. Then the whole room rose and clapped. Two people were in tears.",
+   "Mr Rao sat down beside Tanvi. “You were right,” he whispered. “They adored it! I’m coming back on Monday to read them the other eleven pages.”"
+  ],
+  "gloss": [
+   [
+    "retiring",
+    "निवृत्त होत होते"
+   ],
+   [
+    "the whole room rose",
+    "सगळे उभे राहिले"
+   ],
+   [
+    "They adored it",
+    "त्यांना ते प्रचंड आवडलं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What did Tanvi keep?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "the part that he really meant",
+      "reason": "Three short sentences, and **every one is true**."
+     },
+     {
+      "text": "the part about trains and weather",
+      "reason": "Those were the **first to go**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why was the speech such a success?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Nothing stood in its way.",
+      "reason": "It was short, so **people felt it**."
+     },
+     {
+      "text": "Everybody was very hungry.",
+      "reason": "Hungry people don’t usually **cry**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What has Mr Rao learnt?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "nothing at all",
+      "reason": "He wants to read out **the rest**."
+     },
+     {
+      "text": "to keep it short",
+      "reason": "Listen to **his last line**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "तन्वीने बारा पानांतून **तीन वाक्यं** ठेवली, म्हणून लोक रडले. आणि राव साहेबांचा निष्कर्ष काय? एक पान एवढं आवडलं, तर **उरलेली अकरा** वाचायलाच हवीत!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Three of these belong in a farewell speech. Which ones?",
+  "list": [
+   {
+    "en": "retire",
+    "mr": "निवृत्त होणं",
+    "pair": "You retire “from” a job.",
+    "place": "the lesson",
+    "seen": "Mr Rao was retiring",
+    "example": "My father retires in May."
+   },
+   {
+    "en": "twelve pages long",
+    "mr": "बारा पानांचं",
+    "pair": "The number, the thing, and then “long”.",
+    "place": "the lesson",
+    "seen": "It was twelve pages long",
+    "example": "The queue was two hours long."
+   },
+   {
+    "en": "the history of",
+    "mr": "-चा इतिहास",
+    "pair": "“History” for the past, and “story” for गोष्ट.",
+    "place": "the lesson",
+    "seen": "the history of the building",
+    "example": "Do you know the history of this temple?"
+   },
+   {
+    "en": "a joke about",
+    "mr": "-वरचा विनोद",
+    "pair": "“On” is from Marathi. In English, it’s “about”.",
+    "place": "the lesson",
+    "seen": "jokes about trains",
+    "example": "He told a joke about a goat."
+   },
+   {
+    "en": "the best part",
+    "mr": "सगळ्यात छान भाग",
+    "pair": "It’s for films, days and samosas.",
+    "place": "the lesson",
+    "seen": "The best part",
+    "example": "The best part was the ending."
+   },
+   {
+    "en": "read something out",
+    "mr": "मोठ्याने वाचून दाखवणं",
+    "pair": "“Out” says that others can hear it.",
+    "place": "the lesson",
+    "seen": "read it out",
+    "example": "She read out the names."
+   },
+   {
+    "en": "be in tears",
+    "mr": "डोळ्यांत पाणी येणं",
+    "pair": "It can be from sadness, joy or laughing.",
+    "place": "the lesson",
+    "seen": "were in tears",
+    "example": "We were in tears by the end."
+   },
+   {
+    "en": "the other eleven",
+    "mr": "उरलेले अकरा",
+    "pair": "“The other” means all that are left.",
+    "place": "the lesson",
+    "seen": "the other eleven pages",
+    "example": "One is here. Where are the other two?"
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He told a joke on lawyers.",
+    "accepted": [
+     "He told a joke about lawyers."
+    ],
+    "reason": "A joke is **“about”** something."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "The teacher wants everybody to hear your answer. What does she say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Read it off, please.",
+      "reason": "That’s for **a screen or a list**."
+     },
+     {
+      "text": "Read it out, please.",
+      "reason": "मोठ्याने वाचणं is **“read out”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "रांग एक किलोमीटर लांब होती.",
+    "quoteMr": true,
+    "accepted": [
+     "The queue was a kilometre long.",
+     "The queue was a kilometer long.",
+     "The queue was a km long.",
+     "The queue was one kilometre long.",
+     "The queue was one kilometer long.",
+     "The queue was one km long.",
+     "The line was a kilometre long.",
+     "The line was a kilometer long.",
+     "The line was a km long.",
+     "The line was one kilometre long.",
+     "The line was one kilometer long.",
+     "The line was one km long.",
+     "It was a kilometre long queue.",
+     "It was a kilometer long queue.",
+     "It was a km long queue.",
+     "It was one kilometre long queue.",
+     "It was one kilometer long queue.",
+     "It was one km long queue."
+    ],
+    "reason": "The number comes first, and then **“long”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Half the length",
+  "art": "paper",
+  "lead": "Find something you’ve written: a message, an email, a caption. Today, you’re the tailor.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Take a message or an answer of yours. Write it again in half the words, and change one “very” to an exact word.",
+    "model": [
+     "Before: I am writing this in order to tell you that the trip was very good and that we were all very tired at the end of the day because of the fact that we had walked a lot.",
+     "After: The trip was wonderful. We walked all day, and by evening, we were exhausted."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Take an email of yours. Write it again in half the words, and change one “very” to an exact word.",
+    "model": [
+     "Before: Please be informed that, due to the fact that the hall is very small, it has been decided that the meeting will be held in the canteen at this point in time.",
+     "After: The hall is tiny, so we’ll meet in the canteen."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "वेष्टण कुठे आहे?",
+    "Circle the packing."
+   ],
+   [
+    "“very” च्या जागी काय?",
+    "Find an exact word for one “very”."
+   ],
+   [
+    "परत वाचा. काय हरवलं?",
+    "Read it again. Is anything missing?"
+   ]
+  ],
+  "checks": [
+   "Is it about half as long?",
+   "Is everything that matters still there?",
+   "Did you keep one good detail?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Ten seconds",
+  "art": "mic",
+  "lead": "Your friend’s phone is about to die. You have ten seconds to say where to meet, when, and what to bring.",
+  "plan": [
+   [
+    "जागा, वेळ.",
+    "Place and time."
+   ],
+   [
+    "काय आणायचं?",
+    "What to bring. Stop there."
+   ]
+  ],
+  "checks": [
+   "Did it fit into ten seconds?",
+   "Would your friend turn up at the right place?"
+  ],
+  "plain": [
+   "Bare",
+   "The bank, six o’clock. Bring the tickets."
+  ],
+  "polished": [
+   "Bare, with one detail",
+   "The bank, six o’clock, under the big clock. Bring the tickets, and please bring the right ones."
+  ],
+  "mr": "पहिल्यात जागा, वेळ, काम, एवढंच. दुसऱ्यात एक नेमका तपशील जास्त, म्हणून शोधाशोध नको, आणि मागच्या वेळची गंमतही आठवते."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "choose",
+   "ask": "Which sentence has no packing?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "We moved in order to save money.",
+     "reason": "“In order” is **packing**."
+    },
+    {
+     "text": "We moved to save money.",
+     "reason": "**“To”** does it all."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We were very starving after the match.",
+   "accepted": [
+    "We were starving after the match.",
+    "We were absolutely starving after the match.",
+    "We were very hungry after the match."
+   ],
+   "reason": "“Starving” is **at the top** already."
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "धुक्यामुळे ट्रेनला उशीर झाला.",
+   "quoteMr": true,
+   "accepted": [
+    "The train was late because of the fog.",
+    "The train was late because of fog.",
+    "The train is late because of the fog.",
+    "The train is late because of fog.",
+    "The train was delayed because of the fog.",
+    "The train was delayed because of fog.",
+    "The train was delayed by the fog.",
+    "The train was delayed by fog.",
+    "The train was late due to the fog.",
+    "The train was late due to fog."
+   ],
+   "reason": "-मुळे is **“because of”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "You should of rung the bell.",
+   "accepted": [
+    "You should have rung the bell.",
+    "You should’ve rung the bell."
+   ],
+   "reason": "From lesson 57: it sounds like “of”, but it’s **“have”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "आजच्यापुरतं पुरे करूया का?",
+   "quoteMr": true,
+   "parts": [
+    "call",
+    "we",
+    "shall",
+    "it",
+    "a day"
+   ],
+   "accepted": [
+    "Shall we call it a day?"
+   ],
+   "reason": "From lesson 58: आजच्यापुरतं पुरे is **“call it a day”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "cut",
+    "ask": "What’s inside “in order to” and “at this point in time”?",
+    "answer": "To, and now.",
+    "mr": "वेष्टण काढा, वस्तू ठेवा."
+   },
+   {
+    "id": "r2",
+    "idea": "exact",
+    "ask": "Give one exact word for very tired, and one for very angry.",
+    "answer": "Exhausted, and furious.",
+    "mr": "“खूप” च्या जागी नेमका शब्द."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say मोठ्याने वाचून दाखवणं, and डोळ्यांत पाणी येणं?",
+    "answer": "Read something out, and be in tears.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She came back again to home.",
+    "accepted": [
+     "She came back home.",
+     "She came home again."
+    ],
+    "reason": "“Come back” and “again” say **the same thing**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आम्ही पार थकलोय.",
+    "quoteMr": true,
+    "accepted": [
+     "We’re exhausted.",
+     "We are exhausted.",
+     "We’re absolutely exhausted.",
+     "We are absolutely exhausted.",
+     "We’re completely exhausted.",
+     "We are completely exhausted.",
+     "We’re worn out.",
+     "We are worn out."
+    ],
+    "reason": "पार थकणं is **“exhausted”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Which line would you put on a cake for someone who’s leaving?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "We’ll miss you, Meera.",
+      "reason": "It fits on the cake, and **it’s true**."
+     },
+     {
+      "text": "We would hereby like to miss you, Meera.",
+      "reason": "You’d need **a longer cake**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "खोली अगदी छोटीशी आहे.",
+    "quoteMr": true,
+    "parts": [
+     "absolutely",
+     "is",
+     "tiny",
+     "the room"
+    ],
+    "accepted": [
+     "The room is absolutely tiny."
+    ],
+    "reason": "“Tiny” is **very small**, so it takes “absolutely”."
+   }
+  ]
+ }
+}

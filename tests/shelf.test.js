@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { chapters, lessons } from '../js/course.js';
-import { allDue, blank, nextUp, readStore } from '../js/shelf.js';
+import { allDue, blank, nextUp, readStore, firstWords, keepFirst } from '../js/shelf.js';
 
 const ids = ['1-1', '1-2'], today = '2027-01-10';
 const store = (over = {}, mistakes = []) => { const s = { ...blank(today), ...over }; return { ...s, progress: { ...s.progress, mistakes } }; };
@@ -78,4 +78,20 @@ test('a chapter test has no revision of its own: only its questions come back, o
   const over = { finishedOn: '2027-01-09', skipRevision: true };
   assert.deepEqual(nextUp(ids, shelf(store(over)), today), { kind: 'start', id: '1-2' });
   assert.deepEqual(nextUp(ids, shelf(store(over, [{ id: 'q4', step: 2, due: today }])), today), { kind: 'mistakes', id: '1-1' });
+});
+
+test('the first writing is kept when lesson 1 is done, and later changes don’t touch it', () => {
+  const s = { ...blank(today), drafts: { College: 'We met.', Work: '  ' } };
+  keepFirst(s);
+  assert.deepEqual(firstWords(s), [['College', 'We met.']]);
+  s.drafts.College = 'Changed.'; keepFirst(s);
+  Object.assign(s, blank(today)); // “Do this lesson again”
+  assert.deepEqual(firstWords(s), [['College', 'We met.']]);
+});
+
+test('lesson 60 finds writing from before it was kept, or nothing at all', () => {
+  assert.deepEqual(firstWords({ ...blank(today), drafts: { Work: 'I called.' } }), [['Work', 'I called.']]);
+  assert.deepEqual(firstWords(blank(today)), []);
+  const empty = blank(today); keepFirst(empty);
+  assert.equal(empty.first, undefined);
 });
