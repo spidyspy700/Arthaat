@@ -7,6 +7,43 @@
     "menu": "What you’ll learn",
     "art": "ticket",
     "lead": "Marathi can leave out a few small words that English always needs. This lesson shows you where they go, so that nobody has to guess what you mean.",
+    "hook": {
+      "mr": "पार्सल काल आलं, पण अजून उघडलं नाही.",
+      "options": [
+        "The parcel came yesterday, but I haven’t opened yet.",
+        "The parcel came yesterday, but I haven’t opened it yet."
+      ],
+      "correct": 1,
+      "loom": {
+        "mr": [
+          "अजून",
+          "उघडलं",
+          "नाही"
+        ],
+        "en": [
+          "I haven’t",
+          "opened",
+          "it",
+          "yet"
+        ],
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "pick": 2
+      },
+      "why": "मराठीत “अजून उघडलं नाही” एवढं पुरतं. काय उघडलं नाही, ते आपोआप कळतं. इंग्रजीत “it” हवंच. नाहीतर “I haven’t opened yet” ऐकून एखादा दुकानदार बोलतोय असं वाटतं!"
+    },
     "can": [
       {
         "idea": "it",

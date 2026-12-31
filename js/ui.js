@@ -34,3 +34,23 @@ export function loom(spec) {
   };
   return box;
 }
+
+// A small challenge: people answer first, and then the threads and the Marathi reason show them why.
+// onOpen gets the threads once they are on the page, so that they can be drawn again when the width changes.
+export function challenge({ mr, ask = 'हे इंग्रजीत कसं म्हणाल?', options, correct, loom: spec, why }, onOpen) {
+  const box = el('div', 'plate'), list = el('div', 'options'), answer = el('div', 'answer');
+  answer.setAttribute('role', 'status');
+  options.forEach((text, i) => {
+    const pick = button('', '', () => {
+      const good = i === correct, threads = loom(spec);
+      [...list.children].forEach((b, k) => { b.disabled = true; if (k === correct) b.classList.add('is-right'); });
+      if (!good) pick.classList.add('is-wrong');
+      answer.append(el('p', `sign sign--${good ? 'good' : 'bad'}`, good ? 'Correct. The other one has Marathi hiding in it.' : 'This one has Marathi hiding in it. Even fluent speakers say it.'), threads, inMr('p', '', why));
+      onOpen(threads);
+    });
+    pick.append(inMr('span', '', `${'अआ'[i]})`), el('span', '', text));
+    list.append(pick);
+  });
+  box.append(inMr('p', 'plate__say', mr), inMr('p', 'plate__ask', ask), list, answer);
+  return box;
+}

@@ -7,6 +7,43 @@
     "menu": "What you’ll learn",
     "art": "fork",
     "lead": "A Marathi question keeps the order of a plain sentence. An English question changes the order, but only when you ask directly. This lesson shows you when to change it, and when to leave it alone.",
+    "hook": {
+      "mr": "तिला कुठे जायचंय, माहीत आहे का?",
+      "options": [
+        "Do you know where she wants to go?",
+        "Do you know where does she want to go?"
+      ],
+      "correct": 0,
+      "loom": {
+        "mr": [
+          "तिला",
+          "कुठे",
+          "जायचंय"
+        ],
+        "en": [
+          "where",
+          "she",
+          "wants to go"
+        ],
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2,
+            true
+          ]
+        ],
+        "pick": 2
+      },
+      "why": "मराठीत “तिला कुठे जायचंय” हे शब्द एकट्या प्रश्नातही तसेच असतात आणि मोठ्या वाक्यातही. इंग्रजीत मात्र “do you know” नेच प्रश्न विचारलेला असतो. म्हणून पुढे “does” लागत नाही, आणि “want” चं “wants” होतं."
+    },
     "can": [
       {
         "idea": "direct",

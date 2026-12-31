@@ -105,6 +105,10 @@ About 30 minutes, the length the user approved.
     (a test checks the length). Method: `teach` and `hinge-question-designer`. If a page feels hard to follow, use `cognitive-load-analyser`.
 13. **One number.** The lesson number, 1 to 60, is the only count a learner sees. Chapters have names. Inside a lesson, plain words say what to do (Learn, Practise, Read), and the bar shows how far along you are. Never "part 2 of 9" or "step 1 of 3" *(user, 2026-12-31)*.
 14. **Interest first, then the pitch.** The start page asks a question, gives a small challenge, shows the reason, and only then says what Arthaat is, what people gain, how a lesson works, what the course covers and where to start. Each section must follow from the one before *(user, 2026-12-31)*.
+15. **Every lesson opens with a challenge** *(user asked for research, 2026-12-31)*. Name and aim first, then one Marathi sentence and two English ones that people at this level really mix up,
+    then the threads and the Marathi reason. New sentences, not used later in the lesson. Why: curiosity needs a specific gap in something we half know
+    ([Golman and Loewenstein](https://www.cmu.edu/dietrich/sds/docs/golman/golman_loewenstein_curiosity.pdf)), and guessing before being taught helps memory even when the guess is wrong
+    ([Richland, Kornell and Kao](https://learninglab.uchicago.edu/Pre-Testing_files/RichlandKornellKao.pdf)).
 
 ## 7. Every grammar lesson
 

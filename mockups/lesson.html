@@ -18,7 +18,7 @@ import { mark } from '../js/marking.js';
 import { addDays, addDispute, localDate, recordAnswer } from '../js/progress.js';
 import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
 import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
-import { $, button, el, inMr, loom, section } from '../js/ui.js';
+import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
 
 const ids = lessons.map((l) => l.id), today = localDate(), tomorrow = addDays(today, 1);
 const asked = new URLSearchParams(location.search).get('lesson'), here = ids.includes(asked) ? asked : ids[0];
@@ -309,7 +309,8 @@ function goalPage() {
   });
   const build = el('div', 'build');
   build.append(el('p', 'build__en', lesson.goal.build.en), inMr('p', '', lesson.goal.build.mr));
-  return [section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
+  const first = challenge(lesson.goal.hook, (threads) => { redraw = threads.redraw; redraw(); });
+  return [section('आधी हे करून पहा', 'Try this first'), first, section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
 }
 function model({ model: m }) {
   const box = el('div', 'model'), hears = el('div', 'model__hears');

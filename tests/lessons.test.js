@@ -78,6 +78,17 @@ for (const [file, lesson] of lessons) {
     });
   });
 
+  test(`${file}: opens with a challenge people answer before they're taught, with the reason in Marathi`, () => {
+    const { hook } = lesson.goal, letters = (text) => text.toLowerCase().replace(/[^\p{L}\p{M}\s]/gu, '').split(/\s+/);
+    assert.ok(hook?.mr && hook.why, 'a Marathi sentence and a reason');
+    assert.equal(new Set(hook.options).size, 2);
+    const right = hook.options[hook.correct];
+    for (const word of hook.loom.en.flatMap(letters)) assert.ok(letters(right).includes(word), word);
+    for (const word of hook.loom.mr.flatMap(letters)) assert.ok(letters(hook.mr).includes(word), word);
+    const rest = JSON.stringify({ ...lesson, goal: { ...lesson.goal, hook: null } });
+    for (const text of hook.options) assert.ok(!rest.includes(text), `already in the lesson: ${text}`);
+  });
+
   test(`${file}: every step has one model sentence, threads that show the same sentence, and a takeaway`, () => {
     const letters = (text) => text.toLowerCase().replace(/[^\p{L}\p{M}\s]/gu, '').split(/\s+/);
     for (const { id, titleMr, model, understand, takeaway } of lesson.ideas) {

@@ -11,12 +11,12 @@
 </head>
 <body>
 <div class="page"><main>
-  <header class="mast"><p>Arthaat <b lang="mr">अर्थात</b></p><span>Say exactly what you mean</span></header>
+  <header class="mast"><p>Arthaat <b lang="mr">अर्थात</b></p><span>Advanced English, explained in Marathi</span></header>
 
   <div class="open">
     <div>
-      <h1>Want to brush up on the basics and make your English advanced?</h1>
-      <p class="lead" lang="mr">इंग्रजी तुम्हाला येतंच. तरी बोलताना किंवा लिहिताना कधीकधी “हे बरोबर आहे ना?” असं मनात येतं. का बरं? उत्तर अनेकदा आपल्या मराठीतच असतं. हे एक उदाहरण पहा.</p>
+      <h1>There’s a little Marathi in your English. Can you spot it?</h1>
+      <p class="lead" lang="mr">आपण अनेकदा मराठीत विचार करतो आणि इंग्रजीत बोलतो. मग मराठीची एखादी सवय नकळत इंग्रजीत उतरते. ती तुम्हाला इथे सापडते का, पहा.</p>
     </div>
     <div class="plate" id="plate"></div>
     <div class="open__go">
@@ -26,7 +26,7 @@
   </div>
 
   <div id="about"></div>
-  <p class="lead pitch" lang="mr">“अर्थात” हा मराठी भाषिकांसाठी तयार केलेला मोफत ऑनलाइन कोर्स आहे. वरच्या उदाहरणासारखंच, इथे प्रत्येक नियमामागचं कारण मराठीत समजून घ्या आणि सराव इंग्रजीत करा. आधी व्याकरणाचा पाया पक्का करा. मग तेच ईमेल, इंटरव्ह्यू आणि मीटिंगमध्ये वापरा.</p>
+  <p class="lead pitch" lang="mr">“अर्थात” हा मराठी भाषिकांसाठी तयार केलेला मोफत ऑनलाइन कोर्स आहे. प्रत्येक धड्याची सुरुवात अशाच एका प्रश्नाने होते. आधी तुम्ही उत्तर निवडता, मग कारण मराठीत समजून घेता आणि सराव इंग्रजीत करता. आधी व्याकरणाचा पाया पक्का होतो. मग तेच तुम्ही ईमेल, इंटरव्ह्यू आणि मीटिंगमध्ये वापरता.</p>
 
   <div id="gain"></div>
   <p class="lead">Think it in Marathi, and say it well in English. By the end of the course, you’ll be able to:</p>
@@ -59,7 +59,7 @@
 </main></div>
 <script type="module">
 import { drawing } from './js/art.js';
-import { $, button, el, inMr, loom, section } from './js/ui.js';
+import { $, challenge, el, inMr, section } from './js/ui.js';
 import { chapters, halves, lessonNumber, lessonRange, lessons } from './js/course.js';
 import { localDate } from './js/progress.js';
 import { nextUp, readStore } from './js/shelf.js';
@@ -69,24 +69,12 @@ const redraw = () => looms.forEach((l) => l.redraw());
 addEventListener('resize', redraw);
 document.fonts.ready.then(redraw);
 
-// The challenge: people answer first, and then the threads show them why.
-const say = { mr: 'तो नेहमी उशिरा येतो.', options: ['He comes always late.', 'He always comes late.'], correct: 1 };
-const options = el('div', 'options'), answer = el('div', 'answer');
-answer.setAttribute('role', 'status');
-say.options.forEach((text, i) => {
-  const pick = button('', '', () => {
-    const good = i === say.correct;
-    [...options.children].forEach((b, k) => { b.disabled = true; if (k === say.correct) b.classList.add('is-right'); });
-    if (!good) pick.classList.add('is-wrong');
-    const threads = loom({ mr: ['तो', 'नेहमी', 'उशिरा', 'येतो'], en: ['He', 'always', 'comes', 'late'], pairs: [[0, 0], [1, 1, true], [2, 3], [3, 2]], pick: 1 });
-    answer.append(el('p', `sign sign--${good ? 'good' : 'bad'}`, good ? 'Correct. Here’s why:' : 'Not quite. Even fluent speakers say this one. Here’s why:'), threads,
-      inMr('p', '', 'मराठीत “नेहमी” हा शब्द “उशिरा” च्या शेजारी येतो, म्हणून “comes always late” म्हणावंसं वाटतं. इंग्रजीत “always” हा शब्द क्रियेच्या आधी येतो: always comes.'));
-    looms.push(threads); redraw();
-  });
-  pick.append(inMr('span', '', `${'अआ'[i]})`), el('span', '', text));
-  options.append(pick);
-});
-$('#plate').append(inMr('h2', 'plate__ask', 'हे इंग्रजीत कसं म्हणाल?'), inMr('p', 'plate__say', say.mr), options, answer);
+$('#plate').replaceWith(challenge({
+  mr: 'मीटिंग कधी आहे, ते सांगाल का?', ask: 'शब्द तेच, क्रम वेगळा. बरोबर कोणतं?',
+  options: ['Could you tell me when is the meeting?', 'Could you tell me when the meeting is?'], correct: 1,
+  loom: { mr: ['मीटिंग', 'कधी', 'आहे'], en: ['when', 'the meeting', 'is'], pairs: [[0, 1], [1, 0], [2, 2, true]], pick: 2 },
+  why: '“मीटिंग कधी आहे?” हा प्रश्न मराठीत मोठ्या वाक्यात गेला, तरी बदलत नाही. म्हणून “when is the meeting” तसंच ठेवावंसं वाटतं. इंग्रजीत मात्र “could you” नेच प्रश्न विचारलेला असतो. त्यामुळे पुढे साधा क्रम येतो, आणि “is” शेवटी जातं, अगदी “आहे” सारखं.',
+}, (threads) => { looms.push(threads); redraw(); }));
 
 const heads = { about: ['“अर्थात” म्हणजे काय?', 'What is Arthaat?'], gain: ['तुम्हाला काय मिळेल?', 'What you’ll gain'], hour: ['रोजचा अर्धा तास', 'Your half hour'], chapters: ['अनुक्रमणिका', 'What the course covers'], ask: ['तुमचे प्रश्न', 'Your questions'] };
 for (const [id, [mr, en]] of Object.entries(heads)) $(`#${id}`).append(section(mr, en));

@@ -7,6 +7,49 @@
     "menu": "What you’ll learn",
     "art": "badge",
     "lead": "In English, the place of a word is part of its meaning. This lesson shows you where each word goes, first in a short sentence and then in a long one.",
+    "hook": {
+      "mr": "मला ही जागा खूप आवडली.",
+      "options": [
+        "I liked this place very much.",
+        "I liked very much this place."
+      ],
+      "correct": 0,
+      "loom": {
+        "mr": [
+          "मला",
+          "ही जागा",
+          "खूप",
+          "आवडली"
+        ],
+        "en": [
+          "I",
+          "liked",
+          "this place",
+          "very much"
+        ],
+        "pairs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1,
+            true
+          ]
+        ],
+        "pick": 1
+      },
+      "why": "मराठीत “खूप” हा शब्द “आवडली” च्या शेजारी असतो, म्हणून “liked very much” म्हणावंसं वाटतं. इंग्रजीत मात्र काय आवडलं, ते लगेच सांगतात: “liked this place”."
+    },
     "can": [
       {
         "idea": "order",

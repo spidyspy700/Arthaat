@@ -16,16 +16,6 @@ main { max-width: none; padding: 18px 18px 56px; }
 .go .link { display: inline-flex; align-items: center; padding: 0; }
 .small { margin-top: 12px; color: var(--quiet); font-size: 15px; }
 
-/* a small challenge opens the page; the threads are its answer */
-.plate { align-self: start; padding: 14px 20px 18px; border: 1px solid var(--tint); background: var(--wash); }
-.plate__ask { font: 600 17.5px/1.5 "Noto Serif Deva", serif; }
-.plate p.plate__say[lang="mr"] { margin: 6px 0 14px; font: 500 25px/1.5 "Noto Serif Deva", serif; }
-.plate .options button { background: #fff; }
-.plate .loom { margin: 10px 0; }
-.plate .loom__row { font-size: 20px; }
-.plate .loom__row[lang="mr"] { font-size: 19px; }
-.plate .loom__gap { height: 74px; }
-.plate p { font-size: 16px; }
 
 /* what people gain: a drawing, the thought in Marathi, the English it becomes */
 .gains { display: grid; margin-top: 18px; border-top: 1px solid var(--line); }
@@ -60,7 +50,6 @@ main { max-width: none; padding: 18px 18px 56px; }
   .open { grid-template-columns: minmax(0, 1.3fr) minmax(320px, 1fr); gap: 0 56px; grid-template-rows: auto 1fr; margin-top: 56px; }
   .open .plate { grid-area: 1 / 2 / 3 / 3; }
   .open .go { margin-top: 26px; }
-  .plate { padding: 20px 26px 22px; }
   .section { margin-top: 64px; }
   .gains { grid-template-columns: 1fr 1fr; column-gap: 44px; }
   .gains li { align-content: start; padding: 26px 0 28px; }
@@ -73,7 +62,6 @@ main { max-width: none; padding: 18px 18px 56px; }
 .toc .toc__lessons li { display: block; padding: 0; border: 0; }
 .toc__lessons a { display: inline-block; padding: 9px 0; color: var(--ink); font-size: 16px; text-underline-offset: 4px; }
 .toc .toc__mr { color: var(--ink); font: 500 17px/1.6 "Noto Serif Deva", serif; }
-.plate p[lang="mr"] { font-size: 17.5px; line-height: 1.7; }
 .toc .toc__half { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; grid-column: 1 / -1; padding-top: 26px; }
 .toc .toc__half h3 { font-size: 25px; }
 .toc .toc__half p { font: 500 18px/1.6 "Noto Serif Deva", serif; }
