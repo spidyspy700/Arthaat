@@ -1,0 +1,139 @@
+title A clear update | थोडक्यात नेमकं सांगा
+scene inbox
+lead The college festival starts tomorrow. The printer can deliver 80 badges today, but you ordered 100. Meera has to decide whether to open the registration desk at nine.
+hook उरलेले बॅज दुपारी येतील. | *The remaining badges will arrive this afternoon. | The remaining badges will reach this afternoon.
+hookloom उरलेले;बॅज;दुपारी;येतील > The remaining;badges;will arrive;this afternoon > 0-0 1-1 2-3 3-2! ^2
+hookwhy **“Arrive”** नंतर ठिकाण सांगितलं नाही तरी चालतं. **“Reach”** वापरलं तर कुठे पोहोचतील ते सांगा, जसं “reach the college”.
+
++ whole | One decision before four | Read the email once. What would you do if you were Meera?
+b Subject: Festival badges, decision needed by 4 pm | Name the decision and the deadline.
+b Hi Meera,
+b The printer can deliver 80 of the 100 badges today. The other 20 will arrive at noon tomorrow. | Give the numbers first. | 1-1
+b We can still open at nine if we use paper slips for the first 20 volunteers. | Show what is still possible. | 8-3
+b Could you confirm by 4 pm today whether that works for you? | Ask one person for one decision. | 1-3
+b Thanks,
+b Isha
+
+= news | Lead with the change | काय बदललं ते आधी सांगा | ready | envelope | What changed?
+m ऐंशी बॅज तयार आहेत. | Eighty badges are ready. | Start with **the number** Meera needs.
+l ऐंशी;बॅज;तयार आहेत > Eighty;badges;are ready > 0-0! 1-1 2-2 ^0
+u “प्रिंटरशी बोलणं झालं” यातून **काय ठरलं** ते कळत नाही. वाचणाऱ्याला निर्णय घ्यायला लागणारी माहिती आधी द्या.
+v Start with **what has changed**. If the reader only sees the first line, will they know where things stand?
+k Give the result before the backstory. | काय झालं ते आधी, कसं झालं ते नंतर.
+g Eighty badges are ready for collection. | for collection | Can we **pick them up**? | ऐंशी बॅज तयार आहेत, ते घेऊन जाता येतील.
+g Eighty badges are ready for collection, but the other twenty need new clips. | but the other twenty need new clips | Name the **remaining work**. | ऐंशी बॅज घेऊन जाता येतील, पण उरलेल्या वीस बॅजना नव्या क्लिप लावाव्या लागतील.
+x Eighty badge are ready. | Eighty badges are ready. | Use a plural after **eighty**. | ऐंशी बॅज तयार आहेत.
+x The printer have sent the proof. | The printer has sent the proof. | One printer takes **has**. | प्रिंटरने नमुना पाठवला आहे.
+X The number of missing badges are down to five. | The number of missing badges is down to five. | The subject is **the number**, which is singular. | आता फक्त पाच बॅज कमी आहेत.
+c The desk needs 60 badges now. Which line lets Meera decide?
+* We have 80 badges here. | She can **compare** 80 with 60.
+- I spoke to the printer today. | What did the printer **say**?
+a दहा खुर्च्या अजून हव्यात. | We ; still need ; ten more chairs. | Keep **need** beside the quantity.
+f The list of names are ready. | The list of names is ready. | There is **one list**.
+s वीस बॅज अजून तयार नाहीत. | [Twenty/20] badges [are not ready yet/are still not ready/aren't ready yet/still aren't ready]. | **Yet** goes well at the end.
+ok Twenty badges aren't ready yet.
+no Twenty badges is not ready yet.
+
+= reply | Give the reader a deadline | उत्तर कधीपर्यंत हवं ते सांगा | by four | flag | When to reply
+m चारपर्यंत कळवाल का? | Could you let me know by four? | **By four** includes an earlier reply.
+l चारपर्यंत;कळवाल का > Could you let me know;by four > 0-1! 1-0 ^1
+u मराठीत “चारपर्यंत कळवा” आणि “चारपर्यंत थांबा” या दोन्ही ठिकाणी “पर्यंत” येतं. इंग्रजीत **अंतिम वेळेसाठी by**, तर **तोपर्यंत चालणाऱ्या कृतीसाठी until** वापरा.
+v A reply must arrive **by four**. If you wait **until four**, the waiting continues up to that point.
+k Reply by four. Wait until four. | चारपर्यंत उत्तर द्या. चारपर्यंत थांबा.
+g Could you let me know by four today? | today | Specify **which day**. | आज चारपर्यंत कळवाल का?
+g Could you let me know by four today whether we can open at nine? | whether we can open at nine | Say **what to decide**. | आपण नऊ वाजता सुरुवात करू शकतो का ते आज चारपर्यंत कळवाल का?
+x Please reply until noon. | Please reply by noon. | You need **one reply**. | दुपारी बारापर्यंत उत्तर द्या.
+x Please stay by noon. | Please stay until noon. | Staying **continues**. | दुपारी बारापर्यंत थांबा.
+X Could you confirm whether can we start? | Could you confirm whether we can start? | After **whether**, put “we” before “can”. | आपण सुरुवात करू शकतो का ते नक्की सांगाल का?
+c A reply at three is fine. Five is too late. The deadline is four.
+* Please reply by four. | **By** gives the latest time.
+- Please reply at four. | **At** asks for that particular time.
+a उद्या दुपारी बारापर्यंत कळवा. | Please ; let me know ; by noon ; tomorrow. | The time limit takes **by**.
+f Could you tell me if is the room free? | Could you tell me [if/whether] the room is free? | After **if**, use statement order.
+s कृपया शुक्रवारपर्यंत उत्तर द्या. | Please [reply/respond/get back to me] by Friday. // [Could/Would] you [please /]reply by Friday? | Friday is the **deadline**.
+ok Could you please reply by Friday?
+no Please reply until Friday.
+
++ read | The fastest reply | envelope | At last year’s festival, Isha got a one-word answer. It cost her a trip across town.
+p At half past three, Isha sent Meera a quick update. "The badges are ready for collection. Should I pick them up, or will you send someone?"
+p Meera was on her way to a lecture. She glanced at her phone and wrote, "Yes."
+p Isha read the message twice. Then she put her phone away and walked to the print shop. Meera had already sent Omkar. Both of them reached the counter at the same time.
+p "One of us can carry the badges," said Omkar. "What should the other one do?"
+p Isha handed him her phone. "Find out what she said yes to."
+gl ready for collection | घेऊन जाण्यासाठी तयार
+gl glanced at her phone | फोनवर एक नजर टाकली
+gl reached the counter | काउंटरपाशी पोहोचले
+j ईशाने दोन पर्याय दिले. मीराचं **“हो”** नेमकं कशाला होतं हे कळेपर्यंत दोघंही दुकानात पोहोचले.
+c Why did two people turn up?
+* The reply left both choices open. | **Yes** could fit either plan.
+- The badges needed two people to carry them. | Omkar says **one** can carry them.
+c Which question makes “yes” clear?
+* Shall I collect the badges? | There is **one plan**.
+- Shall I go or will you? | This still offers **two plans**.
+c Meera has sent Omkar. Which reply saves Isha a trip?
+* Omkar’s going. No need to go. | Isha knows **what to do**.
+- Thanks, I’ve just sorted everything out. | She may still wonder **who is going**.
+
++ words | Pick two phrases for your next message. Say them before looking back.
+w a quick update | थोडक्यात ताजी माहिती | “Quick” promises a short message. | a quick update | Here’s a quick update on the trip.
+w ready for collection | घेऊन जाण्यासाठी तयार | You go and get it. | ready for collection | Your pass is ready for collection.
+w pick them up | ते घेऊन येणं | Put “them” between “pick” and “up”. | pick them up | I can pick them up at six.
+w on her way to | जात असताना | She has set off. | on her way to | She called on her way to work.
+w glance at | ओझरती नजर टाकणं | A glance lasts a moment. | glanced at | Glance at the list before you leave.
+w read it twice | दोनदा वाचणं | Use “twice” for two times. | read the message twice | I had to read it twice.
+w put her phone away | फोन ठेवून देणं | “Away” means out of use or sight. | put her phone away | She put her phone away before class.
+w at the same time | एकाच वेळी | English needs “at” here. | at the same time | We both called at the same time.
+c The tickets are at the desk. What can you do?
+* Pick them up. | The object goes **in the middle**.
+- Pick up them. | Move **them** before “up”.
+a तिने घड्याळावर नजर टाकली. | She ; glanced ; at her watch. | **Glance at** something.
+f We arrived on the same time. | We arrived at the same time. | Use **at** for this phrase.
+
++ write | Write the update | envelope | Keep it under 60 words. Would someone reading on a phone know what to do next?
+t College | The hall seats 60. You have 72 registrations. A second room is available. Ask Meera to decide by noon whether to book it.
+y Subject: Extra room for 12 people
+y Hi Meera,
+y We have 72 registrations and only 60 seats. The room next door is free. Could you confirm by noon whether I should book it for the other 12?
+y Thanks, Isha
+t Work | The samples will arrive on Friday instead of Thursday. Offer to show photos on Thursday. Ask for a decision by three today.
+y Subject: Thursday’s sample review
+y Hi Tanvi,
+y The samples will arrive on Friday. I can show you photos on Thursday instead. Could you let me know by 3 pm today whether that works for you?
+y Thanks, Omkar
+n काय बदललं? | Give the fact that changes the plan.
+n काय करता येईल? | Offer one workable option.
+n कोणाचं उत्तर कधीपर्यंत हवं? | Ask for one decision by a specific time.
+h Is the change clear in the first sentence?
+h Can the reader answer your question with a simple yes or no?
+h Have you given a deadline?
+
++ speak | Now the phone rings | Meera has thirty seconds before a lecture. Give her the badge update without reading the email.
+sp Short version | We’ll have 80 badges today. Can we use paper slips for the other 20?
+sq With a deadline | We can open at nine if we use paper slips for 20 people. Could you let me know by four today?
+sm पहिल्या उत्तरात पर्याय सुचवला आहे. दुसऱ्यात त्याचा फायदा आणि निर्णय कधीपर्यंत हवा हेही सांगितलं आहे.
+n ऐंशी तयार, वीस बाकी. | What will arrive today?
+n नऊ वाजता सुरुवात करता येईल का? | Offer a plan and ask for a decision.
+h Did you explain what happens to the other 20 people?
+h Could Meera tell when you need her answer?
+
++ test
+c Which subject line gives the reader a task?
+* Approve the room change by noon | It names the **action and time**.
+- An update on the room situation | The decision is **missing**.
+f Please send the list until Friday. | Please send the list by Friday. | One delivery needs **by**.
+s आम्हाला अजून पाच खुर्च्या हव्यात. | We [still need/need] [five/5] more chairs. // We need [five/5] additional chairs. | Put **more** before the noun.
+no We need more five chairs.
+f We have sent the proof yesterday. | We sent the proof yesterday. // Yesterday we sent the proof. | From lesson 7: yesterday is **finished**.
+a पाऊस आला तर आपण आत जाऊ. | If it rains ; we’ll move ; inside. | From lesson 35: use the **present** after “if”. | We’ll move inside if it rains.
+
++ revision
+r news | You spoke to the driver. The bus is ten minutes late. Which fact goes first? | The bus is ten minutes late. | आधी उशीर किती ते सांगा.
+r reply | Reply ___ six. Stay ___ six. | Reply by six. Stay until six. | उत्तर देण्याची अंतिम वेळ आणि थांबण्याचा कालावधी वेगळे आहेत.
+r words | How would you say एकाच वेळी and ओझरती नजर टाकणं? | At the same time. Glance at. | दोन्ही वाक्प्रचार वापरून एक वाक्य बोला.
+c The new venue is confirmed. Which opening helps someone on the way?
+* We’re meeting at the library now. | Lead with **where to go**.
+- Thank you for your earlier message. | This delays the **change**.
+a कृपया सहापर्यंत फोन करा. | Please ; call me ; by six. | Six is the **latest time**.
+f We waited by midnight. | We waited until midnight. // We waited till midnight. | Waiting **continued**.
+s कृपया सोमवारपर्यंत कळवा. | Please let [me/us] know by Monday. // Could you [please /]let [me/us] know by Monday? | Use **by** for the deadline.
+no Please let me know until Monday.

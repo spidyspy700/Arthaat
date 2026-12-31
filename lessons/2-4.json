@@ -2,28 +2,36 @@
  "id": "2-4",
  "chapter": 2,
  "title": "Since and for",
- "titleMr": "पासून आणि इतका वेळ",
+ "titleMr": "सुरुवात की कालावधी?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "lane",
-  "lead": "Even confident speakers say “I am living here since three years”. It’s word for word from Marathi, where one -पासून does all the work. English divides that work in two.",
+  "lead": "A new neighbour asks, “How long have you lived here?” You could give the year you moved in or the number of years. Say it both ways.",
+  "contrast": [
+   "तुम्ही इथे कधीपासून राहताय?",
+   "I’ve lived here since March.",
+   "I’ve lived here for three months.",
+   "आता जून आहे. मार्च ही सुरुवात आहे. मार्च ते जून हा तीन महिन्यांचा कालावधी. मराठीत दोन्हीकडे “पासून” येतं."
+  ],
   "hook": {
-   "mr": "ती सकाळपासून वाट बघतेय.",
+   "mr": "आम्ही इथे तीन महिन्यांपासून राहतोय.",
    "options": [
-    "She’s been waiting since morning.",
-    "She’s waiting since morning."
+    "We’ve lived here for three months.",
+    "We’ve lived here since three months."
    ],
    "correct": 0,
    "loom": {
     "mr": [
-     "ती",
-     "सकाळपासून",
-     "वाट बघतेय"
+     "आम्ही",
+     "इथे",
+     "तीन महिन्यांपासून",
+     "राहतोय"
     ],
     "en": [
-     "She’s",
-     "been waiting",
-     "since morning"
+     "We’ve",
+     "lived",
+     "here",
+     "for three months"
     ],
     "pairs": [
      [
@@ -36,13 +44,17 @@
      ],
      [
       2,
-      1,
+      3,
       "key"
+     ],
+     [
+      3,
+      1
      ]
     ],
-    "pick": 1
+    "pick": 3
    },
-   "why": "मराठीत “वाट बघतेय” हे आत्तासाठी आणि सकाळपासून दोन्हीला चालतं. इंग्रजीत गोष्ट **आधी सुरू होऊन अजून चालू** असेल, तर एक शब्द जास्त लागतो: **“been”**."
+   "why": "तीन महिने हा **कालावधी** आहे, म्हणून “for three months”. सुरुवातीचा महिना सांगायचा तर **“since March”**."
   },
   "can": [
    {
@@ -229,7 +241,7 @@
      "pick": 1
     },
     "mr": "“राहतोय” एकटं असेल, तर “are living”. पण “तीन वर्षांपासून” आलं, की इंग्रजीत **भूतकाळ आणि वर्तमान दोन्ही जोडावे लागतात**: have been living. मराठीत हे काम **-पासून एकटाच करतो**.",
-    "en": "Something began in the past and hasn’t stopped: use **“have been”** or “has been” with **“-ing”**. “Are living” is only about now, and “lived” says that it’s over. “Have been living” covers **the whole time**."
+    "en": "Use **“have been living”** to draw attention to the ongoing activity. **“Have lived”** also works here. Both can describe a home you still live in."
    },
    "takeaway": [
     "Started before and still going on? Have been doing.",
@@ -681,6 +693,35 @@
    "“Since” is followed by a point: a day, a year or an event.",
    "“For” is followed by a length: days, months or years."
   ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "How long have you lived here?",
+  "art": "mic",
+  "lead": "It’s June. You moved in at the start of March. Give a short answer, then add a detail that keeps the conversation going.",
+  "plan": [
+   [
+    "मार्चपासून",
+    "Start with the month."
+   ],
+   [
+    "तीन महिन्यांपासून",
+    "Try again with the length of time."
+   ]
+  ],
+  "checks": [
+   "Did you use “since” with a starting point and “for” with a length of time?",
+   "Could your neighbour easily reply to your last sentence?"
+  ],
+  "plain": [
+   "In the lift",
+   "Since March. What about you?"
+  ],
+  "polished": [
+   "Over a cup of tea",
+   "We’ve been here for three months, and I’m still finding new places to eat."
+  ],
+  "mr": "प्रश्नात “lived here” आलंय, त्यामुळे उत्तरात नुसतं “Since March” पुरेसं आहे. गप्पा पुढे न्यायच्या तर एखादी आठवण सांगा किंवा समोरच्यालाही विचारा."
  },
  "testLead": "Three from today, and two from earlier lessons.",
  "test": [

@@ -252,3 +252,19 @@ main .whole li { display: grid; gap: 2px 26px; padding: 9px 0; }
 .whole__note { padding-left: 12px; border-left: 3px solid var(--spot); color: var(--quiet); font-size: 16px; line-height: 1.5; }
 .whole__note a { color: var(--ink); white-space: nowrap; }
 @container (min-width: 760px) { main .whole li { grid-template-columns: 1.7fr 1fr; align-items: start; } }
+
+/* A folded note beside the exercise, with the same rule as the reader. */
+.margin-note, .compare-speech { max-width: 620px; margin: 16px 0 22px; border-block: 1px solid var(--line); }
+.margin-note summary, .compare-speech summary { cursor: pointer; color: var(--spot-text); padding: 12px 0; font-weight: 600; }
+.margin-note[open], .compare-speech[open] { padding-bottom: 16px; }
+.margin-note p { margin-block: 8px; }
+.compare-speech .answers { margin-top: 0; }
+.record .link { min-height: 44px; text-align: left; }
+.whole li:first-child .whole__text { font: 600 17px/1.5 var(--teach); }
+main .whole li:first-child { border-bottom: 1px solid var(--line); padding-block: 14px; }
+.whole { border-top: 3px solid var(--spot); }
+@media (max-width: 600px) {
+  .whole { padding-inline: 13px; }
+  main .whole li { gap: 8px; }
+  .whole__note { font-size: 15px; }
+}

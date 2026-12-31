@@ -130,6 +130,8 @@ def lesson(s):
                 goal['scene'] = f[0]
             elif k == 'lead' and part == 'goal':
                 goal['lead'] = g[0]
+            elif k == 'contrast':
+                goal['contrast'] = g
             elif k == 'hook':
                 options = [(o.lstrip('*'), o.startswith('*')) for o in g[1:3]]
                 random.Random(s.id).shuffle(options)

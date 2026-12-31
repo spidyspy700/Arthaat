@@ -18,12 +18,16 @@ import { mark } from '../js/marking.js';
 import { nextSteps, ownTurn, threeWays } from '../js/chapter-test.js';
 import { nextMilestone } from '../js/story.js';
 import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/progress.js';
-import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
+import { chapters, halves, lessonNumber, lessonRange, lessons as published } from '../js/course.js';
 import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
 
+// A direct preview must never become the next lesson after chapter 8.
+const asked = new URLSearchParams(location.search).get('lesson');
+const preview = asked === '10-1' && !published.some(l => l.id === asked);
+const lessons = preview ? [...published, {id: asked, title: 'A clear update'}] : published;
 const ids = lessons.map((l) => l.id), today = localDate(), tomorrow = addDays(today, 1);
-const asked = new URLSearchParams(location.search).get('lesson'), here = ids.includes(asked) ? asked : ids[0];
+const here = ids.includes(asked) ? asked : ids[0];
 const load = async (id) => (await fetch(`../lessons/${id}.json`)).json();
 const lesson = await load(here), number = lessonNumber(here);
 const { ideas = [], revision = { recall: [], fresh: [] } } = lesson, isTest = lesson.kind === 'test'; // a chapter ends with a test
@@ -245,32 +249,45 @@ function speaking(s) {
   for (const [name, text] of [s.plain, s.polished]) { const one = el('div'); one.append(el('p', 'note', name), el('p', 'spoken', text)); if (canHear(text)) one.append(hear(text)); two.append(one); }
   const rec = el('div', 'record'), status = el('p', 'note', 'Up to one minute. The recording stays on this device and is gone when you leave the page.'), after = el('div', 'answer');
   status.setAttribute('role', 'status');
-  const done = () => { if (!$('.checks', after)) after.append(checklist(s.checks)); };
+  const compare = el('details', 'compare-speech');
+  compare.append(el('summary', '', 'Compare two ways to say it'), two, inMr('p', 'gloss', s.mr));
+  const done = () => {
+    compare.open = true;
+    if (!after.children.length) after.append(checklist(s.checks));
+  };
   const start = button('Record my answer', 'button', async () => {
     if (start.dataset.on) return stopRecording();
-    let mic;
+    start.disabled = true;
+    let mic, recorder;
     try {
+      if (!window.MediaRecorder) throw new Error('Recording unavailable');
       mic = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (!start.isConnected) { mic.getTracks().forEach(t => t.stop()); return; }
+      recorder = new MediaRecorder(mic);
+      recorder.start();
     } catch {
+      mic?.getTracks().forEach(t => t.stop());
       status.textContent = 'The microphone isn’t available. Say your answer aloud anyway, then use the list below.';
       return done();
-    }
+    } finally { start.disabled = false; }
     hush();
-    const parts = [], recorder = new MediaRecorder(mic), from = Date.now();
+    const parts = [], from = Date.now();
     const clock = setInterval(() => { const sec = Math.floor((Date.now() - from) / 1000); status.textContent = `Recording: ${sec} seconds`; if (sec >= 60) stopRecording(); }, 250);
     stopRecording = () => { clearInterval(clock); if (recorder.state !== 'inactive') recorder.stop(); mic.getTracks().forEach((t) => t.stop()); stopRecording = () => {}; };
     recorder.ondataavailable = (event) => parts.push(event.data);
     recorder.onstop = () => {
       delete start.dataset.on; start.textContent = 'Record again';
-      status.textContent = 'Listen to yourself, then play the clear answer above.';
+      status.textContent = 'Listen back, compare the examples, then try once more.';
+      if (!rec.isConnected) return;
       const audio = el('audio'); audio.controls = true; audio.src = URL.createObjectURL(new Blob(parts, { type: recorder.mimeType }));
-      $('audio', rec)?.remove(); rec.append(audio); done();
+      const previous = $('audio', rec);
+      if (previous) { URL.revokeObjectURL(previous.src); previous.remove(); }
+      rec.append(audio); done();
     };
-    recorder.start(); start.dataset.on = '1'; start.textContent = 'Stop';
+    start.dataset.on = '1'; start.textContent = 'Stop';
   });
-  rec.append(start, status);
-  const note = el('div', 'gloss'); note.append(inMr('p', '', s.mr));
-  box.append(two, section('फरक कुठे आहे?', 'What’s the difference?'), note, section('आधी विचार करा', 'Plan it'), planList(s.plan), section('आता बोला', 'Say it'), rec, after);
+  rec.append(start, button('I said it without recording', 'link', done), status);
+  box.append(section('आधी विचार करा', 'Plan it'), planList(s.plan), section('आता बोला', 'Say it'), rec, compare, after);
   return box;
 }
 
@@ -341,7 +358,15 @@ function goalPage() {
   const build = el('div', 'build');
   build.append(el('p', 'build__en', lesson.goal.build.en), inMr('p', '', lesson.goal.build.mr));
   const first = challenge(lesson.goal.hook, (threads) => { redraw = threads.redraw; redraw(); });
-  return [...(lesson.goal.whole ? wholeThing(lesson.goal.whole) : []), section('आधी हे करून पहा', 'Try this first'), first, section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
+  const extra = [];
+  if (lesson.goal.contrast) {
+    const [prompt, a, b, note] = lesson.goal.contrast;
+    const pair = el('details', 'margin-note');
+    pair.append(el('summary', '', 'Try another example'), inMr('p', '', prompt),
+      el('p', 'spoken', a), el('p', 'spoken', b), inMr('p', 'gloss', note));
+    extra.push(pair);
+  }
+  return [...(lesson.goal.whole ? wholeThing(lesson.goal.whole) : []), section('आधी हे करून पहा', lesson.goal.whole ? 'Your turn' : 'Try this first'), first, ...extra, section('या धड्यात', 'What you’ll take away'), list, section('शेवटी', 'By the end, you’ll build this'), build];
 }
 // From chapter 10 a lesson opens with the finished thing, an email or an answer. The note beside a part says what it does, with a link to the grammar behind it.
 function wholeThing({ title, lead, rows }) {
@@ -442,6 +467,8 @@ function finishLesson() {
 /* ---------- showing a step ---------- */
 function show(id) {
   stopRecording(); hush();
+  const playback = $('audio', main);
+  if (playback) { playback.pause(); URL.revokeObjectURL(playback.src); }
   if (id === 'finished') return finished();
   if (id === 'revised') return revised();
   if (isTest && id === 'revision') id = 'revision-mistakes';
@@ -545,6 +572,7 @@ function aim() {
   return m ? ` By the end of lesson ${m.lesson}, you can ${m.can[0].toLowerCase()}${m.can.slice(1)}.` : '';
 }
 function finished() {
+  if (preview) return ending('Your update is ready', 'Come back tomorrow to practise the same skill with a new situation.', home, ['Read the email again', () => { location.hash = 'goal'; }]);
   const after = lessons[ids.indexOf(here) + 1], onward = after ? [`Go to lesson ${lessonNumber(after.id)}`, () => open(after.id)] : home, rest = after ? [home] : [];
   const again = (more = {}) => () => { Object.assign(store, blank(today), more); save(); location.hash = 'goal'; };
   if (isTest) {

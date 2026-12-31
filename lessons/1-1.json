@@ -6,7 +6,7 @@
   "goal": {
     "menu": "What you’ll learn",
     "scene": "queue",
-    "lead": "In English, the place of a word is part of its meaning. This lesson shows you where each word goes, first in a short sentence and then in a long one.",
+    "lead": "At the bus stop, a friend asks about the café you just left. Say what you liked. Can you keep the action and the thing together?",
     "hook": {
       "mr": "मला ही जागा खूप आवडली.",
       "options": [
@@ -73,7 +73,13 @@
     "build": {
       "en": "Rohan always checks the report before the morning meeting, and today he has already sent it to the client.",
       "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो, आणि आज त्याने तो क्लायंटला आधीच पाठवला आहे."
-    }
+    },
+    "contrast": [
+      "तुम्ही काय पाहिलं?",
+      "I saw the bus.",
+      "I saw the bus just in time.",
+      "मराठीत “बस दिसली” म्हणतो. इंग्रजीत “saw the bus” ही जोडी एकत्र ठेवा. वेळ शेवटी जोडा."
+    ]
   },
   "ideas": [
     {
@@ -1016,6 +1022,36 @@
       "The place comes before the time.",
       "“Usually”, “always” or “already” is just before the action, or after “has”, “have” or “will”.",
       "You’ve said all three aloud."
+    ]
+  },
+  "speak": {
+    "menu": "Say it aloud",
+    "title": "Did Rohan check the report?",
+    "art": "mic",
+    "lead": "A teammate calls on the way to the meeting. Answer in one breath. Then try again and explain why the report was ready.",
+    "plain": [
+      "Short answer",
+      "Rohan checked the report."
+    ],
+    "polished": [
+      "With the result",
+      "Rohan checked the report at home last night, so it was ready before the morning meeting."
+    ],
+    "mr": "पहिल्या उत्तरात काम झालं एवढंच कळतं. दुसऱ्यात ते कुठे आणि कधी झालं, आणि त्याचा काय फायदा झाला, हेही कळतं.",
+    "plan": [
+      [
+        "रोहनने काल रात्री घरी रिपोर्ट तपासला.",
+        "Who did what? Add the place and time."
+      ],
+      [
+        "त्यामुळे सकाळच्या मीटिंगआधी तो तयार होता.",
+        "What did that make possible?"
+      ]
+    ],
+    "checks": [
+      "Did you keep “checked the report” together?",
+      "Did you put the place before the time?",
+      "Try once more with something you did yesterday."
     ]
   },
   "test": [

@@ -1,0 +1,830 @@
+{
+ "id": "10-1",
+ "chapter": 10,
+ "title": "A clear update",
+ "titleMr": "थोडक्यात नेमकं सांगा",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "inbox",
+  "lead": "The college festival starts tomorrow. The printer can deliver 80 badges today, but you ordered 100. Meera has to decide whether to open the registration desk at nine.",
+  "hook": {
+   "mr": "उरलेले बॅज दुपारी येतील.",
+   "options": [
+    "The remaining badges will reach this afternoon.",
+    "The remaining badges will arrive this afternoon."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "उरलेले",
+     "बॅज",
+     "दुपारी",
+     "येतील"
+    ],
+    "en": [
+     "The remaining",
+     "badges",
+     "will arrive",
+     "this afternoon"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2,
+      "key"
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "**“Arrive”** नंतर ठिकाण सांगितलं नाही तरी चालतं. **“Reach”** वापरलं तर कुठे पोहोचतील ते सांगा, जसं “reach the college”."
+  },
+  "whole": {
+   "title": "One decision before four",
+   "lead": "Read the email once. What would you do if you were Meera?",
+   "rows": [
+    {
+     "text": "Subject: Festival badges, decision needed by 4 pm",
+     "note": "Name the decision and the deadline."
+    },
+    {
+     "text": "Hi Meera,"
+    },
+    {
+     "text": "The printer can deliver 80 of the 100 badges today. The other 20 will arrive at noon tomorrow.",
+     "note": "Give the numbers first.",
+     "lesson": "1-1"
+    },
+    {
+     "text": "We can still open at nine if we use paper slips for the first 20 volunteers.",
+     "note": "Show what is still possible.",
+     "lesson": "8-3"
+    },
+    {
+     "text": "Could you confirm by 4 pm today whether that works for you?",
+     "note": "Ask one person for one decision.",
+     "lesson": "1-3"
+    },
+    {
+     "text": "Thanks,"
+    },
+    {
+     "text": "Isha"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "news",
+    "mark": "ready",
+    "en": "Lead with the change",
+    "mr": "काय बदललं ते आधी सांगा"
+   },
+   {
+    "idea": "reply",
+    "mark": "by four",
+    "en": "Give the reader a deadline",
+    "mr": "उत्तर कधीपर्यंत हवं ते सांगा"
+   }
+  ],
+  "build": {
+   "en": "Could you let me know by four today whether we can open at nine?",
+   "mr": "आपण नऊ वाजता सुरुवात करू शकतो का ते आज चारपर्यंत कळवाल का?"
+  }
+ },
+ "ideas": [
+  {
+   "id": "news",
+   "menu": "What changed?",
+   "title": "Lead with the change",
+   "titleMr": "काय बदललं ते आधी सांगा",
+   "art": "envelope",
+   "avoid": [
+    {
+     "wrong": "Eighty badge are ready.",
+     "right": "Eighty badges are ready.",
+     "why": "Use a plural after **eighty**.",
+     "mr": "ऐंशी बॅज तयार आहेत."
+    },
+    {
+     "wrong": "The printer have sent the proof.",
+     "right": "The printer has sent the proof.",
+     "why": "One printer takes **has**.",
+     "mr": "प्रिंटरने नमुना पाठवला आहे."
+    },
+    {
+     "wrong": "The number of missing badges are down to five.",
+     "right": "The number of missing badges is down to five.",
+     "why": "The subject is **the number**, which is singular.",
+     "mr": "आता फक्त पाच बॅज कमी आहेत.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Eighty badges are ready.",
+     "mr": "ऐंशी बॅज तयार आहेत."
+    },
+    {
+     "en": "Eighty badges are ready for collection.",
+     "add": "for collection",
+     "note": "Can we **pick them up**?",
+     "mr": "ऐंशी बॅज तयार आहेत, ते घेऊन जाता येतील."
+    },
+    {
+     "en": "Eighty badges are ready for collection, but the other twenty need new clips.",
+     "add": "but the other twenty need new clips",
+     "note": "Name the **remaining work**.",
+     "mr": "ऐंशी बॅज घेऊन जाता येतील, पण उरलेल्या वीस बॅजना नव्या क्लिप लावाव्या लागतील."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "The desk needs 60 badges now. Which line lets Meera decide?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "We have 80 badges here.",
+       "reason": "She can **compare** 80 with 60."
+      },
+      {
+       "text": "I spoke to the printer today.",
+       "reason": "What did the printer **say**?"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "दहा खुर्च्या अजून हव्यात.",
+     "quoteMr": true,
+     "parts": [
+      "ten more chairs",
+      "we",
+      "still need"
+     ],
+     "accepted": [
+      "We still need ten more chairs."
+     ],
+     "reason": "Keep **need** beside the quantity."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The list of names are ready.",
+     "accepted": [
+      "The list of names is ready."
+     ],
+     "reason": "There is **one list**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "वीस बॅज अजून तयार नाहीत.",
+     "quoteMr": true,
+     "accepted": [
+      "Twenty badges are not ready yet.",
+      "Twenty badges are still not ready.",
+      "Twenty badges aren’t ready yet.",
+      "Twenty badges still aren’t ready.",
+      "20 badges are not ready yet.",
+      "20 badges are still not ready.",
+      "20 badges aren’t ready yet.",
+      "20 badges still aren’t ready."
+     ],
+     "reason": "**Yet** goes well at the end."
+    }
+   ],
+   "model": {
+    "mr": "ऐंशी बॅज तयार आहेत.",
+    "en": "Eighty badges are ready.",
+    "notice": "Start with **the number** Meera needs."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "ऐंशी",
+      "बॅज",
+      "तयार आहेत"
+     ],
+     "en": [
+      "Eighty",
+      "badges",
+      "are ready"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“प्रिंटरशी बोलणं झालं” यातून **काय ठरलं** ते कळत नाही. वाचणाऱ्याला निर्णय घ्यायला लागणारी माहिती आधी द्या.",
+    "en": "Start with **what has changed**. If the reader only sees the first line, will they know where things stand?"
+   },
+   "takeaway": [
+    "Give the result before the backstory.",
+    "काय झालं ते आधी, कसं झालं ते नंतर."
+   ]
+  },
+  {
+   "id": "reply",
+   "menu": "When to reply",
+   "title": "Give the reader a deadline",
+   "titleMr": "उत्तर कधीपर्यंत हवं ते सांगा",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "Please reply until noon.",
+     "right": "Please reply by noon.",
+     "why": "You need **one reply**.",
+     "mr": "दुपारी बारापर्यंत उत्तर द्या."
+    },
+    {
+     "wrong": "Please stay by noon.",
+     "right": "Please stay until noon.",
+     "why": "Staying **continues**.",
+     "mr": "दुपारी बारापर्यंत थांबा."
+    },
+    {
+     "wrong": "Could you confirm whether can we start?",
+     "right": "Could you confirm whether we can start?",
+     "why": "After **whether**, put “we” before “can”.",
+     "mr": "आपण सुरुवात करू शकतो का ते नक्की सांगाल का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Could you let me know by four?",
+     "mr": "चारपर्यंत कळवाल का?"
+    },
+    {
+     "en": "Could you let me know by four today?",
+     "add": "today",
+     "note": "Specify **which day**.",
+     "mr": "आज चारपर्यंत कळवाल का?"
+    },
+    {
+     "en": "Could you let me know by four today whether we can open at nine?",
+     "add": "whether we can open at nine",
+     "note": "Say **what to decide**.",
+     "mr": "आपण नऊ वाजता सुरुवात करू शकतो का ते आज चारपर्यंत कळवाल का?"
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "A reply at three is fine. Five is too late. The deadline is four.",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Please reply at four.",
+       "reason": "**At** asks for that particular time."
+      },
+      {
+       "text": "Please reply by four.",
+       "reason": "**By** gives the latest time."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "उद्या दुपारी बारापर्यंत कळवा.",
+     "quoteMr": true,
+     "parts": [
+      "let me know",
+      "tomorrow",
+      "please",
+      "by noon"
+     ],
+     "accepted": [
+      "Please let me know by noon tomorrow."
+     ],
+     "reason": "The time limit takes **by**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Could you tell me if is the room free?",
+     "accepted": [
+      "Could you tell me if the room is free?",
+      "Could you tell me whether the room is free?"
+     ],
+     "reason": "After **if**, use statement order."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "कृपया शुक्रवारपर्यंत उत्तर द्या.",
+     "quoteMr": true,
+     "accepted": [
+      "Please reply by Friday.",
+      "Please respond by Friday.",
+      "Please get back to me by Friday.",
+      "Could you please reply by Friday?",
+      "Could you reply by Friday?",
+      "Would you please reply by Friday?",
+      "Would you reply by Friday?"
+     ],
+     "reason": "Friday is the **deadline**."
+    }
+   ],
+   "model": {
+    "mr": "चारपर्यंत कळवाल का?",
+    "en": "Could you let me know by four?",
+    "notice": "**By four** includes an earlier reply."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "चारपर्यंत",
+      "कळवाल का"
+     ],
+     "en": [
+      "Could you let me know",
+      "by four"
+     ],
+     "pairs": [
+      [
+       0,
+       1,
+       "key"
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत “चारपर्यंत कळवा” आणि “चारपर्यंत थांबा” या दोन्ही ठिकाणी “पर्यंत” येतं. इंग्रजीत **अंतिम वेळेसाठी by**, तर **तोपर्यंत चालणाऱ्या कृतीसाठी until** वापरा.",
+    "en": "A reply must arrive **by four**. If you wait **until four**, the waiting continues up to that point."
+   },
+   "takeaway": [
+    "Reply by four. Wait until four.",
+    "चारपर्यंत उत्तर द्या. चारपर्यंत थांबा."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the fastest reply",
+  "title": "The fastest reply",
+  "art": "envelope",
+  "lead": "At last year’s festival, Isha got a one-word answer. It cost her a trip across town.",
+  "story": [
+   "At half past three, Isha sent Meera a quick update. “The badges are ready for collection. Should I pick them up, or will you send someone?”",
+   "Meera was on her way to a lecture. She glanced at her phone and wrote, “Yes.”",
+   "Isha read the message twice. Then she put her phone away and walked to the print shop. Meera had already sent Omkar. Both of them reached the counter at the same time.",
+   "“One of us can carry the badges,” said Omkar. “What should the other one do?”",
+   "Isha handed him her phone. “Find out what she said yes to.”"
+  ],
+  "gloss": [
+   [
+    "ready for collection",
+    "घेऊन जाण्यासाठी तयार"
+   ],
+   [
+    "glanced at her phone",
+    "फोनवर एक नजर टाकली"
+   ],
+   [
+    "reached the counter",
+    "काउंटरपाशी पोहोचले"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why did two people turn up?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The badges needed two people to carry them.",
+      "reason": "Omkar says **one** can carry them."
+     },
+     {
+      "text": "The reply left both choices open.",
+      "reason": "**Yes** could fit either plan."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Which question makes “yes” clear?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Shall I collect the badges?",
+      "reason": "There is **one plan**."
+     },
+     {
+      "text": "Shall I go or will you?",
+      "reason": "This still offers **two plans**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Meera has sent Omkar. Which reply saves Isha a trip?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Omkar’s going. No need to go.",
+      "reason": "Isha knows **what to do**."
+     },
+     {
+      "text": "Thanks, I’ve just sorted everything out.",
+      "reason": "She may still wonder **who is going**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "ईशाने दोन पर्याय दिले. मीराचं **“हो”** नेमकं कशाला होतं हे कळेपर्यंत दोघंही दुकानात पोहोचले."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Pick two phrases for your next message. Say them before looking back.",
+  "list": [
+   {
+    "en": "a quick update",
+    "mr": "थोडक्यात ताजी माहिती",
+    "pair": "“Quick” promises a short message.",
+    "place": "the lesson",
+    "seen": "a quick update",
+    "example": "Here’s a quick update on the trip."
+   },
+   {
+    "en": "ready for collection",
+    "mr": "घेऊन जाण्यासाठी तयार",
+    "pair": "You go and get it.",
+    "place": "the lesson",
+    "seen": "ready for collection",
+    "example": "Your pass is ready for collection."
+   },
+   {
+    "en": "pick them up",
+    "mr": "ते घेऊन येणं",
+    "pair": "Put “them” between “pick” and “up”.",
+    "place": "the lesson",
+    "seen": "pick them up",
+    "example": "I can pick them up at six."
+   },
+   {
+    "en": "on her way to",
+    "mr": "जात असताना",
+    "pair": "She has set off.",
+    "place": "the lesson",
+    "seen": "on her way to",
+    "example": "She called on her way to work."
+   },
+   {
+    "en": "glance at",
+    "mr": "ओझरती नजर टाकणं",
+    "pair": "A glance lasts a moment.",
+    "place": "the lesson",
+    "seen": "glanced at",
+    "example": "Glance at the list before you leave."
+   },
+   {
+    "en": "read it twice",
+    "mr": "दोनदा वाचणं",
+    "pair": "Use “twice” for two times.",
+    "place": "the lesson",
+    "seen": "read the message twice",
+    "example": "I had to read it twice."
+   },
+   {
+    "en": "put her phone away",
+    "mr": "फोन ठेवून देणं",
+    "pair": "“Away” means out of use or sight.",
+    "place": "the lesson",
+    "seen": "put her phone away",
+    "example": "She put her phone away before class."
+   },
+   {
+    "en": "at the same time",
+    "mr": "एकाच वेळी",
+    "pair": "English needs “at” here.",
+    "place": "the lesson",
+    "seen": "at the same time",
+    "example": "We both called at the same time."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "The tickets are at the desk. What can you do?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Pick them up.",
+      "reason": "The object goes **in the middle**."
+     },
+     {
+      "text": "Pick up them.",
+      "reason": "Move **them** before “up”."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तिने घड्याळावर नजर टाकली.",
+    "quoteMr": true,
+    "parts": [
+     "glanced",
+     "she",
+     "at her watch"
+    ],
+    "accepted": [
+     "She glanced at her watch."
+    ],
+    "reason": "**Glance at** something."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We arrived on the same time.",
+    "accepted": [
+     "We arrived at the same time."
+    ],
+    "reason": "Use **at** for this phrase."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Write the update",
+  "art": "envelope",
+  "lead": "Keep it under 60 words. Would someone reading on a phone know what to do next?",
+  "versions": [
+   {
+    "name": "College",
+    "task": "The hall seats 60. You have 72 registrations. A second room is available. Ask Meera to decide by noon whether to book it.",
+    "model": [
+     "Subject: Extra room for 12 people",
+     "Hi Meera,",
+     "We have 72 registrations and only 60 seats. The room next door is free. Could you confirm by noon whether I should book it for the other 12?",
+     "Thanks, Isha"
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "The samples will arrive on Friday instead of Thursday. Offer to show photos on Thursday. Ask for a decision by three today.",
+    "model": [
+     "Subject: Thursday’s sample review",
+     "Hi Tanvi,",
+     "The samples will arrive on Friday. I can show you photos on Thursday instead. Could you let me know by 3 pm today whether that works for you?",
+     "Thanks, Omkar"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "काय बदललं?",
+    "Give the fact that changes the plan."
+   ],
+   [
+    "काय करता येईल?",
+    "Offer one workable option."
+   ],
+   [
+    "कोणाचं उत्तर कधीपर्यंत हवं?",
+    "Ask for one decision by a specific time."
+   ]
+  ],
+  "checks": [
+   "Is the change clear in the first sentence?",
+   "Can the reader answer your question with a simple yes or no?",
+   "Have you given a deadline?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Now the phone rings",
+  "art": "mic",
+  "lead": "Meera has thirty seconds before a lecture. Give her the badge update without reading the email.",
+  "plan": [
+   [
+    "ऐंशी तयार, वीस बाकी.",
+    "What will arrive today?"
+   ],
+   [
+    "नऊ वाजता सुरुवात करता येईल का?",
+    "Offer a plan and ask for a decision."
+   ]
+  ],
+  "checks": [
+   "Did you explain what happens to the other 20 people?",
+   "Could Meera tell when you need her answer?"
+  ],
+  "plain": [
+   "Short version",
+   "We’ll have 80 badges today. Can we use paper slips for the other 20?"
+  ],
+  "polished": [
+   "With a deadline",
+   "We can open at nine if we use paper slips for 20 people. Could you let me know by four today?"
+  ],
+  "mr": "पहिल्या उत्तरात पर्याय सुचवला आहे. दुसऱ्यात त्याचा फायदा आणि निर्णय कधीपर्यंत हवा हेही सांगितलं आहे."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "choose",
+   "ask": "Which subject line gives the reader a task?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "An update on the room situation",
+     "reason": "The decision is **missing**."
+    },
+    {
+     "text": "Approve the room change by noon",
+     "reason": "It names the **action and time**."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Please send the list until Friday.",
+   "accepted": [
+    "Please send the list by Friday."
+   ],
+   "reason": "One delivery needs **by**."
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्हाला अजून पाच खुर्च्या हव्यात.",
+   "quoteMr": true,
+   "accepted": [
+    "We still need five more chairs.",
+    "We still need 5 more chairs.",
+    "We need five more chairs.",
+    "We need 5 more chairs.",
+    "We need five additional chairs.",
+    "We need 5 additional chairs."
+   ],
+   "reason": "Put **more** before the noun."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We have sent the proof yesterday.",
+   "accepted": [
+    "We sent the proof yesterday.",
+    "Yesterday we sent the proof."
+   ],
+   "reason": "From lesson 7: yesterday is **finished**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "पाऊस आला तर आपण आत जाऊ.",
+   "quoteMr": true,
+   "parts": [
+    "we’ll move",
+    "if it rains",
+    "inside"
+   ],
+   "accepted": [
+    "If it rains we’ll move inside.",
+    "We’ll move inside if it rains."
+   ],
+   "reason": "From lesson 35: use the **present** after “if”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "news",
+    "ask": "You spoke to the driver. The bus is ten minutes late. Which fact goes first?",
+    "answer": "The bus is ten minutes late.",
+    "mr": "आधी उशीर किती ते सांगा."
+   },
+   {
+    "id": "r2",
+    "idea": "reply",
+    "ask": "Reply ___ six. Stay ___ six.",
+    "answer": "Reply by six. Stay until six.",
+    "mr": "उत्तर देण्याची अंतिम वेळ आणि थांबण्याचा कालावधी वेगळे आहेत."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How would you say एकाच वेळी and ओझरती नजर टाकणं?",
+    "answer": "At the same time. Glance at.",
+    "mr": "दोन्ही वाक्प्रचार वापरून एक वाक्य बोला."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "choose",
+    "ask": "The new venue is confirmed. Which opening helps someone on the way?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Thank you for your earlier message.",
+      "reason": "This delays the **change**."
+     },
+     {
+      "text": "We’re meeting at the library now.",
+      "reason": "Lead with **where to go**."
+     }
+    ]
+   },
+   {
+    "id": "f2",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "कृपया सहापर्यंत फोन करा.",
+    "quoteMr": true,
+    "parts": [
+     "call me",
+     "by six",
+     "please"
+    ],
+    "accepted": [
+     "Please call me by six."
+    ],
+    "reason": "Six is the **latest time**."
+   },
+   {
+    "id": "f3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We waited by midnight.",
+    "accepted": [
+     "We waited until midnight.",
+     "We waited till midnight."
+    ],
+    "reason": "Waiting **continued**."
+   },
+   {
+    "id": "f4",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "कृपया सोमवारपर्यंत कळवा.",
+    "quoteMr": true,
+    "accepted": [
+     "Please let me know by Monday.",
+     "Please let us know by Monday.",
+     "Could you please let me know by Monday?",
+     "Could you please let us know by Monday?",
+     "Could you let me know by Monday?",
+     "Could you let us know by Monday?"
+    ],
+    "reason": "Use **by** for the deadline."
+   }
+  ]
+ }
+}
