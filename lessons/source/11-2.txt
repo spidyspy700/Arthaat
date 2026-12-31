@@ -21,7 +21,7 @@ g I used to say yes to everyone, but now I look at my week first. | but now I lo
 g I used to say yes to everyone, but now I look at my week first, and nobody has minded. | and nobody has minded | "Mind" is **वाईट वाटणं** here. | मी आधी सगळ्यांना हो म्हणायचो, पण आता मी आधी माझा आठवडा बघतो, आणि कोणाला वाईटही वाटलेलं नाही.
 x I used to working late. | I used to work late. | After "used to", **the short form**. | मी उशिरापर्यंत काम करायचो.
 x I didn't used to like it. | I didn't use to like it. | "Did" already carries the past, so **"use"**. | मला ते आधी आवडायचं नाही.
-X My weakness is that I'm a perfectionist. | I sometimes spend too long on small things. | The word is worn out. Say **what really happens**. | मी कधीकधी छोट्या गोष्टींवर खूप वेळ घालवतो.
+X My weakness is that I'm a perfectionist. | I sometimes spend too long on small things. | The word is worn out. Say **what really happens**. | मी कधीकधी छोट्या गोष्टींवर खूप वेळ घालवतो. | better
 c Which weakness will they believe?
 * I used to avoid phone calls. | It's **small and true**, and it can change.
 - I really don't have any weaknesses. | That's **one** already.
@@ -40,7 +40,7 @@ g I haven't used it yet, but I learnt something similar last year. | but I learn
 g I haven't used it yet, but I learnt something similar last year in about three weeks. | in about three weeks | Now they can **guess** how long this one will take. | मी ते अजून वापरलेलं नाही, पण गेल्या वर्षी त्यासारखंच काहीतरी साधारण तीन आठवड्यांत शिकलो.
 x I didn't used it yet. | I haven't used it yet. | "Yet" goes with **"haven't"**. | मी ते अजून वापरलं नाही.
 x I have never drive a van. | I have never driven a van. | After "have never", **the third form**. | मी कधीच व्हॅन चालवली नाही.
-X I will try my level best. | I'll do my best. | "Level best" is old-fashioned now. A **plain promise** is stronger. | मी माझ्या परीने पूर्ण प्रयत्न करेन.
+X I will try my level best. | I'll do my best. | "Level best" is old-fashioned now. A **plain promise** is stronger. | मी माझ्या परीने पूर्ण प्रयत्न करेन. | better
 c They ask about a program that you've only heard of. What do you say?
 * I haven't tried it yet. | It's **honest**, and the door is open.
 - I know it extremely well. | The next question will be **about it**.

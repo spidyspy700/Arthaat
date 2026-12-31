@@ -16,7 +16,7 @@ g Could you help me with this for a minute? | with this | "Help" takes the perso
 g Could you help me with this for a minute, or would tomorrow be better? | or would tomorrow be better | You give a **second choice**. That's real politeness, because it's easy to say no. | मला यात मिनिटभर मदत कराल का, की उद्या चालेल?
 x Please you help me with this bag. | Could you help me with this bag, please? | "Please" alone doesn't make a question. **"Could you"** does, and "please" can go at the end. | मला या बॅगेसाठी मदत कराल का?
 x Would you mind to close the door? | Would you mind closing the door? | After "mind", **"-ing"**. | दार बंद कराल का?
-X Kindly do the needful. | Could you please send me the signed copy by Friday? | Many offices write this, but it leaves people guessing. **Ask for the exact thing**, and say when. | कृपया सही केलेली प्रत शुक्रवारपर्यंत पाठवाल का?
+X Kindly do the needful. | Could you please send me the signed copy by Friday? | Many offices write this, but it leaves people guessing. **Ask for the exact thing**, and say when. | कृपया सही केलेली प्रत शुक्रवारपर्यंत पाठवाल का? | better
 c You don't know the woman beside you on the train. You'd like her to watch your bag. What do you say?
 * Could you watch my bag for a minute? | She's **a stranger**, and it's a favour: "Could you".
 - You'll watch my bag for a minute? | This **tells** her. It doesn't ask.
@@ -37,7 +37,7 @@ g Shall I open the door for you? | for you | "For you" makes the offer **very cl
 g Shall I open the door for you, or can you manage? | or can you manage | "Manage" is जमेल. You offer, but you **let them choose**. | मी तुमच्यासाठी दार उघडू का, की तुम्हाला जमेल?
 x I sit here? | Can I sit here? | A question for permission needs **"Can I"** at the front. | मी इथे बसू का?
 x Shall I borrow your pen? | Can I borrow your pen? | The pen is **for you**, so you're asking: "Can I". | तुझं पेन घेऊ का?
-X Can I help you? You look angry. | Is there anything I can do to help? | "Can I help you?" is what shops say. With an unhappy person, it can even sound **cold**. | मी काही मदत करू शकतो का?
+X Can I help you? You look angry. | Is there anything I can do to help? | "Can I help you?" is what shops say. With an unhappy person, it can even sound **cold**. | मी काही मदत करू शकतो का? | better
 c Your grandmother has two heavy bags, and you want to take one. What do you say?
 * Shall I carry one of those? | It's **for her**, so you offer with "Shall I".
 - May I carry one of those? | This asks for **permission**, as if you wanted the bag.

@@ -21,7 +21,7 @@ g We're late because of the rain and one very slow cow. | and one very slow cow 
 g We're late because of the rain and one very slow cow, so please start without us. | so please start without us | The news, the reason and the request: **nothing else**. | पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला, म्हणून आमच्याशिवाय सुरुवात करा.
 x I returned back on Monday. | I returned on Monday. | "Return" already means **परत येणं**. | मी सोमवारी परत आलो.
 x The reason is because I was ill. | The reason is that I was ill. | "Reason" and "because" say **the same thing**. | कारण म्हणजे मी आजारी होतो.
-X Please be informed that the office is closed. | The office is closed. | They're informed **as soon as** they read it. | ऑफिस बंद आहे.
+X Please be informed that the office is closed. | The office is closed. | They're informed **as soon as** they read it. | ऑफिस बंद आहे. | better
 c You're writing a sign for a broken door. Which one works?
 * Please use the other door. | It's read **in one second**.
 - You are kindly informed to use the other door. | By then, somebody has **pulled the handle off**.
@@ -40,7 +40,7 @@ g We were exhausted by evening, but nobody wanted to go home. | but nobody wante
 g We were exhausted by evening, but nobody wanted to go home, because the jalebis had just arrived. | because the jalebis had just arrived | "Jalebis", and not "food": **the exact thing**. | संध्याकाळपर्यंत आम्ही पार थकलो होतो, पण कोणालाच घरी जायचं नव्हतं, कारण जिलब्या नुकत्याच आल्या होत्या.
 x I was very exhausted. | I was absolutely exhausted. | It's at the top already, so **"absolutely"**. | मी अगदी पार थकलो होतो.
 x The tea is very boiling. | The tea is boiling hot. | "Boiling" is already **as hot as it gets**. | चहा उकळता गरम आहे.
-X She walked very slowly and quietly to the cot. | She tiptoed to the cot. | One **exact action** does the work of five words. | ती चवड्यांवर पाळण्यापाशी गेली.
+X She walked very slowly and quietly to the cot. | She tiptoed to the cot. | One **exact action** does the work of five words. | ती चवड्यांवर पाळण्यापाशी गेली. | better
 c Aaji's favourite vase is in pieces. How does she feel?
 * She's absolutely furious. | Top of the scale: **"absolutely"**.
 - She's very much furious. | "Furious" has **"very"** inside it.

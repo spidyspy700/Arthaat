@@ -260,7 +260,11 @@
      "right": "The more people joined, the louder it got.",
      "why": "It’s understandable, but **“the..., the...”** is shorter and much stronger.",
      "mr": "जसजसे लोक वाढले, तसतसा आवाज वाढला.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

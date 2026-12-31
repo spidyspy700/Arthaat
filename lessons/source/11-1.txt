@@ -21,7 +21,7 @@ g I've just finished a project on small shops. | on small shops | A project **ab
 g I've just finished a project on small shops, which taught me to ask better questions. | which taught me to ask better questions | What you **got from it** matters more than its title. | मी नुकताच छोट्या दुकानांवर एक प्रकल्प पूर्ण केलाय, ज्यातून मी चांगले प्रश्न विचारायला शिकलो.
 x Myself Rohan. | I'm Rohan. | "Myself" can't **do** anything alone: I made it myself. | मी रोहन.
 x I have just finish my degree. | I have just finished my degree. | After "have", **the third form**. | मी नुकतीच पदवी पूर्ण केलीये.
-X My native place is Satara. | I'm originally from Satara. | "Native place" is clear in India. Elsewhere, it sounds **strange**. | माझं मूळ गाव सातारा आहे.
+X My native place is Satara. | I'm originally from Satara. | "Native place" is clear in India. Elsewhere, it sounds **strange**. | माझं मूळ गाव सातारा आहे. | better
 c Which opening helps the panel most?
 * I'm in my final year of commerce. | It says who you are **today**.
 - I was born in Nashik in 2004. | A true start, but **twenty years** too early.
@@ -40,7 +40,7 @@ g I'm hoping to become a teacher in a small town. | in a small town | The place 
 g I'm hoping to become a teacher in a small town, which is why your training course caught my eye. | which is why your training course caught my eye | "Which" stands for **the whole plan**. | मला एका छोट्या गावात शिक्षक व्हायची आशा आहे, म्हणूनच तुमच्या प्रशिक्षणाकडे माझं लक्ष गेलं.
 x My aim is become a nurse. | My aim is to become a nurse. | An aim looks ahead, so **"to"**. | परिचारिका होणं हे माझं ध्येय आहे.
 x I'm hoping for join your team. | I'm hoping to join your team. | "Hope" takes **"to"** before an action. | तुमच्या टीममध्ये यायची मला आशा आहे.
-X I want a job with good scope. | I want a job where I can grow. | "Scope" in this sense is **Indian English**. Say what you mean by it. | मला पुढे जायला वाव असलेली नोकरी हवीये.
+X I want a job with good scope. | I want a job where I can grow. | "Scope" in this sense is **Indian English**. Say what you mean by it. | मला पुढे जायला वाव असलेली नोकरी हवीये. | better
 c They ask, "Where do you see yourself in five years?" What works best?
 * I'd like to lead a small team. | It's a wish with **a shape**.
 - I'd like to be in your chair. | It's funny at home. Here, it's **a risk**.

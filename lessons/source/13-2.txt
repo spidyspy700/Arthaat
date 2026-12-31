@@ -21,7 +21,7 @@ g I could eat a horse after that climb. | after that climb | Now even a stranger
 g I could eat a horse after that climb, so let's not wait for the photographer. | so let's not wait for the photographer | The idiom is the joke, and the rest is **plain English**. | तो डोंगर चढल्यावर माझ्या पोटात कावळे ओरडतायत, म्हणून फोटोग्राफरसाठी थांबायला नको.
 x It costed an arm and a leg. | It cost an arm and a leg. | Cost, cost, **cost**: it never changes. | त्याला भरमसाट पैसे पडले.
 x She spilled the bean. | She spilled the beans. | An idiom is frozen: it's always **"the beans"**. | तिने गुपित फोडलं.
-X It's raining cats and dogs. | It's pouring. | It's in every textbook, and in almost **nobody's mouth**. | धो धो पाऊस पडतोय.
+X It's raining cats and dogs. | It's pouring. | It's in every textbook, and in almost **nobody's mouth**. | धो धो पाऊस पडतोय. | better
 hd Three pictures that you'll meet in serials.
 hr It's not my cup of tea. | "I don't much like it." It can be about films, or people. | मला ते फारसं आवडत नाही.
 hr Let's call it a day. | "Let's stop working now." | आजच्यापुरतं पुरे करू.

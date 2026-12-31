@@ -22,7 +22,7 @@ g Sales rose from forty to sixty a day. | a day | दिवसाला is **"a 
 g Sales rose from forty to sixty a day after we moved the stall. | after we moved the stall | Now the number has **a reason**. | आम्ही टपरी हलवल्यानंतर विक्री दिवसाला चाळीसवरून साठवर गेली.
 x The rent has rose. | The rent has risen. | Rise, rose, **risen**. | भाडं वाढलंय.
 x Sales fell with ten per cent. | Sales fell by ten per cent. | The size of a change takes **"by"**. | विक्री दहा टक्क्यांनी कमी झाली.
-X The petrol price has been increased. | The petrol price has gone up. | It's correct, but it hides somebody. In a chat, prices simply **go up**. | पेट्रोलची किंमत वाढलीये.
+X The petrol price has been increased. | The petrol price has gone up. | It's correct, but it hides somebody. In a chat, prices simply **go up**. | पेट्रोलची किंमत वाढलीये. | better
 c A ticket was a hundred rupees. Now it's a hundred and thirty. What happened?
 * It went up by thirty. | **The size** of the change is thirty.
 - It went up to thirty. | Then it would be **cheaper** than before!

@@ -22,7 +22,7 @@ g Have you had a chance to read the form I sent on Monday? | I sent on Monday | 
 g Have you had a chance to read the form I sent on Monday, or shall I send it again? | or shall I send it again | Now they can say "yes, please" and **lose nothing**. | मी सोमवारी पाठवलेला फॉर्म वाचायला तुम्हाला जमलं का, की परत पाठवू?
 x Please remember me to buy milk. | Please remind me to buy milk. | Someone else does it for you: **remind**. | मला दूध आणायची आठवण कर.
 x I am reminding him since Monday. | I've been reminding him since Monday. | From lesson 8: it started then, and it's **still going on**. | मी त्याला सोमवारपासून आठवण करून देतेय.
-X Gentle reminder! Form pending! | Just checking: is there anything you need from me for the form? | "Gentle" doesn't make it gentle. **An offer** does. | फॉर्मसाठी तुम्हाला माझ्याकडून काही हवंय का?
+X Gentle reminder! Form pending! | Just checking: is there anything you need from me for the form? | "Gentle" doesn't make it gentle. **An offer** does. | फॉर्मसाठी तुम्हाला माझ्याकडून काही हवंय का? | better
 c Rohan borrowed your book in May. You'd like to know about it. What do you say?
 * Have you had a chance to finish it? | He can say "not yet" without **feeling bad**.
 - Why haven't you given it back yet? | It's **a charge**, not a question.
@@ -41,7 +41,7 @@ g I do need them by Friday, because the post is slow this month. | because the p
 g I do need them by Friday, because the post is slow this month, so please ring me if there's a problem. | so please ring me if there's a problem | Firm, and still **on their side**. | मला त्या शुक्रवारपर्यंत खरंच हव्यात, कारण या महिन्यात पोस्ट हळू आहे, म्हणून काही अडचण असेल तर मला फोन करा.
 x She do need some rest. | She does need some rest. | With she, he and it: **"does"**. | तिला खरंच विश्रांती हवीये.
 x He did told me about it. | He did tell me about it. | "Did" carries the past, so **"tell"**. | त्याने मला खरंच सांगितलं होतं.
-X As I've told you three times already, it's urgent. | I know you're busy, but I do need it today. | Counting makes them **defend themselves**, and not print your cards. | मला माहितीये तुम्ही कामात आहात, पण मला ते आज खरंच हवंय.
+X As I've told you three times already, it's urgent. | I know you're busy, but I do need it today. | Counting makes them **defend themselves**, and not print your cards. | मला माहितीये तुम्ही कामात आहात, पण मला ते आज खरंच हवंय. | better
 c It's your third reminder, and the hall must be paid for today. Which line works?
 * I do need the money today, please. | Firm, clear and **not one insult**.
 - You always do this to me, Sagar. | Now you're talking about **Sagar**, and not about the hall.

@@ -130,7 +130,11 @@
      "right": "Something happened to me on the train.",
      "why": "Promise a joke, and they’ll fold their arms. Promise **a story**, and they’ll lean in.",
      "mr": "ट्रेनमध्ये माझ्यासोबत एक गोष्ट घडली.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -294,7 +298,11 @@
      "right": "I’m sorry. That came out wrong.",
      "why": "If it hurt, it wasn’t a joke for them. **An apology** saves the evening.",
      "mr": "माफ कर. मला तसं म्हणायचं नव्हतं.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

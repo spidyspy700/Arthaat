@@ -88,7 +88,11 @@
      "right": "The meeting has been brought forward to Monday.",
      "why": "“Prepone” is clear in India, but **not everywhere**. To the rest of the world, say “bring forward” or “move up”.",
      "mr": "मीटिंग आधी सोमवारी घेतली आहे.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

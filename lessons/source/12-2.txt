@@ -22,7 +22,7 @@ g I'd love to, but I can't this week, because my parents are here. | because my 
 g I'd love to, but I can't this week, because my parents are here, so how about next Friday? | so how about next Friday | A new day proves that you **meant** the first part. | मला आवडलं असतं, पण या आठवड्यात जमणार नाही, कारण माझे आई-बाबा आलेत, तर पुढच्या शुक्रवारी चालेल का?
 x I will not able to come. | I won't be able to come. | "Able" needs its **"be"**. | मला यायला जमणार नाही.
 x I'd love helping, but I'm working. | I'd love to help, but I'm working. | After "I'd love", it's **"to help"**. | मला मदत करायला आवडलं असतं, पण मी कामात आहे.
-X I'll try my best to come. | I'm sorry, I can't come. | If you already know, say so. "Try" means that they'll **keep a chair** for you. | माफ कर, मला यायला जमणार नाही.
+X I'll try my best to come. | I'm sorry, I can't come. | If you already know, say so. "Try" means that they'll **keep a chair** for you. | माफ कर, मला यायला जमणार नाही. | better
 c A friend asks you to a play on the night of your exam. What do you say?
 * I'd love to, but I've got an exam. | It's warm, and it's **a clear no**.
 - I'll see, but I may not possibly come. | He'll **buy the ticket**, and then wonder.
@@ -41,7 +41,7 @@ g The trip has been cancelled because of the rain. | because of the rain | The r
 g The trip has been cancelled because of the rain, but you'll have your money back by Monday. | but you'll have your money back by Monday | Now they can **stop worrying**. | पावसामुळे सहल रद्द झालीये, पण तुम्हाला सोमवारपर्यंत पैसे परत मिळतील.
 x The show got cancel. | The show has been cancelled. | From lesson 30: **"been"**, and the third form. | कार्यक्रम रद्द झालाय.
 x I'm afraid to say you're not selected. | I'm afraid you haven't been selected. | "Afraid to say" means that you're **scared** of saying it. | सांगायला वाईट वाटतं, पण तुमची निवड झालेली नाही.
-X Mistakes were made with your bill. | I made a mistake with your bill. | Everyone can see **who's hiding**. | तुमच्या बिलात माझ्याकडून चूक झाली.
+X Mistakes were made with your bill. | I made a mistake with your bill. | Everyone can see **who's hiding**. | तुमच्या बिलात माझ्याकडून चूक झाली. | better
 c You've broken your aunt's favourite cup. How do you tell her?
 * I'm so sorry. I've broken your cup. | It was you, so it begins with **"I"**.
 - I'm afraid your favourite cup has been broken. | By whom? She'll **ask**.

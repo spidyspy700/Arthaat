@@ -127,14 +127,22 @@
      "wrong": "I want a letter from you.",
      "right": "I’d like to ask you for a letter.",
      "why": "“I want” sounds like **an order**.",
-     "mr": "मला तुमच्याकडून एक पत्र हवं होतं."
+     "mr": "मला तुमच्याकडून एक पत्र हवं होतं.",
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     },
     {
      "wrong": "Kindly do the needful.",
      "right": "Could you please sign the form?",
      "why": "It never says **what** is needed, and outside India, few people know it.",
      "mr": "कृपया फॉर्मवर सही कराल का?",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

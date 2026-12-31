@@ -161,7 +161,8 @@ def lesson(s):
             elif k == 'g':
                 here['grow'].append({'en': g[0], 'add': g[1], 'note': g[2], 'mr': g[3]})
             elif k in ('x', 'X'):
-                here['avoid'].append({'wrong': g[0], 'right': g[1], 'why': g[2], 'mr': g[3], **({'fluent': True} if k == 'X' else {})})
+                here['avoid'].append({'wrong': g[0], 'right': g[1], 'why': g[2], 'mr': g[3], **({'fluent': True} if k == 'X' else {}),
+                                      **({'labels': ['Could be better', 'Better']} if g[4:] == ['better'] else {})})  # correct English, only weaker
             elif k == 'hd':
                 here['heard'] = {'lead': g[0], 'rows': []}
             elif k == 'hr':

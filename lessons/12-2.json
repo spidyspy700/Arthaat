@@ -124,7 +124,11 @@
      "right": "I’m sorry, I can’t come.",
      "why": "If you already know, say so. “Try” means that they’ll **keep a chair** for you.",
      "mr": "माफ कर, मला यायला जमणार नाही.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -327,7 +331,11 @@
      "right": "I made a mistake with your bill.",
      "why": "Everyone can see **who’s hiding**.",
      "mr": "तुमच्या बिलात माझ्याकडून चूक झाली.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

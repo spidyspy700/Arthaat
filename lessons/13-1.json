@@ -477,7 +477,11 @@
      "right": "I’ve got your email. I’ll reply tomorrow.",
      "why": "It sounds **bare** to a stranger, and outside India, “revert” doesn’t mean “reply”.",
      "mr": "तुमचा ईमेल मिळाला. मी उद्या उत्तर देते.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

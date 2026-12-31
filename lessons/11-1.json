@@ -119,7 +119,11 @@
      "right": "I’m originally from Satara.",
      "why": "“Native place” is clear in India. Elsewhere, it sounds **strange**.",
      "mr": "माझं मूळ गाव सातारा आहे.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -276,7 +280,11 @@
      "right": "I want a job where I can grow.",
      "why": "“Scope” in this sense is **Indian English**. Say what you mean by it.",
      "mr": "मला पुढे जायला वाव असलेली नोकरी हवीये.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

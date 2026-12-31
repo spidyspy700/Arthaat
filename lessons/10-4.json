@@ -316,7 +316,11 @@
      "right": "I’d like to join your design team.",
      "why": "“Esteemed” fits every office in the world, so it says **nothing** about this one.",
      "mr": "मला तुमच्या डिझाइन टीममध्ये यायला आवडेल.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

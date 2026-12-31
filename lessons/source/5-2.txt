@@ -36,7 +36,7 @@ g The earlier we start, the better. | we start | "We start" goes **after "earlie
 g The earlier we start, the better, because the morning train is far less crowded than the evening one. | because the morning train is far less crowded than the evening one | "Far less" is **फारच कमी**. "One" saves you from saying "train" twice. | आपण जितकं लवकर निघू, तितकं बरं, कारण सकाळची ट्रेन संध्याकाळच्या ट्रेनपेक्षा फारच कमी गर्दीची असते.
 x More you practise, better you become. | The more you practise, the better you become. | Both halves need **"the"**. | जितका सराव, तितकी प्रगती.
 x The more you wait, the more it gets hard. | The longer you wait, the harder it gets. | Put **the whole comparing word first**: "the harder it gets". For time, it's "longer". | जितका उशीर करशील, तितकं ते अवघड होईल.
-X As more people joined, the noise was more. | The more people joined, the louder it got. | It's understandable, but **"the..., the..."** is shorter and much stronger. | जसजसे लोक वाढले, तसतसा आवाज वाढला.
+X As more people joined, the noise was more. | The more people joined, the louder it got. | It's understandable, but **"the..., the..."** is shorter and much stronger. | जसजसे लोक वाढले, तसतसा आवाज वाढला. | better
 c Your guest asks how much chilli you'd like in the curry. You love it hot. What do you say?
 * The hotter, the better. | जितकं तिखट, तितकं बरं.
 - The hot, the better. | Both words must **compare**: "hotter".

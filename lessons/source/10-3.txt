@@ -22,7 +22,7 @@ g Living at home has one big advantage for a student. | for a student | An advan
 g Living at home has one big advantage for a student: somebody else does the worrying. | : somebody else does the worrying | From lesson 41: **the colon** opens the door to the answer. | विद्यार्थ्यासाठी घरी राहण्याचा एक मोठा फायदा आहे: काळजी दुसरं कोणीतरी करतं.
 x Stay at home has many advantages. | Staying at home has many advantages. | As a subject, it's **"staying"**. | घरी राहण्याचे बरेच फायदे आहेत.
 x One of the reason is the food. | One of the reasons is the food. | One **of many**, so "reasons". | एक कारण म्हणजे जेवण.
-X Nowadays people are giving more importance to health. | Nowadays, health matters more to people. | It's correct, but **heavy**. Let one strong word do the work. | हल्ली लोकांना आरोग्य जास्त महत्त्वाचं वाटतं.
+X Nowadays people are giving more importance to health. | Nowadays, health matters more to people. | It's correct, but **heavy**. Let one strong word do the work. | हल्ली लोकांना आरोग्य जास्त महत्त्वाचं वाटतं. | better
 c You're writing a paragraph about cycling to work. Which sentence goes first?
 * Cycling to work saves me an hour. | It makes **the point**.
 - I bought a red cycle last June. | That's a detail. It can come **later**.

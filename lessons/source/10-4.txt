@@ -44,7 +44,7 @@ g What draws me here is your work with schools in small towns. | in small towns 
 g What draws me here is your work with schools in small towns, because I went to one myself. | because I went to one myself | "One" is **a school** in a small town. | छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय, कारण मी स्वतः तशाच एका शाळेत शिकलो.
 x I am interested to join your team. | I am interested in joining your team. | After "in", it's **"joining"**. | मला तुमच्या टीममध्ये यायला आवडेल.
 x I applied in many companies. | I applied to many companies. | You apply **to** a company, **for** a job. | मी बऱ्याच कंपन्यांमध्ये अर्ज केला.
-X I wish to join your esteemed organisation. | I'd like to join your design team. | "Esteemed" fits every office in the world, so it says **nothing** about this one. | मला तुमच्या डिझाइन टीममध्ये यायला आवडेल.
+X I wish to join your esteemed organisation. | I'd like to join your design team. | "Esteemed" fits every office in the world, so it says **nothing** about this one. | मला तुमच्या डिझाइन टीममध्ये यायला आवडेल. | better
 c Which line could never be sent to another company?
 * I've used your bus app for years. | It's about **them**, and it's about you.
 - I've always admired your fine work. | It would fit **anyone**.

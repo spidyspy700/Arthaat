@@ -111,7 +111,11 @@
      "right": "It’s pouring.",
      "why": "It’s in every textbook, and in almost **nobody’s mouth**.",
      "mr": "धो धो पाऊस पडतोय.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

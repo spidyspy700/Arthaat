@@ -123,7 +123,11 @@
      "right": "Nowadays, health matters more to people.",
      "why": "It’s correct, but **heavy**. Let one strong word do the work.",
      "mr": "हल्ली लोकांना आरोग्य जास्त महत्त्वाचं वाटतं.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

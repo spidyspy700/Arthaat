@@ -290,7 +290,11 @@
      "right": "I don’t think I’ve explained it well.",
      "why": "Blame **your words**, and they’ll listen again.",
      "mr": "मला वाटतं, मी नीट समजावून सांगितलं नाही.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

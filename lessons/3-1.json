@@ -92,7 +92,11 @@
      "right": "Could you please send me the signed copy by Friday?",
      "why": "Many offices write this, but it leaves people guessing. **Ask for the exact thing**, and say when.",
      "mr": "कृपया सही केलेली प्रत शुक्रवारपर्यंत पाठवाल का?",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -309,7 +313,11 @@
      "right": "Is there anything I can do to help?",
      "why": "“Can I help you?” is what shops say. With an unhappy person, it can even sound **cold**.",
      "mr": "मी काही मदत करू शकतो का?",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

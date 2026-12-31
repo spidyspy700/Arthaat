@@ -124,7 +124,11 @@
      "right": "Just checking: is there anything you need from me for the form?",
      "why": "“Gentle” doesn’t make it gentle. **An offer** does.",
      "mr": "फॉर्मसाठी तुम्हाला माझ्याकडून काही हवंय का?",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -280,7 +284,11 @@
      "right": "I know you’re busy, but I do need it today.",
      "why": "Counting makes them **defend themselves**, and not print your cards.",
      "mr": "मला माहितीये तुम्ही कामात आहात, पण मला ते आज खरंच हवंय.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

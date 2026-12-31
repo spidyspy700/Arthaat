@@ -118,7 +118,11 @@
      "right": "The office is closed.",
      "why": "They’re informed **as soon as** they read it.",
      "mr": "ऑफिस बंद आहे.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -281,7 +285,11 @@
      "right": "She tiptoed to the cot.",
      "why": "One **exact action** does the work of five words.",
      "mr": "ती चवड्यांवर पाळण्यापाशी गेली.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

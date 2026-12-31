@@ -68,7 +68,7 @@ g Do you want some tea before we go? | before we go | The end is always there. O
 g Do you want some tea before we go, or did you have some on the train? | or did you have some on the train | In the middle, "did you" stays, but it sounds like **"didja"**. | निघायच्या आधी तुला थोडा चहा हवाय का, की ट्रेनमध्ये घेतलास?
 x Want you some tea? | Do you want some tea? | You may drop **"Do you"**, but you can't turn the words round. | तुला थोडा चहा हवाय का?
 x Got you a minute? | Have you got a minute? | Drop the front, and it's **"Got a minute?"** | तुला एक मिनिट वेळ आहे का?
-X Got your mail. Will revert. | I've got your email. I'll reply tomorrow. | It sounds **bare** to a stranger, and outside India, "revert" doesn't mean "reply". | तुमचा ईमेल मिळाला. मी उद्या उत्तर देते.
+X Got your mail. Will revert. | I've got your email. I'll reply tomorrow. | It sounds **bare** to a stranger, and outside India, "revert" doesn't mean "reply". | तुमचा ईमेल मिळाला. मी उद्या उत्तर देते. | better
 hd The front is missing. Can you put it back?
 hr You ready? | "Are you ready?" | झालं का तुझं?
 hr Sounds good. | "That sounds good." | चालेल, छान.

@@ -22,7 +22,7 @@ g He packed a tent, a stove and his mother, who had packed a fridge. | who had p
 g He packed a tent, a stove and his mother, who had packed a fridge and two neighbours. | and two neighbours | Each new thing is **stranger** than the last. Now stop. | त्याने तंबू, स्टोव्ह आणि आई सोबत घेतली, आणि आईने फ्रिज आणि दोन शेजारी सोबत घेतले होते.
 x She can sing, dance and burning toast. | She can sing, dance and burn toast. | From lesson 39: the surprise must **match** the others, or people hear a mistake and miss the joke. | तिला गाता येतं, नाचता येतं आणि टोस्ट जाळता येतो.
 x It was so funny story. | It was such a funny story. | Before a thing, it's **"such a"**. | ती इतकी मजेशीर गोष्ट होती.
-X This is so funny, you'll die laughing! | Something happened to me on the train. | Promise a joke, and they'll fold their arms. Promise **a story**, and they'll lean in. | ट्रेनमध्ये माझ्यासोबत एक गोष्ट घडली.
+X This is so funny, you'll die laughing! | Something happened to me on the train. | Promise a joke, and they'll fold their arms. Promise **a story**, and they'll lean in. | ट्रेनमध्ये माझ्यासोबत एक गोष्ट घडली. | better
 c Omkar had a bad day. Which order gets the laugh?
 * He lost his pen, his phone and his car. | How do you lose **a car**?
 - He lost his car, his phone and his pen. | After the car, nobody cares about **the pen**.
@@ -41,7 +41,7 @@ g The cake was slightly on fire when the guests arrived. | when the guests arriv
 g The cake was slightly on fire when the guests arrived, so we sang a little faster. | so we sang a little faster | A calm answer to a big problem: **the second laugh**. | पाहुणे आले, तेव्हा केक जरासा पेटला होता, म्हणून आम्ही जरा भरभर गाणं म्हटलं.
 x I don't know to cook. | I don't know how to cook. | "Know" needs **"how to"**. | मला स्वयंपाक येत नाही.
 x They made fun on my hat. | They made fun of my hat. | You make fun **"of"** something. | त्यांनी माझ्या टोपीची चेष्टा केली.
-X I was just joking! Why are you so serious? | I'm sorry. That came out wrong. | If it hurt, it wasn't a joke for them. **An apology** saves the evening. | माफ कर. मला तसं म्हणायचं नव्हतं.
+X I was just joking! Why are you so serious? | I'm sorry. That came out wrong. | If it hurt, it wasn't a joke for them. **An apology** saves the evening. | माफ कर. मला तसं म्हणायचं नव्हतं. | better
 c You left the tap on, and the kitchen is a lake. Which line is the funny one?
 * The kitchen is slightly wet. | A lake, in **a small voice**.
 - The kitchen is completely flooded. | It's true, and it needs **a mop**.

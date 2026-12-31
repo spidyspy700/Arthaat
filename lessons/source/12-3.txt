@@ -40,7 +40,7 @@ g I don't think it's a good idea to start at five. | to start at five | It's **o
 g I don't think it's a good idea to start at five, when half the guests are still at work. | when half the guests are still at work | A picture does **the arguing** for you. | मला वाटतं, पाचला सुरुवात करणं ही चांगली कल्पना नाही, तेव्हा अर्धे पाहुणे अजून कामावर असतात.
 x I don't think so he'll come. | I don't think he'll come. | "So" already means **तसं**. | मला वाटतं, तो येणार नाही.
 x It might be not enough. | It might not be enough. | "Not" goes **right after "might"**. | ते कदाचित पुरणार नाही.
-X I think you're not understanding. | I don't think I've explained it well. | Blame **your words**, and they'll listen again. | मला वाटतं, मी नीट समजावून सांगितलं नाही.
+X I think you're not understanding. | I don't think I've explained it well. | Blame **your words**, and they'll listen again. | मला वाटतं, मी नीट समजावून सांगितलं नाही. | better
 c The curry has too much salt, and your friend is proud of it. What do you say?
 * It might be a bit salty. | He'll **hear it**, and he'll cook again.
 - It is really much too salty. | True, but now he's **ordering pizza**.

@@ -16,7 +16,7 @@ g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch. | and I'm m
 g I'm going to Mumbai tomorrow, and I'm meeting my cousin for lunch before my interview at three. | before my interview at three | The exact time comes **last**, as in lesson 1. | मी उद्या मुंबईला जातोय, आणि तीनच्या इंटरव्ह्यूच्या आधी बहिणीला जेवायला भेटतोय.
 x I will going to Pune on Friday. | I'm going to Pune on Friday. | "Will" and "going" are **two different ways**. Don't mix them. | मी शुक्रवारी पुण्याला जातोय.
 x What do you do tonight? | What are you doing tonight? | You're asking about **a plan**, so "are you doing". | आज रात्री काय करतोयस?
-X I will be going to a wedding tomorrow, so I can't come. | I'm going to a wedding tomorrow, so I can't come. | It isn't wrong, but it's **longer than it needs to be**. "I'm going" is clear and natural. | मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही.
+X I will be going to a wedding tomorrow, so I can't come. | I'm going to a wedding tomorrow, so I can't come. | It isn't wrong, but it's **longer than it needs to be**. "I'm going" is clear and natural. | मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही. | better
 c Your friend asks about Saturday. You've already bought the tickets for a play. What do you say?
 * I'm seeing a play on Saturday. | The tickets are bought, so it's **arranged**.
 - I see a play on Saturday. | The short form is for **habits and timetables**.

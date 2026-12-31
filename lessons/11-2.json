@@ -120,7 +120,11 @@
      "right": "I sometimes spend too long on small things.",
      "why": "The word is worn out. Say **what really happens**.",
      "mr": "मी कधीकधी छोट्या गोष्टींवर खूप वेळ घालवतो.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -292,7 +296,11 @@
      "right": "I’ll do my best.",
      "why": "“Level best” is old-fashioned now. A **plain promise** is stronger.",
      "mr": "मी माझ्या परीने पूर्ण प्रयत्न करेन.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

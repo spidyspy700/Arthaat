@@ -48,3 +48,5 @@ three `way` (Marathi, plain, question, `polished` or `witty`) with `wp`, `ww` (l
 - The first question of a story is never harder than the story. The last two test questions, and one or more in revision, come from earlier lessons ("From lesson 18: ...", counted 1 to 60).
 - Every opening scene is used. A new lesson needs a new drawing in `js/scenes.js`.
 - Style (from Codex's pilots, 2027-01-01): short, situation-first leads; brief reasons; a `+ speak` in every lesson: a plain answer, a fuller one that uses the lesson's grammar, and why the second works.
+
+**Compare (`x`, `X`)** is read in this order: Marathi, the weaker sentence, its reason, the right sentence. So the reason speaks about the sentence above it and leads to the one below. If the first sentence is correct English and only heavy, stiff or unkind, end the line with `| better`: the page then says "Could be better", not "Wrong".

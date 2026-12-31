@@ -118,7 +118,11 @@
      "right": "The petrol price has gone up.",
      "why": "It’s correct, but it hides somebody. In a chat, prices simply **go up**.",
      "mr": "पेट्रोलची किंमत वाढलीये.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

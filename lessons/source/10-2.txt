@@ -24,8 +24,8 @@ k Small favour: Could you? Big favour: I was wondering if you could. | जेव
 g I was wondering if you could write me a letter by 20 June. | by 20 June | From lesson 43: **"by"** for a last date. | तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?
 g I was wondering if you could write me a letter by 20 June for the course I'm applying for. | for the course I'm applying for | "Apply" keeps its partner, **"for"**, even at the end. | मी अर्ज करतोय त्या कोर्ससाठी तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?
 x I was wondering if could you help me. | I was wondering if you could help me. | After "if", **the plain order**. | तुम्ही मला मदत कराल का?
-x I want a letter from you. | I'd like to ask you for a letter. | "I want" sounds like **an order**. | मला तुमच्याकडून एक पत्र हवं होतं.
-X Kindly do the needful. | Could you please sign the form? | It never says **what** is needed, and outside India, few people know it. | कृपया फॉर्मवर सही कराल का?
+x I want a letter from you. | I'd like to ask you for a letter. | "I want" sounds like **an order**. | मला तुमच्याकडून एक पत्र हवं होतं. | better
+X Kindly do the needful. | Could you please sign the form? | It never says **what** is needed, and outside India, few people know it. | कृपया फॉर्मवर सही कराल का? | better
 c You'd like your manager to read forty pages this weekend. How do you ask?
 * I was wondering if you could help. | Forty pages is **a big favour**.
 - Please read this over the weekend. | It's polite, but there's **no room for a no**.

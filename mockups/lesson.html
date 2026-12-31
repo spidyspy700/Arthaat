@@ -97,14 +97,14 @@ function examples(rows) {
   return list;
 }
 
+// The Marathi thought, then each English sentence with its verdict and its reason right under it.
 function mistakes(rows) {
   const list = el('ul', 'avoid');
   for (const m of rows) {
-    const li = el('li'), [no, yes] = m.labels ?? ['Wrong', 'Right'];
-    if (m.fluent) li.append(el('p', 'avoid__tag', 'Even fluent speakers do this'));
-    const wrong = el('p', 'avoid__line avoid__line--no'), right = el('p', 'avoid__line avoid__line--yes');
-    wrong.append(el('b', '', no), el('span', '', m.wrong)); right.append(el('b', '', yes), el('span', '', m.right));
-    li.append(wrong, right, el('p', 'avoid__why', m.why), inMr('p', '', m.mr));
+    const li = el('li'), [no, yes] = m.labels ?? ['Wrong', 'Right'], why = el('p', 'avoid__why avoid__why--no');
+    why.append(el('b', '', `${m.labels ? '' : '✗ '}${no}. `), m.fluent ? 'Even fluent speakers say this. ' : '', ...el('span', '', m.why).childNodes);
+    const good = el('p', 'avoid__why avoid__why--yes'); good.append(el('b', '', `✓ ${yes}`));
+    li.append(inMr('p', 'avoid__mr', m.mr), el('p', 'avoid__line avoid__line--no', m.wrong), why, el('p', 'avoid__line', m.right), good);
     list.append(li);
   }
   return list;

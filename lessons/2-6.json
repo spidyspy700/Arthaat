@@ -93,7 +93,11 @@
      "right": "I’m going to a wedding tomorrow, so I can’t come.",
      "why": "It isn’t wrong, but it’s **longer than it needs to be**. “I’m going” is clear and natural.",
      "mr": "मी उद्या लग्नाला जातोय, त्यामुळे येऊ शकणार नाही.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
