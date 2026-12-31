@@ -1,6 +1,6 @@
 # Chapter 1 test (outline)
 
-← [Lesson plan](2026-12-31-lesson-plan.md) · **Status:** waiting for the user's yes. Nothing is built yet.
+← [Lesson plan](2026-12-31-lesson-plan.md) · **Status:** waiting for the user's yes (Part 3 added 2026-12-31, after the user said three ways belong after a set of lessons). Nothing is built yet.
 
 **What it's for:** to show learners which steps they can use without help, and which are worth another look. Not a mark or a level.
 **The small world:** Rohan, Aisha and their friends are planning a weekend in Alibag.
@@ -46,7 +46,24 @@ things politely.
 **Checklist:** it opens with the plan · "it" for the time it takes · "there's" or "there are" for something new · "already" right after "have" · two polite questions in the plain order ·
 the friend knows what to do, and by when.
 
-## Part 3. What to do next (about 3 minutes)
+## Part 3. One thought, three ways (about 5 minutes)
+**What it's for:** to show how far this chapter's grammar already goes: the same thought, said plainly, with polish, and with wit. Not scored. Learners choose which line fits; writing their own comes in later chapters.
+**Labels:** साधं (Plain), सफाईदार (Polished), मिश्किल (Witty). Not "Correct", because all three are correct.
+**How each one works:** 1. Read the Marathi and say it in English. 2. See the plain line, then the other two. 3. Match those two to two situations. 4. Read the reason in Marathi.
+
+| | 1. Word order | 2. "It" and "there" | 3. Questions |
+|---|---|---|---|
+| Marathi | तो नेहमी उशिरा येतो. | हॉटेलमधून समुद्र दिसत नाही. | जेवण कधी येईल? |
+| Plain | He always comes late. | You can't see the sea from the hotel. | When will the food come? |
+| Polished | He's rarely on time. | It's a nice hotel, but there's no sea view. | Could you tell me when the food will be ready? |
+| Witty | He's never late. The rest of us are just early. | There's a lovely sea view. It's on the calendar at reception. | Could you tell me whether we ordered lunch or dinner? |
+| Polished fits when | a colleague asks whether to wait for him | you're writing an honest review | you're asking the waiter |
+| Witty fits when | he walks in, and he's a close friend | you're writing to your friends' group | you're talking to the friends at your table |
+| Reason in Marathi | “always” क्रियेच्या आधी येतो. पण “is” असेल, तर असा शब्द “is” च्या नंतर येतो: “He’s rarely”, “He’s never”. | नवीन गोष्ट सांगताना “there’s”, आणि मग त्याच गोष्टीबद्दल “it”. गंमत त्या दुसऱ्या वाक्यात आहे. | “could you” नेच प्रश्न विचारलेला असतो. म्हणून पुढे साधा क्रम येतो: “when the food will be ready”, “whether we ordered”. |
+
+**Closing line:** Tease a close friend, not a stranger. विनोद जवळच्या माणसाशी करा, अनोळखी माणसाशी नको.
+
+## Part 4. What to do next (about 3 minutes)
 - **All nine steps, listed:** each one is either "You can use this" or "Worth another look", with a link straight to that step.
 - **Ten or more right:** "You're ready for the next chapter, Tenses." **Fewer:** "Look at these steps first", with the links. Nothing is locked either way.
 - **Missed questions** come back in tomorrow's revision, as they do now.
