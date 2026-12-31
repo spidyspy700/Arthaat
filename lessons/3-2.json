@@ -1,12 +1,13 @@
 {
  "id": "3-2",
  "chapter": 3,
+ "compareFirst": true,
  "title": "Advice, rules and “don’t have to”",
  "titleMr": "हवं, लागेल आणि गरज नाही",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "clinic",
-  "lead": "घ्यायला हवी, भरावा लागेल, गरज नाही: Marathi says these with three different endings. English says them with three small words. If you mix them up, advice can sound like an order.",
+  "lead": "At the clinic, the doctor says that you’re fine. One visit was enough. How would the doctor say it?",
   "hook": {
    "mr": "उद्या यायची गरज नाही.",
    "options": [
@@ -181,8 +182,7 @@
    ],
    "model": {
     "mr": "तू विश्रांती घ्यायला हवीस.",
-    "en": "You should rest.",
-    "notice": "It’s **advice**. The person can still say no."
+    "en": "You should rest."
    },
    "understand": {
     "loom": {
@@ -213,12 +213,12 @@
      ],
      "pick": 1
     },
-    "mr": "“घ्यायला हवी” म्हणजे **माझ्या मते हे चांगलं आहे**, पण निर्णय तुझा आहे. इंग्रजीत त्यासाठी “should”. त्याच्या नंतर क्रिया **साध्या रूपात** येते: should rest, “should to rest” नाही.",
+    "mr": "“घ्यायला हवी” म्हणजे **माझ्या मते हे चांगलं आहे**, पण निर्णय तुझा आहे. इंग्रजीत “should” हेच सांगतं.",
     "en": "Use **“should”** for advice and for what you think is right. After it comes the **short form**, with no “to”. To sound softer, begin with “I think” or “Maybe”."
    },
    "takeaway": [
-    "घ्यायला हवी? Should rest.",
-    "सल्ला? “should”, आणि मग साधी क्रिया."
+    "Advice? “Should”, and then the short form: should rest.",
+    "सल्ला? “should”, आणि मग साधं रूप: should rest."
    ]
   },
   {
@@ -339,8 +339,7 @@
    ],
    "model": {
     "mr": "आपल्याला आज फॉर्म भरावा लागेल.",
-    "en": "We’ll have to fill in the form today.",
-    "notice": "लागेल: somebody else made the rule, so **there’s no choice**."
+    "en": "We’ll have to fill in the form today."
    },
    "understand": {
     "loom": {
@@ -383,12 +382,12 @@
      ],
      "pick": 1
     },
-    "mr": "“भरायला हवा” हा सल्ला आहे, पण **“भरावा लागेल” म्हणजे पर्याय नाही**. इंग्रजीत त्यासाठी “have to”. पुढची गोष्ट असेल तर “will have to”, आणि मागची असेल तर **“had to”**: भरावा लागला.",
+    "mr": "“भरायला हवा” हा सल्ला आहे, पण **“भरावा लागेल” म्हणजे पर्याय नाही**. इथे नियम किंवा परिस्थिती ठरवते, आपण नाही.",
     "en": "Use **“have to”** when the situation or a rule decides. “Must” is as strong, but it usually sounds like a notice, or like the speaker’s own order: You must wear a helmet. The past of both is **“had to”**."
    },
    "takeaway": [
-    "लागेल? “Will have to”. लागलं? “Had to”.",
-    "लागेल: will have to. लागलं: had to."
+    "No choice? “Have to”. Later: “will have to”. Past: “had to”.",
+    "पर्याय नाही? “have to”. पुढची गोष्ट: “will have to”. मागची: “had to”."
    ]
   },
   {
@@ -508,8 +507,7 @@
    ],
    "model": {
     "mr": "तुला पैसे द्यायची गरज नाही.",
-    "en": "You don’t have to pay.",
-    "notice": "गरज नाही: it isn’t needed, but you **may** if you like."
+    "en": "You don’t have to pay."
    },
    "understand": {
     "loom": {
@@ -545,12 +543,12 @@
      ],
      "pick": 1
     },
-    "mr": "“गरज नाही” आणि “करू नकोस” यांत खूप फरक आहे: **गरज नाही म्हणजे “don’t have to”**, आणि **अजिबात करू नकोस म्हणजे “mustn’t”**. “Must” आणि “have to” जवळचे आहेत, पण “not” लागलं की ते **एकदम वेगळे** होतात.",
+    "mr": "“गरज नाही” म्हणजे **तुम्ही ठरवा**, आणि “करू नकोस” म्हणजे **मनाई**. “Must” आणि “have to” यांचे अर्थ जवळचे आहेत. पण “not” लागलं, की ते एकदम वेगळे होतात.",
     "en": "**“Don’t have to”** gives freedom: You don’t have to dress up. **“Mustn’t”** takes it away: You mustn’t touch that wire. “You needn’t come” is another way to say that there’s no need."
    },
    "takeaway": [
-    "गरज नाही: “don’t have to”. करूच नको: “mustn’t”.",
-    "गरज नाही: don’t have to. मनाई: mustn’t."
+    "No need? “Don’t have to”. Not allowed? “Mustn’t”.",
+    "गरज नाही? “don’t have to”. मनाई? “mustn’t”."
    ]
   }
  ],

@@ -1,16 +1,17 @@
 {
  "id": "3-3",
  "chapter": 3,
+ "compareFirst": true,
  "title": "How sure are you?",
  "titleMr": "किती खात्री आहे?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "downpour",
-  "lead": "ती ट्रेनमध्ये असेल. That one word, असेल, can be a guess or something you’re almost sure of. In English, you choose a different word for each, so your listener knows how much to believe you.",
+  "lead": "You’re at a friend’s door in the rain, and nobody has heard the bell. But look, the lights are on! What would you tell the person beside you?",
   "hook": {
    "mr": "दिवे चालू आहेत. ते घरीच असणार.",
    "options": [
-    "The lights are on. They should be at home.",
+    "The lights are on. They can be at home.",
     "The lights are on. They must be at home."
    ],
    "correct": 1,
@@ -48,7 +49,7 @@
     ],
     "pick": 2
    },
-   "why": "“असणार” म्हणजे पुरावा समोर आहे, आणि **मला जवळजवळ खात्री आहे**. त्यासाठी इंग्रजीत **“must be”**. “Should be” म्हणजे ठरल्याप्रमाणे असायला हवेत, पण बघितलं पाहिजे."
+   "why": "“असणार” म्हणजे पुरावा समोर आहे, आणि **मला जवळजवळ खात्री आहे**. त्यासाठी इंग्रजीत **“must be”**. “Can be” म्हणजे **कधीकधी असू शकतात**, इतकंच."
   },
   "can": [
    {
@@ -100,7 +101,11 @@
      "right": "It can’t be true.",
      "why": "When you’re sure that something is impossible, British English says **“can’t”**. You’ll hear “must not” in American films.",
      "mr": "हे खरं असणं शक्यच नाही.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -194,8 +199,7 @@
    ],
    "model": {
     "mr": "ती ट्रेनमध्ये असणार.",
-    "en": "She must be on the train.",
-    "notice": "You have **a good reason** to think so, but you can’t see her."
+    "en": "She must be on the train."
    },
    "understand": {
     "loom": {
@@ -226,7 +230,7 @@
      ],
      "pick": 1
     },
-    "mr": "“असेल” म्हणजे कदाचित, आणि **“असणारच” म्हणजे नक्कीच**. इंग्रजीत कदाचितसाठी **“might be”**, जवळजवळ खात्री असेल तर **“must be”**, आणि शक्यच नसेल तर “can’t be”. इथे “must” म्हणजे सक्ती नाही.",
+    "mr": "“असेल” म्हणजे कदाचित, आणि **“असणार” म्हणजे जवळजवळ नक्की**. इंग्रजीतही दोन्हींसाठी वेगळे शब्द आहेत. इथे “must” म्हणजे सक्ती नाही, **खात्री** आहे.",
     "en": "**“Might”**, “may” and “could” are for a guess. **“Must”** is for something you’ve worked out from what you know. **“Can’t”** is its opposite: it’s impossible."
    },
    "takeaway": [
@@ -348,8 +352,7 @@
    ],
    "model": {
     "mr": "तिची ट्रेन चुकली असणार.",
-    "en": "She must have missed the train.",
-    "notice": "You didn’t see it, but **it explains everything**."
+    "en": "She must have missed the train."
    },
    "understand": {
     "loom": {
@@ -386,12 +389,12 @@
      ],
      "pick": 2
     },
-    "mr": "“चुकली असणार” ही **मागे घडलेल्या गोष्टीबद्दलची खात्री** आहे. इंग्रजीत “must” च्या नंतर **“have” आणि तिसरं रूप**: must have missed. कदाचित असेल तर “might have missed”, आणि शक्य नसेल तर “can’t have missed”.",
+    "mr": "“चुकली असणार” ही **मागे घडलेल्या गोष्टीबद्दलची खात्री** आहे. इंग्रजीत “must” स्वतः भूतकाळात बदलत नाही. म्हणून मागची गोष्ट **“have missed”** सांगतं.",
     "en": "To guess about the past, put **“have”** and the third form after the small word: must have left, might have forgotten, can’t have seen. In speech, it’s quick: **“must’ve”**. It sounds like “must of”, but it’s never written that way."
    },
    "takeaway": [
-    "Past guess: must have, might have, can’t have, and the third form.",
-    "झालं असणार: must have. झालं असेल: might have."
+    "A guess about the past? Must have, might have or can’t have, and the third form.",
+    "मागच्या गोष्टीचा अंदाज? must have, might have किंवा can’t have, आणि तिसरं रूप."
    ]
   },
   {
@@ -508,8 +511,7 @@
    ],
    "model": {
     "mr": "मी तिला आठवण करून द्यायला हवी होती.",
-    "en": "I should have reminded her.",
-    "notice": "You didn’t do it, and **now you wish you had**."
+    "en": "I should have reminded her."
    },
    "understand": {
     "loom": {
@@ -546,12 +548,12 @@
      ],
      "pick": 1
     },
-    "mr": "“द्यायला हवी” हा सल्ला आहे. **“हवी होती” म्हणजे वेळ निघून गेली**, आणि आता वाईट वाटतंय. इंग्रजीत “should” च्या नंतर **“have” आणि तिसरं रूप** लावलं, की हाच अर्थ मिळतो.",
+    "mr": "“द्यायला हवी” हा सल्ला आहे. **“हवी होती” म्हणजे वेळ निघून गेली**, आणि आता वाईट वाटतंय. इंग्रजीत “होती” चं काम “have” करतं: should have reminded.",
     "en": "**“Should have”** looks back at something that didn’t happen: I should have called. **“Shouldn’t have”** looks back at something that did: I shouldn’t have said that. It’s a good way to admit a mistake, but if you say it to someone else, it can sound like blame."
    },
    "takeaway": [
-    "हवी होती: “should have”, and the third form.",
-    "हवं होतं: should have. नको होतं: shouldn’t have."
+    "It was a good idea, but it didn’t happen: “should have”, and the third form.",
+    "करायला हवं होतं, पण झालं नाही: “should have” आणि तिसरं रूप."
    ]
   }
  ],

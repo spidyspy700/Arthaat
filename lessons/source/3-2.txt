@@ -1,16 +1,17 @@
 title Advice, rules and "don't have to" | हवं, लागेल आणि गरज नाही
 scene clinic
-lead घ्यायला हवी, भरावा लागेल, गरज नाही: Marathi says these with three different endings. English says them with three small words. If you mix them up, advice can sound like an order.
+order new
+lead At the clinic, the doctor says that you're fine. One visit was enough. How would the doctor say it?
 hook उद्या यायची गरज नाही. | *You don't have to come tomorrow. | You must not come tomorrow.
 hookloom उद्या;यायची;गरज नाही > You;don't have to;come;tomorrow > 0-3 1-2 2-1! ^1
 hookwhy "गरज नाही" म्हणजे आलात तरी चालेल, नाही आलात तरी चालेल. **"Must not" म्हणजे येऊच नका!** एका शब्दाने मदत करणारं वाक्य मनाई होतं.
 
 = should | Good advice: "should" | चांगला सल्ला: "should" | should | bubble | Good advice
-m तू विश्रांती घ्यायला हवीस. | You should rest. | It's **advice**. The person can still say no.
+m तू विश्रांती घ्यायला हवीस. | You should rest.
 l तू;विश्रांती घ्यायला;हवीस > You;should;rest > 0-0 1-2 2-1! ^1
-u "घ्यायला हवी" म्हणजे **माझ्या मते हे चांगलं आहे**, पण निर्णय तुझा आहे. इंग्रजीत त्यासाठी "should". त्याच्या नंतर क्रिया **साध्या रूपात** येते: should rest, "should to rest" नाही.
+u "घ्यायला हवी" म्हणजे **माझ्या मते हे चांगलं आहे**, पण निर्णय तुझा आहे. इंग्रजीत "should" हेच सांगतं.
 v Use **"should"** for advice and for what you think is right. After it comes the **short form**, with no "to". To sound softer, begin with "I think" or "Maybe".
-k घ्यायला हवी? Should rest. | सल्ला? "should", आणि मग साधी क्रिया.
+k Advice? "Should", and then the short form: should rest. | सल्ला? "should", आणि मग साधं रूप: should rest.
 g You should rest for a day or two. | for a day or two | दोन-एक दिवस: "a day or two" sounds **less strict** than "two days". | तू एक-दोन दिवस विश्रांती घ्यायला हवीस.
 g I think you should rest for a day or two. | I think | "I think" turns advice into **an opinion**, so it's easier to accept. | मला वाटतं, तू एक-दोन दिवस विश्रांती घ्यायला हवीस.
 x You should to drink more water. | You should drink more water. | After "should", there's **no "to"**. | तू जास्त पाणी प्यायला हवंस.
@@ -26,11 +27,11 @@ s तू तिला खरं सांगायला हवंस. | You sho
 no You should to tell her the truth. | You should say her the truth.
 
 = haveto | No choice: "have to" | पर्याय नाही: "have to" | have to | paper | No choice
-m आपल्याला आज फॉर्म भरावा लागेल. | We'll have to fill in the form today. | लागेल: somebody else made the rule, so **there's no choice**.
+m आपल्याला आज फॉर्म भरावा लागेल. | We'll have to fill in the form today.
 l आपल्याला;आज;फॉर्म;भरावा;लागेल > We'll;have to;fill in;the form;today > 0-0 1-4 2-3 3-2 4-1! ^1
-u "भरायला हवा" हा सल्ला आहे, पण **"भरावा लागेल" म्हणजे पर्याय नाही**. इंग्रजीत त्यासाठी "have to". पुढची गोष्ट असेल तर "will have to", आणि मागची असेल तर **"had to"**: भरावा लागला.
+u "भरायला हवा" हा सल्ला आहे, पण **"भरावा लागेल" म्हणजे पर्याय नाही**. इथे नियम किंवा परिस्थिती ठरवते, आपण नाही.
 v Use **"have to"** when the situation or a rule decides. "Must" is as strong, but it usually sounds like a notice, or like the speaker's own order: You must wear a helmet. The past of both is **"had to"**.
-k लागेल? "Will have to". लागलं? "Had to". | लागेल: will have to. लागलं: had to.
+k No choice? "Have to". Later: "will have to". Past: "had to". | पर्याय नाही? "have to". पुढची गोष्ट: "will have to". मागची: "had to".
 g We'll have to fill in the form today because the office is closed tomorrow. | because the office is closed tomorrow | The reason shows **why there's no choice**. | आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे.
 g We'll have to fill in the form today because the office is closed tomorrow and Friday is the last day. | and Friday is the last day | **One rule, two reasons**. Each is a full little sentence. | आपल्याला आज फॉर्म भरावा लागेल, कारण उद्या ऑफिस बंद आहे आणि शुक्रवार शेवटचा दिवस आहे.
 x I must to go now. | I must go now. | After "must", **no "to"**. After "have", there is one: "have to go". | मला आता जायलाच हवं.
@@ -46,11 +47,11 @@ s मला उद्या लवकर उठावं लागेल. | I'll
 no I'll must get up early tomorrow. | I will have get up early tomorrow.
 
 = noneed | "Don't have to" or "mustn't" | गरज नाही, की करूच नको? | don't have to | badge | Free to choose, or not allowed
-m तुला पैसे द्यायची गरज नाही. | You don't have to pay. | गरज नाही: it isn't needed, but you **may** if you like.
+m तुला पैसे द्यायची गरज नाही. | You don't have to pay.
 l तुला;पैसे द्यायची;गरज;नाही > You;don't have to;pay > 0-0 1-2 2-1! 3-1 ^1
-u "गरज नाही" आणि "करू नकोस" यांत खूप फरक आहे: **गरज नाही म्हणजे "don't have to"**, आणि **अजिबात करू नकोस म्हणजे "mustn't"**. "Must" आणि "have to" जवळचे आहेत, पण "not" लागलं की ते **एकदम वेगळे** होतात.
+u "गरज नाही" म्हणजे **तुम्ही ठरवा**, आणि "करू नकोस" म्हणजे **मनाई**. "Must" आणि "have to" यांचे अर्थ जवळचे आहेत. पण "not" लागलं, की ते एकदम वेगळे होतात.
 v **"Don't have to"** gives freedom: You don't have to dress up. **"Mustn't"** takes it away: You mustn't touch that wire. "You needn't come" is another way to say that there's no need.
-k गरज नाही: "don't have to". करूच नको: "mustn't". | गरज नाही: don't have to. मनाई: mustn't.
+k No need? "Don't have to". Not allowed? "Mustn't". | गरज नाही? "don't have to". मनाई? "mustn't".
 g You don't have to pay today. | today | It's free of pressure **for now**. The time comes last. | तुला आज पैसे द्यायची गरज नाही.
 g You don't have to pay today, but you mustn't lose this receipt. | but you mustn't lose this receipt | First **freedom**, and then **a clear "don't"**. | तुला आज पैसे द्यायची गरज नाही, पण ही पावती हरवू नकोस.
 x You haven't to bring anything. | You don't have to bring anything. | "Have to" makes its "no" with **"don't"**, like any other action. | काही आणायची गरज नाही.

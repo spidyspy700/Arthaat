@@ -1,21 +1,22 @@
 title Asking and offering | विचारणं आणि मदत देऊ करणं
 scene moving
-lead In Marathi, the ending does the polite work: कराल का, करू का. English puts it at the front, in one small word. Choose that word well, and people say yes more often.
+order new
+lead Your friends have been carrying boxes into a new flat all morning. They look tired, and you'd like to make tea for them. How would you say it?
 hook चहा करू का? | *Shall I make some tea? | Do I make some tea?
 hookloom चहा;करू;का? > Shall;I make;some tea? > 0-2 1-1 2-0! 1-0 ^0
 hookwhy "करू का" म्हणजे **मी तयार आहे, तुम्ही सांगा**. इंग्रजीत हे **"Shall I"** ने विचारतात. "Do I" ने रोजच्या सवयीबद्दल विचारल्यासारखं वाटतं.
 
 = could | Asking for help: "Could you" | मदत मागताना: "Could you" | Could you | bubble | Asking for help
-m मला मिनिटभर मदत कराल का? | Could you help me for a minute? | कराल makes the Marathi soft. In English, **"could"** does that work, and it comes **first**.
+m मला मिनिटभर मदत कराल का? | Could you help me for a minute?
 l मला;मिनिटभर;मदत;कराल का? > Could;you help;me;for a minute? > 0-2 1-3 2-1 3-0! 3-1 ^0
 u "करतोस का" आणि "कराल का" यांत फरक आहे ना? तोच फरक **"can you" आणि "could you"** मध्ये आहे. "Could" इथे भूतकाळ नाही, तो **नम्रपणा** आहे.
 v "Can you" is fine with friends. **"Could you"** gives the other person more room, so it suits people you don't know well, and big favours. "Would you mind" is softer still, and it takes **"-ing"**: Would you mind waiting?
 also To say yes to "Would you mind waiting?", you say **"Not at all"**. "Yes" would mean that you do mind! | "Would you mind?" ला होकार द्यायचा असेल, तर **"Not at all"** म्हणा. "Yes" म्हणजे माझी हरकत आहे!
-k कराल का? "Could you" goes first. | कराल का? आधी "Could you".
+k Asking for help? Begin with "Could you". | मदत मागताय? सुरुवात "Could you" ने.
 g Could you help me with this for a minute? | with this | "Help" takes the person, and then **"with"** and the thing. | मला यात मिनिटभर मदत कराल का?
 g Could you help me with this for a minute, or would tomorrow be better? | or would tomorrow be better | You give a **second choice**. That's real politeness, because it's easy to say no. | मला यात मिनिटभर मदत कराल का, की उद्या चालेल?
 x Please you help me with this bag. | Could you help me with this bag, please? | "Please" alone doesn't make a question. **"Could you"** does, and "please" can go at the end. | मला या बॅगेसाठी मदत कराल का?
-x Would you mind to close the door? | Would you mind closing the door? | After "mind", **"-ing"**. | दार बंद कराल का?
+x Would you mind to close the door? | Would you mind closing the door? | After "mind", the action takes **"-ing"**. | दार बंद कराल का?
 X Kindly do the needful. | Could you please send me the signed copy by Friday? | Many offices write this, but it leaves people guessing. **Ask for the exact thing**, and say when. | कृपया सही केलेली प्रत शुक्रवारपर्यंत पाठवाल का? | better
 c You don't know the woman beside you on the train. You'd like her to watch your bag. What do you say?
 * Could you watch my bag for a minute? | She's **a stranger**, and it's a favour: "Could you".
@@ -28,9 +29,9 @@ ok Could you send me Meera's number, please?
 no Please you send me Meera's number. | Could you to send me Meera's number?
 
 = shall | "Can I" is for me, "Shall I" is for you | माझ्यासाठी "Can I", तुमच्यासाठी "Shall I" | Shall I | clip | For me, or for you
-m मी दार उघडू का? | Shall I open the door? | उघडू का has two meanings. Here **you're offering**, so it's **"Shall I"**.
+m मी दार उघडू का? | Shall I open the door?
 l मी;दार;उघडू;का? > Shall;I open;the door? > 0-1 1-2 2-1 3-0! ^0
-u "उघडू का" चे दोन अर्थ होतात. **मला हवंय, परवानगी द्या**: "Can I open it?" आणि **तुमच्यासाठी करू का?**: "Shall I open it?" मराठीत ऐकणारा समजून घेतो. इंग्रजीत **तुम्हाला निवडावं लागतं**.
+u "उघडू का" चे दोन अर्थ होतात: **मला उघडायचंय, चालेल का?** आणि **तुमच्यासाठी उघडू का?** मराठीत ऐकणारा समजून घेतो. इंग्रजीत दोन्हींसाठी वेगळे शब्द आहेत.
 v If it's for you, ask with **"Can I"**, "Could I" or, very politely, "May I". If it's for them, offer with **"Shall I"**. "Do you want me to open it?" is a friendly way to offer the same thing.
 k For me: "Can I sit here?" For you: "Shall I help?" | माझ्यासाठी: "Can I". तुमच्यासाठी: "Shall I".
 g Shall I open the door for you? | for you | "For you" makes the offer **very clear**. | मी तुमच्यासाठी दार उघडू का?

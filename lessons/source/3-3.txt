@@ -1,21 +1,22 @@
 title How sure are you? | किती खात्री आहे?
 scene downpour
-lead ती ट्रेनमध्ये असेल. That one word, असेल, can be a guess or something you're almost sure of. In English, you choose a different word for each, so your listener knows how much to believe you.
-hook दिवे चालू आहेत. ते घरीच असणार. | *The lights are on. They must be at home. | The lights are on. They should be at home.
+order new
+lead You're at a friend's door in the rain, and nobody has heard the bell. But look, the lights are on! What would you tell the person beside you?
+hook दिवे चालू आहेत. ते घरीच असणार. | *The lights are on. They must be at home. | The lights are on. They can be at home.
 hookloom दिवे चालू आहेत;ते;घरीच;असणार > The lights are on;They;must be;at home > 0-0 1-1 2-3 3-2! ^2
-hookwhy "असणार" म्हणजे पुरावा समोर आहे, आणि **मला जवळजवळ खात्री आहे**. त्यासाठी इंग्रजीत **"must be"**. "Should be" म्हणजे ठरल्याप्रमाणे असायला हवेत, पण बघितलं पाहिजे.
+hookwhy "असणार" म्हणजे पुरावा समोर आहे, आणि **मला जवळजवळ खात्री आहे**. त्यासाठी इंग्रजीत **"must be"**. "Can be" म्हणजे **कधीकधी असू शकतात**, इतकंच.
 
 = sure | Perhaps, or almost certain | कदाचित, की नक्कीच? | must be | lens | A guess, or almost certain
-m ती ट्रेनमध्ये असणार. | She must be on the train. | You have **a good reason** to think so, but you can't see her.
+m ती ट्रेनमध्ये असणार. | She must be on the train.
 l ती;ट्रेनमध्ये;असणार > She;must be;on the train > 0-0 1-2 2-1! ^1
-u "असेल" म्हणजे कदाचित, आणि **"असणारच" म्हणजे नक्कीच**. इंग्रजीत कदाचितसाठी **"might be"**, जवळजवळ खात्री असेल तर **"must be"**, आणि शक्यच नसेल तर "can't be". इथे "must" म्हणजे सक्ती नाही.
+u "असेल" म्हणजे कदाचित, आणि **"असणार" म्हणजे जवळजवळ नक्की**. इंग्रजीतही दोन्हींसाठी वेगळे शब्द आहेत. इथे "must" म्हणजे सक्ती नाही, **खात्री** आहे.
 v **"Might"**, "may" and "could" are for a guess. **"Must"** is for something you've worked out from what you know. **"Can't"** is its opposite: it's impossible.
 k Perhaps: might. Almost certain: must. Impossible: can't. | कदाचित: might. नक्कीच: must. शक्यच नाही: can't.
 g She must be on the train, because her phone isn't reachable. | because her phone isn't reachable | **The reason** shows how you worked it out. | ती ट्रेनमध्ये असणार, कारण तिचा फोन लागत नाहीये.
 g She must be on the train, because her phone isn't reachable, but she might call from the next station. | but she might call from the next station | Now it's **only a guess**, so "might". | ती ट्रेनमध्ये असणार, कारण तिचा फोन लागत नाहीये, पण ती पुढच्या स्टेशनवरून कदाचित फोन करेल.
 x He maybe at home. | He may be at home. | **"May be" is two words** after a person. "Maybe" is one word, and it goes at the start: Maybe he's at home. | तो घरी असेल.
 x She must to be tired. | She must be tired. | After "must", **no "to"**, just as in lesson 14. | ती थकलेली असणार.
-X It must not be true. | It can't be true. | When you're sure that something is impossible, British English says **"can't"**. You'll hear "must not" in American films. | हे खरं असणं शक्यच नाही.
+X It must not be true. | It can't be true. | When you're sure that something is impossible, British English says **"can't"**. You'll hear "must not" in American films. | हे खरं असणं शक्यच नाही. | better
 c Someone is knocking at midnight. You have no idea who it is. What do you say?
 * It might be the neighbours. | It's **only a guess**.
 - It must be the neighbours. | This says that you've **worked it out**, but you have no reason.
@@ -26,11 +27,11 @@ s उद्या पाऊस पडेल कदाचित. | It [might/may/
 no It maybe rain tomorrow. | Tomorrow might rain.
 
 = musthave | Working out the past: "must have" | मागे काय झालं असणार? | must have missed | train | Working out the past
-m तिची ट्रेन चुकली असणार. | She must have missed the train. | You didn't see it, but **it explains everything**.
+m तिची ट्रेन चुकली असणार. | She must have missed the train.
 l तिची;ट्रेन;चुकली;असणार > She;must;have missed;the train > 0-0 1-3 2-2! 3-1 ^2
-u "चुकली असणार" ही **मागे घडलेल्या गोष्टीबद्दलची खात्री** आहे. इंग्रजीत "must" च्या नंतर **"have" आणि तिसरं रूप**: must have missed. कदाचित असेल तर "might have missed", आणि शक्य नसेल तर "can't have missed".
+u "चुकली असणार" ही **मागे घडलेल्या गोष्टीबद्दलची खात्री** आहे. इंग्रजीत "must" स्वतः भूतकाळात बदलत नाही. म्हणून मागची गोष्ट **"have missed"** सांगतं.
 v To guess about the past, put **"have"** and the third form after the small word: must have left, might have forgotten, can't have seen. In speech, it's quick: **"must've"**. It sounds like "must of", but it's never written that way.
-k Past guess: must have, might have, can't have, and the third form. | झालं असणार: must have. झालं असेल: might have.
+k A guess about the past? Must have, might have or can't have, and the third form. | मागच्या गोष्टीचा अंदाज? must have, might have किंवा can't have, आणि तिसरं रूप.
 g She must have missed the train, or she would be here. | or she would be here | **"Or"** means "if not": नाहीतर ती इथे असती. | तिची ट्रेन चुकली असणार, नाहीतर ती इथे असती.
 g She must have missed the train, or she would be here by now. | by now | "By now" is एव्हाना, and it goes **at the end**. | तिची ट्रेन चुकली असणार, नाहीतर ती एव्हाना इथे असती.
 x He must forgot his keys. | He must have forgotten his keys. | For the past, **"have"** and the third form: "have forgotten". | तो किल्ल्या विसरला असणार.
@@ -46,11 +47,11 @@ s त्यांनी आपल्याला पाहिलं नसणा
 no They can't saw us. | They mustn't seen us.
 
 = shouldhave | Too late now: "should have" | करायला हवं होतं | should have reminded | bubble | Too late now
-m मी तिला आठवण करून द्यायला हवी होती. | I should have reminded her. | You didn't do it, and **now you wish you had**.
+m मी तिला आठवण करून द्यायला हवी होती. | I should have reminded her.
 l मी;तिला;आठवण करून द्यायला;हवी होती > I;should have;reminded;her > 0-0 1-3 2-2 3-1! ^1
-u "द्यायला हवी" हा सल्ला आहे. **"हवी होती" म्हणजे वेळ निघून गेली**, आणि आता वाईट वाटतंय. इंग्रजीत "should" च्या नंतर **"have" आणि तिसरं रूप** लावलं, की हाच अर्थ मिळतो.
+u "द्यायला हवी" हा सल्ला आहे. **"हवी होती" म्हणजे वेळ निघून गेली**, आणि आता वाईट वाटतंय. इंग्रजीत "होती" चं काम "have" करतं: should have reminded.
 v **"Should have"** looks back at something that didn't happen: I should have called. **"Shouldn't have"** looks back at something that did: I shouldn't have said that. It's a good way to admit a mistake, but if you say it to someone else, it can sound like blame.
-k हवी होती: "should have", and the third form. | हवं होतं: should have. नको होतं: shouldn't have.
+k It was a good idea, but it didn't happen: "should have", and the third form. | करायला हवं होतं, पण झालं नाही: "should have" आणि तिसरं रूप.
 g I should have reminded her last night. | last night | The time goes **last**, and it says when you missed the chance. | मी तिला काल रात्री आठवण करून द्यायला हवी होती.
 g I should have reminded her last night, because she had a hundred things to do. | because she had a hundred things to do | You **take the blame**, and you give her a good excuse. | मी तिला काल रात्री आठवण करून द्यायला हवी होती, कारण तिला शंभर कामं होती.
 x You should had told me. | You should have told me. | After "should", it's **"have"**, never "had". | तू मला सांगायला हवं होतंस.

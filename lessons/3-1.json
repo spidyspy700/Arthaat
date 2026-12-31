@@ -1,12 +1,13 @@
 {
  "id": "3-1",
  "chapter": 3,
+ "compareFirst": true,
  "title": "Asking and offering",
  "titleMr": "विचारणं आणि मदत देऊ करणं",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "moving",
-  "lead": "In Marathi, the ending does the polite work: कराल का, करू का. English puts it at the front, in one small word. Choose that word well, and people say yes more often.",
+  "lead": "Your friends have been carrying boxes into a new flat all morning. They look tired, and you’d like to make tea for them. How would you say it?",
   "hook": {
    "mr": "चहा करू का?",
    "options": [
@@ -84,7 +85,7 @@
     {
      "wrong": "Would you mind to close the door?",
      "right": "Would you mind closing the door?",
-     "why": "After “mind”, **“-ing”**.",
+     "why": "After “mind”, the action takes **“-ing”**.",
      "mr": "दार बंद कराल का?"
     },
     {
@@ -235,8 +236,7 @@
    ],
    "model": {
     "mr": "मला मिनिटभर मदत कराल का?",
-    "en": "Could you help me for a minute?",
-    "notice": "कराल makes the Marathi soft. In English, **“could”** does that work, and it comes **first**."
+    "en": "Could you help me for a minute?"
    },
    "understand": {
     "loom": {
@@ -285,8 +285,8 @@
     ]
    },
    "takeaway": [
-    "कराल का? “Could you” goes first.",
-    "कराल का? आधी “Could you”."
+    "Asking for help? Begin with “Could you”.",
+    "मदत मागताय? सुरुवात “Could you” ने."
    ]
   },
   {
@@ -417,8 +417,7 @@
    ],
    "model": {
     "mr": "मी दार उघडू का?",
-    "en": "Shall I open the door?",
-    "notice": "उघडू का has two meanings. Here **you’re offering**, so it’s **“Shall I”**."
+    "en": "Shall I open the door?"
    },
    "understand": {
     "loom": {
@@ -454,7 +453,7 @@
      ],
      "pick": 0
     },
-    "mr": "“उघडू का” चे दोन अर्थ होतात. **मला हवंय, परवानगी द्या**: “Can I open it?” आणि **तुमच्यासाठी करू का?**: “Shall I open it?” मराठीत ऐकणारा समजून घेतो. इंग्रजीत **तुम्हाला निवडावं लागतं**.",
+    "mr": "“उघडू का” चे दोन अर्थ होतात: **मला उघडायचंय, चालेल का?** आणि **तुमच्यासाठी उघडू का?** मराठीत ऐकणारा समजून घेतो. इंग्रजीत दोन्हींसाठी वेगळे शब्द आहेत.",
     "en": "If it’s for you, ask with **“Can I”**, “Could I” or, very politely, “May I”. If it’s for them, offer with **“Shall I”**. “Do you want me to open it?” is a friendly way to offer the same thing."
    },
    "takeaway": [
