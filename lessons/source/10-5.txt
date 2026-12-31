@@ -1,0 +1,59 @@
+kind test
+title Test: emails and writing | चाचणी: ईमेल आणि लेखन
+scene posting
+lead The water in the building has been off since Monday, and everybody has asked Omkar to write to the owner. He has the facts. Can you help him with the lines?
+screen Eight lines for Omkar | Say each one aloud first, and then write it. The reason comes after your answer.
+c Which line should his email begin with?
+* We've had no water since Monday. | It gives **the change** that the owner must know about.
+- We're writing on behalf of everyone. | It delays **the news**.
+@ 10-1 news
+s कृपया शनिवारपर्यंत उत्तर द्या. | Please [reply/respond/answer] by Saturday. // Please let [us/me] know by Saturday. // [Could/Would] you [please/] [reply/respond] by Saturday? // Please get back to [us/me] by Saturday. | A last date takes **"by"**.
+no Please reply until Saturday.
+@ 10-1 reply
+s तुम्ही प्लंबर पाठवाल का? | I was wondering if you could send a plumber. // I was wondering whether you could send a plumber. // [Could/Would/Can] you [please/] send [a/us a] plumber? // [Could/Would/Can] you send a plumber, please? | Either way, the polite word is **"could"** or "would".
+no I was wondering if could you send a plumber.
+@ 10-2 ask
+f We can wait for more two days. | We can wait for two more days. // We can wait two more days. | **The number** comes first.
+@ 10-2 time
+f Carry water upstairs is hard for the older people. | Carrying water upstairs is hard for the older people. // It is hard for the older people to carry water upstairs. // It's hard for the older people to carry water upstairs. | As a subject, it's **"carrying"**.
+@ 10-3 point
+s त्यामुळे सगळ्यांना उशीर होतो. | This makes everyone late. // This makes everybody late. // As a result, [everyone is/everybody is/we're all/we are all/everyone gets/everybody gets] late. // Because of this, [everyone is/everybody is/we're all/we are all/everyone gets/everybody gets] late. | त्यामुळे is **"this"**, and it makes everyone late.
+no Because of this reason everyone late.
+@ 10-3 link
+c The owner asks, "Can you manage the repair yourselves?" Which answer helps him to trust Omkar?
+* I ran the hostel's repairs for a year. | **An action** and a length of time.
+- I'm very responsible, honest and good with tools. | Three describing words, and **no proof**.
+@ 10-4 proof
+s तुमचं काम मला आवडतं, म्हणून मी लिहितोय. | [I'm/I am] writing because I like your work. // I like your work, so [I'm/I am] writing. // [I'm/I am] writing because I like the work you do. // I like your work, and that's why [I'm/I am] writing. | "Because" or **"so"**, and never both.
+no Because I like your work, so I'm writing.
+@ 10-4 fit
+write The email that gets the water back | envelope | He's a busy man with four buildings. He'll read it on his phone, probably on a scooter. Make every line work. | Write Omkar's email in 60 to 80 words: what has happened, what it means for people, what you'd like the owner to do, and by when.
+y Subject: No water in B wing since Monday
+y Dear Mr Deshmukh,
+y We've had no water in B wing since Monday morning. Carrying buckets to the third floor is hard for the older people, and two of them have already missed the doctor. This can't wait until the weekend.
+y I was wondering if you could send a plumber by Thursday evening. I'll be at home all day to open the pump room.
+y Kind regards,
+y Omkar Joshi, B 304
+n विषय: काय आणि कधीपासून. | Subject: what, and since when.
+n परिणाम: लोकांना काय त्रास होतोय. | What it means for the people there.
+n विनंती आणि तारीख. | One request, and one date.
+n तुम्ही काय मदत करू शकता. | What you can do to help.
+h He'd know what to do after reading the subject and the first two lines.
+h Each paragraph has one job.
+h The request has a day or a time in it.
+h You sound firm, and nobody has been shouted at.
+way तुमचं उत्तर आलं नाही. | You didn't reply. | A client hasn't answered in ten days, and you need them. Which line fits? | polished
+wp I know you're busy, so here's the one thing I need: a yes or a no on the blue design. | you want an answer, not an argument
+ww I'm beginning to think that you've moved to a place with no letters. | an old friend has been silent since Diwali
+wy पहिल्यात दोष नाही, आणि उत्तर द्यायला **एकच शब्द पुरतो**. दुसऱ्यात मित्र अशा ठिकाणी राहायला गेलाय, जिथे **पत्रंच पोहोचत नाहीत**, अशी कल्पना आहे. तक्रार आहे, पण हसून.
+way मला ही नोकरी हवी आहे. | I want this job. | It's the last line of your application. Which one fits? | polished
+wp I'd be glad to show you what I could do in the first month. | they don't know you yet
+ww I'd like this job so much that I've already chosen my chair. | you got the job last week, and you're telling your new team
+wy पहिल्यात "मला हवंय" च्या जागी **"मी काय देईन"** येतं. दुसरं नोकरी मिळाल्यावर मजेशीर वाटतं, पण अर्जात नको: खुर्ची निवडणारा माणूस **जरा घाईत** वाटतो!
+way माफ करा, उशीर झाला. | Sorry it's late. | You're sending your sister her birthday present in November. Her birthday is in June. Which line fits? | witty
+wp I'm sorry that this is so late. I wanted to find the right one. | someone was really hurt by the delay
+ww I'm not late. I'm the first person to wish you for next year. | she's laughing at you already
+wy पहिल्यात एक माफी आणि एक कारण, **बस तेवढंच**. दुसऱ्यात भाऊ उशीर मान्यच करत नाही: म्हणतो, मी तर **पुढच्या वर्षीसाठी सगळ्यात पहिला** आहे!
+own मला ईमेल लिहायला वेळ लागतो. | I take a long time to write an email. | I like to write an email, leave it for an hour, and then send half of it. | I write slowly, but I delete fast. | Yours can be different and just as good. The polished line turns a slow habit into a careful one. | Write it, leave it, and cut it in half. | लिहा, थोडा वेळ बाजूला ठेवा, आणि मग निम्मं करा.
+later q2 q3 q6
+ready Your emails say what's needed, and stop. You're ready for chapter 11: interviews, meetings and calls.

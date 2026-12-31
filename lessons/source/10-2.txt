@@ -1,0 +1,138 @@
+title Writing to a professor or a manager | मोठ्यांना ईमेल लिहिताना
+scene corridor
+lead Sagar needs a reference letter. The person who can write it taught him a year ago, along with three hundred others. How does he ask for a big favour in a small email?
+hook तुम्हाला वेळ आहे का, असं विचारायचं होतं. | *I was wondering if you had time. | I was wondering if do you have time.
+hookloom तुम्हाला;वेळ आहे;का;असं विचारायचं होतं > I was wondering;if;you;had time > 0-2 1-3 2-1 3-0! ^0
+hookwhy **"I was wondering if"** म्हणजे "विचारायचं होतं की". त्यानंतर प्रश्नाचा क्रम नको, **साधा क्रम** हवा: "you had time".
+
++ whole | A favour, asked well | Read it as Dr Kulkarni would, between two lectures. What does she need to know?
+b Subject: Reference letter for Sagar Patil, needed by 20 June | Say what it is before she opens it.
+b Dear Dr Kulkarni, | Title and surname. "Respected Madam" is only used in India.
+b I was in your Statistics class last year, and I'm applying for a master's course in Pune. | Remind her who you are. | 2-7
+b I was wondering if you could write me a reference letter. The online form takes about ten minutes. | Ask once, and say how long it takes. | 3-1
+b I've attached my marks and a page about my project, in case they help. | Make a yes easy. | 8-3
+b If you'd rather not, I'll completely understand. | Leave the door open for a no. | 8-4
+b Kind regards,
+b Sagar Patil
+
+= ask | A big favour: "I was wondering if you could" | मोठी विनंती: "I was wondering if you could" | I was wondering if | envelope | Asking a big favour
+m तुम्ही मला एक पत्र लिहून द्याल का? | I was wondering if you could write me a letter. | There's no question mark. It's a **thought**, said aloud.
+l तुम्ही;मला;एक पत्र;लिहून द्याल;का > I was wondering if;you;could write;me;a letter > 0-1 1-3 2-4 3-2 4-0! ^0
+u मराठीत "तुम्ही" म्हटलं, की आदर आलाच. इंग्रजीत "you" एकच आहे, म्हणून आदर **क्रियापदातून** दाखवतात: "can" पेक्षा "could" नम्र, आणि मोठ्या विनंतीसाठी **"I was wondering if"**.
+v "Was" isn't about the past here. It steps back a little, so that the other person has **room to say no**. Match the words to the size of the favour: **"Could you"** for a small one, "I was wondering if you could" for a big one.
+k Small favour: Could you? Big favour: I was wondering if you could. | जेवढी मोठी विनंती, तेवढं हळुवार वाक्य.
+g I was wondering if you could write me a letter by 20 June. | by 20 June | From lesson 43: **"by"** for a last date. | तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?
+g I was wondering if you could write me a letter by 20 June for the course I'm applying for. | for the course I'm applying for | "Apply" keeps its partner, **"for"**, even at the end. | मी अर्ज करतोय त्या कोर्ससाठी तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?
+x I was wondering if could you help me. | I was wondering if you could help me. | After "if", **the plain order**. | तुम्ही मला मदत कराल का?
+x I want a letter from you. | I'd like to ask you for a letter. | "I want" sounds like **an order**. | मला तुमच्याकडून एक पत्र हवं होतं.
+X Kindly do the needful. | Could you please sign the form? | It never says **what** is needed, and outside India, few people know it. | कृपया फॉर्मवर सही कराल का?
+c You'd like your manager to read forty pages this weekend. How do you ask?
+* I was wondering if you could help. | Forty pages is **a big favour**.
+- Please read this over the weekend. | It's polite, but there's **no room for a no**.
+a आपण उद्या भेटू शकतो का? | Could ; we ; meet ; tomorrow? | A small favour, so **"could"** is enough.
+f I was wondering if can I leave early. | I was wondering if I could leave early. // I was wondering if I can leave early. // I was wondering whether I could leave early. | After "if", **the plain order**.
+s तुम्ही माझा अर्ज तपासाल का? | I was wondering if you could [check/look at/go through/read] my application. // I was wondering whether you could [check/look at/go through/read] my application. // [Could/Would/Can] you [please/] [check/look at/go through/read] my application? | Either size of request works here, as long as it's **"could"** or "would".
+no I was wondering if could you check my application.
+
+= time | Asking for time: name the new date | मुदत मागताना नवी तारीख सांगा | two more days | clip | Asking for more time
+m मला अजून दोन दिवस मिळतील का? | Could I have two more days? | The number comes first: **"two more"**.
+l मला;अजून;दोन;दिवस;मिळतील का > Could;I;have;two;more;days > 0-1 1-4! 2-3 3-5 4-0 4-2 ^4
+u मराठीत "अजून दोन", इंग्रजीत **"two more"**. मुदत मागताना कारणांची मोठी यादी नको. **किती झालं, किती बाकी आणि नवी तारीख**, एवढं पुरेसं असतं.
+v "Some more time" makes the reader do the thinking. **Name the day**, and they can say yes in one word. One honest reason is enough, and it can go after **"because"** or "as".
+k Two more days. Not "more two". | आकडा आधी, "more" नंतर.
+g Could I have two more days to finish the last section? | to finish the last section | Time **for what**? | शेवटचा भाग पूर्ण करायला मला अजून दोन दिवस मिळतील का?
+g Could I have two more days to finish the last section, which still needs a table? | which still needs a table | It shows how **little** is left. | शेवटचा भाग, ज्यात अजून एक तक्ता बाकी आहे, तो पूर्ण करायला मला अजून दोन दिवस मिळतील का?
+x I need more two days. | I need two more days. | **The number** comes first. | मला अजून दोन दिवस हवेत.
+x I'm late due to I was ill. | I'm late because I was ill. | "Due to" takes **a thing**: due to illness. | मी आजारी होतो, म्हणून उशीर झाला.
+X I could not able to finish it. | I couldn't finish it. | "Could" and "able to" do **the same job**. | मला ते पूर्ण करता आलं नाही.
+c Which request is the easiest to answer?
+* Could I send it on Thursday? | It has **a day** in it.
+- Could I have some more time? | How much? The reader has to **ask**.
+a तीन भाग तयार आहेत, आणि एक बाकी आहे. | Three parts ; are ready, ; and ; one ; is left. | बाकी is **"left"**.
+f Can you give me more one chance? | Can you give me one more chance? // Could you give me one more chance? | **"One more"**, as in "two more".
+s मी ते सोमवारी पाठवलं तर चालेल का? | [Can/Could/May/Shall] I send it on Monday? // Would it be [OK/okay/all right/fine] if I sent it on Monday? // Is it [OK/okay/all right/fine] if I send it on Monday? // Would Monday be [OK/okay/all right/fine]? | Name **the day**, and it's easy to agree.
+no I can send it on Monday? | Will it run if I send it Monday?
+
++ read | Five apologies | envelope | Omkar needs two more days for his report. He has never written to Dr Kulkarni before.
+p Omkar wanted to be very, very polite. So he began with an apology for writing. Then he apologised for the length of the email, which was growing.
+p He was sorry to take up her time. He was sorry to trouble her on a Sunday. And he was sorry if he'd got her title wrong.
+p At midnight, he read the whole thing through. It was beautiful. He pressed Send and slept like a baby.
+p The reply came at eight. "Dear Omkar, Thank you for your message. I accept all five of your apologies. What have you done?"
+p Omkar opened his email again. There were three hundred words in it. Not one of them was about the report.
+gl slept like a baby | गाढ झोपला
+gl if he'd got her title wrong | त्यांची पदवी चुकीची लिहिली असेल तर
+gl I accept all five of your apologies | तुमच्या पाचही माफ्या मी स्वीकारते
+c What did Dr Kulkarni learn from the email?
+* Omkar was sorry about something. | She got **five apologies** and no reason.
+- Omkar needed two more days. | He **forgot** to say so.
+c Why does she ask, "What have you done?"
+* It sounds as if he's in trouble. | Who apologises five times for **nothing**?
+- She has already read his report. | The report **isn't ready** yet.
+c What should his first line have been?
+* Could I have two more days? | The reason for the email goes **first**.
+- I'm so sorry to trouble you. | That's one of **the five**.
+j ओमकारने **पाच वेळा माफी मागितली**, पण कशासाठी लिहिलंय, तेच सांगायचं विसरला. मॅडमना वाटलं, नक्कीच काहीतरी **भयंकर घडलंय**!
+
++ words | Which three would you use in an email this week?
+w take up someone's time | कोणाचा वेळ घेणं | You "take up" time or space. | take up her time | I won't take up much of your time.
+w trouble someone | त्रास देणं | "Sorry to trouble you" opens a small request politely. | trouble her on a Sunday | I'm sorry to trouble you so late.
+w get something wrong | चुकीचं सांगणं किंवा समजणं | You can get a name, a date or a person wrong. | got her title wrong | I got the address wrong.
+w read something through | सुरुवातीपासून शेवटपर्यंत वाचणं | "Through" means from beginning to end. | read the whole thing through | Read it through before you send it.
+w accept an apology | माफी स्वीकारणं | You accept an apology, an offer or a gift. | accept all five of your apologies | She accepted his apology.
+w not one of them | त्यातला एकही नाही | Stronger than "none of them". | Not one of them | I called four shops. Not one of them was open.
+w apply for | -साठी अर्ज करणं | You apply **for** a job and **to** a college. | applying for a master's course | She applied for the job.
+w I'd rather not | नको वाटतंय, नको | A soft no, with no reason needed. | you'd rather not | I'd rather not talk about it.
+c Someone offers you a third plate of rice. What do you say?
+* I'd rather not, thank you. | A soft no is **"I'd rather not"**.
+- I rather don't, thank you. | It needs its **"would"**: "I'd rather".
+f I applied to the job last week. | I applied for the job last week. | You apply **for** a job.
+s मी तुमचा जास्त वेळ घेणार नाही. | I [won't/will not] take [up/] much of your time. // I [won't/will not] take [up/] too much of your time. | वेळ घेणं is **"take up"** time.
+no I will not eat your time.
+
++ write | Ask for something big | envelope | Pick someone busy. Give them a reason to read, a clear question and an easy way out.
+t College | Write to a professor. Ask for ten minutes to talk about your project. Say who you are, and offer two times.
+y Subject: Ten minutes about my water project
+y Dear Dr Shaikh,
+y I'm in your third-year class, and I'm working on the project about village wells. I was wondering if you could spare ten minutes this week. I'm free on Wednesday after two or on Friday morning. If neither works, I'm happy to send my questions by email.
+y Kind regards, Tanvi
+t Work | Write to your manager. Ask to work from home for one week. Say why, and how your work will get done.
+y Subject: Working from home, 4 to 8 May
+y Dear Ms Rao,
+y My father is having an operation on 4 May, and I was wondering if I could work from home that week. I'll join every meeting, and the monthly report will still reach you by Thursday. If that's difficult, could we talk about it tomorrow?
+y Kind regards, Rohan
+n विषयातच काम सांगा. | Put the request in the subject line.
+n तुम्ही कोण, आणि काय हवंय? | Say who you are, and ask once.
+n त्यांचं काम सोपं करा. | Offer a time, a page or an easy way out.
+h Is the request in the first three sentences?
+h Did you give a day or a date?
+h Did you say sorry once at most?
+
++ speak | Knock on the door | You meet Dr Kulkarni in the corridor. She has one minute. Ask for the letter face to face.
+sp The short version | Excuse me, Dr Kulkarni. Could you write me a reference letter for a course in Pune?
+sq With an easy way out | Excuse me, Dr Kulkarni. I was in your Statistics class last year. I was wondering if you could write me a reference letter by the twentieth. If you're too busy, that's quite all right.
+sm पहिल्यात विनंती थेट आहे, आणि तीही नम्र आहे. दुसऱ्यात ओळख, तारीख आणि नकाराची मोकळीक आहे, म्हणून मोठ्या विनंतीला ते जास्त शोभतं.
+n तुम्ही कोण? | One line about yourself.
+n काय हवंय, कधीपर्यंत? | The request and the date.
+h Did you say who you are before you asked?
+h Did you leave room for a no?
+
++ test
+c Which subject line will a busy person open first?
+* Leave request for 12 and 13 June | The **request and the dates** are there already.
+- A very important and urgent request | It hides **what** the request is.
+f I need more three copies. | I need three more copies. | **The number** comes first.
+s मला अजून एक दिवस मिळेल का? | [Could/Can/May] I have one more day? // [Could/Can/May] I get one more day? // [Could/Can] you give me one more day? | अजून एक is **"one more"**.
+no Can I get more one day?
+f Please send the form until Monday. | Please send the form by Monday. // Send the form by Monday, please. | From lesson 43: a last date takes **"by"**.
+a दुकानाचं नाव बदललंय का? | Has ; the shop's ; name ; changed? | From lesson 41: दुकानाचं is **"the shop's"**.
++ revision
+r ask | When is "Could you" enough, and when do you need "I was wondering if you could"? | "Could you" for a small favour, and the longer one for a big favour. | जेवढी मोठी विनंती, तेवढं हळुवार वाक्य.
+r time | How do you say अजून तीन दिवस? What else should the request have? | Three more days, and a date. | आकडा आधी, मग "more".
+r words | How do you say माफी स्वीकारणं, and त्यातला एकही नाही? | Accept an apology, and not one of them. | दोन्ही वापरून एक वाक्य म्हणा.
+f I was wondering whether is the hall free. | I was wondering whether the hall is free. // I was wondering whether the hall was free. // I was wondering if the hall is free. // I was wondering if the hall was free. | After "whether", **the plain order**.
+s दोन पानं बाकी आहेत. | Two pages are left. // There are two pages left. // Two pages [remain/are remaining]. | बाकी is **"left"**.
+no Two pages are balance.
+c Your report will be a day late. What helps your manager most?
+* It'll reach you on Tuesday. | They can **plan** around Tuesday.
+- I'm extremely sorry about it. | One sorry is fine, but **when** will it come?
+a तुम्ही मला पाच मिनिटं द्याल का? | Could ; you ; spare ; me ; five minutes? | वेळ देणं, when someone is busy, is **"spare"**.

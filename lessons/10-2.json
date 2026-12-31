@@ -1,0 +1,914 @@
+{
+ "id": "10-2",
+ "chapter": 10,
+ "title": "Writing to a professor or a manager",
+ "titleMr": "मोठ्यांना ईमेल लिहिताना",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "corridor",
+  "lead": "Sagar needs a reference letter. The person who can write it taught him a year ago, along with three hundred others. How does he ask for a big favour in a small email?",
+  "hook": {
+   "mr": "तुम्हाला वेळ आहे का, असं विचारायचं होतं.",
+   "options": [
+    "I was wondering if do you have time.",
+    "I was wondering if you had time."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "तुम्हाला",
+     "वेळ आहे",
+     "का",
+     "असं विचारायचं होतं"
+    ],
+    "en": [
+     "I was wondering",
+     "if",
+     "you",
+     "had time"
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      0,
+      "key"
+     ]
+    ],
+    "pick": 0
+   },
+   "why": "**“I was wondering if”** म्हणजे “विचारायचं होतं की”. त्यानंतर प्रश्नाचा क्रम नको, **साधा क्रम** हवा: “you had time”."
+  },
+  "whole": {
+   "title": "A favour, asked well",
+   "lead": "Read it as Dr Kulkarni would, between two lectures. What does she need to know?",
+   "rows": [
+    {
+     "text": "Subject: Reference letter for Sagar Patil, needed by 20 June",
+     "note": "Say what it is before she opens it."
+    },
+    {
+     "text": "Dear Dr Kulkarni,",
+     "note": "Title and surname. “Respected Madam” is only used in India."
+    },
+    {
+     "text": "I was in your Statistics class last year, and I’m applying for a master’s course in Pune.",
+     "note": "Remind her who you are.",
+     "lesson": "2-7"
+    },
+    {
+     "text": "I was wondering if you could write me a reference letter. The online form takes about ten minutes.",
+     "note": "Ask once, and say how long it takes.",
+     "lesson": "3-1"
+    },
+    {
+     "text": "I’ve attached my marks and a page about my project, in case they help.",
+     "note": "Make a yes easy.",
+     "lesson": "8-3"
+    },
+    {
+     "text": "If you’d rather not, I’ll completely understand.",
+     "note": "Leave the door open for a no.",
+     "lesson": "8-4"
+    },
+    {
+     "text": "Kind regards,"
+    },
+    {
+     "text": "Sagar Patil"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "ask",
+    "mark": "I was wondering if",
+    "en": "A big favour: “I was wondering if you could”",
+    "mr": "मोठी विनंती: “I was wondering if you could”"
+   },
+   {
+    "idea": "time",
+    "mark": "two more days",
+    "en": "Asking for time: name the new date",
+    "mr": "मुदत मागताना नवी तारीख सांगा"
+   }
+  ],
+  "build": {
+   "en": "Could I have two more days to finish the last section, which still needs a table?",
+   "mr": "शेवटचा भाग, ज्यात अजून एक तक्ता बाकी आहे, तो पूर्ण करायला मला अजून दोन दिवस मिळतील का?"
+  }
+ },
+ "ideas": [
+  {
+   "id": "ask",
+   "menu": "Asking a big favour",
+   "title": "A big favour: “I was wondering if you could”",
+   "titleMr": "मोठी विनंती: “I was wondering if you could”",
+   "art": "envelope",
+   "avoid": [
+    {
+     "wrong": "I was wondering if could you help me.",
+     "right": "I was wondering if you could help me.",
+     "why": "After “if”, **the plain order**.",
+     "mr": "तुम्ही मला मदत कराल का?"
+    },
+    {
+     "wrong": "I want a letter from you.",
+     "right": "I’d like to ask you for a letter.",
+     "why": "“I want” sounds like **an order**.",
+     "mr": "मला तुमच्याकडून एक पत्र हवं होतं."
+    },
+    {
+     "wrong": "Kindly do the needful.",
+     "right": "Could you please sign the form?",
+     "why": "It never says **what** is needed, and outside India, few people know it.",
+     "mr": "कृपया फॉर्मवर सही कराल का?",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I was wondering if you could write me a letter.",
+     "mr": "तुम्ही मला एक पत्र लिहून द्याल का?"
+    },
+    {
+     "en": "I was wondering if you could write me a letter by 20 June.",
+     "add": "by 20 June",
+     "note": "From lesson 43: **“by”** for a last date.",
+     "mr": "तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?"
+    },
+    {
+     "en": "I was wondering if you could write me a letter by 20 June for the course I’m applying for.",
+     "add": "for the course I’m applying for",
+     "note": "“Apply” keeps its partner, **“for”**, even at the end.",
+     "mr": "मी अर्ज करतोय त्या कोर्ससाठी तुम्ही मला २० जूनपर्यंत एक पत्र लिहून द्याल का?"
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’d like your manager to read forty pages this weekend. How do you ask?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Please read this over the weekend.",
+       "reason": "It’s polite, but there’s **no room for a no**."
+      },
+      {
+       "text": "I was wondering if you could help.",
+       "reason": "Forty pages is **a big favour**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "आपण उद्या भेटू शकतो का?",
+     "quoteMr": true,
+     "parts": [
+      "we",
+      "could",
+      "tomorrow",
+      "meet"
+     ],
+     "accepted": [
+      "Could we meet tomorrow?"
+     ],
+     "reason": "A small favour, so **“could”** is enough."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I was wondering if can I leave early.",
+     "accepted": [
+      "I was wondering if I could leave early.",
+      "I was wondering if I can leave early.",
+      "I was wondering whether I could leave early."
+     ],
+     "reason": "After “if”, **the plain order**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तुम्ही माझा अर्ज तपासाल का?",
+     "quoteMr": true,
+     "accepted": [
+      "I was wondering if you could check my application.",
+      "I was wondering if you could look at my application.",
+      "I was wondering if you could go through my application.",
+      "I was wondering if you could read my application.",
+      "I was wondering whether you could check my application.",
+      "I was wondering whether you could look at my application.",
+      "I was wondering whether you could go through my application.",
+      "I was wondering whether you could read my application.",
+      "Could you please check my application?",
+      "Could you please look at my application?",
+      "Could you please go through my application?",
+      "Could you please read my application?",
+      "Could you check my application?",
+      "Could you look at my application?",
+      "Could you go through my application?",
+      "Could you read my application?",
+      "Would you please check my application?",
+      "Would you please look at my application?",
+      "Would you please go through my application?",
+      "Would you please read my application?",
+      "Would you check my application?",
+      "Would you look at my application?",
+      "Would you go through my application?",
+      "Would you read my application?",
+      "Can you please check my application?",
+      "Can you please look at my application?",
+      "Can you please go through my application?",
+      "Can you please read my application?",
+      "Can you check my application?",
+      "Can you look at my application?",
+      "Can you go through my application?",
+      "Can you read my application?"
+     ],
+     "reason": "Either size of request works here, as long as it’s **“could”** or “would”."
+    }
+   ],
+   "model": {
+    "mr": "तुम्ही मला एक पत्र लिहून द्याल का?",
+    "en": "I was wondering if you could write me a letter.",
+    "notice": "There’s no question mark. It’s a **thought**, said aloud."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "तुम्ही",
+      "मला",
+      "एक पत्र",
+      "लिहून द्याल",
+      "का"
+     ],
+     "en": [
+      "I was wondering if",
+      "you",
+      "could write",
+      "me",
+      "a letter"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       0,
+       "key"
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "मराठीत “तुम्ही” म्हटलं, की आदर आलाच. इंग्रजीत “you” एकच आहे, म्हणून आदर **क्रियापदातून** दाखवतात: “can” पेक्षा “could” नम्र, आणि मोठ्या विनंतीसाठी **“I was wondering if”**.",
+    "en": "“Was” isn’t about the past here. It steps back a little, so that the other person has **room to say no**. Match the words to the size of the favour: **“Could you”** for a small one, “I was wondering if you could” for a big one."
+   },
+   "takeaway": [
+    "Small favour: Could you? Big favour: I was wondering if you could.",
+    "जेवढी मोठी विनंती, तेवढं हळुवार वाक्य."
+   ]
+  },
+  {
+   "id": "time",
+   "menu": "Asking for more time",
+   "title": "Asking for time: name the new date",
+   "titleMr": "मुदत मागताना नवी तारीख सांगा",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "I need more two days.",
+     "right": "I need two more days.",
+     "why": "**The number** comes first.",
+     "mr": "मला अजून दोन दिवस हवेत."
+    },
+    {
+     "wrong": "I’m late due to I was ill.",
+     "right": "I’m late because I was ill.",
+     "why": "“Due to” takes **a thing**: due to illness.",
+     "mr": "मी आजारी होतो, म्हणून उशीर झाला."
+    },
+    {
+     "wrong": "I could not able to finish it.",
+     "right": "I couldn’t finish it.",
+     "why": "“Could” and “able to” do **the same job**.",
+     "mr": "मला ते पूर्ण करता आलं नाही.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Could I have two more days?",
+     "mr": "मला अजून दोन दिवस मिळतील का?"
+    },
+    {
+     "en": "Could I have two more days to finish the last section?",
+     "add": "to finish the last section",
+     "note": "Time **for what**?",
+     "mr": "शेवटचा भाग पूर्ण करायला मला अजून दोन दिवस मिळतील का?"
+    },
+    {
+     "en": "Could I have two more days to finish the last section, which still needs a table?",
+     "add": "which still needs a table",
+     "note": "It shows how **little** is left.",
+     "mr": "शेवटचा भाग, ज्यात अजून एक तक्ता बाकी आहे, तो पूर्ण करायला मला अजून दोन दिवस मिळतील का?"
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Which request is the easiest to answer?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Could I have some more time?",
+       "reason": "How much? The reader has to **ask**."
+      },
+      {
+       "text": "Could I send it on Thursday?",
+       "reason": "It has **a day** in it."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तीन भाग तयार आहेत, आणि एक बाकी आहे.",
+     "quoteMr": true,
+     "parts": [
+      "is left",
+      "are ready",
+      "and",
+      "one",
+      "three parts"
+     ],
+     "accepted": [
+      "Three parts are ready, and one is left."
+     ],
+     "reason": "बाकी is **“left”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Can you give me more one chance?",
+     "accepted": [
+      "Can you give me one more chance?",
+      "Could you give me one more chance?"
+     ],
+     "reason": "**“One more”**, as in “two more”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी ते सोमवारी पाठवलं तर चालेल का?",
+     "quoteMr": true,
+     "accepted": [
+      "Can I send it on Monday?",
+      "Could I send it on Monday?",
+      "May I send it on Monday?",
+      "Shall I send it on Monday?",
+      "Would it be OK if I sent it on Monday?",
+      "Would it be okay if I sent it on Monday?",
+      "Would it be all right if I sent it on Monday?",
+      "Would it be fine if I sent it on Monday?",
+      "Is it OK if I send it on Monday?",
+      "Is it okay if I send it on Monday?",
+      "Is it all right if I send it on Monday?",
+      "Is it fine if I send it on Monday?",
+      "Would Monday be OK?",
+      "Would Monday be okay?",
+      "Would Monday be all right?",
+      "Would Monday be fine?"
+     ],
+     "reason": "Name **the day**, and it’s easy to agree."
+    }
+   ],
+   "model": {
+    "mr": "मला अजून दोन दिवस मिळतील का?",
+    "en": "Could I have two more days?",
+    "notice": "The number comes first: **“two more”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "अजून",
+      "दोन",
+      "दिवस",
+      "मिळतील का"
+     ],
+     "en": [
+      "Could",
+      "I",
+      "have",
+      "two",
+      "more",
+      "days"
+     ],
+     "pairs": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       4,
+       "key"
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     "pick": 4
+    },
+    "mr": "मराठीत “अजून दोन”, इंग्रजीत **“two more”**. मुदत मागताना कारणांची मोठी यादी नको. **किती झालं, किती बाकी आणि नवी तारीख**, एवढं पुरेसं असतं.",
+    "en": "“Some more time” makes the reader do the thinking. **Name the day**, and they can say yes in one word. One honest reason is enough, and it can go after **“because”** or “as”."
+   },
+   "takeaway": [
+    "Two more days. Not “more two”.",
+    "आकडा आधी, “more” नंतर."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: five apologies",
+  "title": "Five apologies",
+  "art": "envelope",
+  "lead": "Omkar needs two more days for his report. He has never written to Dr Kulkarni before.",
+  "story": [
+   "Omkar wanted to be very, very polite. So he began with an apology for writing. Then he apologised for the length of the email, which was growing.",
+   "He was sorry to take up her time. He was sorry to trouble her on a Sunday. And he was sorry if he’d got her title wrong.",
+   "At midnight, he read the whole thing through. It was beautiful. He pressed Send and slept like a baby.",
+   "The reply came at eight. “Dear Omkar, Thank you for your message. I accept all five of your apologies. What have you done?”",
+   "Omkar opened his email again. There were three hundred words in it. Not one of them was about the report."
+  ],
+  "gloss": [
+   [
+    "slept like a baby",
+    "गाढ झोपला"
+   ],
+   [
+    "if he’d got her title wrong",
+    "त्यांची पदवी चुकीची लिहिली असेल तर"
+   ],
+   [
+    "I accept all five of your apologies",
+    "तुमच्या पाचही माफ्या मी स्वीकारते"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What did Dr Kulkarni learn from the email?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Omkar was sorry about something.",
+      "reason": "She got **five apologies** and no reason."
+     },
+     {
+      "text": "Omkar needed two more days.",
+      "reason": "He **forgot** to say so."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why does she ask, “What have you done?”",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She has already read his report.",
+      "reason": "The report **isn’t ready** yet."
+     },
+     {
+      "text": "It sounds as if he’s in trouble.",
+      "reason": "Who apologises five times for **nothing**?"
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What should his first line have been?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Could I have two more days?",
+      "reason": "The reason for the email goes **first**."
+     },
+     {
+      "text": "I’m so sorry to trouble you.",
+      "reason": "That’s one of **the five**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "ओमकारने **पाच वेळा माफी मागितली**, पण कशासाठी लिहिलंय, तेच सांगायचं विसरला. मॅडमना वाटलं, नक्कीच काहीतरी **भयंकर घडलंय**!"
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Which three would you use in an email this week?",
+  "list": [
+   {
+    "en": "take up someone’s time",
+    "mr": "कोणाचा वेळ घेणं",
+    "pair": "You “take up” time or space.",
+    "place": "the lesson",
+    "seen": "take up her time",
+    "example": "I won’t take up much of your time."
+   },
+   {
+    "en": "trouble someone",
+    "mr": "त्रास देणं",
+    "pair": "“Sorry to trouble you” opens a small request politely.",
+    "place": "the lesson",
+    "seen": "trouble her on a Sunday",
+    "example": "I’m sorry to trouble you so late."
+   },
+   {
+    "en": "get something wrong",
+    "mr": "चुकीचं सांगणं किंवा समजणं",
+    "pair": "You can get a name, a date or a person wrong.",
+    "place": "the lesson",
+    "seen": "got her title wrong",
+    "example": "I got the address wrong."
+   },
+   {
+    "en": "read something through",
+    "mr": "सुरुवातीपासून शेवटपर्यंत वाचणं",
+    "pair": "“Through” means from beginning to end.",
+    "place": "the lesson",
+    "seen": "read the whole thing through",
+    "example": "Read it through before you send it."
+   },
+   {
+    "en": "accept an apology",
+    "mr": "माफी स्वीकारणं",
+    "pair": "You accept an apology, an offer or a gift.",
+    "place": "the lesson",
+    "seen": "accept all five of your apologies",
+    "example": "She accepted his apology."
+   },
+   {
+    "en": "not one of them",
+    "mr": "त्यातला एकही नाही",
+    "pair": "Stronger than “none of them”.",
+    "place": "the lesson",
+    "seen": "Not one of them",
+    "example": "I called four shops. Not one of them was open."
+   },
+   {
+    "en": "apply for",
+    "mr": "-साठी अर्ज करणं",
+    "pair": "You apply **for** a job and **to** a college.",
+    "place": "the lesson",
+    "seen": "applying for a master’s course",
+    "example": "She applied for the job."
+   },
+   {
+    "en": "I’d rather not",
+    "mr": "नको वाटतंय, नको",
+    "pair": "A soft no, with no reason needed.",
+    "place": "the lesson",
+    "seen": "you’d rather not",
+    "example": "I’d rather not talk about it."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "Someone offers you a third plate of rice. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I’d rather not, thank you.",
+      "reason": "A soft no is **“I’d rather not”**."
+     },
+     {
+      "text": "I rather don’t, thank you.",
+      "reason": "It needs its **“would”**: “I’d rather”."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I applied to the job last week.",
+    "accepted": [
+     "I applied for the job last week."
+    ],
+    "reason": "You apply **for** a job."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी तुमचा जास्त वेळ घेणार नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "I won’t take up much of your time.",
+     "I won’t take much of your time.",
+     "I will not take up much of your time.",
+     "I will not take much of your time.",
+     "I won’t take up too much of your time.",
+     "I won’t take too much of your time.",
+     "I will not take up too much of your time.",
+     "I will not take too much of your time."
+    ],
+    "reason": "वेळ घेणं is **“take up”** time."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Ask for something big",
+  "art": "envelope",
+  "lead": "Pick someone busy. Give them a reason to read, a clear question and an easy way out.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write to a professor. Ask for ten minutes to talk about your project. Say who you are, and offer two times.",
+    "model": [
+     "Subject: Ten minutes about my water project",
+     "Dear Dr Shaikh,",
+     "I’m in your third-year class, and I’m working on the project about village wells. I was wondering if you could spare ten minutes this week. I’m free on Wednesday after two or on Friday morning. If neither works, I’m happy to send my questions by email.",
+     "Kind regards, Tanvi"
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write to your manager. Ask to work from home for one week. Say why, and how your work will get done.",
+    "model": [
+     "Subject: Working from home, 4 to 8 May",
+     "Dear Ms Rao,",
+     "My father is having an operation on 4 May, and I was wondering if I could work from home that week. I’ll join every meeting, and the monthly report will still reach you by Thursday. If that’s difficult, could we talk about it tomorrow?",
+     "Kind regards, Rohan"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "विषयातच काम सांगा.",
+    "Put the request in the subject line."
+   ],
+   [
+    "तुम्ही कोण, आणि काय हवंय?",
+    "Say who you are, and ask once."
+   ],
+   [
+    "त्यांचं काम सोपं करा.",
+    "Offer a time, a page or an easy way out."
+   ]
+  ],
+  "checks": [
+   "Is the request in the first three sentences?",
+   "Did you give a day or a date?",
+   "Did you say sorry once at most?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Knock on the door",
+  "art": "mic",
+  "lead": "You meet Dr Kulkarni in the corridor. She has one minute. Ask for the letter face to face.",
+  "plan": [
+   [
+    "तुम्ही कोण?",
+    "One line about yourself."
+   ],
+   [
+    "काय हवंय, कधीपर्यंत?",
+    "The request and the date."
+   ]
+  ],
+  "checks": [
+   "Did you say who you are before you asked?",
+   "Did you leave room for a no?"
+  ],
+  "plain": [
+   "The short version",
+   "Excuse me, Dr Kulkarni. Could you write me a reference letter for a course in Pune?"
+  ],
+  "polished": [
+   "With an easy way out",
+   "Excuse me, Dr Kulkarni. I was in your Statistics class last year. I was wondering if you could write me a reference letter by the twentieth. If you’re too busy, that’s quite all right."
+  ],
+  "mr": "पहिल्यात विनंती थेट आहे, आणि तीही नम्र आहे. दुसऱ्यात ओळख, तारीख आणि नकाराची मोकळीक आहे, म्हणून मोठ्या विनंतीला ते जास्त शोभतं."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "choose",
+   "ask": "Which subject line will a busy person open first?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "A very important and urgent request",
+     "reason": "It hides **what** the request is."
+    },
+    {
+     "text": "Leave request for 12 and 13 June",
+     "reason": "The **request and the dates** are there already."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I need more three copies.",
+   "accepted": [
+    "I need three more copies."
+   ],
+   "reason": "**The number** comes first."
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला अजून एक दिवस मिळेल का?",
+   "quoteMr": true,
+   "accepted": [
+    "Could I have one more day?",
+    "Can I have one more day?",
+    "May I have one more day?",
+    "Could I get one more day?",
+    "Can I get one more day?",
+    "May I get one more day?",
+    "Could you give me one more day?",
+    "Can you give me one more day?"
+   ],
+   "reason": "अजून एक is **“one more”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Please send the form until Monday.",
+   "accepted": [
+    "Please send the form by Monday.",
+    "Send the form by Monday, please."
+   ],
+   "reason": "From lesson 43: a last date takes **“by”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "दुकानाचं नाव बदललंय का?",
+   "quoteMr": true,
+   "parts": [
+    "name",
+    "has",
+    "changed",
+    "the shop’s"
+   ],
+   "accepted": [
+    "Has the shop’s name changed?"
+   ],
+   "reason": "From lesson 41: दुकानाचं is **“the shop’s”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "ask",
+    "ask": "When is “Could you” enough, and when do you need “I was wondering if you could”?",
+    "answer": "“Could you” for a small favour, and the longer one for a big favour.",
+    "mr": "जेवढी मोठी विनंती, तेवढं हळुवार वाक्य."
+   },
+   {
+    "id": "r2",
+    "idea": "time",
+    "ask": "How do you say अजून तीन दिवस? What else should the request have?",
+    "answer": "Three more days, and a date.",
+    "mr": "आकडा आधी, मग “more”."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say माफी स्वीकारणं, and त्यातला एकही नाही?",
+    "answer": "Accept an apology, and not one of them.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I was wondering whether is the hall free.",
+    "accepted": [
+     "I was wondering whether the hall is free.",
+     "I was wondering whether the hall was free.",
+     "I was wondering if the hall is free.",
+     "I was wondering if the hall was free."
+    ],
+    "reason": "After “whether”, **the plain order**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "दोन पानं बाकी आहेत.",
+    "quoteMr": true,
+    "accepted": [
+     "Two pages are left.",
+     "There are two pages left.",
+     "Two pages remain.",
+     "Two pages are remaining."
+    ],
+    "reason": "बाकी is **“left”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your report will be a day late. What helps your manager most?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "I’m extremely sorry about it.",
+      "reason": "One sorry is fine, but **when** will it come?"
+     },
+     {
+      "text": "It’ll reach you on Tuesday.",
+      "reason": "They can **plan** around Tuesday."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तुम्ही मला पाच मिनिटं द्याल का?",
+    "quoteMr": true,
+    "parts": [
+     "you",
+     "me",
+     "could",
+     "five minutes",
+     "spare"
+    ],
+    "accepted": [
+     "Could you spare me five minutes?"
+    ],
+    "reason": "वेळ देणं, when someone is busy, is **“spare”**."
+   }
+  ]
+ }
+}

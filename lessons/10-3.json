@@ -1,0 +1,921 @@
+{
+ "id": "10-3",
+ "chapter": 10,
+ "title": "One idea, one paragraph",
+ "titleMr": "एक परिच्छेद, एक मुद्दा",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "tiffin",
+  "lead": "Open a tiffin box, and every dish has a place of its own. Now open the last long thing you wrote. Do the ideas have a place of their own, or is the pickle in the shrikhand?",
+  "hook": {
+   "mr": "सकाळी चालण्याने डोकं शांत होतं.",
+   "options": [
+    "Walking in the morning clears your head.",
+    "Walk in the morning clears your head."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "सकाळी",
+     "चालण्याने",
+     "डोकं",
+     "शांत होतं"
+    ],
+    "en": [
+     "Walking",
+     "in the morning",
+     "clears",
+     "your head"
+    ],
+    "pairs": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0,
+      "key"
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "pick": 0
+   },
+   "why": "चालणं ही गोष्ट वाक्याच्या सुरुवातीला आली, की इंग्रजीत **“-ing”** हवं: **“Walking”**. “Walk” म्हटलं, तर ती आज्ञा वाटते."
+  },
+  "whole": {
+   "title": "One paragraph, taken apart",
+   "lead": "Every sentence has a job. Can you see why none of them could move to another paragraph?",
+   "rows": [
+    {
+     "text": "Living at home has one big advantage: somebody else remembers the gas bill.",
+     "note": "The first sentence makes the point.",
+     "lesson": "9-2"
+    },
+    {
+     "text": "My cousin, who lives alone, once ate cold food for three days because she had forgotten to pay it.",
+     "note": "An example that people can see.",
+     "lesson": "8-2"
+    },
+    {
+     "text": "This never happens to me.",
+     "note": "“This” holds the hand of the sentence before."
+    },
+    {
+     "text": "My grandmother reads the meter herself, and nobody argues with her about numbers.",
+     "note": "A detail that only you know."
+    },
+    {
+     "text": "I may leave one day, but I’ll have to take her with me.",
+     "note": "Back to the point, with a smile.",
+     "lesson": "8-1"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "point",
+    "mark": "one big advantage",
+    "en": "The first sentence makes the point",
+    "mr": "पहिलं वाक्यच मुद्दा सांगतं"
+   },
+   {
+    "idea": "link",
+    "mark": "This",
+    "en": "“This” holds the hand of the last sentence",
+    "mr": "“This” मागच्या वाक्याचा हात धरतो"
+   }
+  ],
+  "build": {
+   "en": "This saves two hours a day, or ten hours a week, which is enough to learn the guitar badly.",
+   "mr": "त्यामुळे रोज दोन तास, म्हणजे आठवड्याला दहा तास वाचतात, आणि तेवढ्यात गिटार वाईट वाजवायला नक्कीच शिकता येतं."
+  }
+ },
+ "ideas": [
+  {
+   "id": "point",
+   "menu": "The point comes first",
+   "title": "The first sentence makes the point",
+   "titleMr": "पहिलं वाक्यच मुद्दा सांगतं",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "Stay at home has many advantages.",
+     "right": "Staying at home has many advantages.",
+     "why": "As a subject, it’s **“staying”**.",
+     "mr": "घरी राहण्याचे बरेच फायदे आहेत."
+    },
+    {
+     "wrong": "One of the reason is the food.",
+     "right": "One of the reasons is the food.",
+     "why": "One **of many**, so “reasons”.",
+     "mr": "एक कारण म्हणजे जेवण."
+    },
+    {
+     "wrong": "Nowadays people are giving more importance to health.",
+     "right": "Nowadays, health matters more to people.",
+     "why": "It’s correct, but **heavy**. Let one strong word do the work.",
+     "mr": "हल्ली लोकांना आरोग्य जास्त महत्त्वाचं वाटतं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Living at home has one big advantage.",
+     "mr": "घरी राहण्याचा एक मोठा फायदा आहे."
+    },
+    {
+     "en": "Living at home has one big advantage for a student.",
+     "add": "for a student",
+     "note": "An advantage **for whom**?",
+     "mr": "विद्यार्थ्यासाठी घरी राहण्याचा एक मोठा फायदा आहे."
+    },
+    {
+     "en": "Living at home has one big advantage for a student: somebody else does the worrying.",
+     "add": ": somebody else does the worrying",
+     "note": "From lesson 41: **the colon** opens the door to the answer.",
+     "mr": "विद्यार्थ्यासाठी घरी राहण्याचा एक मोठा फायदा आहे: काळजी दुसरं कोणीतरी करतं."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’re writing a paragraph about cycling to work. Which sentence goes first?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "Cycling to work saves me an hour.",
+       "reason": "It makes **the point**."
+      },
+      {
+       "text": "I bought a red cycle last June.",
+       "reason": "That’s a detail. It can come **later**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "वाट बघण्याचे दोन तोटे आहेत.",
+     "quoteMr": true,
+     "parts": [
+      "disadvantages",
+      "two",
+      "waiting",
+      "has"
+     ],
+     "accepted": [
+      "Waiting has two disadvantages."
+     ],
+     "reason": "वाट बघणं is the subject: **“waiting”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Wake up early gives you a quiet hour.",
+     "accepted": [
+      "Waking up early gives you a quiet hour.",
+      "Getting up early gives you a quiet hour."
+     ],
+     "reason": "As a subject, it’s **“waking up”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "पुस्तकं वाचल्याने झोप चांगली लागते.",
+     "quoteMr": true,
+     "accepted": [
+      "Reading books helps you to sleep better.",
+      "Reading books helps you to sleep well.",
+      "Reading books helps you sleep better.",
+      "Reading books helps you sleep well.",
+      "Reading books helps me to sleep better.",
+      "Reading books helps me to sleep well.",
+      "Reading books helps me sleep better.",
+      "Reading books helps me sleep well.",
+      "Reading books helps us to sleep better.",
+      "Reading books helps us to sleep well.",
+      "Reading books helps us sleep better.",
+      "Reading books helps us sleep well.",
+      "Reading books helps people to sleep better.",
+      "Reading books helps people to sleep well.",
+      "Reading books helps people sleep better.",
+      "Reading books helps people sleep well.",
+      "Reading a book helps you to sleep better.",
+      "Reading a book helps you to sleep well.",
+      "Reading a book helps you sleep better.",
+      "Reading a book helps you sleep well.",
+      "Reading a book helps me to sleep better.",
+      "Reading a book helps me to sleep well.",
+      "Reading a book helps me sleep better.",
+      "Reading a book helps me sleep well.",
+      "Reading a book helps us to sleep better.",
+      "Reading a book helps us to sleep well.",
+      "Reading a book helps us sleep better.",
+      "Reading a book helps us sleep well.",
+      "Reading a book helps people to sleep better.",
+      "Reading a book helps people to sleep well.",
+      "Reading a book helps people sleep better.",
+      "Reading a book helps people sleep well.",
+      "Reading books gives you good sleep.",
+      "Reading books gives me good sleep.",
+      "Reading books gives us good sleep.",
+      "Reading books gives people good sleep.",
+      "Reading helps you to sleep better.",
+      "Reading helps you to sleep well.",
+      "Reading helps you sleep better.",
+      "Reading helps you sleep well.",
+      "Reading helps me to sleep better.",
+      "Reading helps me to sleep well.",
+      "Reading helps me sleep better.",
+      "Reading helps me sleep well.",
+      "Reading helps us to sleep better.",
+      "Reading helps us to sleep well.",
+      "Reading helps us sleep better.",
+      "Reading helps us sleep well.",
+      "Reading helps people to sleep better.",
+      "Reading helps people to sleep well.",
+      "Reading helps people sleep better.",
+      "Reading helps people sleep well."
+     ],
+     "reason": "वाचणं is the subject here: **“reading”**."
+    }
+   ],
+   "model": {
+    "mr": "घरी राहण्याचा एक मोठा फायदा आहे.",
+    "en": "Living at home has one big advantage.",
+    "notice": "The reader now knows what the paragraph is about: **one** advantage."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "घरी राहण्याचा",
+      "एक",
+      "मोठा",
+      "फायदा",
+      "आहे"
+     ],
+     "en": [
+      "Living at home",
+      "has",
+      "one",
+      "big",
+      "advantage"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "गोष्ट सांगताना मुद्दा शेवटी आला, तरी मजा येते. इंग्रजी परिच्छेदात मात्र **पहिलं वाक्यच मुद्दा सांगतं**, आणि बाकीची वाक्यं त्याला आधार देतात. दुसरा मुद्दा आला, की **दुसरा परिच्छेद**.",
+    "en": "Try this: read only the first sentence of each paragraph. If they tell the story **by themselves**, your page is in good order. When an action is the subject, use **“-ing”**: Living at home, walking to work."
+   },
+   "takeaway": [
+    "One paragraph, one point, and the point goes first.",
+    "एक परिच्छेद, एक मुद्दा. तो आधी."
+   ]
+  },
+  {
+   "id": "link",
+   "menu": "One sentence leads to the next",
+   "title": "“This” holds the hand of the last sentence",
+   "titleMr": "“This” मागच्या वाक्याचा हात धरतो",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "Due to this reason, we left early.",
+     "right": "For this reason, we left early.",
+     "why": "With “reason”, it’s **“for”**.",
+     "mr": "या कारणामुळे आम्ही लवकर निघालो."
+    },
+    {
+     "wrong": "I like dogs. For example, cows too.",
+     "right": "I like animals. For example, I like dogs.",
+     "why": "An example must be **one of the things** you named.",
+     "mr": "मला प्राणी आवडतात. उदाहरणार्थ, कुत्रे."
+    },
+    {
+     "wrong": "We sell tea, coffee and etc.",
+     "right": "We sell tea, coffee, etc.",
+     "why": "“Etc.” already means **“and the rest”**.",
+     "mr": "आम्ही चहा, कॉफी वगैरे विकतो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "This saves two hours a day.",
+     "mr": "त्यामुळे रोज दोन तास वाचतात."
+    },
+    {
+     "en": "This saves two hours a day, or ten hours a week.",
+     "add": "or ten hours a week",
+     "note": "The same fact, in **a bigger number**.",
+     "mr": "त्यामुळे रोज दोन तास, म्हणजे आठवड्याला दहा तास वाचतात."
+    },
+    {
+     "en": "This saves two hours a day, or ten hours a week, which is enough to learn the guitar badly.",
+     "add": "which is enough to learn the guitar badly",
+     "note": "“Which” stands for **the ten hours**.",
+     "mr": "त्यामुळे रोज दोन तास, म्हणजे आठवड्याला दहा तास वाचतात, आणि तेवढ्यात गिटार वाईट वाजवायला नक्कीच शिकता येतं."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "“He missed three buses last week.” Which sentence follows best?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "As a result, he now cycles.",
+       "reason": "Cycling is **what came of it**."
+      },
+      {
+       "text": "For example, he now cycles.",
+       "reason": "Cycling isn’t **an example** of a missed bus."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "उदाहरणार्थ, माझा भाऊ रोज धावतो.",
+     "quoteMr": true,
+     "parts": [
+      "runs",
+      "for example",
+      "my brother",
+      "every day"
+     ],
+     "accepted": [
+      "For example, my brother runs every day."
+     ],
+     "reason": "“For example” opens the sentence, with **a comma**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Because of this reason, I said no.",
+     "accepted": [
+      "For this reason, I said no.",
+      "Because of this, I said no."
+     ],
+     "reason": "It’s **“for this reason”** or “because of this”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "त्यामुळे पैसे वाचतात.",
+     "quoteMr": true,
+     "accepted": [
+      "This saves money.",
+      "That saves money.",
+      "It saves money.",
+      "This saves us money.",
+      "This saves you money.",
+      "This saves me money.",
+      "As a result, we save money.",
+      "As a result, you save money.",
+      "As a result, I save money."
+     ],
+     "reason": "त्यामुळे is **“this”**, and it does the saving."
+    }
+   ],
+   "model": {
+    "mr": "त्यामुळे रोज दोन तास वाचतात.",
+    "en": "This saves two hours a day.",
+    "notice": "“This” is **the whole sentence** that came before."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "त्यामुळे",
+      "रोज",
+      "दोन तास",
+      "वाचतात"
+     ],
+     "en": [
+      "This",
+      "saves",
+      "two hours",
+      "a day"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "“त्यामुळे” मागच्या वाक्याचा हात धरतो आणि पुढे नेतो. इंग्रजीत ते काम बहुतेक वेळा **“This”** करतं. कोणतं “This”, ते मागच्या वाक्यातून **लगेच कळलं पाहिजे**.",
+    "en": "**“This”** points back to what you’ve just said. **“As a result”** and “for example” tell the reader what’s coming. One or two of them in a paragraph are enough, because good ideas in the right order hold hands by themselves."
+   },
+   "takeaway": [
+    "This, as a result, for example.",
+    "This: मागचं. As a result: त्याचा परिणाम."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: all good food",
+  "title": "All good food",
+  "art": "cards",
+  "lead": "Isha has written an essay about her life at college. Aaji is the first to read it.",
+  "story": [
+   "Isha showed Aaji her essay. It was one long paragraph about friendship, trains, exams and mangoes.",
+   "“It’s all over the place,” said Aaji.",
+   "“But every sentence is good!” said Isha.",
+   "Aaji said nothing. The next day, Isha opened her tiffin in the library and found the rice, the dal, the pickle and the shrikhand in one heap. She rang home at once.",
+   "“Aaji! What happened to my lunch?”",
+   "“I don’t know what you mean,” said Aaji. “Every dish is good.”",
+   "Isha looked at the orange shrikhand for a while. Then she took out her essay and cut it into four paragraphs, writing with one hand and eating bravely with the other.",
+   "It came back on Friday with a note from her teacher. “Excellent work. Each paragraph has a clear idea of its own. But why does the second one smell of pickle?”"
+  ],
+  "gloss": [
+   [
+    "in one heap",
+    "एकाच ढिगात"
+   ],
+   [
+    "rang home",
+    "घरी फोन केला"
+   ],
+   [
+    "eating bravely",
+    "धीर करून खात"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why did Aaji mix the lunch?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "She was showing Isha her essay.",
+      "reason": "Good things in one heap aren’t **good any more**."
+     },
+     {
+      "text": "She was in a hurry that day.",
+      "reason": "She did it **on purpose**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What did Isha change?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "the order of her ideas",
+      "reason": "She **cut it into four**, one idea each."
+     },
+     {
+      "text": "the subject of her essay",
+      "reason": "The ideas are **the same**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why does the paper smell of pickle?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Aaji packed it in the tiffin.",
+      "reason": "Isha **took it out** herself."
+     },
+     {
+      "text": "She wrote it over lunch.",
+      "reason": "One hand wrote, and **the other** ate."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "आजी एक शब्दही शिकवत नाही, फक्त **डबा कालवून पाठवते**! ईशाला लगेच कळतं. निबंध सुधारला, पण दुसऱ्या परिच्छेदाला **लोणच्याचा वास** राहिलाच."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "Three of these help you to talk about writing. Can you find them?",
+  "list": [
+   {
+    "en": "all over the place",
+    "mr": "सगळं विखुरलेलं, गोंधळ",
+    "pair": "It’s said of rooms, hair and essays.",
+    "place": "the lesson",
+    "seen": "It’s all over the place",
+    "example": "My notes are all over the place."
+   },
+   {
+    "en": "say nothing",
+    "mr": "काहीच न बोलणं",
+    "pair": "English says no once: “say nothing” or “not say anything”.",
+    "place": "the lesson",
+    "seen": "Aaji said nothing",
+    "example": "He looked at me and said nothing."
+   },
+   {
+    "en": "what happened to",
+    "mr": "-चं काय झालं?",
+    "pair": "For a thing that’s damaged or lost, and for a person you haven’t seen.",
+    "place": "the lesson",
+    "seen": "What happened to my lunch",
+    "example": "What happened to your hand?"
+   },
+   {
+    "en": "cut something into four",
+    "mr": "चार भाग करणं",
+    "pair": "The number of parts comes after “into”.",
+    "place": "the lesson",
+    "seen": "cut it into four",
+    "example": "Cut the cake into eight."
+   },
+   {
+    "en": "for a while",
+    "mr": "थोडा वेळ",
+    "pair": "It’s not short, and it’s not long.",
+    "place": "the lesson",
+    "seen": "for a while",
+    "example": "Sit here for a while."
+   },
+   {
+    "en": "with the other",
+    "mr": "दुसऱ्या हाताने",
+    "pair": "There are only two hands, so “the other”.",
+    "place": "the lesson",
+    "seen": "with the other",
+    "example": "She waved with one hand and held the baby with the other."
+   },
+   {
+    "en": "a clear idea",
+    "mr": "स्पष्ट कल्पना",
+    "pair": "“Clear” is for ideas, glass and skies.",
+    "place": "the lesson",
+    "seen": "a clear idea of its own",
+    "example": "I don’t have a clear idea of the cost."
+   },
+   {
+    "en": "what you mean",
+    "mr": "तुला काय म्हणायचंय",
+    "pair": "मला कळलं नाही can be “I don’t know what you mean.”",
+    "place": "the lesson",
+    "seen": "what you mean",
+    "example": "I see what you mean."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "What happened with your bag? It’s torn.",
+    "accepted": [
+     "What happened to your bag? It’s torn.",
+     "What’s happened to your bag? It’s torn.",
+     "What has happened to your bag? It’s torn."
+    ],
+    "reason": "Something happened **to** the bag."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Papers are on the bed, the floor and the fan. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Your papers are all over the place.",
+      "reason": "विखुरलेलं is **“all over the place”**."
+     },
+     {
+      "text": "Your papers are in every place all.",
+      "reason": "The words are there, but **not the phrase**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तो काहीच बोलला नाही.",
+    "quoteMr": true,
+    "accepted": [
+     "He said nothing.",
+     "He didn’t say anything.",
+     "He did not say anything."
+    ],
+    "reason": "English says no **once**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "One point, five sentences",
+  "art": "paper",
+  "lead": "Choose something small. A small point, well supported, is worth more than a big one left alone.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write one paragraph about something that makes college life easier. Put the point first, give an example, and use “This” once.",
+    "model": [
+     "Sitting in the front row makes college easier. Last term, I sat behind a tall boy and wrote down things that nobody had said. This year, I can see the board, and I can’t see the clock. This has changed my marks, and it has also changed my opinion of the front row."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write one paragraph about something that makes your working day easier. Put the point first, give an example, and use “This” once.",
+    "model": [
+     "Writing tomorrow’s list tonight makes my mornings easier. On Monday, I came in to three simple lines, and I’d finished two of them before the first call. This also helps me to sleep, because the paper does the remembering. On the days when I forget the list, my colleagues can tell."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "मुद्दा: पहिलं वाक्य.",
+    "Make your point in the first sentence."
+   ],
+   [
+    "एक खरा प्रसंग.",
+    "Give one real example."
+   ],
+   [
+    "This: परिणाम.",
+    "Say what comes of it, starting with “This”."
+   ]
+  ],
+  "checks": [
+   "Can you cover everything but the first sentence and still know the point?",
+   "Does each sentence belong to that point?",
+   "Is it clear what “This” stands for?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "One point in thirty seconds",
+  "art": "mic",
+  "lead": "A friend asks, “Should I live in a hostel or at home?” Make one point, and support it.",
+  "plan": [
+   [
+    "तुमचा मुद्दा कोणता?",
+    "Say what you’d do."
+   ],
+   [
+    "कोणाचं उदाहरण?",
+    "Tell them about one person."
+   ]
+  ],
+  "checks": [
+   "Did your first sentence answer the question?",
+   "Did you keep to one point?"
+  ],
+  "plain": [
+   "Point and reason",
+   "Stay at home for the first year. You’ll save money while you learn the city."
+  ],
+  "polished": [
+   "Point, example, result",
+   "I’d stay at home for the first year. My cousin did, and she saved enough for a laptop. This also gave her time to find good roommates."
+  ],
+  "mr": "पहिल्यात सल्ला आणि कारण आहे. दुसऱ्यात एक खरं उदाहरण येतं, आणि “This” ने पुढचा फायदाही जोडला जातो. मुद्दा मात्र एकच."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "choose",
+   "ask": "“Our canteen has changed for the better.” Which sentence belongs in that paragraph?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "The rice is hot now.",
+     "reason": "It **supports** the point."
+    },
+    {
+     "text": "The library opens at nine.",
+     "reason": "It needs **its own** paragraph."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Read aloud helps you to remember.",
+   "accepted": [
+    "Reading aloud helps you to remember.",
+    "Reading aloud helps you remember."
+   ],
+   "reason": "As a subject, it’s **“reading”**."
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "रोज चालल्याने वजन कमी होतं.",
+   "quoteMr": true,
+   "accepted": [
+    "Walking every day helps you to lose weight.",
+    "Walking every day helps you lose weight.",
+    "Walking every day helps people to lose weight.",
+    "Walking every day helps people lose weight.",
+    "Walking every day helps us to lose weight.",
+    "Walking every day helps us lose weight.",
+    "Walking daily helps you to lose weight.",
+    "Walking daily helps you lose weight.",
+    "Walking daily helps people to lose weight.",
+    "Walking daily helps people lose weight.",
+    "Walking daily helps us to lose weight.",
+    "Walking daily helps us lose weight.",
+    "Walking every day reduces your weight.",
+    "Walking every day reduces weight.",
+    "Walking daily reduces your weight.",
+    "Walking daily reduces weight.",
+    "Daily walking helps you to lose weight.",
+    "Daily walking helps you lose weight.",
+    "Daily walking helps people to lose weight.",
+    "Daily walking helps people lose weight.",
+    "Daily walking helps us to lose weight.",
+    "Daily walking helps us lose weight.",
+    "A daily walk helps you to lose weight.",
+    "A daily walk helps you lose weight.",
+    "A daily walk helps people to lose weight.",
+    "A daily walk helps people lose weight.",
+    "A daily walk helps us to lose weight.",
+    "A daily walk helps us lose weight."
+   ],
+   "reason": "चालणं is the subject: **“walking”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Although it rained, but the match went on.",
+   "accepted": [
+    "Although it rained, the match went on.",
+    "It rained, but the match went on."
+   ],
+   "reason": "From lesson 33: **one** joining word."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी त्याच्या उत्तराची वाट बघतोय.",
+   "quoteMr": true,
+   "parts": [
+    "answer",
+    "his",
+    "I’m",
+    "for",
+    "waiting"
+   ],
+   "accepted": [
+    "I’m waiting for his answer."
+   ],
+   "reason": "From lesson 26: **“wait for”** travels together."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "point",
+    "ask": "Where does the point of a paragraph go?",
+    "answer": "In the first sentence. The others support it.",
+    "mr": "एक परिच्छेद, एक मुद्दा."
+   },
+   {
+    "id": "r2",
+    "idea": "link",
+    "ask": "What does “This” stand for at the start of a sentence?",
+    "answer": "The sentence before it.",
+    "mr": "मागचं अख्खं वाक्य."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say सगळं विखुरलेलं, and थोडा वेळ?",
+    "answer": "All over the place, and for a while.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "One of my friend is a pilot.",
+    "accepted": [
+     "One of my friends is a pilot.",
+     "A friend of mine is a pilot."
+    ],
+    "reason": "One **of many**, so “friends”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मोठ्याने हसल्याने ताण कमी होतो.",
+    "quoteMr": true,
+    "accepted": [
+     "Laughing aloud reduces stress.",
+     "Laughing loudly reduces stress.",
+     "Laughing out loud reduces stress.",
+     "Laughing aloud helps to reduce stress.",
+     "Laughing aloud helps reduce stress.",
+     "Laughing loudly helps to reduce stress.",
+     "Laughing loudly helps reduce stress.",
+     "Laughing out loud helps to reduce stress.",
+     "Laughing out loud helps reduce stress."
+    ],
+    "reason": "हसणं is the subject: **“laughing”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "“The lift was broken for a month.” Which sentence follows best?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "For example, we all got fitter.",
+      "reason": "Fitness isn’t **an example** of a broken lift."
+     },
+     {
+      "text": "As a result, we all got fitter.",
+      "reason": "Climbing stairs has **results**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "त्यामुळे सगळ्यांचं काम सोपं होतं.",
+    "quoteMr": true,
+    "parts": [
+     "easier",
+     "makes",
+     "this",
+     "everyone’s work"
+    ],
+    "accepted": [
+     "This makes everyone’s work easier."
+    ],
+    "reason": "त्यामुळे is **“this”**, at the front."
+   }
+  ]
+ }
+}

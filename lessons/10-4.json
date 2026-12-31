@@ -1,0 +1,883 @@
+{
+ "id": "10-4",
+ "chapter": 10,
+ "title": "Cover letters and applications",
+ "titleMr": "अर्जासोबतचं पत्र",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "application",
+  "lead": "Two hundred people have written “I am hardworking”. One has written about a printer. Which letter would you still remember at lunch?",
+  "hook": {
+   "mr": "मला या कामात रस आहे.",
+   "options": [
+    "I’m interested in this job.",
+    "I’m interested to this job."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मला",
+     "या कामात",
+     "रस आहे"
+    ],
+    "en": [
+     "I’m",
+     "interested",
+     "in",
+     "this job"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      2,
+      "key"
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "मराठीत काम**ात** रस असतो, आणि इंग्रजीतही **“in”** च येतो: “interested in”. पुढे क्रिया आली, तर **“interested in working”**."
+  },
+  "whole": {
+   "title": "Half a page, one person",
+   "lead": "Tanvi has no office experience. Watch what she does instead of hiding it.",
+   "rows": [
+    {
+     "text": "Dear Ms Fernandes,"
+    },
+    {
+     "text": "I’m writing about the trainee post on your website.",
+     "note": "Say which job. They may have ten."
+    },
+    {
+     "text": "Last year, I ran our college help desk, which answered about forty questions a day.",
+     "note": "One real thing, with a number.",
+     "lesson": "8-2"
+    },
+    {
+     "text": "What draws me to your team is the way you explain money to people who hate maths.",
+     "note": "Why them, and nobody else?",
+     "lesson": "9-1"
+    },
+    {
+     "text": "I haven’t worked in an office yet, but I’ve learnt to stay calm in front of a long queue.",
+     "note": "Honest, and still strong.",
+     "lesson": "2-3"
+    },
+    {
+     "text": "I’d be glad to come in for an interview at any time that suits you."
+    },
+    {
+     "text": "Yours sincerely,"
+    },
+    {
+     "text": "Tanvi More"
+    }
+   ]
+  },
+  "can": [
+   {
+    "idea": "proof",
+    "mark": "I ran",
+    "en": "Show what you did, not what you are",
+    "mr": "“मी मेहनती आहे” नको, काय केलं ते सांगा"
+   },
+   {
+    "idea": "fit",
+    "mark": "What draws me here",
+    "en": "Say why it’s this place",
+    "mr": "हेच ठिकाण का?"
+   }
+  ],
+  "build": {
+   "en": "What draws me here is your work with schools in small towns, because I went to one myself.",
+   "mr": "छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय, कारण मी स्वतः तशाच एका शाळेत शिकलो."
+  }
+ },
+ "ideas": [
+  {
+   "id": "proof",
+   "menu": "What you’ve done",
+   "title": "Show what you did, not what you are",
+   "titleMr": "“मी मेहनती आहे” नको, काय केलं ते सांगा",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "I am having two years of experience.",
+     "right": "I have two years of experience.",
+     "why": "From lesson 6: you **have** it, all the time.",
+     "mr": "मला दोन वर्षांचा अनुभव आहे."
+    },
+    {
+     "wrong": "I have done a course last year.",
+     "right": "I did a course last year.",
+     "why": "From lesson 7: last year is over, so **“did”**.",
+     "mr": "मी गेल्या वर्षी एक कोर्स केला."
+    },
+    {
+     "wrong": "I passed out of college in 2025.",
+     "right": "I graduated in 2025.",
+     "why": "In most countries, “pass out” means **बेशुद्ध पडणं**!",
+     "mr": "मी २०२५ मध्ये पदवीधर झालो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I ran the college help desk.",
+     "mr": "मी कॉलेजचं हेल्प डेस्क चालवलं."
+    },
+    {
+     "en": "I ran the college help desk for a year.",
+     "add": "for a year",
+     "note": "It’s over, so **“ran”**, with no “have”.",
+     "mr": "मी वर्षभर कॉलेजचं हेल्प डेस्क चालवलं."
+    },
+    {
+     "en": "I ran the college help desk for a year and cut the waiting time from an hour to ten minutes.",
+     "add": "and cut the waiting time from an hour to ten minutes",
+     "note": "**From** here **to** there: a result that people can see.",
+     "mr": "मी वर्षभर कॉलेजचं हेल्प डेस्क चालवलं, आणि थांबायचा वेळ एका तासावरून दहा मिनिटांवर आणला."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Nikhil wants to show that he’s patient. Which line does it?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "I teach maths to six-year-olds.",
+       "reason": "Nobody can do that **without** patience."
+      },
+      {
+       "text": "I’m a very patient person.",
+       "reason": "He says so, but he hasn’t **shown** it."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी दोनशे लोकांसाठी सहल ठरवली.",
+     "quoteMr": true,
+     "parts": [
+      "two hundred people",
+      "organised",
+      "for",
+      "I",
+      "a trip"
+     ],
+     "accepted": [
+      "I organised a trip for two hundred people."
+     ],
+     "reason": "An action and **a number**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I was responsible to train new staff.",
+     "accepted": [
+      "I was responsible for training new staff.",
+      "I trained new staff."
+     ],
+     "reason": "The partner is **“for”**, and then “-ing”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मी पाच मुलांना पोहायला शिकवलं.",
+     "quoteMr": true,
+     "accepted": [
+      "I taught five children to swim.",
+      "I taught five children how to swim.",
+      "I taught five children swimming.",
+      "I taught five kids to swim.",
+      "I taught five kids how to swim.",
+      "I taught five kids swimming.",
+      "I taught 5 children to swim.",
+      "I taught 5 children how to swim.",
+      "I taught 5 children swimming.",
+      "I taught 5 kids to swim.",
+      "I taught 5 kids how to swim.",
+      "I taught 5 kids swimming.",
+      "I have taught five children to swim.",
+      "I have taught five children how to swim.",
+      "I have taught five children swimming.",
+      "I have taught five kids to swim.",
+      "I have taught five kids how to swim.",
+      "I have taught five kids swimming.",
+      "I have taught 5 children to swim.",
+      "I have taught 5 children how to swim.",
+      "I have taught 5 children swimming.",
+      "I have taught 5 kids to swim.",
+      "I have taught 5 kids how to swim.",
+      "I have taught 5 kids swimming.",
+      "I’ve taught five children to swim.",
+      "I’ve taught five children how to swim.",
+      "I’ve taught five children swimming.",
+      "I’ve taught five kids to swim.",
+      "I’ve taught five kids how to swim.",
+      "I’ve taught five kids swimming.",
+      "I’ve taught 5 children to swim.",
+      "I’ve taught 5 children how to swim.",
+      "I’ve taught 5 children swimming.",
+      "I’ve taught 5 kids to swim.",
+      "I’ve taught 5 kids how to swim.",
+      "I’ve taught 5 kids swimming."
+     ],
+     "reason": "शिकवणं is **“teach”**, and शिकणं is “learn”."
+    }
+   ],
+   "model": {
+    "mr": "मी कॉलेजचं हेल्प डेस्क चालवलं.",
+    "en": "I ran the college help desk.",
+    "notice": "चालवणं for a shop, a desk or a club is **“run”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "कॉलेजचं",
+      "हेल्प डेस्क",
+      "चालवलं"
+     ],
+     "en": [
+      "I",
+      "ran",
+      "the college",
+      "help desk"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“मी मेहनती आहे” हे कोणीही लिहू शकतं. **काय केलं** ते लिहिलं, की वाचणारा स्वतःच म्हणतो, हा माणूस मेहनती दिसतो. एक काम आणि **एक आकडा** पुरतो.",
+    "en": "Swap each describing word for **an action**: ran, built, taught, repaired. Then add **a number** or a result. A statement of purpose for a university works the same way, only longer: one thing that happened, what you learnt from it, and what you want to study next."
+   },
+   "takeaway": [
+    "Not “I am hardworking” but “I ran the help desk”.",
+    "गुण नको, काम सांगा."
+   ]
+  },
+  {
+   "id": "fit",
+   "menu": "Why them",
+   "title": "Say why it’s this place",
+   "titleMr": "हेच ठिकाण का?",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "I am interested to join your team.",
+     "right": "I am interested in joining your team.",
+     "why": "After “in”, it’s **“joining”**.",
+     "mr": "मला तुमच्या टीममध्ये यायला आवडेल."
+    },
+    {
+     "wrong": "I applied in many companies.",
+     "right": "I applied to many companies.",
+     "why": "You apply **to** a company, **for** a job.",
+     "mr": "मी बऱ्याच कंपन्यांमध्ये अर्ज केला."
+    },
+    {
+     "wrong": "I wish to join your esteemed organisation.",
+     "right": "I’d like to join your design team.",
+     "why": "“Esteemed” fits every office in the world, so it says **nothing** about this one.",
+     "mr": "मला तुमच्या डिझाइन टीममध्ये यायला आवडेल.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "What draws me here is your work with schools.",
+     "mr": "शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय."
+    },
+    {
+     "en": "What draws me here is your work with schools in small towns.",
+     "add": "in small towns",
+     "note": "The more exact you are, the more they **believe** you.",
+     "mr": "छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय."
+    },
+    {
+     "en": "What draws me here is your work with schools in small towns, because I went to one myself.",
+     "add": "because I went to one myself",
+     "note": "“One” is **a school** in a small town.",
+     "mr": "छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय, कारण मी स्वतः तशाच एका शाळेत शिकलो."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Which line could never be sent to another company?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I’ve always admired your fine work.",
+       "reason": "It would fit **anyone**."
+      },
+      {
+       "text": "I’ve used your bus app for years.",
+       "reason": "It’s about **them**, and it’s about you."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मला तुमच्याकडून खूप शिकायचं आहे.",
+     "quoteMr": true,
+     "parts": [
+      "a lot",
+      "from",
+      "you",
+      "I’d",
+      "to learn",
+      "like"
+     ],
+     "accepted": [
+      "I’d like to learn a lot from you."
+     ],
+     "reason": "-कडून is **“from”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I look forward to meet your team.",
+     "accepted": [
+      "I look forward to meeting your team.",
+      "I’m looking forward to meeting your team."
+     ],
+     "reason": "From lesson 27: this “to” takes **“-ing”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मला मुलांसोबत काम करण्यात रस आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "I’m interested in working with children.",
+      "I’m interested in working with kids.",
+      "I am interested in working with children.",
+      "I am interested in working with kids."
+     ],
+     "reason": "रस असणं is **“interested in”**, and then “-ing”."
+    }
+   ],
+   "model": {
+    "mr": "शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय.",
+    "en": "What draws me here is your work with schools.",
+    "notice": "The reason comes **last**, as in lesson 40."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "शाळांसोबतचं",
+      "तुमचं काम",
+      "मला",
+      "इथे",
+      "घेऊन आलंय"
+     ],
+     "en": [
+      "What draws",
+      "me",
+      "here is",
+      "your work",
+      "with schools"
+     ],
+     "pairs": [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       3,
+       "key"
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "नाव बदलून तेच पत्र दहा ठिकाणी पाठवता येत असेल, तर ते पत्र **कोणासाठीच नाही**. **एक तरी वाक्य** असं हवं, जे फक्त याच ठिकाणाबद्दल आहे.",
+    "en": "Look for one thing that they do, and that **you care about**. Praise such as “your great company” fits everybody, so it reaches nobody. **“What draws me here is”** promises a real reason, and then you have to give one."
+   },
+   "takeaway": [
+    "One line that fits only them.",
+    "एक वाक्य, फक्त त्यांच्यासाठी."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the printer",
+  "title": "The printer",
+  "art": "paper",
+  "lead": "Nikhil is reading his cover letter aloud. Aisha is listening, and eating his peanuts.",
+  "story": [
+   "“I am hardworking, creative and punctual,” read Nikhil. “I pay great attention to detail.”",
+   "“Everyone writes that,” said Aisha. “What have you actually done?”",
+   "Nikhil thought about it. “I repaired the library’s printer. Three engineers had given up on it.”",
+   "“Then write that!”",
+   "So he crossed out the first line, and then most of the second. He wrote about the printer, the three engineers and the one small screw that everybody had missed. The new letter was half as long and twice as good.",
+   "“I’d hire you myself,” said Aisha. “Where are you sending it?”",
+   "Nikhil turned over the advertisement to check the address. He was quiet for a moment.",
+   "“Punctual should go too,” he said. “The last date was yesterday.”"
+  ],
+  "gloss": [
+   [
+    "punctual",
+    "वेळ पाळणारा"
+   ],
+   [
+    "a screw",
+    "स्क्रू"
+   ],
+   [
+    "advertisement",
+    "जाहिरात"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why is the printer better than “hardworking”?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It shows him at work.",
+      "reason": "We can **see** the printer and the screw."
+     },
+     {
+      "text": "It proves that he likes books.",
+      "reason": "The library is only **where** it was."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What happened to the letter when he changed it?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It got shorter and better.",
+      "reason": "**Half as long**, and twice as good."
+     },
+     {
+      "text": "It got longer and clearer.",
+      "reason": "He crossed out **more** than he wrote."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why should “punctual” go?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It’s a difficult word to spell.",
+      "reason": "It isn’t about **spelling**."
+     },
+     {
+      "text": "He’s too late to use it.",
+      "reason": "The last date was **yesterday**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "निखिल पत्रात लिहितो, मी **वेळ पाळतो**, आणि बारकाईने लक्ष देतो. पण अर्जाची **शेवटची तारीख कालच** होती! एवढी एक बारीक गोष्ट त्याच्या नजरेतून सुटली."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "You could use at least four of these in a real letter.",
+  "list": [
+   {
+    "en": "pay attention to",
+    "mr": "-कडे लक्ष देणं",
+    "pair": "You “pay” attention, as if it cost something.",
+    "place": "the lesson",
+    "seen": "pay great attention to detail",
+    "example": "Pay attention to the last line."
+   },
+   {
+    "en": "actually",
+    "mr": "खरं तर, प्रत्यक्षात",
+    "pair": "“Actually” asks for the fact behind the words. It doesn’t mean आत्ता.",
+    "place": "the lesson",
+    "seen": "What have you actually done",
+    "example": "What did he actually say?"
+   },
+   {
+    "en": "cross out",
+    "mr": "खोडणं",
+    "pair": "You cross out a word with a pen.",
+    "place": "the lesson",
+    "seen": "crossed out the first line",
+    "example": "Cross out the wrong answer."
+   },
+   {
+    "en": "half as long",
+    "mr": "निम्म्या लांबीचं",
+    "pair": "“Half as” and “twice as” go in front: twice as good.",
+    "place": "the lesson",
+    "seen": "half as long",
+    "example": "This road is half as long."
+   },
+   {
+    "en": "miss a detail",
+    "mr": "नजरेतून सुटणं",
+    "pair": "“Miss” is for buses, people and things that you don’t notice.",
+    "place": "the lesson",
+    "seen": "everybody had missed",
+    "example": "Did I miss anything?"
+   },
+   {
+    "en": "hire someone",
+    "mr": "कामावर घेणं",
+    "pair": "You hire a person, and you can hire a car too.",
+    "place": "the lesson",
+    "seen": "I’d hire you",
+    "example": "They hired six people in May."
+   },
+   {
+    "en": "the last date",
+    "mr": "शेवटची तारीख",
+    "pair": "Common in India. The rest of the world says “deadline” or “closing date”.",
+    "place": "the lesson",
+    "seen": "The last date was yesterday",
+    "example": "The last date is 5 June."
+   },
+   {
+    "en": "the way you explain",
+    "mr": "तुमची समजावून सांगायची पद्धत",
+    "pair": "पद्धत is “the way”, and there’s no “how” after it.",
+    "place": "the lesson",
+    "seen": "the way you explain money",
+    "example": "I like the way she sings."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I like the way how you cook.",
+    "accepted": [
+     "I like the way you cook.",
+     "I like how you cook."
+    ],
+    "reason": "**“The way”** or “how”, but not both."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "The old road takes an hour, and the new one takes thirty minutes. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The new road is half long.",
+      "reason": "It needs its **“as”**."
+     },
+     {
+      "text": "The new road is half as long.",
+      "reason": "निम्मा is **“half as long”**."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "शेवटच्या ओळीकडे लक्ष दे.",
+    "quoteMr": true,
+    "accepted": [
+     "Pay attention to the last line.",
+     "Please pay attention to the last line."
+    ],
+    "reason": "लक्ष देणं is **“pay attention to”**."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Your half page",
+  "art": "envelope",
+  "lead": "Forget the whole letter for now. The two sentences below are the ones that people remember.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "You’re applying for a course or a summer job. Write two or three sentences: one thing you did, with a number, and one reason that fits only them.",
+    "model": [
+     "Last summer, I taught twelve children in my building to play chess, and two of them now beat me. What draws me to your camp is that you teach outdoors, because my classes were always on the stairs."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "You’re applying for a new job. Write two or three sentences: one thing you did, with a number, and one reason that fits only them.",
+    "model": [
+     "In my last job, I rewrote the phone script, and complaints fell from thirty a week to nine. What draws me to your team is that you publish your mistakes as well as your awards. I’d like to learn how you do that."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "एक काम, एक आकडा.",
+    "One action and one number."
+   ],
+   [
+    "त्यांच्याबद्दल एक खरी गोष्ट.",
+    "One true thing about them."
+   ],
+   [
+    "ती तुमच्याशी कशी जुळते?",
+    "How it connects with you."
+   ]
+  ],
+  "checks": [
+   "Could anybody else have written your first sentence?",
+   "Could your second sentence go to any other company?",
+   "Is there a “hardworking” that you can cross out?"
+  ]
+ },
+ "speak": {
+  "menu": "Say it aloud",
+  "title": "Two hundred letters, one minute",
+  "art": "mic",
+  "lead": "Ms Fernandes phones you. She has your letter in front of her, and she asks, “So why us?” Answer her.",
+  "plan": [
+   [
+    "त्यांची कोणती गोष्ट आवडली?",
+    "Name one thing they do."
+   ],
+   [
+    "तुम्ही काय द्याल?",
+    "Say what you’d bring."
+   ]
+  ],
+  "checks": [
+   "Did you talk about them before you talked about yourself?",
+   "Did you say something that only you could say?"
+  ],
+  "plain": [
+   "One reason",
+   "I use your app every week, and it’s the only one my mother doesn’t call me about."
+  ],
+  "polished": [
+   "A reason and an offer",
+   "I use your app every week, and it’s the only one my mother doesn’t call me about. I’d like to learn how you keep it that simple, and I think I could help with the questions people still ask."
+  ],
+  "mr": "पहिल्यात एक खरं आणि नेमकं कारण आहे. दुसऱ्यात तुम्हाला काय शिकायचंय आणि तुम्ही काय देऊ शकता, तेही येतं."
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I am interested to learn French.",
+   "accepted": [
+    "I am interested in learning French.",
+    "I’m interested in learning French.",
+    "I’d be interested to learn French."
+   ],
+   "reason": "The partner is **“in”**, and then “-ing”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Which line shows that Rohan is careful?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I counted the stock twice a day.",
+     "reason": "It’s **an action**, with a number."
+    },
+    {
+     "text": "I’m careful, honest and very sincere.",
+     "reason": "Three describing words, and **no proof**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मी एक छोटं दुकान चालवलं.",
+   "quoteMr": true,
+   "accepted": [
+    "I ran a small shop.",
+    "I have run a small shop.",
+    "I’ve run a small shop.",
+    "I ran a little shop."
+   ],
+   "reason": "चालवणं for a shop is **“run”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Study in the morning suits me.",
+   "accepted": [
+    "Studying in the morning suits me."
+   ],
+   "reason": "From lesson 45: as a subject, it’s **“studying”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "कंपनीने आपला लोगो बदललाय.",
+   "quoteMr": true,
+   "parts": [
+    "its",
+    "logo",
+    "the company",
+    "changed",
+    "has"
+   ],
+   "accepted": [
+    "The company has changed its logo."
+   ],
+   "reason": "From lesson 41: आपला, for a company, is **“its”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "proof",
+    "ask": "How do you show that you’re hardworking, without using the word?",
+    "answer": "With one action and one number: I ran the help desk for a year.",
+    "mr": "गुण नको, काम सांगा."
+   },
+   {
+    "id": "r2",
+    "idea": "fit",
+    "ask": "How do you open the line about why you chose them?",
+    "answer": "What draws me here is. And then one real reason.",
+    "mr": "एक वाक्य, फक्त त्यांच्यासाठी."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "How do you say खोडणं, and कामावर घेणं?",
+    "answer": "Cross out, and hire someone.",
+    "mr": "दोन्ही वापरून एक वाक्य म्हणा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "She is responsible to buy the food.",
+    "accepted": [
+     "She is responsible for buying the food.",
+     "She’s responsible for buying the food.",
+     "She buys the food."
+    ],
+    "reason": "**“Responsible for”**, and then “-ing”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी तीन कंपन्यांमध्ये अर्ज केला.",
+    "quoteMr": true,
+    "accepted": [
+     "I applied to three companies.",
+     "I applied to 3 companies.",
+     "I’ve applied to three companies.",
+     "I’ve applied to 3 companies.",
+     "I have applied to three companies.",
+     "I have applied to 3 companies."
+    ],
+    "reason": "You apply **to** a company."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You finished college in 2024. What do you tell someone in London?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "I passed out in 2024.",
+      "reason": "They’ll ask whether you **felt better** afterwards."
+     },
+     {
+      "text": "I graduated in 2024.",
+      "reason": "It’s understood **everywhere**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "मी वर्षभर ग्रंथालय चालवलं.",
+    "quoteMr": true,
+    "parts": [
+     "the library",
+     "for",
+     "ran",
+     "I",
+     "a year"
+    ],
+    "accepted": [
+     "I ran the library for a year."
+    ],
+    "reason": "It’s over: **“ran”**."
+   }
+  ]
+ }
+}

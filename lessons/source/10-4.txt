@@ -1,0 +1,135 @@
+title Cover letters and applications | अर्जासोबतचं पत्र
+scene application
+lead Two hundred people have written "I am hardworking". One has written about a printer. Which letter would you still remember at lunch?
+hook मला या कामात रस आहे. | *I'm interested in this job. | I'm interested to this job.
+hookloom मला;या कामात;रस आहे > I'm;interested;in;this job > 0-0 1-3 1-2! 2-1 ^2
+hookwhy मराठीत काम**ात** रस असतो, आणि इंग्रजीतही **"in"** च येतो: "interested in". पुढे क्रिया आली, तर **"interested in working"**.
+
++ whole | Half a page, one person | Tanvi has no office experience. Watch what she does instead of hiding it.
+b Dear Ms Fernandes,
+b I'm writing about the trainee post on your website. | Say which job. They may have ten.
+b Last year, I ran our college help desk, which answered about forty questions a day. | One real thing, with a number. | 8-2
+b What draws me to your team is the way you explain money to people who hate maths. | Why them, and nobody else? | 9-1
+b I haven't worked in an office yet, but I've learnt to stay calm in front of a long queue. | Honest, and still strong. | 2-3
+b I'd be glad to come in for an interview at any time that suits you.
+b Yours sincerely,
+b Tanvi More
+
+= proof | Show what you did, not what you are | "मी मेहनती आहे" नको, काय केलं ते सांगा | I ran | badge | What you've done
+m मी कॉलेजचं हेल्प डेस्क चालवलं. | I ran the college help desk. | चालवणं for a shop, a desk or a club is **"run"**.
+l मी;कॉलेजचं;हेल्प डेस्क;चालवलं > I;ran;the college;help desk > 0-0 1-2 2-3 3-1! ^1
+u "मी मेहनती आहे" हे कोणीही लिहू शकतं. **काय केलं** ते लिहिलं, की वाचणारा स्वतःच म्हणतो, हा माणूस मेहनती दिसतो. एक काम आणि **एक आकडा** पुरतो.
+v Swap each describing word for **an action**: ran, built, taught, repaired. Then add **a number** or a result. A statement of purpose for a university works the same way, only longer: one thing that happened, what you learnt from it, and what you want to study next.
+k Not "I am hardworking" but "I ran the help desk". | गुण नको, काम सांगा.
+g I ran the college help desk for a year. | for a year | It's over, so **"ran"**, with no "have". | मी वर्षभर कॉलेजचं हेल्प डेस्क चालवलं.
+g I ran the college help desk for a year and cut the waiting time from an hour to ten minutes. | and cut the waiting time from an hour to ten minutes | **From** here **to** there: a result that people can see. | मी वर्षभर कॉलेजचं हेल्प डेस्क चालवलं, आणि थांबायचा वेळ एका तासावरून दहा मिनिटांवर आणला.
+x I am having two years of experience. | I have two years of experience. | From lesson 6: you **have** it, all the time. | मला दोन वर्षांचा अनुभव आहे.
+x I have done a course last year. | I did a course last year. | From lesson 7: last year is over, so **"did"**. | मी गेल्या वर्षी एक कोर्स केला.
+X I passed out of college in 2025. | I graduated in 2025. | In most countries, "pass out" means **बेशुद्ध पडणं**! | मी २०२५ मध्ये पदवीधर झालो.
+c Nikhil wants to show that he's patient. Which line does it?
+* I teach maths to six-year-olds. | Nobody can do that **without** patience.
+- I'm a very patient person. | He says so, but he hasn't **shown** it.
+a मी दोनशे लोकांसाठी सहल ठरवली. | I ; organised ; a trip ; for ; two hundred people. | An action and **a number**.
+f I was responsible to train new staff. | I was responsible for training new staff. // I trained new staff. | The partner is **"for"**, and then "-ing".
+s मी पाच मुलांना पोहायला शिकवलं. | I taught [five/5] [children/kids] [to swim/how to swim/swimming]. // I have taught [five/5] [children/kids] [to swim/how to swim/swimming]. // I've taught [five/5] [children/kids] [to swim/how to swim/swimming]. | शिकवणं is **"teach"**, and शिकणं is "learn".
+no I learnt five children to swim. | I teached five children to swim.
+
+= fit | Say why it's this place | हेच ठिकाण का? | What draws me here | lens | Why them
+m शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय. | What draws me here is your work with schools. | The reason comes **last**, as in lesson 40.
+l शाळांसोबतचं;तुमचं काम;मला;इथे;घेऊन आलंय > What draws;me;here is;your work;with schools > 0-4 1-3! 2-1 3-2 4-0 ^3
+u नाव बदलून तेच पत्र दहा ठिकाणी पाठवता येत असेल, तर ते पत्र **कोणासाठीच नाही**. **एक तरी वाक्य** असं हवं, जे फक्त याच ठिकाणाबद्दल आहे.
+v Look for one thing that they do, and that **you care about**. Praise such as "your great company" fits everybody, so it reaches nobody. **"What draws me here is"** promises a real reason, and then you have to give one.
+k One line that fits only them. | एक वाक्य, फक्त त्यांच्यासाठी.
+g What draws me here is your work with schools in small towns. | in small towns | The more exact you are, the more they **believe** you. | छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय.
+g What draws me here is your work with schools in small towns, because I went to one myself. | because I went to one myself | "One" is **a school** in a small town. | छोट्या गावांतल्या शाळांसोबतचं तुमचं काम मला इथे घेऊन आलंय, कारण मी स्वतः तशाच एका शाळेत शिकलो.
+x I am interested to join your team. | I am interested in joining your team. | After "in", it's **"joining"**. | मला तुमच्या टीममध्ये यायला आवडेल.
+x I applied in many companies. | I applied to many companies. | You apply **to** a company, **for** a job. | मी बऱ्याच कंपन्यांमध्ये अर्ज केला.
+X I wish to join your esteemed organisation. | I'd like to join your design team. | "Esteemed" fits every office in the world, so it says **nothing** about this one. | मला तुमच्या डिझाइन टीममध्ये यायला आवडेल.
+c Which line could never be sent to another company?
+* I've used your bus app for years. | It's about **them**, and it's about you.
+- I've always admired your fine work. | It would fit **anyone**.
+a मला तुमच्याकडून खूप शिकायचं आहे. | I'd ; like ; to learn ; a lot ; from ; you. | -कडून is **"from"**.
+f I look forward to meet your team. | I look forward to meeting your team. // I'm looking forward to meeting your team. | From lesson 27: this "to" takes **"-ing"**.
+s मला मुलांसोबत काम करण्यात रस आहे. | [I'm/I am] interested in working with [children/kids]. | रस असणं is **"interested in"**, and then "-ing".
+no I am interested to work with children. | I have interest to work with children.
+
++ read | The printer | paper | Nikhil is reading his cover letter aloud. Aisha is listening, and eating his peanuts.
+p "I am hardworking, creative and punctual," read Nikhil. "I pay great attention to detail."
+p "Everyone writes that," said Aisha. "What have you actually done?"
+p Nikhil thought about it. "I repaired the library's printer. Three engineers had given up on it."
+p "Then write that!"
+p So he crossed out the first line, and then most of the second. He wrote about the printer, the three engineers and the one small screw that everybody had missed. The new letter was half as long and twice as good.
+p "I'd hire you myself," said Aisha. "Where are you sending it?"
+p Nikhil turned over the advertisement to check the address. He was quiet for a moment.
+p "Punctual should go too," he said. "The last date was yesterday."
+gl punctual | वेळ पाळणारा
+gl a screw | स्क्रू
+gl advertisement | जाहिरात
+c Why is the printer better than "hardworking"?
+* It shows him at work. | We can **see** the printer and the screw.
+- It proves that he likes books. | The library is only **where** it was.
+c What happened to the letter when he changed it?
+* It got shorter and better. | **Half as long**, and twice as good.
+- It got longer and clearer. | He crossed out **more** than he wrote.
+c Why should "punctual" go?
+* He's too late to use it. | The last date was **yesterday**.
+- It's a difficult word to spell. | It isn't about **spelling**.
+j निखिल पत्रात लिहितो, मी **वेळ पाळतो**, आणि बारकाईने लक्ष देतो. पण अर्जाची **शेवटची तारीख कालच** होती! एवढी एक बारीक गोष्ट त्याच्या नजरेतून सुटली.
+
++ words | You could use at least four of these in a real letter.
+w pay attention to | -कडे लक्ष देणं | You "pay" attention, as if it cost something. | pay great attention to detail | Pay attention to the last line.
+w actually | खरं तर, प्रत्यक्षात | "Actually" asks for the fact behind the words. It doesn't mean आत्ता. | What have you actually done | What did he actually say?
+w cross out | खोडणं | You cross out a word with a pen. | crossed out the first line | Cross out the wrong answer.
+w half as long | निम्म्या लांबीचं | "Half as" and "twice as" go in front: twice as good. | half as long | This road is half as long.
+w miss a detail | नजरेतून सुटणं | "Miss" is for buses, people and things that you don't notice. | everybody had missed | Did I miss anything?
+w hire someone | कामावर घेणं | You hire a person, and you can hire a car too. | I'd hire you | They hired six people in May.
+w the last date | शेवटची तारीख | Common in India. The rest of the world says "deadline" or "closing date". | The last date was yesterday | The last date is 5 June.
+w the way you explain | तुमची समजावून सांगायची पद्धत | पद्धत is "the way", and there's no "how" after it. | the way you explain money | I like the way she sings.
+f I like the way how you cook. | I like the way you cook. // I like how you cook. | **"The way"** or "how", but not both.
+c The old road takes an hour, and the new one takes thirty minutes. What do you say?
+* The new road is half as long. | निम्मा is **"half as long"**.
+- The new road is half long. | It needs its **"as"**.
+s शेवटच्या ओळीकडे लक्ष दे. | Pay attention to the last line. // Please pay attention to the last line. | लक्ष देणं is **"pay attention to"**.
+no Give attention on the last line. | Keep attention to last line.
+
++ write | Your half page | envelope | Forget the whole letter for now. The two sentences below are the ones that people remember.
+t College | You're applying for a course or a summer job. Write two or three sentences: one thing you did, with a number, and one reason that fits only them.
+y Last summer, I taught twelve children in my building to play chess, and two of them now beat me. What draws me to your camp is that you teach outdoors, because my classes were always on the stairs.
+t Work | You're applying for a new job. Write two or three sentences: one thing you did, with a number, and one reason that fits only them.
+y In my last job, I rewrote the phone script, and complaints fell from thirty a week to nine. What draws me to your team is that you publish your mistakes as well as your awards. I'd like to learn how you do that.
+n एक काम, एक आकडा. | One action and one number.
+n त्यांच्याबद्दल एक खरी गोष्ट. | One true thing about them.
+n ती तुमच्याशी कशी जुळते? | How it connects with you.
+h Could anybody else have written your first sentence?
+h Could your second sentence go to any other company?
+h Is there a "hardworking" that you can cross out?
+
++ speak | Two hundred letters, one minute | Ms Fernandes phones you. She has your letter in front of her, and she asks, "So why us?" Answer her.
+sp One reason | I use your app every week, and it's the only one my mother doesn't call me about.
+sq A reason and an offer | I use your app every week, and it's the only one my mother doesn't call me about. I'd like to learn how you keep it that simple, and I think I could help with the questions people still ask.
+sm पहिल्यात एक खरं आणि नेमकं कारण आहे. दुसऱ्यात तुम्हाला काय शिकायचंय आणि तुम्ही काय देऊ शकता, तेही येतं.
+n त्यांची कोणती गोष्ट आवडली? | Name one thing they do.
+n तुम्ही काय द्याल? | Say what you'd bring.
+h Did you talk about them before you talked about yourself?
+h Did you say something that only you could say?
+
++ test
+f I am interested to learn French. | I am interested in learning French. // I'm interested in learning French. // I'd be interested to learn French. | The partner is **"in"**, and then "-ing".
+c Which line shows that Rohan is careful?
+* I counted the stock twice a day. | It's **an action**, with a number.
+- I'm careful, honest and very sincere. | Three describing words, and **no proof**.
+s मी एक छोटं दुकान चालवलं. | I ran a small shop. // I have run a small shop. // I've run a small shop. // I ran a little shop. | चालवणं for a shop is **"run"**.
+no I drove a small shop.
+f Study in the morning suits me. | Studying in the morning suits me. | From lesson 45: as a subject, it's **"studying"**.
+a कंपनीने आपला लोगो बदललाय. | The company ; has ; changed ; its ; logo. | From lesson 41: आपला, for a company, is **"its"**.
++ revision
+r proof | How do you show that you're hardworking, without using the word? | With one action and one number: I ran the help desk for a year. | गुण नको, काम सांगा.
+r fit | How do you open the line about why you chose them? | What draws me here is. And then one real reason. | एक वाक्य, फक्त त्यांच्यासाठी.
+r words | How do you say खोडणं, and कामावर घेणं? | Cross out, and hire someone. | दोन्ही वापरून एक वाक्य म्हणा.
+f She is responsible to buy the food. | She is responsible for buying the food. // She's responsible for buying the food. // She buys the food. | **"Responsible for"**, and then "-ing".
+s मी तीन कंपन्यांमध्ये अर्ज केला. | I applied to [three/3] companies. // [I've/I have] applied to [three/3] companies. | You apply **to** a company.
+no I applied in three companies.
+c You finished college in 2024. What do you tell someone in London?
+* I graduated in 2024. | It's understood **everywhere**.
+- I passed out in 2024. | They'll ask whether you **felt better** afterwards.
+a मी वर्षभर ग्रंथालय चालवलं. | I ; ran ; the library ; for ; a year. | It's over: **"ran"**.

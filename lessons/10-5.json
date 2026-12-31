@@ -1,0 +1,376 @@
+{
+ "id": "10-5",
+ "kind": "test",
+ "chapter": 10,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "posting",
+  "lead": "The water in the building has been off since Monday, and everybody has asked Omkar to write to the owner. He has the facts. Can you help him with the lines?",
+  "parts": [
+   [
+    "Eight questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "8 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "choose",
+   "ask": "Which line should his email begin with?",
+   "correct": 1,
+   "options": [
+    {
+     "text": "We’re writing on behalf of everyone.",
+     "reason": "It delays **the news**."
+    },
+    {
+     "text": "We’ve had no water since Monday.",
+     "reason": "It gives **the change** that the owner must know about."
+    }
+   ],
+   "checks": [
+    "10-1",
+    "news"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "कृपया शनिवारपर्यंत उत्तर द्या.",
+   "quoteMr": true,
+   "accepted": [
+    "Please reply by Saturday.",
+    "Please respond by Saturday.",
+    "Please answer by Saturday.",
+    "Please let us know by Saturday.",
+    "Please let me know by Saturday.",
+    "Could you please reply by Saturday?",
+    "Could you please respond by Saturday?",
+    "Could you reply by Saturday?",
+    "Could you respond by Saturday?",
+    "Would you please reply by Saturday?",
+    "Would you please respond by Saturday?",
+    "Would you reply by Saturday?",
+    "Would you respond by Saturday?",
+    "Please get back to us by Saturday.",
+    "Please get back to me by Saturday."
+   ],
+   "reason": "A last date takes **“by”**.",
+   "checks": [
+    "10-1",
+    "reply"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तुम्ही प्लंबर पाठवाल का?",
+   "quoteMr": true,
+   "accepted": [
+    "I was wondering if you could send a plumber.",
+    "I was wondering whether you could send a plumber.",
+    "Could you please send a plumber?",
+    "Could you please send us a plumber?",
+    "Could you send a plumber?",
+    "Could you send us a plumber?",
+    "Would you please send a plumber?",
+    "Would you please send us a plumber?",
+    "Would you send a plumber?",
+    "Would you send us a plumber?",
+    "Can you please send a plumber?",
+    "Can you please send us a plumber?",
+    "Can you send a plumber?",
+    "Can you send us a plumber?",
+    "Could you send a plumber, please?",
+    "Would you send a plumber, please?",
+    "Can you send a plumber, please?"
+   ],
+   "reason": "Either way, the polite word is **“could”** or “would”.",
+   "checks": [
+    "10-2",
+    "ask"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We can wait for more two days.",
+   "accepted": [
+    "We can wait for two more days.",
+    "We can wait two more days."
+   ],
+   "reason": "**The number** comes first.",
+   "checks": [
+    "10-2",
+    "time"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Carry water upstairs is hard for the older people.",
+   "accepted": [
+    "Carrying water upstairs is hard for the older people.",
+    "It is hard for the older people to carry water upstairs.",
+    "It’s hard for the older people to carry water upstairs."
+   ],
+   "reason": "As a subject, it’s **“carrying”**.",
+   "checks": [
+    "10-3",
+    "point"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "त्यामुळे सगळ्यांना उशीर होतो.",
+   "quoteMr": true,
+   "accepted": [
+    "This makes everyone late.",
+    "This makes everybody late.",
+    "As a result, everyone is late.",
+    "As a result, everybody is late.",
+    "As a result, we’re all late.",
+    "As a result, we are all late.",
+    "As a result, everyone gets late.",
+    "As a result, everybody gets late.",
+    "Because of this, everyone is late.",
+    "Because of this, everybody is late.",
+    "Because of this, we’re all late.",
+    "Because of this, we are all late.",
+    "Because of this, everyone gets late.",
+    "Because of this, everybody gets late."
+   ],
+   "reason": "त्यामुळे is **“this”**, and it makes everyone late.",
+   "checks": [
+    "10-3",
+    "link"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "choose",
+   "ask": "The owner asks, “Can you manage the repair yourselves?” Which answer helps him to trust Omkar?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I ran the hostel’s repairs for a year.",
+     "reason": "**An action** and a length of time."
+    },
+    {
+     "text": "I’m very responsible, honest and good with tools.",
+     "reason": "Three describing words, and **no proof**."
+    }
+   ],
+   "checks": [
+    "10-4",
+    "proof"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तुमचं काम मला आवडतं, म्हणून मी लिहितोय.",
+   "quoteMr": true,
+   "accepted": [
+    "I’m writing because I like your work.",
+    "I am writing because I like your work.",
+    "I like your work, so I’m writing.",
+    "I like your work, so I am writing.",
+    "I’m writing because I like the work you do.",
+    "I am writing because I like the work you do.",
+    "I like your work, and that’s why I’m writing.",
+    "I like your work, and that’s why I am writing."
+   ],
+   "reason": "“Because” or **“so”**, and never both.",
+   "checks": [
+    "10-4",
+    "fit"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Eight lines for Omkar",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "q8"
+   ]
+  }
+ ],
+ "title": "Test: emails and writing",
+ "titleMr": "चाचणी: ईमेल आणि लेखन",
+ "write": {
+  "menu": "A real task",
+  "title": "The email that gets the water back",
+  "art": "envelope",
+  "lead": "He’s a busy man with four buildings. He’ll read it on his phone, probably on a scooter. Make every line work.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "Write Omkar’s email in 60 to 80 words: what has happened, what it means for people, what you’d like the owner to do, and by when.",
+    "model": [
+     "Subject: No water in B wing since Monday",
+     "Dear Mr Deshmukh,",
+     "We’ve had no water in B wing since Monday morning. Carrying buckets to the third floor is hard for the older people, and two of them have already missed the doctor. This can’t wait until the weekend.",
+     "I was wondering if you could send a plumber by Thursday evening. I’ll be at home all day to open the pump room.",
+     "Kind regards,",
+     "Omkar Joshi, B 304"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "विषय: काय आणि कधीपासून.",
+    "Subject: what, and since when."
+   ],
+   [
+    "परिणाम: लोकांना काय त्रास होतोय.",
+    "What it means for the people there."
+   ],
+   [
+    "विनंती आणि तारीख.",
+    "One request, and one date."
+   ],
+   [
+    "तुम्ही काय मदत करू शकता.",
+    "What you can do to help."
+   ]
+  ],
+  "checks": [
+   "He’d know what to do after reading the subject and the first two lines.",
+   "Each paragraph has one job.",
+   "The request has a day or a time in it.",
+   "You sound firm, and nobody has been shouted at."
+  ]
+ },
+ "later": [
+  "q2",
+  "q3",
+  "q6"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "तुमचं उत्तर आलं नाही.",
+    "plain": "You didn’t reply.",
+    "ask": "A client hasn’t answered in ten days, and you need them. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "I’m beginning to think that you’ve moved to a place with no letters.",
+      "fits": "an old friend has been silent since Diwali"
+     },
+     {
+      "kind": "polished",
+      "text": "I know you’re busy, so here’s the one thing I need: a yes or a no on the blue design.",
+      "fits": "you want an answer, not an argument"
+     }
+    ],
+    "why": "पहिल्यात दोष नाही, आणि उत्तर द्यायला **एकच शब्द पुरतो**. दुसऱ्यात मित्र अशा ठिकाणी राहायला गेलाय, जिथे **पत्रंच पोहोचत नाहीत**, अशी कल्पना आहे. तक्रार आहे, पण हसून."
+   },
+   {
+    "id": "way2",
+    "mr": "मला ही नोकरी हवी आहे.",
+    "plain": "I want this job.",
+    "ask": "It’s the last line of your application. Which one fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "I’d like this job so much that I’ve already chosen my chair.",
+      "fits": "you got the job last week, and you’re telling your new team"
+     },
+     {
+      "kind": "polished",
+      "text": "I’d be glad to show you what I could do in the first month.",
+      "fits": "they don’t know you yet"
+     }
+    ],
+    "why": "पहिल्यात “मला हवंय” च्या जागी **“मी काय देईन”** येतं. दुसरं नोकरी मिळाल्यावर मजेशीर वाटतं, पण अर्जात नको: खुर्ची निवडणारा माणूस **जरा घाईत** वाटतो!"
+   },
+   {
+    "id": "way3",
+    "mr": "माफ करा, उशीर झाला.",
+    "plain": "Sorry it’s late.",
+    "ask": "You’re sending your sister her birthday present in November. Her birthday is in June. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "I’m not late. I’m the first person to wish you for next year.",
+      "fits": "she’s laughing at you already"
+     },
+     {
+      "kind": "polished",
+      "text": "I’m sorry that this is so late. I wanted to find the right one.",
+      "fits": "someone was really hurt by the delay"
+     }
+    ],
+    "why": "पहिल्यात एक माफी आणि एक कारण, **बस तेवढंच**. दुसऱ्यात भाऊ उशीर मान्यच करत नाही: म्हणतो, मी तर **पुढच्या वर्षीसाठी सगळ्यात पहिला** आहे!"
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "मला ईमेल लिहायला वेळ लागतो.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "I take a long time to write an email.",
+    "polished": "I like to write an email, leave it for an hour, and then send half of it.",
+    "witty": "I write slowly, but I delete fast."
+   },
+   "note": "Yours can be different and just as good. The polished line turns a slow habit into a careful one.",
+   "takeaway": [
+    "Write it, leave it, and cut it in half.",
+    "लिहा, थोडा वेळ बाजूला ठेवा, आणि मग निम्मं करा."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "Your emails say what’s needed, and stop. You’re ready for chapter 11: interviews, meetings and calls.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

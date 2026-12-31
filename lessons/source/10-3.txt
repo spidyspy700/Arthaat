@@ -1,0 +1,132 @@
+title One idea, one paragraph | एक परिच्छेद, एक मुद्दा
+scene tiffin
+lead Open a tiffin box, and every dish has a place of its own. Now open the last long thing you wrote. Do the ideas have a place of their own, or is the pickle in the shrikhand?
+hook सकाळी चालण्याने डोकं शांत होतं. | *Walking in the morning clears your head. | Walk in the morning clears your head.
+hookloom सकाळी;चालण्याने;डोकं;शांत होतं > Walking;in the morning;clears;your head > 0-1 1-0! 2-3 3-2 ^0
+hookwhy चालणं ही गोष्ट वाक्याच्या सुरुवातीला आली, की इंग्रजीत **"-ing"** हवं: **"Walking"**. "Walk" म्हटलं, तर ती आज्ञा वाटते.
+
++ whole | One paragraph, taken apart | Every sentence has a job. Can you see why none of them could move to another paragraph?
+b Living at home has one big advantage: somebody else remembers the gas bill. | The first sentence makes the point. | 9-2
+b My cousin, who lives alone, once ate cold food for three days because she had forgotten to pay it. | An example that people can see. | 8-2
+b This never happens to me. | "This" holds the hand of the sentence before.
+b My grandmother reads the meter herself, and nobody argues with her about numbers. | A detail that only you know.
+b I may leave one day, but I'll have to take her with me. | Back to the point, with a smile. | 8-1
+
+= point | The first sentence makes the point | पहिलं वाक्यच मुद्दा सांगतं | one big advantage | flag | The point comes first
+m घरी राहण्याचा एक मोठा फायदा आहे. | Living at home has one big advantage. | The reader now knows what the paragraph is about: **one** advantage.
+l घरी राहण्याचा;एक;मोठा;फायदा;आहे > Living at home;has;one;big;advantage > 0-0 1-2! 2-3 3-4 4-1 ^2
+u गोष्ट सांगताना मुद्दा शेवटी आला, तरी मजा येते. इंग्रजी परिच्छेदात मात्र **पहिलं वाक्यच मुद्दा सांगतं**, आणि बाकीची वाक्यं त्याला आधार देतात. दुसरा मुद्दा आला, की **दुसरा परिच्छेद**.
+v Try this: read only the first sentence of each paragraph. If they tell the story **by themselves**, your page is in good order. When an action is the subject, use **"-ing"**: Living at home, walking to work.
+k One paragraph, one point, and the point goes first. | एक परिच्छेद, एक मुद्दा. तो आधी.
+g Living at home has one big advantage for a student. | for a student | An advantage **for whom**? | विद्यार्थ्यासाठी घरी राहण्याचा एक मोठा फायदा आहे.
+g Living at home has one big advantage for a student: somebody else does the worrying. | : somebody else does the worrying | From lesson 41: **the colon** opens the door to the answer. | विद्यार्थ्यासाठी घरी राहण्याचा एक मोठा फायदा आहे: काळजी दुसरं कोणीतरी करतं.
+x Stay at home has many advantages. | Staying at home has many advantages. | As a subject, it's **"staying"**. | घरी राहण्याचे बरेच फायदे आहेत.
+x One of the reason is the food. | One of the reasons is the food. | One **of many**, so "reasons". | एक कारण म्हणजे जेवण.
+X Nowadays people are giving more importance to health. | Nowadays, health matters more to people. | It's correct, but **heavy**. Let one strong word do the work. | हल्ली लोकांना आरोग्य जास्त महत्त्वाचं वाटतं.
+c You're writing a paragraph about cycling to work. Which sentence goes first?
+* Cycling to work saves me an hour. | It makes **the point**.
+- I bought a red cycle last June. | That's a detail. It can come **later**.
+a वाट बघण्याचे दोन तोटे आहेत. | Waiting ; has ; two ; disadvantages. | वाट बघणं is the subject: **"waiting"**.
+f Wake up early gives you a quiet hour. | Waking up early gives you a quiet hour. // Getting up early gives you a quiet hour. | As a subject, it's **"waking up"**.
+s पुस्तकं वाचल्याने झोप चांगली लागते. | Reading books helps [you/me/us/people] [to/] sleep [better/well]. // Reading [a book/books] helps [you/me/us/people] [to/] sleep [better/well]. // Reading books gives [you/me/us/people] good sleep. // Reading helps [you/me/us/people] [to/] sleep [better/well]. | वाचणं is the subject here: **"reading"**.
+no Read books helps you sleep better.
+
+= link | "This" holds the hand of the last sentence | "This" मागच्या वाक्याचा हात धरतो | This | clip | One sentence leads to the next
+m त्यामुळे रोज दोन तास वाचतात. | This saves two hours a day. | "This" is **the whole sentence** that came before.
+l त्यामुळे;रोज;दोन तास;वाचतात > This;saves;two hours;a day > 0-0! 1-3 2-2 3-1 ^0
+u "त्यामुळे" मागच्या वाक्याचा हात धरतो आणि पुढे नेतो. इंग्रजीत ते काम बहुतेक वेळा **"This"** करतं. कोणतं "This", ते मागच्या वाक्यातून **लगेच कळलं पाहिजे**.
+v **"This"** points back to what you've just said. **"As a result"** and "for example" tell the reader what's coming. One or two of them in a paragraph are enough, because good ideas in the right order hold hands by themselves.
+k This, as a result, for example. | This: मागचं. As a result: त्याचा परिणाम.
+g This saves two hours a day, or ten hours a week. | or ten hours a week | The same fact, in **a bigger number**. | त्यामुळे रोज दोन तास, म्हणजे आठवड्याला दहा तास वाचतात.
+g This saves two hours a day, or ten hours a week, which is enough to learn the guitar badly. | which is enough to learn the guitar badly | "Which" stands for **the ten hours**. | त्यामुळे रोज दोन तास, म्हणजे आठवड्याला दहा तास वाचतात, आणि तेवढ्यात गिटार वाईट वाजवायला नक्कीच शिकता येतं.
+x Due to this reason, we left early. | For this reason, we left early. | With "reason", it's **"for"**. | या कारणामुळे आम्ही लवकर निघालो.
+x I like dogs. For example, cows too. | I like animals. For example, I like dogs. | An example must be **one of the things** you named. | मला प्राणी आवडतात. उदाहरणार्थ, कुत्रे.
+X We sell tea, coffee and etc. | We sell tea, coffee, etc. | "Etc." already means **"and the rest"**. | आम्ही चहा, कॉफी वगैरे विकतो.
+c "He missed three buses last week." Which sentence follows best?
+* As a result, he now cycles. | Cycling is **what came of it**.
+- For example, he now cycles. | Cycling isn't **an example** of a missed bus.
+a उदाहरणार्थ, माझा भाऊ रोज धावतो. | For example, ; my brother ; runs ; every day. | "For example" opens the sentence, with **a comma**.
+f Because of this reason, I said no. | For this reason, I said no. // Because of this, I said no. | It's **"for this reason"** or "because of this".
+s त्यामुळे पैसे वाचतात. | This saves money. // That saves money. // It saves money. // This saves [us/you/me] money. // As a result, [we save/you save/I save] money. | त्यामुळे is **"this"**, and it does the saving.
+no Because of that money saves.
+
++ read | All good food | cards | Isha has written an essay about her life at college. Aaji is the first to read it.
+p Isha showed Aaji her essay. It was one long paragraph about friendship, trains, exams and mangoes.
+p "It's all over the place," said Aaji.
+p "But every sentence is good!" said Isha.
+p Aaji said nothing. The next day, Isha opened her tiffin in the library and found the rice, the dal, the pickle and the shrikhand in one heap. She rang home at once.
+p "Aaji! What happened to my lunch?"
+p "I don't know what you mean," said Aaji. "Every dish is good."
+p Isha looked at the orange shrikhand for a while. Then she took out her essay and cut it into four paragraphs, writing with one hand and eating bravely with the other.
+p It came back on Friday with a note from her teacher. "Excellent work. Each paragraph has a clear idea of its own. But why does the second one smell of pickle?"
+gl in one heap | एकाच ढिगात
+gl rang home | घरी फोन केला
+gl eating bravely | धीर करून खात
+c Why did Aaji mix the lunch?
+* She was showing Isha her essay. | Good things in one heap aren't **good any more**.
+- She was in a hurry that day. | She did it **on purpose**.
+c What did Isha change?
+* the order of her ideas | She **cut it into four**, one idea each.
+- the subject of her essay | The ideas are **the same**.
+c Why does the paper smell of pickle?
+* She wrote it over lunch. | One hand wrote, and **the other** ate.
+- Aaji packed it in the tiffin. | Isha **took it out** herself.
+j आजी एक शब्दही शिकवत नाही, फक्त **डबा कालवून पाठवते**! ईशाला लगेच कळतं. निबंध सुधारला, पण दुसऱ्या परिच्छेदाला **लोणच्याचा वास** राहिलाच.
+
++ words | Three of these help you to talk about writing. Can you find them?
+w all over the place | सगळं विखुरलेलं, गोंधळ | It's said of rooms, hair and essays. | It's all over the place | My notes are all over the place.
+w say nothing | काहीच न बोलणं | English says no once: "say nothing" or "not say anything". | Aaji said nothing | He looked at me and said nothing.
+w what happened to | -चं काय झालं? | For a thing that's damaged or lost, and for a person you haven't seen. | What happened to my lunch | What happened to your hand?
+w cut something into four | चार भाग करणं | The number of parts comes after "into". | cut it into four | Cut the cake into eight.
+w for a while | थोडा वेळ | It's not short, and it's not long. | for a while | Sit here for a while.
+w with the other | दुसऱ्या हाताने | There are only two hands, so "the other". | with the other | She waved with one hand and held the baby with the other.
+w a clear idea | स्पष्ट कल्पना | "Clear" is for ideas, glass and skies. | a clear idea of its own | I don't have a clear idea of the cost.
+w what you mean | तुला काय म्हणायचंय | मला कळलं नाही can be "I don't know what you mean." | what you mean | I see what you mean.
+f What happened with your bag? It's torn. | What happened to your bag? It's torn. // What's happened to your bag? It's torn. // What has happened to your bag? It's torn. | Something happened **to** the bag.
+c Papers are on the bed, the floor and the fan. What do you say?
+* Your papers are all over the place. | विखुरलेलं is **"all over the place"**.
+- Your papers are in every place all. | The words are there, but **not the phrase**.
+s तो काहीच बोलला नाही. | He said nothing. // He [didn't/did not] say anything. | English says no **once**.
+no He didn't say nothing.
+
++ write | One point, five sentences | paper | Choose something small. A small point, well supported, is worth more than a big one left alone.
+t College | Write one paragraph about something that makes college life easier. Put the point first, give an example, and use "This" once.
+y Sitting in the front row makes college easier. Last term, I sat behind a tall boy and wrote down things that nobody had said. This year, I can see the board, and I can't see the clock. This has changed my marks, and it has also changed my opinion of the front row.
+t Work | Write one paragraph about something that makes your working day easier. Put the point first, give an example, and use "This" once.
+y Writing tomorrow's list tonight makes my mornings easier. On Monday, I came in to three simple lines, and I'd finished two of them before the first call. This also helps me to sleep, because the paper does the remembering. On the days when I forget the list, my colleagues can tell.
+n मुद्दा: पहिलं वाक्य. | Make your point in the first sentence.
+n एक खरा प्रसंग. | Give one real example.
+n This: परिणाम. | Say what comes of it, starting with "This".
+h Can you cover everything but the first sentence and still know the point?
+h Does each sentence belong to that point?
+h Is it clear what "This" stands for?
+
++ speak | One point in thirty seconds | A friend asks, "Should I live in a hostel or at home?" Make one point, and support it.
+sp Point and reason | Stay at home for the first year. You'll save money while you learn the city.
+sq Point, example, result | I'd stay at home for the first year. My cousin did, and she saved enough for a laptop. This also gave her time to find good roommates.
+sm पहिल्यात सल्ला आणि कारण आहे. दुसऱ्यात एक खरं उदाहरण येतं, आणि "This" ने पुढचा फायदाही जोडला जातो. मुद्दा मात्र एकच.
+n तुमचा मुद्दा कोणता? | Say what you'd do.
+n कोणाचं उदाहरण? | Tell them about one person.
+h Did your first sentence answer the question?
+h Did you keep to one point?
+
++ test
+c "Our canteen has changed for the better." Which sentence belongs in that paragraph?
+* The rice is hot now. | It **supports** the point.
+- The library opens at nine. | It needs **its own** paragraph.
+f Read aloud helps you to remember. | Reading aloud helps you to remember. // Reading aloud helps you remember. | As a subject, it's **"reading"**.
+s रोज चालल्याने वजन कमी होतं. | Walking [every day/daily] helps [you/people/us] [to/] lose weight. // Walking [every day/daily] reduces [your/] weight. // [Daily walking/A daily walk] helps [you/people/us] [to/] lose weight. | चालणं is the subject: **"walking"**.
+no Walk daily reduces your weight.
+f Although it rained, but the match went on. | Although it rained, the match went on. // It rained, but the match went on. | From lesson 33: **one** joining word.
+a मी त्याच्या उत्तराची वाट बघतोय. | I'm ; waiting ; for ; his ; answer. | From lesson 26: **"wait for"** travels together.
++ revision
+r point | Where does the point of a paragraph go? | In the first sentence. The others support it. | एक परिच्छेद, एक मुद्दा.
+r link | What does "This" stand for at the start of a sentence? | The sentence before it. | मागचं अख्खं वाक्य.
+r words | How do you say सगळं विखुरलेलं, and थोडा वेळ? | All over the place, and for a while. | दोन्ही वापरून एक वाक्य म्हणा.
+f One of my friend is a pilot. | One of my friends is a pilot. // A friend of mine is a pilot. | One **of many**, so "friends".
+s मोठ्याने हसल्याने ताण कमी होतो. | Laughing [aloud/loudly/out loud] reduces stress. // Laughing [aloud/loudly/out loud] helps [to/] reduce stress. | हसणं is the subject: **"laughing"**.
+no Laugh loudly reduces stress.
+c "The lift was broken for a month." Which sentence follows best?
+* As a result, we all got fitter. | Climbing stairs has **results**.
+- For example, we all got fitter. | Fitness isn't **an example** of a broken lift.
+a त्यामुळे सगळ्यांचं काम सोपं होतं. | This ; makes ; everyone's work ; easier. | त्यामुळे is **"this"**, at the front.
