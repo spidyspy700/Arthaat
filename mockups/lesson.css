@@ -268,3 +268,6 @@ main .whole li:first-child { border-bottom: 1px solid var(--line); padding-block
   main .whole li { gap: 8px; }
   .whole__note { font-size: 15px; }
 }
+
+/* Lesson 60: the writing from lesson 1, above the new one */
+.before { margin-bottom: 1.75rem; }

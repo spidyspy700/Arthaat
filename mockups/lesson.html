@@ -218,7 +218,7 @@ function checklist(items) {
 
 // Lesson 60 opens with what the learner wrote in lesson 1. On a new device there's nothing, so it lends them three sentences.
 function before(borrowed) {
-  const own = firstWords(stores[ids[0]]), box = el('div');
+  const own = firstWords(stores[ids[0]]), box = el('div', 'before');
   box.append(section('पहिल्या धड्यात', own.length ? 'What you wrote in lesson 1' : 'Three sentences to start from'));
   if (!own.length) box.append(el('p', 'note', 'Your sentences from lesson 1 aren’t on this device. If you remember them, use them. If not, borrow these.'));
   for (const text of own.length ? own.map(([, t]) => t) : [borrowed.join('\n')]) {
