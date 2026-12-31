@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { art } from '../js/art.js';
 import { chapters, lessonRange } from '../js/course.js';
-import { camera, milestones, nextMilestone, shown, stops } from '../js/story.js';
+import { camera, glide, milestones, moment, nextMilestone, playsTo, shown, stops } from '../js/story.js';
 
 const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 
@@ -55,4 +55,16 @@ test('a lesson ends with one button: an ending takes one main action, and the re
   const body = page.slice(page.indexOf('function ending('), page.indexOf('const open ='));
   assert.equal(body.match(/'button'/g).length, 1);
   assert.match(body, /'link'/);
+});
+
+test('on a phone, each swipe rests exactly on a scene, and nothing jumps between two of them', () => {
+  const points = [330, ...stops.map((s) => s.at), 3560], last = points.length - 1;
+  assert.equal(playsTo.length, points.length);
+  points.forEach((x, k) => assert.equal(glide(k, points), x));
+  for (const played of [playsTo, playsTo.map(() => 0), [0, 0.6, 0, 0, 0, 0]]) {
+    for (let p = 0; p < last; p += 0.01) {
+      assert.ok(glide(p + 0.01, points) >= glide(p, points));
+      assert.ok(Math.abs(moment(p + 0.01, played) - moment(p, played)) < 0.03, `a jump at ${p}`);
+    }
+  }
 });

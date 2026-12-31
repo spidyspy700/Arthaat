@@ -98,6 +98,10 @@ Work is on branch `week-1`.
 - 2026-12-31 — **Each stop of the story names the time and place, says what happened, and then "तुम्हाला म्हणायचंय:"** *(user: the bus scene confused, and its joke didn't land)*. The joke is now “I’ve gone grey waiting for this bus.” (“I had black hair when…” was correct but made people work the joke out.)
   A joke must be clear from the situation alone.
 
+- 2026-12-31 — **On phones and tablets the story is swiped** *(user: check the phone properly; maybe a slider)*. Tested in Chrome set up as a phone, with real touches and a slowed processor: the scrolled film was smooth, but swipes often
+  stopped between scenes, on a picture with no words. Now every swipe or tap on Next lands on one of six slides, and each slide plays by itself (`glide`, `moment`, `playsTo` in `js/story.js`). The drawing takes the room the words leave
+  (`share` in `js/film.js`) and steps aside on a phone held sideways. With a mouse, scrolling still moves the film. Not tried: Safari, a real phone.
+
 ## Next steps
 **Done:** lessons 1.1 "Word order", 1.2 "It" and "there" and 1.3 "Questions" follow the approved [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md);
 the tests check its pattern for every lesson.

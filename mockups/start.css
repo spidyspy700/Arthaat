@@ -12,8 +12,8 @@ html.cover body { display: block; }
 .cover [hidden] { display: none; }
 
 /* ---------- the film ---------- */
-.film { position: relative; height: 640svh; }
-.film__stage { position: sticky; top: 60px; height: calc(100svh - 60px); overflow: hidden; background: var(--paper); }
+.film { position: relative; height: 760vh; height: 760svh; }
+.film__stage { position: sticky; top: 60px; height: calc(100vh - 60px); height: calc(100svh - 60px); overflow: hidden; background: var(--paper); }
 .film__skip { position: absolute; z-index: 7; bottom: 12px; left: max(20px, 5vw); padding: 10px 14px; border: 1.5px solid var(--ink); border-radius: 5px; background: #fffdf8; color: var(--ink); font-size: 16px; font-weight: 600; text-decoration: none; }
 .film__skip:hover { background: var(--tint); }
 .film__sky { position: absolute; inset: 0; }
@@ -62,7 +62,6 @@ html.cover body { display: block; }
 .say__line .w { display: inline-block; }
 .say__you { margin-top: 10px; color: #7d3f08; font-size: 17px; font-weight: 600; }
 @media (min-width: 760px) {
-  .film { height: 760svh; }
   .hero, .say { grid-template-columns: 1.15fr 1fr; gap: 0 6vw; padding: clamp(24px, 6svh, 64px) max(24px, 5vw) 0; }
   .hero { grid-template-columns: 1.35fr 1fr; }
   .hero > div { padding-top: 10px; }
@@ -73,6 +72,40 @@ html.cover body { display: block; }
 @media (max-width: 759px) { .film__sun { width: 62px; } .say { gap: 8px; padding-top: 18px; } .say__lead { margin-top: 6px; } .say__line { font-size: 27px; } }
 @media (max-width: 759px) and (max-height: 700px) { .film__world, .film__clip, .film__far.film__art { height: 40%; } .say__where { font-size: 16.5px; } .say__mr { font-size: 20px; } .say__you { margin-top: 4px; } }
 @media (max-width: 759px) and (min-height: 740px) { .film__world, .film__clip, .film__far.film__art { height: 48%; } }
+
+/* phones and tablets: the same film, swiped from scene to scene */
+.is-reel.film { height: auto; }
+.is-reel .film__stage { position: relative; top: 0; --bar: 68px; }
+.is-reel .film__world, .is-reel .film__clip, .is-reel .film__far.film__art { bottom: var(--bar); height: var(--art); }
+.is-bare > :is(.film__clip, .film__needle, .film__sun), .is-bare .film__art { visibility: hidden !important; }
+.reel { position: absolute; z-index: 6; inset: 0 0 var(--bar); display: flex; overflow: auto hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.reel::-webkit-scrollbar { display: none; }
+.reel:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
+.reel > * { position: relative; flex: 0 0 100%; align-content: start; scroll-snap-align: start; scroll-snap-stop: always; }
+.reel__bar { position: absolute; z-index: 7; inset: auto 0 0; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: var(--bar); padding: 0 max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left)); background: #fbf3e4; }
+.reel__bar .film__skip { position: static; justify-self: start; }
+.reel__bar .button { grid-column: 3; justify-self: end; min-height: 48px; }
+.reel__dots { grid-column: 2; display: flex; gap: 8px; }
+.reel__dots i { width: 8px; height: 8px; border: 1.5px solid var(--ink); border-radius: 50%; }
+.reel__dots .is-on { background: var(--ink); }
+.reel .w, .reel .say__you { opacity: 0; }
+.reel .is-told .w, .reel .is-told .say__you { opacity: 1; }
+.reel .is-told .say__ask { opacity: 0; }
+@media (max-width: 759px) and (max-height: 700px) {
+  .reel > .hero, .reel > .say { gap: 6px; padding-top: 14px; }
+  .reel .hero h1 { font-size: 35px; } .reel .hero--end h2 { font-size: 28px; } .reel .hero p + p { margin-top: 10px; } .reel .hero p { font-size: 17px; line-height: 1.5; } .reel .hero p.hero__cue { font-size: 15.5px; }
+  .reel .say__when, .reel .say__where, .reel .say__you { font-size: 16px; } .reel .say__lead { margin-top: 2px; font-size: 15.5px; } .reel .say__line { font-size: 25px; } .reel .say__you { margin-top: 2px; }
+}
+@media (max-height: 480px) {
+  .is-reel .film__stage { --bar: 60px; }
+  .reel > .hero, .reel > .say { padding-top: 12px; }
+  .reel .hero h1, .reel .hero--end h2, .reel .say__line { font-size: 29px; } .reel .hero p, .reel .hero .hero__mr { font-size: 16.5px; line-height: 1.5; } .reel .hero p + p { margin-top: 8px; } .reel .say__mr { font-size: 21px; } .reel .say__lead { margin-top: 2px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reel .is-told .say__ask { transition: opacity .3s 1.7s; }
+  .reel .is-told .w { transition: opacity .35s calc(2s + var(--i) * .1s); }
+  .reel .is-told .say__you { transition: opacity .4s 3.6s; }
+}
 
 /* ---------- someone who has been here before ---------- */
 .back { display: grid; align-items: center; gap: 30px; padding: 44px max(20px, 5vw) 50px; background: linear-gradient(var(--paper), var(--wash)); }

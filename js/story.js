@@ -26,6 +26,17 @@ export function camera(t, points) {
   if (k === points.length - 1) return points[k];
   return points[k] + (points[k + 1] - points[k]) * ease(clamp((t - k - rest) / (0.98 - rest)));
 }
+// On a phone the story is swiped: p counts the slides, and the camera follows the finger from one stop to the next.
+export function glide(p, points) {
+  const k = Math.min(points.length - 2, Math.floor(p));
+  return points[k] + (points[k + 1] - points[k]) * ease(clamp(p - k));
+}
+// Each slide then plays by itself up to its own point. `played` holds how far each has got, so nothing jumps while swiping either way.
+export function moment(p, played) {
+  const k = Math.min(played.length - 2, Math.floor(p)), f = p - k;
+  return (k + played[k]) * (1 - f) + (k + 1 + played[k + 1]) * f;
+}
+export const playsTo = [0, 0.6, 0.6, 0.5, 0.6, 0];
 // How visible the words of stop k are at t. Words of two stops never overlap.
 export const shown = (t, k, last) => Math.min(k ? clamp((t - k + 0.12) / 0.12) : 1, k === last ? 1 : clamp((k + (k ? 0.68 : 0.3) - t) / 0.1));
 export const between = (t, a, b) => clamp((t - a) / (b - a));
