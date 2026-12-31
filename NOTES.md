@@ -100,7 +100,9 @@ Work is on branch `week-1`.
 
 - 2026-12-31 — **On phones and tablets the story is swiped** *(user: check the phone properly; maybe a slider)*. Tested in Chrome set up as a phone, with real touches and a slowed processor: the scrolled film was smooth, but swipes often
   stopped between scenes, on a picture with no words. Now every swipe or tap on Next lands on one of six slides, and each slide plays by itself (`glide`, `moment`, `playsTo` in `js/story.js`). The drawing takes the room the words leave
-  (`share` in `js/film.js`) and steps aside on a phone held sideways. With a mouse, scrolling still moves the film. Not tried: Safari, a real phone.
+  (`share` in `js/film.js`) and steps aside on a phone held sideways. Not tried: Safari, a real phone.
+- 2026-12-31 — **On a laptop too, one step is one scene** *(user liked the smooth start page of their comedy book; its movement was used, not its look)*. One roll of the wheel, one touchpad flick, an arrow key, Space or Next moves one scene; after the last scene the page scrolls as usual.
+  `wheelSteps` in `js/story.js` tells a new roll from the rest of the last one. A step taken before the English has appeared brings the line at once (`hurry` in `js/film.js`). On phones a tap on the picture works too. The scrolled version is gone.
 
 ## Next steps
 **Done:** lessons 1.1 "Word order", 1.2 "It" and "there" and 1.3 "Questions" follow the approved [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md);
@@ -108,7 +110,7 @@ the tests check its pattern for every lesson.
 
 **Read line by line (rule 11):** the start page, 1.1, 1.2 and 1.3 (2026-12-31).
 
-**Resume here:** the chapter 1 test (lesson 4) is built: `lessons/1-4.json` (`kind: "test"`), screens in `js/chapter-test.js`, its own checks in `tests/chapter-tests.test.js`. The new start page (swiped on phones) and grouped lesson pages are done and online at arthaat.pages.dev (uploaded 2026-12-31, commit 587aacb). Next: the user tries it on a real phone and with a real learner; then the outline of lesson 5 (Tenses), best in a fresh chat.
+**Resume here:** the chapter 1 test (lesson 4) is built: `lessons/1-4.json` (`kind: "test"`), screens in `js/chapter-test.js`, its own checks in `tests/chapter-tests.test.js`. The new start page (swiped on phones) and grouped lesson pages are done. Online at arthaat.pages.dev is commit 587aacb (uploaded 2026-12-31), **without** the laptop's one-scene steps; that waits for the user's yes. Next: the user tries it on a real phone and with a real learner; then the outline of lesson 5 (Tenses), best in a fresh chat.
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 

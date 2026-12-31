@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { art } from '../js/art.js';
 import { chapters, lessonRange } from '../js/course.js';
-import { camera, glide, milestones, moment, nextMilestone, playsTo, shown, stops } from '../js/story.js';
+import { glide, milestones, moment, nextMilestone, playsTo, stops, wheelSteps } from '../js/story.js';
 
 const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 
@@ -35,21 +35,6 @@ test('each milestone stands at the end of a chapter, the last one at the end of 
   assert.equal(nextMilestone(60), undefined);
 });
 
-test('the camera rests at each stop, and only moves forward', () => {
-  const points = [100, 500, 900];
-  assert.equal(camera(0, points), 100);
-  assert.equal(camera(1, points), 500);
-  assert.equal(camera(1.4, points), 500);
-  assert.equal(camera(2, points), 900);
-  for (let t = 0, last = 0; t <= 2; t += 0.01) { const x = camera(t, points); assert.ok(x >= last - 1e-9); last = x; }
-});
-
-test('one thought is on screen at a time', () => {
-  for (let t = 0; t <= 5; t += 0.02) assert.ok([0, 1, 2, 3, 4, 5].filter((k) => shown(t, k, 5) > 0.01).length <= 1, String(t));
-  assert.equal(shown(0, 0, 5), 1);
-  assert.equal(shown(5, 5, 5), 1);
-});
-
 test('a lesson ends with one button: an ending takes one main action, and the rest are links', () => {
   const page = readFileSync(new URL('../mockups/lesson.html', import.meta.url), 'utf8');
   const body = page.slice(page.indexOf('function ending('), page.indexOf('const open ='));
@@ -57,7 +42,7 @@ test('a lesson ends with one button: an ending takes one main action, and the re
   assert.match(body, /'link'/);
 });
 
-test('on a phone, each swipe rests exactly on a scene, and nothing jumps between two of them', () => {
+test('each step rests exactly on a scene, and nothing jumps between two of them', () => {
   const points = [330, ...stops.map((s) => s.at), 3560], last = points.length - 1;
   assert.equal(playsTo.length, points.length);
   points.forEach((x, k) => assert.equal(glide(k, points), x));
@@ -67,4 +52,29 @@ test('on a phone, each swipe rests exactly on a scene, and nothing jumps between
       assert.ok(Math.abs(moment(p + 0.01, played) - moment(p, played)) < 0.03, `a jump at ${p}`);
     }
   }
+});
+
+// events: [time, amount] pairs. Returns the steps they make.
+const roll = (events) => { const step = wheelSteps(); return events.map(([t, d]) => step(t, d)).filter(Boolean); };
+const every = (gap, amounts, from = 0) => amounts.map((d, i) => [from + i * gap, d]);
+
+test('one roll of a mouse wheel is one step, quick or slow', () => {
+  assert.deepEqual(roll(every(60, Array(8).fill(100))), [1]);
+  assert.deepEqual(roll(every(220, Array(4).fill(100))), [1]);
+  assert.deepEqual(roll([[0, -100]]), [-1]);
+});
+
+test('one flick on a touchpad is one step, however long its movement runs on', () => {
+  const flick = Array.from({ length: 150 }, (_, i) => Math.max(1, 90 * Math.exp(-i / 30)));
+  assert.deepEqual(roll(every(16, flick)), [1]);
+  assert.deepEqual(roll([...every(16, flick), ...every(16, flick, 2700)]), [1, 1]);
+});
+
+test('a wheel that keeps turning keeps moving, so the story never feels stuck', () => {
+  assert.equal(roll(every(80, Array(60).fill(100))).length, 3);
+});
+
+test('coming back up the page does not run on into the story', () => {
+  const page = every(16, Array(40).fill(0)), tail = every(16, Array(20).fill(-90), 640); // 0: movement the page has used
+  assert.deepEqual(roll([...page, ...tail]), []);
 });

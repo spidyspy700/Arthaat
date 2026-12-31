@@ -1,7 +1,7 @@
-// The long drawing behind the start page's story. Scrolling moves a camera along it, and a needle pulls one thread through the day.
+// The long drawing behind the start page's story. One step moves the camera along it to the next scene, and a needle pulls one thread through the day.
 import { at, birds, board, brush, bubble, bus, fort, heads, limb, paarTree, people, range, scenes, seatedStudent } from './scenes.js';
 import { $, el } from './ui.js';
-import { between, camera, glide, moment, playsTo, shown, stops } from './story.js';
+import { between, glide, moment, playsTo, stops, wheelSteps } from './story.js';
 
 const WIDE = 4300, HIGH = 300, GROUND = 262;
 
@@ -86,50 +86,49 @@ export function film(box, opening, ending) {
   stage.append(...sky, sun, farArt, world, thread, petals);
   stage.insertAdjacentHTML('beforeend', needle);
   const skip = $('.film__skip', box);
-  // Phones and tablets swipe from scene to scene; with a mouse, scrolling moves the film.
+  // Phones and tablets swipe from scene to scene. With a mouse, one turn of the wheel, a key or a button does the same.
   const hand = matchMedia('(max-width: 759px), (pointer: coarse)'), swiped = hand.matches;
   hand.addEventListener('change', () => location.reload());
-  const reel = el('div', 'reel'), bar = el('div', 'reel__bar'), dots = el('div', 'reel__dots'), next = el('button', 'button', 'Next'), played = panels.map(() => 0);
-  if (swiped) {
-    box.classList.add('is-reel');
-    reel.tabIndex = 0; reel.setAttribute('role', 'group'); reel.setAttribute('aria-label', `The story, in ${panels.length} parts. Swipe, or use the Next button.`);
-    dots.append(...panels.map(() => el('i'))); dots.setAttribute('aria-hidden', 'true'); next.type = 'button';
-    reel.append(...panels); skip.textContent = 'Skip'; skip.setAttribute('aria-label', 'Skip the story'); bar.append(skip, dots, next); stage.append(reel, bar);
-    const cue = $('.hero__cue', opening); cue.textContent = cue.textContent.replace('Scroll', 'Swipe');
-  } else stage.append(...panels, skip);
+  const reel = el('div', swiped ? 'reel' : 'steps'), bar = el('div', 'film__bar'), dots = el('div', 'film__dots'), back = el('button', 'film__back', 'Back'), next = el('button', 'button', 'Next'), aloud = el('p', 'film__aloud');
+  const played = panels.map(() => 0), begun = new Map();
+  if (swiped) { reel.tabIndex = 0; reel.setAttribute('role', 'group'); reel.setAttribute('aria-label', `The story, in ${panels.length} parts. Swipe, or use the Next button.`); }
+  dots.append(...panels.map(() => el('i'))); dots.setAttribute('aria-hidden', 'true'); aloud.setAttribute('aria-live', 'polite');
+  back.type = next.type = 'button'; skip.textContent = 'Skip'; skip.setAttribute('aria-label', 'Skip the story');
+  const moves = el('div', 'film__moves'); moves.append(...(swiped ? [] : [back]), next);
+  reel.append(...panels); bar.append(skip, dots, moves); stage.append(reel, bar, aloud);
+  if (swiped) { const cue = $('.hero__cue', opening); cue.textContent = cue.textContent.replace('Scroll', 'Swipe'); }
   box.append(stage);
   const pin = $('.film__needle', stage), last = panels.length - 1, points = [330, ...stops.map((s) => s.at), 3560];
   if (swiped) points[3] -= 55; // on a narrow screen, both the brother at the train door and you, waving
   const still = matchMedia('(prefers-reduced-motion: reduce)');
 
   const move = (node, x, y = 0) => { node.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`; };
-  const under = parseFloat(getComputedStyle(stage).top) || 0; // the header the film sits under
-  // Sizes are read once, and again only when the window changes: reading them while scrolling makes the page stutter.
-  let size = null;
-  // On a phone the words come first: the drawing gets the room that the longest slide leaves, and steps aside if that's too little.
+  // The words come first: the drawing gets the room that the longest scene leaves, and steps aside if that's too little.
   const share = () => {
-    const from = reel.getBoundingClientRect().top, room = reel.clientHeight, words = Math.max(...panels.flatMap((p) => [...p.querySelectorAll('h1, h2, p')]).map((e) => e.getBoundingClientRect().bottom - from));
-    const art = Math.min(room * 0.62, (room - words) / 0.88);
+    const room = reel.clientHeight, words = Math.max(...panels.flatMap((p) => { const from = p.getBoundingClientRect().top; return [...p.querySelectorAll('h1, h2, p')].map((e) => e.getBoundingClientRect().bottom - from); }));
+    const art = Math.min(room * (swiped ? 0.62 : 0.66), (room - words) / 0.88);
     stage.style.setProperty('--art', `${Math.round(Math.max(art, 90))}px`); stage.classList.toggle('is-bare', art < 90);
   };
+  // Sizes are read once, and again only when the window changes: reading them while moving makes the page stutter.
+  let size = null;
   const measure = () => {
-    if (swiped) share();
-    const wide = stage.clientWidth, high = stage.clientHeight, unit = world.clientHeight / HIGH, tip = wide * (wide < 760 ? 0.56 : 0.6);
-    size = { wide, unit, tip, top: world.offsetTop, room: box.offsetHeight - high, start: box.offsetTop - under };
+    share();
+    const wide = stage.clientWidth, unit = world.clientHeight / HIGH, tip = wide * (wide < 760 ? 0.56 : 0.6);
+    size = { wide, unit, tip, top: world.offsetTop };
     for (const a of [...places, stopArt, byeArt]) a.style.left = `${a.from * unit}px`;
     thread.style.width = `${tip}px`;
   };
-  let before = '';
+  let before = '', spot = 0; // spot: where we are, when it isn't a finger that decides
   function draw() {
-    const { wide, unit, tip, top, room, start } = size;
+    const { wide, unit, tip, top } = size;
     if (!unit) return;
-    let p = swiped ? Math.min(last, Math.max(0, reel.scrollLeft / wide)) : Math.min(1, Math.max(0, (scrollY - start) / room)) * last;
-    if (swiped && Math.abs(p - Math.round(p)) < 0.03) play(Math.round(p));
-    if (still.matches) p = Math.round(p); // no moving pictures: one still picture for each stop
-    const t = swiped ? moment(p, played) : p; // p is where we are, t what's happening there
+    let p = swiped ? Math.min(last, Math.max(0, reel.scrollLeft / wide)) : spot;
+    if (Math.abs(p - Math.round(p)) < 0.03) play(Math.round(p));
+    if (still.matches) p = Math.round(p); // no moving pictures: one still picture for each scene
+    const t = moment(p, played); // p is where we are, t what's happening there
     if (`${p} ${t}` === before) return;
     before = `${p} ${t}`;
-    const x = swiped ? glide(p, points) : camera(t, points), left = tip - x * unit;
+    const x = glide(p, points), left = tip - x * unit;
     for (const a of places) a.style.visibility = a.to + 140 > x - tip / unit && a.from - 200 < x + (wide - tip) / unit ? 'visible' : 'hidden';
     move(world, left); move(threadArt, left); move(farArt, -x * unit * 0.3);
     const slope = (threadY(x + 4) - threadY(x - 4)) / 8;
@@ -140,37 +139,80 @@ export function film(box, opening, ending) {
     move(guestArt, 3070 * unit); guestArt.style.opacity = between(t, 3.6, 3.85); move(lightArt, 3052 * unit);
     sky[1].style.opacity = between(p, 2, 3); sky[2].style.opacity = between(p, 3.2, 3.9);
     sun.style.transform = `translate3d(${wide * (swiped ? 0.76 : 0.34 + 0.13 * p)}px, ${top + unit * (-14 - 22 * Math.sin(Math.min(1, p / 3) * Math.PI) + 190 * between(p, 2.4, 3.7))}px, 0)`;
-    skip.hidden = p > 4.8;
     stage.classList.toggle('is-lit', t > 3.85); stage.classList.toggle('is-party', t > 4.42);
-    if (swiped) {
-      const now = Math.round(p); next.hidden = now === last; next.textContent = now ? 'Next' : 'Begin';
-      [...dots.children].forEach((d, k) => d.classList.toggle('is-on', k === now));
-      return; // the words travel with their slide, and appear by themselves (start.css)
-    }
-    panels.forEach((panel, k) => {
-      const v = shown(t, k, last);
-      panel.style.opacity = v; panel.style.visibility = v > 0.01 ? 'visible' : 'hidden';
-      if (!panel.parts) return;
-      const { ask, spans, you } = panel.parts, f = t - k;
-      spans.forEach((w, i) => { w.style.opacity = still.matches ? 1 : between(f, 0.17 + (0.2 * i) / spans.length, 0.21 + (0.2 * i) / spans.length); });
-      ask.style.opacity = still.matches ? 0 : 1 - between(f, 0.12, 0.17);
-      you.style.opacity = still.matches ? 1 : between(f, 0.42, 0.47);
+    const now = Math.round(p); skip.hidden = next.hidden = now === last; back.hidden = !now; next.textContent = now ? 'Next' : 'Begin';
+    [...dots.children].forEach((d, k) => d.classList.toggle('is-on', k === now));
+    if (!swiped) panels.forEach((panel, k) => { // the old words lift away, the new ones rise into place
+      const v = 1 - Math.min(1, Math.abs(p - k) / 0.3);
+      panel.style.opacity = v; panel.style.visibility = v > 0.01 ? 'visible' : 'hidden'; panel.style.transform = `translateY(${((k - p) * 90).toFixed(1)}px)`;
     });
   }
   let waiting = false;
   const soon = () => { if (!waiting) { waiting = true; requestAnimationFrame(() => { waiting = false; draw(); }); } };
-  const again = () => { const here = swiped ? Math.round(reel.scrollLeft / (size?.wide || 1)) : 0; measure(); if (swiped) reel.scrollTo({ left: here * size.wide, behavior: 'instant' }); before = ''; soon(); };
-  // A slide starts playing when the reader lands on it: the words appear, and the bus comes in or the train pulls out.
-  const begun = new Set();
+  const where = () => Math.round(swiped ? reel.scrollLeft / size.wide : aim);
+
+  // Arriving at a scene starts it: the words appear, and the bus comes in or the train pulls out.
   function play(k) {
     if (begun.has(k)) return;
-    begun.add(k); panels[k].classList.add('is-told');
+    begun.set(k, performance.now()); panels[k].classList.add('is-told');
     if (still.matches || !playsTo[k]) { played[k] = playsTo[k]; return; }
     const from = performance.now(), step = (now) => { played[k] = playsTo[k] * Math.min(1, Math.max(0, now - from) / 3200); draw(); if (played[k] < playsTo[k]) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   }
-  next.onclick = () => reel.scrollTo({ left: (Math.round(reel.scrollLeft / size.wide) + 1) * size.wide, behavior: still.matches ? 'instant' : 'smooth' });
-  (swiped ? reel : window).addEventListener('scroll', soon, { passive: true }); addEventListener('resize', again);
+  // Is the English still to come? Then the next step brings it at once, so nobody misses a line by being quick.
+  const unsaid = (k) => !still.matches && panels[k].parts && begun.has(k) && performance.now() - begun.get(k) < 2000 + panels[k].parts.spans.length * 100 && !panels[k].classList.contains('is-now');
+
+  const hurry = (k) => {
+    panels[k].classList.add('is-now');
+    for (const a of panels[k].getAnimations({ subtree: true })) if (a.currentTime < a.effect.getTiming().delay) { a.effect.updateTiming({ delay: 0 }); a.currentTime = 0; } // new CSS can't change a wait that has begun
+  };
+
+  let aim = 0, moving = 0;
+  function go(k) {
+    k = Math.min(last, Math.max(0, k));
+    if (swiped) { reel.scrollTo({ left: k * size.wide, behavior: still.matches ? 'instant' : 'smooth' }); return; }
+    if (k === aim) return;
+    const hadFocus = bar.contains(document.activeElement), from = spot, far = Math.abs(k - from), begin = performance.now();
+    aim = k; cancelAnimationFrame(moving);
+    const arrive = () => {
+      const s = stops[k - 1]; aloud.textContent = s ? `${s.when}. ${s.where} ${s.mr} ${s.en}` : '';
+      if (hadFocus && (next.hidden || document.activeElement === document.body)) (k === last ? $('.button', ending) : next).focus({ preventScroll: true });
+    };
+    if (still.matches) { spot = k; draw(); arrive(); return; }
+    const step = (now) => { const f = Math.min(1, Math.max(0, now - begin) / Math.min(1500, 1250 * Math.max(0.5, far))); spot = from + (k - from) * f; draw(); if (f < 1) moving = requestAnimationFrame(step); else arrive(); };
+    moving = requestAnimationFrame(step);
+  }
+  const on = () => { const k = where(); if (unsaid(k)) hurry(k); else go(k + 1); };
+  next.onclick = on; back.onclick = () => go(where() - 1);
+  const atTop = () => scrollY < 8; // further down, the page is just a page
+  addEventListener('keydown', (e) => {
+    if (!atTop() || e.altKey || e.ctrlKey || e.metaKey || e.target.closest?.('input, textarea, select') || (e.key === ' ' && e.target.closest?.('a, button, summary'))) return;
+    const by = { ArrowRight: 1, ArrowDown: 1, PageDown: 1, ' ': e.shiftKey ? -1 : 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1 }[e.key], k = where();
+    if (!by || (by > 0 && k === last) || (by < 0 && !k)) return;
+    e.preventDefault(); if (by > 0) on(); else go(k - 1);
+  });
+  if (swiped) {
+    reel.addEventListener('scroll', soon, { passive: true });
+    reel.addEventListener('click', (e) => { if (!e.target.closest('a, button') && getSelection().isCollapsed && where() < last) { if (e.clientX < size.wide * 0.3) go(where() - 1); else on(); } });
+  } else {
+    const steps = wheelSteps(); let ours = false, seen = -Infinity;
+    const roll = (e) => {
+      if (e.ctrlKey) return;
+      const amount = (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * (e.deltaMode ? 33 : 1), k = where();
+      if (e.timeStamp - seen > 180) ours = false; // a new roll: it's the page's until we use it
+      seen = e.timeStamp;
+      const free = !atTop() || (amount > 0 ? k === last : !k);
+      if (free && !ours) { steps(e.timeStamp, 0); return; }
+      e.preventDefault(); ours = true;
+      const by = steps(e.timeStamp, amount);
+      if (free) return; // the end of the roll that brought us here
+      if (by > 0) on(); else if (by < 0) go(k - 1);
+    };
+    for (const node of [box, $('.mast')]) node.addEventListener('wheel', roll, { passive: false });
+  }
+  const again = () => { const here = where0(); measure(); if (swiped) reel.scrollTo({ left: here * size.wide, behavior: 'instant' }); before = ''; soon(); };
+  const where0 = () => (size ? where() : 0);
+  addEventListener('resize', again);
   measure(); draw();
   return again;
 }

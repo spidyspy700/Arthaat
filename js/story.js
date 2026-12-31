@@ -20,23 +20,29 @@ export const nextMilestone = (done) => milestones.find((m) => m.lesson > done);
 
 const clamp = (x) => Math.min(1, Math.max(0, x));
 const ease = (x) => x * x * (3 - 2 * x);
-// t counts the stops: 0 is the opening, 1 the first stop. The camera rests for the first part of each, then travels.
-export function camera(t, points) {
-  const k = Math.min(points.length - 1, Math.floor(t)), rest = k ? 0.56 : 0.12;
-  if (k === points.length - 1) return points[k];
-  return points[k] + (points[k + 1] - points[k]) * ease(clamp((t - k - rest) / (0.98 - rest)));
-}
-// On a phone the story is swiped: p counts the slides, and the camera follows the finger from one stop to the next.
+// p counts the scenes: 0 is the opening, 1 the first stop. Between two scenes the camera sets off and arrives gently.
 export function glide(p, points) {
   const k = Math.min(points.length - 2, Math.floor(p));
   return points[k] + (points[k + 1] - points[k]) * ease(clamp(p - k));
 }
-// Each slide then plays by itself up to its own point. `played` holds how far each has got, so nothing jumps while swiping either way.
+// Each scene then plays by itself up to its own point. `played` holds how far each has got, so nothing jumps when moving either way.
 export function moment(p, played) {
   const k = Math.min(played.length - 2, Math.floor(p)), f = p - k;
   return (k + played[k]) * (1 - f) + (k + 1 + played[k + 1]) * f;
 }
 export const playsTo = [0, 0.6, 0.6, 0.5, 0.6, 0];
-// How visible the words of stop k are at t. Words of two stops never overlap.
-export const shown = (t, k, last) => Math.min(k ? clamp((t - k + 0.12) / 0.12) : 1, k === last ? 1 : clamp((k + (k ? 0.68 : 0.3) - t) / 0.1));
+// One turn of the wheel, or one flick on a touchpad, is one step. A flick goes on sending movement long after the fingers have left,
+// so a step needs a fresh start: a pause before it, or a wheel that is clearly still being turned once the last step is over.
+// An amount of 0 means the page itself used the movement.
+export function wheelSteps({ pause = 180, arrive = 1000, again = 1700, firm = 60 } = {}) {
+  let last = -Infinity, moved = -Infinity;
+  return (time, amount) => {
+    const fresh = time - last > pause, size = Math.abs(amount);
+    last = time;
+    if (!amount) moved = Math.max(moved, time - arrive + 350);
+    if (size < 4 || !(fresh ? time - moved > arrive : time - moved > again && size >= firm)) return 0;
+    moved = time;
+    return Math.sign(amount);
+  };
+}
 export const between = (t, a, b) => clamp((t - a) / (b - a));
