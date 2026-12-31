@@ -42,6 +42,14 @@ export const lessons = [
   { id: '4-3', title: 'Few, a few, much, many' },
   { id: '4-4', title: '“Is” or “are”' },
   { id: '4-5', title: 'Test: a, an, the and quantities' },
+  { id: '5-1', title: 'Bored or boring, good or well' },
+  { id: '5-2', title: 'Comparing' },
+  { id: '5-3', title: 'Test: describing and comparing' },
+  { id: '6-1', title: 'In, on, at' },
+  { id: '6-2', title: 'With a small word, or without' },
+  { id: '6-3', title: 'To do, or doing' },
+  { id: '6-4', title: 'Two words, one meaning' },
+  { id: '6-5', title: 'Test: prepositions and verb patterns' },
 ];
 // People see one number: the lesson's place in the whole course, 1 to 60. Chapters have names only.
 const before = (chapter) => chapters.slice(0, chapter).reduce((sum, [, count]) => sum + count, 0);

@@ -1,0 +1,128 @@
+title Bored or boring, good or well | कंटाळलेला, की कंटाळवाणा?
+scene lecture
+lead "I'm boring" and "I'm bored" are one small ending apart, and only one of them is about you having a dull day. This lesson sorts out the endings that describe people, things and actions.
+hook ऐकून मला आश्चर्य वाटलं. | *I was surprised to hear it. | I was surprising to hear it.
+hookloom ऐकून;मला;आश्चर्य वाटलं > I was;surprised;to hear it > 0-2 1-0 2-1! ^1
+hookwhy आश्चर्य **तुम्हाला वाटलं**, म्हणून "surprised". **"Surprising"** ती बातमी आहे, तुम्ही नाही. एका टोकाला भावना, आणि दुसऱ्या टोकाला तिचं कारण.
+
+= feel | "Bored" is the feeling. "Boring" is the cause. | "-ed" भावना, "-ing" कारण | bored | bubble | The feeling, or the cause
+m मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे. | I'm bored. The lecture is boring. | **You feel it: "-ed"**. The lecture causes it: "-ing".
+l मला;कंटाळा आलाय;लेक्चर;कंटाळवाणं आहे > I'm;bored;The lecture;is boring > 0-0 1-1! 2-2 3-3 ^1
+u मराठीत दोन वेगळे शब्द आहेत: **कंटाळलेला माणूस, कंटाळवाणं लेक्चर**. इंग्रजीत शब्द एकच, फक्त शेवट बदलतो. भावना ज्याला होते त्याला **"-ed"**, आणि भावना ज्याच्यामुळे होते त्याला **"-ing"**.
+v The person who has the feeling is **bored, tired, excited, confused**. The thing behind the feeling is **boring, tiring, exciting, confusing**. If a person is "boring", everyone else is yawning.
+k I'm bored, because it's boring. | मी: bored. कारण: boring.
+g I'm bored. The lecture is boring, and the room is warm. | and the room is warm | "Warm" has **only one form**, so there's nothing to choose. | मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे, आणि खोली उबदार आहे.
+g I'm bored. The lecture is boring, and the room is warm, so half the class looks tired. | so half the class looks tired | "Look" is like "be" here: **they look tired**, and there's no "are". | मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे, आणि खोली उबदार आहे, त्यामुळे अर्धा वर्ग थकलेला दिसतोय.
+x I'm very interesting in history. | I'm very interested in history. | You **have the interest**, so "interested". Its partner is "in". | मला इतिहासात खूप रस आहे.
+x The instructions were confused. | The instructions were confusing. | Instructions don't feel anything. They **cause** it: "confusing". | सूचना गोंधळात टाकणाऱ्या होत्या.
+X I'm very much interested to join your company. | I'm very interested in joining your company. | Many cover letters say this. **"Interested in"** takes "-ing", and "very" is enough. | मला तुमच्या कंपनीत यायला आवडेल.
+c You've walked for six hours. How do you describe the day?
+* It was a tiring day. | The day is **the cause**.
+- It was a tired day. | A day can't **feel** anything.
+- It was a tire day. | "Tire" is the action. Here you need **"tiring"**.
+a तिला सहलीची खूप उत्सुकता आहे. | She's ; really ; excited ; about ; the trip. | She **has the feeling**: "excited", and then "about".
+f The film was so bored that we left early. | The film was so boring that we left early. // We were so bored that we left early. | The film is **the cause**: "boring".
+s निकाल निराशाजनक होता, पण आम्ही निराश झालो नाही. | The result was disappointing, but we weren't disappointed. // The result was disappointing, but we were not disappointed. // The results were disappointing, but we weren't disappointed. // The results were disappointing, but we were not disappointed. // The result was disappointing, but we didn't get disappointed. | The result is **the cause**: "disappointing". We have the feeling: "disappointed".
+no The result was disappointed, but we weren't disappointing.
+
+= manner | "Clear" for a thing, "clearly" for an action | गोष्ट कशी? क्रिया कशी? | clearly | mic | A thing, or an action
+m मीरा स्पष्ट बोलते. | Meera speaks clearly. | It's about **how she speaks**, so "clearly", with "-ly".
+l मीरा;स्पष्ट;बोलते > Meera;speaks;clearly > 0-0 1-2! 2-1 ^2
+u मराठीत "स्पष्ट आवाज" आणि "स्पष्ट बोलते", दोन्हीकडे शब्द तोच. इंग्रजीत वस्तूसाठी **"clear"**, आणि क्रियेसाठी **"clearly"**. म्हणजे a clear voice, पण she speaks clearly.
+v Describe a thing with the short word: a **clear** answer, a **quick** lunch. Describe an action with **"-ly"**: answer clearly, eat quickly. Three don't follow the rule: good becomes "well", while "fast" and "hard" don't change at all.
+also After "look", "feel", "sound", "smell" and "taste", use the **short word**: She looks happy. It smells good. | "look", "feel", "sound", "smell", "taste" यांच्यानंतर **साधा शब्द**: She looks happy.
+k A clear answer. Answer clearly. | वस्तू: clear. क्रिया: clearly.
+g Meera speaks clearly, and she asks interesting questions. | and she asks interesting questions | The questions are **the cause** of the interest: "interesting". | मीरा स्पष्ट बोलते, आणि रंजक प्रश्न विचारते.
+g Meera speaks clearly, and she asks surprisingly interesting questions. | surprisingly | "-ly" can also describe **another quality**: how interesting? Surprisingly interesting. | मीरा स्पष्ट बोलते, आणि आश्चर्य वाटेल इतके रंजक प्रश्न विचारते.
+x He drives very careful. | He drives very carefully. | How does he drive? **"Carefully"**. | तो खूप काळजीपूर्वक गाडी चालवतो.
+x She works very hardly. | She works very hard. | "Hard" doesn't change. **"Hardly" means "almost not"**, so this says the opposite! | ती खूप मेहनत करते.
+X I did good in the interview. | I did well in the interview. | You'll hear "I did good" in films. In careful English, **an action takes "well"**. | माझा इंटरव्ह्यू चांगला झाला.
+c Your aunt's kitchen is full of the smell of fresh bread. What do you say?
+* That smells wonderful! | After "smell", use **the short word**.
+- That smells wonderfully! | This would mean that the bread is **good at smelling things**.
+- That's smell wonderful! | "That's" can't stand beside **"smell"**.
+a तू छान गातोस. | You ; sing ; really ; well. | Singing is an action, and good becomes **"well"**.
+f Could you speak more slow, please? | Could you speak more slowly, please? // Could you speak slower, please? // Could you please speak more slowly? | Speaking is **an action**: "slowly". You'll hear "slower" too.
+s तो इंग्रजी छान बोलतो, आणि त्याचं हस्ताक्षर छान आहे. | He speaks English [well/very well/beautifully], and his handwriting is [good/nice/beautiful/lovely/neat]. // He speaks good English, and his handwriting is [good/nice/beautiful/lovely]. // He speaks English [well/very well/beautifully], and he has [good/nice/beautiful/lovely] handwriting. // He speaks good English, and he has [good/nice/beautiful/lovely] handwriting. | One छान, two answers: **"well"** for the action, and **"good"** for the thing.
+no He speaks English good, and his handwriting is good. | He speaks English nice, and his handwriting is nicely.
+
++ read | How to keep them awake | mic | A two-hour lecture, a warm afternoon and one very good question.
+p Professor Deodhar was giving a two-hour lecture. The subject was "How to Keep an Audience Interested", and he had been reading it aloud for ninety minutes.
+p He read slowly, and he read without looking up. The room was warm. In the third row, Omkar had closed his eyes to think more deeply, and now he was thinking so deeply that he was almost snoring. Somebody's pen fell on the floor, and nobody picked it up.
+p Only Meera was still taking notes. At last, she raised her hand.
+p "Yes?" said the professor, and he looked up for the first time. He seemed a little surprised to see so many people.
+p "Sir, what should a speaker do if the audience falls asleep?"
+p "That's a very interesting question," said the professor. He looked at Omkar, and he looked at the back rows. He thought about it carefully, because he was an honest man.
+p "I speak very quietly," he said, "and I try not to wake them."
+gl reading it aloud | मोठ्याने वाचत होते
+gl almost snoring | जवळजवळ घोरत होता
+gl At last | शेवटी एकदाची
+gl He seemed a little surprised | त्यांना थोडं आश्चर्य वाटल्यासारखं दिसलं
+c "He seemed a little surprised." Why isn't it "surprising"?
+* The professor has the feeling. | The person who feels it takes **"-ed"**.
+- The professor causes the feeling. | He is the one **who feels it**.
+- The professor asks a question. | It's **Meera** who asks.
+c What's strange about the subject of the lecture?
+* The lecture does the opposite. | It's about keeping people **interested**, and they're asleep.
+- The lecture has no subject. | It has one, and **a very good one**.
+- The lecture is too short. | It's **two hours** long.
+c What does the professor's answer tell us?
+* It has happened to him before. | He says **"I speak"** and "I try": it's a habit.
+- He's angry with Omkar. | He's **quiet and careful**, not angry.
+- He didn't hear her question. | He calls it **very interesting**.
+j विषय आहे, **श्रोत्यांना जागं कसं ठेवायचं**. आणि उत्तर मिळतं: ते झोपले, तर **त्यांना उठवू नका**! प्राध्यापक वैतागत नाहीत. ते प्रामाणिकपणे स्वतःची रोजची सवय सांगतात.
+
++ words
+w a two-hour lecture | दोन तासांचं लेक्चर | तासांचं is many hours in Marathi. In English, "hour" loses its "s" here: a two-hour lecture, a ten-rupee coin. | a two-hour lecture | It's a three-hour journey.
+w raise your hand | हात वर करणं | It's "raise" when you lift something. "Rise" is for things that go up by themselves, like the sun. | she raised her hand | Raise your hand if you agree.
+w take notes | नोंदी घेणं, लिहून घेणं | लिहून घेणं in a class is "take notes". "Make notes" is for writing them from a book. | taking notes | Shall I take notes in the meeting?
+w fall asleep | झोप लागणं | झोप लागणं happens to you, and English says "fall": you fall asleep. | falls asleep | I fell asleep on the bus.
+w without looking up | वर न बघता | -ता with न becomes "without" and "-ing". | without looking up | He left without saying goodbye.
+w read aloud | मोठ्याने वाचणं | मोठ्याने is "aloud" when others can hear you read. "Loudly" means with a lot of noise. | reading it aloud | Could you read it aloud?
+w pick something up | उचलणं | उचलणं is "pick up" for a pen, a phone or a child. | nobody picked it up | Could you pick up that paper?
+w for the first time | पहिल्यांदाच | From lesson 13, "it's the first time" starts a sentence. "For the first time" ends one. | for the first time | She smiled for the first time.
+f It was a three-hours exam. | It was a three-hour exam. // The exam was three hours long. | Before a thing, "hour" loses its "s": **"a three-hour exam"**.
+s तो काहीही न बोलता निघून गेला. | He left without saying [anything/a word]. // He went away without saying [anything/a word]. // He walked out without saying [anything/a word]. // He walked away without saying [anything/a word]. | न बोलता is **"without saying"**.
+no He left without to say anything. | He left without say anything.
+c Which sentence is correct?
+* The sun rises at six. | It goes up **by itself**: "rises".
+- The sun raises at six. | "Raise" needs **something to lift**, such as a hand.
+- The sun is rise at six. | "Is" can't stand beside **"rise"**.
+
++ write | A day and a person | mic | Describing well is half of good conversation. Say how you felt, what caused it, and how people did things.
+t College | Describe a class or an event in three sentences. Say how you felt, what caused it, and how someone spoke or did something.
+y I was nervous, because the hall was full.
+y The first speaker was surprisingly funny.
+y She spoke slowly and clearly, and nobody looked at a phone.
+t Work | Describe a meeting or a journey in three sentences. Say how you felt, what caused it, and how someone spoke or did something.
+y The meeting was tiring, and everyone looked hungry.
+y Meera explained the problem simply.
+y I was impressed, and we finished surprisingly early.
+n भावना: -ed. कारण: -ing. | The feeling: "-ed". The cause: "-ing".
+n क्रिया कशी झाली: -ly. | How it was done: "-ly".
+h People feel "-ed", and things are "-ing".
+h The words about actions have "-ly", except "well", "fast" and "hard".
+h After "look", "feel" or "sound", there's a short word.
+
++ test
+f I was very confusing by his explanation. | I was very confused by his explanation. // His explanation was very confusing. // I found his explanation very confusing. | You **have the feeling**: "confused".
+c Your friend has just finished a race. How do you praise the run?
+* You ran really well! | Running is **an action**: "well".
+- You ran really good! | You'll hear it, but for an action it's **"well"**.
+- You ran really goodly! | "Goodly" **isn't used**.
+s लेक्चर मजेशीर होतं, आणि त्यांनी सगळं सोप्या भाषेत समजावलं. | The lecture was [funny/fun/entertaining/interesting/enjoyable/amusing], and [he/she/they] explained everything [simply/in simple language/in simple words/in simple terms/in a simple way]. // The lecture was [funny/fun/entertaining/interesting/enjoyable/amusing] and [he/she/they] explained everything [simply/in simple language/in simple words/in simple terms]. | The lecture is **the cause**. And explaining is an action: **"simply"**.
+no The lecture was amused, and he explained everything simple.
+f The number of students in this class are fifty. | The number of students in this class is fifty. // There are fifty students in this class. | From lesson 20: **"the number"** is one figure, so "is".
+a चहात थोडी साखर आहे. | There ; is ; a little ; sugar ; in the tea. | From lesson 19: some, and you can't count it: **"a little"**.
++ revision
+r feel | मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे. Which one is "-ed", and which is "-ing"? | I'm bored. The lecture is boring. | भावना: -ed. कारण: -ing.
+r manner | How do you say स्पष्ट in "a स्पष्ट answer" and in "she speaks स्पष्ट"? | A clear answer. She speaks clearly. | वस्तू: clear. क्रिया: clearly.
+r words | Which word partners say झोप लागणं, हात वर करणं and वर न बघता? Use each in a sentence of your own. | Fall asleep, raise your hand and without looking up. For example: "Raise your hand if you've ever fallen asleep in class. He raised his without looking up." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f We were exciting to see the snow. | We were excited to see the snow. | We **had the feeling**: "excited".
+s ती खूप वेगाने टाईप करते. | She types [very/really/so] [fast/quickly]. // She types at great speed. | Typing is an action. "Fast" **doesn't change**.
+no She types very fastly. | She types very quick.
+c The soup has too much salt. What do you say to the cook, gently?
+* It tastes a little salty. | After "taste", **the short word**.
+- It tastes a little saltily. | "Saltily" describes **how somebody does something**.
+- It's taste a little salty. | "It's" can't stand beside **"taste"**.
+a गाडी सावकाश चालव. रस्ता ओला आहे. | Drive ; slowly. ; The road ; is wet. | Driving is **an action**: "slowly".

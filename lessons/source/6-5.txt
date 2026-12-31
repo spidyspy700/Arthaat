@@ -1,0 +1,65 @@
+kind test
+title Test: prepositions and verb patterns | चाचणी: छोटे शब्द आणि जोड्या
+scene interview
+lead Meera has an interview on Thursday. There's a lot to arrange before it, and one small word can change the day. Can you help her?
+screen Ten questions: before the day | Say each one aloud first, and then write it. The reason comes after your answer.
+s इंटरव्ह्यू गुरुवारी सकाळी अकरा वाजता आहे. | The interview is at [eleven/11/11 am/11 a.m.] on Thursday [morning/]. // The interview is on Thursday [morning/] at [eleven/11/11 am/11 a.m.]. // The interview is on Thursday at [eleven/11] in the morning. // The interview is at [eleven/11] in the morning on Thursday. | **At** the hour, **on** the day.
+no The interview is on eleven at Thursday. | The interview is in Thursday morning.
+@ 6-1 time
+f Their office is on Pune, at the third floor. | Their office is in Pune, on the third floor. | A city is around you: **"in"**. A floor is a surface: **"on"**.
+@ 6-1 place
+s आपण पगारावर चर्चा करू शकतो का? | [Can/Could/May] we discuss [the salary/salary/my salary/the pay/pay]? // [Can/Could/May] we talk about [the salary/salary/my salary/the pay]? | "Discuss" takes **nothing** in between.
+no Can we discuss about the salary?
+@ 6-2 none
+c The company hasn't replied yet. What does Meera tell her sister?
+* I'm waiting for their reply. | **"Wait for"** always travels together.
+- I'm waiting their reply. | "Wait" needs its partner, **"for"**.
+- I'm waiting of their reply. | The partner is **"for"**, not "of".
+@ 6-2 pair
+s मला नवीन गोष्टी शिकायला मजा येते. | I enjoy learning new things. | After "enjoy", it's **"-ing"**.
+no I enjoy to learn new things.
+@ 6-3 doing
+screen Ten questions: the day itself
+f She has decided taking the early train. | She has decided to take the early train. // She's decided to take the early train. | "Decide" looks ahead: **"to take"**.
+@ 6-3 todo
+s प्रमाणपत्रं आणायला विसरू नकोस. | Don't forget to bring [the/your] certificates. // Do not forget to bring [the/your] certificates. // Don't forget to [take/carry] [the/your] certificates. // Remember to bring [the/your] certificates. | It's **still to come**: "forget to bring".
+no Don't forget bringing the certificates.
+@ 6-3 stop
+s त्यांनी इंटरव्ह्यू पुढे ढकललाय का? | Have they put off the interview? // Have they put the interview off? // Have they postponed the interview? | पुढे ढकलणं is **"put off"**, or "postpone" in a formal letter.
+no Did they put the interview? | Have they called off the interview?
+@ 6-4 meaning
+f The new time is 11.30. Please write down it. | The new time is 11.30. Please write it down. // The new time is 11.30. Write it down, please. | **"It"** goes in the middle.
+@ 6-4 middle
+s इंटरव्ह्यूनंतर त्यांनी हात मिळवले. | They shook hands after the interview. // After the interview, they shook hands. | हात मिळवणं is **"shake hands"**.
+no They joined hands after the interview. | They met hands after the interview.
+@ 6-2 words
+write Confirm the interview | envelope | A good confirmation takes four lines. It shows that you read carefully, before anyone has met you. | You've been invited to an interview. Write an email in 60 to 80 words: thank them, confirm the day, the time and the place, say what you'll bring, and ask one question.
+y Dear Mr Rao,
+y Thank you for inviting me to the interview. I'm writing to confirm that I'll be at your Baner office at eleven on Thursday, 14 May.
+y As you asked, I'll bring my certificates and two photographs. Could you please tell me whether there's parking near the building, or should I come by train?
+y I look forward to meeting you and the team.
+y Kind regards,
+y Meera Kulkarni
+n आधी आभार: thank you for + -ing. | First, thank them: "thank you for" and "-ing".
+n मग दिवस, वेळ, ठिकाण: नेमकं. | Then the day, the time and the place, exactly.
+n काय आणणार, ते सांगा. | Say what you'll bring.
+n एक नम्र प्रश्न, आणि शेवट. | One polite question, and a warm ending.
+h "At" goes with the hour, "on" with the day, and "at" with the office.
+h "Thank you for" and "look forward to" are followed by "-ing".
+h The question is one that you really need answered.
+h If they changed one detail, they'd notice it at once in your email.
+way मी वाट बघतोय. | I'm waiting. | The company promised an answer last week, and you're writing to them. Which line fits? | polished
+wp I look forward to hearing from you. | you're ending a formal email
+ww I've been looking at my phone so often that it has started looking away. | you're telling a friend how you feel
+wy "I'm waiting" ऐकायला **रागावल्यासारखं** वाटतं. **"I look forward to hearing"** मध्ये तीच आठवण आहे, पण आनंदाने. दुसऱ्यात फोनला **लाज वाटते**: तोच नजर चुकवतो!
+way मी सकाळी लवकर उठत नाही. | I don't get up early. | Your new roommate wants to go running with you at five. You're both laughing. Which line fits? | witty
+wp I'm not really a morning person. Could we go in the evening? | you want to say no and still go
+ww I do see the sunrise sometimes, on my way to bed. | you two joke easily
+wy **"not a morning person"** हा नैसर्गिक, सौम्य मार्ग आहे, आणि लगेच दुसरी वेळही सुचवली. दुसऱ्यात सूर्योदय बघितला जातो, पण **झोपायला जाताना**!
+way मीटिंग रद्द झाली. | The meeting is cancelled. | You have to tell thirty people, and some have already left home. Which line fits? | polished
+wp I'm sorry, but we've had to call off today's meeting. I'll send a new date by tonight. | people have changed their plans for it
+ww Good news: we've saved an hour by not discussing how to save time. | you're telling a colleague who hates meetings
+wy पहिल्या वाक्यात माफी, बातमी आणि **पुढची पायरी**, तिन्ही आहेत. विनोदात मीटिंगचा विषयच होता वेळ वाचवणं. ती झाली नाही, म्हणून **खरंच वेळ वाचला**!
+own मी इंटरव्ह्यूला घाबरतो. | I'm afraid of interviews. | Interviews make me a little nervous, but I prepare well. | I'm very good at interviews. I've had enough practice at being refused. | Yours can be different and just as good. The polished line ends with a strength, so people remember that part. | In a serious room, use the polished line. Keep the joke for later. | गंभीर ठिकाणी सफाईदार वाक्य वापरा. विनोद नंतरसाठी ठेवा.
+later q1 q7 q8
+ready You can arrange a time and a place, and your small words are in the right spots. You're ready for chapter 7: passive and reported speech.

@@ -1,0 +1,129 @@
+title Two words, one meaning | दोन शब्द, एक अर्थ
+scene cricket
+lead पुढे ढकलणं, शोधून काढणं, सोडून देणं: Marathi loves to build one meaning from two words. English does the same with "put off", "find out" and "give up", and it's the everyday language of serials, songs and offices.
+hook ही कल्पना कोणी सुचवली? | *Who came up with this idea? | Who came up this idea?
+hookloom ही कल्पना;कोणी;सुचवली? > Who;came up with;this idea? > 0-2 1-0 2-1! ^1
+hookwhy "Come up" म्हणजे वर येणं. पण **"come up with"** म्हणजे नवीन कल्पना काढणं. शेवटचा छोटा शब्द गेला, की **सगळा अर्थ जातो**.
+
+= meaning | The small word changes the meaning | छोटा शब्द अर्थ बदलतो | put off | cards | Two words, one meaning
+m त्यांनी मॅच पुढे ढकलली. | They put off the match. | "Put" is ठेवणं. But **"put off"** is पुढे ढकलणं, just as ढकलणं alone isn't about dates.
+l त्यांनी;मॅच;पुढे ढकलली > They;put off;the match > 0-0 1-2 2-1! ^1
+u **पुढे ढकलणं** म्हणजे खरंच ढकलणं नाही, आणि **मनावर घेणं** म्हणजे काही हातात घेणं नाही. इंग्रजीतही तसंच: "give" म्हणजे देणं, पण **"give up" म्हणजे सोडून देणं**. म्हणून दोन्ही शब्द मिळून एक शब्द समजा.
+v Learn each pair as one word: **put off** (delay), **call off** (cancel), **find out** (learn a fact), **turn up** (arrive), **carry on** (continue). In a formal letter, the single word is often better: "The match has been postponed." In speech, it's the pair.
+k Put off: delay. Call off: cancel. Find out: discover. | put off: पुढे ढकलणं. call off: रद्द करणं. find out: शोधून काढणं.
+g They put off the match because it looked like rain. | because it looked like rain | पाऊस येईल असं दिसत होतं is **"it looked like rain"**. | त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं.
+g They put off the match because it looked like rain and only nine players had turned up. | and only nine players had turned up | "Turn up" is **हजर होणं**, often late or without a plan. | त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं आणि फक्त नऊ खेळाडू आले होते.
+x I find out my keys under the sofa. | I found my keys under the sofa. | You **find a thing**, but you "find out" a fact: I found out his age. | मला सोफ्याखाली किल्ल्या सापडल्या.
+x We cancelled off the trip. | We called off the trip. | It's "cancel" or **"call off"**. One of them is enough. | आम्ही सहल रद्द केली.
+X The meeting is preponed to Monday. | The meeting has been brought forward to Monday. | "Prepone" is clear in India, but **not everywhere**. To the rest of the world, say "bring forward" or "move up". | मीटिंग आधी सोमवारी घेतली आहे.
+c Your sister is unhappy with her guitar lessons, but you believe in her. What do you say?
+* Don't give up now! | सोडून देऊ नकोस is **"Don't give up"**.
+- Don't give off now! | "Give off" is for **a smell or light**.
+- Don't give in now! | "Give in" means that you **let someone win**. It's close, but it isn't about lessons.
+a काय झालं, ते आपण शोधून काढू. | We'll ; find out ; what ; happened. | A fact, so **"find out"**. And from lesson 3, the plain order.
+f He turned at the wedding two hours late. | He turned up at the wedding two hours late. // He turned up two hours late at the wedding. // He turned up for the wedding two hours late. | हजर होणं is **"turn up"**. "Turned" alone is वळला.
+s पाहुणे आले, पण आम्ही काम चालू ठेवलं. | The guests [arrived/came/turned up], but we [carried on/kept on/went on] [working/with our work/with the work]. // The guests [arrived/came/turned up], but we kept working. // The guests [arrived/came/turned up], but we continued [working/our work/to work/the work/with our work]. // Guests [arrived/came/turned up], but we [carried on/kept on] working. | चालू ठेवणं is **"carry on"** or "keep on", and then "-ing".
+no The guests came, but we carried work.
+
+= middle | "Put it off": the small ones go in the middle | "it" मध्येच येतो | put it off | clip | Where "it" goes
+m त्यांनी ती पुढे ढकलली. | They put it off. | "The match" can go at the end. **"It" can't**. It jumps into the middle.
+l त्यांनी;ती;पुढे ढकलली > They;put;it;off > 0-0 1-2! 2-1 2-3 ^2
+u पूर्ण नाव असेल, तर दोन्ही चालतं: put off **the match**, put **the match** off. पण "it", "him", "them" असे छोटे शब्द असतील, तर **ते मध्येच बसतात**. "Put off it" असं कधीच म्हणत नाहीत.
+v With "it", "them", "him", "her", "me" or "us", split the pair: **turn it off, pick her up, write them down**. Some pairs never split, because their small word belongs to the thing: **look for it, wait for him, look after them**.
+k Turn off the fan. Turn it off. | the fan: शेवटी किंवा मध्ये. it: फक्त मध्ये.
+g They put it off until Sunday. | until Sunday | "Until" gives **the new date**. | त्यांनी ती रविवारपर्यंत पुढे ढकलली.
+g They put it off until Sunday, so we'll have to come up with a new plan. | so we'll have to come up with a new plan | "Come up with" has three words, and **it never splits**. | त्यांनी ती रविवारपर्यंत पुढे ढकलली, त्यामुळे आपल्याला नवीन बेत काढावा लागेल.
+x The music is loud. Turn down it, please. | The music is loud. Turn it down, please. | "It" goes **in the middle**. | गाणी मोठ्याने चालू आहेत. आवाज कमी कर ना.
+x She looks her grandmother after. | She looks after her grandmother. | "Look after" is one of the pairs that **never split**. | ती आजीची काळजी घेते.
+X I'll drop you to the station. | I'll drop you off at the station. | People will understand you. But to let someone out of a car is **"drop off"**, and a place takes "at". | मी तुला स्टेशनवर सोडतो.
+c Your son's shoes are in the middle of the room. What do you tell him?
+* Please put them away. | "Them" goes **in the middle**.
+- Please put away them. | Small words like "them" **can't come last**.
+- Please put them. | Without "away", it **sounds unfinished**: put them where?
+a मी तुला सात वाजता घ्यायला येतो. | I'll ; pick ; you ; up ; at seven. | घ्यायला येणं is **"pick up"**, and "you" goes in the middle. | At seven, I'll pick you up.
+f This is an important number. Write down it. | This is an important number. Write it down. // This is an important number. Write it down, please. | **"It"** goes in the middle.
+s टीव्ही चालू आहे. बंद कर ना. | The TV is on. [Turn/Switch] it off[, please/ please/]. // The TV is on. [Could/Can/Will/Would] you [please/] [turn/switch] it off? // The TV's on. [Turn/Switch] it off[, please/ please/]. // The TV is on. Please [turn/switch] it off. // The TV's on. [Could/Can/Will/Would] you [please/] [turn/switch] it off? | बंद करणं for a machine is **"turn off"**, and "it" sits in the middle.
+no The TV is on. Turn off it. | The TV is on. Close it.
+
++ read | The oldest match in Pune | badge | Two lanes, one trophy and a lot of bad luck.
+p The match between Tilak Lane and Station Lane was put off in 2019, because of rain. They put it off again in 2020, and nobody had to ask why. In 2021, somebody lost the bat. It was all just bad luck. In 2022, the captains fell out over a parking place, and they didn't make up until the summer was over.
+p This year, everything was perfect. The sun came out. All twenty-two players turned up, and so did four grandmothers with a flask of tea. Someone had even found out where the trophy was.
+p "Right," said the umpire. "Who's got the ball?"
+p Everyone looked at everyone else.
+p "The shops are closed on Sundays," said Omkar at last. "We'll have to call it off."
+p "Never!" said the captain of Tilak Lane. He was a proud man. "We're not the kind of team that calls things off."
+p The players felt better. Some of them stood up straighter. "So what do we do, Captain?"
+p "What we always do," he said. "We put it off."
+gl the captains fell out | कॅप्टनांचं भांडण झालं
+gl they didn't make up | त्यांचा समेट झाला नाही
+gl a flask of tea | चहाचा थर्मास
+gl He was a proud man | तो स्वाभिमानी माणूस होता
+c Why was there no match in 2022?
+* The captains had an argument. | "Fall out" is **भांडण होणं**, and they made up too late.
+- The captains fell and got hurt. | "Fall out **over** a parking place" isn't a real fall.
+- Somebody lost the bat again. | That was in **2021**.
+c What's missing this year?
+* the ball | "Who's got the ball?" and **nobody answers**.
+- the trophy | Someone had **found out** where it was.
+- the players | All twenty-two **turned up**.
+c What's the difference between calling it off and putting it off?
+* Putting it off keeps some hope. | "Call off" is **the end**. "Put off" means another day.
+- Calling it off keeps some hope. | It's **the other way round**.
+- There's no difference at all. | For the captain, there's **a big one**.
+j कॅप्टन अभिमानाने म्हणतात, आम्ही मॅच **रद्द करणारे नाही**! सगळ्यांना वाटतं, आता काहीतरी मोठं सांगणार. आणि ते म्हणतात, आम्ही फक्त **पुढे ढकलतो**. २०१९ पासून तेच चालू आहे. शब्द बदलला, **परिस्थिती तीच**.
+
++ words
+w fall out with someone | -शी भांडण होणं, बिनसणं | You fall out "with" a person and "over" a thing. | the captains fell out | He fell out with his brother over money.
+w make up | समेट होणं | After a quarrel, friends "make up". The same two words can mean "invent": make up a story. | didn't make up | They fell out on Monday and made up on Tuesday.
+w come out (the sun) | ऊन पडणं | In Marathi, ऊन falls. In English, the sun comes out. | The sun came out | The sun came out after lunch.
+w so did | -नेही, -सुद्धा | गेले, आणि आजीसुद्धा गेली becomes "and so did Aaji". The small action comes before the person. | so did four grandmothers | He laughed, and so did I.
+w feel better | बरं वाटणं | बरं वाटतंय is "I feel better", with no "myself". | felt better | Do you feel better now?
+w the kind of person that | -सारखा माणूस | तो विसरणारा माणूस नाही becomes "He's not the kind of person that forgets." | the kind of team that | She's the kind of friend that calls at midnight.
+w bad luck | दुर्दैव, नशीब वाईट | नशीब is "luck", and it takes no "a": what bad luck! | bad luck | It was just bad luck.
+w a parking place | पार्किंगची जागा | जागा for a car is a "place" or a "space". "A parking" alone isn't used. | over a parking place | I can't find a parking place.
+s तो हसला, आणि मीसुद्धा हसलो. | He laughed, and so did I. // He laughed and so did I. // He laughed, and I laughed too. // He laughed, and I did too. | मीसुद्धा is **"so did I"**, and the action comes first.
+no He laughed, and also me. | He laughed, and so I did.
+c Two friends quarrelled in June. In July, they're having tea together. What happened?
+* They made up. | समेट झाला is **"made up"**.
+- They made out. | "Make out" means something **quite different**, such as reading an unclear word.
+- They made off. | "Make off" is what **thieves** do: run away.
+f We couldn't find a parking near the hall. | We couldn't find a parking place near the hall. // We couldn't find a parking space near the hall. // We couldn't find parking near the hall. // We couldn't find anywhere to park near the hall. | One of them is **"a parking place"** or "a parking space".
+
++ write | A change of plan | clip | Plans change, and somebody has to write the message. Make it short, warm and clear.
+t College | Something has been put off. Write to your friends in three sentences: what has changed, why, and what happens next. Use at least three pairs from this lesson.
+y We've had to put off the trek, because three people haven't turned up.
+y Let's find out which Sunday suits everyone.
+y Don't give up! I'll come up with a new plan by tonight.
+t Work | Something has been put off. Write to your team in three sentences: what has changed, why, and what happens next. Use at least three pairs from this lesson.
+y We've put off the training until next week, because the trainer has called in sick.
+y Please carry on with your work today.
+y I'll find out the new date and write it down for everyone.
+n काय बदललं: put off, call off. | What has changed: "put off" or "call off".
+n का: turn up, fall out. | Why: "turn up", "fall out" or another reason.
+n पुढे काय: find out, come up with, carry on. | What's next: "find out", "come up with" or "carry on".
+h Each pair has both its words.
+h "It" and "them" sit in the middle.
+h Nobody will read "call off" where you meant "put off".
+
++ test
+f Your shoes are wet. Take off them. | Your shoes are wet. Take them off. // Your shoes are wet. Take them off, please. | **"Them"** goes in the middle.
+c The concert will never happen now. What do you tell your friends?
+* They've called it off. | रद्द केलं is **"call off"**.
+- They've put it off. | This would mean **another date**.
+- They've turned it off. | You turn off **a machine**.
+s मला काल कळलं, की ती आजारी आहे. | I found out yesterday that [she's/she is/she was] [ill/sick/unwell]. // Yesterday, I found out that [she's/she is/she was] [ill/sick/unwell]. // I found out that [she's/she is/she was] [ill/sick/unwell] yesterday. // I learnt yesterday that [she's/she is/she was] [ill/sick/unwell]. // I [came to know/heard] yesterday that [she's/she is/she was] [ill/sick/unwell]. | कळणं for a fact is **"find out"**.
+no I found yesterday out that she is ill. | I got known yesterday that she is ill.
+f He promised helping me with the move. | He promised to help me with the move. // He promised that he would help me with the move. // He promised he'd help me with the move. | From lesson 27: a promise looks ahead, so **"to help"**.
+a मी त्या पत्राची वाट बघतोय. | I'm ; waiting ; for ; that letter. | From lesson 26: the pair is **"wait for"**.
++ revision
+r meaning | How do you say पुढे ढकलणं, रद्द करणं and शोधून काढणं with two English words each? | Put off, call off and find out. | दोन शब्द, एक अर्थ.
+r middle | "Turn off the fan." Now use "it". Where does it go? | In the middle: Turn it off. | "it" नेहमी मध्ये.
+r words | Which word partners say बरं वाटणं, समेट होणं and पार्किंगची जागा? Use each in a sentence of your own. | Feel better, make up and a parking place. For example: "They fell out over a parking place. When they made up, the whole street felt better." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f I'm looking my glasses for. | I'm looking for my glasses. // I am looking for my glasses. | "Look for" **never splits**.
+s सहल पुढे ढकलूया. | Let's put off the [trip/picnic]. // Let's put the [trip/picnic] off. // Let's postpone the [trip/picnic]. | पुढे ढकलणं is **"put off"**, and with a full name, both orders work.
+no Let's put the trip. | Let's off the trip.
+c Your phone rings in a meeting. What does your manager want you to do?
+* Turn it off. | **"It"** goes in the middle.
+- Turn off it. | "It" can't come **last**.
+- Close it off. | "Close off" is for **a road or a room**.
+a तिने ती कल्पना सोडून दिली. | She ; gave ; up ; the idea. | सोडून देणं is **"give up"**. | She gave the idea up.

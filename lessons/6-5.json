@@ -1,0 +1,418 @@
+{
+ "id": "6-5",
+ "kind": "test",
+ "chapter": 6,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "interview",
+  "lead": "Meera has an interview on Thursday. There’s a lot to arrange before it, and one small word can change the day. Can you help her?",
+  "parts": [
+   [
+    "Ten questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "10 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "इंटरव्ह्यू गुरुवारी सकाळी अकरा वाजता आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "The interview is at eleven on Thursday morning.",
+    "The interview is at eleven on Thursday.",
+    "The interview is at 11 on Thursday morning.",
+    "The interview is at 11 on Thursday.",
+    "The interview is at 11 am on Thursday morning.",
+    "The interview is at 11 am on Thursday.",
+    "The interview is at 11 a.m. on Thursday morning.",
+    "The interview is at 11 a.m. on Thursday.",
+    "The interview is on Thursday morning at eleven.",
+    "The interview is on Thursday morning at 11.",
+    "The interview is on Thursday morning at 11 am.",
+    "The interview is on Thursday morning at 11 a.m..",
+    "The interview is on Thursday at eleven.",
+    "The interview is on Thursday at 11.",
+    "The interview is on Thursday at 11 am.",
+    "The interview is on Thursday at 11 a.m..",
+    "The interview is on Thursday at eleven in the morning.",
+    "The interview is on Thursday at 11 in the morning.",
+    "The interview is at eleven in the morning on Thursday.",
+    "The interview is at 11 in the morning on Thursday."
+   ],
+   "reason": "**At** the hour, **on** the day.",
+   "checks": [
+    "6-1",
+    "time"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Their office is on Pune, at the third floor.",
+   "accepted": [
+    "Their office is in Pune, on the third floor."
+   ],
+   "reason": "A city is around you: **“in”**. A floor is a surface: **“on”**.",
+   "checks": [
+    "6-1",
+    "place"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आपण पगारावर चर्चा करू शकतो का?",
+   "quoteMr": true,
+   "accepted": [
+    "Can we discuss the salary?",
+    "Can we discuss salary?",
+    "Can we discuss my salary?",
+    "Can we discuss the pay?",
+    "Can we discuss pay?",
+    "Could we discuss the salary?",
+    "Could we discuss salary?",
+    "Could we discuss my salary?",
+    "Could we discuss the pay?",
+    "Could we discuss pay?",
+    "May we discuss the salary?",
+    "May we discuss salary?",
+    "May we discuss my salary?",
+    "May we discuss the pay?",
+    "May we discuss pay?",
+    "Can we talk about the salary?",
+    "Can we talk about salary?",
+    "Can we talk about my salary?",
+    "Can we talk about the pay?",
+    "Could we talk about the salary?",
+    "Could we talk about salary?",
+    "Could we talk about my salary?",
+    "Could we talk about the pay?",
+    "May we talk about the salary?",
+    "May we talk about salary?",
+    "May we talk about my salary?",
+    "May we talk about the pay?"
+   ],
+   "reason": "“Discuss” takes **nothing** in between.",
+   "checks": [
+    "6-2",
+    "none"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "choose",
+   "ask": "The company hasn’t replied yet. What does Meera tell her sister?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "I’m waiting of their reply.",
+     "reason": "The partner is **“for”**, not “of”."
+    },
+    {
+     "text": "I’m waiting their reply.",
+     "reason": "“Wait” needs its partner, **“for”**."
+    },
+    {
+     "text": "I’m waiting for their reply.",
+     "reason": "**“Wait for”** always travels together."
+    }
+   ],
+   "checks": [
+    "6-2",
+    "pair"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला नवीन गोष्टी शिकायला मजा येते.",
+   "quoteMr": true,
+   "accepted": [
+    "I enjoy learning new things."
+   ],
+   "reason": "After “enjoy”, it’s **“-ing”**.",
+   "checks": [
+    "6-3",
+    "doing"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She has decided taking the early train.",
+   "accepted": [
+    "She has decided to take the early train.",
+    "She’s decided to take the early train."
+   ],
+   "reason": "“Decide” looks ahead: **“to take”**.",
+   "checks": [
+    "6-3",
+    "todo"
+   ]
+  },
+  {
+   "id": "q7",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "प्रमाणपत्रं आणायला विसरू नकोस.",
+   "quoteMr": true,
+   "accepted": [
+    "Don’t forget to bring the certificates.",
+    "Don’t forget to bring your certificates.",
+    "Do not forget to bring the certificates.",
+    "Do not forget to bring your certificates.",
+    "Don’t forget to take the certificates.",
+    "Don’t forget to take your certificates.",
+    "Don’t forget to carry the certificates.",
+    "Don’t forget to carry your certificates.",
+    "Remember to bring the certificates.",
+    "Remember to bring your certificates."
+   ],
+   "reason": "It’s **still to come**: “forget to bring”.",
+   "checks": [
+    "6-3",
+    "stop"
+   ]
+  },
+  {
+   "id": "q8",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "त्यांनी इंटरव्ह्यू पुढे ढकललाय का?",
+   "quoteMr": true,
+   "accepted": [
+    "Have they put off the interview?",
+    "Have they put the interview off?",
+    "Have they postponed the interview?"
+   ],
+   "reason": "पुढे ढकलणं is **“put off”**, or “postpone” in a formal letter.",
+   "checks": [
+    "6-4",
+    "meaning"
+   ]
+  },
+  {
+   "id": "q9",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The new time is 11.30. Please write down it.",
+   "accepted": [
+    "The new time is 11.30. Please write it down.",
+    "The new time is 11.30. Write it down, please."
+   ],
+   "reason": "**“It”** goes in the middle.",
+   "checks": [
+    "6-4",
+    "middle"
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "इंटरव्ह्यूनंतर त्यांनी हात मिळवले.",
+   "quoteMr": true,
+   "accepted": [
+    "They shook hands after the interview.",
+    "After the interview, they shook hands."
+   ],
+   "reason": "हात मिळवणं is **“shake hands”**.",
+   "checks": [
+    "6-2",
+    "words"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Ten questions: before the day",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5"
+   ]
+  },
+  {
+   "id": "questions-2",
+   "title": "Ten questions: the day itself",
+   "questions": [
+    "q6",
+    "q7",
+    "q8",
+    "q9",
+    "q10"
+   ]
+  }
+ ],
+ "title": "Test: prepositions and verb patterns",
+ "titleMr": "चाचणी: छोटे शब्द आणि जोड्या",
+ "write": {
+  "menu": "A real task",
+  "title": "Confirm the interview",
+  "art": "envelope",
+  "lead": "A good confirmation takes four lines. It shows that you read carefully, before anyone has met you.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "You’ve been invited to an interview. Write an email in 60 to 80 words: thank them, confirm the day, the time and the place, say what you’ll bring, and ask one question.",
+    "model": [
+     "Dear Mr Rao,",
+     "Thank you for inviting me to the interview. I’m writing to confirm that I’ll be at your Baner office at eleven on Thursday, 14 May.",
+     "As you asked, I’ll bring my certificates and two photographs. Could you please tell me whether there’s parking near the building, or should I come by train?",
+     "I look forward to meeting you and the team.",
+     "Kind regards,",
+     "Meera Kulkarni"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी आभार: thank you for + -ing.",
+    "First, thank them: “thank you for” and “-ing”."
+   ],
+   [
+    "मग दिवस, वेळ, ठिकाण: नेमकं.",
+    "Then the day, the time and the place, exactly."
+   ],
+   [
+    "काय आणणार, ते सांगा.",
+    "Say what you’ll bring."
+   ],
+   [
+    "एक नम्र प्रश्न, आणि शेवट.",
+    "One polite question, and a warm ending."
+   ]
+  ],
+  "checks": [
+   "“At” goes with the hour, “on” with the day, and “at” with the office.",
+   "“Thank you for” and “look forward to” are followed by “-ing”.",
+   "The question is one that you really need answered.",
+   "If they changed one detail, they’d notice it at once in your email."
+  ]
+ },
+ "later": [
+  "q1",
+  "q7",
+  "q8"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "मी वाट बघतोय.",
+    "plain": "I’m waiting.",
+    "ask": "The company promised an answer last week, and you’re writing to them. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "I’ve been looking at my phone so often that it has started looking away.",
+      "fits": "you’re telling a friend how you feel"
+     },
+     {
+      "kind": "polished",
+      "text": "I look forward to hearing from you.",
+      "fits": "you’re ending a formal email"
+     }
+    ],
+    "why": "“I’m waiting” ऐकायला **रागावल्यासारखं** वाटतं. **“I look forward to hearing”** मध्ये तीच आठवण आहे, पण आनंदाने. दुसऱ्यात फोनला **लाज वाटते**: तोच नजर चुकवतो!"
+   },
+   {
+    "id": "way2",
+    "mr": "मी सकाळी लवकर उठत नाही.",
+    "plain": "I don’t get up early.",
+    "ask": "Your new roommate wants to go running with you at five. You’re both laughing. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "I’m not really a morning person. Could we go in the evening?",
+      "fits": "you want to say no and still go"
+     },
+     {
+      "kind": "witty",
+      "text": "I do see the sunrise sometimes, on my way to bed.",
+      "fits": "you two joke easily"
+     }
+    ],
+    "why": "**“not a morning person”** हा नैसर्गिक, सौम्य मार्ग आहे, आणि लगेच दुसरी वेळही सुचवली. दुसऱ्यात सूर्योदय बघितला जातो, पण **झोपायला जाताना**!"
+   },
+   {
+    "id": "way3",
+    "mr": "मीटिंग रद्द झाली.",
+    "plain": "The meeting is cancelled.",
+    "ask": "You have to tell thirty people, and some have already left home. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "I’m sorry, but we’ve had to call off today’s meeting. I’ll send a new date by tonight.",
+      "fits": "people have changed their plans for it"
+     },
+     {
+      "kind": "witty",
+      "text": "Good news: we’ve saved an hour by not discussing how to save time.",
+      "fits": "you’re telling a colleague who hates meetings"
+     }
+    ],
+    "why": "पहिल्या वाक्यात माफी, बातमी आणि **पुढची पायरी**, तिन्ही आहेत. विनोदात मीटिंगचा विषयच होता वेळ वाचवणं. ती झाली नाही, म्हणून **खरंच वेळ वाचला**!"
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "मी इंटरव्ह्यूला घाबरतो.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "I’m afraid of interviews.",
+    "polished": "Interviews make me a little nervous, but I prepare well.",
+    "witty": "I’m very good at interviews. I’ve had enough practice at being refused."
+   },
+   "note": "Yours can be different and just as good. The polished line ends with a strength, so people remember that part.",
+   "takeaway": [
+    "In a serious room, use the polished line. Keep the joke for later.",
+    "गंभीर ठिकाणी सफाईदार वाक्य वापरा. विनोद नंतरसाठी ठेवा."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can arrange a time and a place, and your small words are in the right spots. You’re ready for chapter 7: passive and reported speech.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

@@ -1,0 +1,872 @@
+{
+ "id": "6-1",
+ "chapter": 6,
+ "title": "In, on, at",
+ "titleMr": "वेळ आणि जागा",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "office",
+  "lead": "Marathi adds one small ending: सोमवारी, नऊ वाजता, गेटवर. English chooses between three small words. There’s one simple picture behind all of them, and it works for time and for place.",
+  "hook": {
+   "mr": "माझा वाढदिवस जूनमध्ये असतो.",
+   "options": [
+    "My birthday is in June.",
+    "My birthday is on June."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "माझा वाढदिवस",
+     "जूनमध्ये",
+     "असतो"
+    ],
+    "en": [
+     "My birthday",
+     "is",
+     "in June"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2,
+      "key"
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "जून म्हणजे **तीस दिवसांचा मोठा डबा**, आणि वाढदिवस त्याच्या आत आहे. म्हणून “in”. **“On” एका दिवसासाठी** असतो: on 12 June."
+  },
+  "can": [
+   {
+    "idea": "time",
+    "mark": "at nine on Monday",
+    "en": "An exact time: “at”. A day: “on”. Longer: “in”.",
+    "mr": "नेमकी वेळ, दिवस, महिना"
+   },
+   {
+    "idea": "place",
+    "mark": "at the gate",
+    "en": "At the gate, on the wall, in the box",
+    "mr": "गेटवर, भिंतीवर, डब्यात"
+   }
+  ],
+  "build": {
+   "en": "I’m waiting at the gate of a tall building on Station Road, and your papers are in my bag.",
+   "mr": "मी स्टेशन रोडवरच्या एका उंच इमारतीच्या गेटवर थांबलोय, आणि तुझी कागदपत्रं माझ्या बॅगेत आहेत."
+  }
+ },
+ "ideas": [
+  {
+   "id": "time",
+   "menu": "From exact to wide",
+   "title": "An exact time: “at”. A day: “on”. Longer: “in”.",
+   "titleMr": "नेमकी वेळ, दिवस, महिना",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "The exam starts on 10 o’clock.",
+     "right": "The exam starts at 10 o’clock.",
+     "why": "It’s **an exact point**: “at”.",
+     "mr": "परीक्षा दहा वाजता सुरू होते."
+    },
+    {
+     "wrong": "She was born in 5 May.",
+     "right": "She was born on 5 May.",
+     "why": "It’s **a day**: “on”. Without the day, it’s “in May”.",
+     "mr": "तिचा जन्म ५ मेला झाला."
+    },
+    {
+     "wrong": "Let’s meet on next Friday.",
+     "right": "Let’s meet next Friday.",
+     "why": "“Next” does the work alone, so **drop the “on”**.",
+     "mr": "पुढच्या शुक्रवारी भेटू या.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The interview is at nine on Monday.",
+     "mr": "इंटरव्ह्यू सोमवारी नऊ वाजता आहे."
+    },
+    {
+     "en": "The interview is at nine on Monday, so I’ll get there on Sunday evening.",
+     "add": "so I’ll get there on Sunday evening",
+     "note": "“Evening” alone takes “in”. **With its day, it takes “on”**.",
+     "mr": "इंटरव्ह्यू सोमवारी नऊ वाजता आहे, म्हणून मी रविवारी संध्याकाळीच पोहोचेन."
+    },
+    {
+     "en": "The interview is at nine on Monday, so I’ll get there on Sunday evening because the trains are full in the morning.",
+     "add": "because the trains are full in the morning",
+     "note": "“Morning” alone, with no day: **“in the morning”**.",
+     "mr": "इंटरव्ह्यू सोमवारी नऊ वाजता आहे, म्हणून मी रविवारी संध्याकाळीच पोहोचेन, कारण सकाळी ट्रेन भरलेल्या असतात."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Your cousin’s train comes on Tuesday, very early. What do you tell your father?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "It arrives at Tuesday morning.",
+       "reason": "“At” needs **an exact time**."
+      },
+      {
+       "text": "It arrives in Tuesday morning.",
+       "reason": "“In the morning” is right, but **the day changes it to “on”**."
+      },
+      {
+       "text": "It arrives on Tuesday morning.",
+       "reason": "You’ve **named the day**, so it’s “on”."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "दुकान रात्री दहा वाजता बंद होतं.",
+     "quoteMr": true,
+     "parts": [
+      "at ten",
+      "at night",
+      "the shop",
+      "closes"
+     ],
+     "accepted": [
+      "The shop closes at ten at night."
+     ],
+     "reason": "A point: “at ten”. And “night” **also takes “at”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We moved here at 2019, in a very hot day.",
+     "accepted": [
+      "We moved here in 2019, on a very hot day."
+     ],
+     "reason": "A year is long: “in”. **A day is “on”**, hot or cold."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "मीटिंग बुधवारी दुपारी तीन वाजता आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "The meeting is at three on Wednesday afternoon.",
+      "The meeting is at three on Wednesday.",
+      "The meeting is at 3 on Wednesday afternoon.",
+      "The meeting is at 3 on Wednesday.",
+      "The meeting is at 3 pm on Wednesday afternoon.",
+      "The meeting is at 3 pm on Wednesday.",
+      "The meeting is at 3 p.m. on Wednesday afternoon.",
+      "The meeting is at 3 p.m. on Wednesday.",
+      "The meeting is at three o’clock on Wednesday afternoon.",
+      "The meeting is at three o’clock on Wednesday.",
+      "The meeting is at 3 o’clock on Wednesday afternoon.",
+      "The meeting is at 3 o’clock on Wednesday.",
+      "The meeting is on Wednesday afternoon at three.",
+      "The meeting is on Wednesday afternoon at 3.",
+      "The meeting is on Wednesday afternoon at 3 pm.",
+      "The meeting is on Wednesday afternoon at 3 p.m..",
+      "The meeting is on Wednesday afternoon at three o’clock.",
+      "The meeting is on Wednesday afternoon at 3 o’clock.",
+      "The meeting is on Wednesday at three.",
+      "The meeting is on Wednesday at 3.",
+      "The meeting is on Wednesday at 3 pm.",
+      "The meeting is on Wednesday at 3 p.m..",
+      "The meeting is on Wednesday at three o’clock.",
+      "The meeting is on Wednesday at 3 o’clock.",
+      "The meeting is on Wednesday at three in the afternoon.",
+      "The meeting is on Wednesday at 3 in the afternoon.",
+      "The meeting is at three in the afternoon on Wednesday.",
+      "The meeting is at 3 in the afternoon on Wednesday."
+     ],
+     "reason": "**At** the hour, **on** the day."
+    }
+   ],
+   "model": {
+    "mr": "इंटरव्ह्यू सोमवारी नऊ वाजता आहे.",
+    "en": "The interview is at nine on Monday.",
+    "notice": "Marathi says the day first. English usually goes **from small to big**: the hour, and then the day."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "इंटरव्ह्यू",
+      "सोमवारी",
+      "नऊ वाजता",
+      "आहे"
+     ],
+     "en": [
+      "The interview",
+      "is",
+      "at nine",
+      "on Monday"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "वेळ हा नकाशा समजा. नेमका बिंदू म्हणजे **“at”**: at nine, एक दिवस म्हणजे **“on”**: on Monday. आणि त्याहून मोठं काहीही म्हणजे **“in”**: in June, in 2027, in the morning.",
+    "en": "Think of a map that you can zoom. A point is **“at”**, a day is **“on”**, and anything longer is **“in”**. Two small surprises: it’s “in the morning”, but “at night”, and if you name the day, it’s “on Monday morning”.",
+    "also": [
+     "No small word is needed before “next”, “last”, “this” and “every”: I’ll see you **next Monday**.",
+     "“next”, “last”, “this”, “every” यांच्या आधी काहीच नको: **next Monday**."
+    ]
+   },
+   "takeaway": [
+    "At nine, on Monday, in June.",
+    "at nine, on Monday, in June: बिंदू, दिवस, महिना."
+   ]
+  },
+  {
+   "id": "place",
+   "menu": "A point, a surface, a space",
+   "title": "At the gate, on the wall, in the box",
+   "titleMr": "गेटवर, भिंतीवर, डब्यात",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "She’s on the bus stop.",
+     "right": "She’s at the bus stop.",
+     "why": "“On” would put her **on the roof** of the stop.",
+     "mr": "ती बस स्टॉपवर आहे."
+    },
+    {
+     "wrong": "There’s a mistake at page nine.",
+     "right": "There’s a mistake on page nine.",
+     "why": "A page is **a surface**: “on”.",
+     "mr": "नवव्या पानावर एक चूक आहे."
+    },
+    {
+     "wrong": "I’m in the train. I’ll call you later.",
+     "right": "I’m on the train. I’ll call you later.",
+     "why": "You’re inside, but for a bus, a train or a plane, English says **“on”**. A car or a rickshaw is “in”.",
+     "mr": "मी ट्रेनमध्ये आहे. नंतर फोन करतो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’m waiting at the gate.",
+     "mr": "मी गेटवर थांबलोय."
+    },
+    {
+     "en": "I’m waiting at the gate of a tall building on Station Road.",
+     "add": "of a tall building on Station Road",
+     "note": "A road is **a line on the map**: “on Station Road”.",
+     "mr": "मी स्टेशन रोडवरच्या एका उंच इमारतीच्या गेटवर थांबलोय."
+    },
+    {
+     "en": "I’m waiting at the gate of a tall building on Station Road, and your papers are in my bag.",
+     "add": "and your papers are in my bag",
+     "note": "They’re **inside**: “in”. Three words, three pictures.",
+     "mr": "मी स्टेशन रोडवरच्या एका उंच इमारतीच्या गेटवर थांबलोय, आणि तुझी कागदपत्रं माझ्या बॅगेत आहेत."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your friend can’t find you at the airport. Where are you?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I’m on the coffee shop.",
+       "reason": "This puts you **on its roof**."
+      },
+      {
+       "text": "I’m to the coffee shop.",
+       "reason": "“To” is for **going** somewhere, not for being there."
+      },
+      {
+       "text": "I’m at the coffee shop.",
+       "reason": "It’s **a meeting point**. Your friend can find it."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तुझा चष्मा फ्रीजवर आहे.",
+     "quoteMr": true,
+     "parts": [
+      "top of",
+      "are",
+      "on",
+      "the fridge",
+      "your glasses"
+     ],
+     "accepted": [
+      "Your glasses are on top of the fridge."
+     ],
+     "reason": "It’s **a surface**. “On the fridge” could mean its door, so “on top of” helps."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We live on Nashik, in the second floor.",
+     "accepted": [
+      "We live in Nashik, on the second floor."
+     ],
+     "reason": "A city has **space around you**: “in”. A floor is a surface: “on”."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ती स्टेशनवर आहे. तिची बॅग टॅक्सीत राहिली.",
+     "quoteMr": true,
+     "accepted": [
+      "She’s at the station. Her bag in the taxi.",
+      "She’s at the station. Her bag in the cab.",
+      "She’s at the station. She left her bag in the taxi.",
+      "She’s at the station. She left her bag in the cab.",
+      "She’s at the station. Her bag was left in the taxi.",
+      "She’s at the station. Her bag was left in the cab.",
+      "She’s at the station. Her bag stayed in the taxi.",
+      "She’s at the station. Her bag stayed in the cab.",
+      "She’s at the station. Her bag is still in the taxi.",
+      "She’s at the station. Her bag is still in the cab.",
+      "She’s at the station. She’s left her bag in the taxi.",
+      "She’s at the station. She’s left her bag in the cab.",
+      "She is at the station. Her bag in the taxi.",
+      "She is at the station. Her bag in the cab.",
+      "She is at the station. She left her bag in the taxi.",
+      "She is at the station. She left her bag in the cab.",
+      "She is at the station. Her bag was left in the taxi.",
+      "She is at the station. Her bag was left in the cab."
+     ],
+     "reason": "A station is **a point**: “at”. A taxi is small, and you sit “in” it."
+    }
+   ],
+   "model": {
+    "mr": "मी गेटवर थांबलोय.",
+    "en": "I’m waiting at the gate.",
+    "notice": "गेटवर, but you aren’t **on top of the gate**! It’s a meeting point, so “at”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "गेटवर",
+      "थांबलोय"
+     ],
+     "en": [
+      "I’m",
+      "waiting",
+      "at the gate"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "“-वर” नेहमी “on” नसतो. भिंतीवर, टेबलावर: **पृष्ठभाग, म्हणून “on”**. पण गेटवर, स्टेशनवर, स्टॉपवर: **ठिकाण, म्हणून “at”**, आणि आत असेल, तर “in”: in the box, in Pune.",
+    "en": "On the same map, **“at”** is a point where you meet: at the door, at the station. **“On”** is a surface or a line: on the wall, on the second floor, on MG Road. **“In”** has something around it: in the kitchen, in Pune."
+   },
+   "takeaway": [
+    "A meeting point: at. A surface: on. Inside: in.",
+    "ठिकाण: at. पृष्ठभाग: on. आत: in."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: nine, nine and nine",
+  "title": "Nine, nine and nine",
+  "art": "clip",
+  "lead": "Nikhil has an interview, and he has written everything down.",
+  "story": [
+   "The interview was at nine, on the ninth, on the ninth floor. “Nobody could forget that,” said Nikhil.",
+   "He slept at a friend’s house on Sunday night. On Monday morning, he put on his best shirt, and at half past eight he was in a taxi. At ten to nine, he was standing at a tall glass door on Station Road. He took the lift to the ninth floor, and he was early.",
+   "There was a woman at the desk and a fish tank in the corner. “I’m here for nine o’clock,” said Nikhil.",
+   "“Please sit down,” she said kindly. “Are you nervous?”",
+   "“A little,” he admitted.",
+   "“Everyone is. It doesn’t hurt.”",
+   "Nikhil thought that this was a strange thing to say. Then he noticed the poster on the wall. It was a picture of a very large tooth.",
+   "He was at the right time, on the right day, on the right floor, in the wrong building.",
+   "A man in a white coat came out and looked at his watch. “Nine o’clock exactly!” he said. “My patients are always late. Tell me, are you looking for a job?”"
+  ],
+  "gloss": [
+   [
+    "he admitted",
+    "त्याने कबूल केलं"
+   ],
+   [
+    "It doesn’t hurt",
+    "दुखत नाही"
+   ],
+   [
+    "the poster on the wall",
+    "भिंतीवरचं पोस्टर"
+   ],
+   [
+    "A man in a white coat",
+    "पांढरा कोट घातलेला माणूस"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What was wrong?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "the time",
+      "reason": "He was even **early**."
+     },
+     {
+      "text": "the building",
+      "reason": "The time, the day and the floor were **all right**."
+     },
+     {
+      "text": "the floor",
+      "reason": "It **was** the ninth floor."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why does the woman say, “It doesn’t hurt”?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "She knows that he’s lost.",
+      "reason": "If she did, she’d **tell him**."
+     },
+     {
+      "text": "She has had an interview there.",
+      "reason": "She’s talking about **something else**."
+     },
+     {
+      "text": "She thinks that he’s a patient.",
+      "reason": "It’s a dentist’s, and people are nervous **about their teeth**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why is the dentist’s question a surprise?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Nikhil gets an interview after all.",
+      "reason": "He came for one, and he gets one, **in the wrong place**."
+     },
+     {
+      "text": "Nikhil wants to become a dentist.",
+      "reason": "He’s only there **by mistake**."
+     },
+     {
+      "text": "The dentist knows Nikhil’s father.",
+      "reason": "The story **doesn’t say** that."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "निखिलने वेळ, तारीख, मजला सगळं पाठ केलं, **फक्त इमारत चुकली**. पोहोचला दाताच्या डॉक्टरकडे! पण डॉक्टरांना **वेळेवर येणारा माणूस** हवाच होता. चुकीच्या जागीच खरी नोकरी विचारली गेली."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "put on a shirt",
+    "mr": "शर्ट घालणं",
+    "pair": "घालणं is “put on” for the moment you do it, and “wear” for the whole day.",
+    "place": "the lesson",
+    "seen": "put on his best shirt",
+    "example": "Put on a sweater. It’s cold."
+   },
+   {
+    "en": "at ten to nine",
+    "mr": "नऊला दहा कमी असताना",
+    "pair": "नऊला दहा कमी becomes “ten to nine”. After the hour, it’s “ten past nine”.",
+    "place": "the lesson",
+    "seen": "At ten to nine",
+    "example": "The bus leaves at ten to six."
+   },
+   {
+    "en": "be early",
+    "mr": "लवकर येणं",
+    "pair": "लवकर has two words: “early” is before the time, and “soon” is after a short time.",
+    "place": "the lesson",
+    "seen": "he was early",
+    "example": "You’re early! Come in."
+   },
+   {
+    "en": "in the corner",
+    "mr": "कोपऱ्यात",
+    "pair": "A corner of a room is “in”. A corner of a street is “on” or “at”.",
+    "place": "the lesson",
+    "seen": "in the corner",
+    "example": "Put the chair in the corner."
+   },
+   {
+    "en": "a strange thing to say",
+    "mr": "विचित्र बोलणं",
+    "pair": "बोलणं here becomes “a thing to say”: a kind thing to say, a silly thing to say.",
+    "place": "the lesson",
+    "seen": "a strange thing to say",
+    "example": "What a lovely thing to say!"
+   },
+   {
+    "en": "look at your watch",
+    "mr": "घड्याळात बघणं",
+    "pair": "A watch is on your wrist, and a clock is on the wall.",
+    "place": "the lesson",
+    "seen": "looked at his watch",
+    "example": "He looked at his watch twice."
+   },
+   {
+    "en": "here for",
+    "mr": "-साठी आलोय",
+    "pair": "आलोय isn’t needed in English: “I’m here for the interview.”",
+    "place": "the lesson",
+    "seen": "here for nine o’clock",
+    "example": "I’m here for the keys."
+   },
+   {
+    "en": "a picture of",
+    "mr": "-चं चित्र",
+    "pair": "-चं is “of” here, not “’s”: a picture of my dog shows the dog. My dog’s picture might belong to him!",
+    "place": "the lesson",
+    "seen": "a picture of a very large tooth",
+    "example": "I have a picture of the whole class."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "You need a reply before the end of the day. What do you ask for?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "Could you reply quick?",
+      "reason": "An action takes **“quickly”**, as in lesson 22."
+     },
+     {
+      "text": "Could you reply soon?",
+      "reason": "लवकर, after **a short time**, is “soon”."
+     },
+     {
+      "text": "Could you reply early?",
+      "reason": "“Early” is **before the usual time**."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी कोटासाठी आलोय.",
+    "quoteMr": true,
+    "accepted": [
+     "I’m here for the coat.",
+     "I’m here for my coat.",
+     "I am here for the coat.",
+     "I am here for my coat.",
+     "I’ve come for the coat.",
+     "I’ve come for my coat.",
+     "I have come for the coat.",
+     "I have come for my coat.",
+     "I’ve come to get the coat.",
+     "I’ve come to get my coat.",
+     "I’ve come to collect the coat.",
+     "I’ve come to collect my coat.",
+     "I’ve come to pick up the coat.",
+     "I’ve come to pick up my coat."
+    ],
+    "reason": "-साठी आलोय is **“I’m here for”**."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He is wearing his shoes now. Wait a minute.",
+    "accepted": [
+     "He is putting on his shoes now. Wait a minute.",
+     "He’s putting on his shoes now. Wait a minute.",
+     "He is putting his shoes on now. Wait a minute.",
+     "He’s putting his shoes on now. Wait a minute."
+    ],
+    "reason": "At this moment, he’s **“putting on”** his shoes. After that, he’ll be wearing them."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Where and when",
+  "art": "clip",
+  "lead": "One clear message saves ten phone calls. Say when, say where, and nobody gets lost.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Invite friends to something in three short sentences. Give the time, the day, the place, and one detail that helps them find you.",
+    "model": [
+     "We’re meeting at seven on Saturday, at the main gate.",
+     "The food stalls are on College Road, behind the library.",
+     "I’ll be in a yellow raincoat, so you can’t miss me."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Tell a visitor about a meeting in three short sentences. Give the time, the day, the place, and one detail that helps them find you.",
+    "model": [
+     "The meeting is at eleven on Thursday, in our new office.",
+     "It’s on the fourth floor of the building next to the bank.",
+     "I’ll wait for you at the reception desk."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "नेमकी वेळ: at. दिवस: on.",
+    "The exact time with “at”, and the day with “on”."
+   ],
+   [
+    "ठिकाण: at. मजला, रस्ता: on. आत: in.",
+    "The meeting point with “at”, the floor or the road with “on”, and the inside with “in”."
+   ]
+  ],
+  "checks": [
+   "The hour has “at”, and the day has “on”.",
+   "There’s nothing before “next”, “this” or “every”.",
+   "A stranger could find you with these three lines."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’ll call you on evening.",
+   "accepted": [
+    "I’ll call you in the evening.",
+    "I’ll call you this evening.",
+    "I will call you in the evening."
+   ],
+   "reason": "A part of the day, with no day named: **“in the evening”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You’re writing about a photo in a frame. Where is it?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "It’s on the wall.",
+     "reason": "A wall is **a surface**."
+    },
+    {
+     "text": "It’s in the wall.",
+     "reason": "This puts it **inside the bricks**."
+    },
+    {
+     "text": "It’s at the wall.",
+     "reason": "“At” is for **a meeting point**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही शनिवारी संध्याकाळी स्टेशनवर भेटतोय.",
+   "quoteMr": true,
+   "accepted": [
+    "We’re meeting at the station on Saturday evening.",
+    "We are meeting at the station on Saturday evening.",
+    "On Saturday evening, we’re meeting at the station.",
+    "We’re meeting on Saturday evening at the station."
+   ],
+   "reason": "The day is named: **“on Saturday evening”**. And the station is a point: “at”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "This route is more shorter than the old one.",
+   "accepted": [
+    "This route is shorter than the old one.",
+    "This route is much shorter than the old one."
+   ],
+   "reason": "From lesson 23: **“more” and “-er”** never stand together."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "ती हळू आणि स्पष्ट बोलली.",
+   "quoteMr": true,
+   "parts": [
+    "slowly",
+    "clearly",
+    "and",
+    "she",
+    "spoke"
+   ],
+   "accepted": [
+    "She spoke slowly and clearly.",
+    "She spoke clearly and slowly."
+   ],
+   "reason": "From lesson 22: speaking is **an action**, so both take “-ly”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "time",
+    "ask": "Fill in the small words: nine, Monday, June. Why are they different?",
+    "answer": "At nine, on Monday, in June: a point, a day and a longer time.",
+    "mr": "बिंदू: at. दिवस: on. मोठी वेळ: in."
+   },
+   {
+    "id": "r2",
+    "idea": "place",
+    "ask": "When does -वर become “on”, and when does it become “at”?",
+    "answer": "“On” for a surface: on the wall. “At” for a meeting point: at the gate.",
+    "mr": "पृष्ठभाग: on. ठिकाण: at."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say कोपऱ्यात, शर्ट घालणं and लवकर येणं? Use each in a sentence of your own.",
+    "answer": "In the corner, put on and be early. For example: “I put on my new shirt, I was early, and there was nobody there. So I sat in the corner.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We went there on last Sunday.",
+    "accepted": [
+     "We went there last Sunday."
+    ],
+    "reason": "“Last” needs **no “on”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी बसमध्ये आहे. पाच मिनिटांत पोहोचतो.",
+    "quoteMr": true,
+    "accepted": [
+     "I’m on the bus. I’ll be there in five minutes.",
+     "I’m on the bus. I’ll be there in 5 minutes.",
+     "I’m on the bus. I’ll reach in five minutes.",
+     "I’m on the bus. I’ll reach in 5 minutes.",
+     "I’m on the bus. I’ll arrive in five minutes.",
+     "I’m on the bus. I’ll arrive in 5 minutes.",
+     "I’m on the bus. I’ll get there in five minutes.",
+     "I’m on the bus. I’ll get there in 5 minutes.",
+     "I am on the bus. I’ll be there in five minutes.",
+     "I am on the bus. I’ll be there in 5 minutes.",
+     "I am on the bus. I’ll reach in five minutes.",
+     "I am on the bus. I’ll reach in 5 minutes.",
+     "I am on the bus. I’ll arrive in five minutes.",
+     "I am on the bus. I’ll arrive in 5 minutes.",
+     "I am on the bus. I’ll get there in five minutes.",
+     "I am on the bus. I’ll get there in 5 minutes.",
+     "I’m on the bus. I will be there in five minutes.",
+     "I’m on the bus. I will be there in 5 minutes.",
+     "I’m on a bus. I’ll be there in five minutes.",
+     "I’m on a bus. I’ll be there in 5 minutes."
+    ],
+    "reason": "A bus is **“on”**. And पाच मिनिटांत is “in five minutes”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "A friend asks when your college was built. What do you say?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "It was built at 1948.",
+      "reason": "“At” is for **a point**, such as nine o’clock."
+     },
+     {
+      "text": "It was built on 1948.",
+      "reason": "“On” is for **a day**."
+     },
+     {
+      "text": "It was built in 1948.",
+      "reason": "A year is **long**: “in”."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "चाव्या दाराजवळच्या टेबलावर आहेत.",
+    "quoteMr": true,
+    "parts": [
+     "are",
+     "the keys",
+     "the door",
+     "the table",
+     "on",
+     "near"
+    ],
+    "accepted": [
+     "The keys are on the table near the door."
+    ],
+    "reason": "A table is **a surface**: “on”."
+   }
+  ]
+ }
+}

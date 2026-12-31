@@ -1,0 +1,131 @@
+title Comparing | तुलना
+scene phoneshop
+lead In Marathi, मोठा stays मोठा, and -पेक्षा does all the comparing. In English, the word itself changes, and there's a beautiful pattern for जितकं... तितकं... as well.
+hook माझी बहीण माझ्यापेक्षा उंच आहे. | *My sister is taller than me. | My sister is more taller than me.
+hookloom माझी बहीण;माझ्यापेक्षा;उंच आहे > My sister;is taller;than me > 0-0 1-2 2-1! ^1
+hookwhy "उंच" मराठीत बदलत नाही, म्हणून इंग्रजीत काहीतरी जास्त लावावंसं वाटतं. पण **"-er" मध्येच "जास्त" आलं**. "More" आणि "-er" **एकत्र येत नाहीत**.
+
+= than | One against another: "-er" or "more" | एक दुसऱ्यापेक्षा: "-er" किंवा "more" | cheaper than | lens | One against another
+m हा फोन त्या फोनपेक्षा स्वस्त आहे. | This phone is cheaper than that one. | -पेक्षा is "than", but it isn't enough. **"Cheap" becomes "cheaper"**.
+l हा फोन;त्या फोनपेक्षा;स्वस्त;आहे > This phone;is;cheaper;than that one > 0-0 1-3 2-2! 3-1 ^2
+u मराठीत "-पेक्षा" लावलं, की तुलना झाली: **स्वस्त तसाच राहतो**. इंग्रजीत दोन गोष्टी लागतात: "than", आणि शब्दाचं नवीन रूप. लहान शब्दाला **"-er"**, आणि मोठ्या शब्दाच्या आधी **"more"**.
+v Short words take **"-er"**: cheaper, faster, easier. Longer ones take **"more"**: more expensive, more useful. For कमी, there's "less", and to make a difference bigger, say **"much" or "far"**, never "very": much cheaper.
+also If two things are equal, use **"as ... as"**. "It's not as good as it looks" is a gentle way to say that it's worse. | दोन्ही सारखे असतील, तर **"as ... as"**: as big as.
+k Cheaper than, or more expensive than. Never both. | "-er" किंवा "more". दोन्ही एकत्र नाही.
+g This phone is much cheaper than that one. | much | फारच स्वस्त is **"much cheaper"**. "Very cheaper" isn't used. | हा फोन त्या फोनपेक्षा फारच स्वस्त आहे.
+g This phone is much cheaper than that one, but its camera is not as good. | but its camera is not as good | You can stop at "as good", because we know **as good as what**. | हा फोन त्या फोनपेक्षा फारच स्वस्त आहे, पण त्याचा कॅमेरा तितका चांगला नाही.
+x This road is more better. | This road is better. | "Better" **already means** "more good". | हा रस्ता जास्त चांगला आहे.
+x My bag is heavier than you. | My bag is heavier than yours. | You're comparing it with **the other bag**, not with a person! | माझी बॅग तुझ्यापेक्षा जड आहे.
+X She is senior than me. | She is senior to me. | "Senior" and "junior" take **"to"**. "Prefer" does too: I prefer tea to coffee. | ती मला सीनियर आहे.
+c Two trains go to Pune. One takes three hours, and the other takes four. What do you say?
+* The first one is faster. | A short word takes **"-er"**.
+- The first one is more faster. | **"More" and "-er"** don't go together.
+- The first one is more fast. | "Fast" is short, so it takes **"-er"**.
+a हे पुस्तक सिनेमापेक्षा जास्त रंजक आहे. | The book ; is ; more ; interesting ; than ; the film. | "Interesting" is long, so it takes **"more"**.
+f Pune's weather is better than Mumbai. | Pune's weather is better than Mumbai's. // The weather in Pune is better than the weather in Mumbai. // The weather in Pune is better than in Mumbai. // Pune's weather is better than Mumbai's weather. // Pune has better weather than Mumbai. | You're comparing weather with **weather**: "than Mumbai's".
+s आजचा पेपर कालच्या पेपरपेक्षा सोपा होता. | Today's [paper/exam] was easier than yesterday's. // Today's [paper/exam] was easier than yesterday's [paper/exam]. // The [paper/exam] today was easier than yesterday's. // Today's [paper/exam] was easier than the one yesterday. | सोपा becomes **"easier"**, and कालचा is "yesterday's".
+no Today's paper was more easier than yesterday's. | Today's paper was easy than yesterday's.
+
+= the | "The earlier, the better" | जितकं... तितकं... | the better | clip | जितकं... तितकं...
+m जितकं लवकर, तितकं बरं. | The earlier, the better. | जितकं is **"the"**, and तितकं is **"the"** again. The rhythm is the same in both languages.
+l जितकं;लवकर;तितकं;बरं > The;earlier;the;better > 0-0! 1-1 2-2 3-3 ^0
+u जितकं आणि तितकं, दोन्हींसाठी इंग्रजीत **एकच शब्द दोनदा येतो: "the"**, आणि त्याच्या मागोमाग "-er" किंवा "more" असलेला शब्द: the earlier, the better. इथे "the" चा नेहमीचा अर्थ नाही.
+v Say **"the" and a comparing word, twice**. You can stop there, or add who does what: the more you read, the faster you get. The comparing word always comes **first** in its half.
+k The + "-er", the + "-er". | जितकं... तितकं... : the..., the...
+g The earlier we start, the better. | we start | "We start" goes **after "earlier"**, not before it. | आपण जितकं लवकर निघू, तितकं बरं.
+g The earlier we start, the better, because the morning train is far less crowded than the evening one. | because the morning train is far less crowded than the evening one | "Far less" is **फारच कमी**. "One" saves you from saying "train" twice. | आपण जितकं लवकर निघू, तितकं बरं, कारण सकाळची ट्रेन संध्याकाळच्या ट्रेनपेक्षा फारच कमी गर्दीची असते.
+x More you practise, better you become. | The more you practise, the better you become. | Both halves need **"the"**. | जितका सराव, तितकी प्रगती.
+x The more you wait, the more it gets hard. | The longer you wait, the harder it gets. | Put **the whole comparing word first**: "the harder it gets". For time, it's "longer". | जितका उशीर करशील, तितकं ते अवघड होईल.
+X As more people joined, the noise was more. | The more people joined, the louder it got. | It's understandable, but **"the..., the..."** is shorter and much stronger. | जसजसे लोक वाढले, तसतसा आवाज वाढला.
+c Your guest asks how much chilli you'd like in the curry. You love it hot. What do you say?
+* The hotter, the better. | जितकं तिखट, तितकं बरं.
+- The hot, the better. | Both words must **compare**: "hotter".
+- The more hot, the more good. | Short words take "-er", and good becomes **"better"**.
+a जितकं जास्त वाचशील, तितकं सोपं जाईल. | The more ; you ; read, ; the easier ; it ; gets. | **"The more"** first, and then "the easier".
+f The more older he gets, the funnier he is. | The older he gets, the funnier he is. // The older he gets, the funnier he gets. | **"More" and "-er"** don't go together, here either.
+s जितकी मोठी टीम, तितक्या जास्त मीटिंग. | The bigger the team, the more meetings [there are/you have/we have/]. // The larger the team, the more meetings [there are/you have/we have/]. // The bigger the team, the more the meetings. // The larger the team, the more the meetings. // The bigger the team is, the more meetings there are. | "The bigger the team" is **enough**. Even "is" can go.
+no Bigger the team, more the meetings. | The more big the team, the more meetings.
+
++ read | Faster, lighter, thinner | badge | Aaji needs a new phone, or so her grandson says.
+p "This one's faster," said the salesman. "It's lighter, and it's thinner too."
+p "Thinner than what?" asked Aaji.
+p "Than last year's, madam."
+p "I never saw last year's," said Aaji.
+p The salesman tried again. "The newer the phone, the better the photos. And this battery lasts much longer. You can use it for a whole day!"
+p Aaji was not impressed. "Mine lasts nine days," she said. "And the smaller they are, the more easily I lose them."
+p "Nobody's phone lasts nine days, Aaji," said the salesman with a smile. "May I see it?"
+p Aaji opened her bag. Under a comb, two onions and a prayer book, there was a phone. It was older than the salesman's career and nearly as heavy as a brick. He turned it over slowly. He pressed a key, and the whole shop heard it click.
+p He looked at his thin, expensive phone, which had been charging since lunch. Then he lowered his voice. "Madam," he said, "how much would you like for it?"
+gl this battery lasts much longer | ही बॅटरी खूप जास्त टिकते
+gl nearly as heavy as a brick | जवळजवळ विटेएवढा जड
+gl He turned it over | त्याने तो उलटून पाहिला
+gl he lowered his voice | त्याने आवाज खाली केला
+c "Thinner than what?" Why does Aaji ask this?
+* He compares it with nothing. | "Thinner" always needs **a second thing**, after "than".
+- She can't hear him well. | She hears **every word**.
+- She wants a thinner phone. | She wants one that she **can't lose**.
+c Which is better in Aaji's phone than in the new one?
+* the battery | Nine days against **"a whole day"**.
+- the camera | **Nobody says** anything about her camera.
+- the weight | It's nearly **as heavy as a brick**. The new one is lighter.
+c What happens at the end?
+* The salesman wants to buy her phone. | "How much would you like for it?" is **a buyer's question**.
+- Aaji wants to buy the thin phone. | She was **not impressed**.
+- The salesman offers her a discount. | He's asking for **her** price.
+j सेल्समन आजीला नवीन फोन विकायला आला होता. शेवटी तोच विचारतो, **"तुमचा फोन कितीला द्याल?"** जो विकत होता, तोच **गिऱ्हाईक झाला**! भूमिका उलटल्या, की विनोद होतो.
+
++ words
+w last (time) | टिकणं, चालणं | टिकणं for a battery or a meeting is "last", as an action. | this battery lasts | The meeting lasted two hours.
+w lower your voice | आवाज खाली करणं | खाली is "down", but for a voice, English uses one word: "lower". | he lowered his voice | Could you lower your voice a little?
+w a whole day | अख्खा दिवस | अख्खा is "whole", and "a" comes before it. "All day" has no "a". | a whole day | I waited for a whole week.
+w turn something over | उलटं करणं | "Turn over" is for a page, a phone or a chapati. | turned it over | Turn over the page.
+w press a key | बटण दाबणं | A phone or a keyboard has "keys", and a lift or a shirt has "buttons". | pressed a key | Press any key to begin.
+w try again | पुन्हा प्रयत्न करणं | प्रयत्न करणं is one word: "try". You don't need "do a try". | tried again | It didn't work, so I tried again.
+w how much would you like for it | कितीला द्याल? | A buyer's polite question. The seller's is "How much would you like to pay?" | how much would you like for it | How much would you like for the table?
+w with a smile | हसून, हसत | हसून is "with a smile". "By smiling" would mean that the smile did the work. | with a smile | She said no with a smile.
+c The film began at six and ended at nine. What do you say?
+* It lasted three hours. | "Last" is **the action**: it went on for three hours.
+- It was last three hours. | "Was" can't stand beside **"last"** here.
+- It stayed three hours. | "Stay" is for **people and guests**.
+s पुन्हा प्रयत्न कर. यावेळी सोपं जाईल. | Try again. It'll be easier this time. // Try again. It will be easier this time. // Try again. This time, [it'll/it will] be easier. // Try again. [It'll/It will] be easy this time. // Try once more. [It'll/It will] be easier this time. | प्रयत्न करणं is **"try"**, and आधीपेक्षा सोपं is "easier".
+no Do try again. It will be more easier this time.
+f I worked for whole day yesterday. | I worked for a whole day yesterday. // I worked for the whole day yesterday. // I worked the whole day yesterday. // I worked all day yesterday. | One day can't stand alone: **"a whole day"**, or "all day".
+
++ write | Which one, and why | lens | People ask you to compare every day: two routes, two jobs, two restaurants. Give them a clear answer.
+t College | Compare two subjects, two places or two ways to travel, in two sentences. Then write one line with "the..., the...".
+y The bus is cheaper than the train, but it isn't as comfortable.
+y The metro is much faster than both.
+y The later you leave, the longer it takes.
+t Work | Compare two tools, two offices or two ways of working, in two sentences. Then write one line with "the..., the...".
+y The new office is much bigger than the old one, but it's further from my house.
+y The canteen is less crowded, because the food is worse.
+y The shorter the meeting, the more people listen.
+n एक दुसऱ्यापेक्षा: -er than, more ... than. | One against another: "-er than" or "more ... than".
+n फारच: much, far. | A big difference: "much" or "far".
+n जितकं... तितकं... : the ..., the ... | The pair: "the..., the...".
+h "More" and "-er" never stand together.
+h You're comparing the same kind of thing: weather with weather, a bag with a bag.
+h "The" comes in both halves of the last line.
+
++ test
+f This is very cheaper than online. | This is much cheaper than online. // This is far cheaper than online. // This is a lot cheaper than online. | Before a comparing word, it's **"much"** or "far".
+c You like tea more than coffee. How do you say it?
+* I prefer tea to coffee. | "Prefer" takes **"to"**.
+- I prefer tea than coffee. | "Than" goes with **a comparing word**, such as "better".
+- I prefer tea from coffee. | It's **"to"**, though Marathi says -पेक्षा.
+s जितका जास्त विचार करतो, तितका जास्त गोंधळ होतो. | The more I think about it, the more confused I [get/am/become/feel]. // The more I think, the more confused I [get/am/become/feel]. // The more I think about it, the more confusing it [gets/is/becomes]. | जितका... तितका... is **"the..., the..."**. And you have the feeling, so "confused".
+no More I think, more I get confused. | The more I think, the more I am confusing.
+f I'm interesting in both jobs. | I'm interested in both jobs. | From lesson 22: you **have the feeling**, so "interested".
+a दरवाजे सात वाजता उघडतात. | The doors ; open ; at ; seven ; every day. | From lesson 5: a habit takes **the short form**. | Every day, the doors open at seven.
++ revision
+r than | How do you compare with a short word and with a long one? Which word do you add for फारच? | Cheaper than, more expensive than. For फारच, "much" or "far". | "-er" किंवा "more", दोन्ही नाही.
+r the | How do you say जितकं लवकर, तितकं बरं? | The earlier, the better. | जितकं... तितकं... : the..., the...
+r words | Which word partners say आवाज खाली करणं, टिकणं and हसून? Use each in a sentence of your own. | Lower your voice, last and with a smile. For example: "The speech lasted an hour. 'It's nearly over,' she said with a smile, and lowered her voice." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f My results are more bad than last year. | My results are worse than last year. // My results are worse than last year's. // My results are worse than they were last year. | Bad, **worse**, worst: it has its own form.
+s हे हॉटेल त्या हॉटेलपेक्षा जास्त महाग आहे. | This [hotel/restaurant] is more expensive than that one. // This [hotel/restaurant] is more expensive than that [hotel/restaurant]. // This [hotel/restaurant] is costlier than that one. | "Expensive" is long: **"more expensive"**.
+no This hotel is expensiver than that one. | This hotel is more costlier than that one.
+c You're describing your new flat to your mother. She asks about the kitchen. What do you say?
+* It's not as big as yours. | "Yours" is **her kitchen**. It's an honest, gentle answer.
+- It's not as big as you. | You've compared the kitchen with **your mother**!
+- It's not so bigger than yours. | "So" and **"-er"** don't go together.
+a जितके जास्त लोक, तितकी जास्त मजा. | The more ; people, ; the more ; fun. | Two halves, and **"the"** in both.

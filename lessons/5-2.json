@@ -1,0 +1,853 @@
+{
+ "id": "5-2",
+ "chapter": 5,
+ "title": "Comparing",
+ "titleMr": "तुलना",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "phoneshop",
+  "lead": "In Marathi, मोठा stays मोठा, and -पेक्षा does all the comparing. In English, the word itself changes, and there’s a beautiful pattern for जितकं... तितकं... as well.",
+  "hook": {
+   "mr": "माझी बहीण माझ्यापेक्षा उंच आहे.",
+   "options": [
+    "My sister is taller than me.",
+    "My sister is more taller than me."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "माझी बहीण",
+     "माझ्यापेक्षा",
+     "उंच आहे"
+    ],
+    "en": [
+     "My sister",
+     "is taller",
+     "than me"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "“उंच” मराठीत बदलत नाही, म्हणून इंग्रजीत काहीतरी जास्त लावावंसं वाटतं. पण **“-er” मध्येच “जास्त” आलं**. “More” आणि “-er” **एकत्र येत नाहीत**."
+  },
+  "can": [
+   {
+    "idea": "than",
+    "mark": "cheaper than",
+    "en": "One against another: “-er” or “more”",
+    "mr": "एक दुसऱ्यापेक्षा: “-er” किंवा “more”"
+   },
+   {
+    "idea": "the",
+    "mark": "the better",
+    "en": "“The earlier, the better”",
+    "mr": "जितकं... तितकं..."
+   }
+  ],
+  "build": {
+   "en": "The earlier we start, the better, because the morning train is far less crowded than the evening one.",
+   "mr": "आपण जितकं लवकर निघू, तितकं बरं, कारण सकाळची ट्रेन संध्याकाळच्या ट्रेनपेक्षा फारच कमी गर्दीची असते."
+  }
+ },
+ "ideas": [
+  {
+   "id": "than",
+   "menu": "One against another",
+   "title": "One against another: “-er” or “more”",
+   "titleMr": "एक दुसऱ्यापेक्षा: “-er” किंवा “more”",
+   "art": "lens",
+   "avoid": [
+    {
+     "wrong": "This road is more better.",
+     "right": "This road is better.",
+     "why": "“Better” **already means** “more good”.",
+     "mr": "हा रस्ता जास्त चांगला आहे."
+    },
+    {
+     "wrong": "My bag is heavier than you.",
+     "right": "My bag is heavier than yours.",
+     "why": "You’re comparing it with **the other bag**, not with a person!",
+     "mr": "माझी बॅग तुझ्यापेक्षा जड आहे."
+    },
+    {
+     "wrong": "She is senior than me.",
+     "right": "She is senior to me.",
+     "why": "“Senior” and “junior” take **“to”**. “Prefer” does too: I prefer tea to coffee.",
+     "mr": "ती मला सीनियर आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "This phone is cheaper than that one.",
+     "mr": "हा फोन त्या फोनपेक्षा स्वस्त आहे."
+    },
+    {
+     "en": "This phone is much cheaper than that one.",
+     "add": "much",
+     "note": "फारच स्वस्त is **“much cheaper”**. “Very cheaper” isn’t used.",
+     "mr": "हा फोन त्या फोनपेक्षा फारच स्वस्त आहे."
+    },
+    {
+     "en": "This phone is much cheaper than that one, but its camera is not as good.",
+     "add": "but its camera is not as good",
+     "note": "You can stop at “as good”, because we know **as good as what**.",
+     "mr": "हा फोन त्या फोनपेक्षा फारच स्वस्त आहे, पण त्याचा कॅमेरा तितका चांगला नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Two trains go to Pune. One takes three hours, and the other takes four. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "The first one is faster.",
+       "reason": "A short word takes **“-er”**."
+      },
+      {
+       "text": "The first one is more faster.",
+       "reason": "**“More” and “-er”** don’t go together."
+      },
+      {
+       "text": "The first one is more fast.",
+       "reason": "“Fast” is short, so it takes **“-er”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "हे पुस्तक सिनेमापेक्षा जास्त रंजक आहे.",
+     "quoteMr": true,
+     "parts": [
+      "is",
+      "more",
+      "the film",
+      "interesting",
+      "than",
+      "the book"
+     ],
+     "accepted": [
+      "The book is more interesting than the film."
+     ],
+     "reason": "“Interesting” is long, so it takes **“more”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Pune’s weather is better than Mumbai.",
+     "accepted": [
+      "Pune’s weather is better than Mumbai’s.",
+      "The weather in Pune is better than the weather in Mumbai.",
+      "The weather in Pune is better than in Mumbai.",
+      "Pune’s weather is better than Mumbai’s weather.",
+      "Pune has better weather than Mumbai."
+     ],
+     "reason": "You’re comparing weather with **weather**: “than Mumbai’s”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आजचा पेपर कालच्या पेपरपेक्षा सोपा होता.",
+     "quoteMr": true,
+     "accepted": [
+      "Today’s paper was easier than yesterday’s.",
+      "Today’s exam was easier than yesterday’s.",
+      "Today’s paper was easier than yesterday’s paper.",
+      "Today’s paper was easier than yesterday’s exam.",
+      "Today’s exam was easier than yesterday’s paper.",
+      "Today’s exam was easier than yesterday’s exam.",
+      "The paper today was easier than yesterday’s.",
+      "The exam today was easier than yesterday’s.",
+      "Today’s paper was easier than the one yesterday.",
+      "Today’s exam was easier than the one yesterday."
+     ],
+     "reason": "सोपा becomes **“easier”**, and कालचा is “yesterday’s”."
+    }
+   ],
+   "model": {
+    "mr": "हा फोन त्या फोनपेक्षा स्वस्त आहे.",
+    "en": "This phone is cheaper than that one.",
+    "notice": "-पेक्षा is “than”, but it isn’t enough. **“Cheap” becomes “cheaper”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "हा फोन",
+      "त्या फोनपेक्षा",
+      "स्वस्त",
+      "आहे"
+     ],
+     "en": [
+      "This phone",
+      "is",
+      "cheaper",
+      "than that one"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “-पेक्षा” लावलं, की तुलना झाली: **स्वस्त तसाच राहतो**. इंग्रजीत दोन गोष्टी लागतात: “than”, आणि शब्दाचं नवीन रूप. लहान शब्दाला **“-er”**, आणि मोठ्या शब्दाच्या आधी **“more”**.",
+    "en": "Short words take **“-er”**: cheaper, faster, easier. Longer ones take **“more”**: more expensive, more useful. For कमी, there’s “less”, and to make a difference bigger, say **“much” or “far”**, never “very”: much cheaper.",
+    "also": [
+     "If two things are equal, use **“as ... as”**. “It’s not as good as it looks” is a gentle way to say that it’s worse.",
+     "दोन्ही सारखे असतील, तर **“as ... as”**: as big as."
+    ]
+   },
+   "takeaway": [
+    "Cheaper than, or more expensive than. Never both.",
+    "“-er” किंवा “more”. दोन्ही एकत्र नाही."
+   ]
+  },
+  {
+   "id": "the",
+   "menu": "जितकं... तितकं...",
+   "title": "“The earlier, the better”",
+   "titleMr": "जितकं... तितकं...",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "More you practise, better you become.",
+     "right": "The more you practise, the better you become.",
+     "why": "Both halves need **“the”**.",
+     "mr": "जितका सराव, तितकी प्रगती."
+    },
+    {
+     "wrong": "The more you wait, the more it gets hard.",
+     "right": "The longer you wait, the harder it gets.",
+     "why": "Put **the whole comparing word first**: “the harder it gets”. For time, it’s “longer”.",
+     "mr": "जितका उशीर करशील, तितकं ते अवघड होईल."
+    },
+    {
+     "wrong": "As more people joined, the noise was more.",
+     "right": "The more people joined, the louder it got.",
+     "why": "It’s understandable, but **“the..., the...”** is shorter and much stronger.",
+     "mr": "जसजसे लोक वाढले, तसतसा आवाज वाढला.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The earlier, the better.",
+     "mr": "जितकं लवकर, तितकं बरं."
+    },
+    {
+     "en": "The earlier we start, the better.",
+     "add": "we start",
+     "note": "“We start” goes **after “earlier”**, not before it.",
+     "mr": "आपण जितकं लवकर निघू, तितकं बरं."
+    },
+    {
+     "en": "The earlier we start, the better, because the morning train is far less crowded than the evening one.",
+     "add": "because the morning train is far less crowded than the evening one",
+     "note": "“Far less” is **फारच कमी**. “One” saves you from saying “train” twice.",
+     "mr": "आपण जितकं लवकर निघू, तितकं बरं, कारण सकाळची ट्रेन संध्याकाळच्या ट्रेनपेक्षा फारच कमी गर्दीची असते."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your guest asks how much chilli you’d like in the curry. You love it hot. What do you say?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "The hotter, the better.",
+       "reason": "जितकं तिखट, तितकं बरं."
+      },
+      {
+       "text": "The more hot, the more good.",
+       "reason": "Short words take “-er”, and good becomes **“better”**."
+      },
+      {
+       "text": "The hot, the better.",
+       "reason": "Both words must **compare**: “hotter”."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "जितकं जास्त वाचशील, तितकं सोपं जाईल.",
+     "quoteMr": true,
+     "parts": [
+      "gets",
+      "it",
+      "the more",
+      "read",
+      "the easier",
+      "you"
+     ],
+     "accepted": [
+      "The more you read, the easier it gets."
+     ],
+     "reason": "**“The more”** first, and then “the easier”."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The more older he gets, the funnier he is.",
+     "accepted": [
+      "The older he gets, the funnier he is.",
+      "The older he gets, the funnier he gets."
+     ],
+     "reason": "**“More” and “-er”** don’t go together, here either."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "जितकी मोठी टीम, तितक्या जास्त मीटिंग.",
+     "quoteMr": true,
+     "accepted": [
+      "The bigger the team, the more meetings there are.",
+      "The bigger the team, the more meetings you have.",
+      "The bigger the team, the more meetings we have.",
+      "The bigger the team, the more meetings.",
+      "The larger the team, the more meetings there are.",
+      "The larger the team, the more meetings you have.",
+      "The larger the team, the more meetings we have.",
+      "The larger the team, the more meetings.",
+      "The bigger the team, the more the meetings.",
+      "The larger the team, the more the meetings.",
+      "The bigger the team is, the more meetings there are."
+     ],
+     "reason": "“The bigger the team” is **enough**. Even “is” can go."
+    }
+   ],
+   "model": {
+    "mr": "जितकं लवकर, तितकं बरं.",
+    "en": "The earlier, the better.",
+    "notice": "जितकं is **“the”**, and तितकं is **“the”** again. The rhythm is the same in both languages."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "जितकं",
+      "लवकर",
+      "तितकं",
+      "बरं"
+     ],
+     "en": [
+      "The",
+      "earlier",
+      "the",
+      "better"
+     ],
+     "pairs": [
+      [
+       0,
+       0,
+       "key"
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 0
+    },
+    "mr": "जितकं आणि तितकं, दोन्हींसाठी इंग्रजीत **एकच शब्द दोनदा येतो: “the”**, आणि त्याच्या मागोमाग “-er” किंवा “more” असलेला शब्द: the earlier, the better. इथे “the” चा नेहमीचा अर्थ नाही.",
+    "en": "Say **“the” and a comparing word, twice**. You can stop there, or add who does what: the more you read, the faster you get. The comparing word always comes **first** in its half."
+   },
+   "takeaway": [
+    "The + “-er”, the + “-er”.",
+    "जितकं... तितकं... : the..., the..."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: faster, lighter, thinner",
+  "title": "Faster, lighter, thinner",
+  "art": "badge",
+  "lead": "Aaji needs a new phone, or so her grandson says.",
+  "story": [
+   "“This one’s faster,” said the salesman. “It’s lighter, and it’s thinner too.”",
+   "“Thinner than what?” asked Aaji.",
+   "“Than last year’s, madam.”",
+   "“I never saw last year’s,” said Aaji.",
+   "The salesman tried again. “The newer the phone, the better the photos. And this battery lasts much longer. You can use it for a whole day!”",
+   "Aaji was not impressed. “Mine lasts nine days,” she said. “And the smaller they are, the more easily I lose them.”",
+   "“Nobody’s phone lasts nine days, Aaji,” said the salesman with a smile. “May I see it?”",
+   "Aaji opened her bag. Under a comb, two onions and a prayer book, there was a phone. It was older than the salesman’s career and nearly as heavy as a brick. He turned it over slowly. He pressed a key, and the whole shop heard it click.",
+   "He looked at his thin, expensive phone, which had been charging since lunch. Then he lowered his voice. “Madam,” he said, “how much would you like for it?”"
+  ],
+  "gloss": [
+   [
+    "this battery lasts much longer",
+    "ही बॅटरी खूप जास्त टिकते"
+   ],
+   [
+    "nearly as heavy as a brick",
+    "जवळजवळ विटेएवढा जड"
+   ],
+   [
+    "He turned it over",
+    "त्याने तो उलटून पाहिला"
+   ],
+   [
+    "he lowered his voice",
+    "त्याने आवाज खाली केला"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "“Thinner than what?” Why does Aaji ask this?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "She can’t hear him well.",
+      "reason": "She hears **every word**."
+     },
+     {
+      "text": "She wants a thinner phone.",
+      "reason": "She wants one that she **can’t lose**."
+     },
+     {
+      "text": "He compares it with nothing.",
+      "reason": "“Thinner” always needs **a second thing**, after “than”."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Which is better in Aaji’s phone than in the new one?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "the camera",
+      "reason": "**Nobody says** anything about her camera."
+     },
+     {
+      "text": "the battery",
+      "reason": "Nine days against **“a whole day”**."
+     },
+     {
+      "text": "the weight",
+      "reason": "It’s nearly **as heavy as a brick**. The new one is lighter."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What happens at the end?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "The salesman wants to buy her phone.",
+      "reason": "“How much would you like for it?” is **a buyer’s question**."
+     },
+     {
+      "text": "The salesman offers her a discount.",
+      "reason": "He’s asking for **her** price."
+     },
+     {
+      "text": "Aaji wants to buy the thin phone.",
+      "reason": "She was **not impressed**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "सेल्समन आजीला नवीन फोन विकायला आला होता. शेवटी तोच विचारतो, **“तुमचा फोन कितीला द्याल?”** जो विकत होता, तोच **गिऱ्हाईक झाला**! भूमिका उलटल्या, की विनोद होतो."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "last (time)",
+    "mr": "टिकणं, चालणं",
+    "pair": "टिकणं for a battery or a meeting is “last”, as an action.",
+    "place": "the lesson",
+    "seen": "this battery lasts",
+    "example": "The meeting lasted two hours."
+   },
+   {
+    "en": "lower your voice",
+    "mr": "आवाज खाली करणं",
+    "pair": "खाली is “down”, but for a voice, English uses one word: “lower”.",
+    "place": "the lesson",
+    "seen": "he lowered his voice",
+    "example": "Could you lower your voice a little?"
+   },
+   {
+    "en": "a whole day",
+    "mr": "अख्खा दिवस",
+    "pair": "अख्खा is “whole”, and “a” comes before it. “All day” has no “a”.",
+    "place": "the lesson",
+    "seen": "a whole day",
+    "example": "I waited for a whole week."
+   },
+   {
+    "en": "turn something over",
+    "mr": "उलटं करणं",
+    "pair": "“Turn over” is for a page, a phone or a chapati.",
+    "place": "the lesson",
+    "seen": "turned it over",
+    "example": "Turn over the page."
+   },
+   {
+    "en": "press a key",
+    "mr": "बटण दाबणं",
+    "pair": "A phone or a keyboard has “keys”, and a lift or a shirt has “buttons”.",
+    "place": "the lesson",
+    "seen": "pressed a key",
+    "example": "Press any key to begin."
+   },
+   {
+    "en": "try again",
+    "mr": "पुन्हा प्रयत्न करणं",
+    "pair": "प्रयत्न करणं is one word: “try”. You don’t need “do a try”.",
+    "place": "the lesson",
+    "seen": "tried again",
+    "example": "It didn’t work, so I tried again."
+   },
+   {
+    "en": "how much would you like for it",
+    "mr": "कितीला द्याल?",
+    "pair": "A buyer’s polite question. The seller’s is “How much would you like to pay?”",
+    "place": "the lesson",
+    "seen": "how much would you like for it",
+    "example": "How much would you like for the table?"
+   },
+   {
+    "en": "with a smile",
+    "mr": "हसून, हसत",
+    "pair": "हसून is “with a smile”. “By smiling” would mean that the smile did the work.",
+    "place": "the lesson",
+    "seen": "with a smile",
+    "example": "She said no with a smile."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "The film began at six and ended at nine. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It was last three hours.",
+      "reason": "“Was” can’t stand beside **“last”** here."
+     },
+     {
+      "text": "It lasted three hours.",
+      "reason": "“Last” is **the action**: it went on for three hours."
+     },
+     {
+      "text": "It stayed three hours.",
+      "reason": "“Stay” is for **people and guests**."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "पुन्हा प्रयत्न कर. यावेळी सोपं जाईल.",
+    "quoteMr": true,
+    "accepted": [
+     "Try again. It’ll be easier this time.",
+     "Try again. It will be easier this time.",
+     "Try again. This time, it’ll be easier.",
+     "Try again. This time, it will be easier.",
+     "Try again. It’ll be easy this time.",
+     "Try again. It will be easy this time.",
+     "Try once more. It’ll be easier this time.",
+     "Try once more. It will be easier this time."
+    ],
+    "reason": "प्रयत्न करणं is **“try”**, and आधीपेक्षा सोपं is “easier”."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I worked for whole day yesterday.",
+    "accepted": [
+     "I worked for a whole day yesterday.",
+     "I worked for the whole day yesterday.",
+     "I worked the whole day yesterday.",
+     "I worked all day yesterday."
+    ],
+    "reason": "One day can’t stand alone: **“a whole day”**, or “all day”."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Which one, and why",
+  "art": "lens",
+  "lead": "People ask you to compare every day: two routes, two jobs, two restaurants. Give them a clear answer.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Compare two subjects, two places or two ways to travel, in two sentences. Then write one line with “the..., the...”.",
+    "model": [
+     "The bus is cheaper than the train, but it isn’t as comfortable.",
+     "The metro is much faster than both.",
+     "The later you leave, the longer it takes."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Compare two tools, two offices or two ways of working, in two sentences. Then write one line with “the..., the...”.",
+    "model": [
+     "The new office is much bigger than the old one, but it’s further from my house.",
+     "The canteen is less crowded, because the food is worse.",
+     "The shorter the meeting, the more people listen."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "एक दुसऱ्यापेक्षा: -er than, more ... than.",
+    "One against another: “-er than” or “more ... than”."
+   ],
+   [
+    "फारच: much, far.",
+    "A big difference: “much” or “far”."
+   ],
+   [
+    "जितकं... तितकं... : the ..., the ...",
+    "The pair: “the..., the...”."
+   ]
+  ],
+  "checks": [
+   "“More” and “-er” never stand together.",
+   "You’re comparing the same kind of thing: weather with weather, a bag with a bag.",
+   "“The” comes in both halves of the last line."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "This is very cheaper than online.",
+   "accepted": [
+    "This is much cheaper than online.",
+    "This is far cheaper than online.",
+    "This is a lot cheaper than online."
+   ],
+   "reason": "Before a comparing word, it’s **“much”** or “far”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You like tea more than coffee. How do you say it?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I prefer tea to coffee.",
+     "reason": "“Prefer” takes **“to”**."
+    },
+    {
+     "text": "I prefer tea from coffee.",
+     "reason": "It’s **“to”**, though Marathi says -पेक्षा."
+    },
+    {
+     "text": "I prefer tea than coffee.",
+     "reason": "“Than” goes with **a comparing word**, such as “better”."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "जितका जास्त विचार करतो, तितका जास्त गोंधळ होतो.",
+   "quoteMr": true,
+   "accepted": [
+    "The more I think about it, the more confused I get.",
+    "The more I think about it, the more confused I am.",
+    "The more I think about it, the more confused I become.",
+    "The more I think about it, the more confused I feel.",
+    "The more I think, the more confused I get.",
+    "The more I think, the more confused I am.",
+    "The more I think, the more confused I become.",
+    "The more I think, the more confused I feel.",
+    "The more I think about it, the more confusing it gets.",
+    "The more I think about it, the more confusing it is.",
+    "The more I think about it, the more confusing it becomes."
+   ],
+   "reason": "जितका... तितका... is **“the..., the...”**. And you have the feeling, so “confused”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I’m interesting in both jobs.",
+   "accepted": [
+    "I’m interested in both jobs."
+   ],
+   "reason": "From lesson 22: you **have the feeling**, so “interested”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "दरवाजे सात वाजता उघडतात.",
+   "quoteMr": true,
+   "parts": [
+    "at",
+    "seven",
+    "the doors",
+    "every day",
+    "open"
+   ],
+   "accepted": [
+    "The doors open at seven every day.",
+    "Every day, the doors open at seven."
+   ],
+   "reason": "From lesson 5: a habit takes **the short form**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "than",
+    "ask": "How do you compare with a short word and with a long one? Which word do you add for फारच?",
+    "answer": "Cheaper than, more expensive than. For फारच, “much” or “far”.",
+    "mr": "“-er” किंवा “more”, दोन्ही नाही."
+   },
+   {
+    "id": "r2",
+    "idea": "the",
+    "ask": "How do you say जितकं लवकर, तितकं बरं?",
+    "answer": "The earlier, the better.",
+    "mr": "जितकं... तितकं... : the..., the..."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say आवाज खाली करणं, टिकणं and हसून? Use each in a sentence of your own.",
+    "answer": "Lower your voice, last and with a smile. For example: “The speech lasted an hour. ’It’s nearly over,’ she said with a smile, and lowered her voice.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "My results are more bad than last year.",
+    "accepted": [
+     "My results are worse than last year.",
+     "My results are worse than last year’s.",
+     "My results are worse than they were last year."
+    ],
+    "reason": "Bad, **worse**, worst: it has its own form."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "हे हॉटेल त्या हॉटेलपेक्षा जास्त महाग आहे.",
+    "quoteMr": true,
+    "accepted": [
+     "This hotel is more expensive than that one.",
+     "This restaurant is more expensive than that one.",
+     "This hotel is more expensive than that hotel.",
+     "This hotel is more expensive than that restaurant.",
+     "This restaurant is more expensive than that hotel.",
+     "This restaurant is more expensive than that restaurant.",
+     "This hotel is costlier than that one.",
+     "This restaurant is costlier than that one."
+    ],
+    "reason": "“Expensive” is long: **“more expensive”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You’re describing your new flat to your mother. She asks about the kitchen. What do you say?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It’s not as big as yours.",
+      "reason": "“Yours” is **her kitchen**. It’s an honest, gentle answer."
+     },
+     {
+      "text": "It’s not as big as you.",
+      "reason": "You’ve compared the kitchen with **your mother**!"
+     },
+     {
+      "text": "It’s not so bigger than yours.",
+      "reason": "“So” and **“-er”** don’t go together."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "जितके जास्त लोक, तितकी जास्त मजा.",
+    "quoteMr": true,
+    "parts": [
+     "people",
+     "fun",
+     "the more",
+     "the more"
+    ],
+    "accepted": [
+     "The more people, the more fun."
+    ],
+    "reason": "Two halves, and **“the”** in both."
+   }
+  ]
+ }
+}

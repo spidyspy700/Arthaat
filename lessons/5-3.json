@@ -1,0 +1,332 @@
+{
+ "id": "5-3",
+ "kind": "test",
+ "chapter": 5,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "bookshop",
+  "lead": "Isha wants one good novel for a long train journey. The bookseller has read everything, and he has opinions. Can you help them talk?",
+  "parts": [
+   [
+    "Six questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "6 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला इतिहासात रस आहे, पण जाड पुस्तकं वाचून मी थकते.",
+   "quoteMr": true,
+   "accepted": [
+    "I’m interested in history, but thick books make me tired.",
+    "I’m interested in history, but big books make me tired.",
+    "I’m interested in history, but long books make me tired.",
+    "I’m interested in history, but fat books make me tired.",
+    "I’m interested in history, but I get tired reading thick books.",
+    "I’m interested in history, but I get tired reading big books.",
+    "I’m interested in history, but I get tired reading long books.",
+    "I’m interested in history, but I get tired reading fat books.",
+    "I’m interested in history, but I get tired of reading thick books.",
+    "I’m interested in history, but I get tired of reading big books.",
+    "I’m interested in history, but I get tired of reading long books.",
+    "I’m interested in history, but I get tired of reading fat books.",
+    "I am interested in history, but thick books make me tired.",
+    "I am interested in history, but big books make me tired.",
+    "I am interested in history, but long books make me tired.",
+    "I am interested in history, but fat books make me tired.",
+    "I’m interested in history, but reading thick books makes me tired.",
+    "I’m interested in history, but reading big books makes me tired.",
+    "I’m interested in history, but reading long books makes me tired.",
+    "I’m interested in history, but reading fat books makes me tired.",
+    "I’m interested in history, but thick books tire me.",
+    "I’m interested in history, but big books tire me.",
+    "I’m interested in history, but long books tire me.",
+    "I’m interested in history, but fat books tire me."
+   ],
+   "reason": "She **has the feelings**: “interested” and “tired”.",
+   "checks": [
+    "5-1",
+    "feel"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "This writer writes very good, and the ending is surprising.",
+   "accepted": [
+    "This writer writes very well, and the ending is surprising."
+   ],
+   "reason": "Writing is an action: **“well”**.",
+   "checks": [
+    "5-1",
+    "manner"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "हे पुस्तक त्या पुस्तकापेक्षा फारच हलकं आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "This book is much lighter than that one.",
+    "This book is far lighter than that one.",
+    "This book is a lot lighter than that one.",
+    "This book is much lighter than that book.",
+    "This book is far lighter than that book.",
+    "This book is a lot lighter than that book.",
+    "This one is much lighter than that one.",
+    "This one is far lighter than that one.",
+    "This one is a lot lighter than that one."
+   ],
+   "reason": "हलकं becomes “lighter”, and फारच is **“much”** or “far”.",
+   "checks": [
+    "5-2",
+    "than"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "choose",
+   "ask": "The bookseller is proud of his long novels. What does he say?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "The longer the book, the better the journey.",
+     "reason": "**“The” in both halves**, and a comparing word after each."
+    },
+    {
+     "text": "Longer the book, better the journey.",
+     "reason": "Both halves need **“the”**."
+    },
+    {
+     "text": "The more long the book, the more good the journey.",
+     "reason": "It’s **“longer”** and “better”."
+    }
+   ],
+   "checks": [
+    "5-2",
+    "the"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तिने वर न बघता शेवटचं पान उलटलं.",
+   "quoteMr": true,
+   "accepted": [
+    "She turned over the last page without looking up.",
+    "She turned the last page without looking up.",
+    "Without looking up, she turned over the last page.",
+    "Without looking up, she turned the last page.",
+    "She turned the last page over without looking up."
+   ],
+   "reason": "वर न बघता is **“without looking up”**.",
+   "checks": [
+    "5-1",
+    "words"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "प्रवास अख्खा दिवस चालला.",
+   "quoteMr": true,
+   "accepted": [
+    "The journey lasted a whole day.",
+    "The journey lasted the whole day.",
+    "The journey lasted all day.",
+    "The journey took a whole day.",
+    "The journey took the whole day.",
+    "The trip lasted a whole day.",
+    "The trip lasted the whole day.",
+    "The trip lasted all day.",
+    "The journey went on all day."
+   ],
+   "reason": "चालला about time is **“lasted”**, and अख्खा दिवस is “a whole day” or “all day”.",
+   "checks": [
+    "5-2",
+    "words"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Six questions: which book?",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ]
+  }
+ ],
+ "title": "Test: describing and comparing",
+ "titleMr": "चाचणी: वर्णन आणि तुलना",
+ "write": {
+  "menu": "A real task",
+  "title": "Recommend one of two",
+  "art": "lens",
+  "lead": "“Which one should I take?” A good answer is honest about both, and still chooses.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "A friend is choosing between two courses, two phones or two cities. Write to them in 60 to 80 words: compare the two, recommend one, and say why.",
+    "model": [
+     "Hi Isha,",
+     "I’ve lived in both cities, so here’s my honest opinion. Pune is much cheaper than Bengaluru, and the traffic is slightly less frightening. Bengaluru has more jobs, but the rents are higher, and it takes longer to get anywhere.",
+     "If I were you, I’d choose Pune for the course and look at Bengaluru later. The sooner you book a room, the better, because the good ones go quickly.",
+     "Omkar"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी तुमचा अनुभव, एका वाक्यात.",
+    "First, your experience, in one sentence."
+   ],
+   [
+    "दोन्हींची तुलना: एक चांगली गोष्ट, एक अडचण.",
+    "Compare the two: something good, and something difficult."
+   ],
+   [
+    "मग स्पष्ट निवड.",
+    "Then make a clear choice."
+   ],
+   [
+    "शेवटी एक सल्ला: the ..., the ...",
+    "End with one piece of advice: “the..., the...”."
+   ]
+  ],
+  "checks": [
+   "You’ve compared the same kind of thing on both sides.",
+   "“More” and “-er” never stand together.",
+   "You’ve used “much”, “far” or “slightly” before a comparing word.",
+   "Your friend knows which one you’d choose, and why."
+  ]
+ },
+ "later": [
+  "q1",
+  "q3",
+  "q6"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "सिनेमा कंटाळवाणा होता.",
+    "plain": "The film was boring.",
+    "ask": "A friend made the film, and asks what you thought. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "Some scenes were lovely, though it felt a little long to me.",
+      "fits": "the person who made it is listening"
+     },
+     {
+      "kind": "witty",
+      "text": "It was a two-hour film, but it lasted much longer than that.",
+      "fits": "you’re walking out with your friends"
+     }
+    ],
+    "why": "पहिल्या वाक्यात **आधी चांगलं**, मग “to me”, म्हणजे हे फक्त माझं मत. दुसऱ्यात दोन तासांचा सिनेमा **दोन तासांपेक्षा जास्त चालला**: घड्याळात नाही, मनात!"
+   },
+   {
+    "id": "way2",
+    "mr": "तो खूप सावकाश गाडी चालवतो.",
+    "plain": "He drives very slowly.",
+    "ask": "You’re all late because of your best friend’s driving, and he’s laughing too. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "He drives so slowly that the parking tickets reach us first.",
+      "fits": "he’s your friend, and he can laugh at himself"
+     },
+     {
+      "kind": "polished",
+      "text": "He’s a very careful driver.",
+      "fits": "his mother is asking about him"
+     }
+    ],
+    "why": "**“careful driver”** मध्ये तीच गोष्ट आहे, पण चांगल्या बाजूने. दुसऱ्यात “so slowly that” ने **अशक्य चित्र** उभं केलं: गाडी पोहोचायच्या आधीच दंडाची पावती!"
+   },
+   {
+    "id": "way3",
+    "mr": "हे त्यापेक्षा चांगलं आहे.",
+    "plain": "This is better than that.",
+    "ask": "A customer can’t choose between two bags, and asks for your opinion. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "They’re both good, but this one will last longer.",
+      "fits": "someone trusts your advice"
+     },
+     {
+      "kind": "witty",
+      "text": "This one’s better. That one’s just more expensive about it.",
+      "fits": "you’re shopping with a friend"
+     }
+    ],
+    "why": "नुसतं “better” पुरत नाही. **“will last longer”** म्हणजे कारण दिलं, म्हणून सल्ला पटतो. विनोदात महाग बॅग जणू **महागपणा मिरवतेय**."
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "आमचं घर लहान आहे.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "Our flat is small.",
+    "polished": "Our flat isn’t very big, but it’s easy to keep clean.",
+    "witty": "Our flat is so small that we take turns to be bored."
+   },
+   "note": "Yours can be different and just as good. The polished line finds one good thing in a small one.",
+   "takeaway": [
+    "To make people laugh, make a true thing a little bigger than it is.",
+    "खरी गोष्ट थोडी फुगवून सांगा. विनोद तिथेच असतो."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can describe, compare and recommend. You’re ready for chapter 6: prepositions and verb patterns.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

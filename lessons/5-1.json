@@ -1,0 +1,1001 @@
+{
+ "id": "5-1",
+ "chapter": 5,
+ "title": "Bored or boring, good or well",
+ "titleMr": "कंटाळलेला, की कंटाळवाणा?",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "lecture",
+  "lead": "“I’m boring” and “I’m bored” are one small ending apart, and only one of them is about you having a dull day. This lesson sorts out the endings that describe people, things and actions.",
+  "hook": {
+   "mr": "ऐकून मला आश्चर्य वाटलं.",
+   "options": [
+    "I was surprising to hear it.",
+    "I was surprised to hear it."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "ऐकून",
+     "मला",
+     "आश्चर्य वाटलं"
+    ],
+    "en": [
+     "I was",
+     "surprised",
+     "to hear it"
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "आश्चर्य **तुम्हाला वाटलं**, म्हणून “surprised”. **“Surprising”** ती बातमी आहे, तुम्ही नाही. एका टोकाला भावना, आणि दुसऱ्या टोकाला तिचं कारण."
+  },
+  "can": [
+   {
+    "idea": "feel",
+    "mark": "bored",
+    "en": "“Bored” is the feeling. “Boring” is the cause.",
+    "mr": "“-ed” भावना, “-ing” कारण"
+   },
+   {
+    "idea": "manner",
+    "mark": "clearly",
+    "en": "“Clear” for a thing, “clearly” for an action",
+    "mr": "गोष्ट कशी? क्रिया कशी?"
+   }
+  ],
+  "build": {
+   "en": "Meera speaks clearly, and she asks surprisingly interesting questions.",
+   "mr": "मीरा स्पष्ट बोलते, आणि आश्चर्य वाटेल इतके रंजक प्रश्न विचारते."
+  }
+ },
+ "ideas": [
+  {
+   "id": "feel",
+   "menu": "The feeling, or the cause",
+   "title": "“Bored” is the feeling. “Boring” is the cause.",
+   "titleMr": "“-ed” भावना, “-ing” कारण",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "I’m very interesting in history.",
+     "right": "I’m very interested in history.",
+     "why": "You **have the interest**, so “interested”. Its partner is “in”.",
+     "mr": "मला इतिहासात खूप रस आहे."
+    },
+    {
+     "wrong": "The instructions were confused.",
+     "right": "The instructions were confusing.",
+     "why": "Instructions don’t feel anything. They **cause** it: “confusing”.",
+     "mr": "सूचना गोंधळात टाकणाऱ्या होत्या."
+    },
+    {
+     "wrong": "I’m very much interested to join your company.",
+     "right": "I’m very interested in joining your company.",
+     "why": "Many cover letters say this. **“Interested in”** takes “-ing”, and “very” is enough.",
+     "mr": "मला तुमच्या कंपनीत यायला आवडेल.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I’m bored. The lecture is boring.",
+     "mr": "मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे."
+    },
+    {
+     "en": "I’m bored. The lecture is boring, and the room is warm.",
+     "add": "and the room is warm",
+     "note": "“Warm” has **only one form**, so there’s nothing to choose.",
+     "mr": "मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे, आणि खोली उबदार आहे."
+    },
+    {
+     "en": "I’m bored. The lecture is boring, and the room is warm, so half the class looks tired.",
+     "add": "so half the class looks tired",
+     "note": "“Look” is like “be” here: **they look tired**, and there’s no “are”.",
+     "mr": "मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे, आणि खोली उबदार आहे, त्यामुळे अर्धा वर्ग थकलेला दिसतोय."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’ve walked for six hours. How do you describe the day?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "It was a tired day.",
+       "reason": "A day can’t **feel** anything."
+      },
+      {
+       "text": "It was a tiring day.",
+       "reason": "The day is **the cause**."
+      },
+      {
+       "text": "It was a tire day.",
+       "reason": "“Tire” is the action. Here you need **“tiring”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तिला सहलीची खूप उत्सुकता आहे.",
+     "quoteMr": true,
+     "parts": [
+      "really",
+      "excited",
+      "about",
+      "the trip",
+      "she’s"
+     ],
+     "accepted": [
+      "She’s really excited about the trip."
+     ],
+     "reason": "She **has the feeling**: “excited”, and then “about”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The film was so bored that we left early.",
+     "accepted": [
+      "The film was so boring that we left early.",
+      "We were so bored that we left early."
+     ],
+     "reason": "The film is **the cause**: “boring”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "निकाल निराशाजनक होता, पण आम्ही निराश झालो नाही.",
+     "quoteMr": true,
+     "accepted": [
+      "The result was disappointing, but we weren’t disappointed.",
+      "The result was disappointing, but we were not disappointed.",
+      "The results were disappointing, but we weren’t disappointed.",
+      "The results were disappointing, but we were not disappointed.",
+      "The result was disappointing, but we didn’t get disappointed."
+     ],
+     "reason": "The result is **the cause**: “disappointing”. We have the feeling: “disappointed”."
+    }
+   ],
+   "model": {
+    "mr": "मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे.",
+    "en": "I’m bored. The lecture is boring.",
+    "notice": "**You feel it: “-ed”**. The lecture causes it: “-ing”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "कंटाळा आलाय",
+      "लेक्चर",
+      "कंटाळवाणं आहे"
+     ],
+     "en": [
+      "I’m",
+      "bored",
+      "The lecture",
+      "is boring"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       "key"
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "मराठीत दोन वेगळे शब्द आहेत: **कंटाळलेला माणूस, कंटाळवाणं लेक्चर**. इंग्रजीत शब्द एकच, फक्त शेवट बदलतो. भावना ज्याला होते त्याला **“-ed”**, आणि भावना ज्याच्यामुळे होते त्याला **“-ing”**.",
+    "en": "The person who has the feeling is **bored, tired, excited, confused**. The thing behind the feeling is **boring, tiring, exciting, confusing**. If a person is “boring”, everyone else is yawning."
+   },
+   "takeaway": [
+    "I’m bored, because it’s boring.",
+    "मी: bored. कारण: boring."
+   ]
+  },
+  {
+   "id": "manner",
+   "menu": "A thing, or an action",
+   "title": "“Clear” for a thing, “clearly” for an action",
+   "titleMr": "गोष्ट कशी? क्रिया कशी?",
+   "art": "mic",
+   "avoid": [
+    {
+     "wrong": "He drives very careful.",
+     "right": "He drives very carefully.",
+     "why": "How does he drive? **“Carefully”**.",
+     "mr": "तो खूप काळजीपूर्वक गाडी चालवतो."
+    },
+    {
+     "wrong": "She works very hardly.",
+     "right": "She works very hard.",
+     "why": "“Hard” doesn’t change. **“Hardly” means “almost not”**, so this says the opposite!",
+     "mr": "ती खूप मेहनत करते."
+    },
+    {
+     "wrong": "I did good in the interview.",
+     "right": "I did well in the interview.",
+     "why": "You’ll hear “I did good” in films. In careful English, **an action takes “well”**.",
+     "mr": "माझा इंटरव्ह्यू चांगला झाला.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "Meera speaks clearly.",
+     "mr": "मीरा स्पष्ट बोलते."
+    },
+    {
+     "en": "Meera speaks clearly, and she asks interesting questions.",
+     "add": "and she asks interesting questions",
+     "note": "The questions are **the cause** of the interest: “interesting”.",
+     "mr": "मीरा स्पष्ट बोलते, आणि रंजक प्रश्न विचारते."
+    },
+    {
+     "en": "Meera speaks clearly, and she asks surprisingly interesting questions.",
+     "add": "surprisingly",
+     "note": "“-ly” can also describe **another quality**: how interesting? Surprisingly interesting.",
+     "mr": "मीरा स्पष्ट बोलते, आणि आश्चर्य वाटेल इतके रंजक प्रश्न विचारते."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your aunt’s kitchen is full of the smell of fresh bread. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "That smells wonderfully!",
+       "reason": "This would mean that the bread is **good at smelling things**."
+      },
+      {
+       "text": "That’s smell wonderful!",
+       "reason": "“That’s” can’t stand beside **“smell”**."
+      },
+      {
+       "text": "That smells wonderful!",
+       "reason": "After “smell”, use **the short word**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तू छान गातोस.",
+     "quoteMr": true,
+     "parts": [
+      "really",
+      "you",
+      "well",
+      "sing"
+     ],
+     "accepted": [
+      "You sing really well."
+     ],
+     "reason": "Singing is an action, and good becomes **“well”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Could you speak more slow, please?",
+     "accepted": [
+      "Could you speak more slowly, please?",
+      "Could you speak slower, please?",
+      "Could you please speak more slowly?"
+     ],
+     "reason": "Speaking is **an action**: “slowly”. You’ll hear “slower” too."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तो इंग्रजी छान बोलतो, आणि त्याचं हस्ताक्षर छान आहे.",
+     "quoteMr": true,
+     "accepted": [
+      "He speaks English well, and his handwriting is good.",
+      "He speaks English well, and his handwriting is nice.",
+      "He speaks English well, and his handwriting is beautiful.",
+      "He speaks English well, and his handwriting is lovely.",
+      "He speaks English well, and his handwriting is neat.",
+      "He speaks English very well, and his handwriting is good.",
+      "He speaks English very well, and his handwriting is nice.",
+      "He speaks English very well, and his handwriting is beautiful.",
+      "He speaks English very well, and his handwriting is lovely.",
+      "He speaks English very well, and his handwriting is neat.",
+      "He speaks English beautifully, and his handwriting is good.",
+      "He speaks English beautifully, and his handwriting is nice.",
+      "He speaks English beautifully, and his handwriting is beautiful.",
+      "He speaks English beautifully, and his handwriting is lovely.",
+      "He speaks English beautifully, and his handwriting is neat.",
+      "He speaks good English, and his handwriting is good.",
+      "He speaks good English, and his handwriting is nice.",
+      "He speaks good English, and his handwriting is beautiful.",
+      "He speaks good English, and his handwriting is lovely.",
+      "He speaks English well, and he has good handwriting.",
+      "He speaks English well, and he has nice handwriting.",
+      "He speaks English well, and he has beautiful handwriting.",
+      "He speaks English well, and he has lovely handwriting.",
+      "He speaks English very well, and he has good handwriting.",
+      "He speaks English very well, and he has nice handwriting.",
+      "He speaks English very well, and he has beautiful handwriting.",
+      "He speaks English very well, and he has lovely handwriting.",
+      "He speaks English beautifully, and he has good handwriting.",
+      "He speaks English beautifully, and he has nice handwriting.",
+      "He speaks English beautifully, and he has beautiful handwriting.",
+      "He speaks English beautifully, and he has lovely handwriting.",
+      "He speaks good English, and he has good handwriting.",
+      "He speaks good English, and he has nice handwriting.",
+      "He speaks good English, and he has beautiful handwriting.",
+      "He speaks good English, and he has lovely handwriting."
+     ],
+     "reason": "One छान, two answers: **“well”** for the action, and **“good”** for the thing."
+    }
+   ],
+   "model": {
+    "mr": "मीरा स्पष्ट बोलते.",
+    "en": "Meera speaks clearly.",
+    "notice": "It’s about **how she speaks**, so “clearly”, with “-ly”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मीरा",
+      "स्पष्ट",
+      "बोलते"
+     ],
+     "en": [
+      "Meera",
+      "speaks",
+      "clearly"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत “स्पष्ट आवाज” आणि “स्पष्ट बोलते”, दोन्हीकडे शब्द तोच. इंग्रजीत वस्तूसाठी **“clear”**, आणि क्रियेसाठी **“clearly”**. म्हणजे a clear voice, पण she speaks clearly.",
+    "en": "Describe a thing with the short word: a **clear** answer, a **quick** lunch. Describe an action with **“-ly”**: answer clearly, eat quickly. Three don’t follow the rule: good becomes “well”, while “fast” and “hard” don’t change at all.",
+    "also": [
+     "After “look”, “feel”, “sound”, “smell” and “taste”, use the **short word**: She looks happy. It smells good.",
+     "“look”, “feel”, “sound”, “smell”, “taste” यांच्यानंतर **साधा शब्द**: She looks happy."
+    ]
+   },
+   "takeaway": [
+    "A clear answer. Answer clearly.",
+    "वस्तू: clear. क्रिया: clearly."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: how to keep them awake",
+  "title": "How to keep them awake",
+  "art": "mic",
+  "lead": "A two-hour lecture, a warm afternoon and one very good question.",
+  "story": [
+   "Professor Deodhar was giving a two-hour lecture. The subject was “How to Keep an Audience Interested”, and he had been reading it aloud for ninety minutes.",
+   "He read slowly, and he read without looking up. The room was warm. In the third row, Omkar had closed his eyes to think more deeply, and now he was thinking so deeply that he was almost snoring. Somebody’s pen fell on the floor, and nobody picked it up.",
+   "Only Meera was still taking notes. At last, she raised her hand.",
+   "“Yes?” said the professor, and he looked up for the first time. He seemed a little surprised to see so many people.",
+   "“Sir, what should a speaker do if the audience falls asleep?”",
+   "“That’s a very interesting question,” said the professor. He looked at Omkar, and he looked at the back rows. He thought about it carefully, because he was an honest man.",
+   "“I speak very quietly,” he said, “and I try not to wake them.”"
+  ],
+  "gloss": [
+   [
+    "reading it aloud",
+    "मोठ्याने वाचत होते"
+   ],
+   [
+    "almost snoring",
+    "जवळजवळ घोरत होता"
+   ],
+   [
+    "At last",
+    "शेवटी एकदाची"
+   ],
+   [
+    "He seemed a little surprised",
+    "त्यांना थोडं आश्चर्य वाटल्यासारखं दिसलं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "“He seemed a little surprised.” Why isn’t it “surprising”?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The professor causes the feeling.",
+      "reason": "He is the one **who feels it**."
+     },
+     {
+      "text": "The professor has the feeling.",
+      "reason": "The person who feels it takes **“-ed”**."
+     },
+     {
+      "text": "The professor asks a question.",
+      "reason": "It’s **Meera** who asks."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What’s strange about the subject of the lecture?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "The lecture does the opposite.",
+      "reason": "It’s about keeping people **interested**, and they’re asleep."
+     },
+     {
+      "text": "The lecture is too short.",
+      "reason": "It’s **two hours** long."
+     },
+     {
+      "text": "The lecture has no subject.",
+      "reason": "It has one, and **a very good one**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What does the professor’s answer tell us?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It has happened to him before.",
+      "reason": "He says **“I speak”** and “I try”: it’s a habit."
+     },
+     {
+      "text": "He didn’t hear her question.",
+      "reason": "He calls it **very interesting**."
+     },
+     {
+      "text": "He’s angry with Omkar.",
+      "reason": "He’s **quiet and careful**, not angry."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "विषय आहे, **श्रोत्यांना जागं कसं ठेवायचं**. आणि उत्तर मिळतं: ते झोपले, तर **त्यांना उठवू नका**! प्राध्यापक वैतागत नाहीत. ते प्रामाणिकपणे स्वतःची रोजची सवय सांगतात."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "a two-hour lecture",
+    "mr": "दोन तासांचं लेक्चर",
+    "pair": "तासांचं is many hours in Marathi. In English, “hour” loses its “s” here: a two-hour lecture, a ten-rupee coin.",
+    "place": "the lesson",
+    "seen": "a two-hour lecture",
+    "example": "It’s a three-hour journey."
+   },
+   {
+    "en": "raise your hand",
+    "mr": "हात वर करणं",
+    "pair": "It’s “raise” when you lift something. “Rise” is for things that go up by themselves, like the sun.",
+    "place": "the lesson",
+    "seen": "she raised her hand",
+    "example": "Raise your hand if you agree."
+   },
+   {
+    "en": "take notes",
+    "mr": "नोंदी घेणं, लिहून घेणं",
+    "pair": "लिहून घेणं in a class is “take notes”. “Make notes” is for writing them from a book.",
+    "place": "the lesson",
+    "seen": "taking notes",
+    "example": "Shall I take notes in the meeting?"
+   },
+   {
+    "en": "fall asleep",
+    "mr": "झोप लागणं",
+    "pair": "झोप लागणं happens to you, and English says “fall”: you fall asleep.",
+    "place": "the lesson",
+    "seen": "falls asleep",
+    "example": "I fell asleep on the bus."
+   },
+   {
+    "en": "without looking up",
+    "mr": "वर न बघता",
+    "pair": "-ता with न becomes “without” and “-ing”.",
+    "place": "the lesson",
+    "seen": "without looking up",
+    "example": "He left without saying goodbye."
+   },
+   {
+    "en": "read aloud",
+    "mr": "मोठ्याने वाचणं",
+    "pair": "मोठ्याने is “aloud” when others can hear you read. “Loudly” means with a lot of noise.",
+    "place": "the lesson",
+    "seen": "reading it aloud",
+    "example": "Could you read it aloud?"
+   },
+   {
+    "en": "pick something up",
+    "mr": "उचलणं",
+    "pair": "उचलणं is “pick up” for a pen, a phone or a child.",
+    "place": "the lesson",
+    "seen": "nobody picked it up",
+    "example": "Could you pick up that paper?"
+   },
+   {
+    "en": "for the first time",
+    "mr": "पहिल्यांदाच",
+    "pair": "From lesson 13, “it’s the first time” starts a sentence. “For the first time” ends one.",
+    "place": "the lesson",
+    "seen": "for the first time",
+    "example": "She smiled for the first time."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "It was a three-hours exam.",
+    "accepted": [
+     "It was a three-hour exam.",
+     "The exam was three hours long."
+    ],
+    "reason": "Before a thing, “hour” loses its “s”: **“a three-hour exam”**."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तो काहीही न बोलता निघून गेला.",
+    "quoteMr": true,
+    "accepted": [
+     "He left without saying anything.",
+     "He left without saying a word.",
+     "He went away without saying anything.",
+     "He went away without saying a word.",
+     "He walked out without saying anything.",
+     "He walked out without saying a word.",
+     "He walked away without saying anything.",
+     "He walked away without saying a word."
+    ],
+    "reason": "न बोलता is **“without saying”**."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "Which sentence is correct?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "The sun raises at six.",
+      "reason": "“Raise” needs **something to lift**, such as a hand."
+     },
+     {
+      "text": "The sun is rise at six.",
+      "reason": "“Is” can’t stand beside **“rise”**."
+     },
+     {
+      "text": "The sun rises at six.",
+      "reason": "It goes up **by itself**: “rises”."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "A day and a person",
+  "art": "mic",
+  "lead": "Describing well is half of good conversation. Say how you felt, what caused it, and how people did things.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Describe a class or an event in three sentences. Say how you felt, what caused it, and how someone spoke or did something.",
+    "model": [
+     "I was nervous, because the hall was full.",
+     "The first speaker was surprisingly funny.",
+     "She spoke slowly and clearly, and nobody looked at a phone."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Describe a meeting or a journey in three sentences. Say how you felt, what caused it, and how someone spoke or did something.",
+    "model": [
+     "The meeting was tiring, and everyone looked hungry.",
+     "Meera explained the problem simply.",
+     "I was impressed, and we finished surprisingly early."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "भावना: -ed. कारण: -ing.",
+    "The feeling: “-ed”. The cause: “-ing”."
+   ],
+   [
+    "क्रिया कशी झाली: -ly.",
+    "How it was done: “-ly”."
+   ]
+  ],
+  "checks": [
+   "People feel “-ed”, and things are “-ing”.",
+   "The words about actions have “-ly”, except “well”, “fast” and “hard”.",
+   "After “look”, “feel” or “sound”, there’s a short word."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "I was very confusing by his explanation.",
+   "accepted": [
+    "I was very confused by his explanation.",
+    "His explanation was very confusing.",
+    "I found his explanation very confusing."
+   ],
+   "reason": "You **have the feeling**: “confused”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Your friend has just finished a race. How do you praise the run?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "You ran really goodly!",
+     "reason": "“Goodly” **isn’t used**."
+    },
+    {
+     "text": "You ran really good!",
+     "reason": "You’ll hear it, but for an action it’s **“well”**."
+    },
+    {
+     "text": "You ran really well!",
+     "reason": "Running is **an action**: “well”."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "लेक्चर मजेशीर होतं, आणि त्यांनी सगळं सोप्या भाषेत समजावलं.",
+   "quoteMr": true,
+   "accepted": [
+    "The lecture was funny, and he explained everything simply.",
+    "The lecture was funny, and he explained everything in simple language.",
+    "The lecture was funny, and he explained everything in simple words.",
+    "The lecture was funny, and he explained everything in simple terms.",
+    "The lecture was funny, and he explained everything in a simple way.",
+    "The lecture was funny, and she explained everything simply.",
+    "The lecture was funny, and she explained everything in simple language.",
+    "The lecture was funny, and she explained everything in simple words.",
+    "The lecture was funny, and she explained everything in simple terms.",
+    "The lecture was funny, and she explained everything in a simple way.",
+    "The lecture was funny, and they explained everything simply.",
+    "The lecture was funny, and they explained everything in simple language.",
+    "The lecture was funny, and they explained everything in simple words.",
+    "The lecture was funny, and they explained everything in simple terms.",
+    "The lecture was funny, and they explained everything in a simple way.",
+    "The lecture was fun, and he explained everything simply.",
+    "The lecture was fun, and he explained everything in simple language.",
+    "The lecture was fun, and he explained everything in simple words.",
+    "The lecture was fun, and he explained everything in simple terms.",
+    "The lecture was fun, and he explained everything in a simple way.",
+    "The lecture was fun, and she explained everything simply.",
+    "The lecture was fun, and she explained everything in simple language.",
+    "The lecture was fun, and she explained everything in simple words.",
+    "The lecture was fun, and she explained everything in simple terms.",
+    "The lecture was fun, and she explained everything in a simple way.",
+    "The lecture was fun, and they explained everything simply.",
+    "The lecture was fun, and they explained everything in simple language.",
+    "The lecture was fun, and they explained everything in simple words.",
+    "The lecture was fun, and they explained everything in simple terms.",
+    "The lecture was fun, and they explained everything in a simple way.",
+    "The lecture was entertaining, and he explained everything simply.",
+    "The lecture was entertaining, and he explained everything in simple language.",
+    "The lecture was entertaining, and he explained everything in simple words.",
+    "The lecture was entertaining, and he explained everything in simple terms.",
+    "The lecture was entertaining, and he explained everything in a simple way.",
+    "The lecture was entertaining, and she explained everything simply.",
+    "The lecture was entertaining, and she explained everything in simple language.",
+    "The lecture was entertaining, and she explained everything in simple words.",
+    "The lecture was entertaining, and she explained everything in simple terms.",
+    "The lecture was entertaining, and she explained everything in a simple way.",
+    "The lecture was entertaining, and they explained everything simply.",
+    "The lecture was entertaining, and they explained everything in simple language.",
+    "The lecture was entertaining, and they explained everything in simple words.",
+    "The lecture was entertaining, and they explained everything in simple terms.",
+    "The lecture was entertaining, and they explained everything in a simple way.",
+    "The lecture was interesting, and he explained everything simply.",
+    "The lecture was interesting, and he explained everything in simple language.",
+    "The lecture was interesting, and he explained everything in simple words.",
+    "The lecture was interesting, and he explained everything in simple terms.",
+    "The lecture was interesting, and he explained everything in a simple way.",
+    "The lecture was interesting, and she explained everything simply.",
+    "The lecture was interesting, and she explained everything in simple language.",
+    "The lecture was interesting, and she explained everything in simple words.",
+    "The lecture was interesting, and she explained everything in simple terms.",
+    "The lecture was interesting, and she explained everything in a simple way.",
+    "The lecture was interesting, and they explained everything simply.",
+    "The lecture was interesting, and they explained everything in simple language.",
+    "The lecture was interesting, and they explained everything in simple words.",
+    "The lecture was interesting, and they explained everything in simple terms.",
+    "The lecture was interesting, and they explained everything in a simple way.",
+    "The lecture was enjoyable, and he explained everything simply.",
+    "The lecture was enjoyable, and he explained everything in simple language.",
+    "The lecture was enjoyable, and he explained everything in simple words.",
+    "The lecture was enjoyable, and he explained everything in simple terms.",
+    "The lecture was enjoyable, and he explained everything in a simple way.",
+    "The lecture was enjoyable, and she explained everything simply.",
+    "The lecture was enjoyable, and she explained everything in simple language.",
+    "The lecture was enjoyable, and she explained everything in simple words.",
+    "The lecture was enjoyable, and she explained everything in simple terms.",
+    "The lecture was enjoyable, and she explained everything in a simple way.",
+    "The lecture was enjoyable, and they explained everything simply.",
+    "The lecture was enjoyable, and they explained everything in simple language.",
+    "The lecture was enjoyable, and they explained everything in simple words.",
+    "The lecture was enjoyable, and they explained everything in simple terms.",
+    "The lecture was enjoyable, and they explained everything in a simple way.",
+    "The lecture was amusing, and he explained everything simply.",
+    "The lecture was amusing, and he explained everything in simple language.",
+    "The lecture was amusing, and he explained everything in simple words.",
+    "The lecture was amusing, and he explained everything in simple terms.",
+    "The lecture was amusing, and he explained everything in a simple way.",
+    "The lecture was amusing, and she explained everything simply.",
+    "The lecture was amusing, and she explained everything in simple language.",
+    "The lecture was amusing, and she explained everything in simple words.",
+    "The lecture was amusing, and she explained everything in simple terms.",
+    "The lecture was amusing, and she explained everything in a simple way.",
+    "The lecture was amusing, and they explained everything simply.",
+    "The lecture was amusing, and they explained everything in simple language.",
+    "The lecture was amusing, and they explained everything in simple words.",
+    "The lecture was amusing, and they explained everything in simple terms.",
+    "The lecture was amusing, and they explained everything in a simple way.",
+    "The lecture was funny and he explained everything simply.",
+    "The lecture was funny and he explained everything in simple language.",
+    "The lecture was funny and he explained everything in simple words.",
+    "The lecture was funny and he explained everything in simple terms.",
+    "The lecture was funny and she explained everything simply.",
+    "The lecture was funny and she explained everything in simple language.",
+    "The lecture was funny and she explained everything in simple words.",
+    "The lecture was funny and she explained everything in simple terms.",
+    "The lecture was funny and they explained everything simply.",
+    "The lecture was funny and they explained everything in simple language.",
+    "The lecture was funny and they explained everything in simple words.",
+    "The lecture was funny and they explained everything in simple terms.",
+    "The lecture was fun and he explained everything simply.",
+    "The lecture was fun and he explained everything in simple language.",
+    "The lecture was fun and he explained everything in simple words.",
+    "The lecture was fun and he explained everything in simple terms.",
+    "The lecture was fun and she explained everything simply.",
+    "The lecture was fun and she explained everything in simple language.",
+    "The lecture was fun and she explained everything in simple words.",
+    "The lecture was fun and she explained everything in simple terms.",
+    "The lecture was fun and they explained everything simply.",
+    "The lecture was fun and they explained everything in simple language.",
+    "The lecture was fun and they explained everything in simple words.",
+    "The lecture was fun and they explained everything in simple terms.",
+    "The lecture was entertaining and he explained everything simply.",
+    "The lecture was entertaining and he explained everything in simple language.",
+    "The lecture was entertaining and he explained everything in simple words.",
+    "The lecture was entertaining and he explained everything in simple terms.",
+    "The lecture was entertaining and she explained everything simply.",
+    "The lecture was entertaining and she explained everything in simple language.",
+    "The lecture was entertaining and she explained everything in simple words.",
+    "The lecture was entertaining and she explained everything in simple terms.",
+    "The lecture was entertaining and they explained everything simply.",
+    "The lecture was entertaining and they explained everything in simple language.",
+    "The lecture was entertaining and they explained everything in simple words.",
+    "The lecture was entertaining and they explained everything in simple terms.",
+    "The lecture was interesting and he explained everything simply.",
+    "The lecture was interesting and he explained everything in simple language.",
+    "The lecture was interesting and he explained everything in simple words.",
+    "The lecture was interesting and he explained everything in simple terms.",
+    "The lecture was interesting and she explained everything simply.",
+    "The lecture was interesting and she explained everything in simple language.",
+    "The lecture was interesting and she explained everything in simple words.",
+    "The lecture was interesting and she explained everything in simple terms.",
+    "The lecture was interesting and they explained everything simply.",
+    "The lecture was interesting and they explained everything in simple language.",
+    "The lecture was interesting and they explained everything in simple words.",
+    "The lecture was interesting and they explained everything in simple terms.",
+    "The lecture was enjoyable and he explained everything simply.",
+    "The lecture was enjoyable and he explained everything in simple language.",
+    "The lecture was enjoyable and he explained everything in simple words.",
+    "The lecture was enjoyable and he explained everything in simple terms.",
+    "The lecture was enjoyable and she explained everything simply.",
+    "The lecture was enjoyable and she explained everything in simple language.",
+    "The lecture was enjoyable and she explained everything in simple words.",
+    "The lecture was enjoyable and she explained everything in simple terms.",
+    "The lecture was enjoyable and they explained everything simply.",
+    "The lecture was enjoyable and they explained everything in simple language.",
+    "The lecture was enjoyable and they explained everything in simple words.",
+    "The lecture was enjoyable and they explained everything in simple terms.",
+    "The lecture was amusing and he explained everything simply.",
+    "The lecture was amusing and he explained everything in simple language.",
+    "The lecture was amusing and he explained everything in simple words.",
+    "The lecture was amusing and he explained everything in simple terms.",
+    "The lecture was amusing and she explained everything simply.",
+    "The lecture was amusing and she explained everything in simple language.",
+    "The lecture was amusing and she explained everything in simple words.",
+    "The lecture was amusing and she explained everything in simple terms.",
+    "The lecture was amusing and they explained everything simply.",
+    "The lecture was amusing and they explained everything in simple language.",
+    "The lecture was amusing and they explained everything in simple words.",
+    "The lecture was amusing and they explained everything in simple terms."
+   ],
+   "reason": "The lecture is **the cause**. And explaining is an action: **“simply”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The number of students in this class are fifty.",
+   "accepted": [
+    "The number of students in this class is fifty.",
+    "There are fifty students in this class."
+   ],
+   "reason": "From lesson 20: **“the number”** is one figure, so “is”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "चहात थोडी साखर आहे.",
+   "quoteMr": true,
+   "parts": [
+    "is",
+    "there",
+    "in the tea",
+    "a little",
+    "sugar"
+   ],
+   "accepted": [
+    "There is a little sugar in the tea."
+   ],
+   "reason": "From lesson 19: some, and you can’t count it: **“a little”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "feel",
+    "ask": "मला कंटाळा आलाय. लेक्चर कंटाळवाणं आहे. Which one is “-ed”, and which is “-ing”?",
+    "answer": "I’m bored. The lecture is boring.",
+    "mr": "भावना: -ed. कारण: -ing."
+   },
+   {
+    "id": "r2",
+    "idea": "manner",
+    "ask": "How do you say स्पष्ट in “a स्पष्ट answer” and in “she speaks स्पष्ट”?",
+    "answer": "A clear answer. She speaks clearly.",
+    "mr": "वस्तू: clear. क्रिया: clearly."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say झोप लागणं, हात वर करणं and वर न बघता? Use each in a sentence of your own.",
+    "answer": "Fall asleep, raise your hand and without looking up. For example: “Raise your hand if you’ve ever fallen asleep in class. He raised his without looking up.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We were exciting to see the snow.",
+    "accepted": [
+     "We were excited to see the snow."
+    ],
+    "reason": "We **had the feeling**: “excited”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "ती खूप वेगाने टाईप करते.",
+    "quoteMr": true,
+    "accepted": [
+     "She types very fast.",
+     "She types very quickly.",
+     "She types really fast.",
+     "She types really quickly.",
+     "She types so fast.",
+     "She types so quickly.",
+     "She types at great speed."
+    ],
+    "reason": "Typing is an action. “Fast” **doesn’t change**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "The soup has too much salt. What do you say to the cook, gently?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "It’s taste a little salty.",
+      "reason": "“It’s” can’t stand beside **“taste”**."
+     },
+     {
+      "text": "It tastes a little salty.",
+      "reason": "After “taste”, **the short word**."
+     },
+     {
+      "text": "It tastes a little saltily.",
+      "reason": "“Saltily” describes **how somebody does something**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "गाडी सावकाश चालव. रस्ता ओला आहे.",
+    "quoteMr": true,
+    "parts": [
+     "slowly",
+     "is wet",
+     "The road",
+     "drive"
+    ],
+    "accepted": [
+     "Drive slowly. The road is wet."
+    ],
+    "reason": "Driving is **an action**: “slowly”."
+   }
+  ]
+ }
+}

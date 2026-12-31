@@ -1,0 +1,949 @@
+{
+ "id": "6-4",
+ "chapter": 6,
+ "title": "Two words, one meaning",
+ "titleMr": "दोन शब्द, एक अर्थ",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "cricket",
+  "lead": "पुढे ढकलणं, शोधून काढणं, सोडून देणं: Marathi loves to build one meaning from two words. English does the same with “put off”, “find out” and “give up”, and it’s the everyday language of serials, songs and offices.",
+  "hook": {
+   "mr": "ही कल्पना कोणी सुचवली?",
+   "options": [
+    "Who came up this idea?",
+    "Who came up with this idea?"
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "ही कल्पना",
+     "कोणी",
+     "सुचवली?"
+    ],
+    "en": [
+     "Who",
+     "came up with",
+     "this idea?"
+    ],
+    "pairs": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1,
+      "key"
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "“Come up” म्हणजे वर येणं. पण **“come up with”** म्हणजे नवीन कल्पना काढणं. शेवटचा छोटा शब्द गेला, की **सगळा अर्थ जातो**."
+  },
+  "can": [
+   {
+    "idea": "meaning",
+    "mark": "put off",
+    "en": "The small word changes the meaning",
+    "mr": "छोटा शब्द अर्थ बदलतो"
+   },
+   {
+    "idea": "middle",
+    "mark": "put it off",
+    "en": "“Put it off”: the small ones go in the middle",
+    "mr": "“it” मध्येच येतो"
+   }
+  ],
+  "build": {
+   "en": "They put it off until Sunday, so we’ll have to come up with a new plan.",
+   "mr": "त्यांनी ती रविवारपर्यंत पुढे ढकलली, त्यामुळे आपल्याला नवीन बेत काढावा लागेल."
+  }
+ },
+ "ideas": [
+  {
+   "id": "meaning",
+   "menu": "Two words, one meaning",
+   "title": "The small word changes the meaning",
+   "titleMr": "छोटा शब्द अर्थ बदलतो",
+   "art": "cards",
+   "avoid": [
+    {
+     "wrong": "I find out my keys under the sofa.",
+     "right": "I found my keys under the sofa.",
+     "why": "You **find a thing**, but you “find out” a fact: I found out his age.",
+     "mr": "मला सोफ्याखाली किल्ल्या सापडल्या."
+    },
+    {
+     "wrong": "We cancelled off the trip.",
+     "right": "We called off the trip.",
+     "why": "It’s “cancel” or **“call off”**. One of them is enough.",
+     "mr": "आम्ही सहल रद्द केली."
+    },
+    {
+     "wrong": "The meeting is preponed to Monday.",
+     "right": "The meeting has been brought forward to Monday.",
+     "why": "“Prepone” is clear in India, but **not everywhere**. To the rest of the world, say “bring forward” or “move up”.",
+     "mr": "मीटिंग आधी सोमवारी घेतली आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "They put off the match.",
+     "mr": "त्यांनी मॅच पुढे ढकलली."
+    },
+    {
+     "en": "They put off the match because it looked like rain.",
+     "add": "because it looked like rain",
+     "note": "पाऊस येईल असं दिसत होतं is **“it looked like rain”**.",
+     "mr": "त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं."
+    },
+    {
+     "en": "They put off the match because it looked like rain and only nine players had turned up.",
+     "add": "and only nine players had turned up",
+     "note": "“Turn up” is **हजर होणं**, often late or without a plan.",
+     "mr": "त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं आणि फक्त नऊ खेळाडू आले होते."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Your sister is unhappy with her guitar lessons, but you believe in her. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "Don’t give in now!",
+       "reason": "“Give in” means that you **let someone win**. It’s close, but it isn’t about lessons."
+      },
+      {
+       "text": "Don’t give off now!",
+       "reason": "“Give off” is for **a smell or light**."
+      },
+      {
+       "text": "Don’t give up now!",
+       "reason": "सोडून देऊ नकोस is **“Don’t give up”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "काय झालं, ते आपण शोधून काढू.",
+     "quoteMr": true,
+     "parts": [
+      "what",
+      "we’ll",
+      "happened",
+      "find out"
+     ],
+     "accepted": [
+      "We’ll find out what happened."
+     ],
+     "reason": "A fact, so **“find out”**. And from lesson 3, the plain order."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "He turned at the wedding two hours late.",
+     "accepted": [
+      "He turned up at the wedding two hours late.",
+      "He turned up two hours late at the wedding.",
+      "He turned up for the wedding two hours late."
+     ],
+     "reason": "हजर होणं is **“turn up”**. “Turned” alone is वळला."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "पाहुणे आले, पण आम्ही काम चालू ठेवलं.",
+     "quoteMr": true,
+     "accepted": [
+      "The guests arrived, but we carried on working.",
+      "The guests arrived, but we carried on with our work.",
+      "The guests arrived, but we carried on with the work.",
+      "The guests arrived, but we kept on working.",
+      "The guests arrived, but we kept on with our work.",
+      "The guests arrived, but we kept on with the work.",
+      "The guests arrived, but we went on working.",
+      "The guests arrived, but we went on with our work.",
+      "The guests arrived, but we went on with the work.",
+      "The guests came, but we carried on working.",
+      "The guests came, but we carried on with our work.",
+      "The guests came, but we carried on with the work.",
+      "The guests came, but we kept on working.",
+      "The guests came, but we kept on with our work.",
+      "The guests came, but we kept on with the work.",
+      "The guests came, but we went on working.",
+      "The guests came, but we went on with our work.",
+      "The guests came, but we went on with the work.",
+      "The guests turned up, but we carried on working.",
+      "The guests turned up, but we carried on with our work.",
+      "The guests turned up, but we carried on with the work.",
+      "The guests turned up, but we kept on working.",
+      "The guests turned up, but we kept on with our work.",
+      "The guests turned up, but we kept on with the work.",
+      "The guests turned up, but we went on working.",
+      "The guests turned up, but we went on with our work.",
+      "The guests turned up, but we went on with the work.",
+      "The guests arrived, but we kept working.",
+      "The guests came, but we kept working.",
+      "The guests turned up, but we kept working.",
+      "The guests arrived, but we continued working.",
+      "The guests arrived, but we continued our work.",
+      "The guests arrived, but we continued to work.",
+      "The guests arrived, but we continued the work.",
+      "The guests arrived, but we continued with our work.",
+      "The guests came, but we continued working.",
+      "The guests came, but we continued our work.",
+      "The guests came, but we continued to work.",
+      "The guests came, but we continued the work.",
+      "The guests came, but we continued with our work.",
+      "The guests turned up, but we continued working.",
+      "The guests turned up, but we continued our work.",
+      "The guests turned up, but we continued to work.",
+      "The guests turned up, but we continued the work.",
+      "The guests turned up, but we continued with our work.",
+      "Guests arrived, but we carried on working.",
+      "Guests arrived, but we kept on working.",
+      "Guests came, but we carried on working.",
+      "Guests came, but we kept on working.",
+      "Guests turned up, but we carried on working.",
+      "Guests turned up, but we kept on working."
+     ],
+     "reason": "चालू ठेवणं is **“carry on”** or “keep on”, and then “-ing”."
+    }
+   ],
+   "model": {
+    "mr": "त्यांनी मॅच पुढे ढकलली.",
+    "en": "They put off the match.",
+    "notice": "“Put” is ठेवणं. But **“put off”** is पुढे ढकलणं, just as ढकलणं alone isn’t about dates."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "त्यांनी",
+      "मॅच",
+      "पुढे ढकलली"
+     ],
+     "en": [
+      "They",
+      "put off",
+      "the match"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "**पुढे ढकलणं** म्हणजे खरंच ढकलणं नाही, आणि **मनावर घेणं** म्हणजे काही हातात घेणं नाही. इंग्रजीतही तसंच: “give” म्हणजे देणं, पण **“give up” म्हणजे सोडून देणं**. म्हणून दोन्ही शब्द मिळून एक शब्द समजा.",
+    "en": "Learn each pair as one word: **put off** (delay), **call off** (cancel), **find out** (learn a fact), **turn up** (arrive), **carry on** (continue). In a formal letter, the single word is often better: “The match has been postponed.” In speech, it’s the pair."
+   },
+   "takeaway": [
+    "Put off: delay. Call off: cancel. Find out: discover.",
+    "put off: पुढे ढकलणं. call off: रद्द करणं. find out: शोधून काढणं."
+   ]
+  },
+  {
+   "id": "middle",
+   "menu": "Where “it” goes",
+   "title": "“Put it off”: the small ones go in the middle",
+   "titleMr": "“it” मध्येच येतो",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "The music is loud. Turn down it, please.",
+     "right": "The music is loud. Turn it down, please.",
+     "why": "“It” goes **in the middle**.",
+     "mr": "गाणी मोठ्याने चालू आहेत. आवाज कमी कर ना."
+    },
+    {
+     "wrong": "She looks her grandmother after.",
+     "right": "She looks after her grandmother.",
+     "why": "“Look after” is one of the pairs that **never split**.",
+     "mr": "ती आजीची काळजी घेते."
+    },
+    {
+     "wrong": "I’ll drop you to the station.",
+     "right": "I’ll drop you off at the station.",
+     "why": "People will understand you. But to let someone out of a car is **“drop off”**, and a place takes “at”.",
+     "mr": "मी तुला स्टेशनवर सोडतो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "They put it off.",
+     "mr": "त्यांनी ती पुढे ढकलली."
+    },
+    {
+     "en": "They put it off until Sunday.",
+     "add": "until Sunday",
+     "note": "“Until” gives **the new date**.",
+     "mr": "त्यांनी ती रविवारपर्यंत पुढे ढकलली."
+    },
+    {
+     "en": "They put it off until Sunday, so we’ll have to come up with a new plan.",
+     "add": "so we’ll have to come up with a new plan",
+     "note": "“Come up with” has three words, and **it never splits**.",
+     "mr": "त्यांनी ती रविवारपर्यंत पुढे ढकलली, त्यामुळे आपल्याला नवीन बेत काढावा लागेल."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your son’s shoes are in the middle of the room. What do you tell him?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "Please put them.",
+       "reason": "Without “away”, it **sounds unfinished**: put them where?"
+      },
+      {
+       "text": "Please put them away.",
+       "reason": "“Them” goes **in the middle**."
+      },
+      {
+       "text": "Please put away them.",
+       "reason": "Small words like “them” **can’t come last**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "मी तुला सात वाजता घ्यायला येतो.",
+     "quoteMr": true,
+     "parts": [
+      "up",
+      "I’ll",
+      "you",
+      "pick",
+      "at seven"
+     ],
+     "accepted": [
+      "I’ll pick you up at seven.",
+      "At seven, I’ll pick you up."
+     ],
+     "reason": "घ्यायला येणं is **“pick up”**, and “you” goes in the middle."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "This is an important number. Write down it.",
+     "accepted": [
+      "This is an important number. Write it down.",
+      "This is an important number. Write it down, please."
+     ],
+     "reason": "**“It”** goes in the middle."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "टीव्ही चालू आहे. बंद कर ना.",
+     "quoteMr": true,
+     "accepted": [
+      "The TV is on. Turn it off, please.",
+      "The TV is on. Turn it off please.",
+      "The TV is on. Turn it off.",
+      "The TV is on. Switch it off, please.",
+      "The TV is on. Switch it off please.",
+      "The TV is on. Switch it off.",
+      "The TV is on. Could you please turn it off?",
+      "The TV is on. Could you please switch it off?",
+      "The TV is on. Could you turn it off?",
+      "The TV is on. Could you switch it off?",
+      "The TV is on. Can you please turn it off?",
+      "The TV is on. Can you please switch it off?",
+      "The TV is on. Can you turn it off?",
+      "The TV is on. Can you switch it off?",
+      "The TV is on. Will you please turn it off?",
+      "The TV is on. Will you please switch it off?",
+      "The TV is on. Will you turn it off?",
+      "The TV is on. Will you switch it off?",
+      "The TV is on. Would you please turn it off?",
+      "The TV is on. Would you please switch it off?",
+      "The TV is on. Would you turn it off?",
+      "The TV is on. Would you switch it off?",
+      "The TV’s on. Turn it off, please.",
+      "The TV’s on. Turn it off please.",
+      "The TV’s on. Turn it off.",
+      "The TV’s on. Switch it off, please.",
+      "The TV’s on. Switch it off please.",
+      "The TV’s on. Switch it off.",
+      "The TV is on. Please turn it off.",
+      "The TV is on. Please switch it off.",
+      "The TV’s on. Could you please turn it off?",
+      "The TV’s on. Could you please switch it off?",
+      "The TV’s on. Could you turn it off?",
+      "The TV’s on. Could you switch it off?",
+      "The TV’s on. Can you please turn it off?",
+      "The TV’s on. Can you please switch it off?",
+      "The TV’s on. Can you turn it off?",
+      "The TV’s on. Can you switch it off?",
+      "The TV’s on. Will you please turn it off?",
+      "The TV’s on. Will you please switch it off?",
+      "The TV’s on. Will you turn it off?",
+      "The TV’s on. Will you switch it off?",
+      "The TV’s on. Would you please turn it off?",
+      "The TV’s on. Would you please switch it off?",
+      "The TV’s on. Would you turn it off?",
+      "The TV’s on. Would you switch it off?"
+     ],
+     "reason": "बंद करणं for a machine is **“turn off”**, and “it” sits in the middle."
+    }
+   ],
+   "model": {
+    "mr": "त्यांनी ती पुढे ढकलली.",
+    "en": "They put it off.",
+    "notice": "“The match” can go at the end. **“It” can’t**. It jumps into the middle."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "त्यांनी",
+      "ती",
+      "पुढे ढकलली"
+     ],
+     "en": [
+      "They",
+      "put",
+      "it",
+      "off"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "पूर्ण नाव असेल, तर दोन्ही चालतं: put off **the match**, put **the match** off. पण “it”, “him”, “them” असे छोटे शब्द असतील, तर **ते मध्येच बसतात**. “Put off it” असं कधीच म्हणत नाहीत.",
+    "en": "With “it”, “them”, “him”, “her”, “me” or “us”, split the pair: **turn it off, pick her up, write them down**. Some pairs never split, because their small word belongs to the thing: **look for it, wait for him, look after them**."
+   },
+   "takeaway": [
+    "Turn off the fan. Turn it off.",
+    "the fan: शेवटी किंवा मध्ये. it: फक्त मध्ये."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: the oldest match in Pune",
+  "title": "The oldest match in Pune",
+  "art": "badge",
+  "lead": "Two lanes, one trophy and a lot of bad luck.",
+  "story": [
+   "The match between Tilak Lane and Station Lane was put off in 2019, because of rain. They put it off again in 2020, and nobody had to ask why. In 2021, somebody lost the bat. It was all just bad luck. In 2022, the captains fell out over a parking place, and they didn’t make up until the summer was over.",
+   "This year, everything was perfect. The sun came out. All twenty-two players turned up, and so did four grandmothers with a flask of tea. Someone had even found out where the trophy was.",
+   "“Right,” said the umpire. “Who’s got the ball?”",
+   "Everyone looked at everyone else.",
+   "“The shops are closed on Sundays,” said Omkar at last. “We’ll have to call it off.”",
+   "“Never!” said the captain of Tilak Lane. He was a proud man. “We’re not the kind of team that calls things off.”",
+   "The players felt better. Some of them stood up straighter. “So what do we do, Captain?”",
+   "“What we always do,” he said. “We put it off.”"
+  ],
+  "gloss": [
+   [
+    "the captains fell out",
+    "कॅप्टनांचं भांडण झालं"
+   ],
+   [
+    "they didn’t make up",
+    "त्यांचा समेट झाला नाही"
+   ],
+   [
+    "a flask of tea",
+    "चहाचा थर्मास"
+   ],
+   [
+    "He was a proud man",
+    "तो स्वाभिमानी माणूस होता"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why was there no match in 2022?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The captains fell and got hurt.",
+      "reason": "“Fall out **over** a parking place” isn’t a real fall."
+     },
+     {
+      "text": "The captains had an argument.",
+      "reason": "“Fall out” is **भांडण होणं**, and they made up too late."
+     },
+     {
+      "text": "Somebody lost the bat again.",
+      "reason": "That was in **2021**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What’s missing this year?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "the trophy",
+      "reason": "Someone had **found out** where it was."
+     },
+     {
+      "text": "the ball",
+      "reason": "“Who’s got the ball?” and **nobody answers**."
+     },
+     {
+      "text": "the players",
+      "reason": "All twenty-two **turned up**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What’s the difference between calling it off and putting it off?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "There’s no difference at all.",
+      "reason": "For the captain, there’s **a big one**."
+     },
+     {
+      "text": "Calling it off keeps some hope.",
+      "reason": "It’s **the other way round**."
+     },
+     {
+      "text": "Putting it off keeps some hope.",
+      "reason": "“Call off” is **the end**. “Put off” means another day."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "कॅप्टन अभिमानाने म्हणतात, आम्ही मॅच **रद्द करणारे नाही**! सगळ्यांना वाटतं, आता काहीतरी मोठं सांगणार. आणि ते म्हणतात, आम्ही फक्त **पुढे ढकलतो**. २०१९ पासून तेच चालू आहे. शब्द बदलला, **परिस्थिती तीच**."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "fall out with someone",
+    "mr": "-शी भांडण होणं, बिनसणं",
+    "pair": "You fall out “with” a person and “over” a thing.",
+    "place": "the lesson",
+    "seen": "the captains fell out",
+    "example": "He fell out with his brother over money."
+   },
+   {
+    "en": "make up",
+    "mr": "समेट होणं",
+    "pair": "After a quarrel, friends “make up”. The same two words can mean “invent”: make up a story.",
+    "place": "the lesson",
+    "seen": "didn’t make up",
+    "example": "They fell out on Monday and made up on Tuesday."
+   },
+   {
+    "en": "come out (the sun)",
+    "mr": "ऊन पडणं",
+    "pair": "In Marathi, ऊन falls. In English, the sun comes out.",
+    "place": "the lesson",
+    "seen": "The sun came out",
+    "example": "The sun came out after lunch."
+   },
+   {
+    "en": "so did",
+    "mr": "-नेही, -सुद्धा",
+    "pair": "गेले, आणि आजीसुद्धा गेली becomes “and so did Aaji”. The small action comes before the person.",
+    "place": "the lesson",
+    "seen": "so did four grandmothers",
+    "example": "He laughed, and so did I."
+   },
+   {
+    "en": "feel better",
+    "mr": "बरं वाटणं",
+    "pair": "बरं वाटतंय is “I feel better”, with no “myself”.",
+    "place": "the lesson",
+    "seen": "felt better",
+    "example": "Do you feel better now?"
+   },
+   {
+    "en": "the kind of person that",
+    "mr": "-सारखा माणूस",
+    "pair": "तो विसरणारा माणूस नाही becomes “He’s not the kind of person that forgets.”",
+    "place": "the lesson",
+    "seen": "the kind of team that",
+    "example": "She’s the kind of friend that calls at midnight."
+   },
+   {
+    "en": "bad luck",
+    "mr": "दुर्दैव, नशीब वाईट",
+    "pair": "नशीब is “luck”, and it takes no “a”: what bad luck!",
+    "place": "the lesson",
+    "seen": "bad luck",
+    "example": "It was just bad luck."
+   },
+   {
+    "en": "a parking place",
+    "mr": "पार्किंगची जागा",
+    "pair": "जागा for a car is a “place” or a “space”. “A parking” alone isn’t used.",
+    "place": "the lesson",
+    "seen": "over a parking place",
+    "example": "I can’t find a parking place."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तो हसला, आणि मीसुद्धा हसलो.",
+    "quoteMr": true,
+    "accepted": [
+     "He laughed, and so did I.",
+     "He laughed and so did I.",
+     "He laughed, and I laughed too.",
+     "He laughed, and I did too."
+    ],
+    "reason": "मीसुद्धा is **“so did I”**, and the action comes first."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "Two friends quarrelled in June. In July, they’re having tea together. What happened?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "They made out.",
+      "reason": "“Make out” means something **quite different**, such as reading an unclear word."
+     },
+     {
+      "text": "They made up.",
+      "reason": "समेट झाला is **“made up”**."
+     },
+     {
+      "text": "They made off.",
+      "reason": "“Make off” is what **thieves** do: run away."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We couldn’t find a parking near the hall.",
+    "accepted": [
+     "We couldn’t find a parking place near the hall.",
+     "We couldn’t find a parking space near the hall.",
+     "We couldn’t find parking near the hall.",
+     "We couldn’t find anywhere to park near the hall."
+    ],
+    "reason": "One of them is **“a parking place”** or “a parking space”."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "A change of plan",
+  "art": "clip",
+  "lead": "Plans change, and somebody has to write the message. Make it short, warm and clear.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Something has been put off. Write to your friends in three sentences: what has changed, why, and what happens next. Use at least three pairs from this lesson.",
+    "model": [
+     "We’ve had to put off the trek, because three people haven’t turned up.",
+     "Let’s find out which Sunday suits everyone.",
+     "Don’t give up! I’ll come up with a new plan by tonight."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Something has been put off. Write to your team in three sentences: what has changed, why, and what happens next. Use at least three pairs from this lesson.",
+    "model": [
+     "We’ve put off the training until next week, because the trainer has called in sick.",
+     "Please carry on with your work today.",
+     "I’ll find out the new date and write it down for everyone."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "काय बदललं: put off, call off.",
+    "What has changed: “put off” or “call off”."
+   ],
+   [
+    "का: turn up, fall out.",
+    "Why: “turn up”, “fall out” or another reason."
+   ],
+   [
+    "पुढे काय: find out, come up with, carry on.",
+    "What’s next: “find out”, “come up with” or “carry on”."
+   ]
+  ],
+  "checks": [
+   "Each pair has both its words.",
+   "“It” and “them” sit in the middle.",
+   "Nobody will read “call off” where you meant “put off”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "Your shoes are wet. Take off them.",
+   "accepted": [
+    "Your shoes are wet. Take them off.",
+    "Your shoes are wet. Take them off, please."
+   ],
+   "reason": "**“Them”** goes in the middle."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "The concert will never happen now. What do you tell your friends?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "They’ve turned it off.",
+     "reason": "You turn off **a machine**."
+    },
+    {
+     "text": "They’ve put it off.",
+     "reason": "This would mean **another date**."
+    },
+    {
+     "text": "They’ve called it off.",
+     "reason": "रद्द केलं is **“call off”**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "मला काल कळलं, की ती आजारी आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "I found out yesterday that she’s ill.",
+    "I found out yesterday that she’s sick.",
+    "I found out yesterday that she’s unwell.",
+    "I found out yesterday that she is ill.",
+    "I found out yesterday that she is sick.",
+    "I found out yesterday that she is unwell.",
+    "I found out yesterday that she was ill.",
+    "I found out yesterday that she was sick.",
+    "I found out yesterday that she was unwell.",
+    "Yesterday, I found out that she’s ill.",
+    "Yesterday, I found out that she’s sick.",
+    "Yesterday, I found out that she’s unwell.",
+    "Yesterday, I found out that she is ill.",
+    "Yesterday, I found out that she is sick.",
+    "Yesterday, I found out that she is unwell.",
+    "Yesterday, I found out that she was ill.",
+    "Yesterday, I found out that she was sick.",
+    "Yesterday, I found out that she was unwell.",
+    "I found out that she’s ill yesterday.",
+    "I found out that she’s sick yesterday.",
+    "I found out that she’s unwell yesterday.",
+    "I found out that she is ill yesterday.",
+    "I found out that she is sick yesterday.",
+    "I found out that she is unwell yesterday.",
+    "I found out that she was ill yesterday.",
+    "I found out that she was sick yesterday.",
+    "I found out that she was unwell yesterday.",
+    "I learnt yesterday that she’s ill.",
+    "I learnt yesterday that she’s sick.",
+    "I learnt yesterday that she’s unwell.",
+    "I learnt yesterday that she is ill.",
+    "I learnt yesterday that she is sick.",
+    "I learnt yesterday that she is unwell.",
+    "I learnt yesterday that she was ill.",
+    "I learnt yesterday that she was sick.",
+    "I learnt yesterday that she was unwell.",
+    "I came to know yesterday that she’s ill.",
+    "I came to know yesterday that she’s sick.",
+    "I came to know yesterday that she’s unwell.",
+    "I came to know yesterday that she is ill.",
+    "I came to know yesterday that she is sick.",
+    "I came to know yesterday that she is unwell.",
+    "I came to know yesterday that she was ill.",
+    "I came to know yesterday that she was sick.",
+    "I came to know yesterday that she was unwell.",
+    "I heard yesterday that she’s ill.",
+    "I heard yesterday that she’s sick.",
+    "I heard yesterday that she’s unwell.",
+    "I heard yesterday that she is ill.",
+    "I heard yesterday that she is sick.",
+    "I heard yesterday that she is unwell.",
+    "I heard yesterday that she was ill.",
+    "I heard yesterday that she was sick.",
+    "I heard yesterday that she was unwell."
+   ],
+   "reason": "कळणं for a fact is **“find out”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "He promised helping me with the move.",
+   "accepted": [
+    "He promised to help me with the move.",
+    "He promised that he would help me with the move.",
+    "He promised he’d help me with the move."
+   ],
+   "reason": "From lesson 27: a promise looks ahead, so **“to help”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी त्या पत्राची वाट बघतोय.",
+   "quoteMr": true,
+   "parts": [
+    "that letter",
+    "waiting",
+    "for",
+    "I’m"
+   ],
+   "accepted": [
+    "I’m waiting for that letter."
+   ],
+   "reason": "From lesson 26: the pair is **“wait for”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "meaning",
+    "ask": "How do you say पुढे ढकलणं, रद्द करणं and शोधून काढणं with two English words each?",
+    "answer": "Put off, call off and find out.",
+    "mr": "दोन शब्द, एक अर्थ."
+   },
+   {
+    "id": "r2",
+    "idea": "middle",
+    "ask": "“Turn off the fan.” Now use “it”. Where does it go?",
+    "answer": "In the middle: Turn it off.",
+    "mr": "“it” नेहमी मध्ये."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say बरं वाटणं, समेट होणं and पार्किंगची जागा? Use each in a sentence of your own.",
+    "answer": "Feel better, make up and a parking place. For example: “They fell out over a parking place. When they made up, the whole street felt better.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "I’m looking my glasses for.",
+    "accepted": [
+     "I’m looking for my glasses.",
+     "I am looking for my glasses."
+    ],
+    "reason": "“Look for” **never splits**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "सहल पुढे ढकलूया.",
+    "quoteMr": true,
+    "accepted": [
+     "Let’s put off the trip.",
+     "Let’s put off the picnic.",
+     "Let’s put the trip off.",
+     "Let’s put the picnic off.",
+     "Let’s postpone the trip.",
+     "Let’s postpone the picnic."
+    ],
+    "reason": "पुढे ढकलणं is **“put off”**, and with a full name, both orders work."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your phone rings in a meeting. What does your manager want you to do?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Turn it off.",
+      "reason": "**“It”** goes in the middle."
+     },
+     {
+      "text": "Close it off.",
+      "reason": "“Close off” is for **a road or a room**."
+     },
+     {
+      "text": "Turn off it.",
+      "reason": "“It” can’t come **last**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तिने ती कल्पना सोडून दिली.",
+    "quoteMr": true,
+    "parts": [
+     "up",
+     "the idea",
+     "gave",
+     "she"
+    ],
+    "accepted": [
+     "She gave up the idea.",
+     "She gave the idea up."
+    ],
+    "reason": "सोडून देणं is **“give up”**."
+   }
+  ]
+ }
+}

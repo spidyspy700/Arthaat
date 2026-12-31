@@ -1,0 +1,129 @@
+title With a small word, or without | -वर, -ची, -ला: सोबत काय येतं?
+scene budget
+lead बजेटवर चर्चा, मीराची वाट, हवामानावर अवलंबून: every Marathi action brings its own ending. English actions bring their own small words too, and some very common ones bring nothing at all.
+hook मी तिला लग्नाबद्दल विचारलं. | *I asked her about the wedding. | I asked to her about the wedding.
+hookloom मी;तिला;लग्नाबद्दल;विचारलं > I;asked;her;about the wedding > 0-0 1-2! 2-3 3-1 ^2
+hookwhy "तिला" मधला "-ला" आपल्याला "to" लावायला लावतो. पण **"ask" ला "to" लागत नाही**: ask her, ask me. "-ला" मराठीत लागतो, इंग्रजीत नेहमी नाही.
+
+= none | Discuss it, enter it, call them: nothing in between | discuss, enter, call: मध्ये काहीच नको | discussed the budget | clip | Nothing in between
+m आम्ही बजेटवर चर्चा केली. | We discussed the budget. | "Discuss" already has -वर **inside it**, so nothing comes between.
+l आम्ही;बजेटवर;चर्चा केली > We;discussed;the budget > 0-0 1-2! 2-1 ^2
+u मराठीत बजेटवर चर्चा, खोलीत प्रवेश, त्याला फोन, त्याच्याशी लग्न. इंग्रजीत ह्या चारही क्रियांना **काहीच लागत नाही**: discuss the plan, enter the room, call him, marry him.
+v Some actions go straight to their thing: **discuss, enter, reach, call, ask, answer, marry, tell**. "Talk", on the other hand, does need "about", and "a discussion about the budget" needs it too, because that's a thing and not an action.
+k Discuss it, enter it, reach it, marry them. No small word. | discuss, enter, reach, call, marry: मध्ये काहीच नको.
+g We discussed the budget for two hours. | for two hours | The **length of time** comes last, with "for". | आम्ही बजेटवर दोन तास चर्चा केली.
+g We discussed the budget for two hours, but we didn't reach a decision. | but we didn't reach a decision | निर्णयापर्यंत पोहोचणं is **"reach a decision"**, with nothing in between. | आम्ही बजेटवर दोन तास चर्चा केली, पण निर्णय झाला नाही.
+x She entered into the room. | She entered the room. | "Enter" **already means** "go into". | ती खोलीत आली.
+x He married with his classmate. | He married his classmate. | -शी लग्न leads us to "with". But it's **"marry someone"**, or "get married to someone". | त्याने वर्गमैत्रिणीशी लग्न केलं.
+X Let's discuss about the plan tomorrow. | Let's discuss the plan tomorrow. | You'll hear this in every office. It's **"discuss the plan"**, or "talk about the plan". | उद्या प्लॅनवर चर्चा करू.
+c You've just got home from a long journey. What do you message your parents?
+* I've reached home safely. | "Reach" goes **straight to the place**.
+- I've reached to home safely. | "Reach" already has **"to" inside it**.
+- I've reached at home safely. | It's "arrive at", but **"reach"** alone.
+a त्याने माझ्या प्रश्नाचं उत्तर दिलं नाही. | He ; didn't ; answer ; my ; question. | "Answer" goes **straight to the question**. It needs no "to".
+f I called to the office, but nobody answered to my call. | I called the office, but nobody answered my call. // I called the office, but nobody answered. // I called the office, but no one answered my call. | Both go **straight to the thing**: "called the office", "answered my call".
+s आपण या विषयावर सोमवारी चर्चा करू. | [We'll/Let's/We can/We will] discuss [this/this topic/this subject/this matter/this issue/it] on Monday. // On Monday, [we'll/we can/we will] discuss [this/this topic/this subject/this matter/this issue/it]. // [We'll/Let's/We can/We will] talk about [this/this topic/this subject/this matter/this issue/it] on Monday. | "Discuss" takes **nothing**. "Talk" takes "about".
+no We'll discuss on this topic on Monday. | Let's discuss about this on Monday.
+
+= pair | Wait for, listen to, depend on: learn the pair | जोडीनेच शिका | waiting for | ticket | Learn the pair
+m आम्ही मीराची वाट बघतोय. | We're waiting for Meera. | मीराची becomes **"for Meera"**. "Wait" and "for" always travel together.
+l आम्ही;मीराची;वाट बघतोय > We're;waiting;for Meera > 0-0 1-2! 2-1 ^2
+u शब्दश: भाषांतर इथे चालत नाही: मीराची वाट म्हणजे wait for, गाणी ऐकणं म्हणजे listen to, हवामानावर अवलंबून म्हणजे depend on. कारण शोधू नका. **जोडीच लक्षात ठेवा**, जशी मराठीत आपोआप ठेवता.
+v Learn the action and its small word **as one word**: wait for, listen to, look at, depend on, agree with, belong to, pay for, apologise for. Qualities have partners too: **good at, afraid of, famous for, married to**. If an action follows, it takes "-ing".
+k Wait for, listen to, depend on, good at. | wait for, listen to, depend on, good at: जोडी तोडू नका.
+g We're waiting for Meera because she's good at numbers. | because she's good at numbers | आकड्यांत हुशार is **"good at numbers"**, never "good in". | आम्ही मीराची वाट बघतोय, कारण ती आकड्यांत हुशार आहे.
+g We're waiting for Meera because she's good at numbers, and the whole plan depends on hers. | and the whole plan depends on hers | -वर अवलंबून is **"depend on"**. "Hers" is "her numbers". | आम्ही मीराची वाट बघतोय, कारण ती आकड्यांत हुशार आहे, आणि सगळा प्लॅन तिच्या आकड्यांवर अवलंबून आहे.
+x I'm listening music. | I'm listening to music. | "Listen" and **"to"** always come together. | मी गाणी ऐकतोय.
+x It depends of the weather. | It depends on the weather. | -वर really is **"on"** this time. | ते हवामानावर अवलंबून आहे.
+X I agree to you. | I agree with you. | You agree **with a person**, and "to" a plan: I agree to your terms. | मला तुमचं पटतं.
+c Your little cousin won't go near the dog. What do you explain?
+* She's afraid of dogs. | कुत्र्यांना घाबरते is **"afraid of dogs"**.
+- She's afraid from dogs. | From -ला or -पासून, people say "from". It's **"of"**.
+- She's afraid with dogs. | "With" would mean that **the dogs are afraid too**.
+a तो स्वयंपाकात खूप छान आहे. | He's ; very ; good ; at ; cooking. | It's **"good at"**, and then the "-ing" form.
+f She apologised me about the delay. | She apologised to me for the delay. // She apologised for the delay. // She apologised to me about the delay. | You apologise **to a person, for a thing**.
+s ही गाडी कोणाची आहे? आम्ही तिच्या मालकाची वाट बघतोय. | Whose car is this? We're waiting for [its/the] owner. // Who does this car belong to? We're waiting for [its/the] owner. // Whose is this car? We're waiting for [its/the] owner. // Whose car is this? We are waiting for [its/the] owner. | वाट बघणं is **"wait for"**.
+no Whose car is this? We're waiting its owner.
+
++ read | Discussing the colour | paper | The building needs paint, and eleven neighbours need to agree.
+p The meeting began at seven. "Tonight, we'll discuss the colour of the building," said Mrs Patil, who was good at meetings.
+p Mr Joshi wanted white. Mr Shaikh was afraid of white, because of the crows. The young couple on the second floor asked for blue. Mr Joshi said that blue belonged to swimming pools.
+p They discussed yellow for forty minutes. They listened to a long story about a yellow building in Nagpur, and nobody could remember why. Somebody paid for more tea.
+p "It depends on the light," said the painter, who was waiting for an answer and getting paid by the hour.
+p "I agree with him," said everyone.
+p "About what?" asked Mrs Patil. Nobody was sure.
+p At ten, a small child in the corner said, "Can we go home?"
+p There was a silence. Then, for the first time that evening, all eleven of them agreed. They stood up, shook hands and thanked each other warmly.
+p The next day, there was a notice in the lift. "The meeting was a great success. We will discuss the colour on Sunday."
+gl because of the crows | कावळ्यांमुळे
+gl getting paid by the hour | तासाप्रमाणे पैसे मिळत होते
+gl shook hands | हात मिळवले
+gl a great success | मोठं यश
+c What did all eleven agree on?
+* going home | "Can we go home?" was the only thing that **everyone wanted**.
+- the colour | They'll **discuss it again** on Sunday.
+- the painter | They agreed **with** him, but nobody knew about what.
+c Why is the painter not in a hurry?
+* Longer talks earn him more. | He's paid **"by the hour"**.
+- He agrees with Mr Joshi. | He only says that **it depends on the light**.
+- He hasn't chosen his brushes. | The story **doesn't mention** them.
+c Why is the notice in the lift funny?
+* It calls the meeting a success. | They decided nothing, and the notice sounds **proud**.
+- It's in the wrong lift. | The building has **one**.
+- It gives the wrong day. | The day is **fine**.
+j तीन तास चर्चा, आणि **एकमत फक्त घरी जाण्यावर**! तरीही लिफ्टमधली सूचना म्हणते, **"a great success"**. काहीच ठरलं नाही, हे ते सांगत नाहीत. ते फक्त म्हणतात, रविवारी परत चर्चा करू.
+
++ words
+w ask for something | मागणं | मागणं is "ask for", and विचारणं is just "ask": ask for water, ask a question. | asked for blue | She asked for the bill.
+w belong to | -चं असणं | माझं आहे can be "It's mine" or "It belongs to me". It has no "-ing". | belonged to swimming pools | This umbrella belongs to my aunt.
+w pay for something | -चे पैसे देणं | You pay a person or a bill, and you pay for a thing: pay the driver, pay for the taxi. | paid for more tea | Who paid for lunch?
+w shake hands | हात मिळवणं | मिळवणं is "join" elsewhere, but English shakes the hands. | shook hands | They shook hands and sat down.
+w thank someone for something | -बद्दल आभार मानणं | "Thank" takes the person with no "to", and then "for". | thanked each other | We thanked her for the food.
+w get paid | पैसे मिळणं, पगार होणं | पगार झाला is "I got paid". | getting paid by the hour | We get paid on the first.
+w because of | -मुळे | -मुळे with a thing is "because of". With a whole sentence, it's "because". | because of the crows | We're late because of the rain.
+w a great success | मोठं यश | यशस्वी झाला is "was a success", with "a", for one event. | a great success | The party was a great success.
+c You're in a restaurant, and you want water. What do you do?
+* You ask for water. | मागणं is **"ask for"**.
+- You ask water. | You would be **asking the water a question**.
+- You ask to water. | "Ask to" is followed by **an action**: ask to leave.
+f Because of it was raining, the match stopped. | Because it was raining, the match stopped. // Because of the rain, the match stopped. // The match stopped because it was raining. // The match stopped because of the rain. | Before a whole sentence, it's **"because"** alone.
+s मी टॅक्सीचे पैसे दिले. | I paid for the [taxi/cab]. // I paid the [taxi/cab] fare. // I paid the [taxi/cab] driver. | You pay **"for"** a thing.
+no I gave money of the taxi. | I paid to the taxi.
+
++ write | A short report | paper | Someone missed a meeting or a family talk. Tell them what happened, in three sentences.
+t College | Report on a group talk or a class. Use at least one action that takes nothing, such as "discuss", and two pairs, such as "wait for" or "agree with".
+y We discussed the topic for an hour, and Omkar asked for a simpler one.
+y Everyone agreed with him except Tanvi.
+y We're waiting for our guide's reply, because it all depends on her.
+t Work | Report on a meeting or a talk at home. Use at least one action that takes nothing, such as "discuss", and two pairs, such as "wait for" or "agree with".
+y We discussed the new timings, and we reached a decision in ten minutes.
+y Most people agreed with the idea.
+y We're still waiting for the bank, and the date depends on them.
+n discuss, reach, call: मध्ये काहीच नको. | "Discuss", "reach" and "call" go straight to the thing.
+n जोड्या: wait for, agree with, depend on. | The pairs: "wait for", "agree with", "depend on".
+h There's no "about" after "discuss".
+h "Reach" has no "to" or "at".
+h Each pair is complete: "listen to", "wait for", "depend on".
+
++ test
+f We reached at the airport at six. | We reached the airport at six. // We arrived at the airport at six. // We got to the airport at six. | "Reach" goes **straight to the place**.
+c Your brother has headphones on. What do you tell your mother?
+* He's listening to a podcast. | "Listen" and **"to"** go together.
+- He's listening a podcast. | "Listen" needs its partner, **"to"**.
+- He's listening at a podcast. | It's "look at", but **"listen to"**.
+s सगळं तुझ्यावर अवलंबून आहे. | Everything depends on you. // It all depends on you. // It depends entirely on you. | -वर अवलंबून is **"depend on"**, and "everything" is one, so "depends".
+no Everything is depend on you. | Everything depends of you.
+f My birthday is in 14 August. | My birthday is on 14 August. // My birthday is on August 14. // My birthday is in August. | From lesson 25: **a day is "on"**.
+a हा रस्ता त्यापेक्षा खूपच लांब आहे. | This road ; is ; much ; longer ; than ; that one. | From lesson 23: a big difference is **"much"**, never "very".
++ revision
+r none | Name four actions that take no small word in English, though Marathi has an ending. | Discuss, enter, reach and marry. For example: We discussed the budget. | मध्ये काहीच नको.
+r pair | What are the partners of wait, listen, depend and good? | Wait for, listen to, depend on, good at. | जोडी तोडू नका.
+r words | Which word partners say मागणं, -मुळे and हात मिळवणं? Use each in a sentence of your own. | Ask for, because of and shake hands. For example: "They argued because of a chair. Then someone asked for tea, and they shook hands." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f He is good in chess, but he's afraid from losing. | He is good at chess, but he's afraid of losing. // He's good at chess, but he's afraid of losing. | **"Good at"** and **"afraid of"**.
+s तिने मला माझ्या भावाबद्दल विचारलं. | She asked me about my brother. | "Ask" takes the person with **no "to"**, and -बद्दल is "about".
+no She asked to me about my brother.
+c You want to say sorry for being late. What do you write?
+* I apologise for the delay. | You apologise **"for"** a thing.
+- I apologise the delay. | "Apologise" needs its partner, **"for"**.
+- I apologise of the delay. | The partner is **"for"**, not "of".
+a तुला तिचं पटतं का? | Do ; you ; agree ; with ; her? | You agree **"with"** a person.

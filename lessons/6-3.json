@@ -1,0 +1,1047 @@
+{
+ "id": "6-3",
+ "chapter": 6,
+ "title": "To do, or doing",
+ "titleMr": "वाचायला, की वाचणं?",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "trek",
+  "lead": "Marathi says वाचायला आवडतं and वाचायचं ठरवलं, and nobody has to think. In English, the first action decides the shape of the second one, and sometimes the shape changes the whole meaning.",
+  "hook": {
+   "mr": "तिने माझी बॅग उचलायची तयारी दाखवली.",
+   "options": [
+    "She offered to carry my bag.",
+    "She offered carrying my bag."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "तिने",
+     "माझी बॅग",
+     "उचलायची",
+     "तयारी दाखवली"
+    ],
+    "en": [
+     "She",
+     "offered",
+     "to carry",
+     "my bag"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      2,
+      "key"
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“Offer” च्या नंतरची गोष्ट **अजून व्हायची आहे**, म्हणून **“to carry”**. ज्या क्रिया पुढच्या गोष्टीकडे बघतात, त्यांच्यानंतर बहुतेक वेळा “to” येतो."
+  },
+  "can": [
+   {
+    "idea": "doing",
+    "mark": "enjoy walking",
+    "en": "Enjoy, finish, avoid: doing",
+    "mr": "enjoy, finish, avoid: “-ing”"
+   },
+   {
+    "idea": "todo",
+    "mark": "decided to watch",
+    "en": "Decide, want, hope: to do",
+    "mr": "decide, want, hope: “to”"
+   },
+   {
+    "idea": "stop",
+    "mark": "stopped to drink",
+    "en": "“Stopped to drink”, or “stopped drinking”",
+    "mr": "प्यायला थांबला, की प्यायचं थांबवलं?"
+   }
+  ],
+  "build": {
+   "en": "We stopped to drink tea, and Sagar stopped talking for a minute because his mouth was full.",
+   "mr": "आम्ही चहा प्यायला थांबलो, आणि सागरने मिनिटभर बोलणं थांबवलं, कारण त्याचं तोंड भरलेलं होतं."
+  }
+ },
+ "ideas": [
+  {
+   "id": "doing",
+   "menu": "After “enjoy”",
+   "title": "Enjoy, finish, avoid: doing",
+   "titleMr": "enjoy, finish, avoid: “-ing”",
+   "art": "flag",
+   "avoid": [
+    {
+     "wrong": "I enjoy to cook on Sundays.",
+     "right": "I enjoy cooking on Sundays.",
+     "why": "After “enjoy”, it’s **“-ing”**.",
+     "mr": "मला रविवारी स्वयंपाक करायला मजा येते."
+    },
+    {
+     "wrong": "Thank you for help me.",
+     "right": "Thank you for helping me.",
+     "why": "After “for”, the action takes **“-ing”**.",
+     "mr": "मदत केल्याबद्दल धन्यवाद."
+    },
+    {
+     "wrong": "I look forward to meet you.",
+     "right": "I look forward to meeting you.",
+     "why": "This “to” is **a small word**, like “for”. So “-ing” follows it. Thousands of emails get this wrong.",
+     "mr": "तुम्हाला भेटायची उत्सुकता आहे.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I enjoy walking.",
+     "mr": "मला चालायला मजा येते."
+    },
+    {
+     "en": "I enjoy walking in the hills.",
+     "add": "in the hills",
+     "note": "The place comes after the **whole action**.",
+     "mr": "मला डोंगरात चालायला मजा येते."
+    },
+    {
+     "en": "I enjoy walking in the hills, but I avoid climbing in the rain.",
+     "add": "but I avoid climbing in the rain",
+     "note": "“Avoid” takes **“-ing”** too.",
+     "mr": "मला डोंगरात चालायला मजा येते, पण पावसात चढणं मी टाळतो."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "The kitchen is clean at last. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I’ve finished wash the dishes.",
+       "reason": "The second action needs **“-ing”**."
+      },
+      {
+       "text": "I’ve finished washing the dishes.",
+       "reason": "After “finish”, **“-ing”**."
+      },
+      {
+       "text": "I’ve finished to wash the dishes.",
+       "reason": "“Finish” doesn’t take **“to”**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "ती गाणं गुणगुणतच राहिली.",
+     "quoteMr": true,
+     "parts": [
+      "the song",
+      "humming",
+      "she",
+      "kept"
+     ],
+     "accepted": [
+      "She kept humming the song."
+     ],
+     "reason": "करतच राहणं is **“keep doing”**."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "He suggested to take a taxi.",
+     "accepted": [
+      "He suggested taking a taxi.",
+      "He suggested that we take a taxi.",
+      "He suggested we take a taxi."
+     ],
+     "reason": "“Suggest” takes **“-ing”**, or “that” and a full sentence."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आल्याबद्दल धन्यवाद. तुम्हाला भेटून आनंद झाला.",
+     "quoteMr": true,
+     "accepted": [
+      "Thank you for coming. It was nice to meet you.",
+      "Thank you for coming. It was nice meeting you.",
+      "Thank you for coming. It was lovely to meet you.",
+      "Thank you for coming. It was lovely meeting you.",
+      "Thank you for coming. It was good to meet you.",
+      "Thank you for coming. It was good meeting you.",
+      "Thank you for coming. It was great to meet you.",
+      "Thank you for coming. It was great meeting you.",
+      "Thank you for coming. It was a pleasure to meet you.",
+      "Thank you for coming. It was a pleasure meeting you.",
+      "Thank you for coming. It was wonderful to meet you.",
+      "Thank you for coming. It was wonderful meeting you.",
+      "Thank you for coming. It’s been nice to meet you.",
+      "Thank you for coming. It’s been nice meeting you.",
+      "Thank you for coming. It’s been lovely to meet you.",
+      "Thank you for coming. It’s been lovely meeting you.",
+      "Thank you for coming. It’s been good to meet you.",
+      "Thank you for coming. It’s been good meeting you.",
+      "Thank you for coming. It’s been great to meet you.",
+      "Thank you for coming. It’s been great meeting you.",
+      "Thank you for coming. It’s been a pleasure to meet you.",
+      "Thank you for coming. It’s been a pleasure meeting you.",
+      "Thank you for coming. It’s been wonderful to meet you.",
+      "Thank you for coming. It’s been wonderful meeting you.",
+      "Thanks for coming. It was nice to meet you.",
+      "Thanks for coming. It was nice meeting you.",
+      "Thanks for coming. It was lovely to meet you.",
+      "Thanks for coming. It was lovely meeting you.",
+      "Thanks for coming. It was good to meet you.",
+      "Thanks for coming. It was good meeting you.",
+      "Thanks for coming. It was great to meet you.",
+      "Thanks for coming. It was great meeting you.",
+      "Thanks for coming. It was a pleasure to meet you.",
+      "Thanks for coming. It was a pleasure meeting you.",
+      "Thanks for coming. It was wonderful to meet you.",
+      "Thanks for coming. It was wonderful meeting you.",
+      "Thanks for coming. It’s been nice to meet you.",
+      "Thanks for coming. It’s been nice meeting you.",
+      "Thanks for coming. It’s been lovely to meet you.",
+      "Thanks for coming. It’s been lovely meeting you.",
+      "Thanks for coming. It’s been good to meet you.",
+      "Thanks for coming. It’s been good meeting you.",
+      "Thanks for coming. It’s been great to meet you.",
+      "Thanks for coming. It’s been great meeting you.",
+      "Thanks for coming. It’s been a pleasure to meet you.",
+      "Thanks for coming. It’s been a pleasure meeting you.",
+      "Thanks for coming. It’s been wonderful to meet you.",
+      "Thanks for coming. It’s been wonderful meeting you.",
+      "Thank you for coming. Nice to meet you.",
+      "Thank you for coming. Nice meeting you.",
+      "Thank you for coming. Lovely to meet you.",
+      "Thank you for coming. Lovely meeting you.",
+      "Thank you for coming. Good to meet you.",
+      "Thank you for coming. Good meeting you.",
+      "Thank you for coming. Great to meet you.",
+      "Thank you for coming. Great meeting you.",
+      "Thank you for coming. I was happy to meet you.",
+      "Thank you for coming. I was glad to meet you.",
+      "Thank you for coming. I was pleased to meet you.",
+      "Thank you for coming. I was delighted to meet you.",
+      "Thank you for coming. I enjoyed meeting you."
+     ],
+     "reason": "आल्याबद्दल is **“for coming”**."
+    }
+   ],
+   "model": {
+    "mr": "मला चालायला मजा येते.",
+    "en": "I enjoy walking.",
+    "notice": "After “enjoy”, the next action always takes **“-ing”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मला",
+      "चालायला",
+      "मजा येते"
+     ],
+     "en": [
+      "I",
+      "enjoy",
+      "walking"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "चालायला मजा येते, वाचून झालं, जायचं टाळलं: मराठीत शेवट वेगवेगळे असतात. इंग्रजीत enjoy, finish, avoid यांच्यानंतर **एकच रूप येतं: “-ing”**. ही क्रिया **आधीच चालू असते किंवा होऊन गेलेली असते**, असं लक्षात ठेवा.",
+    "en": "These take **“-ing”**: enjoy, finish, avoid, keep, suggest, mind, practise, give up. So does any action after a small word: good at cooking, before leaving, thank you for coming. “Like”, “love”, “hate” and “start” can take either form."
+   },
+   "takeaway": [
+    "Enjoy doing, finish doing, avoid doing, keep doing.",
+    "enjoy, finish, avoid, keep: “-ing”."
+   ]
+  },
+  {
+   "id": "todo",
+   "menu": "After “decide”",
+   "title": "Decide, want, hope: to do",
+   "titleMr": "decide, want, hope: “to”",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "I want that you come early.",
+     "right": "I want you to come early.",
+     "why": "“Want” doesn’t take “that”. It takes **the person, and then “to”**.",
+     "mr": "तू लवकर यावंस असं मला वाटतं."
+    },
+    {
+     "wrong": "She decided to don’t tell them.",
+     "right": "She decided not to tell them.",
+     "why": "For “no”, it’s **“not to”**.",
+     "mr": "तिने त्यांना न सांगायचं ठरवलं."
+    },
+    {
+     "wrong": "I’m planning on to visit Kerala.",
+     "right": "I’m planning to visit Kerala.",
+     "why": "It’s “plan to visit” or “plan on visiting”. **Don’t mix the two**.",
+     "mr": "मी केरळला जायचा विचार करतोय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We decided to watch the sunrise.",
+     "mr": "आम्ही सूर्योदय बघायचं ठरवलं."
+    },
+    {
+     "en": "We decided to watch the sunrise from the fort.",
+     "add": "from the fort",
+     "note": "It says **where you’ll watch from**.",
+     "mr": "आम्ही किल्ल्यावरून सूर्योदय बघायचं ठरवलं."
+    },
+    {
+     "en": "We decided to watch the sunrise from the fort, so we agreed to leave at three.",
+     "add": "so we agreed to leave at three",
+     "note": "“Agree” looks ahead too: **“to leave”**.",
+     "mr": "आम्ही किल्ल्यावरून सूर्योदय बघायचं ठरवलं, म्हणून तीनला निघायचं कबूल केलं."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your friend asks why you’re saving money. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I hope to studying abroad.",
+       "reason": "After this “to”, **the short form**."
+      },
+      {
+       "text": "I hope to study abroad.",
+       "reason": "It’s **still to come**: “to study”."
+      },
+      {
+       "text": "I hope studying abroad.",
+       "reason": "“Hope” looks ahead, so it takes **“to”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "त्याने यायचं वचन दिलं होतं.",
+     "quoteMr": true,
+     "parts": [
+      "had promised",
+      "he",
+      "to come"
+     ],
+     "accepted": [
+      "He had promised to come."
+     ],
+     "reason": "A promise looks ahead: **“to come”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "We managed finding a room at midnight.",
+     "accepted": [
+      "We managed to find a room at midnight.",
+      "At midnight, we managed to find a room."
+     ],
+     "reason": "“Manage” is जमणं, and it takes **“to”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आईला वाटतं, मी डॉक्टर व्हावं.",
+     "quoteMr": true,
+     "accepted": [
+      "My mother wants me to be a doctor.",
+      "My mother wants me to become a doctor.",
+      "Mother wants me to be a doctor.",
+      "Mother wants me to become a doctor.",
+      "Mum wants me to be a doctor.",
+      "Mum wants me to become a doctor.",
+      "My mum wants me to be a doctor.",
+      "My mum wants me to become a doctor.",
+      "Mom wants me to be a doctor.",
+      "Mom wants me to become a doctor.",
+      "My mom wants me to be a doctor.",
+      "My mom wants me to become a doctor."
+     ],
+     "reason": "It’s **“wants me to”**. And a job takes “a”, as in lesson 17."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही सूर्योदय बघायचं ठरवलं.",
+    "en": "We decided to watch the sunrise.",
+    "notice": "When you decide, the action is **still to come**: “to watch”."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "सूर्योदय",
+      "बघायचं",
+      "ठरवलं"
+     ],
+     "en": [
+      "We",
+      "decided",
+      "to watch",
+      "the sunrise"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "ठरवणं, इच्छा असणं, आशा करणं: ह्यांच्यानंतरची गोष्ट **अजून व्हायची असते**. इंग्रजीत तिथे **“to” आणि साधी क्रिया** येते: decided to watch. बघ**ायचं**, जा**यचं** ऐकलं, की “to” आठवा.",
+    "en": "These look ahead, so they take **“to”**: decide, want, hope, plan, agree, promise, offer, refuse, learn, manage. To say no, put **“not”** before “to”: We decided not to go. With another person, it’s “want someone to do something”: I want you to come."
+   },
+   "takeaway": [
+    "Decide to, hope to, plan to, want to.",
+    "पुढची गोष्ट? “to”."
+   ]
+  },
+  {
+   "id": "stop",
+   "menu": "One word, two meanings",
+   "title": "“Stopped to drink”, or “stopped drinking”",
+   "titleMr": "प्यायला थांबला, की प्यायचं थांबवलं?",
+   "art": "cards",
+   "avoid": [
+    {
+     "wrong": "Please remember locking the door.",
+     "right": "Please remember to lock the door.",
+     "why": "It’s **still to come**: “to lock”.",
+     "mr": "दार लावायचं लक्षात ठेव."
+    },
+    {
+     "wrong": "He stopped to smoke last year. He feels healthier.",
+     "right": "He stopped smoking last year. He feels healthier.",
+     "why": "“Stopped to smoke” means that he paused **for a cigarette**!",
+     "mr": "त्याने गेल्या वर्षी धूम्रपान सोडलं. त्याला बरं वाटतंय."
+    },
+    {
+     "wrong": "I forgot bringing your book.",
+     "right": "I forgot to bring your book.",
+     "why": "You didn’t bring it, so it **never happened**: “to bring”.",
+     "mr": "मी तुझं पुस्तक आणायला विसरलो.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We stopped to drink tea.",
+     "mr": "आम्ही चहा प्यायला थांबलो."
+    },
+    {
+     "en": "We stopped to drink tea, and Sagar stopped talking for a minute.",
+     "add": "and Sagar stopped talking for a minute",
+     "note": "He was talking, and then he **wasn’t**: “stopped talking”.",
+     "mr": "आम्ही चहा प्यायला थांबलो, आणि सागरने मिनिटभर बोलणं थांबवलं."
+    },
+    {
+     "en": "We stopped to drink tea, and Sagar stopped talking for a minute because his mouth was full.",
+     "add": "because his mouth was full",
+     "note": "“Was full” is **the scene** behind it.",
+     "mr": "आम्ही चहा प्यायला थांबलो, आणि सागरने मिनिटभर बोलणं थांबवलं, कारण त्याचं तोंड भरलेलं होतं."
+    }
+   ],
+   "try": [
+    {
+     "id": "c1",
+     "type": "choose",
+     "ask": "You’re sure that you locked the door. You can see yourself doing it. What do you say?",
+     "correct": 1,
+     "options": [
+      {
+       "text": "I remember lock it.",
+       "reason": "The second action needs **a form of its own**."
+      },
+      {
+       "text": "I remember locking it.",
+       "reason": "You’re looking **back** at something you did."
+      },
+      {
+       "text": "I remember to lock it.",
+       "reason": "This means that you **never forget** to do it."
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "वाटेत फोटो काढायला थांबूया.",
+     "quoteMr": true,
+     "parts": [
+      "on the way",
+      "a photo",
+      "let’s",
+      "to take",
+      "stop"
+     ],
+     "accepted": [
+      "Let’s stop to take a photo on the way."
+     ],
+     "reason": "The photo comes **next**: “stop to take”."
+    },
+    {
+     "id": "c3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "Don’t forget calling your sister tonight.",
+     "accepted": [
+      "Don’t forget to call your sister tonight.",
+      "Don’t forget to call your sister tonight, please."
+     ],
+     "reason": "The call is **still to come**: “to call”."
+    },
+    {
+     "id": "c4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "बोलणं थांबव आणि ऐक.",
+     "quoteMr": true,
+     "accepted": [
+      "Stop talking and listen.",
+      "Stop talking, and listen.",
+      "Please stop talking and listen."
+     ],
+     "reason": "The talking is **going on now**, so “stop talking”."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही चहा प्यायला थांबलो.",
+    "en": "We stopped to drink tea.",
+    "notice": "You stopped walking, **so that you could drink**. The tea comes next."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "चहा",
+      "प्यायला",
+      "थांबलो"
+     ],
+     "en": [
+      "We",
+      "stopped",
+      "to drink",
+      "tea"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2,
+       "key"
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "चहा **प्यायला थांबलो**, आणि चहा **प्यायचं थांबवलं**: मराठीत लगेच फरक कळतो. इंग्रजीत पहिला “stopped **to drink**“, आणि दुसरा “stopped **drinking**“. एका रूपावर सगळा अर्थ ठरतो.",
+    "en": "With “stop”, “remember” and “forget”, **both forms exist, with different meanings**. “To” looks **forward**: Remember to lock the door. “-ing” looks **back**: I remember locking it."
+   },
+   "takeaway": [
+    "To: it comes next. “-ing”: it’s already there.",
+    "“to”: पुढे. “-ing”: मागे."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: sunrise at the fort",
+  "title": "Sunrise at the fort",
+  "art": "flag",
+  "lead": "Four friends, one fort and a very good plan.",
+  "story": [
+   "They had decided to watch the sunrise from the fort, and they had promised to leave at three. At four, Sagar was still looking for his other shoe.",
+   "“Did you remember to bring the food?” asked Aisha.",
+   "“I remember packing it,” said Sagar. “I remember putting it near the door.” There was a pause. “I don’t remember picking it up.”",
+   "So they stopped to buy some food. Then they stopped to eat it. They enjoyed walking in the dark until Rohan suggested taking a short cut, and after that, they kept walking for a long time.",
+   "They stopped to ask a farmer the way. They stopped to drink his tea, to look at his new cow and to help him find his glasses. “Avoid hurrying,” he told them. “The fort has been there for four hundred years.”",
+   "When they reached the top at last, the sky was red and gold, and the sun was sitting on the edge of the hills. Nobody spoke.",
+   "“Beautiful,” said Aisha finally. “But it’s going down.”",
+   "“Take the photo,” said Sagar. “Nobody will know.”"
+  ],
+  "gloss": [
+   [
+    "his other shoe",
+    "त्याचा दुसरा बूट"
+   ],
+   [
+    "a short cut",
+    "जवळचा रस्ता"
+   ],
+   [
+    "on the edge of the hills",
+    "डोंगरांच्या कडेवर"
+   ],
+   [
+    "it’s going down",
+    "तो मावळतोय"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Where’s the food?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "near Sagar’s door",
+      "reason": "He remembers **putting it there**, and not picking it up."
+     },
+     {
+      "text": "in Rohan’s car",
+      "reason": "**No car** is mentioned."
+     },
+     {
+      "text": "in Sagar’s bag",
+      "reason": "He doesn’t remember **picking it up**."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "“They stopped to eat it.” What happened?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "They were eating, and then stopped.",
+      "reason": "That would be **“stopped eating”**."
+     },
+     {
+      "text": "They stopped walking, and then ate.",
+      "reason": "“Stop to” says **what comes next**."
+     },
+     {
+      "text": "They stopped the others from eating.",
+      "reason": "“Stop someone from” is **a different pattern**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What did they see from the fort?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "the sunrise",
+      "reason": "That was **the plan**."
+     },
+     {
+      "text": "nothing, because of the clouds",
+      "reason": "The sky was **red and gold**."
+     },
+     {
+      "text": "the sunset",
+      "reason": "The sun is **“going down”**. The whole day has passed."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "सूर्योदय बघायला निघाले, आणि इतक्या वेळा थांबले, की **सूर्यास्ताला पोहोचले**! सागरला मात्र काळजी नाही. फोटोत **दोन्ही सारखेच दिसतात**. “Nobody will know” मध्ये त्याचा सगळा स्वभाव आहे."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "the other shoe",
+    "mr": "दुसरा बूट",
+    "pair": "दुसरा is “the other” when there are only two, and “another” when there are many.",
+    "place": "the lesson",
+    "seen": "his other shoe",
+    "example": "Where’s the other key?"
+   },
+   {
+    "en": "take a short cut",
+    "mr": "जवळच्या रस्त्याने जाणं",
+    "pair": "You “take” a short cut, a road or a turn.",
+    "place": "the lesson",
+    "seen": "taking a short cut",
+    "example": "Let’s take a short cut through the park."
+   },
+   {
+    "en": "ask someone the way",
+    "mr": "रस्ता विचारणं",
+    "pair": "It’s “the way”, not “the road”. The person comes first.",
+    "place": "the lesson",
+    "seen": "ask a farmer the way",
+    "example": "We stopped to ask a policeman the way."
+   },
+   {
+    "en": "reach the top",
+    "mr": "माथ्यावर पोहोचणं",
+    "pair": "From lesson 26: “reach” takes nothing in between.",
+    "place": "the lesson",
+    "seen": "reached the top",
+    "example": "We reached the top at noon."
+   },
+   {
+    "en": "go down",
+    "mr": "मावळणं, खाली जाणं",
+    "pair": "The sun “goes down” or “sets”, and in the morning, it “comes up” or “rises”.",
+    "place": "the lesson",
+    "seen": "it’s going down",
+    "example": "The sun goes down at seven."
+   },
+   {
+    "en": "in the dark",
+    "mr": "अंधारात",
+    "pair": "अंधार is “the dark” here: in the dark, afraid of the dark.",
+    "place": "the lesson",
+    "seen": "walking in the dark",
+    "example": "I can’t read in the dark."
+   },
+   {
+    "en": "help someone find something",
+    "mr": "शोधायला मदत करणं",
+    "pair": "After “help” and the person, the short form is enough: help him find it.",
+    "place": "the lesson",
+    "seen": "help him find his glasses",
+    "example": "Could you help me carry this?"
+   },
+   {
+    "en": "after that",
+    "mr": "त्यानंतर",
+    "pair": "त्यानंतर is “after that”. “After” alone doesn’t start a sentence like this.",
+    "place": "the lesson",
+    "seen": "after that",
+    "example": "After that, nobody spoke."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "After we went home.",
+    "accepted": [
+     "After that, we went home.",
+     "Then we went home.",
+     "Afterwards, we went home."
+    ],
+    "reason": "त्यानंतर is **“after that”**. “After we went home” sounds unfinished."
+   },
+   {
+    "id": "w2",
+    "type": "choose",
+    "ask": "You have two gloves, and one is lost. What do you look for?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "the second glove",
+      "reason": "“Second” is for **counting in order**."
+     },
+     {
+      "text": "another glove",
+      "reason": "This would be **any glove at all**."
+     },
+     {
+      "text": "the other glove",
+      "reason": "There are **only two**: “the other”."
+     }
+    ]
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "आम्ही एका मुलीला रस्ता विचारला.",
+    "quoteMr": true,
+    "accepted": [
+     "We asked a girl the way.",
+     "We asked a girl for directions.",
+     "We asked a girl for the way."
+    ],
+    "reason": "It’s **“the way”**, and “ask” takes the person straight away."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Plans and pleasures",
+  "art": "flag",
+  "lead": "Tell someone what you enjoy, what you plan, and what you’ve stopped doing. That’s half of every first conversation.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write three sentences: something you enjoy, something you’ve decided to do, and something you’ve stopped doing or must remember to do.",
+    "model": [
+     "I enjoy cooking for friends who aren’t fussy.",
+     "I’ve decided to learn one new dish every month.",
+     "I must remember to turn off the gas."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write three sentences: something you enjoy, something you hope or plan to do, and something you’ve stopped doing.",
+    "model": [
+     "I enjoy working with new people.",
+     "I hope to lead a small team next year.",
+     "I’ve stopped checking my email at dinner, and my family has noticed."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "enjoy, finish, avoid: -ing.",
+    "“Enjoy”, “finish” and “avoid” take “-ing”."
+   ],
+   [
+    "decide, hope, plan: to.",
+    "“Decide”, “hope” and “plan” take “to”."
+   ],
+   [
+    "stop, remember: कोणता अर्थ हवाय?",
+    "“Stop” and “remember”: which meaning do you want?"
+   ]
+  ],
+  "checks": [
+   "After “enjoy”, there’s an “-ing”.",
+   "After “to”, there’s the short form, except in “look forward to”.",
+   "“Stopped” says exactly what you mean."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She avoided to answer the question.",
+   "accepted": [
+    "She avoided answering the question."
+   ],
+   "reason": "“Avoid” takes **“-ing”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You don’t smoke any more. What do you tell the doctor?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "I’ve stopped smoke.",
+     "reason": "The second action needs **“-ing”**."
+    },
+    {
+     "text": "I’ve stopped to smoke.",
+     "reason": "You’ve paused **in order to smoke**!"
+    },
+    {
+     "text": "I’ve stopped smoking.",
+     "reason": "You used to, and **now you don’t**."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "आम्ही घरीच राहायचं ठरवलं.",
+   "quoteMr": true,
+   "accepted": [
+    "We decided to stay at home.",
+    "We decided to stay home.",
+    "We’ve decided to stay at home.",
+    "We’ve decided to stay home.",
+    "We have decided to stay at home.",
+    "We have decided to stay home."
+   ],
+   "reason": "“Decide” looks ahead: **“to stay”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "He is very good in explaining things.",
+   "accepted": [
+    "He is very good at explaining things.",
+    "He’s very good at explaining things.",
+    "He explains things very well."
+   ],
+   "reason": "From lesson 26: the pair is **“good at”**, and then “-ing”."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "मी तुला मंगळवारी सकाळी फोन करतो.",
+   "quoteMr": true,
+   "parts": [
+    "on",
+    "you",
+    "I’ll",
+    "Tuesday morning",
+    "call"
+   ],
+   "accepted": [
+    "I’ll call you on Tuesday morning."
+   ],
+   "reason": "From lesson 25: the day is named, so **“on”**."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "doing",
+    "ask": "Name four actions that are followed by “-ing”.",
+    "answer": "Enjoy, finish, avoid and keep. For example: I enjoy walking.",
+    "mr": "enjoy, finish, avoid, keep: -ing."
+   },
+   {
+    "id": "r2",
+    "idea": "todo",
+    "ask": "Name four actions that are followed by “to”. Why “to”?",
+    "answer": "Decide, hope, plan and want. They look ahead: We decided to watch the sunrise.",
+    "mr": "पुढची गोष्ट: to."
+   },
+   {
+    "id": "r3",
+    "idea": "stop",
+    "ask": "चहा प्यायला थांबलो, and चहा प्यायचं थांबवलं. How do you say each?",
+    "answer": "We stopped to drink tea. We stopped drinking tea.",
+    "mr": "“to”: पुढे. “-ing”: मागे."
+   },
+   {
+    "id": "r4",
+    "idea": "words",
+    "ask": "Which word partners say रस्ता विचारणं, अंधारात and त्यानंतर? Use each in a sentence of your own.",
+    "answer": "Ask the way, in the dark and after that. For example: “We were lost in the dark, so we asked a dog the way. After that, we bought a torch.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "We’re looking forward to see you in May.",
+    "accepted": [
+     "We’re looking forward to seeing you in May.",
+     "We are looking forward to seeing you in May.",
+     "We look forward to seeing you in May."
+    ],
+    "reason": "This “to” is a small word, so **“seeing”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी दिवे बंद करायला विसरलो.",
+    "quoteMr": true,
+    "accepted": [
+     "I forgot to turn off the lights.",
+     "I forgot to switch off the lights.",
+     "I forgot to turn the lights off.",
+     "I forgot to switch the lights off."
+    ],
+    "reason": "You didn’t do it: **“forgot to”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your aunt is teaching you to swim. What does she want?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She wants me practising daily.",
+      "reason": "It’s possible in some English, but the safe form is **“me to practise”**."
+     },
+     {
+      "text": "She wants me to practise daily.",
+      "reason": "**The person, and then “to”**."
+     },
+     {
+      "text": "She wants that I practise daily.",
+      "reason": "“Want” doesn’t take **“that”**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "मी तिला भेटल्याचं मला आठवतंय.",
+    "quoteMr": true,
+    "parts": [
+     "meeting",
+     "I",
+     "remember",
+     "her"
+    ],
+    "accepted": [
+     "I remember meeting her."
+    ],
+    "reason": "You’re looking **back**: “meeting”."
+   }
+  ]
+ }
+}

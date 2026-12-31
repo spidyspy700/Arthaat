@@ -1,0 +1,52 @@
+kind test
+title Test: describing and comparing | चाचणी: वर्णन आणि तुलना
+scene bookshop
+lead Isha wants one good novel for a long train journey. The bookseller has read everything, and he has opinions. Can you help them talk?
+screen Six questions: which book? | Say each one aloud first, and then write it. The reason comes after your answer.
+s मला इतिहासात रस आहे, पण जाड पुस्तकं वाचून मी थकते. | I'm interested in history, but [thick/big/long/fat] books make me tired. // I'm interested in history, but I get tired reading [thick/big/long/fat] books. // I'm interested in history, but I get tired of reading [thick/big/long/fat] books. // I am interested in history, but [thick/big/long/fat] books make me tired. // I'm interested in history, but reading [thick/big/long/fat] books makes me tired. // I'm interested in history, but [thick/big/long/fat] books tire me. | She **has the feelings**: "interested" and "tired".
+no I'm interesting in history, but thick books make me tiring.
+@ 5-1 feel
+f This writer writes very good, and the ending is surprising. | This writer writes very well, and the ending is surprising. | Writing is an action: **"well"**.
+@ 5-1 manner
+s हे पुस्तक त्या पुस्तकापेक्षा फारच हलकं आहे. | This book is [much/far/a lot] lighter than that one. // This book is [much/far/a lot] lighter than that book. // This one is [much/far/a lot] lighter than that one. | हलकं becomes "lighter", and फारच is **"much"** or "far".
+no This book is very lighter than that one. | This book is more lighter than that one.
+@ 5-2 than
+c The bookseller is proud of his long novels. What does he say?
+* The longer the book, the better the journey. | **"The" in both halves**, and a comparing word after each.
+- Longer the book, better the journey. | Both halves need **"the"**.
+- The more long the book, the more good the journey. | It's **"longer"** and "better".
+@ 5-2 the
+s तिने वर न बघता शेवटचं पान उलटलं. | She turned [over/] the last page without looking up. // Without looking up, she turned [over/] the last page. // She turned the last page over without looking up. | वर न बघता is **"without looking up"**.
+no She turned the last page without look up.
+@ 5-1 words
+s प्रवास अख्खा दिवस चालला. | The journey lasted [a/the] whole day. // The journey lasted all day. // The journey took [a/the] whole day. // The trip lasted [a/the] whole day. // The trip lasted all day. // The journey went on all day. | चालला about time is **"lasted"**, and अख्खा दिवस is "a whole day" or "all day".
+no The journey walked whole day. | The journey lasted whole day.
+@ 5-2 words
+write Recommend one of two | lens | "Which one should I take?" A good answer is honest about both, and still chooses. | A friend is choosing between two courses, two phones or two cities. Write to them in 60 to 80 words: compare the two, recommend one, and say why.
+y Hi Isha,
+y I've lived in both cities, so here's my honest opinion. Pune is much cheaper than Bengaluru, and the traffic is slightly less frightening. Bengaluru has more jobs, but the rents are higher, and it takes longer to get anywhere.
+y If I were you, I'd choose Pune for the course and look at Bengaluru later. The sooner you book a room, the better, because the good ones go quickly.
+y Omkar
+n आधी तुमचा अनुभव, एका वाक्यात. | First, your experience, in one sentence.
+n दोन्हींची तुलना: एक चांगली गोष्ट, एक अडचण. | Compare the two: something good, and something difficult.
+n मग स्पष्ट निवड. | Then make a clear choice.
+n शेवटी एक सल्ला: the ..., the ... | End with one piece of advice: "the..., the...".
+h You've compared the same kind of thing on both sides.
+h "More" and "-er" never stand together.
+h You've used "much", "far" or "slightly" before a comparing word.
+h Your friend knows which one you'd choose, and why.
+way सिनेमा कंटाळवाणा होता. | The film was boring. | A friend made the film, and asks what you thought. Which line fits? | polished
+wp Some scenes were lovely, though it felt a little long to me. | the person who made it is listening
+ww It was a two-hour film, but it lasted much longer than that. | you're walking out with your friends
+wy पहिल्या वाक्यात **आधी चांगलं**, मग "to me", म्हणजे हे फक्त माझं मत. दुसऱ्यात दोन तासांचा सिनेमा **दोन तासांपेक्षा जास्त चालला**: घड्याळात नाही, मनात!
+way तो खूप सावकाश गाडी चालवतो. | He drives very slowly. | You're all late because of your best friend's driving, and he's laughing too. Which line fits? | witty
+wp He's a very careful driver. | his mother is asking about him
+ww He drives so slowly that the parking tickets reach us first. | he's your friend, and he can laugh at himself
+wy **"careful driver"** मध्ये तीच गोष्ट आहे, पण चांगल्या बाजूने. दुसऱ्यात "so slowly that" ने **अशक्य चित्र** उभं केलं: गाडी पोहोचायच्या आधीच दंडाची पावती!
+way हे त्यापेक्षा चांगलं आहे. | This is better than that. | A customer can't choose between two bags, and asks for your opinion. Which line fits? | polished
+wp They're both good, but this one will last longer. | someone trusts your advice
+ww This one's better. That one's just more expensive about it. | you're shopping with a friend
+wy नुसतं "better" पुरत नाही. **"will last longer"** म्हणजे कारण दिलं, म्हणून सल्ला पटतो. विनोदात महाग बॅग जणू **महागपणा मिरवतेय**.
+own आमचं घर लहान आहे. | Our flat is small. | Our flat isn't very big, but it's easy to keep clean. | Our flat is so small that we take turns to be bored. | Yours can be different and just as good. The polished line finds one good thing in a small one. | To make people laugh, make a true thing a little bigger than it is. | खरी गोष्ट थोडी फुगवून सांगा. विनोद तिथेच असतो.
+later q1 q3 q6
+ready You can describe, compare and recommend. You're ready for chapter 6: prepositions and verb patterns.

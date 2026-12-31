@@ -1,0 +1,130 @@
+title In, on, at | वेळ आणि जागा
+scene office
+lead Marathi adds one small ending: सोमवारी, नऊ वाजता, गेटवर. English chooses between three small words. There's one simple picture behind all of them, and it works for time and for place.
+hook माझा वाढदिवस जूनमध्ये असतो. | *My birthday is in June. | My birthday is on June.
+hookloom माझा वाढदिवस;जूनमध्ये;असतो > My birthday;is;in June > 0-0 1-2! 2-1 ^2
+hookwhy जून म्हणजे **तीस दिवसांचा मोठा डबा**, आणि वाढदिवस त्याच्या आत आहे. म्हणून "in". **"On" एका दिवसासाठी** असतो: on 12 June.
+
+= time | An exact time: "at". A day: "on". Longer: "in". | नेमकी वेळ, दिवस, महिना | at nine on Monday | ticket | From exact to wide
+m इंटरव्ह्यू सोमवारी नऊ वाजता आहे. | The interview is at nine on Monday. | Marathi says the day first. English usually goes **from small to big**: the hour, and then the day.
+l इंटरव्ह्यू;सोमवारी;नऊ वाजता;आहे > The interview;is;at nine;on Monday > 0-0 1-3! 2-2 3-1 ^3
+u वेळ हा नकाशा समजा. नेमका बिंदू म्हणजे **"at"**: at nine, एक दिवस म्हणजे **"on"**: on Monday. आणि त्याहून मोठं काहीही म्हणजे **"in"**: in June, in 2027, in the morning.
+v Think of a map that you can zoom. A point is **"at"**, a day is **"on"**, and anything longer is **"in"**. Two small surprises: it's "in the morning", but "at night", and if you name the day, it's "on Monday morning".
+also No small word is needed before "next", "last", "this" and "every": I'll see you **next Monday**. | "next", "last", "this", "every" यांच्या आधी काहीच नको: **next Monday**.
+k At nine, on Monday, in June. | at nine, on Monday, in June: बिंदू, दिवस, महिना.
+g The interview is at nine on Monday, so I'll get there on Sunday evening. | so I'll get there on Sunday evening | "Evening" alone takes "in". **With its day, it takes "on"**. | इंटरव्ह्यू सोमवारी नऊ वाजता आहे, म्हणून मी रविवारी संध्याकाळीच पोहोचेन.
+g The interview is at nine on Monday, so I'll get there on Sunday evening because the trains are full in the morning. | because the trains are full in the morning | "Morning" alone, with no day: **"in the morning"**. | इंटरव्ह्यू सोमवारी नऊ वाजता आहे, म्हणून मी रविवारी संध्याकाळीच पोहोचेन, कारण सकाळी ट्रेन भरलेल्या असतात.
+x The exam starts on 10 o'clock. | The exam starts at 10 o'clock. | It's **an exact point**: "at". | परीक्षा दहा वाजता सुरू होते.
+x She was born in 5 May. | She was born on 5 May. | It's **a day**: "on". Without the day, it's "in May". | तिचा जन्म ५ मेला झाला.
+X Let's meet on next Friday. | Let's meet next Friday. | "Next" does the work alone, so **drop the "on"**. | पुढच्या शुक्रवारी भेटू या.
+c Your cousin's train comes on Tuesday, very early. What do you tell your father?
+* It arrives on Tuesday morning. | You've **named the day**, so it's "on".
+- It arrives in Tuesday morning. | "In the morning" is right, but **the day changes it to "on"**.
+- It arrives at Tuesday morning. | "At" needs **an exact time**.
+a दुकान रात्री दहा वाजता बंद होतं. | The shop ; closes ; at ten ; at night. | A point: "at ten". And "night" **also takes "at"**.
+f We moved here at 2019, in a very hot day. | We moved here in 2019, on a very hot day. | A year is long: "in". **A day is "on"**, hot or cold.
+s मीटिंग बुधवारी दुपारी तीन वाजता आहे. | The meeting is at [three/3/3 pm/3 p.m./three o'clock/3 o'clock] on Wednesday [afternoon/]. // The meeting is on Wednesday [afternoon/] at [three/3/3 pm/3 p.m./three o'clock/3 o'clock]. // The meeting is on Wednesday at [three/3] in the afternoon. // The meeting is at [three/3] in the afternoon on Wednesday. | **At** the hour, **on** the day.
+no The meeting is on three at Wednesday. | The meeting is in Wednesday afternoon at three.
+
+= place | At the gate, on the wall, in the box | गेटवर, भिंतीवर, डब्यात | at the gate | flag | A point, a surface, a space
+m मी गेटवर थांबलोय. | I'm waiting at the gate. | गेटवर, but you aren't **on top of the gate**! It's a meeting point, so "at".
+l मी;गेटवर;थांबलोय > I'm;waiting;at the gate > 0-0 1-2! 2-1 ^2
+u "-वर" नेहमी "on" नसतो. भिंतीवर, टेबलावर: **पृष्ठभाग, म्हणून "on"**. पण गेटवर, स्टेशनवर, स्टॉपवर: **ठिकाण, म्हणून "at"**, आणि आत असेल, तर "in": in the box, in Pune.
+v On the same map, **"at"** is a point where you meet: at the door, at the station. **"On"** is a surface or a line: on the wall, on the second floor, on MG Road. **"In"** has something around it: in the kitchen, in Pune.
+k A meeting point: at. A surface: on. Inside: in. | ठिकाण: at. पृष्ठभाग: on. आत: in.
+g I'm waiting at the gate of a tall building on Station Road. | of a tall building on Station Road | A road is **a line on the map**: "on Station Road". | मी स्टेशन रोडवरच्या एका उंच इमारतीच्या गेटवर थांबलोय.
+g I'm waiting at the gate of a tall building on Station Road, and your papers are in my bag. | and your papers are in my bag | They're **inside**: "in". Three words, three pictures. | मी स्टेशन रोडवरच्या एका उंच इमारतीच्या गेटवर थांबलोय, आणि तुझी कागदपत्रं माझ्या बॅगेत आहेत.
+x She's on the bus stop. | She's at the bus stop. | "On" would put her **on the roof** of the stop. | ती बस स्टॉपवर आहे.
+x There's a mistake at page nine. | There's a mistake on page nine. | A page is **a surface**: "on". | नवव्या पानावर एक चूक आहे.
+X I'm in the train. I'll call you later. | I'm on the train. I'll call you later. | You're inside, but for a bus, a train or a plane, English says **"on"**. A car or a rickshaw is "in". | मी ट्रेनमध्ये आहे. नंतर फोन करतो.
+c Your friend can't find you at the airport. Where are you?
+* I'm at the coffee shop. | It's **a meeting point**. Your friend can find it.
+- I'm on the coffee shop. | This puts you **on its roof**.
+- I'm to the coffee shop. | "To" is for **going** somewhere, not for being there.
+a तुझा चष्मा फ्रीजवर आहे. | Your glasses ; are ; on ; top of ; the fridge. | It's **a surface**. "On the fridge" could mean its door, so "on top of" helps.
+f We live on Nashik, in the second floor. | We live in Nashik, on the second floor. | A city has **space around you**: "in". A floor is a surface: "on".
+s ती स्टेशनवर आहे. तिची बॅग टॅक्सीत राहिली. | She's at the station. [Her bag/She left her bag/Her bag was left] in the [taxi/cab]. // She's at the station. [Her bag stayed/Her bag is still/She's left her bag] in the [taxi/cab]. // She is at the station. [Her bag/She left her bag/Her bag was left] in the [taxi/cab]. | A station is **a point**: "at". A taxi is small, and you sit "in" it.
+no She's on the station. She left her bag on the taxi.
+
++ read | Nine, nine and nine | clip | Nikhil has an interview, and he has written everything down.
+p The interview was at nine, on the ninth, on the ninth floor. "Nobody could forget that," said Nikhil.
+p He slept at a friend's house on Sunday night. On Monday morning, he put on his best shirt, and at half past eight he was in a taxi. At ten to nine, he was standing at a tall glass door on Station Road. He took the lift to the ninth floor, and he was early.
+p There was a woman at the desk and a fish tank in the corner. "I'm here for nine o'clock," said Nikhil.
+p "Please sit down," she said kindly. "Are you nervous?"
+p "A little," he admitted.
+p "Everyone is. It doesn't hurt."
+p Nikhil thought that this was a strange thing to say. Then he noticed the poster on the wall. It was a picture of a very large tooth.
+p He was at the right time, on the right day, on the right floor, in the wrong building.
+p A man in a white coat came out and looked at his watch. "Nine o'clock exactly!" he said. "My patients are always late. Tell me, are you looking for a job?"
+gl he admitted | त्याने कबूल केलं
+gl It doesn't hurt | दुखत नाही
+gl the poster on the wall | भिंतीवरचं पोस्टर
+gl A man in a white coat | पांढरा कोट घातलेला माणूस
+c What was wrong?
+* the building | The time, the day and the floor were **all right**.
+- the floor | It **was** the ninth floor.
+- the time | He was even **early**.
+c Why does the woman say, "It doesn't hurt"?
+* She thinks that he's a patient. | It's a dentist's, and people are nervous **about their teeth**.
+- She has had an interview there. | She's talking about **something else**.
+- She knows that he's lost. | If she did, she'd **tell him**.
+c Why is the dentist's question a surprise?
+* Nikhil gets an interview after all. | He came for one, and he gets one, **in the wrong place**.
+- The dentist knows Nikhil's father. | The story **doesn't say** that.
+- Nikhil wants to become a dentist. | He's only there **by mistake**.
+j निखिलने वेळ, तारीख, मजला सगळं पाठ केलं, **फक्त इमारत चुकली**. पोहोचला दाताच्या डॉक्टरकडे! पण डॉक्टरांना **वेळेवर येणारा माणूस** हवाच होता. चुकीच्या जागीच खरी नोकरी विचारली गेली.
+
++ words
+w put on a shirt | शर्ट घालणं | घालणं is "put on" for the moment you do it, and "wear" for the whole day. | put on his best shirt | Put on a sweater. It's cold.
+w at ten to nine | नऊला दहा कमी असताना | नऊला दहा कमी becomes "ten to nine". After the hour, it's "ten past nine". | At ten to nine | The bus leaves at ten to six.
+w be early | लवकर येणं | लवकर has two words: "early" is before the time, and "soon" is after a short time. | he was early | You're early! Come in.
+w in the corner | कोपऱ्यात | A corner of a room is "in". A corner of a street is "on" or "at". | in the corner | Put the chair in the corner.
+w a strange thing to say | विचित्र बोलणं | बोलणं here becomes "a thing to say": a kind thing to say, a silly thing to say. | a strange thing to say | What a lovely thing to say!
+w look at your watch | घड्याळात बघणं | A watch is on your wrist, and a clock is on the wall. | looked at his watch | He looked at his watch twice.
+w here for | -साठी आलोय | आलोय isn't needed in English: "I'm here for the interview." | here for nine o'clock | I'm here for the keys.
+w a picture of | -चं चित्र | -चं is "of" here, not "'s": a picture of my dog shows the dog. My dog's picture might belong to him! | a picture of a very large tooth | I have a picture of the whole class.
+c You need a reply before the end of the day. What do you ask for?
+* Could you reply soon? | लवकर, after **a short time**, is "soon".
+- Could you reply early? | "Early" is **before the usual time**.
+- Could you reply quick? | An action takes **"quickly"**, as in lesson 22.
+s मी कोटासाठी आलोय. | I'm here for [the coat/my coat]. // I am here for [the coat/my coat]. // I've come for [the coat/my coat]. // I have come for [the coat/my coat]. // I've come to [get/collect/pick up] [the coat/my coat]. | -साठी आलोय is **"I'm here for"**.
+no I'm come for the coat. | I come here for the coat.
+f He is wearing his shoes now. Wait a minute. | He is putting on his shoes now. Wait a minute. // He's putting on his shoes now. Wait a minute. // He is putting his shoes on now. Wait a minute. // He's putting his shoes on now. Wait a minute. | At this moment, he's **"putting on"** his shoes. After that, he'll be wearing them.
+
++ write | Where and when | clip | One clear message saves ten phone calls. Say when, say where, and nobody gets lost.
+t College | Invite friends to something in three short sentences. Give the time, the day, the place, and one detail that helps them find you.
+y We're meeting at seven on Saturday, at the main gate.
+y The food stalls are on College Road, behind the library.
+y I'll be in a yellow raincoat, so you can't miss me.
+t Work | Tell a visitor about a meeting in three short sentences. Give the time, the day, the place, and one detail that helps them find you.
+y The meeting is at eleven on Thursday, in our new office.
+y It's on the fourth floor of the building next to the bank.
+y I'll wait for you at the reception desk.
+n नेमकी वेळ: at. दिवस: on. | The exact time with "at", and the day with "on".
+n ठिकाण: at. मजला, रस्ता: on. आत: in. | The meeting point with "at", the floor or the road with "on", and the inside with "in".
+h The hour has "at", and the day has "on".
+h There's nothing before "next", "this" or "every".
+h A stranger could find you with these three lines.
+
++ test
+f I'll call you on evening. | I'll call you in the evening. // I'll call you this evening. // I will call you in the evening. | A part of the day, with no day named: **"in the evening"**.
+c You're writing about a photo in a frame. Where is it?
+* It's on the wall. | A wall is **a surface**.
+- It's in the wall. | This puts it **inside the bricks**.
+- It's at the wall. | "At" is for **a meeting point**.
+s आम्ही शनिवारी संध्याकाळी स्टेशनवर भेटतोय. | We're meeting at the station on Saturday evening. // We are meeting at the station on Saturday evening. // On Saturday evening, we're meeting at the station. // We're meeting on Saturday evening at the station. | The day is named: **"on Saturday evening"**. And the station is a point: "at".
+no We're meeting on the station in Saturday evening.
+f This route is more shorter than the old one. | This route is shorter than the old one. // This route is much shorter than the old one. | From lesson 23: **"more" and "-er"** never stand together.
+a ती हळू आणि स्पष्ट बोलली. | She ; spoke ; slowly ; and ; clearly. | From lesson 22: speaking is **an action**, so both take "-ly". | She spoke clearly and slowly.
++ revision
+r time | Fill in the small words: nine, Monday, June. Why are they different? | At nine, on Monday, in June: a point, a day and a longer time. | बिंदू: at. दिवस: on. मोठी वेळ: in.
+r place | When does -वर become "on", and when does it become "at"? | "On" for a surface: on the wall. "At" for a meeting point: at the gate. | पृष्ठभाग: on. ठिकाण: at.
+r words | Which word partners say कोपऱ्यात, शर्ट घालणं and लवकर येणं? Use each in a sentence of your own. | In the corner, put on and be early. For example: "I put on my new shirt, I was early, and there was nobody there. So I sat in the corner." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f We went there on last Sunday. | We went there last Sunday. | "Last" needs **no "on"**.
+s मी बसमध्ये आहे. पाच मिनिटांत पोहोचतो. | I'm on the bus. I'll [be there/reach/arrive/get there] in [five/5] minutes. // I am on the bus. I'll [be there/reach/arrive/get there] in [five/5] minutes. // I'm on the bus. I will be there in [five/5] minutes. // I'm on a bus. I'll be there in [five/5] minutes. | A bus is **"on"**. And पाच मिनिटांत is "in five minutes".
+no I'm in bus. I'll reach at five minutes.
+c A friend asks when your college was built. What do you say?
+* It was built in 1948. | A year is **long**: "in".
+- It was built on 1948. | "On" is for **a day**.
+- It was built at 1948. | "At" is for **a point**, such as nine o'clock.
+a चाव्या दाराजवळच्या टेबलावर आहेत. | The keys ; are ; on ; the table ; near ; the door. | A table is **a surface**: "on".

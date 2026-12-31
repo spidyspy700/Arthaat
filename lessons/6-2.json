@@ -1,0 +1,874 @@
+{
+ "id": "6-2",
+ "chapter": 6,
+ "title": "With a small word, or without",
+ "titleMr": "-वर, -ची, -ला: सोबत काय येतं?",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "budget",
+  "lead": "बजेटवर चर्चा, मीराची वाट, हवामानावर अवलंबून: every Marathi action brings its own ending. English actions bring their own small words too, and some very common ones bring nothing at all.",
+  "hook": {
+   "mr": "मी तिला लग्नाबद्दल विचारलं.",
+   "options": [
+    "I asked her about the wedding.",
+    "I asked to her about the wedding."
+   ],
+   "correct": 0,
+   "loom": {
+    "mr": [
+     "मी",
+     "तिला",
+     "लग्नाबद्दल",
+     "विचारलं"
+    ],
+    "en": [
+     "I",
+     "asked",
+     "her",
+     "about the wedding"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2,
+      "key"
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "pick": 2
+   },
+   "why": "“तिला” मधला “-ला” आपल्याला “to” लावायला लावतो. पण **“ask” ला “to” लागत नाही**: ask her, ask me. “-ला” मराठीत लागतो, इंग्रजीत नेहमी नाही."
+  },
+  "can": [
+   {
+    "idea": "none",
+    "mark": "discussed the budget",
+    "en": "Discuss it, enter it, call them: nothing in between",
+    "mr": "discuss, enter, call: मध्ये काहीच नको"
+   },
+   {
+    "idea": "pair",
+    "mark": "waiting for",
+    "en": "Wait for, listen to, depend on: learn the pair",
+    "mr": "जोडीनेच शिका"
+   }
+  ],
+  "build": {
+   "en": "We’re waiting for Meera because she’s good at numbers, and the whole plan depends on hers.",
+   "mr": "आम्ही मीराची वाट बघतोय, कारण ती आकड्यांत हुशार आहे, आणि सगळा प्लॅन तिच्या आकड्यांवर अवलंबून आहे."
+  }
+ },
+ "ideas": [
+  {
+   "id": "none",
+   "menu": "Nothing in between",
+   "title": "Discuss it, enter it, call them: nothing in between",
+   "titleMr": "discuss, enter, call: मध्ये काहीच नको",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "She entered into the room.",
+     "right": "She entered the room.",
+     "why": "“Enter” **already means** “go into”.",
+     "mr": "ती खोलीत आली."
+    },
+    {
+     "wrong": "He married with his classmate.",
+     "right": "He married his classmate.",
+     "why": "-शी लग्न leads us to “with”. But it’s **“marry someone”**, or “get married to someone”.",
+     "mr": "त्याने वर्गमैत्रिणीशी लग्न केलं."
+    },
+    {
+     "wrong": "Let’s discuss about the plan tomorrow.",
+     "right": "Let’s discuss the plan tomorrow.",
+     "why": "You’ll hear this in every office. It’s **“discuss the plan”**, or “talk about the plan”.",
+     "mr": "उद्या प्लॅनवर चर्चा करू.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We discussed the budget.",
+     "mr": "आम्ही बजेटवर चर्चा केली."
+    },
+    {
+     "en": "We discussed the budget for two hours.",
+     "add": "for two hours",
+     "note": "The **length of time** comes last, with “for”.",
+     "mr": "आम्ही बजेटवर दोन तास चर्चा केली."
+    },
+    {
+     "en": "We discussed the budget for two hours, but we didn’t reach a decision.",
+     "add": "but we didn’t reach a decision",
+     "note": "निर्णयापर्यंत पोहोचणं is **“reach a decision”**, with nothing in between.",
+     "mr": "आम्ही बजेटवर दोन तास चर्चा केली, पण निर्णय झाला नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "You’ve just got home from a long journey. What do you message your parents?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I’ve reached at home safely.",
+       "reason": "It’s “arrive at”, but **“reach”** alone."
+      },
+      {
+       "text": "I’ve reached to home safely.",
+       "reason": "“Reach” already has **“to” inside it**."
+      },
+      {
+       "text": "I’ve reached home safely.",
+       "reason": "“Reach” goes **straight to the place**."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "त्याने माझ्या प्रश्नाचं उत्तर दिलं नाही.",
+     "quoteMr": true,
+     "parts": [
+      "question",
+      "he",
+      "answer",
+      "my",
+      "didn’t"
+     ],
+     "accepted": [
+      "He didn’t answer my question."
+     ],
+     "reason": "“Answer” goes **straight to the question**. It needs no “to”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I called to the office, but nobody answered to my call.",
+     "accepted": [
+      "I called the office, but nobody answered my call.",
+      "I called the office, but nobody answered.",
+      "I called the office, but no one answered my call."
+     ],
+     "reason": "Both go **straight to the thing**: “called the office”, “answered my call”."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आपण या विषयावर सोमवारी चर्चा करू.",
+     "quoteMr": true,
+     "accepted": [
+      "We’ll discuss this on Monday.",
+      "We’ll discuss this topic on Monday.",
+      "We’ll discuss this subject on Monday.",
+      "We’ll discuss this matter on Monday.",
+      "We’ll discuss this issue on Monday.",
+      "We’ll discuss it on Monday.",
+      "Let’s discuss this on Monday.",
+      "Let’s discuss this topic on Monday.",
+      "Let’s discuss this subject on Monday.",
+      "Let’s discuss this matter on Monday.",
+      "Let’s discuss this issue on Monday.",
+      "Let’s discuss it on Monday.",
+      "We can discuss this on Monday.",
+      "We can discuss this topic on Monday.",
+      "We can discuss this subject on Monday.",
+      "We can discuss this matter on Monday.",
+      "We can discuss this issue on Monday.",
+      "We can discuss it on Monday.",
+      "We will discuss this on Monday.",
+      "We will discuss this topic on Monday.",
+      "We will discuss this subject on Monday.",
+      "We will discuss this matter on Monday.",
+      "We will discuss this issue on Monday.",
+      "We will discuss it on Monday.",
+      "On Monday, we’ll discuss this.",
+      "On Monday, we’ll discuss this topic.",
+      "On Monday, we’ll discuss this subject.",
+      "On Monday, we’ll discuss this matter.",
+      "On Monday, we’ll discuss this issue.",
+      "On Monday, we’ll discuss it.",
+      "On Monday, we can discuss this.",
+      "On Monday, we can discuss this topic.",
+      "On Monday, we can discuss this subject.",
+      "On Monday, we can discuss this matter.",
+      "On Monday, we can discuss this issue.",
+      "On Monday, we can discuss it.",
+      "On Monday, we will discuss this.",
+      "On Monday, we will discuss this topic.",
+      "On Monday, we will discuss this subject.",
+      "On Monday, we will discuss this matter.",
+      "On Monday, we will discuss this issue.",
+      "On Monday, we will discuss it.",
+      "We’ll talk about this on Monday.",
+      "We’ll talk about this topic on Monday.",
+      "We’ll talk about this subject on Monday.",
+      "We’ll talk about this matter on Monday.",
+      "We’ll talk about this issue on Monday.",
+      "We’ll talk about it on Monday.",
+      "Let’s talk about this on Monday.",
+      "Let’s talk about this topic on Monday.",
+      "Let’s talk about this subject on Monday.",
+      "Let’s talk about this matter on Monday.",
+      "Let’s talk about this issue on Monday.",
+      "Let’s talk about it on Monday.",
+      "We can talk about this on Monday.",
+      "We can talk about this topic on Monday.",
+      "We can talk about this subject on Monday.",
+      "We can talk about this matter on Monday.",
+      "We can talk about this issue on Monday.",
+      "We can talk about it on Monday.",
+      "We will talk about this on Monday.",
+      "We will talk about this topic on Monday.",
+      "We will talk about this subject on Monday.",
+      "We will talk about this matter on Monday.",
+      "We will talk about this issue on Monday.",
+      "We will talk about it on Monday."
+     ],
+     "reason": "“Discuss” takes **nothing**. “Talk” takes “about”."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही बजेटवर चर्चा केली.",
+    "en": "We discussed the budget.",
+    "notice": "“Discuss” already has -वर **inside it**, so nothing comes between."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "बजेटवर",
+      "चर्चा केली"
+     ],
+     "en": [
+      "We",
+      "discussed",
+      "the budget"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "मराठीत बजेटवर चर्चा, खोलीत प्रवेश, त्याला फोन, त्याच्याशी लग्न. इंग्रजीत ह्या चारही क्रियांना **काहीच लागत नाही**: discuss the plan, enter the room, call him, marry him.",
+    "en": "Some actions go straight to their thing: **discuss, enter, reach, call, ask, answer, marry, tell**. “Talk”, on the other hand, does need “about”, and “a discussion about the budget” needs it too, because that’s a thing and not an action."
+   },
+   "takeaway": [
+    "Discuss it, enter it, reach it, marry them. No small word.",
+    "discuss, enter, reach, call, marry: मध्ये काहीच नको."
+   ]
+  },
+  {
+   "id": "pair",
+   "menu": "Learn the pair",
+   "title": "Wait for, listen to, depend on: learn the pair",
+   "titleMr": "जोडीनेच शिका",
+   "art": "ticket",
+   "avoid": [
+    {
+     "wrong": "I’m listening music.",
+     "right": "I’m listening to music.",
+     "why": "“Listen” and **“to”** always come together.",
+     "mr": "मी गाणी ऐकतोय."
+    },
+    {
+     "wrong": "It depends of the weather.",
+     "right": "It depends on the weather.",
+     "why": "-वर really is **“on”** this time.",
+     "mr": "ते हवामानावर अवलंबून आहे."
+    },
+    {
+     "wrong": "I agree to you.",
+     "right": "I agree with you.",
+     "why": "You agree **with a person**, and “to” a plan: I agree to your terms.",
+     "mr": "मला तुमचं पटतं.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "We’re waiting for Meera.",
+     "mr": "आम्ही मीराची वाट बघतोय."
+    },
+    {
+     "en": "We’re waiting for Meera because she’s good at numbers.",
+     "add": "because she’s good at numbers",
+     "note": "आकड्यांत हुशार is **“good at numbers”**, never “good in”.",
+     "mr": "आम्ही मीराची वाट बघतोय, कारण ती आकड्यांत हुशार आहे."
+    },
+    {
+     "en": "We’re waiting for Meera because she’s good at numbers, and the whole plan depends on hers.",
+     "add": "and the whole plan depends on hers",
+     "note": "-वर अवलंबून is **“depend on”**. “Hers” is “her numbers”.",
+     "mr": "आम्ही मीराची वाट बघतोय, कारण ती आकड्यांत हुशार आहे, आणि सगळा प्लॅन तिच्या आकड्यांवर अवलंबून आहे."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your little cousin won’t go near the dog. What do you explain?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "She’s afraid from dogs.",
+       "reason": "From -ला or -पासून, people say “from”. It’s **“of”**."
+      },
+      {
+       "text": "She’s afraid with dogs.",
+       "reason": "“With” would mean that **the dogs are afraid too**."
+      },
+      {
+       "text": "She’s afraid of dogs.",
+       "reason": "कुत्र्यांना घाबरते is **“afraid of dogs”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तो स्वयंपाकात खूप छान आहे.",
+     "quoteMr": true,
+     "parts": [
+      "at",
+      "cooking",
+      "he’s",
+      "good",
+      "very"
+     ],
+     "accepted": [
+      "He’s very good at cooking."
+     ],
+     "reason": "It’s **“good at”**, and then the “-ing” form."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "She apologised me about the delay.",
+     "accepted": [
+      "She apologised to me for the delay.",
+      "She apologised for the delay.",
+      "She apologised to me about the delay."
+     ],
+     "reason": "You apologise **to a person, for a thing**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "ही गाडी कोणाची आहे? आम्ही तिच्या मालकाची वाट बघतोय.",
+     "quoteMr": true,
+     "accepted": [
+      "Whose car is this? We’re waiting for its owner.",
+      "Whose car is this? We’re waiting for the owner.",
+      "Who does this car belong to? We’re waiting for its owner.",
+      "Who does this car belong to? We’re waiting for the owner.",
+      "Whose is this car? We’re waiting for its owner.",
+      "Whose is this car? We’re waiting for the owner.",
+      "Whose car is this? We are waiting for its owner.",
+      "Whose car is this? We are waiting for the owner."
+     ],
+     "reason": "वाट बघणं is **“wait for”**."
+    }
+   ],
+   "model": {
+    "mr": "आम्ही मीराची वाट बघतोय.",
+    "en": "We’re waiting for Meera.",
+    "notice": "मीराची becomes **“for Meera”**. “Wait” and “for” always travel together."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "आम्ही",
+      "मीराची",
+      "वाट बघतोय"
+     ],
+     "en": [
+      "We’re",
+      "waiting",
+      "for Meera"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       "key"
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "pick": 2
+    },
+    "mr": "शब्दश: भाषांतर इथे चालत नाही: मीराची वाट म्हणजे wait for, गाणी ऐकणं म्हणजे listen to, हवामानावर अवलंबून म्हणजे depend on. कारण शोधू नका. **जोडीच लक्षात ठेवा**, जशी मराठीत आपोआप ठेवता.",
+    "en": "Learn the action and its small word **as one word**: wait for, listen to, look at, depend on, agree with, belong to, pay for, apologise for. Qualities have partners too: **good at, afraid of, famous for, married to**. If an action follows, it takes “-ing”."
+   },
+   "takeaway": [
+    "Wait for, listen to, depend on, good at.",
+    "wait for, listen to, depend on, good at: जोडी तोडू नका."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: discussing the colour",
+  "title": "Discussing the colour",
+  "art": "paper",
+  "lead": "The building needs paint, and eleven neighbours need to agree.",
+  "story": [
+   "The meeting began at seven. “Tonight, we’ll discuss the colour of the building,” said Mrs Patil, who was good at meetings.",
+   "Mr Joshi wanted white. Mr Shaikh was afraid of white, because of the crows. The young couple on the second floor asked for blue. Mr Joshi said that blue belonged to swimming pools.",
+   "They discussed yellow for forty minutes. They listened to a long story about a yellow building in Nagpur, and nobody could remember why. Somebody paid for more tea.",
+   "“It depends on the light,” said the painter, who was waiting for an answer and getting paid by the hour.",
+   "“I agree with him,” said everyone.",
+   "“About what?” asked Mrs Patil. Nobody was sure.",
+   "At ten, a small child in the corner said, “Can we go home?”",
+   "There was a silence. Then, for the first time that evening, all eleven of them agreed. They stood up, shook hands and thanked each other warmly.",
+   "The next day, there was a notice in the lift. “The meeting was a great success. We will discuss the colour on Sunday.”"
+  ],
+  "gloss": [
+   [
+    "because of the crows",
+    "कावळ्यांमुळे"
+   ],
+   [
+    "getting paid by the hour",
+    "तासाप्रमाणे पैसे मिळत होते"
+   ],
+   [
+    "shook hands",
+    "हात मिळवले"
+   ],
+   [
+    "a great success",
+    "मोठं यश"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What did all eleven agree on?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "going home",
+      "reason": "“Can we go home?” was the only thing that **everyone wanted**."
+     },
+     {
+      "text": "the colour",
+      "reason": "They’ll **discuss it again** on Sunday."
+     },
+     {
+      "text": "the painter",
+      "reason": "They agreed **with** him, but nobody knew about what."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "Why is the painter not in a hurry?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "He hasn’t chosen his brushes.",
+      "reason": "The story **doesn’t mention** them."
+     },
+     {
+      "text": "He agrees with Mr Joshi.",
+      "reason": "He only says that **it depends on the light**."
+     },
+     {
+      "text": "Longer talks earn him more.",
+      "reason": "He’s paid **“by the hour”**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why is the notice in the lift funny?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It calls the meeting a success.",
+      "reason": "They decided nothing, and the notice sounds **proud**."
+     },
+     {
+      "text": "It’s in the wrong lift.",
+      "reason": "The building has **one**."
+     },
+     {
+      "text": "It gives the wrong day.",
+      "reason": "The day is **fine**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "तीन तास चर्चा, आणि **एकमत फक्त घरी जाण्यावर**! तरीही लिफ्टमधली सूचना म्हणते, **“a great success”**. काहीच ठरलं नाही, हे ते सांगत नाहीत. ते फक्त म्हणतात, रविवारी परत चर्चा करू."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "ask for something",
+    "mr": "मागणं",
+    "pair": "मागणं is “ask for”, and विचारणं is just “ask”: ask for water, ask a question.",
+    "place": "the lesson",
+    "seen": "asked for blue",
+    "example": "She asked for the bill."
+   },
+   {
+    "en": "belong to",
+    "mr": "-चं असणं",
+    "pair": "माझं आहे can be “It’s mine” or “It belongs to me”. It has no “-ing”.",
+    "place": "the lesson",
+    "seen": "belonged to swimming pools",
+    "example": "This umbrella belongs to my aunt."
+   },
+   {
+    "en": "pay for something",
+    "mr": "-चे पैसे देणं",
+    "pair": "You pay a person or a bill, and you pay for a thing: pay the driver, pay for the taxi.",
+    "place": "the lesson",
+    "seen": "paid for more tea",
+    "example": "Who paid for lunch?"
+   },
+   {
+    "en": "shake hands",
+    "mr": "हात मिळवणं",
+    "pair": "मिळवणं is “join” elsewhere, but English shakes the hands.",
+    "place": "the lesson",
+    "seen": "shook hands",
+    "example": "They shook hands and sat down."
+   },
+   {
+    "en": "thank someone for something",
+    "mr": "-बद्दल आभार मानणं",
+    "pair": "“Thank” takes the person with no “to”, and then “for”.",
+    "place": "the lesson",
+    "seen": "thanked each other",
+    "example": "We thanked her for the food."
+   },
+   {
+    "en": "get paid",
+    "mr": "पैसे मिळणं, पगार होणं",
+    "pair": "पगार झाला is “I got paid”.",
+    "place": "the lesson",
+    "seen": "getting paid by the hour",
+    "example": "We get paid on the first."
+   },
+   {
+    "en": "because of",
+    "mr": "-मुळे",
+    "pair": "-मुळे with a thing is “because of”. With a whole sentence, it’s “because”.",
+    "place": "the lesson",
+    "seen": "because of the crows",
+    "example": "We’re late because of the rain."
+   },
+   {
+    "en": "a great success",
+    "mr": "मोठं यश",
+    "pair": "यशस्वी झाला is “was a success”, with “a”, for one event.",
+    "place": "the lesson",
+    "seen": "a great success",
+    "example": "The party was a great success."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "choose",
+    "ask": "You’re in a restaurant, and you want water. What do you do?",
+    "correct": 2,
+    "options": [
+     {
+      "text": "You ask to water.",
+      "reason": "“Ask to” is followed by **an action**: ask to leave."
+     },
+     {
+      "text": "You ask water.",
+      "reason": "You would be **asking the water a question**."
+     },
+     {
+      "text": "You ask for water.",
+      "reason": "मागणं is **“ask for”**."
+     }
+    ]
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Because of it was raining, the match stopped.",
+    "accepted": [
+     "Because it was raining, the match stopped.",
+     "Because of the rain, the match stopped.",
+     "The match stopped because it was raining.",
+     "The match stopped because of the rain."
+    ],
+    "reason": "Before a whole sentence, it’s **“because”** alone."
+   },
+   {
+    "id": "w3",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी टॅक्सीचे पैसे दिले.",
+    "quoteMr": true,
+    "accepted": [
+     "I paid for the taxi.",
+     "I paid for the cab.",
+     "I paid the taxi fare.",
+     "I paid the cab fare.",
+     "I paid the taxi driver.",
+     "I paid the cab driver."
+    ],
+    "reason": "You pay **“for”** a thing."
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "A short report",
+  "art": "paper",
+  "lead": "Someone missed a meeting or a family talk. Tell them what happened, in three sentences.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Report on a group talk or a class. Use at least one action that takes nothing, such as “discuss”, and two pairs, such as “wait for” or “agree with”.",
+    "model": [
+     "We discussed the topic for an hour, and Omkar asked for a simpler one.",
+     "Everyone agreed with him except Tanvi.",
+     "We’re waiting for our guide’s reply, because it all depends on her."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Report on a meeting or a talk at home. Use at least one action that takes nothing, such as “discuss”, and two pairs, such as “wait for” or “agree with”.",
+    "model": [
+     "We discussed the new timings, and we reached a decision in ten minutes.",
+     "Most people agreed with the idea.",
+     "We’re still waiting for the bank, and the date depends on them."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "discuss, reach, call: मध्ये काहीच नको.",
+    "“Discuss”, “reach” and “call” go straight to the thing."
+   ],
+   [
+    "जोड्या: wait for, agree with, depend on.",
+    "The pairs: “wait for”, “agree with”, “depend on”."
+   ]
+  ],
+  "checks": [
+   "There’s no “about” after “discuss”.",
+   "“Reach” has no “to” or “at”.",
+   "Each pair is complete: “listen to”, “wait for”, “depend on”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We reached at the airport at six.",
+   "accepted": [
+    "We reached the airport at six.",
+    "We arrived at the airport at six.",
+    "We got to the airport at six."
+   ],
+   "reason": "“Reach” goes **straight to the place**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Your brother has headphones on. What do you tell your mother?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "He’s listening at a podcast.",
+     "reason": "It’s “look at”, but **“listen to”**."
+    },
+    {
+     "text": "He’s listening a podcast.",
+     "reason": "“Listen” needs its partner, **“to”**."
+    },
+    {
+     "text": "He’s listening to a podcast.",
+     "reason": "“Listen” and **“to”** go together."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "सगळं तुझ्यावर अवलंबून आहे.",
+   "quoteMr": true,
+   "accepted": [
+    "Everything depends on you.",
+    "It all depends on you.",
+    "It depends entirely on you."
+   ],
+   "reason": "-वर अवलंबून is **“depend on”**, and “everything” is one, so “depends”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "My birthday is in 14 August.",
+   "accepted": [
+    "My birthday is on 14 August.",
+    "My birthday is on August 14.",
+    "My birthday is in August."
+   ],
+   "reason": "From lesson 25: **a day is “on”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "हा रस्ता त्यापेक्षा खूपच लांब आहे.",
+   "quoteMr": true,
+   "parts": [
+    "longer",
+    "is",
+    "this road",
+    "much",
+    "that one",
+    "than"
+   ],
+   "accepted": [
+    "This road is much longer than that one."
+   ],
+   "reason": "From lesson 23: a big difference is **“much”**, never “very”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "none",
+    "ask": "Name four actions that take no small word in English, though Marathi has an ending.",
+    "answer": "Discuss, enter, reach and marry. For example: We discussed the budget.",
+    "mr": "मध्ये काहीच नको."
+   },
+   {
+    "id": "r2",
+    "idea": "pair",
+    "ask": "What are the partners of wait, listen, depend and good?",
+    "answer": "Wait for, listen to, depend on, good at.",
+    "mr": "जोडी तोडू नका."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say मागणं, -मुळे and हात मिळवणं? Use each in a sentence of your own.",
+    "answer": "Ask for, because of and shake hands. For example: “They argued because of a chair. Then someone asked for tea, and they shook hands.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He is good in chess, but he’s afraid from losing.",
+    "accepted": [
+     "He is good at chess, but he’s afraid of losing.",
+     "He’s good at chess, but he’s afraid of losing."
+    ],
+    "reason": "**“Good at”** and **“afraid of”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तिने मला माझ्या भावाबद्दल विचारलं.",
+    "quoteMr": true,
+    "accepted": [
+     "She asked me about my brother."
+    ],
+    "reason": "“Ask” takes the person with **no “to”**, and -बद्दल is “about”."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "You want to say sorry for being late. What do you write?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "I apologise for the delay.",
+      "reason": "You apologise **“for”** a thing."
+     },
+     {
+      "text": "I apologise the delay.",
+      "reason": "“Apologise” needs its partner, **“for”**."
+     },
+     {
+      "text": "I apologise of the delay.",
+      "reason": "The partner is **“for”**, not “of”."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तुला तिचं पटतं का?",
+    "quoteMr": true,
+    "parts": [
+     "with",
+     "her",
+     "you",
+     "agree",
+     "do"
+    ],
+    "accepted": [
+     "Do you agree with her?"
+    ],
+    "reason": "You agree **“with”** a person."
+   }
+  ]
+ }
+}
