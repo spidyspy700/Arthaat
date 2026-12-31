@@ -101,6 +101,8 @@ About 30 minutes, the length the user approved.
 10. **Show respect.** A slip is shown as "Marathi says it this way, English says it that way", never as a mistake that "people like you" make.
 11. **Clear on its own.** Before a line goes on a page, read it alone, as someone who sees only that line. Do the Marathi and the English say the
     same thing? Is an idiom explained beside it? Is every "it" and "this" obvious? If not, rewrite it *(user, 2026-12-31, about "You're telling me!")*.
+12. **No giveaway answers.** In a "choose" question, every wrong answer is a mistake people really make, and the right one is no longer than the others
+    (a test checks the length). Method: `teach` and `hinge-question-designer`. If a page feels hard to follow, use `cognitive-load-analyser`.
 
 ## 7. Every grammar lesson
 

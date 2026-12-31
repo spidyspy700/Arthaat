@@ -855,15 +855,15 @@
         "correct": 0,
         "options": [
           {
-            "text": "What he booked, and who he sent it to.",
+            "text": "What he sent, and to whom.",
             "reason": "“Booked and sent” has two actions, and no thing or person after them."
           },
           {
-            "text": "That he had booked something.",
+            "text": "That he had already booked something.",
             "reason": "He did say that: “booked”."
           },
           {
-            "text": "When Meera’s interview was.",
+            "text": "When Meera’s interview was going to be.",
             "reason": "Meera already knew that."
           }
         ]
@@ -883,7 +883,7 @@
             "reason": "He had booked it and sent it. He didn’t notice which Meera got it."
           },
           {
-            "text": "He had an interview, too.",
+            "text": "He had an interview on Monday, too.",
             "reason": "Only Meera had an interview."
           }
         ]
@@ -903,7 +903,7 @@
             "reason": "Nothing in the story says so."
           },
           {
-            "text": "She thinks that the ticket was a present, but we know it was a mistake.",
+            "text": "She thinks he planned it, but it was a mistake.",
             "reason": "We know something that she doesn’t. That’s where the joke is."
           }
         ]

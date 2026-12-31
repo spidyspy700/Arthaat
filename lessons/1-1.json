@@ -748,7 +748,7 @@
         "correct": 1,
         "options": [
           {
-            "text": "They lost by ninety runs.",
+            "text": "They lost the match by ninety runs.",
             "reason": "That happened earlier, in the match. The part between the commas is extra information."
           },
           {

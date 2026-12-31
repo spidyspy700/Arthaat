@@ -103,6 +103,11 @@ for (const [file, lesson] of lessons) {
     assert.ok(lesson.revision.recall.some((r) => r.idea === 'words'));
   });
 
+  test(`${file}: the right answer never stands out by being longer`, () => {
+    const all = [...lesson.test, ...lesson.ideas.flatMap((i) => i.try), ...lesson.read.ask, ...lesson.words.ask, ...lesson.revision.fresh].filter((q) => q.type === 'choose');
+    const words = (o) => o.text.split(/\s+/).length;
+    for (const q of all) assert.ok(words(q.options[q.correct]) <= Math.max(...q.options.filter((_, i) => i !== q.correct).map(words)) + 1 || words(q.options[q.correct]) <= 3, q.id);
+  });
   // Voices are recorded once all the chapters are written, so a lesson may have none. It may not have only some.
   const home = new URL(`../audio/${lesson.id}/`, import.meta.url);
   test(`${file}: every Listen button has a recording`, { skip: !existsSync(new URL('index.json', home)) && 'not recorded yet' }, () => {
