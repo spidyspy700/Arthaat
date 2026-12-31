@@ -94,7 +94,7 @@ for (const [file, lesson] of lessons) {
   test(`${file}: every step has one model sentence, threads that show the same sentence, and a takeaway`, () => {
     const letters = (text) => text.toLowerCase().replace(/[^\p{L}\p{M}\s]/gu, '').split(/\s+/);
     for (const { id, titleMr, model, understand, takeaway } of lesson.ideas) {
-      assert.ok(titleMr && model.mr && model.notice, id);
+      assert.ok(titleMr && model.mr && (model.notice || lesson.compareFirst), id);
       assert.equal(takeaway?.filter(Boolean).length, 2, id);
       for (const word of understand.loom.en.flatMap(letters)) assert.ok(letters(model.en).includes(word), `${id}: ${word}`);
       for (const word of understand.loom.mr.flatMap(letters)) assert.ok(letters(model.mr).includes(word), `${id}: ${word}`);

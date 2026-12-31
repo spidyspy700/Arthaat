@@ -1,31 +1,34 @@
 {
   "id": "1-1",
   "chapter": 1,
+  "compareFirst": true,
   "title": "Word order",
   "titleMr": "शब्दांचा क्रम",
   "goal": {
     "menu": "What you’ll learn",
     "scene": "queue",
-    "lead": "At the bus stop, a friend asks about the café you just left. Say what you liked. Can you keep the action and the thing together?",
+    "lead": "At the bus stop, a friend is looking for Meera. You saw her here yesterday. How would you say it?",
     "hook": {
-      "mr": "मला ही जागा खूप आवडली.",
+      "mr": "मी काल इथे मीराला पाहिलं.",
       "options": [
-        "I liked this place very much.",
-        "I liked very much this place."
+        "I saw Meera here yesterday.",
+        "I saw yesterday here Meera."
       ],
       "correct": 0,
       "loom": {
         "mr": [
-          "मला",
-          "ही जागा",
-          "खूप",
-          "आवडली"
+          "मी",
+          "काल",
+          "इथे",
+          "मीराला",
+          "पाहिलं"
         ],
         "en": [
           "I",
-          "liked",
-          "this place",
-          "very much"
+          "saw",
+          "Meera",
+          "here",
+          "yesterday"
         ],
         "pairs": [
           [
@@ -34,7 +37,7 @@
           ],
           [
             1,
-            2
+            4
           ],
           [
             2,
@@ -42,13 +45,17 @@
           ],
           [
             3,
+            2
+          ],
+          [
+            4,
             1,
             true
           ]
         ],
-        "pick": 1
+        "pick": 4
       },
-      "why": "मराठीत “खूप” हा शब्द “आवडली” च्या शेजारी असतो, म्हणून **“liked very much”** म्हणावंसं वाटतं. इंग्रजीत मात्र काय आवडलं, ते लगेच सांगतात: **“liked this place”**."
+      "why": "मराठीत “काल” आणि “इथे” मधे येतात, आणि “पाहिलं” शेवटी. इंग्रजीत **“saw Meera”** एकत्र राहतं, आणि “here yesterday” त्यानंतर येतं."
     },
     "can": [
       {
@@ -73,13 +80,7 @@
     "build": {
       "en": "Rohan always checks the report before the morning meeting, and today he has already sent it to the client.",
       "mr": "रोहन नेहमी सकाळच्या मीटिंगआधी रिपोर्ट तपासतो, आणि आज त्याने तो क्लायंटला आधीच पाठवला आहे."
-    },
-    "contrast": [
-      "तुम्ही काय पाहिलं?",
-      "I saw the bus.",
-      "I saw the bus just in time.",
-      "मराठीत “बस दिसली” म्हणतो. इंग्रजीत “saw the bus” ही जोडी एकत्र ठेवा. वेळ शेवटी जोडा."
-    ]
+    }
   },
   "ideas": [
     {
@@ -122,7 +123,7 @@
           ],
           "pick": 1
         },
-        "mr": "मराठीत क्रिया शेवटी येते, आणि “-ने” सांगतं, कोणी तपासला. इंग्रजीत “-ने” नाही, म्हणून **शब्दाची जागाच** हे सांगते. त्यामुळे क्रम ठरलेला आहे: **आधी कोणी, मग क्रिया, मग काय**.",
+        "mr": "मराठीत क्रिया शेवटी येते, आणि “-ने” सांगतं, कोणी तपासला. इंग्रजीत “-ने” नाही, म्हणून **शब्दाची जागाच** हे सांगते.",
         "en": "Marathi keeps the action for the end. English puts it in the middle, **between the person and the thing**. That order tells the reader who did it, so it stays the same however long the sentence gets."
       },
       "takeaway": [
@@ -131,15 +132,15 @@
       ],
       "avoid": [
         {
-          "wrong": "The report Rohan checked.",
-          "right": "Rohan checked the report.",
-          "why": "Marathi can put the report first. In English, **who** comes first: Rohan.",
-          "mr": "रिपोर्ट रोहनने तपासला."
+          "wrong": "Aaji tea made.",
+          "right": "Aaji made tea.",
+          "why": "In Marathi, the action comes last. In English, it comes **right after who**.",
+          "mr": "आजीने चहा केला."
         },
         {
           "wrong": "My manager the budget has approved.",
           "right": "My manager has approved the budget.",
-          "why": "The action, “has approved”, goes **before the thing**, “the budget”.",
+          "why": "“Has approved” is one action in two words. **Both words** go before the thing.",
           "mr": "माझ्या मॅनेजरने बजेट मंजूर केलं आहे."
         },
         {
@@ -319,8 +320,7 @@
       "art": "clip",
       "model": {
         "mr": "रोहनने काल रात्री रिपोर्ट तपासला.",
-        "en": "Rohan checked the report last night.",
-        "notice": "“Rohan checked the report” **doesn’t change**. The time, “last night”, goes **after** it."
+        "en": "Rohan checked the report last night."
       },
       "understand": {
         "loom": {
@@ -357,7 +357,7 @@
           ],
           "pick": 3
         },
-        "mr": "मराठीत वेळ आणि जागा सहसा मधे येतात. इंग्रजीत **क्रिया आणि वस्तू शेजारी** राहतात, त्यांच्या मधे काही येत नाही: checked the report. म्हणून “last night” **शेवटी जातं**.",
+        "mr": "मराठीत वेळ आणि जागा सहसा मधे येतात. इंग्रजीत **क्रिया आणि वस्तू शेजारी** राहतात: checked the report. त्यांच्या मधे काही येत नाही.",
         "en": "In English, **the action and the thing stay side by side**: checked the report. So the place and the time wait **until after the thing**. You can also begin with the time: Last night, Rohan checked the report."
       },
       "takeaway": [
@@ -547,8 +547,7 @@
       "art": "flag",
       "model": {
         "mr": "रोहन नेहमी रिपोर्ट तपासतो.",
-        "en": "Rohan always checks the report.",
-        "notice": "“Always” goes **just before the action**, “checks”."
+        "en": "Rohan always checks the report."
       },
       "understand": {
         "loom": {
@@ -585,7 +584,7 @@
           ],
           "pick": 1
         },
-        "mr": "मराठीत “नेहमी” पुढे-मागे केलं, तरी चालतं. इंग्रजीत “always” ची जागा ठरलेली आहे, **क्रियेच्या अगदी आधी**: always checks. “has” किंवा “will” असेल, तर **त्याच्या लगेच नंतर**: has already checked.",
+        "mr": "मराठीत “नेहमी” पुढे-मागे केलं, तरी चालतं. इंग्रजीत “always” ची **जागा ठरलेली** आहे: always checks. usually, often, never, just हे शब्दही असेच.",
         "en": "A few words do this: always, usually, often, never, already, just and also. They go **just before the action**, or **right after a helper** such as “has” or “will”. With “is”, they go after it: Rohan is always careful."
       },
       "takeaway": [
