@@ -9,7 +9,7 @@ hookwhy "Come up" म्हणजे वर येणं. पण **"come up with
 m त्यांनी मॅच पुढे ढकलली. | They put off the match. | "Put" is ठेवणं. But **"put off"** is पुढे ढकलणं, just as ढकलणं alone isn't about dates.
 l त्यांनी;मॅच;पुढे ढकलली > They;put off;the match > 0-0 1-2 2-1! ^1
 u **पुढे ढकलणं** म्हणजे खरंच ढकलणं नाही, आणि **मनावर घेणं** म्हणजे काही हातात घेणं नाही. इंग्रजीतही तसंच: "give" म्हणजे देणं, पण **"give up" म्हणजे सोडून देणं**. म्हणून दोन्ही शब्द मिळून एक शब्द समजा.
-v Learn each pair as one word: **put off** (delay), **call off** (cancel), **find out** (learn a fact), **turn up** (arrive), **carry on** (continue). In a formal letter, the single word is often better: "The match has been postponed." In speech, it's the pair.
+v Learn each pair **as one word**: put off (delay), call off (cancel), find out (learn a fact), turn up (arrive), carry on (continue). In a formal letter, the single word is often better: "The match has been postponed." In speech, it's the pair.
 k Put off: delay. Call off: cancel. Find out: discover. | put off: पुढे ढकलणं. call off: रद्द करणं. find out: शोधून काढणं.
 g They put off the match because it looked like rain. | because it looked like rain | पाऊस येईल असं दिसत होतं is **"it looked like rain"**. | त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं.
 g They put off the match because it looked like rain and only nine players had turned up. | and only nine players had turned up | "Turn up" is **हजर होणं**, often late or without a plan. | त्यांनी मॅच पुढे ढकलली, कारण पाऊस येईल असं दिसत होतं आणि फक्त नऊ खेळाडू आले होते.

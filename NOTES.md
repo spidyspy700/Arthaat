@@ -111,13 +111,13 @@ the tests check its pattern for every lesson.
 **Read line by line (rule 11):** the start page, 1.1, 1.2 and 1.3 (2026-12-31).
 
 **Resume here:** the user said (2026-12-31) "complete all the lessons and chapters", so write on without asking for each outline.
-Chapters 1 to 4 are written (lessons 1 to 21: `1-1` to `4-5`). **Next: `5-1`, then on to `14-2`**, one chapter per chat to save tokens. For each chapter:
+Chapters 1 to 6 are written (lessons 1 to 29: `1-1` to `6-5`). **Next: `7-1`, then on to `14-2`**, two chapters per chat to save tokens. For each chapter:
 1. Read its table in the [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md) (section 7, or 8 for chapters 10 to 14) and [WRITING-LESSONS](docs/WRITING-LESSONS.md), with one finished script as the pattern (`lessons/source/4-3.txt`; a chapter test: `4-5.txt`). Nothing else is needed.
 2. Write `lessons/source/<id>.txt`, two lessons per step, then `bash tools/check-lessons.sh <ids>`. It adds them to `js/course.js`, builds them and prints only what fails.
    Small changes: `python tools/edit-lessons.py` (`@id`, then `old ||| new` lines).
-3. Commit, and move the "Next" above.
+3. `node tools/browser-check/pages.mjs <empty temp folder> <ids>` opens every page at laptop and phone size. Then commit, and move the "Next" above.
 
-After `14-2`: read every lesson again line by line, test on laptop and phone, `python tools/build-site.py`, and **ask before uploading** (online is still commit 3281dc3, with chapter 1 only). Voices stay paused until then. The user should read the Marathi; no learner has seen chapters 2 to 4 yet.
+After `14-2`: read every lesson again line by line, test on laptop and phone, `python tools/build-site.py`, and **ask before uploading** (online is still commit 3281dc3, with chapter 1 only). Voices stay paused until then. The user should read the Marathi; no learner has seen chapters 2 to 6 yet.
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 

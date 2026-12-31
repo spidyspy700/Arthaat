@@ -28,7 +28,7 @@ no Thank you for come. It was nice to meet you.
 = todo | Decide, want, hope: to do | decide, want, hope: "to" | decided to watch | ticket | After "decide"
 m आम्ही सूर्योदय बघायचं ठरवलं. | We decided to watch the sunrise. | When you decide, the action is **still to come**: "to watch".
 l आम्ही;सूर्योदय;बघायचं;ठरवलं > We;decided;to watch;the sunrise > 0-0 1-3 2-2! 3-1 ^2
-u ठरवणं, इच्छा असणं, आशा करणं: ह्यांच्यानंतरची गोष्ट **अजून व्हायची असते**. इंग्रजीत तिथे **"to" आणि साधी क्रिया** येते: decided to watch. बघ**ायचं**, जा**यचं** ऐकलं, की "to" आठवा.
+u ठरवणं, इच्छा असणं, आशा करणं: ह्यांच्यानंतरची गोष्ट **अजून व्हायची असते**. इंग्रजीत तिथे **"to" आणि साधी क्रिया** येते: decided to watch. बघायचं, जायचं ऐकलं, की "to" आठवा.
 v These look ahead, so they take **"to"**: decide, want, hope, plan, agree, promise, offer, refuse, learn, manage. To say no, put **"not"** before "to": We decided not to go. With another person, it's "want someone to do something": I want you to come.
 k Decide to, hope to, plan to, want to. | पुढची गोष्ट? "to".
 g We decided to watch the sunrise from the fort. | from the fort | It says **where you'll watch from**. | आम्ही किल्ल्यावरून सूर्योदय बघायचं ठरवलं.
@@ -48,7 +48,7 @@ no My mother wants that I become a doctor. | My mother wants me to become doctor
 = stop | "Stopped to drink", or "stopped drinking" | प्यायला थांबला, की प्यायचं थांबवलं? | stopped to drink | cards | One word, two meanings
 m आम्ही चहा प्यायला थांबलो. | We stopped to drink tea. | You stopped walking, **so that you could drink**. The tea comes next.
 l आम्ही;चहा;प्यायला;थांबलो > We;stopped;to drink;tea > 0-0 1-3 2-2! 3-1 ^2
-u चहा **प्यायला थांबलो**, आणि चहा **प्यायचं थांबवलं**: मराठीत लगेच फरक कळतो. इंग्रजीत पहिला "stopped **to drink**", आणि दुसरा "stopped **drinking**". एका रूपावर सगळा अर्थ ठरतो.
+u चहा प्यायला थांबलो, आणि चहा प्यायचं थांबवलं: मराठीत लगेच फरक कळतो. इंग्रजीत पहिला **"stopped to drink"**, आणि दुसरा **"stopped drinking"**. एका रूपावर सगळा अर्थ ठरतो.
 v With "stop", "remember" and "forget", **both forms exist, with different meanings**. "To" looks **forward**: Remember to lock the door. "-ing" looks **back**: I remember locking it.
 k To: it comes next. "-ing": it's already there. | "to": पुढे. "-ing": मागे.
 g We stopped to drink tea, and Sagar stopped talking for a minute. | and Sagar stopped talking for a minute | He was talking, and then he **wasn't**: "stopped talking". | आम्ही चहा प्यायला थांबलो, आणि सागरने मिनिटभर बोलणं थांबवलं.
@@ -144,7 +144,7 @@ f We're looking forward to see you in May. | We're looking forward to seeing you
 s मी दिवे बंद करायला विसरलो. | I forgot to [turn off/switch off] the lights. // I forgot to [turn/switch] the lights off. | You didn't do it: **"forgot to"**.
 no I forgot turning off the lights.
 c Your aunt is teaching you to swim. What does she want?
-* She wants me to practise daily. | **The person, and then "to"**.
+* She wants me to practise daily. | First the person, and then **"to"**.
 - She wants that I practise daily. | "Want" doesn't take **"that"**.
 - She wants me practising daily. | It's possible in some English, but the safe form is **"me to practise"**.
 a मी तिला भेटल्याचं मला आठवतंय. | I ; remember ; meeting ; her. | You're looking **back**: "meeting".
