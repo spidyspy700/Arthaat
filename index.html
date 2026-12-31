@@ -15,26 +15,27 @@
 
   <div class="open">
     <div>
-      <h1>Advanced English, explained in Marathi</h1>
-      <p class="lead" lang="mr">“अर्थात” हा मराठी भाषिकांसाठी तयार केलेला ऑनलाइन कोर्स आहे. इंग्रजी तुम्हाला येतंच. ते अधिक नेमकं, सहज आणि प्रभावी कसं करायचं, हे इथे शिका. प्रत्येक नियमामागचं कारण मराठीत समजून घ्या आणि सराव इंग्रजीत करा. रोज फक्त अर्धा तास.</p>
-      <p class="go"><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a><a class="link" href="#sample">Try a one-minute sample</a></p>
+      <h1>Want to brush up on the basics and make your English advanced?</h1>
+      <p class="lead" lang="mr">इंग्रजी तुम्हाला येतंच. तरी बोलताना किंवा लिहिताना कधीकधी “हे बरोबर आहे ना?” असं मनात येतं. का बरं? उत्तर अनेकदा आपल्या मराठीतच असतं. हे एक उदाहरण पहा.</p>
+    </div>
+    <div class="plate" id="plate"></div>
+    <div class="open__go">
+      <p class="go"><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a><a class="link" href="#about">What is Arthaat?</a></p>
       <p class="small" id="where">Free, with no sign-up.</p>
     </div>
-    <div class="plate" id="plate"><p lang="mr">मराठीत “दोन दिवस लागले” एवढं पुरतं. इंग्रजी वाक्य “It” ने सुरू होतं. दोन्ही भाषा शेजारी ठेवल्या, की कारण लगेच दिसतं.</p></div>
   </div>
+
+  <div id="about"></div>
+  <p class="lead pitch" lang="mr">“अर्थात” हा मराठी भाषिकांसाठी तयार केलेला मोफत ऑनलाइन कोर्स आहे. वरच्या उदाहरणासारखंच, इथे प्रत्येक नियमामागचं कारण मराठीत समजून घ्या आणि सराव इंग्रजीत करा. आधी व्याकरणाचा पाया पक्का करा. मग तेच ईमेल, इंटरव्ह्यू आणि मीटिंगमध्ये वापरा.</p>
 
   <div id="gain"></div>
   <p class="lead">Think it in Marathi, and say it well in English. By the end of the course, you’ll be able to:</p>
   <ul class="gains" id="gains"></ul>
 
-  <div id="sample"></div>
-  <p class="lead">This is how lesson 1 begins. Every lesson works this way: a sentence, the reason, one thing to take away, and practice.</p>
-  <div class="sample" id="taste"></div>
-
   <div id="hour"></div>
   <ol class="hour">
     <li><b>5 min</b><p>Revision of the last lesson.</p></li>
-    <li><b>15 min</b><p>One grammar topic or one real situation, explained and practised like the sample above.</p></li>
+    <li><b>15 min</b><p>One grammar topic or one real situation, explained in Marathi and practised in English.</p></li>
     <li><b>5 min</b><p>A short story that uses it, and eight word partners from it.</p></li>
     <li><b>5 min</b><p>Your turn: a few sentences of your own.</p></li>
   </ol>
@@ -68,11 +69,26 @@ const redraw = () => looms.forEach((l) => l.redraw());
 addEventListener('resize', redraw);
 document.fonts.ready.then(redraw);
 
-const plate = loom({ mr: ['मला', 'दोन दिवस', 'लागले'], en: ['It', 'took me', 'two days'], pairs: [[0, 1], [1, 2], [2, 1]], pick: 0 });
-$('#plate').prepend(plate);
-looms.push(plate); redraw();
+// The challenge: people answer first, and then the threads show them why.
+const say = { mr: 'तो नेहमी उशिरा येतो.', options: ['He comes always late.', 'He always comes late.'], correct: 1 };
+const options = el('div', 'options'), answer = el('div', 'answer');
+answer.setAttribute('role', 'status');
+say.options.forEach((text, i) => {
+  const pick = button('', '', () => {
+    const good = i === say.correct;
+    [...options.children].forEach((b, k) => { b.disabled = true; if (k === say.correct) b.classList.add('is-right'); });
+    if (!good) pick.classList.add('is-wrong');
+    const threads = loom({ mr: ['तो', 'नेहमी', 'उशिरा', 'येतो'], en: ['He', 'always', 'comes', 'late'], pairs: [[0, 0], [1, 1, true], [2, 3], [3, 2]], pick: 1 });
+    answer.append(el('p', `sign sign--${good ? 'good' : 'bad'}`, good ? 'Correct. Here’s why:' : 'Not quite. Even fluent speakers say this one. Here’s why:'), threads,
+      inMr('p', '', 'मराठीत “नेहमी” हा शब्द “उशिरा” च्या शेजारी येतो, म्हणून “comes always late” म्हणावंसं वाटतं. इंग्रजीत “always” हा शब्द क्रियेच्या आधी येतो: always comes.'));
+    looms.push(threads); redraw();
+  });
+  pick.append(inMr('span', '', `${'अआ'[i]})`), el('span', '', text));
+  options.append(pick);
+});
+$('#plate').append(inMr('h2', 'plate__ask', 'हे इंग्रजीत कसं म्हणाल?'), inMr('p', 'plate__say', say.mr), options, answer);
 
-const heads = { gain: ['तुम्हाला काय मिळेल?', 'What you’ll gain'], sample: ['एक मिनिट करून पहा', 'Try a one-minute sample'], hour: ['रोजचा अर्धा तास', 'Your half hour'], chapters: ['अनुक्रमणिका', 'What the course covers'], ask: ['तुमचे प्रश्न', 'Your questions'] };
+const heads = { about: ['“अर्थात” म्हणजे काय?', 'What is Arthaat?'], gain: ['तुम्हाला काय मिळेल?', 'What you’ll gain'], hour: ['रोजचा अर्धा तास', 'Your half hour'], chapters: ['अनुक्रमणिका', 'What the course covers'], ask: ['तुमचे प्रश्न', 'Your questions'] };
 for (const [id, [mr, en]] of Object.entries(heads)) $(`#${id}`).append(section(mr, en));
 
 // What people gain, each shown as a thought in Marathi and the English it becomes.
@@ -91,31 +107,6 @@ for (const g of gains) {
   li.append(drawing(g.art), t);
   $('#gains').append(li);
 }
-
-// A real piece of lesson 1, so the sample never promises something the lesson doesn't do.
-try {
-  const { ideas: [idea] } = await (await fetch('lessons/1-1.json')).json(), q = idea.try[0];
-  const threads = loom(idea.understand.loom), text = el('div', 'sample__text'), take = el('div', 'takeaway'), h = inMr('h3', '', 'लक्षात ठेवा'), note = el('span', '', 'Take away');
-  note.lang = 'en'; h.append(note);
-  take.append(h, el('p', '', idea.takeaway[0]), inMr('p', '', idea.takeaway[1]));
-  text.append(inMr('p', 'sample__why', idea.understand.mr), take);
-  const ask = el('div', 'ask'), options = el('div', 'options'), answer = el('div', 'answer');
-  answer.setAttribute('role', 'status');
-  q.options.forEach((option, i) => {
-    const pick = button('', '', () => {
-      const good = i === q.correct;
-      [...options.children].forEach((b, k) => { b.disabled = true; if (k === q.correct) b.classList.add('is-right'); });
-      if (!good) pick.classList.add('is-wrong');
-      answer.append(el('p', `sign sign--${good ? 'good' : 'bad'}`, good ? 'Correct' : 'Not quite'), el('p', '', option.reason));
-      if (!good) answer.append(el('p', '', `“${q.options[q.correct].text}” ${q.options[q.correct].reason}`));
-    });
-    pick.append(inMr('span', '', `${'अआइई'[i]})`), el('span', '', option.text));
-    options.append(pick);
-  });
-  ask.append(el('h3', '', q.ask), options, answer);
-  $('#taste').append(threads, text, ask);
-  looms.push(threads); redraw();
-} catch { $('#taste').append(el('p', '', 'The sample couldn’t load. You can still open lesson 1.')); }
 
 const page = (id, hash = '') => `mockups/lesson.html?lesson=${id}${hash}`;
 chapters.forEach(([title, , does, mr], i) => {

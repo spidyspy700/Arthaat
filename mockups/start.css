@@ -9,17 +9,21 @@ main { max-width: none; padding: 18px 18px 56px; }
 
 .open { display: grid; gap: 30px; margin-top: 34px; }
 .open h1 { font-size: clamp(34px, 4.6cqi, 50px); line-height: 1.14; text-wrap: balance; }
-.open .lead { font: 400 19.5px/1.8 "Noto Serif Deva", serif; }
+.open .lead, .pitch { font: 400 19.5px/1.8 "Noto Serif Deva", serif; }
+.open .go { margin-top: 0; }
 .go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
 .go a { color: inherit; }
 .go .link { display: inline-flex; align-items: center; padding: 0; }
 .small { margin-top: 12px; color: var(--quiet); font-size: 15px; }
 
-/* the threads are the opening picture */
-.plate { align-self: end; padding: 14px 20px 18px; border: 1px solid var(--tint); background: var(--wash); }
-.plate .loom { margin: 6px 0 10px; }
-.plate .loom__row { font-size: clamp(20px, 5.6cqi, 27px); }
-.plate .loom__row[lang="mr"] { font-size: clamp(19px, 5.2cqi, 25px); }
+/* a small challenge opens the page; the threads are its answer */
+.plate { align-self: start; padding: 14px 20px 18px; border: 1px solid var(--tint); background: var(--wash); }
+.plate__ask { font: 600 17.5px/1.5 "Noto Serif Deva", serif; }
+.plate p.plate__say[lang="mr"] { margin: 6px 0 14px; font: 500 25px/1.5 "Noto Serif Deva", serif; }
+.plate .options button { background: #fff; }
+.plate .loom { margin: 10px 0; }
+.plate .loom__row { font-size: 20px; }
+.plate .loom__row[lang="mr"] { font-size: 19px; }
 .plate .loom__gap { height: 74px; }
 .plate p { font-size: 16px; }
 
@@ -31,19 +35,6 @@ main { max-width: none; padding: 18px 18px 56px; }
 .gains h3 { font: 600 17.5px/1.45 var(--teach); }
 .gains p[lang="mr"] { margin-top: 8px; font: 500 18px/1.65 "Noto Serif Deva", serif; }
 .gains__en { margin-top: 2px; font: 400 23px/1.36 var(--book); }
-
-/* a real piece of lesson 1 */
-.sample { margin-top: 18px; padding: 18px 18px 22px; border: 1px solid var(--line); background: #fff; }
-.sample .loom { margin-top: 4px; }
-.sample .loom__row { font-size: clamp(18px, 5.4cqi, 32px); }
-.sample .loom__row[lang="mr"] { font-size: clamp(17px, 5cqi, 29px); }
-.sample__text { display: grid; gap: 20px; }
-.sample__why { font-size: 18px; line-height: 1.75; }
-.sample .takeaway { align-self: start; margin-top: 0; }
-.sample .takeaway h3 { font-size: 17px; font-weight: 600; }
-.sample .takeaway h3 span { margin-left: 8px; color: var(--quiet); font: 400 15px/1.4 var(--teach); }
-.sample .ask { max-width: none; margin-top: 26px; }
-.sample .ask h3 { font-size: 17px; font-weight: 600; line-height: 1.5; }
 
 .facts { display: grid; margin: 10px 0 0; border-top: 1px solid var(--line); }
 .facts div { display: grid; gap: 2px; padding: 14px 0 15px; border-bottom: 1px solid var(--line); }
@@ -66,16 +57,14 @@ main { max-width: none; padding: 18px 18px 56px; }
 
 @container (min-width: 760px) {
   main { padding: 30px 44px 80px; }
-  .open { grid-template-columns: minmax(0, 1.3fr) minmax(320px, 1fr); gap: 56px; margin-top: 56px; }
+  .open { grid-template-columns: minmax(0, 1.3fr) minmax(320px, 1fr); gap: 0 56px; grid-template-rows: auto 1fr; margin-top: 56px; }
+  .open .plate { grid-area: 1 / 2 / 3 / 3; }
+  .open .go { margin-top: 26px; }
   .plate { padding: 20px 26px 22px; }
-  .plate .loom__row, .plate .loom__row[lang="mr"] { font-size: 24px; }
-  .plate .loom__gap { height: 104px; }
   .section { margin-top: 64px; }
   .gains { grid-template-columns: 1fr 1fr; column-gap: 44px; }
   .gains li { align-content: start; padding: 26px 0 28px; }
   .gains .art { width: 104px; }
-  .sample { padding: 30px 40px 36px; }
-  .sample__text { grid-template-columns: 1fr 1fr; gap: 44px; }
   .facts div { grid-template-columns: 250px 1fr; gap: 24px; }
   .begin { grid-template-columns: 1fr auto; align-items: center; margin-top: 64px; padding: 34px 40px; }
   .toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; }
