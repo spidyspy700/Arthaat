@@ -1,20 +1,21 @@
 title When there's no "the" | "the" कधी नको?
 scene city
-lead Once people learn "the", they often put it everywhere: "The life is hard." In Marathi, आयुष्य stands alone, and in English it does too. This lesson shows you when to leave the word out.
+order new
+lead You've just arrived in a new city, and your new flatmate wants to know what you like. How would you say it?
 hook मला मांजरी आवडतात. | *I like cats. | I like the cats.
 hookloom मला;मांजरी;आवडतात > I;like;cats > 0-0 1-2! 2-1 ^2
 hookwhy "मांजरी आवडतात" म्हणजे **जगातल्या सगळ्या मांजरी**, कोणत्या ठराविक नाहीत. "The cats" म्हटलं, तर ऐकणारा विचारेल, **"कोणत्या मांजरी?"**
 
 = general | Speaking in general: nothing | सगळ्यांबद्दल बोलताना: काहीच नको | Life | flag | Speaking in general
-m आयुष्य सोपं नसतं. | Life isn't easy. | It's about **life in general**, everyone's life, so there's no "the".
+m आयुष्य सोपं नसतं. | Life isn't easy.
 l आयुष्य;सोपं;नसतं > Life;isn't;easy > 0-0! 1-2 2-1 ^0
-u आयुष्य, प्रेम, पैसा, माणसं: **सगळ्यांबद्दल बोलत असाल**, तर इंग्रजीत मराठीसारखंच, काहीच लावायचं नाही. "The life" म्हटलं, तर **कोणाचं तरी ठराविक आयुष्य** होतं: the life of a farmer.
+u आयुष्य, प्रेम, पैसा: **सगळ्यांबद्दल बोलताना** मराठीत आधी काहीच लागत नाही, आणि इंग्रजीतही नाही. "The life" म्हटलं, तर ते **कोणाचं तरी ठराविक आयुष्य** होतं: the life of a farmer.
 v For things in general, use **no "the"**: life, love, money, people, music. If you add words that say which one, "the" comes back: **the music in this film**, the people in our office.
-k In general? No "the". Which ones, exactly? "The". | सगळ्यांबद्दल: काहीच नको. ठराविक: the.
+k Speaking in general? No "the". Which one, exactly? "The". | सगळ्यांबद्दल बोलताय? काहीच नको. ठराविक गोष्ट? "the".
 g Life isn't easy in a new city. | in a new city | It's still about **anyone's life**, so nothing changes. | नवीन शहरात आयुष्य सोपं नसतं.
 g Life isn't easy in a new city, but people are kind and the food is wonderful. | but people are kind and the food is wonderful | People **in general**: no "the". But "the food" is the food in that city, so you know which. | नवीन शहरात आयुष्य सोपं नसतं, पण माणसं प्रेमळ आहेत आणि तिथलं जेवण अप्रतिम आहे.
 x The money can't buy happiness. | Money can't buy happiness. | **All money, all happiness**: no "the" for either. | पैशाने सुख विकत घेता येत नाही.
-x I love the music. What about you? | I love music. What about you? | You mean **music in general**. | मला संगीत खूप आवडतं. तुला?
+x I love the music. What about you? | I love music. What about you? | "The music" is **the music you can hear now**. You mean **music in general**. | मला संगीत खूप आवडतं. तुला?
 X In the today's world, everyone is busy. | In today's world, everyone is busy. | "Today's" already says **which world**, so "the" has no work to do. | आजच्या जगात सगळेच कामात असतात.
 c You're writing about education for a college magazine. How do you begin?
 * Education changes lives. | It's about education **in general**.
@@ -26,17 +27,17 @@ s माणसं बदलतात. | People change. // People do change. | Pe
 no The people change. | The peoples change.
 
 = places | "Go to college", but "go to the bank" | "to college", पण "to the bank" | to college | ticket | Places without "the"
-m मी बसने कॉलेजला जाते. | I go to college by bus. | You go there **to study**, so there's no "the". The bus is a way to travel, so it takes nothing either.
+m मी बसने कॉलेजला जाते. | I go to college by bus.
 l मी;बसने;कॉलेजला;जाते > I;go;to college;by bus > 0-0 1-3 2-2! 3-1 ^2
-u कॉलेजला, शाळेत, घरी, झोपायला: इथे **जागेपेक्षा तिथलं काम महत्त्वाचं** असतं, म्हणून "the" नको. To college म्हणजे शिकायला. **"To the college" म्हणजे फक्त त्या इमारतीत**.
+u "To college" म्हणजे शिकायला: इथे **जागेपेक्षा तिथलं काम महत्त्वाचं** आहे. "To the college" म्हणजे **फक्त त्या इमारतीत**. प्रवासाचं साधनही असंच एकटं येतं: by bus, by train.
 v When you go for **the usual reason**, there's no "the": at school, in bed, at work, go home, by train. With other places, use **"the"**: the bank, the market, the station, the cinema. Meals take nothing: have lunch, after dinner.
 also Most names take nothing: Pune, India, Mount Abu. A few take "the": **the Taj Mahal, the Ganga, the USA**. | बहुतेक नावांना काहीच नको. काहींना मात्र "the" लागतं: **the Taj Mahal, the Ganga, the USA**.
-k To study, to sleep, to work: no "the". The bank, the market: with "the". | शिकायला, झोपायला, कामाला: "the" नको.
+k Going there to study, sleep or work? No "the". Other places take it: the bank, the market. | शिकायला, झोपायला, कामाला जाताय? "the" नको. बाकीच्या जागांना हवं: the bank, the market.
 g I go to college by bus, but I walk home. | but I walk home | "Home" takes **no "to" and no "the"** after "go", "come" and "walk". | मी बसने कॉलेजला जाते, पण घरी चालत येते.
 g I go to college by bus, but I walk home because the bank is on the way. | because the bank is on the way | "Bank" is one of the places that **keep "the"**. | मी बसने कॉलेजला जाते, पण घरी चालत येते, कारण बँक वाटेत आहे.
 x She's in the bed with a fever. | She's in bed with a fever. | She's there **to rest**, so there's no "the". | तिला ताप आलाय, ती झोपून आहे.
 x We had the lunch at two. | We had lunch at two. | **Meals take nothing**: breakfast, lunch, dinner. | आम्ही दोन वाजता जेवलो.
-X I'm going to home. | I'm going home. | "Home" already has "to" inside it: घरी is one word, and **"home"** is too. | मी घरी चाललोय.
+X I'm going to home. | I'm going home. | "Home" already has **"to" inside it**, just as घरी is one word. | मी घरी चाललोय.
 c Your sister is ten. It's eleven on a Monday morning. Where is she?
 * She's at school. | She's there **to study**.
 - She's at the school. | This is only the building. **A visitor** might be "at the school".

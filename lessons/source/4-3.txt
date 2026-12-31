@@ -1,21 +1,22 @@
 title Few, a few, much, many | थोडे, फारच थोडे, खूप
 scene hall
-lead थोडे लोक आले, and फारच थोडे लोक आले: you can hear the disappointment in the second one. English puts all that disappointment into one missing letter.
+order new
+lead The talk had more empty chairs than people, but at least there's tea. You'd like some sugar in yours, just not too much. How would you say it?
 hook चहात थोडीशी साखर घाल. | *Put a little sugar in the tea. | Put little sugar in the tea.
 hookloom चहात;थोडीशी;साखर;घाल > Put;a little;sugar;in the tea > 0-3 1-1! 2-2 3-0 ^1
 hookwhy "A little" म्हणजे **थोडी, पण आहे**. "Little" एकटा आला, की **जवळजवळ नाहीच** असा अर्थ होतो. साखर हवी असेल, तर "a" विसरू नका!
 
-= few | "A few" is some. "Few" is almost none. | "a few": थोडे. "few": नाहीच म्हणा. | few | badge | Some, or almost none
-m काल थोडे लोक आले. आज फारच थोडे आले. | Yesterday, a few people came. Today, few people came. | "A few" sounds **content**. "Few" sounds **sad**.
+= few | "A few" is some. "Few" is almost none. | "a few": थोडे. "few": नाहीच म्हणा. | a few | badge | Some, or almost none
+m काल थोडे लोक आले. आज फारच थोडे आले. | Yesterday, a few people came. Today, few people came.
 l काल;थोडे लोक;आले;आज;फारच थोडे;आले > Yesterday;a few people;came;Today;few people;came > 0-0 1-1 2-2 3-3 4-4! 5-5 ^4
-u "थोडे" म्हटलं, की **काहीतरी आहे** असं वाटतं. "फारच थोडे" म्हटलं, की **पुरेसे नाहीत** असं वाटतं. इंग्रजीत हा फरक **"a" दाखवतं**: a few म्हणजे थोडे, few म्हणजे फारच थोडे.
+u "थोडे" म्हटलं, की **काहीतरी आहे** असं वाटतं. "फारच थोडे" म्हटलं, की **पुरेसे नाहीत** असं वाटतं. इंग्रजीत हा सगळा फरक एकटा "a" दाखवतो.
 v **"A few"** counts what's there, and **"few"** counts what's missing. For things you can't count, use "a little" and "little": a little time, little hope. In speech, "not many" is more common than "few".
-k A few friends: good. Few friends: sad. | "a few": थोडे आहेत. "few": फारच थोडे.
+k Some: a few friends, a little time. Almost none: few friends, little time. | थोडे आहेत: a few friends, a little time. जवळजवळ नाहीच: few friends, little time.
 g Yesterday, a few people came. Today, few people came because of the rain. | because of the rain | "Because of" takes **a thing**, not a sentence: because of the rain. | काल थोडे लोक आले. आज पावसामुळे फारच थोडे आले.
 g Yesterday, a few people came. Today, few people came because of the rain, but quite a few watched it online. | but quite a few watched it online | **"Quite a few" means many!** It's बरेच, not थोडे. | काल थोडे लोक आले. आज पावसामुळे फारच थोडे आले, पण बऱ्याच जणांनी ऑनलाईन पाहिलं.
 x I have a few money left. | I have a little money left. | You can't count money as "one money, two moneys", so it's **"a little"**. | माझ्याकडे थोडे पैसे उरलेत.
 x Only few people know this. | Only a few people know this. | With "only", you need **"a few"**. | हे फक्त थोड्याच लोकांना माहीत आहे.
-X I have few questions. | I have a few questions. | People say this at the end of every talk. Without "a", it means that you have **almost none**. | माझे काही प्रश्न आहेत.
+X I have few questions. | I have a few questions. | Without "a", it means that you have **almost none**. | माझे काही प्रश्न आहेत.
 c You're new in the city, but you aren't lonely. What do you tell your mother?
 * I have a few friends here. | There are **some**, and that's good news.
 - I have few friends here. | This means "almost none", and **she'll worry**.
@@ -25,17 +26,17 @@ f I've got little time before my train, so let's have some tea. | I've got a lit
 s मी काही दिवसांनी फोन करतो. | I'll [call/call you/phone/phone you/ring you] in a few days. // I'll [call/call you/phone/phone you/ring you] after a few days. // In a few days, I'll [call/call you/phone/phone you]. | काही दिवस is **"a few days"**, and from now, English says "in".
 no I'll call you after few days. | I'll call you in little days.
 
-= much | "Much" and "many", and a friend for both | किती मोजता येतं? | much time | clip | Can you count it?
-m आपल्याकडे फार वेळ नाही. | We don't have much time. | You can't count time as "one time, two times" here, so it's **"much"**.
+= much | "Many" if you can count it, "much" if you can't | मोजता येतं? "many". येत नाही? "much". | much time | clip | Can you count it?
+m आपल्याकडे फार वेळ नाही. | We don't have much time.
 l आपल्याकडे;फार;वेळ;नाही > We;don't have;much;time > 0-0 1-2! 2-3 3-1 ^2
-u मराठीत "फार" सगळ्यालाच चालतं: फार लोक, फार वेळ. इंग्रजीत **मोजता येणाऱ्या गोष्टींना "many"**: many people. **मोजता न येणाऱ्यांना "much"**: much time, much work, much traffic.
+u मराठीत "फार" सगळ्यालाच चालतं: फार लोक, फार वेळ. इंग्रजीत **मोजता येणाऱ्या** आणि **मोजता न येणाऱ्या** गोष्टींसाठी वेगळे शब्द आहेत. लोक मोजता येतात, पण वेळ "one time, two times" असा मोजत नाहीत.
 v **"Many"** goes with things you count, and **"much"** with things you don't. Use them mainly in questions and with "not". In an ordinary positive sentence, **"a lot of"** works for both: a lot of people, a lot of work.
-k People: many. Time: much. Not sure? "A lot of". | मोजता येतं? many. येत नाही? much. दोन्हीला: a lot of.
+k Can you count it? "Many". You can't? "Much". For both, "a lot of" works. | मोजता येतं? "many". येत नाही? "much". दोन्हींना "a lot of" चालतं.
 g We don't have much time to answer all the questions. | to answer all the questions | "Time" is followed by **"to"** and the action. | सगळ्या प्रश्नांची उत्तरं द्यायला आपल्याकडे फार वेळ नाही.
 g We don't have much time to answer all the questions, because so many people have sent one. | because so many people have sent one | You **can** count people, so "many". "So many" is इतके. | सगळ्या प्रश्नांची उत्तरं द्यायला आपल्याकडे फार वेळ नाही, कारण इतक्या लोकांनी प्रश्न पाठवलेत.
 x How many money do you need? | How much money do you need? | You count rupees, but **not "money"**: "how much". | तुला किती पैसे हवेत?
-x She gave me many advices. | She gave me a lot of advice. | "Advice" has **no "s"**, and so do "information", "furniture" and "homework". | तिने मला खूप सल्ले दिले.
-X There were too much people in the bus. | There were too many people on the bus. | People can be counted: **"too many"**. And you're "on" a bus. | बसमध्ये खूपच गर्दी होती.
+x There were too much people on the bus. | There were too many people on the bus. | People can be counted, so it's **"too many"**. | बसमध्ये खूपच लोक होते.
+X She gave me many advices. | She gave me a lot of advice. | "Advice" **never takes an "s"**, and neither do "information", "furniture" and "homework". | तिने मला खूप सल्ले दिले.
 c You're helping your cousin to pack. What do you ask?
 * How many bags do you have? | You can **count** bags.
 - How much bags do you have? | "Much" is for things you **can't count**.

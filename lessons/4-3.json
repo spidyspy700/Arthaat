@@ -1,12 +1,13 @@
 {
  "id": "4-3",
  "chapter": 4,
+ "compareFirst": true,
  "title": "Few, a few, much, many",
  "titleMr": "थोडे, फारच थोडे, खूप",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "hall",
-  "lead": "थोडे लोक आले, and फारच थोडे लोक आले: you can hear the disappointment in the second one. English puts all that disappointment into one missing letter.",
+  "lead": "The talk had more empty chairs than people, but at least there’s tea. You’d like some sugar in yours, just not too much. How would you say it?",
   "hook": {
    "mr": "चहात थोडीशी साखर घाल.",
    "options": [
@@ -53,15 +54,15 @@
   "can": [
    {
     "idea": "few",
-    "mark": "few",
+    "mark": "a few",
     "en": "“A few” is some. “Few” is almost none.",
     "mr": "“a few”: थोडे. “few”: नाहीच म्हणा."
    },
    {
     "idea": "much",
     "mark": "much time",
-    "en": "“Much” and “many”, and a friend for both",
-    "mr": "किती मोजता येतं?"
+    "en": "“Many” if you can count it, “much” if you can’t",
+    "mr": "मोजता येतं? “many”. येत नाही? “much”."
    }
   ],
   "build": {
@@ -92,7 +93,7 @@
     {
      "wrong": "I have few questions.",
      "right": "I have a few questions.",
-     "why": "People say this at the end of every talk. Without “a”, it means that you have **almost none**.",
+     "why": "Without “a”, it means that you have **almost none**.",
      "mr": "माझे काही प्रश्न आहेत.",
      "fluent": true
     }
@@ -191,8 +192,7 @@
    ],
    "model": {
     "mr": "काल थोडे लोक आले. आज फारच थोडे आले.",
-    "en": "Yesterday, a few people came. Today, few people came.",
-    "notice": "“A few” sounds **content**. “Few” sounds **sad**."
+    "en": "Yesterday, a few people came. Today, few people came."
    },
    "understand": {
     "loom": {
@@ -241,19 +241,19 @@
      ],
      "pick": 4
     },
-    "mr": "“थोडे” म्हटलं, की **काहीतरी आहे** असं वाटतं. “फारच थोडे” म्हटलं, की **पुरेसे नाहीत** असं वाटतं. इंग्रजीत हा फरक **“a” दाखवतं**: a few म्हणजे थोडे, few म्हणजे फारच थोडे.",
+    "mr": "“थोडे” म्हटलं, की **काहीतरी आहे** असं वाटतं. “फारच थोडे” म्हटलं, की **पुरेसे नाहीत** असं वाटतं. इंग्रजीत हा सगळा फरक एकटा “a” दाखवतो.",
     "en": "**“A few”** counts what’s there, and **“few”** counts what’s missing. For things you can’t count, use “a little” and “little”: a little time, little hope. In speech, “not many” is more common than “few”."
    },
    "takeaway": [
-    "A few friends: good. Few friends: sad.",
-    "“a few”: थोडे आहेत. “few”: फारच थोडे."
+    "Some: a few friends, a little time. Almost none: few friends, little time.",
+    "थोडे आहेत: a few friends, a little time. जवळजवळ नाहीच: few friends, little time."
    ]
   },
   {
    "id": "much",
    "menu": "Can you count it?",
-   "title": "“Much” and “many”, and a friend for both",
-   "titleMr": "किती मोजता येतं?",
+   "title": "“Many” if you can count it, “much” if you can’t",
+   "titleMr": "मोजता येतं? “many”. येत नाही? “much”.",
    "art": "clip",
    "avoid": [
     {
@@ -263,16 +263,16 @@
      "mr": "तुला किती पैसे हवेत?"
     },
     {
-     "wrong": "She gave me many advices.",
-     "right": "She gave me a lot of advice.",
-     "why": "“Advice” has **no “s”**, and so do “information”, “furniture” and “homework”.",
-     "mr": "तिने मला खूप सल्ले दिले."
+     "wrong": "There were too much people on the bus.",
+     "right": "There were too many people on the bus.",
+     "why": "People can be counted, so it’s **“too many”**.",
+     "mr": "बसमध्ये खूपच लोक होते."
     },
     {
-     "wrong": "There were too much people in the bus.",
-     "right": "There were too many people on the bus.",
-     "why": "People can be counted: **“too many”**. And you’re “on” a bus.",
-     "mr": "बसमध्ये खूपच गर्दी होती.",
+     "wrong": "She gave me many advices.",
+     "right": "She gave me a lot of advice.",
+     "why": "“Advice” **never takes an “s”**, and neither do “information”, “furniture” and “homework”.",
+     "mr": "तिने मला खूप सल्ले दिले.",
      "fluent": true
     }
    ],
@@ -360,8 +360,7 @@
    ],
    "model": {
     "mr": "आपल्याकडे फार वेळ नाही.",
-    "en": "We don’t have much time.",
-    "notice": "You can’t count time as “one time, two times” here, so it’s **“much”**."
+    "en": "We don’t have much time."
    },
    "understand": {
     "loom": {
@@ -398,12 +397,12 @@
      ],
      "pick": 2
     },
-    "mr": "मराठीत “फार” सगळ्यालाच चालतं: फार लोक, फार वेळ. इंग्रजीत **मोजता येणाऱ्या गोष्टींना “many”**: many people. **मोजता न येणाऱ्यांना “much”**: much time, much work, much traffic.",
+    "mr": "मराठीत “फार” सगळ्यालाच चालतं: फार लोक, फार वेळ. इंग्रजीत **मोजता येणाऱ्या** आणि **मोजता न येणाऱ्या** गोष्टींसाठी वेगळे शब्द आहेत. लोक मोजता येतात, पण वेळ “one time, two times” असा मोजत नाहीत.",
     "en": "**“Many”** goes with things you count, and **“much”** with things you don’t. Use them mainly in questions and with “not”. In an ordinary positive sentence, **“a lot of”** works for both: a lot of people, a lot of work."
    },
    "takeaway": [
-    "People: many. Time: much. Not sure? “A lot of”.",
-    "मोजता येतं? many. येत नाही? much. दोन्हीला: a lot of."
+    "Can you count it? “Many”. You can’t? “Much”. For both, “a lot of” works.",
+    "मोजता येतं? “many”. येत नाही? “much”. दोन्हींना “a lot of” चालतं."
    ]
   }
  ],

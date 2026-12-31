@@ -1,16 +1,17 @@
 title "Is" or "are" | "is" की "are"
 scene gate
-lead In a short sentence, nobody mixes up "is" and "are". In a long one, the main word gets lost, and even newspapers slip. This lesson teaches you to find it.
+order new
+lead Some boys are showing their passes at the college gate, and your brother is with them. How would you point him out to a friend?
 hook त्या मुलांपैकी एक माझा भाऊ आहे. | *One of those boys is my brother. | One of those boys are my brother.
 hookloom त्या मुलांपैकी;एक;माझा भाऊ;आहे > One;of those boys;is;my brother > 0-1 1-0 2-3 3-2! ^2
 hookwhy वाक्यात "boys" जवळ आहे, म्हणून "are" म्हणावंसं वाटतं. पण बोलतोय **एकाबद्दल**. मुख्य शब्द **"one"** आहे, म्हणून "is".
 
 = each | Each, every, one of: always one | प्रत्येक आणि पैकी एक: नेहमी एकच | has | ticket | Find the main word
-m प्रत्येक विद्यार्थ्याकडे पास आहे. | Each of the students has a pass. | There are many students, but the main word is **"each"**: one at a time.
+m प्रत्येक विद्यार्थ्याकडे पास आहे. | Each of the students has a pass.
 l प्रत्येक;विद्यार्थ्याकडे;पास;आहे > Each;of the students;has;a pass > 0-0 1-1 2-3 3-2! ^2
-u मराठीतही "प्रत्येक विद्यार्थी **आला**" म्हणतो, "आले" नाही. इंग्रजीतही तेच: each, every, everyone, one of **हे सगळे एकवचनी**. मधल्या "students" कडे बघू नका.
+u "प्रत्येक विद्यार्थी **आला**" म्हणतो, "आले" नाही. इंग्रजीतही "each" आणि "every" एकाबद्दलच बोलतात. "Everyone" म्हणजे सगळे, पण इंग्रजीत तेही **एकवचनच** आहे.
 v **"Each", "every", "everyone", "nobody" and "one of"** all take "is", "has" or "does". The words after "of" don't decide, so cover them with your finger: Each (of the students) has a pass.
-k Each has. Everyone is. One of them does. | प्रत्येक, सगळेजण, पैकी एक: एकवचन.
+k "Each", "every", "everyone" and "one of" take "is", "has" or "does". | "each", "every", "everyone", "one of": नेहमी "is", "has" किंवा "does".
 g Each of the students at the gate has a pass. | at the gate | It goes **right after "students"**, because it says which students. "Each" still decides. | गेटवरच्या प्रत्येक विद्यार्थ्याकडे पास आहे.
 g Each of the students at the gate has a pass, but nobody has a photo on it. | but nobody has a photo on it | "Nobody" is **one** too, so "has". And one "no" is enough. | गेटवरच्या प्रत्येक विद्यार्थ्याकडे पास आहे, पण कोणाच्याही पासवर फोटो नाही.
 x Everyone in my family like music. | Everyone in my family likes music. | "Everyone" is **one**, so "likes". | माझ्या घरात सगळ्यांना संगीत आवडतं.
@@ -26,15 +27,15 @@ s माझी एक मैत्रीण सिनेमात काम क�
 no One of my friend works in films. | One of my friends work in films.
 
 = number | "A number of" and "the number of" | बरेचसे, की संख्या? | is | clip | Many people, or one number
-m विद्यार्थ्यांची संख्या वाढतेय. | The number of students is growing. | It's about **the number**, and that's one thing: "is".
+m विद्यार्थ्यांची संख्या वाढतेय. | The number of students is growing.
 l विद्यार्थ्यांची;संख्या;वाढतेय > The number;of students;is growing > 0-1 1-0 2-2! ^2
-u "संख्या वाढतेय" हे एकवचन आहे, आणि इंग्रजीतही **"the number is"**. पण **"a number of students"** म्हणजे बरेच विद्यार्थी, म्हणून तिथे **"are"**. "A" आणि "the" मुळे सगळा अर्थ बदलतो.
+u "संख्या वाढतेय" मध्ये आपण **एका आकड्याबद्दल** बोलतोय, म्हणून एकवचन, मराठीतही आणि इंग्रजीतही. पण "a number of students" म्हणजे **बरेच विद्यार्थी**, म्हणून ते अनेकवचन.
 v **"The number of"** talks about a figure: The number is 40. **"A number of"** means "several", so it takes "are". **"News"** and "maths" look like many but are one, and "people" and "police" are the other way round.
-k The number is. A number of people are. | संख्या: is. बरेचसे: are.
+k "The number of" is one figure: is. "A number of" means several: are. | "The number of" म्हणजे एक आकडा: is. "A number of" म्हणजे बरेच: are.
 g The number of students is growing, so a number of them are still waiting outside. | so a number of them are still waiting outside | **"A number of them"** means several people, so "are". | विद्यार्थ्यांची संख्या वाढतेय, त्यामुळे त्यांच्यापैकी बरेच अजून बाहेर थांबलेत.
 g The number of students is growing every year, so a number of them are still waiting outside. | every year | The time stands next to **the fact it belongs to**. | विद्यार्थ्यांची संख्या दर वर्षी वाढतेय, त्यामुळे त्यांच्यापैकी बरेच अजून बाहेर थांबलेत.
 x The news are good. | The news is good. | It ends in "s", but it's **one thing**. | बातमी चांगली आहे.
-x The police is looking for him. | The police are looking for him. | In Marathi too: पोलीस त्याला **शोधताहेत**. "The police" are many. | पोलीस त्याला शोधताहेत.
+x The police is looking for him. | The police are looking for him. | "The police" means **many officers**, just as in शोधताहेत. | पोलीस त्याला शोधताहेत.
 X The list of names are on the door. | The list of names is on the door. | You see "names", and "are" slips out. The main word is **"list"**, and there's only one. | नावांची यादी दारावर आहे.
 c You're reading out a report. Which line is correct?
 * The price of vegetables has gone up. | The main word is **"price"**, and it's one.

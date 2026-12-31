@@ -1,12 +1,13 @@
 {
  "id": "4-1",
  "chapter": 4,
+ "compareFirst": true,
  "title": "“A” or “the”",
  "titleMr": "“A” की “the”",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "flat",
-  "lead": "Marathi has no “a” and no “the”. घर मोठं आहे is enough, and the listener understands which house. In English, these little words tell your listener whether they should already know which one you mean.",
+  "lead": "You and a friend are looking at a house to rent. The front door is open, and dust is blowing in. How would you ask your friend to close it?",
   "hook": {
    "mr": "दार उघडं आहे. बंद कर ना.",
    "options": [
@@ -74,7 +75,7 @@
     {
      "wrong": "I have interview tomorrow.",
      "right": "I have an interview tomorrow.",
-     "why": "It’s new to the listener, so **“an interview”**. English doesn’t leave one thing bare.",
+     "why": "It’s one interview, and it’s **new to the listener**. Here, “a” becomes “an”, as you’ll see on the next pages.",
      "mr": "उद्या माझा इंटरव्ह्यू आहे."
     },
     {
@@ -86,9 +87,13 @@
     {
      "wrong": "I met one friend at the station.",
      "right": "I met a friend at the station.",
-     "why": "From एक, many people say “one”. But **“one” counts**: one friend, not two. To introduce someone, use “a”.",
+     "why": "It sounds as if you’re **counting**: one friend, not two. To introduce someone, use **“a”**.",
      "mr": "मला स्टेशनवर एक मित्र भेटला.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -236,8 +241,7 @@
    ],
    "model": {
     "mr": "आम्ही एक घर पाहिलं. घर मोठं आहे.",
-    "en": "We saw a house. The house is big.",
-    "notice": "First, the house is **new** to the listener. Then you **both know which one**."
+    "en": "We saw a house. The house is big."
    },
    "understand": {
     "loom": {
@@ -280,12 +284,12 @@
      ],
      "pick": 3
     },
-    "mr": "पहिल्यांदा सांगताना ऐकणाऱ्याला ते घर माहीत नसतं, म्हणून **“a house”**. दुसऱ्यांदा त्याला कळलेलं असतं, म्हणून **“the house”**. मराठीत “एक” कधी कधी येतो, पण “the” साठी शब्दच नाही.",
+    "mr": "पहिल्यांदा सांगताना ऐकणाऱ्याला ते घर **माहीत नसतं**. दुसऱ्यांदा त्याला ते **कळलेलं असतं**. मराठीत हा फरक आपण समजून घेतो, इंग्रजीत तो शब्दाने दाखवतात.",
     "en": "Ask one question: **does my listener know which one?** If not, use “a”. If yes, use **“the”**: you’ve already mentioned it, you can both see it, or there’s only one, such as the sun or the kitchen of a house."
    },
    "takeaway": [
-    "Can your listener ask “Which one?” Then “a”. If not, “the”.",
-    "“कोणतं?” असा प्रश्न पडेल? “a”. नाही पडणार? “the”."
+    "Would your listener ask “Which one?” Then “a”. If they already know, “the”.",
+    "ऐकणारा “कोणतं?” असं विचारेल? “a”. त्याला आधीच माहीत आहे? “the”."
    ]
   },
   {
@@ -310,7 +314,7 @@
     {
      "wrong": "She has a MBA from Pune.",
      "right": "She has an MBA from Pune.",
-     "why": "You say “em-B-A”, and **“em” starts with a vowel sound**. CVs get this wrong all the time.",
+     "why": "You say “em-B-A”, and **“em” starts with a vowel sound**. The sound decides, not the letter “M”.",
      "mr": "तिने पुण्यातून एमबीए केलंय.",
      "fluent": true
     }
@@ -399,8 +403,7 @@
    ],
    "model": {
     "mr": "माझी बहीण इंजिनियर आहे.",
-    "en": "My sister is an engineer.",
-    "notice": "English says that she’s **one of the many engineers** in the world: “an engineer”."
+    "en": "My sister is an engineer."
    },
    "understand": {
     "loom": {
@@ -431,12 +434,12 @@
      ],
      "pick": 2
     },
-    "mr": "मराठीत “इंजिनियर आहे” पुरतं. इंग्रजीत **पेशा सांगताना “a” किंवा “an” लागतंच**. आणि “an” हे अक्षरावर नाही, तर **उच्चारावर** ठरतं: an hour (आवर), a university (युनिव्हर्सिटी).",
+    "mr": "मराठीत “इंजिनियर आहे” पुरतं. इंग्रजीत **अनेक इंजिनियरांपैकी एक** असं सांगतात, म्हणून आधी “a” किंवा “an” येतं. कोणतं, ते अक्षरावर नाही, तर **उच्चारावर** ठरतं: an hour (आवर), a university (युनिव्हर्सिटी).",
     "en": "A person’s job always takes **“a” or “an”**: She’s a doctor, he’s an actor. Choose by **the sound**, not the letter. “Hour” starts with a vowel sound, so “an hour”, and “European” starts with a “y” sound, so “a European”."
    },
    "takeaway": [
-    "Jobs take “a” or “an”. Listen for a vowel sound: an hour, an MBA.",
-    "पेशा: a, an. आवाज ऐका: an hour, an MBA."
+    "A job takes “a” or “an”. Before a vowel sound, it’s “an”: an hour, an MBA.",
+    "पेशा सांगताना “a” किंवा “an”. पुढचा आवाज स्वराचा असेल, तर “an”: an hour, an MBA."
    ]
   }
  ],

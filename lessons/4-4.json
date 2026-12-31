@@ -1,12 +1,13 @@
 {
  "id": "4-4",
  "chapter": 4,
+ "compareFirst": true,
  "title": "“Is” or “are”",
  "titleMr": "“is” की “are”",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "gate",
-  "lead": "In a short sentence, nobody mixes up “is” and “are”. In a long one, the main word gets lost, and even newspapers slip. This lesson teaches you to find it.",
+  "lead": "Some boys are showing their passes at the college gate, and your brother is with them. How would you point him out to a friend?",
   "hook": {
    "mr": "त्या मुलांपैकी एक माझा भाऊ आहे.",
    "options": [
@@ -187,8 +188,7 @@
    ],
    "model": {
     "mr": "प्रत्येक विद्यार्थ्याकडे पास आहे.",
-    "en": "Each of the students has a pass.",
-    "notice": "There are many students, but the main word is **“each”**: one at a time."
+    "en": "Each of the students has a pass."
    },
    "understand": {
     "loom": {
@@ -225,12 +225,12 @@
      ],
      "pick": 2
     },
-    "mr": "मराठीतही “प्रत्येक विद्यार्थी **आला**“ म्हणतो, “आले” नाही. इंग्रजीतही तेच: each, every, everyone, one of **हे सगळे एकवचनी**. मधल्या “students” कडे बघू नका.",
+    "mr": "“प्रत्येक विद्यार्थी **आला**“ म्हणतो, “आले” नाही. इंग्रजीतही “each” आणि “every” एकाबद्दलच बोलतात. “Everyone” म्हणजे सगळे, पण इंग्रजीत तेही **एकवचनच** आहे.",
     "en": "**“Each”, “every”, “everyone”, “nobody” and “one of”** all take “is”, “has” or “does”. The words after “of” don’t decide, so cover them with your finger: Each (of the students) has a pass."
    },
    "takeaway": [
-    "Each has. Everyone is. One of them does.",
-    "प्रत्येक, सगळेजण, पैकी एक: एकवचन."
+    "“Each”, “every”, “everyone” and “one of” take “is”, “has” or “does”.",
+    "“each”, “every”, “everyone”, “one of”: नेहमी “is”, “has” किंवा “does”."
    ]
   },
   {
@@ -249,7 +249,7 @@
     {
      "wrong": "The police is looking for him.",
      "right": "The police are looking for him.",
-     "why": "In Marathi too: पोलीस त्याला **शोधताहेत**. “The police” are many.",
+     "why": "“The police” means **many officers**, just as in शोधताहेत.",
      "mr": "पोलीस त्याला शोधताहेत."
     },
     {
@@ -343,8 +343,7 @@
    ],
    "model": {
     "mr": "विद्यार्थ्यांची संख्या वाढतेय.",
-    "en": "The number of students is growing.",
-    "notice": "It’s about **the number**, and that’s one thing: “is”."
+    "en": "The number of students is growing."
    },
    "understand": {
     "loom": {
@@ -375,12 +374,12 @@
      ],
      "pick": 2
     },
-    "mr": "“संख्या वाढतेय” हे एकवचन आहे, आणि इंग्रजीतही **“the number is”**. पण **“a number of students”** म्हणजे बरेच विद्यार्थी, म्हणून तिथे **“are”**. “A” आणि “the” मुळे सगळा अर्थ बदलतो.",
+    "mr": "“संख्या वाढतेय” मध्ये आपण **एका आकड्याबद्दल** बोलतोय, म्हणून एकवचन, मराठीतही आणि इंग्रजीतही. पण “a number of students” म्हणजे **बरेच विद्यार्थी**, म्हणून ते अनेकवचन.",
     "en": "**“The number of”** talks about a figure: The number is 40. **“A number of”** means “several”, so it takes “are”. **“News”** and “maths” look like many but are one, and “people” and “police” are the other way round."
    },
    "takeaway": [
-    "The number is. A number of people are.",
-    "संख्या: is. बरेचसे: are."
+    "“The number of” is one figure: is. “A number of” means several: are.",
+    "“The number of” म्हणजे एक आकडा: is. “A number of” म्हणजे बरेच: are."
    ]
   }
  ],

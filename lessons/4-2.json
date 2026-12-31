@@ -1,12 +1,13 @@
 {
  "id": "4-2",
  "chapter": 4,
+ "compareFirst": true,
  "title": "When there’s no “the”",
  "titleMr": "“the” कधी नको?",
  "goal": {
   "menu": "What you’ll learn",
   "scene": "city",
-  "lead": "Once people learn “the”, they often put it everywhere: “The life is hard.” In Marathi, आयुष्य stands alone, and in English it does too. This lesson shows you when to leave the word out.",
+  "lead": "You’ve just arrived in a new city, and your new flatmate wants to know what you like. How would you say it?",
   "hook": {
    "mr": "मला मांजरी आवडतात.",
    "options": [
@@ -80,7 +81,7 @@
     {
      "wrong": "I love the music. What about you?",
      "right": "I love music. What about you?",
-     "why": "You mean **music in general**.",
+     "why": "“The music” is **the music you can hear now**. You mean **music in general**.",
      "mr": "मला संगीत खूप आवडतं. तुला?"
     },
     {
@@ -171,8 +172,7 @@
    ],
    "model": {
     "mr": "आयुष्य सोपं नसतं.",
-    "en": "Life isn’t easy.",
-    "notice": "It’s about **life in general**, everyone’s life, so there’s no “the”."
+    "en": "Life isn’t easy."
    },
    "understand": {
     "loom": {
@@ -203,12 +203,12 @@
      ],
      "pick": 0
     },
-    "mr": "आयुष्य, प्रेम, पैसा, माणसं: **सगळ्यांबद्दल बोलत असाल**, तर इंग्रजीत मराठीसारखंच, काहीच लावायचं नाही. “The life” म्हटलं, तर **कोणाचं तरी ठराविक आयुष्य** होतं: the life of a farmer.",
+    "mr": "आयुष्य, प्रेम, पैसा: **सगळ्यांबद्दल बोलताना** मराठीत आधी काहीच लागत नाही, आणि इंग्रजीतही नाही. “The life” म्हटलं, तर ते **कोणाचं तरी ठराविक आयुष्य** होतं: the life of a farmer.",
     "en": "For things in general, use **no “the”**: life, love, money, people, music. If you add words that say which one, “the” comes back: **the music in this film**, the people in our office."
    },
    "takeaway": [
-    "In general? No “the”. Which ones, exactly? “The”.",
-    "सगळ्यांबद्दल: काहीच नको. ठराविक: the."
+    "Speaking in general? No “the”. Which one, exactly? “The”.",
+    "सगळ्यांबद्दल बोलताय? काहीच नको. ठराविक गोष्ट? “the”."
    ]
   },
   {
@@ -233,7 +233,7 @@
     {
      "wrong": "I’m going to home.",
      "right": "I’m going home.",
-     "why": "“Home” already has “to” inside it: घरी is one word, and **“home”** is too.",
+     "why": "“Home” already has **“to” inside it**, just as घरी is one word.",
      "mr": "मी घरी चाललोय.",
      "fluent": true
     }
@@ -326,8 +326,7 @@
    ],
    "model": {
     "mr": "मी बसने कॉलेजला जाते.",
-    "en": "I go to college by bus.",
-    "notice": "You go there **to study**, so there’s no “the”. The bus is a way to travel, so it takes nothing either."
+    "en": "I go to college by bus."
    },
    "understand": {
     "loom": {
@@ -364,7 +363,7 @@
      ],
      "pick": 2
     },
-    "mr": "कॉलेजला, शाळेत, घरी, झोपायला: इथे **जागेपेक्षा तिथलं काम महत्त्वाचं** असतं, म्हणून “the” नको. To college म्हणजे शिकायला. **“To the college” म्हणजे फक्त त्या इमारतीत**.",
+    "mr": "“To college” म्हणजे शिकायला: इथे **जागेपेक्षा तिथलं काम महत्त्वाचं** आहे. “To the college” म्हणजे **फक्त त्या इमारतीत**. प्रवासाचं साधनही असंच एकटं येतं: by bus, by train.",
     "en": "When you go for **the usual reason**, there’s no “the”: at school, in bed, at work, go home, by train. With other places, use **“the”**: the bank, the market, the station, the cinema. Meals take nothing: have lunch, after dinner.",
     "also": [
      "Most names take nothing: Pune, India, Mount Abu. A few take “the”: **the Taj Mahal, the Ganga, the USA**.",
@@ -372,8 +371,8 @@
     ]
    },
    "takeaway": [
-    "To study, to sleep, to work: no “the”. The bank, the market: with “the”.",
-    "शिकायला, झोपायला, कामाला: “the” नको."
+    "Going there to study, sleep or work? No “the”. Other places take it: the bank, the market.",
+    "शिकायला, झोपायला, कामाला जाताय? “the” नको. बाकीच्या जागांना हवं: the bank, the market."
    ]
   }
  ],

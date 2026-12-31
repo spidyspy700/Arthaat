@@ -1,21 +1,22 @@
 title "A" or "the" | "A" की "the"
 scene flat
-lead Marathi has no "a" and no "the". घर मोठं आहे is enough, and the listener understands which house. In English, these little words tell your listener whether they should already know which one you mean.
+order new
+lead You and a friend are looking at a house to rent. The front door is open, and dust is blowing in. How would you ask your friend to close it?
 hook दार उघडं आहे. बंद कर ना. | *The door's open. Could you close it? | A door's open. Could you close it?
 hookloom दार;उघडं आहे;बंद कर ना > The door's;open;Could you close it? > 0-0! 1-1 2-2 ^0
 hookwhy दार कोणतं, ते **दोघांनाही माहीत आहे**: समोरचंच. म्हणून "the". **"A door"** म्हटलं, तर ऐकणारा विचारेल, "कोणतं दार?"
 
 = known | New: "a". You both know which: "the" | नवीन: "a". दोघांना माहीत: "the" | The | lens | New, or known
-m आम्ही एक घर पाहिलं. घर मोठं आहे. | We saw a house. The house is big. | First, the house is **new** to the listener. Then you **both know which one**.
+m आम्ही एक घर पाहिलं. घर मोठं आहे. | We saw a house. The house is big.
 l आम्ही;एक घर;पाहिलं;घर;मोठं आहे > We;saw;a house;The house;is big > 0-0 1-2 2-1 3-3! 4-4 ^3
-u पहिल्यांदा सांगताना ऐकणाऱ्याला ते घर माहीत नसतं, म्हणून **"a house"**. दुसऱ्यांदा त्याला कळलेलं असतं, म्हणून **"the house"**. मराठीत "एक" कधी कधी येतो, पण "the" साठी शब्दच नाही.
+u पहिल्यांदा सांगताना ऐकणाऱ्याला ते घर **माहीत नसतं**. दुसऱ्यांदा त्याला ते **कळलेलं असतं**. मराठीत हा फरक आपण समजून घेतो, इंग्रजीत तो शब्दाने दाखवतात.
 v Ask one question: **does my listener know which one?** If not, use "a". If yes, use **"the"**: you've already mentioned it, you can both see it, or there's only one, such as the sun or the kitchen of a house.
-k Can your listener ask "Which one?" Then "a". If not, "the". | "कोणतं?" असा प्रश्न पडेल? "a". नाही पडणार? "the".
+k Would your listener ask "Which one?" Then "a". If they already know, "the". | ऐकणारा "कोणतं?" असं विचारेल? "a". त्याला आधीच माहीत आहे? "the".
 g We saw a house near the station. The house is big. | near the station | It's **new**, so "a house". But there's one station that everyone knows, so "the station". | आम्ही स्टेशनजवळ एक घर पाहिलं. घर मोठं आहे.
 g We saw a house near the station. The house is big, and the owner showed us a room with a lovely view. | and the owner showed us a room with a lovely view | A house has an owner, so **"the owner"** needs no introduction. The room is new: "a room". | आम्ही स्टेशनजवळ एक घर पाहिलं. घर मोठं आहे, आणि मालकाने आम्हाला छान दृश्य दिसणारी एक खोली दाखवली.
-x I have interview tomorrow. | I have an interview tomorrow. | It's new to the listener, so **"an interview"**. English doesn't leave one thing bare. | उद्या माझा इंटरव्ह्यू आहे.
+x I have interview tomorrow. | I have an interview tomorrow. | It's one interview, and it's **new to the listener**. Here, "a" becomes "an", as you'll see on the next pages. | उद्या माझा इंटरव्ह्यू आहे.
 x Please open window. | Please open the window. | You can both see it, so **"the window"**. | कृपया खिडकी उघड.
-X I met one friend at the station. | I met a friend at the station. | From एक, many people say "one". But **"one" counts**: one friend, not two. To introduce someone, use "a". | मला स्टेशनवर एक मित्र भेटला.
+X I met one friend at the station. | I met a friend at the station. | It sounds as if you're **counting**: one friend, not two. To introduce someone, use **"a"**. | मला स्टेशनवर एक मित्र भेटला. | better
 c You bought a shirt and a bag. The bag tore the next day. What do you tell the shop?
 * The bag has torn already. | They know **which bag**: the one they sold you.
 - A bag has torn already. | Then they'll ask, **"Which bag?"**
@@ -26,16 +27,16 @@ s मी काल एक सिनेमा पाहिला. शेवट �
 no I saw one movie yesterday. Ending was nice. | I saw the film yesterday. A ending was nice.
 
 = job | "A" with jobs, and "an" with a sound | कामासाठी "a", आवाजासाठी "an" | an engineer | badge | One of many
-m माझी बहीण इंजिनियर आहे. | My sister is an engineer. | English says that she's **one of the many engineers** in the world: "an engineer".
+m माझी बहीण इंजिनियर आहे. | My sister is an engineer.
 l माझी बहीण;इंजिनियर;आहे > My sister;is;an engineer > 0-0 1-2! 2-1 ^2
-u मराठीत "इंजिनियर आहे" पुरतं. इंग्रजीत **पेशा सांगताना "a" किंवा "an" लागतंच**. आणि "an" हे अक्षरावर नाही, तर **उच्चारावर** ठरतं: an hour (आवर), a university (युनिव्हर्सिटी).
+u मराठीत "इंजिनियर आहे" पुरतं. इंग्रजीत **अनेक इंजिनियरांपैकी एक** असं सांगतात, म्हणून आधी "a" किंवा "an" येतं. कोणतं, ते अक्षरावर नाही, तर **उच्चारावर** ठरतं: an hour (आवर), a university (युनिव्हर्सिटी).
 v A person's job always takes **"a" or "an"**: She's a doctor, he's an actor. Choose by **the sound**, not the letter. "Hour" starts with a vowel sound, so "an hour", and "European" starts with a "y" sound, so "a European".
-k Jobs take "a" or "an". Listen for a vowel sound: an hour, an MBA. | पेशा: a, an. आवाज ऐका: an hour, an MBA.
+k A job takes "a" or "an". Before a vowel sound, it's "an": an hour, an MBA. | पेशा सांगताना "a" किंवा "an". पुढचा आवाज स्वराचा असेल, तर "an": an hour, an MBA.
 g My sister is an engineer with a big company. | with a big company | The listener doesn't know **which company** yet: "a big company". | माझी बहीण एका मोठ्या कंपनीत इंजिनियर आहे.
 g My sister is an engineer with a big company, and the company has an office in our street. | and the company has an office in our street | Now you **both know which company**: "the company". The office is new. | माझी बहीण एका मोठ्या कंपनीत इंजिनियर आहे, आणि त्या कंपनीचं आमच्या रस्त्यावर एक ऑफिस आहे.
 x He wants to become doctor. | He wants to become a doctor. | A job always takes **"a"** or "an". | त्याला डॉक्टर व्हायचंय.
 x We waited for a hour. | We waited for an hour. | The "h" is **silent**, so "hour" starts with a vowel sound. | आम्ही एक तास थांबलो.
-X She has a MBA from Pune. | She has an MBA from Pune. | You say "em-B-A", and **"em" starts with a vowel sound**. CVs get this wrong all the time. | तिने पुण्यातून एमबीए केलंय.
+X She has a MBA from Pune. | She has an MBA from Pune. | You say "em-B-A", and **"em" starts with a vowel sound**. The sound decides, not the letter "M". | तिने पुण्यातून एमबीए केलंय.
 c Your friend asks what your mother does. What do you say?
 * She's a teacher. | A job, so **"a teacher"**.
 - She's teacher. | In English, a job doesn't stand **alone**.
