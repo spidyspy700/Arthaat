@@ -3,19 +3,23 @@
 ← Back to [area](../CLAUDE.md) · Index: [PROJECTS.md](../../docs/PROJECTS.md)
 
 ## Goal
-A free website that teaches English through Marathi in two 30-day parts, 30 minutes a day. The user is
-the first learner.
+A free website that takes Marathi speakers from good English to precise, polished and witty English, in
+two 30-day parts, 30 minutes a day. The site is in English with Marathi meanings. The user is the first learner.
 
 ## Status (2026-12-31)
-Design and plan approved. Building Task 1 (the look) on branch `week-1`.
+The user rejected the first look: too basic and too much Marathi. New sample screens and a new Part 1
+syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
 
 ## Decisions
 - 2026-12-31 — Two 30-day parts: basics, then corporate English, style and humour — chosen by the user
   over one 30-day course or a topic library.
 - 2026-12-31 — No AI features in the website — user's decision.
+- 2026-12-31 — English-first site at upper-intermediate to advanced level, with ample Marathi for meaning.
+  No basic grammar — the user already has good English.
 
 ## Next steps
-**Resume here:** get the user's yes on the look (`mockups/look.html`), then Task 2 of the plan.
+**Resume here:** get the user's yes on the new look (`mockups/look.html`) and Part 1 syllabus (design,
+section 6), then revise the plan's Tasks 5-8 and start Task 2.
 
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and 60-day syllabus

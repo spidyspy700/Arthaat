@@ -12,6 +12,10 @@
 
 ← Back to [project notes](../../../NOTES.md)
 
+> **Paused, 2026-12-31.** The user changed the level (advanced, not basic) and the language (English, with ample
+> Marathi). The spec has the new syllabus and language rules. Until this plan is revised, Tasks 1-4 and 9 stand;
+> the content brief, Marathi button labels and `titleMr` / `textMr` fields in Tasks 5-8 are out of date.
+
 ## Global Constraints
 
 - No AI features, login, server, payments or framework. No npm dependencies.

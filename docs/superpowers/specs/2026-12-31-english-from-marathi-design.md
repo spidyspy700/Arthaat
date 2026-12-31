@@ -2,25 +2,28 @@
 
 ← Back to [project notes](../../../NOTES.md)
 
-**Status:** approved by the user (2026-12-31). Nothing is built yet.
-Lines marked *(my call)* were proposed by Claude and approved with the rest of the design.
+**Status:** the first version was approved on 2026-12-31. After seeing the sample screens, the user changed
+the level and the language the same day. This version waits for their approval.
+Lines marked *(my call)* are proposals to correct.
 
 ## 1. Why
 
-The user wants a tool that teaches English through Marathi. Half an hour a day of interactive lessons
-should complete the basics in 30 days. The user is also the first learner. Their own goals:
+The user already has good English and does not want very basic lessons. They want detailed lessons that
+take them from good to precise, polished and witty, in half an hour a day. The website is in English,
+with ample portions that explain meanings in Marathi. The user is the first learner. Their own goals:
 
 - write and speak grammatically correct English
 - form complex sentences
 - improve corporate communication
 - by the end, sound funny and sophisticated
 
-It should be an online page that anyone can open.
+It should be an online page that anyone can open. It suits Marathi speakers who already manage everyday
+English; complete beginners are not the audience.
 
 ## 2. Goals, limits and what would make it fail
 
 **Goals**
-- Part 1 (30 days): English basics and grammar, explained in Marathi.
+- Part 1 (30 days): advanced grammar and complex sentences, taught in English with Marathi meanings.
 - Part 2 (30 days): corporate communication, style and humour.
 - About 30 minutes a day, and mostly doing rather than reading.
 
@@ -33,8 +36,8 @@ It should be an online page that anyone can open.
 - the grammar is thin, so the learner's time is wasted *(user, 2026-12-31)*
 - it feels like a grammar textbook on a screen
 - it marks a correct answer wrong and gives no way to say so
-- someone who already knows a topic has to sit through it
-- the Marathi sounds translated or like a government textbook
+- it teaches things a good English speaker already knows
+- the whole site is in Marathi, or the Marathi sounds translated or like a government textbook
 
 ## 3. Approaches considered
 
@@ -46,7 +49,7 @@ It should be an online page that anyone can open.
 
 ## 4. What the learner does
 
-**First visit.** A short Marathi welcome, then five writing prompts. The answers are saved and shown
+**First visit.** A short welcome in English, then five writing prompts. The answers are saved and shown
 beside new answers to the same prompts on Day 30 and Day 60, so progress is visible *(my call)*.
 
 **Home page.** One large button, "Start today's lesson", and a map of the 60 days.
@@ -56,7 +59,7 @@ beside new answers to the same prompts on Day 30 and Day 60, so progress is visi
 | Time | Step | What happens |
 |---|---|---|
 | 3 min | Quick test | 8 questions on today's topic. 7 or more correct: offer to skip the day |
-| 10 min | The rule | Detailed explanation in Marathi: the full rule, why it works that way, exceptions, common mistakes and many examples with audio |
+| 10 min | The rule | Detailed explanation in English: the full rule, shades of meaning, exceptions, common mistakes and many examples with audio, with Marathi meanings throughout |
 | 10 min | Practice | About 15 exercises, easiest first, including old mistakes that are due |
 | 4 min | Reading | A short story, email or conversation with 3 questions |
 | 3 min | Writing | 3 sentences, then a model answer and a checklist |
@@ -79,12 +82,12 @@ the 40 questions count towards the score, because the site cannot mark free writ
 
 | Type | Example | How it is marked |
 |---|---|---|
-| Arrange the words | go / I / to school | Matches an accepted order |
-| Fill the gap | She ___ to work by train. (goes) | Matches an accepted answer |
-| Choose the best | Which reply is more polite? | One correct option, with a reason for every option |
-| Fix the mistake | "He don't know." | Matches an accepted answer |
-| Join the sentences | "It was raining. We went out." + although | Matches an accepted answer |
-| Marathi to English | मला भूक लागली आहे. | Matches an accepted answer |
+| Arrange the parts | not only / did she / finish early | Matches an accepted order |
+| Fill the gap | By Friday, we ___ the audit. (will have finished) | Matches an accepted answer |
+| Choose the best | Which line raises the problem without blaming anyone? | One correct option, with a reason for every option |
+| Fix the mistake | "Having read the report, the numbers looked wrong." | Matches an accepted answer |
+| Join the sentences | "The team was small. It met every deadline." + despite | Matches an accepted answer |
+| Marathi to English | त्यांना मेल मिळाला नसणार. | Matches an accepted answer |
 | Write your own | An email asking for a delayed report | Not marked: model answer and checklist |
 
 **Marking rules** *(my calls)*
@@ -93,7 +96,8 @@ the 40 questions count towards the score, because the site cannot mark free writ
 - Every typed exercise lists all the reasonable correct answers its author can think of.
 - If a typed answer does not match, show the closest accepted answer with the differences highlighted,
   plus a "Mine is also correct" button. That button counts the answer as correct.
-- Every wrong answer gets a one-line reason in Marathi.
+- Every wrong answer gets a short reason in English, with the Marathi meaning when the difference is one of
+  meaning.
 
 **Old mistakes come back** 1, 3 and 7 days later, up to 6 in one day. If more
 are due, the oldest come first. Mistakes in quick tests and review tests join the list too, even when the
@@ -101,39 +105,39 @@ day is skipped. An exercise leaves the list after it is answered correctly on al
 
 ## 6. Syllabus
 
-### Part 1: Basics (Days 1-30)
+### Part 1: Precise and complex English (Days 1-30)
 
 | Day | Topic |
 |---|---|
-| 1 | Sentence order: subject, verb, object (Marathi puts the verb last) |
-| 2 | Nouns, plurals and pronouns |
-| 3 | is / am / are, have / has (मला भूक लागली आहे → I am hungry) |
-| 4 | a / an / the: first mention and known things |
-| 5 | When to use "the" and when to use nothing |
-| 6 | Questions and negatives with do / does, and question words |
+| 1 | a / an / the: general, specific and shared knowledge |
+| 2 | Articles with abstract nouns, institutions and job titles |
+| 3 | Present perfect or past: what each one implies |
+| 4 | Verbs that take no preposition, or a surprising one ("discuss it", "comprise", "emphasise") |
+| 5 | Indian English that confuses people elsewhere ("do the needful", "revert", "prepone") |
+| 6 | Agreement in tricky subjects ("one of the people who are", "neither", "a number of") |
 | 7 | **Review and test 1** |
-| 8 | Simple present and present continuous (including "I know", not "I am knowing") |
-| 9 | Simple past, irregular verbs, and did |
-| 10 | Past continuous and "used to" |
-| 11 | Present perfect compared with simple past |
-| 12 | since / for, perfect continuous, past perfect |
-| 13 | Talking about the future |
+| 8 | Continuous forms and states |
+| 9 | Ordering past events: past perfect and its alternatives |
+| 10 | Four ways to talk about the future, including "will have done" |
+| 11 | can, may, might, could: certainty and tact |
+| 12 | should have, must have, might have, could have |
+| 13 | The passive: when it is tactful and when it is evasive |
 | 14 | **Review and test 2** |
-| 15 | Prepositions of time and place |
-| 16 | Prepositions of movement, and verbs with prepositions ("discuss it", not "discuss about it") |
-| 17 | can, could, may, might |
-| 18 | should, must, have to, and polite requests with would |
-| 19 | Active and passive |
-| 20 | Reported speech |
+| 15 | How a complex sentence is built: main and dependent clauses |
+| 16 | although, despite, whereas, unless, provided that |
+| 17 | who, which, that, whose; extra information and essential information |
+| 18 | Conditions, including mixed ones ("If we had hired earlier, we would be ready now") |
+| 19 | "Having reviewed the data, ...": participle clauses and dangling ones |
+| 20 | Reported speech and indirect questions ("Could you tell me when it is due?") |
 | 21 | **Review and test 3** |
-| 22 | Adjectives, adverbs and comparisons |
-| 23 | and, but, so, because; avoiding run-on sentences |
-| 24 | although, while, whereas, unless |
-| 25 | who, which, that |
-| 26 | if sentences |
-| 27 | "to do" or "doing" |
-| 28 | Building complex sentences and a paragraph |
-| 29 | Punctuation and mixed revision |
+| 22 | "to do" or "doing", and when the meaning changes |
+| 23 | Emphasis: "Not only did...", "What matters is...", "It was ... that" |
+| 24 | Parallel structure |
+| 25 | Linking ideas across sentences without "moreover" every time |
+| 26 | Commas, semicolons, colons and dashes |
+| 27 | Fixing sentences that run on or lose their way |
+| 28 | Building a paragraph that argues a point |
+| 29 | Editing your own writing: a repeatable checklist |
 | 30 | **Final test 1** and the five writing prompts again |
 
 ### Part 2: Sounding good (Days 31-60)
@@ -158,7 +162,7 @@ day is skipped. An exercise leaves the list after it is answered correctly on al
 | 46 | Cutting needless words |
 | 47 | Sounding confident, and softening when needed |
 | 48 | Sentence length and rhythm |
-| 49 | Matching structure and emphasis |
+| 49 | Ending a sentence on the word that matters |
 | 50 | Words that naturally go together |
 | 51 | **Review and test 6** |
 | 52 | Idioms: which to use and which to avoid |
@@ -171,12 +175,15 @@ day is skipped. An exercise leaves the list after it is answered correctly on al
 | 59 | Telling a short, funny story |
 | 60 | **Final test 2** and the five writing prompts again |
 
-## 7. Language rules for lessons *(my calls)*
+## 7. Language rules for lessons *(my calls unless marked)*
 
-- **Marathi:** everyday spoken Marathi in Devanagari. Give each grammar term in English, with the
-  Marathi term once: noun (नाम).
-- **How much Marathi:** full explanations in Part 1. In Part 2, explain in simple English with Marathi
-  help for hard words and for the point of a joke.
+- **Main language:** English, for the whole site: buttons, headings, explanations and instructions
+  *(user, 2026-12-31)*.
+- **Marathi, in ample portions** *(user, 2026-12-31)*: everyday spoken Marathi in Devanagari, visible
+  without tapping. Use it for the meaning of important examples, for differences that Marathi makes
+  clearer, for hard words, and for the point of a joke. About a quarter of each lesson *(my call)*.
+- **Level:** upper-intermediate to advanced. Never explain what a noun or verb is, or drill simple tenses.
+  Every lesson must contain something a good speaker often gets wrong or has not noticed.
 - **English:** Indian and British spelling (organise, colour).
 - **Situations:** adult daily life and office life in Maharashtra: trains, banks, family, meetings.
   Use invented companies and people, never the user's employer or data.
