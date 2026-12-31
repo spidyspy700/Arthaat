@@ -110,7 +110,7 @@ the tests check its pattern for every lesson.
 
 **Read line by line (rule 11):** the start page, 1.1, 1.2 and 1.3 (2026-12-31).
 
-**Resume here:** the chapter 1 test (lesson 4) is built: `lessons/1-4.json` (`kind: "test"`), screens in `js/chapter-test.js`, its own checks in `tests/chapter-tests.test.js`. The new start page (swiped on phones) and grouped lesson pages are done. Online at arthaat.pages.dev is commit 587aacb (uploaded 2026-12-31), **without** the laptop's one-scene steps; that waits for the user's yes. Next: the user tries it on a real phone and with a real learner; then the outline of lesson 5 (Tenses), best in a fresh chat.
+**Resume here:** the chapter 1 test (lesson 4) is built: `lessons/1-4.json` (`kind: "test"`), screens in `js/chapter-test.js`, its own checks in `tests/chapter-tests.test.js`. The new start page (swiped on phones) and grouped lesson pages are done. Online at arthaat.pages.dev is commit 3281dc3 (uploaded 2026-12-31), with the one-scene steps. Next: the user tries it on a real phone and with a real learner; then the outline of lesson 5 (Tenses), best in a fresh chat.
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 
