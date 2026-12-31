@@ -9,7 +9,7 @@
 <body>
 <button id="menu" type="button" aria-expanded="false" aria-controls="lessons"><b></b><span>All lessons</span></button>
 <aside id="lessons" aria-label="Lessons"></aside>
-<div class="page"><main tabindex="-1"></main></div>
+<div class="page"><div class="themes" role="group" aria-label="Colour theme"></div><main tabindex="-1"></main></div>
 <script type="module">
 // Preview of Day 1. Answers are checked by the app's real marking code; nothing is saved.
 import { mark } from '../js/marking.js';
@@ -209,7 +209,9 @@ function stage(b) {
     both.append(reply, mean); effect.append(both);
     redraw?.();
   }
-  box.append(dials[0], sentence, dials[1], effect);
+  const ground = el('div', 'stage__ground');
+  ground.append(dials[0], sentence, dials[1]);
+  box.append(ground, effect);
   return { box, draw };
 }
 
@@ -220,7 +222,7 @@ function people({ n, cross }) {
     const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), path = document.createElementNS(svg.namespaceURI, 'path');
     svg.setAttribute('viewBox', '0 0 30 42');
     path.setAttribute('d', 'M15 1a8 8 0 1 1 0 16a8 8 0 0 1 0-16ZM1 42V32a12 12 0 0 1 12-12h4a12 12 0 0 1 12 12v10Z');
-    if (i === 0 || cross) svg.setAttribute('class', i === 0 ? 'is-her' : 'is-cross');
+    if (i > 0 && cross) svg.setAttribute('class', 'is-out');
     svg.append(path); row.append(svg);
   }
   return row;
@@ -390,6 +392,22 @@ function finish() {
 }
 
 addEventListener('hashchange', () => { show(location.hash.slice(1)); scrollTo(0, 0); main.focus({ preventScroll: true }); });
+/* Preview only: try the colour themes */
+const themes = [['hapus', 'Hapus mango'], ['warli', 'Warli wall'], ['evening', 'Evening']], bar = $('.themes');
+function setTheme(name) {
+  document.documentElement.dataset.theme = name;
+  try { sessionStorage.setItem('preview-theme', name); } catch { /* the choice just isn't kept */ }
+  [...bar.children].forEach((b) => b.dataset.name && b.setAttribute('aria-pressed', b.dataset.name === name));
+}
+bar.append(el('span', '', 'Compare colours:'));
+for (const [name, label] of themes) {
+  const b = button('', '', () => setTheme(name)), swatch = el('i');
+  swatch.dataset.theme = name; b.dataset.name = name; b.append(swatch, label); bar.append(b);
+}
+let saved;
+try { saved = sessionStorage.getItem('preview-theme'); } catch { /* start with the first */ }
+setTheme(themes.some(([name]) => name === saved) ? saved : 'hapus');
+
 addEventListener('resize', () => redraw?.());
 show(location.hash.slice(1));
 document.fonts.ready.then(() => redraw?.());

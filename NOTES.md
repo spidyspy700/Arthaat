@@ -27,6 +27,12 @@ syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
   Pane: today's steps on one thread, then the rest of the week; behind "All lessons" below 600px. Orange means
   "you": progress, the current step and Continue. Marigold stays for the word being learned.
 
+- 2026-12-31 — The user rejected orange as an extra accent ("just fitting in the colour"). New rule: one strong
+  colour owns one big area, the ground under the sentence being worked on; one filled button per screen;
+  Marathi always has its own colour. Three themes in the preview (top bar), waiting for the user's choice:
+  Hapus mango (recommended), Warli wall, Evening. After the choice, delete the other two and the top bar.
+  Guidance read, not installed: `better-colors` (jakubkrehel/skills, MIT) and `colorize` (pbakaus/impeccable).
+
 ## Next steps
 **Resume here:** PAUSED by the user (Tasks 1-3 of the plan are done). Get their yes on the rebuilt Day 1 preview
 (`mockups/day-1.html`), then change the plan's Tasks 5-8 to this page shape (two steps per idea: change the
