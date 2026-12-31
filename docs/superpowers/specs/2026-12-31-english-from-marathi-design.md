@@ -162,7 +162,8 @@ Sagar (commerce), Isha (literature, now in a content team), Meher (writing a mas
 
 **Grammar first, then situations** *(user, 2026-12-31: "develop there grammar first with our tool then the use it in
 situaltions")*. Chapters 1-9 are grammar (42 portions) and 10-14 are situations (18). Each chapter uses only what came before
-it. Every grammar lesson has one topic and clear takeaways, and ends with the learner's own sentences, so the grammar gets
+it. A lesson-by-lesson proposal, with the Marathi sentence and takeaway of each, is in the [lesson plan](2026-12-31-lesson-plan.md);
+once the user approves it, it replaces the table below. Every grammar lesson has one topic and clear takeaways, and ends with the learner's own sentences, so the grammar gets
 used at once. The last portion of a chapter is its test. Names and counts live in `js/course.js`.
 
 | Chapter | Portions | Lessons |

@@ -79,6 +79,9 @@ Work is on branch `week-1`.
   answers to `tests/fair-answers.test.js`; the tests also fail when a story has changed since it was recorded.
 
 ## Next steps
+**First:** the [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md) is waiting for the user's yes: one pattern ("one thought, growing"),
+all 60 parts, and a test with three readers per chapter. Lesson 1 would be raised to it. Agree each lesson's plan before writing it.
+
 **Waiting for the user:** whether lesson 1.1, "Word order", is clear, best tested with the same person who found the first
 version confusing. Also how Emma's English and Sanjay's Marathi sound.
 
