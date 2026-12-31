@@ -1,4 +1,6 @@
-# Roj English (working name): design
+# Nemka (नेमका): design
+
+Named on 2026-12-31 by the user; earlier working name: Roj English. नेमका means exact. Line: "Say exactly what you mean."
 
 ← Back to [project notes](../../../NOTES.md)
 

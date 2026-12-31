@@ -55,5 +55,5 @@ if (process.argv[1] && path.resolve(process.argv[1]) === thisFile) {
     console.error(error.code === 'EADDRINUSE' ? `Port ${port} is already in use.` : error.message);
     process.exit(1);
   });
-  server.listen(port, '127.0.0.1', () => console.log(`Roj English: http://127.0.0.1:${port}`));
+  server.listen(port, '127.0.0.1', () => console.log(`Nemka: http://127.0.0.1:${port}`));
 }
