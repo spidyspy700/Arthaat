@@ -12,7 +12,7 @@ No hints, and no label saying which lesson a question comes from. One question f
 | # | Type | Question | Answer | Checks |
 |---|---|---|---|---|
 | 1 | Choose | Your friends don't know that Alibag has a fort. What do you say? "An old fort is there near the beach." / "There's an old fort near the beach." / "It's an old fort near the beach." | There's an old fort near the beach. | 2, "there" |
-| 2 | Correct | I'll book by tonight the rooms. | I'll book the rooms by tonight. | 1, place and time |
+| 2 | Correct | I'll book before Friday the rooms. | I'll book the rooms before Friday. | 1, place and time |
 | 3 | Arrange | हॉटेल बीचपासून किती लांब आहे, ते सांगाल का? | Could you tell me how far the hotel is from the beach? | 3, ask politely |
 | 4 | Say | पावसात गाडी चालवणं कठीण असतं, म्हणून बसने गेलेलं बरं. | It's difficult to drive in the rain, so it's better to go by bus. | 2, "it" |
 | 5 | Choose | "Did you paid for the bus?" / "You paid for the bus or not?" / "Did you pay for the bus?" | Did you pay for the bus? | 3, ask directly |
