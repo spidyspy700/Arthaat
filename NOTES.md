@@ -82,7 +82,7 @@ Work is on branch `week-1`.
 **Done:** lessons 1.1 "Word order" and 1.2 "It" and "there" follow the approved [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md);
 the tests check its pattern for every lesson.
 
-**Resume here:** show the user the outline of 1.3, Questions (material in `lessons/drafts/1-2.json`); write it after their yes. Then the chapter
+**Resume here:** the [outline of 1.3](docs/superpowers/specs/outline-1-3-questions.md), Questions, waits for the user's yes; write it only then. Then the chapter
 test and three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 
