@@ -1,12 +1,13 @@
 {
   "id": "1-2",
   "chapter": 1,
+  "compareFirst": true,
   "title": "“It” and “there”",
   "titleMr": "“it” आणि “there”",
   "goal": {
     "menu": "What you’ll learn",
     "scene": "station",
-    "lead": "Marathi can leave out a few small words that English always needs. This lesson shows you where they go, so that nobody has to guess what you mean.",
+    "lead": "At the station, a friend asks about your parcel. It came yesterday, and it’s still closed. How would you tell them?",
     "hook": {
       "mr": "पार्सल काल आलं, पण अजून उघडलं नाही.",
       "options": [
@@ -78,8 +79,7 @@
       "art": "train",
       "model": {
         "mr": "तीन तास लागतात.",
-        "en": "It takes three hours.",
-        "notice": "Nobody is doing anything here, so **“it”** **takes the place of “who”**."
+        "en": "It takes three hours."
       },
       "understand": {
         "loom": {
@@ -104,8 +104,8 @@
           ],
           "pick": 0
         },
-        "mr": "मराठीत “तीन तास लागतात” एवढं पुरतं. इंग्रजी वाक्याला मात्र **सुरुवातीला “कोणी” लागतंच**. कोणीच काही करत नसेल, तर ती **रिकामी जागा “it” भरतं**: It takes three hours.",
-        "en": "In the picture above, no Marathi word is joined to “it”. An English sentence needs **something in the “who” place**, even when nobody is doing anything. So use “it” for **time, distance and weather**, and in sentences like “It’s better to wait”."
+        "mr": "मराठीत “तीन तास लागतात” एवढं पुरतं. इंग्रजी वाक्याला मात्र **सुरुवातीला “कोणी” लागतंच**. वेळ, अंतर किंवा हवामान सांगताना “कोणी” नसतं, म्हणून ती जागा “it” घेतं.",
+        "en": "In the picture, no Marathi word is joined to “it”. An English sentence needs **something in the “who” place**, even when nobody is doing anything. So use “it” for **time, distance and weather**, and in sentences like “It’s better to wait”."
       },
       "takeaway": [
         "If nobody is doing the action, start with “it”.",
@@ -398,8 +398,7 @@
       "art": "fork",
       "model": {
         "mr": "सहा वाजता एक ट्रेन आहे.",
-        "en": "There’s a train at six.",
-        "notice": "The train is **news** to the listener, so the sentence starts with “there’s”."
+        "en": "There’s a train at six."
       },
       "understand": {
         "loom": {
@@ -593,8 +592,7 @@
       "art": "ticket",
       "model": {
         "mr": "मी तिकीट काढून मीराला पाठवलं.",
-        "en": "I booked the ticket and sent it to Meera.",
-        "notice": "Sent what? **English has to say it**: “it”, the ticket."
+        "en": "I booked the ticket and sent it to Meera."
       },
       "understand": {
         "loom": {
@@ -625,7 +623,7 @@
           ],
           "pick": 2
         },
-        "mr": "मराठीत तिकीट एकदा सांगितलं, की पुढच्या क्रियेला ते पुन्हा सांगावं लागत नाही. इंग्रजीत send, receive, like अशा प्रत्येक क्रियेला **तिची वस्तू लागते**: booked the ticket, sent it. **एकच असेल तर “it”**, **जास्त असतील तर “them”**.",
+        "mr": "मराठीत तिकीट एकदा सांगितलं, की पुढच्या क्रियेला ते पुन्हा सांगावं लागत नाही. इंग्रजीत send, receive, like अशा प्रत्येक क्रियेला **तिची वस्तू लागते**: booked the ticket, sent it.",
         "en": "Here too, no Marathi word is joined to “it”. Marathi names the ticket once, and the second action understands it. In English, actions such as send, receive, find and like **need their thing every time**."
       },
       "takeaway": [
@@ -666,7 +664,7 @@
         {
           "wrong": "Yes, I received.",
           "right": "Yes, I received it.",
-          "why": "In Marathi, हो, मिळालं is a full answer. In English, “received” needs **its thing**.",
+          "why": "In Marathi, हो, मिळालं is a full answer. In English, say **what you received**: “it”.",
           "mr": "हो, मिळालं.",
           "fluent": true
         }
@@ -1231,7 +1229,7 @@
       "accepted": [
         "She has just finished her lunch."
       ],
-      "reason": "From lesson 1: “just” goes **right after the helper**, “has”."
+      "reason": "From lesson 1: “just” goes **right after “has”**."
     },
     {
       "id": "t5",

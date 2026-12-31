@@ -1,12 +1,13 @@
 {
   "id": "1-3",
   "chapter": 1,
+  "compareFirst": true,
   "title": "Questions",
   "titleMr": "प्रश्न",
   "goal": {
     "menu": "What you’ll learn",
     "scene": "tapri",
-    "lead": "A Marathi question keeps the order of a plain sentence. An English question changes the order, but only when you ask directly. This lesson shows you when to change it, and when to leave it alone.",
+    "lead": "Near the tea stall, a girl looks lost, and you’d like to help. You ask the tea seller. How would you say it?",
     "hook": {
       "mr": "तिला कुठे जायचंय, माहीत आहे का?",
       "options": [
@@ -78,8 +79,7 @@
       "art": "train",
       "model": {
         "mr": "ट्रेन कधी सुटते?",
-        "en": "When does the train leave?",
-        "notice": "This is a direct question, so **“does”** comes **before “the train”**."
+        "en": "When does the train leave?"
       },
       "understand": {
         "loom": {
@@ -110,7 +110,7 @@
           ],
           "pick": 1
         },
-        "mr": "मराठीत प्रश्नाचा क्रम साध्या वाक्यासारखाच असतो: ट्रेन सहाला सुटते, ट्रेन कधी सुटते. इंग्रजीत थेट प्रश्न विचारताना “does”, “did” किंवा “is” असा शब्द **व्यक्ती किंवा वस्तूच्या आधी** येतो. म्हणून इथे “the train” च्या आधी “does” आहे.",
+        "mr": "मराठीत प्रश्नाचा क्रम साध्या वाक्यासारखाच असतो: ट्रेन सहाला सुटते, ट्रेन कधी सुटते. इंग्रजीत थेट विचारताना **क्रम बदलतो**: the train leaves, does the train leave.",
         "en": "The plain sentence is “The train leaves at six”. To ask, **put “does” before “the train”**, and change “leaves” to “leave”. If the sentence already has “is”, “has” or “can”, **move that word instead**: “The train is late” becomes “Is the train late?”",
         "also": [
           "“Who called?” needs no “did”. You’re asking **who did the action**, so **“who”** is already in the right place.",
@@ -254,8 +254,7 @@
       "art": "bubble",
       "model": {
         "mr": "स्टेशन कुठे आहे, ते सांगाल का?",
-        "en": "Could you tell me where the station is?",
-        "notice": "“Is” comes **after “the station”**, as it does in a plain sentence."
+        "en": "Could you tell me where the station is?"
       },
       "understand": {
         "loom": {
@@ -292,7 +291,7 @@
           ],
           "pick": 3
         },
-        "mr": "“Could you tell me” हाच इथे प्रश्न आहे, आणि त्यात “could” आधी आलंच आहे. म्हणून पुढच्या भागात **क्रम बदलत नाही**: where the station is. मराठीसारखंच, “is” शेवटी येतं.",
+        "mr": "“Could you tell me” हाच इथे प्रश्न आहे, आणि त्यात “could” आधी आलंच आहे. म्हणून **पुढचा भाग प्रश्न राहत नाही**: where the station is. मराठीसारखंच, “is” शेवटी येतं.",
         "en": "“Could you” already **does the asking**, so the rest keeps **the plain order**. “Does” and “did” aren’t needed either: “When does it open?” becomes “Could you tell me when it opens?” Do the same after “Do you know” and “I don’t know”."
       },
       "takeaway": [
@@ -568,8 +567,7 @@
       "art": "lens",
       "model": {
         "mr": "ट्रेन वेळेवर आहे का, ते बघतो.",
-        "en": "I’ll check whether the train is on time.",
-        "notice": "“Whether” **does the work of का**, but it comes **before “the train is on time”**."
+        "en": "I’ll check whether the train is on time."
       },
       "understand": {
         "loom": {
@@ -606,7 +604,7 @@
           ],
           "pick": 1
         },
-        "mr": "“का” आला, की **उत्तर “हो” किंवा “नाही”** असतं. मराठीत “का” त्या भागाच्या शेवटी येतो. इंग्रजीत त्याचं काम “whether” करतो, पण तो **सुरुवातीला** येतो: whether the train is on time.",
+        "mr": "“का” आला, की **उत्तर “हो” किंवा “नाही”** असतं. इंग्रजीत “का” चं काम “whether” करतो: whether the train is on time.",
         "en": "Use “whether” **when the answer is yes or no**. After it, keep **the plain order**: the train is on time. In everyday English, you can also use “if”: I’ll check if the train is on time."
       },
       "takeaway": [
