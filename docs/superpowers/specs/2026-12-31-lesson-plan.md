@@ -11,7 +11,10 @@ you understand better)". So: **understand it in Marathi, use it in English.**
 
 That gives every lesson one job: **show one difference between Marathi and English, and how to use it well.**
 
-- **Who:** someone who knows English, is midway, and wants to be advanced. Final year to first job, any field.
+**The core skill** *(user, 2026-12-31: "we are trying to give our users a core skill after they complete our course")*: **take any thought in Marathi and say it in English, on the spot,
+without translating word for word: plainly, with polish, or with wit.** Every lesson, test and chapter must build this. Knowing the rule isn't the skill; saying the sentence is.
+
+- **Who:** anyone who knows English but isn't yet polished at speaking and writing at an advanced level (widened by the user, 2026-12-31). Not beginners.
 - **What they want:** clear long sentences, complex emails, confident speech, better reading, serials and songs, some wit.
 - **Feeling:** a tool that respects them. It never suggests that their English is weak.
 
@@ -110,6 +113,7 @@ About 30 minutes, the length the user approved.
     ([Golman and Loewenstein](https://www.cmu.edu/dietrich/sds/docs/golman/golman_loewenstein_curiosity.pdf)), and guessing before being taught helps memory even when the guess is wrong
     ([Richland, Kornell and Kao](https://learninglab.uchicago.edu/Pre-Testing_files/RichlandKornellKao.pdf)).
 16. **Marathi is the help, never the fault.** The core idea is learning English through Marathi, so the opening says that plainly. Never present Marathi as something hiding in, or spoiling, a learner's English *(user, 2026-12-31, about "There's a little Marathi in your English")*.
+17. **Build the skill, not only the knowledge.** Learners start from the Marathi thought and make the English themselves. In every chapter test, at least half the questions are "Say it", and something real is written. Choosing and arranging only prepare for that.
 
 ## 7. Every grammar lesson
 
