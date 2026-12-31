@@ -111,15 +111,18 @@ the tests check its pattern for every lesson.
 **Read line by line (rule 11):** the start page, 1.1, 1.2 and 1.3 (2026-12-31).
 
 **Resume here:** the user said (2026-12-31) "complete all the lessons and chapters", so write on without asking for each outline.
-Chapters 1 to 8 are written (lessons 1 to 39: `1-1` to `8-7`). **Next: `9-1`, then on to `14-2`**, two chapters per chat to save tokens. For each chapter:
+Chapters 1 to 13 are written (lessons 1 to 58: `1-1` to `13-2`), and every lesson that isn't a test has a `+ speak` step. **Next: chapter 14, `14-1` and `14-2`** (the last lesson is the course's final test; look at `finished()` in `mockups/lesson.html` first: a test at the very end asks for a chapter 15 that doesn't exist, and `index.html` says that more is being written). Then the features in [Codex's plan](docs/CODEX-PLAN.md). For each chapter:
 1. Read its table in the [lesson plan](docs/superpowers/specs/2026-12-31-lesson-plan.md) (section 7, or 8 for chapters 10 to 14) and [WRITING-LESSONS](docs/WRITING-LESSONS.md), with one finished script as the pattern (`lessons/source/4-3.txt`; a chapter test: `4-5.txt`). Nothing else is needed.
 2. Write `lessons/source/<id>.txt`, two lessons per step, then `bash tools/check-lessons.sh <ids>`. It adds them to `js/course.js`, builds them and prints only what fails.
    Small changes: `python tools/edit-lessons.py` (`@id`, then `old ||| new` lines).
 3. `node tools/browser-check/pages.mjs <empty temp folder> <ids>` opens every page at laptop and phone size. Then commit, and move the "Next" above.
 
-After `14-2`: read every lesson again line by line, test on laptop and phone, `python tools/build-site.py`, and **ask before uploading** (online is still commit 3281dc3, with chapter 1 only). Voices stay paused until then. The user should read the Marathi; no learner has seen chapters 2 to 8 yet.
+After `14-2`: read every lesson again line by line, test on laptop and phone, `python tools/build-site.py`, and **ask before uploading** (online is still commit 3281dc3, with chapter 1 only). Voices stay paused until then. The user should read the Marathi; no learner has seen chapters 2 to 13 yet.
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
+
+**Private view (only the user, signed in to Claude): https://claude.ai/artifact/2kd5Py562eWEdq8tXMLjqT**, lessons 1 to 58, no recordings and no microphone there. Made from `private-view/` (not in git): `site/` with all lessons in one `lessons/all.json`.
+If port 8090 is taken: `PORT=8092 node tools/serve.js`, and `PORT=8092` before `pages.mjs`. All 606 pages opened without a problem at both sizes on 2027-01-01.
 
 **Test copy online: https://arthaat.pages.dev** *(user, 2026-12-31: Cloudflare, to test on a real learner)*. Cloudflare Pages project `arthaat`, uploaded by hand from the
 browser pane, where the user is signed in. Hidden from search engines. **It doesn't update itself:** run `python tools/build-site.py`, then open the project >

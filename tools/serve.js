@@ -49,7 +49,7 @@ export function createSiteServer(root) {
 
 const thisFile = fileURLToPath(import.meta.url);
 if (process.argv[1] && path.resolve(process.argv[1]) === thisFile) {
-  const port = 8090;
+  const port = Number(process.env.PORT) || 8090;
   const server = createSiteServer(path.dirname(path.dirname(thisFile)));
   server.on('error', (error) => {
     console.error(error.code === 'EADDRINUSE' ? `Port ${port} is already in use.` : error.message);

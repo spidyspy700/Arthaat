@@ -18,14 +18,11 @@ import { mark } from '../js/marking.js';
 import { nextSteps, ownTurn, threeWays } from '../js/chapter-test.js';
 import { nextMilestone } from '../js/story.js';
 import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/progress.js';
-import { chapters, halves, lessonNumber, lessonRange, lessons as published } from '../js/course.js';
+import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
 import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
 
-// A direct preview must never become the next lesson after chapter 8.
 const asked = new URLSearchParams(location.search).get('lesson');
-const preview = asked === '10-1' && !published.some(l => l.id === asked);
-const lessons = preview ? [...published, {id: asked, title: 'A clear update'}] : published;
 const ids = lessons.map((l) => l.id), today = localDate(), tomorrow = addDays(today, 1);
 const here = ids.includes(asked) ? asked : ids[0];
 const load = async (id) => (await fetch(`../lessons/${id}.json`)).json();
@@ -572,7 +569,6 @@ function aim() {
   return m ? ` By the end of lesson ${m.lesson}, you can ${m.can[0].toLowerCase()}${m.can.slice(1)}.` : '';
 }
 function finished() {
-  if (preview) return ending('Your update is ready', 'Come back tomorrow to practise the same skill with a new situation.', home, ['Read the email again', () => { location.hash = 'goal'; }]);
   const after = lessons[ids.indexOf(here) + 1], onward = after ? [`Go to lesson ${lessonNumber(after.id)}`, () => open(after.id)] : home, rest = after ? [home] : [];
   const again = (more = {}) => () => { Object.assign(store, blank(today), more); save(); location.hash = 'goal'; };
   if (isTest) {

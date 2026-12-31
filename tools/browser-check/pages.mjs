@@ -7,7 +7,7 @@ for (const [w, h] of [[1366, 700], [360, 700]]) {
   await p.send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: w < 760 });
   let pages = 0; const bad = [];
   for (const id of ids) {
-    await p.open(`http://check.localhost:8090/mockups/lesson.html?lesson=${id}&m=${Date.now()}`, 1200);
+    await p.open(`http://check.localhost:${process.env.PORT || 8090}/mockups/lesson.html?lesson=${id}&m=${Date.now()}`, 1200);
     const r = await p.js(`const bad = []; let n = 0; for (const s of trial.lessonSteps) { location.hash = s.id; await new Promise((r) => setTimeout(r, 120)); n++;
       if (document.documentElement.scrollWidth > innerWidth + 1) bad.push('wide: ' + s.id);
       if (new RegExp('undefined|NaN|[*][*]').test(document.body.innerText.replace(new RegExp('[*]{5,}', 'g'), ''))) bad.push('text: ' + s.id); } return { n, bad }`);

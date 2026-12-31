@@ -17,6 +17,7 @@ One line, one thing. The first word says what it is; ` | ` separates its fields.
 | `m`, `l`, `u`, `v`, `also`, `k` | model (Marathi, English, notice); threads `mr;mr > en;en > 0-1! 1-0 ^1`; reason in Marathi; in English; an exception (English, Marathi); takeaway |
 | `g` (twice) | grown sentence, the added part, note, Marathi |
 | `x` (twice), `X` (once) | wrong, right, why, Marathi. `X` is the one fluent speakers make |
+| `contrast` | optional, after `lead`: Marathi prompt, answer A, answer B, Marathi note ("Try another example" on the goal page) |
 | `hd`, `hr` | what you'll hear in serials: lead; then English, note, Marathi |
 | `c`, then `*` and `-` | choose: question; right and wrong options with reasons. They're shuffled |
 | `a` | arrange: Marathi, `tile ; tile ; tile.` in the right order, reason, other answers. They're shuffled |
@@ -45,4 +46,5 @@ three `way` (Marathi, plain, question, `polished` or `witty`) with `wp`, `ww` (l
 
 - Everyday people: Rohan, Aisha, Meera, Sagar, Omkar, Tanvi, Nikhil, Isha, Aaji. British spelling. No long dashes. The joke in the story comes from the grammar point itself.
 - The first question of a story is never harder than the story. The last two test questions, and one or more in revision, come from earlier lessons ("From lesson 18: ...", counted 1 to 60).
-- Openings still free (`js/scenes.js`): rehearsal, signboard, press for chapter 9; rehearsal, signboard, press for 9; inbox, corridor, tiffin, application, posting for 10; panel, roundtable, videocall, numbers, conference, waiting for 11; neighbours, sweets, carrom for 12; serial, radio for 13; tailor, mehfil for 14.
+- Openings still free (`js/scenes.js`): tailor, mehfil for 14.
+- Style (from Codex's pilots, 2027-01-01): short, situation-first leads; brief reasons; a `+ speak` in every lesson: a plain answer, a fuller one that uses the lesson's grammar, and why the second works.
