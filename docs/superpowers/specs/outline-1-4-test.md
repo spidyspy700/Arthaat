@@ -48,6 +48,6 @@ the friend knows what to do, and by when.
 
 ## Part 3. What to do next (about 3 minutes)
 - **All nine steps, listed:** each one is either "You can use this" or "Worth another look", with a link straight to that step.
-- **Ten or more right:** "You're ready for chapter 2." **Fewer:** "Look at these steps first", with the links. Nothing is locked either way.
+- **Ten or more right:** "You're ready for the next chapter, Tenses." **Fewer:** "Look at these steps first", with the links. Nothing is locked either way.
 - **Missed questions** come back in tomorrow's revision, as they do now.
 - **A week later,** questions 4, 9 and 12 come back for everyone, from Marathi. This checks what the course is really for: can they still say it?

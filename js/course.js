@@ -1,5 +1,5 @@
 // The course: grammar first, in an order where each chapter uses only what came before it; then situations that use it all.
-// Each chapter: name, number of half-hour parts, what people take away, and the name in Marathi.
+// Each chapter: name, number of lessons, what people take away, and the name in Marathi.
 export const chapters = [
   ['Sentences and questions', 4, 'Where each word goes, “it” and “there”, and how to ask.', 'वाक्य आणि प्रश्न'],
   ['Tenses', 8, 'Past, present and future, and how to choose between them.', 'काळ'],
@@ -19,10 +19,13 @@ export const chapters = [
 // The two halves of the course: name, Marathi name, first chapter.
 export const halves = [['First, grammar', 'आधी व्याकरण', 1], ['Then, situations', 'मग प्रत्यक्ष वापर', 10]];
 
-// The lessons that are ready, in order. An id is chapter-part. Drafts wait in lessons/drafts/.
+// The lessons that are ready, in order. An id is chapter-lesson. Drafts wait in lessons/drafts/.
 export const lessons = [
   { id: '1-1', title: 'Word order' },
   { id: '1-2', title: '“It” and “there”' },
   { id: '1-3', title: 'Questions' },
 ];
-export const lessonNumber = (id) => id.split('-')[1];
+// People see one number: the lesson's place in the whole course, 1 to 60. Chapters have names only.
+const before = (chapter) => chapters.slice(0, chapter).reduce((sum, [, count]) => sum + count, 0);
+export const lessonNumber = (id) => { const [chapter, lesson] = id.split('-').map(Number); return before(chapter - 1) + lesson; };
+export const lessonRange = (chapter) => [before(chapter) + 1, before(chapter + 1)]; // first and last lesson of a chapter, counted from 0

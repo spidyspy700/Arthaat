@@ -79,7 +79,7 @@ main:focus { outline: 0; }
 .art .b { stroke-width: 5; }
 h1 { font: 400 29px/1.28 var(--book); text-wrap: balance; }
 h1 [lang="mr"] { font-weight: 500; font-size: .94em; }
-.head--box h1 { display: grid; grid-template-columns: auto 1fr; gap: .45em; justify-self: start; padding: 12px 18px 13px; border: 1px solid var(--tint); background: var(--wash); }
+.head--box h1 { justify-self: start; padding: 12px 18px 13px; border: 1px solid var(--tint); background: var(--wash); }
 .lead { max-width: 62ch; margin-top: 14px; }
 
 /* The sentence, and what you can change in it */

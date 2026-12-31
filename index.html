@@ -16,7 +16,7 @@
   <div class="open">
     <div>
       <h1>Advanced English, explained in Marathi</h1>
-      <p class="lead">Arthaat is a free online course for Marathi speakers who want their English to be exact, natural and persuasive. You get the reason in Marathi and the practice in English, half an hour at a time.</p>
+      <p class="lead" lang="mr">“अर्थात” हा मराठी भाषिकांसाठी तयार केलेला ऑनलाइन कोर्स आहे. इंग्रजी तुम्हाला येतंच. ते अधिक नेमकं, सहज आणि प्रभावी कसं करायचं, हे इथे शिका. प्रत्येक नियमामागचं कारण मराठीत समजून घ्या आणि सराव इंग्रजीत करा. रोज फक्त अर्धा तास.</p>
       <p class="go"><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a><a class="link" href="#sample">Try a one-minute sample</a></p>
       <p class="small" id="where">Free, with no sign-up.</p>
     </div>
@@ -28,13 +28,13 @@
   <ul class="gains" id="gains"></ul>
 
   <div id="sample"></div>
-  <p class="lead">This is the first step of lesson 1. Every step works this way: a sentence, the reason, one thing to take away, and practice.</p>
+  <p class="lead">This is how lesson 1 begins. Every lesson works this way: a sentence, the reason, one thing to take away, and practice.</p>
   <div class="sample" id="taste"></div>
 
   <div id="hour"></div>
   <ol class="hour">
     <li><b>5 min</b><p>Revision of the last lesson.</p></li>
-    <li><b>15 min</b><p>One grammar topic or one real situation, in two or three steps like the one above.</p></li>
+    <li><b>15 min</b><p>One grammar topic or one real situation, explained and practised like the sample above.</p></li>
     <li><b>5 min</b><p>A short story that uses it, and eight word partners from it.</p></li>
     <li><b>5 min</b><p>Your turn: a few sentences of your own.</p></li>
   </ol>
@@ -46,7 +46,7 @@
   <dl class="facts">
     <div><dt>Who is it for?</dt><dd>Anyone who speaks Marathi, already uses English and wants more from it: students, new graduates and people at work, in any field.</dd></div>
     <div><dt>Why Marathi?</dt><dd lang="mr">विनोद, आदर, टोमणा, आग्रह: मराठीत यांतला फरक तुम्हाला एका शब्दावरून कळतो. इथे तीच जाण इंग्रजीसाठी वापरली आहे.</dd></div>
-    <div><dt>How long does it take?</dt><dd>There are 60 parts of half an hour each. One part a day takes about two months, and you can go at your own pace.</dd></div>
+    <div><dt>How long does it take?</dt><dd>There are 60 lessons of about half an hour each. One lesson a day takes about two months, and you can go at your own pace.</dd></div>
     <div><dt>What does it cost?</dt><dd>Nothing. There’s no sign-up either, and your answers stay on your device.</dd></div>
     <div><dt>Which lessons are ready?</dt><dd id="ready"></dd></div>
   </dl>
@@ -58,8 +58,8 @@
 </main></div>
 <script type="module">
 import { drawing } from './js/art.js';
-import { $, button, el, inMr, loom, section, toMr } from './js/ui.js';
-import { chapters, halves, lessonNumber, lessons } from './js/course.js';
+import { $, button, el, inMr, loom, section } from './js/ui.js';
+import { chapters, halves, lessonNumber, lessonRange, lessons } from './js/course.js';
 import { localDate } from './js/progress.js';
 import { nextUp, readStore } from './js/shelf.js';
 
@@ -118,11 +118,11 @@ try {
 } catch { $('#taste').append(el('p', '', 'The sample couldn’t load. You can still open lesson 1.')); }
 
 const page = (id, hash = '') => `mockups/lesson.html?lesson=${id}${hash}`;
-chapters.forEach(([title, parts, does, mr], i) => {
+chapters.forEach(([title, , does, mr], i) => {
   const half = halves.find(([, , from]) => from === i + 1);
   if (half) { const row = el('li', 'toc__half'); row.append(el('h3', '', half[0]), inMr('p', '', half[1])); $('#toc').append(row); }
   const li = el('li');
-  li.append(inMr('span', '', `${toMr(i + 1)}.`), el('h3', '', title), el('span', '', `${parts} parts`), inMr('p', 'toc__mr', mr), el('p', '', does));
+  li.append(el('h3', '', title), el('span', '', `Lessons ${lessonRange(i).join('–')}`), inMr('p', 'toc__mr', mr), el('p', '', does));
   const ready = lessons.filter((l) => l.id.startsWith(`${i + 1}-`));
   if (ready.length) {
     const list = el('ul', 'toc__lessons');

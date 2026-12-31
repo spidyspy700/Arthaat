@@ -9,7 +9,7 @@ main { max-width: none; padding: 18px 18px 56px; }
 
 .open { display: grid; gap: 30px; margin-top: 34px; }
 .open h1 { font-size: clamp(34px, 4.6cqi, 50px); line-height: 1.14; text-wrap: balance; }
-.open .lead { font-size: 18.5px; }
+.open .lead { font: 400 19.5px/1.8 "Noto Serif Deva", serif; }
 .go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
 .go a { color: inherit; }
 .go .link { display: inline-flex; align-items: center; padding: 0; }
@@ -59,9 +59,9 @@ main { max-width: none; padding: 18px 18px 56px; }
 .hour, .toc { margin-top: 10px; border-top: 1px solid var(--line); }
 .hour li { display: grid; grid-template-columns: 74px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .hour b { font: 400 19px/1.4 var(--book); }
-.toc li { display: grid; align-content: start; grid-template-columns: 34px 1fr auto; gap: 0 10px; align-items: baseline; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.toc li { display: grid; align-content: start; grid-template-columns: 1fr auto; gap: 0 10px; align-items: baseline; padding: 13px 0; border-bottom: 1px solid var(--line); }
 .toc h3 { font: 400 21px/1.35 var(--book); }
-.toc p { grid-column: 2; color: var(--quiet); font-size: 16px; }
+.toc p { grid-column: 1 / -1; color: var(--quiet); font-size: 16px; }
 .toc span:last-of-type { color: var(--quiet); font-size: 15px; }
 
 @container (min-width: 760px) {
@@ -80,7 +80,7 @@ main { max-width: none; padding: 18px 18px 56px; }
   .begin { grid-template-columns: 1fr auto; align-items: center; margin-top: 64px; padding: 34px 40px; }
   .toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; }
 }
-.toc .toc__lessons { grid-column: 2 / -1; margin-top: 4px; }
+.toc .toc__lessons { grid-column: 1 / -1; margin-top: 4px; }
 .toc .toc__lessons li { display: block; padding: 0; border: 0; }
 .toc__lessons a { display: inline-block; padding: 9px 0; color: var(--ink); font-size: 16px; text-underline-offset: 4px; }
 .toc .toc__mr { color: var(--ink); font: 500 17px/1.6 "Noto Serif Deva", serif; }

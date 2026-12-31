@@ -16,9 +16,9 @@
 import { drawing } from '../js/art.js';
 import { mark } from '../js/marking.js';
 import { addDays, addDispute, localDate, recordAnswer } from '../js/progress.js';
-import { chapters, halves, lessonNumber, lessons } from '../js/course.js';
+import { chapters, halves, lessonNumber, lessonRange, lessons } from '../js/course.js';
 import { allDue, blank, nextUp, readStore, storeKey } from '../js/shelf.js';
-import { $, button, el, inMr, loom, section, toMr } from '../js/ui.js';
+import { $, button, el, inMr, loom, section } from '../js/ui.js';
 
 const ids = lessons.map((l) => l.id), today = localDate(), tomorrow = addDays(today, 1);
 const asked = new URLSearchParams(location.search).get('lesson'), here = ids.includes(asked) ? asked : ids[0];
@@ -201,7 +201,7 @@ function recall(r, from = here) {
 /* ---------- writing and speaking ---------- */
 function planList(rows) {
   const list = el('ol', 'plan');
-  rows.forEach(([mr, en], i) => { const li = el('li'), text = el('div'); text.append(el('p', '', en), inMr('p', '', mr)); li.append(inMr('b', '', `${toMr(i + 1)}.`), text); list.append(li); });
+  rows.forEach(([mr, en]) => { const li = el('li'); li.append(el('p', '', en), inMr('p', '', mr)); list.append(li); });
   return list;
 }
 function checklist(items) {
@@ -276,11 +276,11 @@ const pages = [
 ];
 const lessonSteps = [
   { id: 'goal', page: 'goal', art: lesson.goal.art, label: 'What you’ll learn', title: lesson.title, titleMr: lesson.titleMr, lead: lesson.goal.lead, last: true, body: goalPage },
-  ...ideas.flatMap((idea, i) => [
-    { id: idea.id, page: idea.id, art: idea.art, label: `Step ${i + 1} of ${ideas.length}: learn it`, title: idea.title, titleMr: idea.titleMr, body: () => [
+  ...ideas.flatMap((idea) => [
+    { id: idea.id, page: idea.id, art: idea.art, label: 'Learn', title: idea.title, titleMr: idea.titleMr, body: () => [
       model(idea), section('समजून घ्या', 'Understand'), threads(idea.understand.loom), explain(idea.understand), takeaway(idea.takeaway),
       section('वाक्य वाढवा', 'Grow the sentence'), grow(idea.grow)] },
-    { id: `${idea.id}-in-use`, page: idea.id, last: true, label: `Step ${i + 1} of ${ideas.length}: practise it`, title: `Practise: ${idea.menu.charAt(0).toLowerCase()}${idea.menu.slice(1)}`, body: () => [
+    { id: `${idea.id}-in-use`, page: idea.id, last: true, label: 'Practise', title: idea.menu, body: () => [
       section('फरक पहा', 'Compare'), mistakes(idea.avoid),
       ...(idea.heard ? [section('ऐका', 'In serials, you’ll hear'), el('p', 'lead', idea.heard.lead), examples(idea.heard.rows)] : []),
       section('करून पहा', 'Try'), ...idea.try.map((q) => question(q))] },
@@ -293,9 +293,9 @@ const lessonSteps = [
   { id: 'minute', page: 'minute', label: 'In one minute', title: 'The whole lesson in three lines', last: true, body: oneMinute },
 ];
 const revisionSteps = [
-  { id: 'revision', label: 'Revision 1 of 3', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map((r) => recall(r))] },
-  { id: 'revision-fresh', label: 'Revision 2 of 3', title: 'The same three things in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
-  { id: 'revision-mistakes', label: 'Revision 3 of 3', title: 'A few questions from earlier', lead: 'You missed these the first time. Try them again.', body: oldMistakes },
+  { id: 'revision', label: 'Revision', title: 'Remember it before you read it', lead: 'Answer each question aloud, in English or Marathi. Then look.', body: () => [...(rehearsal ? [el('p', 'notice', 'You’re trying tomorrow’s revision early, so nothing here is saved.')] : []), ...revision.recall.map((r) => recall(r))] },
+  { id: 'revision-fresh', label: 'Revision', title: 'The same three things in new sentences', body: () => revision.fresh.map((q) => question(q, { review: true })) },
+  { id: 'revision-mistakes', label: 'Revision', title: 'A few questions from earlier', lead: 'You missed these the first time. Try them again.', body: oldMistakes },
 ];
 
 // What the lesson teaches, on one page: each point with its own sentence.
@@ -305,7 +305,7 @@ function goalPage() {
   lesson.goal.can.forEach((c, i) => {
     const li = el('li'), t = el('div'), m = ideas[i].model;
     t.append(el('h2', '', c.en), inMr('p', 'goal__what', c.mr), marked(m.en, c.mark), inMr('p', 'goal__mr', m.mr));
-    li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li);
+    li.append(t); list.append(li);
   });
   const build = el('div', 'build');
   build.append(el('p', 'build__en', lesson.goal.build.en), inMr('p', '', lesson.goal.build.mr));
@@ -368,7 +368,7 @@ function wordsPage() {
   }
   return [list, section('करून पहा', 'Try'), ...lesson.words.ask.map((q) => question(q))];
 }
-function summary() { const list = el('ol', 'plan plan--big'); ideas.map((idea) => idea.takeaway).forEach(([en, mr], i) => { const li = el('li'), t = el('div'); t.append(el('p', '', en), inMr('p', '', mr)); li.append(inMr('b', '', `${toMr(i + 1)}.`), t); list.append(li); }); return list; }
+function summary() { const list = el('ol', 'plan plan--big'); ideas.map((idea) => idea.takeaway).forEach(([en, mr]) => { const li = el('li'); li.append(el('p', '', en), inMr('p', '', mr)); list.append(li); }); return list; }
 const plural = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
 function oneMinute() {
   const n = store.progress.mistakes.length, box = el('div', 'gloss');
@@ -394,7 +394,7 @@ function show(id) {
   const at = Math.max(0, steps.findIndex((s) => s.id === id)), s = steps[at], next = steps[at + 1];
   if (!revising) { store.spot = s.id; save(); }
   main.replaceChildren(); redraw = null;
-  bar(s.label, (at + 1) / (steps.length + 1), at ? steps[at - 1].id : null);
+  bar(s.label, steps, at);
   if (revising && !at) $('.top', main).append(button('Skip for now', 'link', () => { location.hash = store.spot ?? 'goal'; }));
   drawPane(revising ? 'revision' : s.page);
   main.append(heading(s, steps));
@@ -414,18 +414,25 @@ function show(id) {
 
 function heading(s, steps) {
   const box = el('div', 'head'), h = el('h1'), boxed = s.page && steps.find((x) => x.page === s.page) === s;
-  if (boxed) { box.classList.add('head--box'); h.append(inMr('span', '', `${toMr(pages.findIndex((p) => p.id === s.page) + 1)}.`)); }
-  h.append(el('span', '', s.title));
+  if (boxed) box.classList.add('head--box');
+  h.textContent = s.title;
   if (boxed && s.art) box.append(drawing(s.art));
   box.append(h);
   return box;
 }
-function bar(text, part, back) {
-  const row = el('div', 'top'), track = el('div', 'bar'), fill = el('i');
+// One piece for each line in the contents, so people see how far along they are without counting anything.
+function bar(text, steps, at) {
+  const row = el('div', 'top'), track = el('div', 'bar'), name = (s) => s.page ?? s.id;
   row.append(el('span', '', text));
-  if (back) row.append(button('Back', 'link', () => { location.hash = back; }));
-  fill.style.width = `${part * 100}%`;
-  track.append(fill); main.append(row, track);
+  if (at > 0 && at < steps.length) row.append(button('Back', 'link', () => { location.hash = steps[at - 1].id; }));
+  for (const piece of new Set(steps.map(name))) {
+    const own = steps.filter((s) => name(s) === piece), seen = own.filter((s) => steps.indexOf(s) <= at).length, one = el('span'), fill = el('i');
+    fill.style.width = `${(seen / own.length) * 100}%`;
+    one.append(fill); track.append(one);
+  }
+  track.setAttribute('role', 'progressbar'); track.setAttribute('aria-label', 'How far along you are');
+  track.setAttribute('aria-valuenow', Math.round((Math.min(at + 1, steps.length) / steps.length) * 100));
+  main.append(row, track);
 }
 const tick = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="m2 7.6 3.4 3.4L12 3.4"/></svg>';
 function drawPane(current) {
@@ -435,16 +442,16 @@ function drawPane(current) {
     a.href = `#${p.id}`;
     if (i === at) a.setAttribute('aria-current', 'step');
     if (done) name.append(el('span', 'unseen', ' (done)'));
-    a.append(inMr('i', '', `${toMr(i + 1)}.`), name);
+    a.append(name);
     if (done) a.insertAdjacentHTML('beforeend', tick);
     li.append(a); list.append(li);
   });
   const li = el('li'), a = el('a'); a.href = '#revision'; if (current === 'revision') a.setAttribute('aria-current', 'step');
-  a.append(el('i'), el('span', '', '5-minute revision')); li.append(a); rev.append(li);
-  chapters.forEach(([title, parts], i) => {
+  a.append(el('span', '', '5-minute revision')); li.append(a); rev.append(li);
+  chapters.forEach(([title], i) => {
     const half = halves.find(([, , from]) => from === i + 1);
     if (half) book.append(el('li', 'half', half[0]));
-    const row = el('li', i + 1 === lesson.chapter ? 'is-now' : ''); row.append(inMr('span', '', `${toMr(i + 1)}.`), el('span', '', title), el('span', '', `${parts} parts`)); book.append(row);
+    const row = el('li', i + 1 === lesson.chapter ? 'is-now' : ''); row.append(el('span', '', title), el('span', '', lessonRange(i).join('–'))); book.append(row);
     for (const l of lessons.filter((x) => x.id.startsWith(`${i + 1}-`))) {
       const li = el('li', 'part'), a = el('a', '', `${lessonNumber(l.id)}. ${l.title}`); a.href = `?lesson=${l.id}`;
       if (l.id === here) a.setAttribute('aria-current', 'page');
@@ -454,9 +461,9 @@ function drawPane(current) {
   const head = (mr, en) => { const h = inMr('h2', '', mr), note = el('span', '', en); note.lang = 'en'; h.append(note); return h; };
   const scrolled = pane.scrollTop;
   const home = el('a', 'name', 'Arthaat '); home.href = '../'; home.append(inMr('b', '', 'अर्थात'));
-  pane.replaceChildren(home, el('p', '', `Chapter ${lesson.chapter}, lesson ${number}: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All chapters'), book);
+  pane.replaceChildren(home, el('p', '', `Lesson ${number}: ${lesson.title}`), head('आजचा धडा', 'Today’s lesson'), list, head('उजळणी', 'Revision'), rev, head('अनुक्रमणिका', 'All lessons'), book);
   pane.scrollTop = scrolled;
-  $('b', menu).textContent = current === 'revision' ? 'Revision' : at < 0 ? `Lesson ${number}` : `Lesson ${number}: part ${at + 1} of ${pages.length}`;
+  $('b', menu).textContent = current === 'revision' ? 'Revision' : `Lesson ${number}: ${lesson.title}`;
   openPane(false);
 }
 function openPane(open) { pane.classList.toggle('is-open', open); menu.setAttribute('aria-expanded', open); $('span', menu).textContent = open ? 'Close' : 'Contents'; }
@@ -465,7 +472,7 @@ pane.onclick = (event) => { if (event.target.closest('[aria-current="step"]')) o
 addEventListener('keydown', (event) => { if (event.key === 'Escape' && pane.classList.contains('is-open')) { openPane(false); menu.focus(); } });
 
 function ending(title, lead, ...rows) {
-  main.replaceChildren(); redraw = null; bar('Finished', 1, null); drawPane();
+  main.replaceChildren(); redraw = null; bar('Finished', lessonSteps, lessonSteps.length); drawPane();
   main.append(el('h1', 'end', title), el('p', 'lead', lead));
   const row = el('div', 'next pair'); row.append(...rows); main.append(row);
 }

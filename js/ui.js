@@ -3,7 +3,6 @@ export const $ = (s, root = document) => root.querySelector(s);
 export const el = (tag, cls = '', text = '') => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
 export const inMr = (tag, cls, text) => { const n = el(tag, cls, text); n.lang = 'mr'; return n; };
 export const button = (text, cls, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
-export const toMr = (n) => String(n).replace(/\d/g, (d) => '०१२३४५६७८९'[d]);
 
 export function section(mr, en) {
   const row = el('div', 'section'), h = inMr('h2', '', mr), note = el('span', '', en), stars = el('i', '', '*'.repeat(90));
