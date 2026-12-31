@@ -185,9 +185,9 @@ day is skipped. An exercise leaves the list after it is answered correctly on al
 - **Marathi, in ample portions** *(user, 2026-12-31)*: everyday spoken Marathi in Devanagari, visible
   without tapping. Use it for the meaning of important examples, for differences that Marathi makes
   clearer, for hard words, and for the point of a joke. About a quarter of each lesson *(my call)*.
-- **Mistakes to target first**, seen in real writing by the first learner: missing small words (a, the, what,
-  a verb), sentences joined with only a comma, lists that change structure halfway, near-miss phrases
-  (such as "gear up on"), Indian English (such as "a software"), and filler words.
+- **Goal of every lesson** *(user, 2026-12-31)*: turn a good English speaker into an advanced one: precise,
+  sophisticated, at ease with complex sentences, strong at work and witty. Correcting common slips supports
+  that goal and never replaces it. The course is not built around one person's mistakes.
 - **Level:** upper-intermediate to advanced. Never explain what a noun or verb is, or drill simple tenses.
   Every lesson must contain something a good speaker often gets wrong or has not noticed.
 - **English:** Indian and British spelling (organise, colour).

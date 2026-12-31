@@ -189,7 +189,7 @@ button.day { cursor: pointer; }
 .verdict--good h2 { color: var(--good); }
 .verdict__line { font-size: 21px; line-height: 1.7; }
 .verdict__label { display: block; font-size: 14px; line-height: 1.4; color: var(--ink-soft); }
-.verdict del { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 2px; }
+.verdict del { padding: 0 .2em; border-radius: 3px; background: #f6c6cb; color: #8a1522; font-weight: 700; text-decoration: line-through; text-decoration-thickness: 1px; }
 .verdict ins {
   color: var(--good);
   font-weight: 700;
@@ -236,4 +236,5 @@ button.day { cursor: pointer; }
   text-align: left;
   cursor: pointer;
 }
+.option:disabled { cursor: default; color: inherit; }
 .option[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 6px 0 0 var(--marigold); padding-left: 20px; }

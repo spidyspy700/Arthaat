@@ -18,14 +18,15 @@ syllabus are made; waiting for the user's yes. Work is on branch `week-1`.
   No basic grammar — the user already has good English.
 
 ## Next steps
-**Resume here:** get the user's yes on the new look (`mockups/look.html`) and Part 1 syllabus (design,
-section 6), then revise the plan's Tasks 5-8 and start Task 2.
+**Resume here:** get the user's verdict on the clickable Day 1 preview (`mockups/day-1.html`), then revise the plan's Tasks 5-8 and start Task 2.
 
 ## Files
 - [Design](docs/superpowers/specs/2026-12-31-english-from-marathi-design.md) — full design and 60-day syllabus
 - [Plan: look and Week 1](docs/superpowers/plans/2026-12-31-look-and-week-1.md) — nine tasks, with three stops for the user
 
 ## Open notes from the user
+- 2026-12-31 — The user's own sentences were only an example. Keep the course aimed at making good speakers
+  advanced; do not build it around their mistakes.
 - 2026-12-31 — For office workers and students starting college. The amount and use of Marathi in the second
   sample is right.
 - 2026-12-31 — Grammar lessons must be detailed, so the site is not a waste of time. Lesson rules in the plan
