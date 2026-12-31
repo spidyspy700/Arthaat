@@ -25,6 +25,10 @@ tongue. Understand it in Marathi, then use it in English.
 **Main learner** *(user, 2026-12-31)*: someone between their final year and their first job, in any field:
 engineering, commerce, arts or a master's degree. The site bridges the gap from college to office.
 
+**Starting level** *(user, 2026-12-31)*: midway. They know English, read it and manage in it, but aren't advanced yet. Not
+a beginner. They know most simple rules and still slip in long sentences, sound translated, or choose the safe word. About
+upper-intermediate (B2) at the start, moving towards advanced (C1) *(my call on the labels)*.
+
 **What it must teach** *(user, 2026-12-31)*: write complex emails, speak in a sophisticated way, sound like an
 advanced English speaker, read with better understanding, and follow English serials and, in time, songs.
 
@@ -35,8 +39,10 @@ in Pune (first language and school medium Marathi), only 19.9% of answers used "
 ## 2. Goals, limits and what would make it fail
 
 **Goals**
-- Eleven chapters in a logical order, from the sentence to wit, in 60 portions of about 30 minutes.
-- Basics taught to full depth: the simple rule, then where Marathi misleads, then what fluent speakers miss.
+- Twelve chapters in a logical order, from the sentence to wit, in 60 portions of about 30 minutes.
+- A strong base, at this learner's level: the simple rule is a short reminder, and the time goes to where Marathi still
+  misleads, how the rule works in long sentences, and what fluent speakers miss.
+- 8 useful words in every lesson, brought back in revision.
 - Reading, writing and speaking in every chapter, from Chapter 1.
 - Revision built in, so a learner who returns the next day starts by remembering.
 
@@ -50,7 +56,7 @@ in Pune (first language and school medium Marathi), only 19.9% of answers used "
 - the grammar is thin, so the learner's time is wasted *(user, 2026-12-31)*
 - it feels like a grammar textbook on a screen
 - it marks a correct answer wrong and gives no way to say so
-- a basic topic stops at the simple rule, so a good speaker learns nothing new
+- a lesson spends its time on what a middle-level speaker already knows
 - a learner cannot explain the idea in their own words after "See" and "Understand"
 - the whole site is in Marathi, or the Marathi sounds translated or like a government textbook
 
@@ -68,7 +74,7 @@ in Pune (first language and school medium Marathi), only 19.9% of answers used "
 **First visit.** A short welcome, then a few writing prompts. The answers are saved and shown beside new answers
 at the end, so progress is visible *(my call)*.
 
-**Contents page (अनुक्रमणिका).** Eleven chapters. The current one shows its lessons and today's portion. A learner can
+**Contents page (अनुक्रमणिका).** Twelve chapters. The current one shows its lessons and today's portion. A learner can
 do more than one portion a day, or take longer than 60 days.
 
 **A portion of about 30 minutes**
@@ -82,7 +88,8 @@ do more than one portion a day, or take longer than 60 days.
 | 5 min | Write or speak | They alternate. Lesson 1.1 has both, so the user can judge both |
 
 **Every idea has four steps** *(agreed 2026-12-31, after the "a, an, the" preview confused the user)*
-1. **See:** 3-4 similar sentences together, each with its meaning and Marathi.
+1. **See:** 3-4 similar sentences together, each with its meaning and Marathi. They sit at the learner's level: a short one
+   may open the set, but at least two are sentences a middle-level speaker could get wrong.
 2. **Understand (समजून घ्या):** why, in Marathi and English, with the threads as one still picture.
 3. **Avoid (टाळा):** common mistakes, wrong and right, including one that fluent speakers make.
 4. **Try (करून पहा):** about 4 exercises, one thing to change at a time.
@@ -147,30 +154,30 @@ Each chapter uses the ones before it. The last portion of each chapter is its te
 | Chapter | Portions | Lessons |
 |---|---|---|
 | 1. The sentence | 4 | Place decides meaning · Questions inside sentences, and "there is" · Building a sentence outwards · Test |
-| 2. Time | 7 | Habit, now and states · Finished time or not · "Have been doing", since, for, from · Ordering past events · The future in four ways · Tense in a story and a report · Test |
-| 3. Certainty | 4 | can, may, might · must have, might have, should have · Tact and blame · Test |
+| 2. Time | 7 | Habit, now and states; used to, would · Finished time or not · "Have been doing", since, for, from · Ordering past events · The future in four ways · Tense in a story and a report · Test |
+| 3. Certainty | 4 | can, may, might · must have, might have, should have · Tact, blame and "I wish" · Test |
 | 4. Which one, how many | 5 | a, an, the · No article · few, a few, much, many · is or are · Test |
-| 5. Words that go together | 5 | Verbs with no preposition · Verbs, adjectives and their prepositions · to do or doing · Natural pairs, and Indian English abroad · Test |
-| 6. Complex sentences | 8 | How clauses join · although, despite, whereas · who, which, that, whose · Conditions · Mixed conditions · "Having reviewed..." · Reported speech · Test |
-| 7. Emphasis and control | 5 | "What matters is..." · The passive: tactful or evasive · Parallel structure · Commas, semicolons, colons, dashes · Test |
-| 8. Paragraphs | 4 | One idea, one paragraph · Linking without "moreover" · Arguing and editing · Test |
-| 9. Tone | 5 | Formal, neutral, casual · Asking and reminding · Bad news and apologies · Disagreeing · Test |
-| 10. College to office | 7 | Emails to professors and managers · Statements of purpose and cover letters · Interviews · Vivas and seminars · Meetings · Explaining numbers · Test |
-| 11. Style and wit | 6 | Exact words · Cutting · Rhythm and strong endings · Understatement and comparison · Wordplay and a funny story · Final test and the first writing prompts again |
+| 5. Describing and comparing | 3 | bored or boring, and where adjectives and adverbs go · "far better than", "the more..., the more..." · Test |
+| 6. Words that go together | 5 | Verbs and adjectives with a preposition, or none · Prepositions of time and place · Phrasal verbs · to do or doing · Test |
+| 7. Complex sentences | 7 | How clauses join: although, despite, whereas · who, which, that, whose · Conditions · Mixed conditions · "Having reviewed..." · Reported speech · Test |
+| 8. Emphasis and control | 5 | "What matters is...", "Not only did..." · The passive, and "have it done" · Parallel structure · Commas, semicolons, colons, dashes · Test |
+| 9. Paragraphs | 4 | One idea, one paragraph · Linking without "moreover" · Arguing and editing · Test |
+| 10. Tone | 5 | Formal, neutral, casual · Asking and reminding · Bad news and apologies · Disagreeing · Test |
+| 11. College to office | 6 | Emails to professors and managers · Statements of purpose and cover letters · Interviews and vivas · Meetings and seminars · Explaining numbers · Test |
+| 12. Style and wit | 5 | Exact words and cutting · Rhythm and strong endings · Understatement and comparison · Wordplay and a funny story · Final test and the first writing prompts again |
 
-### Proposed changes after checking recognised syllabuses *(proposal, 2026-12-31: waiting for the user's yes)*
+Changed on 2026-12-31 with the user's yes, after comparing the chapters with *English Grammar in Use* (supplementary
+exercises, 5th ed.), *Advanced Grammar in Use* (3rd ed.) and Fergusson College's first-year English course: chapter 5 is
+new; used to, "I wish", prepositions of time and place, phrasal verbs, "have it done" and "Not only did..." were added.
 
-Compared with the contents of *English Grammar in Use* (supplementary exercises, 5th ed.), *Advanced Grammar in Use*
-(3rd ed.) and Fergusson College's first-year English course. Tenses, modals, conditions, passive, reported speech,
-articles, agreement, relative clauses, "to do or doing", linking and emphasis are covered. Missing or thin:
-
-- **New chapter "Describing and comparing"**, 3 portions, after chapter 4: bored or boring, adjective and adverb position, "far
-  better than", "the more..., the more...".
-- **Chapter 5 to include** prepositions of time and place, and phrasal verbs. **Chapter 2:** used to, would. **Chapter 3:** "I
-  wish". **Chapter 7:** "have it done", inversion ("Not only did...").
-- To stay at 60 portions: chapters 6, 10 and 11 lose one portion each.
-- **Words, in every lesson:** 8 useful words or natural pairs, learned inside sentences and brought back in revision. Films and
-  TV need roughly the 3,000 most common word families for 95% coverage.
+**Words, in every lesson** *(user's yes, 2026-12-31)*: 8 words, natural pairs or phrases, about 380 over the 48 lessons that
+aren't tests.
+- Chosen for this learner: words they recognise but don't use yet (raise a concern, reluctant, in hindsight), never
+  beginner words. Natural pairs, and Indian English that puzzles people abroad ("do the needful"), belong here.
+- Met inside the lesson's own examples, story and model email, each with its Marathi meaning; then used in Try, and brought
+  back in Revision on the same 1, 3 and 7-day steps.
+- Films and TV need roughly the 3,000 most common word families for 95% coverage. This strand helps with that; it can't
+  replace reading and listening outside the course.
 
 ## 7. Language rules for lessons *(my calls unless marked)*
 
@@ -185,8 +192,8 @@ articles, agreement, relative clauses, "to do or doing", linking and emphasis ar
 - **Goal of every lesson** *(user, 2026-12-31)*: turn a good English speaker into an advanced one: precise,
   sophisticated, at ease with complex sentences, strong at work and witty. Correcting common slips supports
   that goal and never replaces it. The course is not built around one person's mistakes.
-- **Level:** starts from the base and climbs. Every lesson goes from the simple rule, to where Marathi misleads, to
-  something fluent speakers miss. Call things "the doer" and "the action" before using grammar terms.
+- **Level** *(user, 2026-12-31)*: from the middle to advanced, never beginner. Every lesson reminds the learner of the simple
+  rule quickly, then goes to where Marathi misleads, longer sentences, and something fluent speakers miss. Call things "the doer" and "the action" before using grammar terms.
 - **English:** Indian and British spelling (organise, colour).
 - **Situations:** college and work in Maharashtra: projects, vivas, placements, first weeks in a job, meetings, trains,
   family. Use invented companies and people, never the user's employer or data.
@@ -217,7 +224,7 @@ articles, agreement, relative clauses, "to do or doing", linking and emphasis ar
 1. **Lesson 1.1**, complete, in the approved look. The user tries it as a learner.
 2. **Chapter 1**, as a working site. 3-5 people from different fields try it. Can they explain the rule? Would they come
    back tomorrow? How long did it take?
-3. **Chapters 2-11**, a chapter at a time, changed to match what those learners showed.
+3. **Chapters 2-12**, a chapter at a time, changed to match what those learners showed.
 4. **Share**, after the user approves.
 
 ## 10. What success looks like
@@ -225,7 +232,9 @@ articles, agreement, relative clauses, "to do or doing", linking and emphasis ar
 - After "See" and "Understand", a learner can explain the idea in their own words.
 - A learner comes back the next day and does the revision.
 - The writing at the end is clearly better than at the start: fewer errors, and complex sentences used naturally.
-- The promise to learners stays modest: clearer, more precise English in 60 portions.
+- The promise to learners stays modest, and the site says it openly: clearer, more precise English in 60 portions (about
+  30 hours). Cambridge estimates [about 200 hours](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours)
+  for one full level, so reaching advanced also takes reading, listening and using English outside the course.
 
 ## 11. Left to the builder
 

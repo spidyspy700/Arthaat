@@ -3,8 +3,8 @@
 ← Back to [area](../CLAUDE.md) · Index: [PROJECTS.md](../../docs/PROJECTS.md)
 
 ## Goal
-A free website that takes Marathi speakers between their final year and first job from shaky basics to clear, precise and,
-in time, witty English. Eleven chapters, 60 portions of 30 minutes. In English, with Marathi for understanding.
+A free website that takes Marathi speakers who already know English, but aren't advanced yet, to clear, precise and, in time,
+witty English. For the years between final year and first job. Twelve chapters, 60 portions of 30 minutes. In English, with Marathi for understanding.
 
 ## Status (2026-12-31)
 The theme is approved ("I loved the theme"): do not redesign it. The course is now planned as chapters, with
@@ -52,10 +52,16 @@ Work is on branch `week-1`.
   about 5 to load. So: Sanjay only, and record several lessons in one run.
 - 2026-12-31 — Examples must be natural and keep the core idea (user). "Riya beat Kabir", "It's raining", "I like this song"
   and the water-report sentence were replaced by first-job situations, and every idea now says why it matters (कशासाठी?).
+- 2026-12-31 — Level, in the user's words: "someone who knows english but isn't advanced", "not a beginner", midway. The
+  simple rule is only a short reminder; the lesson's time goes to what a middle-level speaker still gets wrong.
+- 2026-12-31 — The user said yes to the syllabus changes: 8 words in every lesson, a new chapter "Describing and comparing"
+  (now twelve chapters, still 60 portions), phrasal verbs, prepositions of time and place, "I wish", "used to".
 
 ## Next steps
-**Waiting for the user:** a yes or no to the proposed syllabus changes in the design, section 6, and whether Sanjay's Marathi
-sounds right (the speech checker is poor at Marathi, so only a person can judge).
+**Waiting for the user:** a yes to raising lesson 1.1 to the middle level. Idea 1 ("Meera trained Rohan", "Meera called the
+client") is too easy; ideas 2 and 3 fit. Proposal: "The manager who trained Rohan has left" against "The manager Rohan
+trained has left", and add the lesson's 8 words. Also whether Sanjay's Marathi sounds right (the speech checker is poor at
+Marathi, so only a person can judge).
 
 **Resume here:** the user tries lesson 1.1 (`mockups/lesson.html`, content in `lessons/1-1.json`). Then fix what they
 found, write a new plan for Chapter 1 as a working site (the old plan's Tasks 4-9 are out of date), and find 3-5
