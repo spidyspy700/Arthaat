@@ -74,9 +74,11 @@ in Pune (first language and school medium Marathi), only 19.9% of answers used "
 
 ## 4. What the learner does
 
-**Starter page** *(user, 2026-12-31)*: "Advanced English, explained in Marathi." It says what the course does and never rates the
-reader's English, not even as "good" *(user: the first version made people feel their English was weak)*. One thought said two
-ways, direct and polished; why Marathi; who it's for; the half hour; the fourteen chapters. Its button follows the learner.
+**Landing page** *(user, 2026-12-31: "helps users undertand what our website is, what they will gain and then they can start with
+the lessons")*. It answers a visitor's questions in order: what it is; what they'll gain (six results, each a thought in Marathi
+and the English it becomes); what a lesson is like (a working piece of lesson 1, loaded from the lesson file itself); the half
+hour; the fourteen chapters; common questions; start. It never rates the reader's English, not even as "good" *(user: the first
+version made people feel their English was weak)*, and it says plainly which lessons are ready. Its button follows the learner.
 
 **First visit.** A short welcome, then a few writing prompts. The answers are saved and shown beside new answers
 at the end, so progress is visible *(my call)*.

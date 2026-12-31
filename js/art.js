@@ -1,0 +1,23 @@
+// Our own drawings, in the two inks: a warm brown-black and one soft tint.
+const wash = '<path class="w" d="M26 82C16 44 58 18 106 24s94 2 98 42-24 56-84 56S36 120 26 82Z"/>';
+export const art = {
+  flag: '<path class="p l" d="M58 24h92v84H58Z"/><path class="s" d="M70 38h68v18H70Z"/><path class="l" d="M70 38h68v18H70ZM70 72h68M70 84h68M70 96h40"/>',
+  bubble: '<path class="p l" d="M46 24h92v52H84l-16 16V76H46Z"/><path class="s" d="M104 60h66v36h-10v14l-15-14h-41Z"/><path class="l" d="M104 60h66v36h-10v14l-15-14h-41ZM60 40h62M60 54h32M118 78h38"/>',
+  fork: '<path class="l" d="M108 118V28"/><path class="p l" d="M108 28h48l14 12-14 12h-48Z"/><path class="s" d="M108 62H60L46 74l14 12h48Z"/><path class="l" d="M108 62H60L46 74l14 12h48ZM122 40h26M68 74h26M88 118h40"/>',
+  lens: '<path class="p l" d="M58 22h74v92H58Z"/><path class="l" d="M72 40h46M72 54h28M72 68h20M72 96h34"/><circle class="s" cx="128" cy="70" r="22"/><circle class="l" cx="128" cy="70" r="22"/><path class="l" d="m144 86 20 22M128 60v13M128 80v1"/>',
+  paper: '<path class="p l" d="M50 30h58v78H50Z"/><path class="p l" d="M108 30h58v78h-58Z"/><path class="s" d="M60 42h38v24H60Z"/><path class="l" d="M60 42h38v24H60ZM60 78h38M60 90h38M118 42h38M118 54h38M118 66h38M118 78h38M118 90h24"/>',
+  badge: '<path class="p l" d="M68 40h80v74H68Z"/><path class="s" d="M78 56h28v34H78Z"/><path class="l" d="M82 8l22 26M134 8l-22 26M102 32h12v14h-12ZM78 56h28v34H78ZM92 63a6 6 0 1 1 0 12a6 6 0 1 1 0-12M82 90c0-14 20-14 20 0M116 62h22M116 74h22M78 102h60"/>',
+  chair: '<path class="s" d="M82 14h52v42H82Z"/><path class="p l" d="M74 66h68v13H74Z"/><path class="l" d="M82 14h52v42H82ZM90 56v10M126 56v10M80 79v36M136 79v36M80 98h56"/>',
+  clip: '<path class="p l" d="M60 24h80l18 18v76H60Z"/><path class="s" d="M74 64h32v13H74ZM109 64h35v13h-35Z"/><path class="l" d="M140 24v18h18M74 64h32v13H74ZM109 64h35v13h-35ZM74 92h70M74 104h48M100 52V22c0-13-20-13-20 0v28c0 21 30 21 30 0V28"/>',
+  cake: '<path class="p l" d="M58 72h100v38H58Z"/><path class="s" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0Z"/><path class="l" d="M58 72c0-10 6-14 14-14h72c8 0 14 4 14 14v8c-6 8-12 8-17 0-5 8-12 8-17 0-5 8-12 8-16 0-5 8-12 8-17 0-5 8-12 8-17 0-5 6-12 6-16 0ZM40 110h136"/><path class="p l" d="M104 38h8v20h-8Z"/><path class="l" d="M108 20c7 8 5 14 0 14s-7-6 0-14Z"/>',
+  envelope: '<path class="p l" d="M54 36h108v74H54Z"/><path class="l" d="m54 36 54 44 54-44M54 110l40-41M162 110l-40-41"/><circle class="s" cx="108" cy="80" r="10"/><circle class="l" cx="108" cy="80" r="10"/>',
+  cards: '<path class="p l" d="m64 44 58-20 24 66-58 20Z"/><path class="s" d="M82 40h70v66H82Z"/><path class="l" d="M82 40h70v66H82ZM94 58h30M94 72h46M94 86h38"/>',
+  mic: '<path class="p l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0Z"/><path class="s" d="M92 48h32v16a16 16 0 0 1-32 0Z"/><path class="l" d="M92 36a16 16 0 0 1 32 0v28a16 16 0 0 1-32 0ZM92 48h32M78 60c0 38 60 38 60 0M108 89v23M86 112h44M60 38c-7 8-7 20 0 28M156 38c7 8 7 20 0 28"/>',
+};
+
+export function drawing(name) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('class', 'art'); svg.setAttribute('viewBox', '0 0 220 128'); svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML = wash + art[name];
+  return svg;
+}

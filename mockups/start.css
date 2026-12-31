@@ -12,9 +12,7 @@ main { max-width: none; padding: 18px 18px 56px; }
 .open .lead { font-size: 18.5px; }
 .go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
 .go a { color: inherit; }
-.go .button { display: inline-flex; align-items: center; min-height: 54px; background: var(--ink); color: #fff; text-decoration: none; }
-.go .button:hover { background: #000; }
-.go .link { display: inline-flex; align-items: center; }
+.go .link { display: inline-flex; align-items: center; padding: 0; }
 .small { margin-top: 12px; color: var(--quiet); font-size: 15px; }
 
 /* the threads are the opening picture */
@@ -25,19 +23,38 @@ main { max-width: none; padding: 18px 18px 56px; }
 .plate .loom__gap { height: 74px; }
 .plate p { font-size: 16px; }
 
-.prose { display: grid; gap: 14px; max-width: 66ch; margin-top: 8px; }
-.prose [lang="mr"] { font-size: 19px; line-height: 1.8; }
+/* what people gain: a drawing, the thought in Marathi, the English it becomes */
+.gains { display: grid; margin-top: 18px; border-top: 1px solid var(--line); }
+.gains li { display: grid; gap: 8px; padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+.gains .art { grid-column: 1; width: 92px; }
+@container (min-width: 480px) { .gains li { grid-template-columns: 104px 1fr; gap: 22px; } }
+.gains h3 { font: 600 17.5px/1.45 var(--teach); }
+.gains p[lang="mr"] { margin-top: 8px; font: 500 18px/1.65 "Noto Serif Deva", serif; }
+.gains__en { margin-top: 2px; font: 400 23px/1.36 var(--book); }
 
-.versions { margin-top: 14px; }
-.versions dl { display: grid; gap: 18px; margin: 20px 0 0; padding: 20px 0; border-block: 1px solid var(--line); }
-.versions dt { color: var(--quiet); font-size: 15px; }
-.versions dd { margin: 2px 0 0; font: 400 21px/1.45 var(--book); }
-.versions dd[lang="mr"] { font: 500 20px/1.6 "Noto Serif Deva", serif; }
-.versions .best dd { font-size: 25px; line-height: 1.4; }
-.versions .change { font-family: "Noto Serif Deva", serif; font-size: 18px; line-height: 1.7; }
+/* a real piece of lesson 1 */
+.sample { margin-top: 18px; padding: 18px 18px 22px; border: 1px solid var(--line); background: #fff; }
+.sample .loom { margin-top: 4px; }
+.sample .loom__row { font-size: clamp(18px, 5.4cqi, 32px); }
+.sample .loom__row[lang="mr"] { font-size: clamp(17px, 5cqi, 29px); }
+.sample__text { display: grid; gap: 20px; }
+.sample__why { font-size: 18px; line-height: 1.75; }
+.sample .takeaway { align-self: start; margin-top: 0; }
+.sample .takeaway h3 { font-size: 17px; font-weight: 600; }
+.sample .takeaway h3 span { margin-left: 8px; color: var(--quiet); font: 400 15px/1.4 var(--teach); }
+.sample .ask { max-width: none; margin-top: 26px; }
+.sample .ask h3 { font-size: 17px; font-weight: 600; line-height: 1.5; }
 
-.fits { display: grid; gap: 12px; max-width: 66ch; margin-top: 10px; }
-.fits li { padding-left: 18px; border-left: 3px solid var(--tint); }
+.facts { display: grid; margin: 10px 0 0; border-top: 1px solid var(--line); }
+.facts div { display: grid; gap: 2px; padding: 14px 0 15px; border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 600; }
+.facts dd { max-width: 66ch; margin: 0; }
+.facts dd[lang="mr"] { font-size: 18px; line-height: 1.75; }
+
+.begin { display: grid; gap: 18px; justify-items: start; margin-top: 48px; padding: 24px 20px 26px; border: 1px solid var(--tint); background: var(--wash); }
+.begin__mr { font: 600 25px/1.5 "Noto Serif Deva", serif; }
+.go .button, .begin .button { display: inline-flex; align-items: center; min-height: 54px; background: var(--ink); color: #fff; text-decoration: none; }
+.go .button:hover, .begin .button:hover { background: #000; }
 
 .hour, .toc { margin-top: 10px; border-top: 1px solid var(--line); }
 .hour li { display: grid; grid-template-columns: 74px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
@@ -54,9 +71,13 @@ main { max-width: none; padding: 18px 18px 56px; }
   .plate .loom__row, .plate .loom__row[lang="mr"] { font-size: 24px; }
   .plate .loom__gap { height: 104px; }
   .section { margin-top: 64px; }
-  .versions dl { grid-template-columns: 1fr 1.35fr; gap: 22px 44px; }
-  .versions .best { grid-row: 1 / span 2; grid-column: 2; }
-  .versions .changed { grid-column: 1 / -1; }
+  .gains { grid-template-columns: 1fr 1fr; column-gap: 44px; }
+  .gains li { align-content: start; padding: 26px 0 28px; }
+  .gains .art { width: 104px; }
+  .sample { padding: 30px 40px 36px; }
+  .sample__text { grid-template-columns: 1fr 1fr; gap: 44px; }
+  .facts div { grid-template-columns: 250px 1fr; gap: 24px; }
+  .begin { grid-template-columns: 1fr auto; align-items: center; margin-top: 64px; padding: 34px 40px; }
   .toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; }
 }
 .toc .toc__lessons { grid-column: 2 / -1; margin-top: 4px; }
@@ -67,3 +88,4 @@ main { max-width: none; padding: 18px 18px 56px; }
 .toc .toc__half { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; grid-column: 1 / -1; padding-top: 26px; }
 .toc .toc__half h3 { font-size: 25px; }
 .toc .toc__half p { font: 500 18px/1.6 "Noto Serif Deva", serif; }
+@container (max-width: 759px) { .toc li > p:not([lang]) { display: none; } } /* the names say enough on a phone */

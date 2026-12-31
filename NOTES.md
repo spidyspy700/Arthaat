@@ -72,6 +72,8 @@ Work is on branch `week-1`.
 - 2026-12-31 — Grammar first, in a logical order, then situations (user's decision; replaces the twelve chapters). Chapters 1-9
   grammar, 10-14 situations. Each grammar lesson has clear takeaways and examples that change one part at a time. Lesson 1.1
   is now "Word order"; the email version is kept as `lessons/drafts/clear-update.json` for chapter 10.
+- 2026-12-31 — `index.html` is now a landing page (user's request): what it is, what you gain, a one-minute sample taken live
+  from lesson 1, the half hour, the chapters, questions, start. Drawings moved to `js/art.js`, shared with the lessons.
 
 ## Next steps
 **Waiting for the user:** whether lesson 1.1, "Word order", is clear, best tested with the same person who found the first

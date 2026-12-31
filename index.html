@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arthaat: advanced English, explained in Marathi</title>
-<meta name="description" content="A free course in advanced English for Marathi speakers: emails, meetings, interviews, reading and conversation, with every idea explained in Marathi.">
+<meta name="description" content="A free online course in advanced English for Marathi speakers. Grammar first, then emails, interviews and meetings, with every reason explained in Marathi.">
 <link rel="stylesheet" href="mockups/day-1.css">
 <link rel="stylesheet" href="mockups/lesson.css">
 <link rel="stylesheet" href="mockups/start.css">
@@ -16,33 +16,25 @@
   <div class="open">
     <div>
       <h1>Advanced English, explained in Marathi</h1>
-      <p class="lead">First the grammar, one clear step at a time, in an order that builds up. Then you use it: in emails, interviews, meetings and everyday conversation.</p>
-      <p class="go"><a class="button" id="go" href="mockups/lesson.html">Start lesson 1</a><a class="link" href="#difference">See an example</a></p>
-      <p class="small" id="where">About half an hour.</p>
+      <p class="lead">Arthaat is a free online course for Marathi speakers who want their English to be exact, natural and persuasive. You get the reason in Marathi and the practice in English, half an hour at a time.</p>
+      <p class="go"><a class="button" data-go href="mockups/lesson.html">Start lesson 1</a><a class="link" href="#sample">Try a one-minute sample</a></p>
+      <p class="small" id="where">Free, with no sign-up.</p>
     </div>
     <div class="plate" id="plate"><p lang="mr">मराठीत “दोन दिवस लागले” एवढं पुरतं. इंग्रजी वाक्य “It” ने सुरू होतं. दोन्ही भाषा शेजारी ठेवल्या, की कारण लगेच दिसतं.</p></div>
   </div>
 
-  <div id="difference"></div>
-  <div class="versions" id="versions"></div>
+  <div id="gain"></div>
+  <p class="lead">Think it in Marathi, and say it well in English. By the end of the course, you’ll be able to:</p>
+  <ul class="gains" id="gains"></ul>
 
-  <div id="why"></div>
-  <div class="prose">
-    <p lang="mr">विनोद, आदर, टोमणा, आग्रह: मराठीत यांतला फरक तुम्हाला एका शब्दावरून कळतो. इथे तीच जाण इंग्रजीसाठी वापरली आहे.</p>
-    <p>Marathi shows you why an English sentence is built the way it is, and which word carries the feeling you have in mind. When you know the reason, the rule is easy to remember.</p>
-  </div>
-
-  <div id="fits"></div>
-  <ul class="fits">
-    <li>Students finishing a degree, in any subject.</li>
-    <li>People in the first years of their career, in any field.</li>
-    <li>Anyone who enjoys choosing words well, in both languages.</li>
-  </ul>
+  <div id="sample"></div>
+  <p class="lead">This is the first step of lesson 1. Every step works this way: a sentence, the reason, one thing to take away, and practice.</p>
+  <div class="sample" id="taste"></div>
 
   <div id="hour"></div>
   <ol class="hour">
     <li><b>5 min</b><p>Revision of the last lesson.</p></li>
-    <li><b>15 min</b><p>One grammar topic in two or three steps. Each step has a clear example, the reason in Marathi, one thing to take away, and practice.</p></li>
+    <li><b>15 min</b><p>One grammar topic or one real situation, in two or three steps like the one above.</p></li>
     <li><b>5 min</b><p>A short story that uses it, and eight useful words.</p></li>
     <li><b>5 min</b><p>Your turn: a few sentences of your own.</p></li>
   </ol>
@@ -50,46 +42,79 @@
   <div id="chapters"></div>
   <ol class="toc" id="toc"></ol>
 
-  <div id="honest"></div>
-  <div class="prose">
-    <p>There are 60 parts of half an hour each, about 30 hours in all. You’ll get the most from them if you also read, watch and speak English during the week.</p>
-    <p id="ready"></p>
-    <p>It’s free, there’s no sign-up, and your answers and recordings stay on your device.</p>
+  <div id="ask"></div>
+  <dl class="facts">
+    <div><dt>Who is it for?</dt><dd>Anyone who speaks Marathi, already uses English and wants more from it: students, new graduates and people at work, in any field.</dd></div>
+    <div><dt>Why Marathi?</dt><dd lang="mr">विनोद, आदर, टोमणा, आग्रह: मराठीत यांतला फरक तुम्हाला एका शब्दावरून कळतो. इथे तीच जाण इंग्रजीसाठी वापरली आहे.</dd></div>
+    <div><dt>How long does it take?</dt><dd>There are 60 parts of half an hour each. One part a day takes about two months, and you can go at your own pace.</dd></div>
+    <div><dt>What does it cost?</dt><dd>Nothing. There’s no sign-up either, and your answers stay on your device.</dd></div>
+    <div><dt>Which lessons are ready?</dt><dd id="ready"></dd></div>
+  </dl>
+
+  <div class="begin">
+    <div><p class="begin__mr" lang="mr">चला, सुरुवात करूया.</p><p id="first"></p></div>
+    <a class="button" data-go href="mockups/lesson.html">Start lesson 1</a>
   </div>
-  <p class="go"><a class="button" href="mockups/lesson.html">Start lesson 1</a></p>
 </main></div>
 <script type="module">
+import { drawing } from './js/art.js';
 import { $, button, el, inMr, loom, section, toMr } from './js/ui.js';
 import { chapters, halves, lessonNumber, lessons } from './js/course.js';
 import { localDate } from './js/progress.js';
 import { nextUp, readStore } from './js/shelf.js';
 
+const looms = [];
+const redraw = () => looms.forEach((l) => l.redraw());
+addEventListener('resize', redraw);
+document.fonts.ready.then(redraw);
+
 const plate = loom({ mr: ['मला', 'दोन दिवस', 'लागले'], en: ['It', 'took me', 'two days'], pairs: [[0, 1], [1, 2], [2, 1]], pick: 0 });
 $('#plate').prepend(plate);
-plate.redraw();
-document.fonts.ready.then(plate.redraw);
-addEventListener('resize', plate.redraw);
+looms.push(plate); redraw();
 
-const heads = { difference: ['एक विचार, दोन पद्धती', 'One thought, two ways to say it'], why: ['मराठी कशासाठी?', 'Why Marathi?'], fits: ['कोणासाठी?', 'Who it’s for'], hour: ['रोजचा अर्धा तास', 'Your half hour'], chapters: ['अनुक्रमणिका', 'The course'], honest: ['थोडक्यात', 'Good to know'] };
+const heads = { gain: ['तुम्हाला काय मिळेल?', 'What you’ll gain'], sample: ['एक मिनिट करून पहा', 'Try a one-minute sample'], hour: ['रोजचा अर्धा तास', 'Your half hour'], chapters: ['अनुक्रमणिका', 'What the course covers'], ask: ['तुमचे प्रश्न', 'Your questions'] };
 for (const [id, [mr, en]] of Object.entries(heads)) $(`#${id}`).append(section(mr, en));
 
-const situations = [
-  { name: 'An email', mr: 'रिपोर्ट द्यायला अजून दोन दिवस लागतील.', good: 'I need two more days to finish the report.', best: 'Could I send the report on Wednesday? The final figures came in only today, and I’d like to check them first.', change: 'आधी विनंती, मग नेमकी तारीख आणि कारण. वाचणाऱ्याला लगेच “हो” म्हणता येतं.' },
-  { name: 'A meeting', mr: 'मला हे पटत नाही.', good: 'I don’t agree with this idea.', best: 'I can see why that’s appealing, but I’m not sure the numbers support it.', change: 'नकार तोच आहे. पण तो माणसाला नाही, मुद्द्याला आहे.' },
-  { name: 'An interview', mr: 'या प्रोजेक्टमधून मला खूप शिकायला मिळालं.', good: 'I learned a lot from this project.', best: 'That project taught me to ask why before I ask how.', change: '“A lot” कोणीही म्हणू शकतं. एक नेमकी गोष्ट लक्षात राहते.' },
+// What people gain, each shown as a thought in Marathi and the English it becomes.
+const gains = [
+  { art: 'fork', can: 'Choose the right tense, and know why', mr: 'आम्ही तीन वर्षांपासून पुण्यात राहतोय.', en: 'We’ve been living in Pune for three years.' },
+  { art: 'envelope', can: 'Write emails that get a quick answer', mr: 'रिपोर्ट द्यायला अजून दोन दिवस लागतील.', en: 'Could I send the report on Wednesday? I’d like to check the final figures first.' },
+  { art: 'chair', can: 'Give interview answers that people remember', mr: 'या प्रोजेक्टमधून मला खूप शिकायला मिळालं.', en: 'That project taught me to ask why before I ask how.' },
+  { art: 'bubble', can: 'Disagree and keep the goodwill', mr: 'मला हे पटत नाही.', en: 'I can see why that’s appealing, but I’m not sure the numbers support it.' },
+  { art: 'lens', can: 'Catch what serials and songs really mean', mr: 'मला काय सांगतोस!', en: 'You’re telling me!' },
+  { art: 'cards', can: 'Be brief, and funny when it suits', mr: 'ही मीटिंग उगाच झाली.', en: 'That meeting could have been an email. A short one.' },
 ];
-const box = $('#versions'), pick = el('fieldset', 'dial'), row = el('div'), shown = el('dl');
-const pair = (cls, name, text, mr) => { const d = el('div', cls); d.append(el('dt', '', name), mr ? inMr('dd', '', text) : el('dd', '', text)); return d; };
-const use = (s) => {
-  const changed = pair('changed', 'The difference', s.change, true); changed.lastChild.className = 'change';
-  shown.replaceChildren(pair('', 'The thought', s.mr, true), pair('', 'Direct', s.good), pair('best', 'Polished', s.best), changed);
-  [...row.children].forEach((b) => b.setAttribute('aria-pressed', b.textContent === s.name));
-};
-situations.forEach((s) => row.append(button(s.name, '', () => use(s))));
-pick.append(el('legend', '', 'Choose a situation'), row);
-shown.setAttribute('aria-live', 'polite');
-box.append(pick, shown);
-use(situations[0]);
+for (const g of gains) {
+  const li = el('li'), t = el('div');
+  t.append(el('h3', '', g.can), inMr('p', '', g.mr), el('p', 'gains__en', g.en));
+  li.append(drawing(g.art), t);
+  $('#gains').append(li);
+}
+
+// A real piece of lesson 1, so the sample never promises something the lesson doesn't do.
+try {
+  const { ideas: [idea] } = await (await fetch('lessons/1-1.json')).json(), q = idea.try[0];
+  const threads = loom(idea.understand.loom), text = el('div', 'sample__text'), take = el('div', 'takeaway'), h = inMr('h3', '', 'लक्षात ठेवा'), note = el('span', '', 'Take away');
+  note.lang = 'en'; h.append(note);
+  take.append(h, el('p', '', idea.takeaway[0]), inMr('p', '', idea.takeaway[1]));
+  text.append(inMr('p', 'sample__why', idea.understand.mr), take);
+  const ask = el('div', 'ask'), options = el('div', 'options'), answer = el('div', 'answer');
+  answer.setAttribute('role', 'status');
+  q.options.forEach((option, i) => {
+    const pick = button('', '', () => {
+      const good = i === q.correct;
+      [...options.children].forEach((b, k) => { b.disabled = true; if (k === q.correct) b.classList.add('is-right'); });
+      if (!good) pick.classList.add('is-wrong');
+      answer.append(el('p', `sign sign--${good ? 'good' : 'bad'}`, good ? 'Correct' : 'Not quite'), el('p', '', option.reason));
+      if (!good) answer.append(el('p', '', `“${q.options[q.correct].text}” ${q.options[q.correct].reason}`));
+    });
+    pick.append(inMr('span', '', `${'अआइई'[i]})`), el('span', '', option.text));
+    options.append(pick);
+  });
+  ask.append(el('h3', '', q.ask), options, answer);
+  $('#taste').append(threads, text, ask);
+  looms.push(threads); redraw();
+} catch { $('#taste').append(el('p', '', 'The sample couldn’t load. You can still open lesson 1.')); }
 
 const page = (id, hash = '') => `mockups/lesson.html?lesson=${id}${hash}`;
 chapters.forEach(([title, parts, does, mr], i) => {
@@ -106,7 +131,7 @@ chapters.forEach(([title, parts, does, mr], i) => {
   $('#toc').append(li);
 });
 
-$('#ready').textContent = `${lessons.length === 1 ? 'Lesson 1 is' : `Lessons 1 to ${lessons.length} are`} ready to try. The others are being written.`;
+$('#ready').textContent = `${lessons.length === 1 ? 'Lesson 1 is' : `Lessons 1 to ${lessons.length} are`} ready now. The others are being written, and each will appear here when it’s done.`;
 
 // Someone who has been here before goes straight to what comes next.
 const ids = lessons.map((l) => l.id), today = localDate();
@@ -114,14 +139,15 @@ let storage = null;
 try { storage = localStorage; } catch { /* blocked: treat as a first visit */ }
 const stores = Object.fromEntries(ids.map((id) => [id, readStore(storage, id, today)])), next = nextUp(ids, stores, today), n = lessonNumber(next.id);
 const [go, where, hash = ''] = {
-  start: [`Start lesson ${n}`, next.id === ids[0] ? `“${lessons[0].title}”. About half an hour.` : `Lesson ${n - 1} is done. This one takes about half an hour.`],
+  start: [`Start lesson ${n}`, next.id === ids[0] ? 'Free, with no sign-up.' : `Lesson ${n - 1} is done. This one takes about half an hour.`],
   continue: [`Continue lesson ${n}`, 'It opens where you stopped.'],
   revise: ['Start today’s revision', `Five minutes on lesson ${n}.`, '#revision'],
   mistakes: ['Start today’s revision', 'A few questions from earlier are back.', '#revision-mistakes'],
   again: [`Open lesson ${n} again`, 'You’ve finished every lesson that’s ready.'],
 }[next.kind];
 $('#where').textContent = where;
-for (const b of document.querySelectorAll('.go .button')) { b.textContent = go; b.href = page(next.id, hash); }
+$('#first').textContent = next.kind === 'start' && next.id === ids[0] ? `Lesson 1 is “${lessons[0].title}”: where each word goes, and why. It takes about half an hour.` : where;
+for (const b of document.querySelectorAll('[data-go]')) { b.textContent = go; b.href = page(next.id, hash); }
 </script>
 </body>
 </html>
