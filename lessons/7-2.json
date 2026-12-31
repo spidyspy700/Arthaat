@@ -1,0 +1,844 @@
+{
+ "id": "7-2",
+ "chapter": 7,
+ "title": "He said, she asked",
+ "titleMr": "ती म्हणाली, त्याने विचारलं",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "balcony",
+  "lead": "Marathi can repeat somebody’s exact words: ती म्हणाली, “मी येते.” English can too, but in ordinary talk it does something else. It moves the words one step into the past.",
+  "hook": {
+   "mr": "तो म्हणाला, “मला भूक लागलीये.”",
+   "options": [
+    "He told that he was hungry.",
+    "He said that he was hungry."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "तो",
+     "म्हणाला",
+     "मला भूक लागलीये"
+    ],
+    "en": [
+     "He",
+     "said",
+     "that he was hungry"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      "key"
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "म्हणाला म्हणजे “said”, आणि सांगितलं म्हणजे “told”. **“Told” ला माणूस लागतोच**: He told **me** that he was hungry. कोणाला सांगितलं ते नसेल, तर **“said”**."
+  },
+  "can": [
+   {
+    "idea": "said",
+    "mark": "was coming",
+    "en": "“She said that she was coming”",
+    "mr": "ती म्हणाली, “मी येते.”"
+   },
+   {
+    "idea": "asked",
+    "mark": "asked me whether",
+    "en": "“He asked when it was” and “She told me to wait”",
+    "mr": "विचारलं, आणि करायला सांगितलं"
+   }
+  ],
+  "build": {
+   "en": "He asked me whether I was coming to the wedding, and told me to bring my own umbrella.",
+   "mr": "त्याने मला विचारलं, की मी लग्नाला येतोय का, आणि स्वतःची छत्री आणायला सांगितली."
+  }
+ },
+ "ideas": [
+  {
+   "id": "said",
+   "menu": "Passing on a message",
+   "title": "“She said that she was coming”",
+   "titleMr": "ती म्हणाली, “मी येते.”",
+   "art": "bubble",
+   "avoid": [
+    {
+     "wrong": "He said me that he was busy.",
+     "right": "He told me that he was busy.",
+     "why": "With a person, it’s **“told”**.",
+     "mr": "तो मला म्हणाला, की तो कामात आहे."
+    },
+    {
+     "wrong": "She told that she liked the film.",
+     "right": "She said that she liked the film.",
+     "why": "With no person, it’s **“said”**.",
+     "mr": "ती म्हणाली, की तिला सिनेमा आवडला."
+    },
+    {
+     "wrong": "He said that he will call me yesterday.",
+     "right": "He said that he would call me yesterday.",
+     "why": "Yesterday is over, so his “I’ll” must **step back: “would”**.",
+     "mr": "तो म्हणाला होता, की काल फोन करेन.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "She said that she was coming.",
+     "mr": "ती म्हणाली, “मी येतेय.”"
+    },
+    {
+     "en": "She said that she was coming, but she would be a little late.",
+     "add": "but she would be a little late",
+     "note": "Her words were “I’ll be late”, so **“will” becomes “would”**.",
+     "mr": "ती म्हणाली, की ती येतेय, पण तिला थोडा उशीर होईल."
+    },
+    {
+     "en": "She said that she was coming, but she would be a little late because she had missed the bus.",
+     "add": "because she had missed the bus",
+     "note": "She said, “I’ve missed the bus.” **“Have” becomes “had”**.",
+     "mr": "ती म्हणाली, की ती येतेय, पण तिला थोडा उशीर होईल, कारण तिची बस चुकली."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "Omkar’s words were, “I can’t swim.” You tell your friends about it later. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "Omkar told that he couldn’t swim.",
+       "reason": "“Told” needs **a person**: “told me”."
+      },
+      {
+       "text": "Omkar said that I can’t swim.",
+       "reason": "Now the story is **about you**!"
+      },
+      {
+       "text": "Omkar said that he couldn’t swim.",
+       "reason": "“Can’t” **steps back** to “couldn’t”."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "ती म्हणाली, की तिने ते पाठवलं आहे.",
+     "quoteMr": true,
+     "parts": [
+      "that",
+      "it",
+      "had sent",
+      "she said",
+      "she"
+     ],
+     "accepted": [
+      "She said that she had sent it."
+     ],
+     "reason": "“I’ve sent it” **steps back**: “had sent”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "My uncle said us that he was selling his car.",
+     "accepted": [
+      "My uncle told us that he was selling his car.",
+      "My uncle said that he was selling his car."
+     ],
+     "reason": "With a person, it’s **“told”**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "तो म्हणाला, “मी उद्या फोन करेन.”",
+     "quoteMr": true,
+     "accepted": [
+      "He said that he would call the next day.",
+      "He said that he would call tomorrow.",
+      "He said that he would call me the next day.",
+      "He said that he would call me tomorrow.",
+      "He said he would call the next day.",
+      "He said he would call tomorrow.",
+      "He said he would call me the next day.",
+      "He said he would call me tomorrow.",
+      "He said he’d call the next day.",
+      "He said he’d call tomorrow.",
+      "He said he’d call me the next day.",
+      "He said he’d call me tomorrow.",
+      "He said that he’d call the next day.",
+      "He said that he’d call tomorrow.",
+      "He said that he’d call me the next day.",
+      "He said that he’d call me tomorrow.",
+      "He said, “I’ll call tomorrow.”",
+      "He said, “I’ll call you tomorrow.”",
+      "He said, “I will call tomorrow.”",
+      "He said, “I will call you tomorrow.”"
+     ],
+     "reason": "“Will” becomes **“would”**. If tomorrow hasn’t come yet, you can keep “tomorrow”."
+    }
+   ],
+   "model": {
+    "mr": "ती म्हणाली, “मी येतेय.”",
+    "en": "She said that she was coming.",
+    "notice": "मी becomes **“she”**, and येतेय moves back: **“was coming”**."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "ती",
+      "म्हणाली",
+      "मी",
+      "येतेय"
+     ],
+     "en": [
+      "She",
+      "said",
+      "that she",
+      "was coming"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3,
+       "key"
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "मराठीत तिचे शब्द **जसेच्या तसे** ठेवता येतात: “मी येतेय.” इंग्रजीत दोन गोष्टी बदलतात: “मी” ची **“she”** होते, आणि काळ **एक पाऊल मागे** जातो: is चं was, will चं would.",
+    "en": "When you pass on somebody’s words, step back once: is becomes “was”, have becomes “had”, will becomes “would”, and can becomes “could”. If it’s still true, you may leave it: She said that she lives in Pune. “Said” stands alone, and **“told” needs a person**: She told me."
+   },
+   "takeaway": [
+    "She said that she was... She told me that she was...",
+    "is: was. will: would. “told” ला माणूस हवाच."
+   ]
+  },
+  {
+   "id": "asked",
+   "menu": "Questions and orders",
+   "title": "“He asked when it was” and “She told me to wait”",
+   "titleMr": "विचारलं, आणि करायला सांगितलं",
+   "art": "clip",
+   "avoid": [
+    {
+     "wrong": "She asked me where did I work.",
+     "right": "She asked me where I worked.",
+     "why": "It isn’t a question now, so there’s **no “did”**.",
+     "mr": "तिने मला विचारलं, की मी कुठे काम करतो."
+    },
+    {
+     "wrong": "The doctor told him that take rest.",
+     "right": "The doctor told him to rest.",
+     "why": "An order takes **“to”**, not “that”.",
+     "mr": "डॉक्टरांनी त्याला विश्रांती घ्यायला सांगितलं."
+    },
+    {
+     "wrong": "He asked me that why I was late.",
+     "right": "He asked me why I was late.",
+     "why": "विचारलं की leads us to “that”. But **“why” is enough**.",
+     "mr": "त्याने मला विचारलं, की उशीर का झाला.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "He asked me whether I was coming.",
+     "mr": "त्याने मला विचारलं, “तू येतोस का?”"
+    },
+    {
+     "en": "He asked me whether I was coming to the wedding.",
+     "add": "to the wedding",
+     "note": "The place comes **after the action**.",
+     "mr": "त्याने मला विचारलं, की मी लग्नाला येतोय का."
+    },
+    {
+     "en": "He asked me whether I was coming to the wedding, and told me to bring my own umbrella.",
+     "add": "and told me to bring my own umbrella",
+     "note": "His words were “Bring your own umbrella.” An order becomes **“told me to”**.",
+     "mr": "त्याने मला विचारलं, की मी लग्नाला येतोय का, आणि स्वतःची छत्री आणायला सांगितली."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your aunt’s words were, “Don’t open the oven!” What do you tell your brother?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "She told me not to open it.",
+       "reason": "“Don’t” becomes **“not to”**."
+      },
+      {
+       "text": "She said me not to open it.",
+       "reason": "With a person, it’s **“told”**."
+      },
+      {
+       "text": "She told me to don’t open it.",
+       "reason": "After “told me”, it’s **“not to”**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तिने मला विचारलं, की किती वाजलेत.",
+     "quoteMr": true,
+     "parts": [
+      "what",
+      "me",
+      "asked",
+      "it was",
+      "she",
+      "time"
+     ],
+     "accepted": [
+      "She asked me what time it was."
+     ],
+     "reason": "The plain order: **“what time it was”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "The guard asked us that where were we going.",
+     "accepted": [
+      "The guard asked us where we were going."
+     ],
+     "reason": "No “that”, and **the plain order**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "त्यांनी आम्हाला बाहेर थांबायला सांगितलं.",
+     "quoteMr": true,
+     "accepted": [
+      "They told us to wait outside.",
+      "They asked us to wait outside.",
+      "He told us to wait outside.",
+      "He asked us to wait outside.",
+      "She told us to wait outside.",
+      "She asked us to wait outside."
+     ],
+     "reason": "An order becomes **“told us to”**. “Asked us to” is softer."
+    }
+   ],
+   "model": {
+    "mr": "त्याने मला विचारलं, “तू येतोस का?”",
+    "en": "He asked me whether I was coming.",
+    "notice": "का becomes **“whether”**, and the question turns into a plain sentence."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "त्याने",
+      "मला",
+      "विचारलं",
+      "तू येतोस",
+      "का?"
+     ],
+     "en": [
+      "He",
+      "asked",
+      "me",
+      "whether",
+      "I was coming"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       3,
+       "key"
+      ]
+     ],
+     "pick": 3
+    },
+    "mr": "लेसन ३ आठवतो का? दुसऱ्याचा प्रश्न सांगताना इंग्रजीत **साधा क्रम** येतो: “when it was”, “when was it” नाही. आणि हो-नाहीचा प्रश्न असेल, तर **“का” साठी “whether”** किंवा “if”.",
+    "en": "A question inside your sentence loses its **“do” and its question mark**: He asked where I lived. An order becomes **“to”** and the short form: She told me **to wait**. For “don’t”, it’s “not to”: She told me not to worry."
+   },
+   "takeaway": [
+    "He asked where I lived. She told me to wait.",
+    "प्रश्न: साधा क्रम. आज्ञा: told me to."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: a tired man",
+  "title": "A tired man",
+  "art": "cake",
+  "lead": "Rohan says one small sentence on the stairs, and the building does the rest.",
+  "story": [
+   "On Friday evening, Rohan met Mrs Patil on the stairs. She asked him how he was. “I’m tired,” he said. “I need a holiday.”",
+   "Mrs Patil went up to her balcony and told Mrs Joshi that Rohan was tired of his job. It wasn’t quite what he had said, but it was close.",
+   "Mrs Joshi told Mrs Shaikh that he had left his job. Mrs Shaikh asked whether he had found another one. Mrs Joshi said that she didn’t know, but he had been looking at the sky a lot.",
+   "By Saturday, everyone knew that Rohan was moving to Canada.",
+   "On Sunday morning, the doorbell rang. Mr Joshi told Rohan not to be sad, and gave him a sweater. A student asked how much he wanted for his scooter. Someone’s cousin wanted to know when the flat would be free.",
+   "“But I only said that I was tired!” said Rohan.",
+   "“Exactly,” said Mrs Patil kindly, and she put a box of laddoos into his hands. “And I told them not to spread rumours.”"
+  ],
+  "gloss": [
+   [
+    "tired of his job",
+    "नोकरीला कंटाळलेला"
+   ],
+   [
+    "It wasn’t quite what he had said",
+    "तो अगदी तसं म्हणाला नव्हता"
+   ],
+   [
+    "the flat would be free",
+    "फ्लॅट रिकामा होईल"
+   ],
+   [
+    "spread rumours",
+    "अफवा पसरवणं"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "What were Rohan’s own words?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "that he had left his job",
+      "reason": "That’s **Mrs Joshi’s** version."
+     },
+     {
+      "text": "that he was tired",
+      "reason": "“I’m tired. I need a holiday.” **Nothing more**."
+     },
+     {
+      "text": "that he was tired of his job",
+      "reason": "That’s **Mrs Patil’s** version."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "A student asked how much he wanted for his scooter. What were the exact words?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "“How much do you want for it?”",
+      "reason": "In the real question, **“do”** comes back."
+     },
+     {
+      "text": "“How much you want for it?”",
+      "reason": "A real question needs **“do”**."
+     },
+     {
+      "text": "“How much did you want it?”",
+      "reason": "This asks **something else**."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "Why is Mrs Patil’s last sentence funny?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "She wants to buy his flat.",
+      "reason": "That was **someone’s cousin**."
+     },
+     {
+      "text": "She started the whole rumour.",
+      "reason": "She was **the first** to change his words."
+     },
+     {
+      "text": "She has never met Rohan.",
+      "reason": "They met **on the stairs**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "रोहन म्हणाला, “मी थकलोय.” प्रत्येकाने **एक शब्द वाढवला**, आणि रविवारपर्यंत तो कॅनडाला निघाला! ज्यांनी सुरुवात केली, त्याच पाटीलबाई शेवटी म्हणतात, **मी त्यांना अफवा पसरवू नका म्हटलं होतं**."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "be tired of something",
+    "mr": "-ला कंटाळणं",
+    "pair": "“Tired” is थकलेला. “Tired of” is कंटाळलेला. One small word made this whole story.",
+    "place": "the lesson",
+    "seen": "tired of his job",
+    "example": "I’m tired of waiting."
+   },
+   {
+    "en": "on the stairs",
+    "mr": "जिन्यात",
+    "pair": "जिन्यात has “in” inside it, but a stair is a surface: “on the stairs”.",
+    "place": "the lesson",
+    "seen": "on the stairs",
+    "example": "Don’t run on the stairs."
+   },
+   {
+    "en": "the doorbell rings",
+    "mr": "बेल वाजणं",
+    "pair": "वाजणं is “ring” for a bell or a phone, and “play” for music.",
+    "place": "the lesson",
+    "seen": "the doorbell rang",
+    "example": "The phone rang twice."
+   },
+   {
+    "en": "spread a rumour",
+    "mr": "अफवा पसरवणं",
+    "pair": "In Marathi and in English, a rumour spreads like butter. Good news “spreads” too.",
+    "place": "the lesson",
+    "seen": "spread rumours",
+    "example": "Who spread this rumour?"
+   },
+   {
+    "en": "it’s close",
+    "mr": "जवळपास बरोबर आहे",
+    "pair": "जवळपास for an answer is “close”.",
+    "place": "the lesson",
+    "seen": "it was close",
+    "example": "That’s not right, but it’s close."
+   },
+   {
+    "en": "want to know",
+    "mr": "विचारणं, जाणून घ्यायचं असणं",
+    "pair": "“She wants to know whether...” is a natural way to pass on a question.",
+    "place": "the lesson",
+    "seen": "wanted to know when",
+    "example": "He wants to know when we’re leaving."
+   },
+   {
+    "en": "a box of laddoos",
+    "mr": "लाडूंचा डबा",
+    "pair": "-चा between a container and its contents is “of”.",
+    "place": "the lesson",
+    "seen": "a box of laddoos",
+    "example": "She brought a box of mangoes."
+   },
+   {
+    "en": "everyone knew that",
+    "mr": "सगळ्यांना माहीत होतं की",
+    "pair": "From lesson 20: “everyone” is one, and it does the knowing. There’s no “to everyone”.",
+    "place": "the lesson",
+    "seen": "everyone knew that",
+    "example": "Everyone knows that the shop is closed."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "मी वाट बघायला कंटाळलोय.",
+    "quoteMr": true,
+    "accepted": [
+     "I’m tired of waiting.",
+     "I am tired of waiting.",
+     "I’m bored of waiting.",
+     "I’m fed up of waiting.",
+     "I’m fed up with waiting."
+    ],
+    "reason": "कंटाळणं is **“tired of”**, and then “-ing”."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "There was water in the stairs.",
+    "accepted": [
+     "There was water on the stairs."
+    ],
+    "reason": "Stairs are **a surface**: “on”."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "The bell has a new sound. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "The doorbell played twice.",
+      "reason": "You play **music**, or a game."
+     },
+     {
+      "text": "The doorbell rang twice.",
+      "reason": "A bell **“rings”**."
+     },
+     {
+      "text": "The doorbell shouted twice.",
+      "reason": "Only **people** shout."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "What did they say?",
+  "art": "bubble",
+  "lead": "You do this every day: “Mother says...”, “The office asked...”. Do it well, and nobody will be packed off to Canada.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Pass on two messages: something a teacher or a friend said, and something they asked you or told you to do.",
+    "model": [
+     "Our guide said that the topic was good, but the title was longer than the project.",
+     "She told us to come back with a shorter one."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Pass on two messages: something a colleague or a customer said, and something they asked you or told you to do.",
+    "model": [
+     "The client said that they liked the design, but they wanted it in blue.",
+     "They asked whether we could finish it by Friday."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "म्हणाले: said that, आणि एक पाऊल मागे.",
+    "What they said: “said that”, one step back in time."
+   ],
+   [
+    "विचारलं: asked whether, asked when.",
+    "What they asked: “asked whether” or “asked when”."
+   ],
+   [
+    "सांगितलं: told me to.",
+    "What they told you to do: “told me to”."
+   ]
+  ],
+  "checks": [
+   "“Told” is followed by a person.",
+   "There’s no “do”, “did” or question mark in the question you pass on.",
+   "“I” has become “he”, “she” or “they”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She said to me that she can’t come last night.",
+   "accepted": [
+    "She told me that she couldn’t come last night.",
+    "She said that she couldn’t come last night.",
+    "She said to me that she couldn’t come last night.",
+    "She told me she couldn’t come last night."
+   ],
+   "reason": "It’s in the past, so “can’t” **steps back**: “couldn’t”."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "Your friend’s words were, “Where do you live?” How do you pass that on?",
+   "correct": 2,
+   "options": [
+    {
+     "text": "He asked me that where I live.",
+     "reason": "“Where” is enough. There’s **no “that”**."
+    },
+    {
+     "text": "He asked me where did I live.",
+     "reason": "It isn’t a question now, so there’s **no “did”**."
+    },
+    {
+     "text": "He asked me where I lived.",
+     "reason": "**The plain order**, and no “do”."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "तिने मला काळजी करू नकोस असं सांगितलं.",
+   "quoteMr": true,
+   "accepted": [
+    "She told me not to worry.",
+    "She asked me not to worry.",
+    "She said not to worry.",
+    "She told me that I shouldn’t worry."
+   ],
+   "reason": "“Don’t worry” becomes **“not to worry”**."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "My phone was repair yesterday.",
+   "accepted": [
+    "My phone was repaired yesterday.",
+    "I had my phone repaired yesterday."
+   ],
+   "reason": "From lesson 30: after “was”, **the third form**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "तुला शास्त्रीय संगीतात रस आहे का?",
+   "quoteMr": true,
+   "parts": [
+    "interested",
+    "are",
+    "classical music",
+    "you",
+    "in"
+   ],
+   "accepted": [
+    "Are you interested in classical music?"
+   ],
+   "reason": "From lesson 22: you **have the feeling**, so “interested”, and its partner is “in”."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "said",
+    "ask": "ती म्हणाली, “मी येतेय.” What two things change in English?",
+    "answer": "“I” becomes “she”, and “am coming” steps back to “was coming”.",
+    "mr": "मी: she. काळ: एक पाऊल मागे."
+   },
+   {
+    "id": "r2",
+    "idea": "asked",
+    "ask": "How do you pass on a question with का, and an order such as “Wait!”?",
+    "answer": "He asked me whether I was coming. She told me to wait.",
+    "mr": "का: whether. आज्ञा: told me to."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say -ला कंटाळणं, जिन्यात and अफवा पसरवणं? Use each in a sentence of your own.",
+    "answer": "Tired of, on the stairs and spread a rumour. For example: “They were tired of the lift, so they talked on the stairs. That’s how they spread every rumour in the building.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "Father asked us what were we doing.",
+    "accepted": [
+     "Father asked us what we were doing."
+    ],
+    "reason": "**The plain order**: “what we were doing”."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तो मला म्हणाला, की त्याला पुस्तक आवडलं.",
+    "quoteMr": true,
+    "accepted": [
+     "He told me that he liked the book.",
+     "He told me that he had liked the book.",
+     "He told me that he enjoyed the book.",
+     "He told me that he had enjoyed the book.",
+     "He told me that he loved the book.",
+     "He told me that he had loved the book.",
+     "He told me he liked the book.",
+     "He told me he had liked the book.",
+     "He told me he enjoyed the book.",
+     "He told me he loved the book.",
+     "He said to me that he liked the book.",
+     "He said to me that he had liked the book.",
+     "He said to me that he enjoyed the book.",
+     "He said to me that he loved the book."
+    ],
+    "reason": "With मला, it’s **“told me”**."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "A shopkeeper’s words were, “We’ll open at ten.” It’s eleven now, and the shop is shut. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "He told they would open at ten.",
+      "reason": "“Told” needs **a person**."
+     },
+     {
+      "text": "He said they would open at ten.",
+      "reason": "“Will” **steps back**: “would”."
+     },
+     {
+      "text": "He said they will open at ten.",
+      "reason": "Ten is already **over**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "तिने विचारलं, की पाऊस पडतोय का.",
+    "quoteMr": true,
+    "parts": [
+     "whether",
+     "was raining",
+     "asked",
+     "it",
+     "she"
+    ],
+    "accepted": [
+     "She asked whether it was raining."
+    ],
+    "reason": "का is **“whether”**, and “is raining” steps back."
+   }
+  ]
+ }
+}

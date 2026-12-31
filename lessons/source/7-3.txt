@@ -1,0 +1,51 @@
+kind test
+title Test: passive and reported speech | चाचणी: केलं गेलं, आणि ती म्हणाली
+scene whiteboard
+lead Sagar missed the residents' meeting, and now everybody is telling him what happened. Can you help them pass it on?
+screen Six questions: what happened? | Say each one aloud first, and then write it. The reason comes after your answer.
+s पाण्याची टाकी साफ केली गेली. | The water tank was cleaned. // The water tank has been cleaned. // The tank was cleaned. // The tank has been cleaned. // The water tank got cleaned. | We care about **the tank**, not the cleaner: "was cleaned".
+no The water tank was clean yesterday by them. | The water tank cleaned.
+@ 7-1 passive
+f We're going to have painted the gate next month. | We're going to have the gate painted next month. // We're going to get the gate painted next month. // We're having the gate painted next month. | Somebody will do it for you, so **the gate goes in the middle**.
+@ 7-1 havedone
+s अध्यक्ष म्हणाले, "आपल्याकडे पुरेसे पैसे नाहीत." | The [chairman/chairperson/president/chair] said that we [didn't have/don't have] enough money. // The [chairman/chairperson/president/chair] said we [didn't have/don't have] enough money. // The [chairman/chairperson/president/chair] said, "We don't have enough money." // The [chairman/chairperson/president/chair] told us that we [didn't have/don't have] enough money. // The [chairman/chairperson/president/chair] said that there [wasn't/isn't] enough money. | "Don't have" **steps back** to "didn't have". If it's still true, you may keep it.
+no The chairman told that we didn't have enough money. | The chairman said us that we didn't have enough money.
+@ 7-2 said
+c Someone's words were, "Why is the lift always broken?" How do you pass it on?
+* Someone asked why it was always broken. | **The plain order**, and one step back.
+- Someone asked why was it always broken. | It isn't a question now: **"why it was"**.
+- Someone asked that why it was always broken. | "Why" is enough. There's **no "that"**.
+@ 7-2 asked
+s दोन खुर्च्या गायब होत्या. | Two chairs were missing. // Two of the chairs were missing. // There were two chairs missing. | गायब असणं is **"be missing"**.
+no Two chairs were lost out.
+@ 7-1 words
+s सगळे तक्रारी ऐकून कंटाळले होते. | Everyone was tired of [the complaints/complaints/hearing complaints/listening to complaints/hearing the complaints/listening to the complaints]. // Everyone was fed up with [the complaints/complaints/hearing complaints/listening to complaints]. // Everybody was tired of [the complaints/complaints/hearing complaints/listening to complaints/hearing the complaints/listening to the complaints]. | -ला कंटाळणं is **"tired of"**, and "everyone" is one: "was".
+no Everyone were tired of the complaints. | Everyone was tired to listen complaints.
+@ 7-2 words
+write For someone who wasn't there | paper | The person who missed the meeting doesn't need every word. They need to know what was decided, who said what, and what happens next. | A friend or a colleague missed a meeting, a lecture or a family talk. Tell them about it in 60 to 80 words: what was decided, what someone said or asked, and what they have to do.
+y Hi Sagar,
+y You missed a long meeting, but here's the short version. It was decided that the gate would be painted in June. Mr Joshi said that he knew a good painter, and Mrs Patil asked how much it would cost. Nobody could tell her.
+y We were all told to bring one price each by Sunday. The old notice board has been removed, so please check the group instead.
+y Isha
+n आधी काय ठरलं: It was decided that. | First, what was decided: "It was decided that...".
+n कोण काय म्हणालं, कोणी काय विचारलं. | Who said what, and who asked what.
+n आता त्यांनी काय करायचं. | What your reader has to do now.
+h The decisions have "was" or "were" and the third form.
+h "Said" and "asked" are followed by a step back in time.
+h "Told" has a person after it.
+h Your reader knows what to do, and by when.
+way माझ्याकडून चूक झाली. | I made a mistake. | You sent the wrong file to a client, and they've noticed. Which line fits? | polished
+wp I sent you the wrong file. I'm sorry about that, and here's the right one. | someone is waiting for you to put it right
+ww Mistakes were made. I'd love to say by whom, but I was alone. | you burnt the rice, and your family is laughing
+wy चूक मान्य करताना **"I" वापरा**: "Mistakes were made" ऐकलं, की लोकांना वाटतं तुम्ही लपवताय. म्हणूनच तो विनोदात चालतो: लपवायचा प्रयत्न, आणि **लगेच कबुली**.
+way ती रागावली होती. | She was angry. | Your manager asks how a customer took the bad news. Which line fits? | polished
+wp She wasn't happy about it, but she understood the reason. | you're reporting to someone at work
+ww She said that she was fine. She said it with a door. | you're telling a friend about your sister
+wy "Wasn't happy" हा **"angry" पेक्षा सौम्य** शब्द आहे, आणि सोबत चांगली बाजूही सांगितली. दुसऱ्यात ती म्हणाली "fine", पण दार **आपटून**! शब्द एक, अर्थ दुसरा.
+way हे घर कोणी बांधलं? | Who built this house? | You're looking at your uncle's crooked new house with your cousins. Which line fits? | witty
+wp Do you know when this house was built, and who designed it? | you're interested, and you want to be polite
+ww Was this house built, or did it just happen? | everyone can see that nothing is straight
+wy पहिल्या वाक्यात "when" आणि "who" नंतर **साधा क्रम** येतो. दुसऱ्यात **"happen"** आहे: घर बांधलं गेलं नाही, ते जणू आपोआप घडलं! ज्याचं घर आहे, त्याच्यासमोर मात्र नको.
+own त्याने मला सांगितलं नाही. | He didn't tell me. | I'm afraid I wasn't told about it. | I was told nothing, and I've forgotten even that. | Yours can be different and just as good. "I wasn't told" doesn't blame anyone by name, so it keeps the peace. | Use the passive to be kind to others, not to hide yourself. | दुसऱ्याला सांभाळून घ्यायला "was told" वापरा, स्वतःला लपवायला नको.
+later q1 q3 q6
+ready You can report what was done and what was said. You're ready for chapter 8: joining sentences.

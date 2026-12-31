@@ -309,6 +309,32 @@ def chapter_test(s):
 
 NUMBER = dict(zip(range(6, 21), 'Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen Twenty'.split()))
 
+
+def slips(name, o, path=''):
+    """The small slips the tests stop at one by one, all listed at once."""
+    if isinstance(o, dict):
+        opts = o.get('options')
+        if isinstance(opts, list) and opts and isinstance(opts[0], dict) and 'text' in opts[0]:
+            n = lambda x: len(x['text'].split())
+            right, wrong = [n(x) for x in opts if x.get('correct') or x.get('right')], [n(x) for x in opts if not (x.get('correct') or x.get('right'))]
+            if right and wrong and max(right) > max(wrong) + 1:
+                print(f'  !! {name} {path}: the right option is too long: {[x["text"] for x in opts]}')
+        for k, v in o.items():
+            slips(name, v, f'{path}/{k}')
+        u = o.get('understand')
+        for k in ('mr', 'en'):
+            t = u.get(k, '') if isinstance(u, dict) else ''
+            if isinstance(t, str) and len(re.findall(r'[.?!…]+(?=[”’*]*(?:\s|$))', t)) > 3:
+                print(f'  !! {name} {path}/understand/{k}: more than three sentences')
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            slips(name, v, f'{path}/{i}')
+    elif isinstance(o, str):
+        m = re.findall(r'\*\*(.+?)\*\*', o)
+        if m and (len(m) > 3 or len(''.join(m)) > .8 * len(o)):
+            print(f'  !! {name} {path}: too much is marked: {o[:90]}')
+
+
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     wanted = sys.argv[1:] or sorted((p.stem for p in SOURCE.glob('*.txt')), key=lambda i: [int(x) for x in i.split('-')])
@@ -318,3 +344,4 @@ if __name__ == '__main__':
         (OUT / f'{name}.json').write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
         (FAIR / f'{name}.json').write_text(json.dumps(s.fair, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
         print(name, d['title'])
+        slips(name, d)

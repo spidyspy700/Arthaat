@@ -1,0 +1,343 @@
+{
+ "id": "7-3",
+ "kind": "test",
+ "chapter": 7,
+ "goal": {
+  "menu": "Before you start",
+  "mr": "इथे गुण नाहीत आणि पास-नापासही नाही. कोणत्या गोष्टी तुम्ही स्वतःहून वापरू शकता आणि कोणत्या पुन्हा पहायला हव्यात, एवढंच यातून कळेल.",
+  "early": "Does this chapter feel familiar? You can take the test before the lessons, and then open only the lessons you need.",
+  "scene": "whiteboard",
+  "lead": "Sagar missed the residents’ meeting, and now everybody is telling him what happened. Can you help them pass it on?",
+  "parts": [
+   [
+    "Six questions",
+    "मराठीत विचार, इंग्रजीत वाक्य. थोड्या चुका दुरुस्त करा.",
+    "6 min"
+   ],
+   [
+    "A real task",
+    "खरं काम, तुमच्या शब्दांत.",
+    "12 min"
+   ],
+   [
+    "One thought, three ways",
+    "एकच विचार: साधा, सफाईदार आणि मिश्किल.",
+    "7 min"
+   ],
+   [
+    "What to do next",
+    "काय जमलं, काय पुन्हा पहायचं.",
+    "3 min"
+   ]
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "पाण्याची टाकी साफ केली गेली.",
+   "quoteMr": true,
+   "accepted": [
+    "The water tank was cleaned.",
+    "The water tank has been cleaned.",
+    "The tank was cleaned.",
+    "The tank has been cleaned.",
+    "The water tank got cleaned."
+   ],
+   "reason": "We care about **the tank**, not the cleaner: “was cleaned”.",
+   "checks": [
+    "7-1",
+    "passive"
+   ]
+  },
+  {
+   "id": "q2",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "We’re going to have painted the gate next month.",
+   "accepted": [
+    "We’re going to have the gate painted next month.",
+    "We’re going to get the gate painted next month.",
+    "We’re having the gate painted next month."
+   ],
+   "reason": "Somebody will do it for you, so **the gate goes in the middle**.",
+   "checks": [
+    "7-1",
+    "havedone"
+   ]
+  },
+  {
+   "id": "q3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "अध्यक्ष म्हणाले, “आपल्याकडे पुरेसे पैसे नाहीत.”",
+   "quoteMr": true,
+   "accepted": [
+    "The chairman said that we didn’t have enough money.",
+    "The chairman said that we don’t have enough money.",
+    "The chairperson said that we didn’t have enough money.",
+    "The chairperson said that we don’t have enough money.",
+    "The president said that we didn’t have enough money.",
+    "The president said that we don’t have enough money.",
+    "The chair said that we didn’t have enough money.",
+    "The chair said that we don’t have enough money.",
+    "The chairman said we didn’t have enough money.",
+    "The chairman said we don’t have enough money.",
+    "The chairperson said we didn’t have enough money.",
+    "The chairperson said we don’t have enough money.",
+    "The president said we didn’t have enough money.",
+    "The president said we don’t have enough money.",
+    "The chair said we didn’t have enough money.",
+    "The chair said we don’t have enough money.",
+    "The chairman said, “We don’t have enough money.”",
+    "The chairperson said, “We don’t have enough money.”",
+    "The president said, “We don’t have enough money.”",
+    "The chair said, “We don’t have enough money.”",
+    "The chairman told us that we didn’t have enough money.",
+    "The chairman told us that we don’t have enough money.",
+    "The chairperson told us that we didn’t have enough money.",
+    "The chairperson told us that we don’t have enough money.",
+    "The president told us that we didn’t have enough money.",
+    "The president told us that we don’t have enough money.",
+    "The chair told us that we didn’t have enough money.",
+    "The chair told us that we don’t have enough money.",
+    "The chairman said that there wasn’t enough money.",
+    "The chairman said that there isn’t enough money.",
+    "The chairperson said that there wasn’t enough money.",
+    "The chairperson said that there isn’t enough money.",
+    "The president said that there wasn’t enough money.",
+    "The president said that there isn’t enough money.",
+    "The chair said that there wasn’t enough money.",
+    "The chair said that there isn’t enough money."
+   ],
+   "reason": "“Don’t have” **steps back** to “didn’t have”. If it’s still true, you may keep it.",
+   "checks": [
+    "7-2",
+    "said"
+   ]
+  },
+  {
+   "id": "q4",
+   "type": "choose",
+   "ask": "Someone’s words were, “Why is the lift always broken?” How do you pass it on?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "Someone asked why it was always broken.",
+     "reason": "**The plain order**, and one step back."
+    },
+    {
+     "text": "Someone asked why was it always broken.",
+     "reason": "It isn’t a question now: **“why it was”**."
+    },
+    {
+     "text": "Someone asked that why it was always broken.",
+     "reason": "“Why” is enough. There’s **no “that”**."
+    }
+   ],
+   "checks": [
+    "7-2",
+    "asked"
+   ]
+  },
+  {
+   "id": "q5",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "दोन खुर्च्या गायब होत्या.",
+   "quoteMr": true,
+   "accepted": [
+    "Two chairs were missing.",
+    "Two of the chairs were missing.",
+    "There were two chairs missing."
+   ],
+   "reason": "गायब असणं is **“be missing”**.",
+   "checks": [
+    "7-1",
+    "words"
+   ]
+  },
+  {
+   "id": "q6",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "सगळे तक्रारी ऐकून कंटाळले होते.",
+   "quoteMr": true,
+   "accepted": [
+    "Everyone was tired of the complaints.",
+    "Everyone was tired of complaints.",
+    "Everyone was tired of hearing complaints.",
+    "Everyone was tired of listening to complaints.",
+    "Everyone was tired of hearing the complaints.",
+    "Everyone was tired of listening to the complaints.",
+    "Everyone was fed up with the complaints.",
+    "Everyone was fed up with complaints.",
+    "Everyone was fed up with hearing complaints.",
+    "Everyone was fed up with listening to complaints.",
+    "Everybody was tired of the complaints.",
+    "Everybody was tired of complaints.",
+    "Everybody was tired of hearing complaints.",
+    "Everybody was tired of listening to complaints.",
+    "Everybody was tired of hearing the complaints.",
+    "Everybody was tired of listening to the complaints."
+   ],
+   "reason": "-ला कंटाळणं is **“tired of”**, and “everyone” is one: “was”.",
+   "checks": [
+    "7-2",
+    "words"
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "questions",
+   "title": "Six questions: what happened?",
+   "lead": "Say each one aloud first, and then write it. The reason comes after your answer.",
+   "questions": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6"
+   ]
+  }
+ ],
+ "title": "Test: passive and reported speech",
+ "titleMr": "चाचणी: केलं गेलं, आणि ती म्हणाली",
+ "write": {
+  "menu": "A real task",
+  "title": "For someone who wasn’t there",
+  "art": "paper",
+  "lead": "The person who missed the meeting doesn’t need every word. They need to know what was decided, who said what, and what happens next.",
+  "versions": [
+   {
+    "name": "Message",
+    "task": "A friend or a colleague missed a meeting, a lecture or a family talk. Tell them about it in 60 to 80 words: what was decided, what someone said or asked, and what they have to do.",
+    "model": [
+     "Hi Sagar,",
+     "You missed a long meeting, but here’s the short version. It was decided that the gate would be painted in June. Mr Joshi said that he knew a good painter, and Mrs Patil asked how much it would cost. Nobody could tell her.",
+     "We were all told to bring one price each by Sunday. The old notice board has been removed, so please check the group instead.",
+     "Isha"
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "आधी काय ठरलं: It was decided that.",
+    "First, what was decided: “It was decided that...”."
+   ],
+   [
+    "कोण काय म्हणालं, कोणी काय विचारलं.",
+    "Who said what, and who asked what."
+   ],
+   [
+    "आता त्यांनी काय करायचं.",
+    "What your reader has to do now."
+   ]
+  ],
+  "checks": [
+   "The decisions have “was” or “were” and the third form.",
+   "“Said” and “asked” are followed by a step back in time.",
+   "“Told” has a person after it.",
+   "Your reader knows what to do, and by when."
+  ]
+ },
+ "later": [
+  "q1",
+  "q3",
+  "q6"
+ ],
+ "ways": {
+  "menu": "One thought, three ways",
+  "title": "One thought, three ways",
+  "art": "bubble",
+  "lead": "All three lines are correct. The skill is to choose the one that suits the moment.",
+  "list": [
+   {
+    "id": "way1",
+    "mr": "माझ्याकडून चूक झाली.",
+    "plain": "I made a mistake.",
+    "ask": "You sent the wrong file to a client, and they’ve noticed. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "I sent you the wrong file. I’m sorry about that, and here’s the right one.",
+      "fits": "someone is waiting for you to put it right"
+     },
+     {
+      "kind": "witty",
+      "text": "Mistakes were made. I’d love to say by whom, but I was alone.",
+      "fits": "you burnt the rice, and your family is laughing"
+     }
+    ],
+    "why": "चूक मान्य करताना **“I” वापरा**: “Mistakes were made” ऐकलं, की लोकांना वाटतं तुम्ही लपवताय. म्हणूनच तो विनोदात चालतो: लपवायचा प्रयत्न, आणि **लगेच कबुली**."
+   },
+   {
+    "id": "way2",
+    "mr": "ती रागावली होती.",
+    "plain": "She was angry.",
+    "ask": "Your manager asks how a customer took the bad news. Which line fits?",
+    "fits": "polished",
+    "lines": [
+     {
+      "kind": "polished",
+      "text": "She wasn’t happy about it, but she understood the reason.",
+      "fits": "you’re reporting to someone at work"
+     },
+     {
+      "kind": "witty",
+      "text": "She said that she was fine. She said it with a door.",
+      "fits": "you’re telling a friend about your sister"
+     }
+    ],
+    "why": "“Wasn’t happy” हा **“angry” पेक्षा सौम्य** शब्द आहे, आणि सोबत चांगली बाजूही सांगितली. दुसऱ्यात ती म्हणाली “fine”, पण दार **आपटून**! शब्द एक, अर्थ दुसरा."
+   },
+   {
+    "id": "way3",
+    "mr": "हे घर कोणी बांधलं?",
+    "plain": "Who built this house?",
+    "ask": "You’re looking at your uncle’s crooked new house with your cousins. Which line fits?",
+    "fits": "witty",
+    "lines": [
+     {
+      "kind": "witty",
+      "text": "Was this house built, or did it just happen?",
+      "fits": "everyone can see that nothing is straight"
+     },
+     {
+      "kind": "polished",
+      "text": "Do you know when this house was built, and who designed it?",
+      "fits": "you’re interested, and you want to be polite"
+     }
+    ],
+    "why": "पहिल्या वाक्यात “when” आणि “who” नंतर **साधा क्रम** येतो. दुसऱ्यात **“happen”** आहे: घर बांधलं गेलं नाही, ते जणू आपोआप घडलं! ज्याचं घर आहे, त्याच्यासमोर मात्र नको."
+   }
+  ],
+  "own": {
+   "title": "Now one of your own",
+   "mr": "त्याने मला सांगितलं नाही.",
+   "lead": "Say this thought plainly, and then with polish. If something witty comes to you, write that too.",
+   "ours": {
+    "plain": "He didn’t tell me.",
+    "polished": "I’m afraid I wasn’t told about it.",
+    "witty": "I was told nothing, and I’ve forgotten even that."
+   },
+   "note": "Yours can be different and just as good. “I wasn’t told” doesn’t blame anyone by name, so it keeps the peace.",
+   "takeaway": [
+    "Use the passive to be kind to others, not to hide yourself.",
+    "दुसऱ्याला सांभाळून घ्यायला “was told” वापरा, स्वतःला लपवायला नको."
+   ]
+  }
+ },
+ "result": {
+  "menu": "What to do next",
+  "title": "What you can use now",
+  "ready": "You can report what was done and what was said. You’re ready for chapter 8: joining sentences.",
+  "few": "The marked steps are worth another look first.",
+  "notYet": "Look at the marked steps first. Each link opens the exact place in the lesson.",
+  "open": "Answer the remaining questions to see the whole picture."
+ }
+}

@@ -1,0 +1,135 @@
+title When it doesn't matter who | कोणी केलं, ते महत्त्वाचं नसतं तेव्हा
+scene repair
+lead पाठवला गेला, and करून घेतला: Marathi can hide the person who did the work, or show that you asked somebody else to do it. English can do both, and each has its own pattern.
+hook मी केस कापले. | *I had my hair cut. | I cut my own hair.
+hookloom मी;केस;कापले > I;had;my hair;cut > 0-0 1-2 2-1! 2-3 ^1
+hookwhy "मी केस कापले" म्हटलं, तरी कात्री **न्हाव्याच्या हातात** होती, हे सगळ्यांना कळतं. इंग्रजीत ते सांगावं लागतं: **"had my hair cut"**, म्हणजे कोणाकडून तरी कापून घेतले.
+
+= passive | The thing comes first: "was sent" | गोष्ट आधी: "was sent" | was sent | envelope | The thing comes first
+m रिपोर्ट पाठवला गेला. | The report was sent. | We care about **the report**, and not about who pressed the button.
+l रिपोर्ट;पाठवला;गेला > The report;was;sent > 0-0 1-2 2-1! ^1
+u "पाठवला **गेला**" मधला "गेला" सांगतो, की कोणी पाठवला ते महत्त्वाचं नाही. इंग्रजीत हे काम **"was" करतं**, आणि त्यानंतर **तिसरं रूप**: was sent, was built, was stolen.
+v Use **"is", "was", "has been" or "will be"** with the third form when the doer is unknown, obvious or not important: The road is closed, my bag was stolen. If the doer matters, add "by": It was written **by my grandmother**. If you know who did it, the ordinary sentence is usually better.
+also "Be born" is always like this: I **was born** in Nagpur. | जन्म झाला नेहमी असाच: I **was born** in Nagpur.
+k पाठवला गेला: was sent. बांधलं गेलं: was built. | "गेला" म्हणजे "was", आणि मग तिसरं रूप.
+g The report was sent on time. | on time | वेळेवर is **"on time"**, and it goes at the end. | रिपोर्ट वेळेवर पाठवला गेला.
+g The report was sent on time, and no mistakes were found. | and no mistakes were found | "Mistakes" are many, so **"were found"**. | रिपोर्ट वेळेवर पाठवला गेला, आणि एकही चूक सापडली नाही.
+x This house was build in 1960. | This house was built in 1960. | After "was", **the third form: "built"**. | हे घर १९६० मध्ये बांधलं गेलं.
+x The meeting was postpone. | The meeting was postponed. | The **third form** again, with its "d". | मीटिंग पुढे ढकलली गेली.
+X The accident was happened near our house. | The accident happened near our house. | Accidents **just happen**. Nobody "happens" them, so there's no "was". | अपघात आमच्या घराजवळ झाला.
+c The lift isn't working, and you're writing the notice. What do you write?
+* The lift is being repaired. | Nobody needs to know **who's repairing it**.
+- The lift is repairing. | This says that the lift is **repairing something**!
+- The lift is been repaired. | After "is", it's **"being"**. After "has", it's "been".
+a हे गाणं माझ्या आजोबांनी लिहिलंय. | This song ; was written ; by ; my grandfather. | The doer **matters** here, so he comes at the end, with "by".
+f English speaks in many countries. | English is spoken in many countries. // People speak English in many countries. // They speak English in many countries. | English doesn't speak. It **is spoken**.
+s माझी बॅग चोरीला गेली. | My bag [was/has been/got] stolen. // Someone stole my bag. // Someone has stolen my bag. // Somebody stole my bag. // My bag's been stolen. | You don't know who did it, so **"was stolen"**.
+no My bag was stole. | My bag was robbed.
+
+= havedone | You asked someone to do it: "had it done" | करून घेतलं: "had it done" | had my laptop repaired | badge | Somebody did it for you
+m मी माझा लॅपटॉप दुरुस्त करून घेतला. | I had my laptop repaired. | **Somebody else** repaired it, and you arranged it. That's करून घेणं.
+l मी;माझा लॅपटॉप;दुरुस्त;करून घेतला > I;had;my laptop;repaired > 0-0 1-2 2-3 3-1! ^1
+u दुरुस्त **केला**, आणि दुरुस्त **करून घेतला**: मराठीत दोन वेगळ्या गोष्टी. इंग्रजीत करून घेणं म्हणजे **"have", मग वस्तू, आणि मग तिसरं रूप**: have it done. क्रम बदलला, तर अर्थच बदलतो.
+v The order is everything: **have, the thing, the third form**. "I had my car washed" means that somebody washed it for you, while "I had washed my car" means that you did it yourself, earlier. In friendly speech, **"get it done"** means the same.
+k Have + the thing + done. | करून घेणं: have, वस्तू, तिसरं रूप.
+g I had my laptop repaired last week. | last week | The time comes **last**, as always. | मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला.
+g I had my laptop repaired last week, and it was returned the next day. | and it was returned the next day | By the shop, of course. **It's obvious**, so it isn't said. | मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला, आणि तो दुसऱ्या दिवशी परत मिळाला.
+x I had repaired my shoes by the cobbler. | I had my shoes repaired by the cobbler. | Put **the shoes in the middle**. | मी चांभाराकडून बूट दुरुस्त करून घेतले.
+x She had her photo take yesterday. | She had her photo taken yesterday. | After the thing, **the third form: "taken"**. | तिने काल फोटो काढून घेतला.
+X We are painting our house this month. | We're having our house painted this month. | It's fine if **you** are holding the brush. If a painter is, it's "having it painted". | या महिन्यात आम्ही घराला रंग लावून घेतोय.
+c Your suit is too long, and a tailor is fixing it. What do you say?
+* I'm having my suit shortened. | The tailor does it **for you**.
+- I'm shortening my suit now. | This puts **the needle in your hand**.
+- I'm having shortened my suit. | The thing goes **in the middle**: "having my suit shortened".
+a तुझे डोळे तपासून घे. | Get ; your eyes ; tested. | A doctor will do it, so **"get your eyes tested"**.
+f I must have cleaned my jacket before the wedding. The shop is near. | I must have my jacket cleaned before the wedding. The shop is near. // I must get my jacket cleaned before the wedding. The shop is near. | The shop will do it: **"have my jacket cleaned"**.
+s आम्ही चाव्या बनवून घेतल्या. | We had [the/some/our/] keys made. // We got [the/some/our/] keys made. // We've had [the/some/our/] keys made. | बनवून घेणं is **"have keys made"**.
+no We had made the keys. | We made the keys.
+
++ read | Mistakes were made | clip | Omkar goes to collect his laptop, and the shopkeeper chooses his words with care.
+p Omkar had come to collect his laptop. "Good news, sir," said the man at the repair shop. "Your laptop has been repaired."
+p Omkar opened it. There was a long crack across the screen. "This wasn't here on Monday," he said.
+p "No, sir," the man agreed. "It was dropped."
+p "Who dropped it?"
+p "Mistakes were made, sir."
+p Omkar looked more closely. "Three keys are missing."
+p "They were removed for cleaning."
+p "And where are they now?"
+p "They are being looked for," said the man with dignity.
+p Omkar lifted the laptop to his nose. "Why does it smell of sambar?"
+p "Lunch was eaten, sir."
+p Omkar closed the laptop slowly. In ten minutes, he had heard about a fall, a search and a meal, and in all that time, not one human being had been mentioned.
+p "I see," he said. "And the bill?"
+p "Two thousand rupees, sir. It has to be paid today."
+p "By whom?" asked Omkar.
+p "By you, sir," said the man at once.
+gl a long crack | मोठी चीर
+gl with dignity | रुबाबात
+gl It was dropped | तो पडला (कोणाच्या हातून, ते सांगितलं नाही)
+gl not one human being | एकही माणूस
+c Why does the man say, "It was dropped"?
+* He doesn't want to say who did it. | "Was dropped" **hides the person**, and he likes that.
+- He really doesn't know who did it. | He answers **too quickly**. He knows.
+- He thinks that Omkar did it. | It **wasn't there on Monday**, and he agrees.
+c What's happening to the three keys?
+* Someone is searching for them. | "They are **being looked for**": it's going on now.
+- Someone has put them back. | They're still **missing**.
+- Someone has sold them. | The story **doesn't say** that.
+c What's special about "By you, sir"?
+* It's the first that names a person. | Everything else "was done". Only **the payment** has a doer.
+- It's the first that sounds polite. | He says "sir" **all the time**.
+- It's his first honest price. | The price is **a different sentence**.
+j दुकानदार प्रत्येक चुकीत **माणूस लपवतो**: It was dropped, Lunch was eaten. पण बिलाची वेळ आली, की लगेच माणूस सापडतो: **"By you, sir!"** व्याकरणाचा इतका सोयीचा वापर क्वचितच दिसतो.
+
++ words
+w good news | चांगली बातमी | From lesson 20: "news" is one thing, and it takes no "a": good news, some news. | Good news, sir | I have good news.
+w smell of something | -चा वास येणं | In Marathi, a smell comes. In English, the thing itself smells "of" something. | smell of sambar | The room smelt of paint.
+w look closely | नीट बघणं | नीट here is "closely" for looking and "carefully" for doing. | looked more closely | Look closely, and you'll see a bird.
+w be missing | नसणं, गायब असणं | दोन पानं नाहीयेत becomes "Two pages are missing." | Three keys are missing | One sock is missing.
+w the man at the shop | दुकानातला माणूस | -तला is "at" or "in" here. "The shop's man" isn't natural. | the man at the repair shop | Ask the woman at the counter.
+w be mentioned | उल्लेख होणं | "Mention" goes straight to the thing: mention a name, not "mention about". | had been mentioned | Nobody mentioned the price.
+w collect something | आणायला जाणं, घेऊन येणं | You collect a parcel, a laptop or a child from school. It isn't only for गोळा करणं. | come to collect his laptop | I have to collect my shoes from the shop.
+w for cleaning | साफ करण्यासाठी | -साठी with an action is "for" and "-ing", when it's what a thing is used for or sent for. | removed for cleaning | This cloth is for cleaning glasses.
+s या खोलीला रंगाचा वास येतोय. | This room smells of paint. // The room smells of paint. // This room smells like paint. | वास येणं is **"smell of"**, and the room does it. "Smell" has no "-ing" here.
+no The paint's smell is coming to this room. | This room is smelling of paint.
+f He mentioned about the holiday. | He mentioned the holiday. // He talked about the holiday. | "Mention" goes **straight to the thing**.
+c One page of your book isn't there. What do you say?
+* One page is missing. | It should be there, and **it isn't**.
+- One page is losing. | A page can't **lose** anything.
+- One page is absent. | "Absent" is for **people**, in a class or an office.
+
++ write | Behind the scenes | badge | Reports, notices and family history all need these sentences. Use them when the thing matters more than the person.
+t College | Write one sentence about something that was built, written or started long ago. Then write one about something you had done for you.
+y Our library was built in 1935, and the fans were probably bought in the same year.
+y I had my project printed at the shop near the gate.
+t Work | Write one sentence about something that was sent, changed or decided. Then write one about something you had done for you.
+y The new timings were announced on Friday, and nobody was asked.
+y I had my chair repaired, and now it only makes a noise when I think.
+n गोष्ट महत्त्वाची: was + तिसरं रूप. | The thing matters: "was" and the third form.
+n करून घेतलं: have + वस्तू + तिसरं रूप. | Someone did it for you: "have", the thing, the third form.
+h After "was" or "were", there's a third form: "built", "sent", "written".
+h In the second sentence, the thing is in the middle.
+h If the person matters, you've added "by".
+
++ test
+f The tickets were sell in an hour. | The tickets were sold in an hour. | After "were", **the third form: "sold"**.
+c You didn't cut the grass yourself. What do you tell your neighbour?
+* I had the grass cut. | Someone did it **for you**.
+- I had cut the grass. | This says that **you did it**, before something else.
+- I was cut the grass. | "Was cut" would be about **you being cut**!
+s ही इमारत १९२० मध्ये बांधली गेली. | This building was built in 1920. // The building was built in 1920. // This building was constructed in 1920. | बांधली गेली is **"was built"**, and a year takes "in".
+no This building was build in 1920. | This building built in 1920.
+f She offered helping us with the bags. | She offered to help us with the bags. | From lesson 27: "offer" looks ahead, so **"to help"**.
+a त्यांनी ती रद्द केली. | They ; called ; it ; off. | From lesson 28: **"it"** goes in the middle.
++ revision
+r passive | What does the English word for "गेला" do in रिपोर्ट पाठवला गेला? | "Was", and after it the third form: The report was sent. | गेला: was. मग तिसरं रूप.
+r havedone | What's the difference between "I had washed the car" and "I had the car washed"? | In the first, I washed it myself, earlier. In the second, somebody washed it for me. | धुतली होती, आणि धुवून घेतली.
+r words | Which word partners say -चा वास येणं, नीट बघणं and गायब असणं? Use each in a sentence of your own. | Smell of, look closely and be missing. For example: "The kitchen smelt of jaggery. I looked closely, and four laddoos were missing." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
+f The road is closing because a bridge is being built. | The road is closed because a bridge is being built. // The road has been closed because a bridge is being built. | Somebody closed it, and it stays that way: **"is closed"**.
+s तुला कामावर कधी घेतलं? | When were you hired? // When were you [employed/taken on/recruited]? // When did they hire you? // When did they [employ you/take you on/recruit you]? | The company is obvious, so **"were you hired"** is enough.
+no When did you hired? | When you were hired?
+c Your watch stopped, and a shop fixed it. What do you say?
+* I had it fixed. | The thing goes **in the middle**.
+- I had fixed it. | This says that **you did it yourself**.
+- I have it fix. | The third form is **"fixed"**.
+a निकाल उद्या जाहीर केले जातील. | The results ; will be ; announced ; tomorrow. | The doer is obvious, so **"will be announced"**. | Tomorrow, the results will be announced.

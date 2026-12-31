@@ -1,0 +1,825 @@
+{
+ "id": "7-1",
+ "chapter": 7,
+ "title": "When it doesn’t matter who",
+ "titleMr": "कोणी केलं, ते महत्त्वाचं नसतं तेव्हा",
+ "goal": {
+  "menu": "What you’ll learn",
+  "scene": "repair",
+  "lead": "पाठवला गेला, and करून घेतला: Marathi can hide the person who did the work, or show that you asked somebody else to do it. English can do both, and each has its own pattern.",
+  "hook": {
+   "mr": "मी केस कापले.",
+   "options": [
+    "I cut my own hair.",
+    "I had my hair cut."
+   ],
+   "correct": 1,
+   "loom": {
+    "mr": [
+     "मी",
+     "केस",
+     "कापले"
+    ],
+    "en": [
+     "I",
+     "had",
+     "my hair",
+     "cut"
+    ],
+    "pairs": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1,
+      "key"
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "pick": 1
+   },
+   "why": "“मी केस कापले” म्हटलं, तरी कात्री **न्हाव्याच्या हातात** होती, हे सगळ्यांना कळतं. इंग्रजीत ते सांगावं लागतं: **“had my hair cut”**, म्हणजे कोणाकडून तरी कापून घेतले."
+  },
+  "can": [
+   {
+    "idea": "passive",
+    "mark": "was sent",
+    "en": "The thing comes first: “was sent”",
+    "mr": "गोष्ट आधी: “was sent”"
+   },
+   {
+    "idea": "havedone",
+    "mark": "had my laptop repaired",
+    "en": "You asked someone to do it: “had it done”",
+    "mr": "करून घेतलं: “had it done”"
+   }
+  ],
+  "build": {
+   "en": "I had my laptop repaired last week, and it was returned the next day.",
+   "mr": "मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला, आणि तो दुसऱ्या दिवशी परत मिळाला."
+  }
+ },
+ "ideas": [
+  {
+   "id": "passive",
+   "menu": "The thing comes first",
+   "title": "The thing comes first: “was sent”",
+   "titleMr": "गोष्ट आधी: “was sent”",
+   "art": "envelope",
+   "avoid": [
+    {
+     "wrong": "This house was build in 1960.",
+     "right": "This house was built in 1960.",
+     "why": "After “was”, **the third form: “built”**.",
+     "mr": "हे घर १९६० मध्ये बांधलं गेलं."
+    },
+    {
+     "wrong": "The meeting was postpone.",
+     "right": "The meeting was postponed.",
+     "why": "The **third form** again, with its “d”.",
+     "mr": "मीटिंग पुढे ढकलली गेली."
+    },
+    {
+     "wrong": "The accident was happened near our house.",
+     "right": "The accident happened near our house.",
+     "why": "Accidents **just happen**. Nobody “happens” them, so there’s no “was”.",
+     "mr": "अपघात आमच्या घराजवळ झाला.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "The report was sent.",
+     "mr": "रिपोर्ट पाठवला गेला."
+    },
+    {
+     "en": "The report was sent on time.",
+     "add": "on time",
+     "note": "वेळेवर is **“on time”**, and it goes at the end.",
+     "mr": "रिपोर्ट वेळेवर पाठवला गेला."
+    },
+    {
+     "en": "The report was sent on time, and no mistakes were found.",
+     "add": "and no mistakes were found",
+     "note": "“Mistakes” are many, so **“were found”**.",
+     "mr": "रिपोर्ट वेळेवर पाठवला गेला, आणि एकही चूक सापडली नाही."
+    }
+   ],
+   "try": [
+    {
+     "id": "a1",
+     "type": "choose",
+     "ask": "The lift isn’t working, and you’re writing the notice. What do you write?",
+     "correct": 0,
+     "options": [
+      {
+       "text": "The lift is being repaired.",
+       "reason": "Nobody needs to know **who’s repairing it**."
+      },
+      {
+       "text": "The lift is been repaired.",
+       "reason": "After “is”, it’s **“being”**. After “has”, it’s “been”."
+      },
+      {
+       "text": "The lift is repairing.",
+       "reason": "This says that the lift is **repairing something**!"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "हे गाणं माझ्या आजोबांनी लिहिलंय.",
+     "quoteMr": true,
+     "parts": [
+      "my grandfather",
+      "by",
+      "this song",
+      "was written"
+     ],
+     "accepted": [
+      "This song was written by my grandfather."
+     ],
+     "reason": "The doer **matters** here, so he comes at the end, with “by”."
+    },
+    {
+     "id": "a3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "English speaks in many countries.",
+     "accepted": [
+      "English is spoken in many countries.",
+      "People speak English in many countries.",
+      "They speak English in many countries."
+     ],
+     "reason": "English doesn’t speak. It **is spoken**."
+    },
+    {
+     "id": "a4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "माझी बॅग चोरीला गेली.",
+     "quoteMr": true,
+     "accepted": [
+      "My bag was stolen.",
+      "My bag has been stolen.",
+      "My bag got stolen.",
+      "Someone stole my bag.",
+      "Someone has stolen my bag.",
+      "Somebody stole my bag.",
+      "My bag’s been stolen."
+     ],
+     "reason": "You don’t know who did it, so **“was stolen”**."
+    }
+   ],
+   "model": {
+    "mr": "रिपोर्ट पाठवला गेला.",
+    "en": "The report was sent.",
+    "notice": "We care about **the report**, and not about who pressed the button."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "रिपोर्ट",
+      "पाठवला",
+      "गेला"
+     ],
+     "en": [
+      "The report",
+      "was",
+      "sent"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "“पाठवला **गेला**“ मधला “गेला” सांगतो, की कोणी पाठवला ते महत्त्वाचं नाही. इंग्रजीत हे काम **“was” करतं**, आणि त्यानंतर **तिसरं रूप**: was sent, was built, was stolen.",
+    "en": "Use **“is”, “was”, “has been” or “will be”** with the third form when the doer is unknown, obvious or not important: The road is closed, my bag was stolen. If the doer matters, add “by”: It was written **by my grandmother**. If you know who did it, the ordinary sentence is usually better.",
+    "also": [
+     "“Be born” is always like this: I **was born** in Nagpur.",
+     "जन्म झाला नेहमी असाच: I **was born** in Nagpur."
+    ]
+   },
+   "takeaway": [
+    "पाठवला गेला: was sent. बांधलं गेलं: was built.",
+    "“गेला” म्हणजे “was”, आणि मग तिसरं रूप."
+   ]
+  },
+  {
+   "id": "havedone",
+   "menu": "Somebody did it for you",
+   "title": "You asked someone to do it: “had it done”",
+   "titleMr": "करून घेतलं: “had it done”",
+   "art": "badge",
+   "avoid": [
+    {
+     "wrong": "I had repaired my shoes by the cobbler.",
+     "right": "I had my shoes repaired by the cobbler.",
+     "why": "Put **the shoes in the middle**.",
+     "mr": "मी चांभाराकडून बूट दुरुस्त करून घेतले."
+    },
+    {
+     "wrong": "She had her photo take yesterday.",
+     "right": "She had her photo taken yesterday.",
+     "why": "After the thing, **the third form: “taken”**.",
+     "mr": "तिने काल फोटो काढून घेतला."
+    },
+    {
+     "wrong": "We are painting our house this month.",
+     "right": "We’re having our house painted this month.",
+     "why": "It’s fine if **you** are holding the brush. If a painter is, it’s “having it painted”.",
+     "mr": "या महिन्यात आम्ही घराला रंग लावून घेतोय.",
+     "fluent": true
+    }
+   ],
+   "grow": [
+    {
+     "en": "I had my laptop repaired.",
+     "mr": "मी माझा लॅपटॉप दुरुस्त करून घेतला."
+    },
+    {
+     "en": "I had my laptop repaired last week.",
+     "add": "last week",
+     "note": "The time comes **last**, as always.",
+     "mr": "मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला."
+    },
+    {
+     "en": "I had my laptop repaired last week, and it was returned the next day.",
+     "add": "and it was returned the next day",
+     "note": "By the shop, of course. **It’s obvious**, so it isn’t said.",
+     "mr": "मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला, आणि तो दुसऱ्या दिवशी परत मिळाला."
+    }
+   ],
+   "try": [
+    {
+     "id": "b1",
+     "type": "choose",
+     "ask": "Your suit is too long, and a tailor is fixing it. What do you say?",
+     "correct": 2,
+     "options": [
+      {
+       "text": "I’m shortening my suit now.",
+       "reason": "This puts **the needle in your hand**."
+      },
+      {
+       "text": "I’m having shortened my suit.",
+       "reason": "The thing goes **in the middle**: “having my suit shortened”."
+      },
+      {
+       "text": "I’m having my suit shortened.",
+       "reason": "The tailor does it **for you**."
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "type": "arrange",
+     "ask": "Put this in English",
+     "quote": "तुझे डोळे तपासून घे.",
+     "quoteMr": true,
+     "parts": [
+      "your eyes",
+      "tested",
+      "get"
+     ],
+     "accepted": [
+      "Get your eyes tested."
+     ],
+     "reason": "A doctor will do it, so **“get your eyes tested”**."
+    },
+    {
+     "id": "b3",
+     "type": "type",
+     "ask": "Correct this sentence",
+     "quote": "I must have cleaned my jacket before the wedding. The shop is near.",
+     "accepted": [
+      "I must have my jacket cleaned before the wedding. The shop is near.",
+      "I must get my jacket cleaned before the wedding. The shop is near."
+     ],
+     "reason": "The shop will do it: **“have my jacket cleaned”**."
+    },
+    {
+     "id": "b4",
+     "type": "type",
+     "ask": "Say this in English",
+     "quote": "आम्ही चाव्या बनवून घेतल्या.",
+     "quoteMr": true,
+     "accepted": [
+      "We had the keys made.",
+      "We had some keys made.",
+      "We had our keys made.",
+      "We had keys made.",
+      "We got the keys made.",
+      "We got some keys made.",
+      "We got our keys made.",
+      "We got keys made.",
+      "We’ve had the keys made.",
+      "We’ve had some keys made.",
+      "We’ve had our keys made.",
+      "We’ve had keys made."
+     ],
+     "reason": "बनवून घेणं is **“have keys made”**."
+    }
+   ],
+   "model": {
+    "mr": "मी माझा लॅपटॉप दुरुस्त करून घेतला.",
+    "en": "I had my laptop repaired.",
+    "notice": "**Somebody else** repaired it, and you arranged it. That’s करून घेणं."
+   },
+   "understand": {
+    "loom": {
+     "mr": [
+      "मी",
+      "माझा लॅपटॉप",
+      "दुरुस्त",
+      "करून घेतला"
+     ],
+     "en": [
+      "I",
+      "had",
+      "my laptop",
+      "repaired"
+     ],
+     "pairs": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1,
+       "key"
+      ]
+     ],
+     "pick": 1
+    },
+    "mr": "दुरुस्त **केला**, आणि दुरुस्त **करून घेतला**: मराठीत दोन वेगळ्या गोष्टी. इंग्रजीत करून घेणं म्हणजे **“have”, मग वस्तू, आणि मग तिसरं रूप**: have it done. क्रम बदलला, तर अर्थच बदलतो.",
+    "en": "The order is everything: **have, the thing, the third form**. “I had my car washed” means that somebody washed it for you, while “I had washed my car” means that you did it yourself, earlier. In friendly speech, **“get it done”** means the same."
+   },
+   "takeaway": [
+    "Have + the thing + done.",
+    "करून घेणं: have, वस्तू, तिसरं रूप."
+   ]
+  }
+ ],
+ "read": {
+  "menu": "Story: mistakes were made",
+  "title": "Mistakes were made",
+  "art": "clip",
+  "lead": "Omkar goes to collect his laptop, and the shopkeeper chooses his words with care.",
+  "story": [
+   "Omkar had come to collect his laptop. “Good news, sir,” said the man at the repair shop. “Your laptop has been repaired.”",
+   "Omkar opened it. There was a long crack across the screen. “This wasn’t here on Monday,” he said.",
+   "“No, sir,” the man agreed. “It was dropped.”",
+   "“Who dropped it?”",
+   "“Mistakes were made, sir.”",
+   "Omkar looked more closely. “Three keys are missing.”",
+   "“They were removed for cleaning.”",
+   "“And where are they now?”",
+   "“They are being looked for,” said the man with dignity.",
+   "Omkar lifted the laptop to his nose. “Why does it smell of sambar?”",
+   "“Lunch was eaten, sir.”",
+   "Omkar closed the laptop slowly. In ten minutes, he had heard about a fall, a search and a meal, and in all that time, not one human being had been mentioned.",
+   "“I see,” he said. “And the bill?”",
+   "“Two thousand rupees, sir. It has to be paid today.”",
+   "“By whom?” asked Omkar.",
+   "“By you, sir,” said the man at once."
+  ],
+  "gloss": [
+   [
+    "a long crack",
+    "मोठी चीर"
+   ],
+   [
+    "with dignity",
+    "रुबाबात"
+   ],
+   [
+    "It was dropped",
+    "तो पडला (कोणाच्या हातून, ते सांगितलं नाही)"
+   ],
+   [
+    "not one human being",
+    "एकही माणूस"
+   ]
+  ],
+  "ask": [
+   {
+    "id": "d1",
+    "type": "choose",
+    "ask": "Why does the man say, “It was dropped”?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "He doesn’t want to say who did it.",
+      "reason": "“Was dropped” **hides the person**, and he likes that."
+     },
+     {
+      "text": "He really doesn’t know who did it.",
+      "reason": "He answers **too quickly**. He knows."
+     },
+     {
+      "text": "He thinks that Omkar did it.",
+      "reason": "It **wasn’t there on Monday**, and he agrees."
+     }
+    ]
+   },
+   {
+    "id": "d2",
+    "type": "choose",
+    "ask": "What’s happening to the three keys?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "Someone is searching for them.",
+      "reason": "“They are **being looked for**“: it’s going on now."
+     },
+     {
+      "text": "Someone has put them back.",
+      "reason": "They’re still **missing**."
+     },
+     {
+      "text": "Someone has sold them.",
+      "reason": "The story **doesn’t say** that."
+     }
+    ]
+   },
+   {
+    "id": "d3",
+    "type": "choose",
+    "ask": "What’s special about “By you, sir”?",
+    "correct": 0,
+    "options": [
+     {
+      "text": "It’s the first that names a person.",
+      "reason": "Everything else “was done”. Only **the payment** has a doer."
+     },
+     {
+      "text": "It’s the first that sounds polite.",
+      "reason": "He says “sir” **all the time**."
+     },
+     {
+      "text": "It’s his first honest price.",
+      "reason": "The price is **a different sentence**."
+     }
+    ]
+   }
+  ],
+  "jokeMr": "दुकानदार प्रत्येक चुकीत **माणूस लपवतो**: It was dropped, Lunch was eaten. पण बिलाची वेळ आली, की लगेच माणूस सापडतो: **“By you, sir!”** व्याकरणाचा इतका सोयीचा वापर क्वचितच दिसतो."
+ },
+ "words": {
+  "menu": "Eight word partners",
+  "title": "Eight word partners",
+  "art": "cards",
+  "lead": "These words go together in English. In many of them, Marathi picks a different partner. You’ve met all eight in this lesson.",
+  "list": [
+   {
+    "en": "good news",
+    "mr": "चांगली बातमी",
+    "pair": "From lesson 20: “news” is one thing, and it takes no “a”: good news, some news.",
+    "place": "the lesson",
+    "seen": "Good news, sir",
+    "example": "I have good news."
+   },
+   {
+    "en": "smell of something",
+    "mr": "-चा वास येणं",
+    "pair": "In Marathi, a smell comes. In English, the thing itself smells “of” something.",
+    "place": "the lesson",
+    "seen": "smell of sambar",
+    "example": "The room smelt of paint."
+   },
+   {
+    "en": "look closely",
+    "mr": "नीट बघणं",
+    "pair": "नीट here is “closely” for looking and “carefully” for doing.",
+    "place": "the lesson",
+    "seen": "looked more closely",
+    "example": "Look closely, and you’ll see a bird."
+   },
+   {
+    "en": "be missing",
+    "mr": "नसणं, गायब असणं",
+    "pair": "दोन पानं नाहीयेत becomes “Two pages are missing.”",
+    "place": "the lesson",
+    "seen": "Three keys are missing",
+    "example": "One sock is missing."
+   },
+   {
+    "en": "the man at the shop",
+    "mr": "दुकानातला माणूस",
+    "pair": "-तला is “at” or “in” here. “The shop’s man” isn’t natural.",
+    "place": "the lesson",
+    "seen": "the man at the repair shop",
+    "example": "Ask the woman at the counter."
+   },
+   {
+    "en": "be mentioned",
+    "mr": "उल्लेख होणं",
+    "pair": "“Mention” goes straight to the thing: mention a name, not “mention about”.",
+    "place": "the lesson",
+    "seen": "had been mentioned",
+    "example": "Nobody mentioned the price."
+   },
+   {
+    "en": "collect something",
+    "mr": "आणायला जाणं, घेऊन येणं",
+    "pair": "You collect a parcel, a laptop or a child from school. It isn’t only for गोळा करणं.",
+    "place": "the lesson",
+    "seen": "come to collect his laptop",
+    "example": "I have to collect my shoes from the shop."
+   },
+   {
+    "en": "for cleaning",
+    "mr": "साफ करण्यासाठी",
+    "pair": "-साठी with an action is “for” and “-ing”, when it’s what a thing is used for or sent for.",
+    "place": "the lesson",
+    "seen": "removed for cleaning",
+    "example": "This cloth is for cleaning glasses."
+   }
+  ],
+  "ask": [
+   {
+    "id": "w1",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "या खोलीला रंगाचा वास येतोय.",
+    "quoteMr": true,
+    "accepted": [
+     "This room smells of paint.",
+     "The room smells of paint.",
+     "This room smells like paint."
+    ],
+    "reason": "वास येणं is **“smell of”**, and the room does it. “Smell” has no “-ing” here."
+   },
+   {
+    "id": "w2",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "He mentioned about the holiday.",
+    "accepted": [
+     "He mentioned the holiday.",
+     "He talked about the holiday."
+    ],
+    "reason": "“Mention” goes **straight to the thing**."
+   },
+   {
+    "id": "w3",
+    "type": "choose",
+    "ask": "One page of your book isn’t there. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "One page is absent.",
+      "reason": "“Absent” is for **people**, in a class or an office."
+     },
+     {
+      "text": "One page is missing.",
+      "reason": "It should be there, and **it isn’t**."
+     },
+     {
+      "text": "One page is losing.",
+      "reason": "A page can’t **lose** anything."
+     }
+    ]
+   }
+  ]
+ },
+ "write": {
+  "menu": "Your own words",
+  "title": "Behind the scenes",
+  "art": "badge",
+  "lead": "Reports, notices and family history all need these sentences. Use them when the thing matters more than the person.",
+  "versions": [
+   {
+    "name": "College",
+    "task": "Write one sentence about something that was built, written or started long ago. Then write one about something you had done for you.",
+    "model": [
+     "Our library was built in 1935, and the fans were probably bought in the same year.",
+     "I had my project printed at the shop near the gate."
+    ]
+   },
+   {
+    "name": "Work",
+    "task": "Write one sentence about something that was sent, changed or decided. Then write one about something you had done for you.",
+    "model": [
+     "The new timings were announced on Friday, and nobody was asked.",
+     "I had my chair repaired, and now it only makes a noise when I think."
+    ]
+   }
+  ],
+  "plan": [
+   [
+    "गोष्ट महत्त्वाची: was + तिसरं रूप.",
+    "The thing matters: “was” and the third form."
+   ],
+   [
+    "करून घेतलं: have + वस्तू + तिसरं रूप.",
+    "Someone did it for you: “have”, the thing, the third form."
+   ]
+  ],
+  "checks": [
+   "After “was” or “were”, there’s a third form: “built”, “sent”, “written”.",
+   "In the second sentence, the thing is in the middle.",
+   "If the person matters, you’ve added “by”."
+  ]
+ },
+ "testLead": "Three from today, and two from earlier lessons.",
+ "test": [
+  {
+   "id": "t1",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "The tickets were sell in an hour.",
+   "accepted": [
+    "The tickets were sold in an hour."
+   ],
+   "reason": "After “were”, **the third form: “sold”**."
+  },
+  {
+   "id": "t2",
+   "type": "choose",
+   "ask": "You didn’t cut the grass yourself. What do you tell your neighbour?",
+   "correct": 0,
+   "options": [
+    {
+     "text": "I had the grass cut.",
+     "reason": "Someone did it **for you**."
+    },
+    {
+     "text": "I was cut the grass.",
+     "reason": "“Was cut” would be about **you being cut**!"
+    },
+    {
+     "text": "I had cut the grass.",
+     "reason": "This says that **you did it**, before something else."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "ask": "Say this in English",
+   "quote": "ही इमारत १९२० मध्ये बांधली गेली.",
+   "quoteMr": true,
+   "accepted": [
+    "This building was built in 1920.",
+    "The building was built in 1920.",
+    "This building was constructed in 1920."
+   ],
+   "reason": "बांधली गेली is **“was built”**, and a year takes “in”."
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "ask": "Correct this sentence",
+   "quote": "She offered helping us with the bags.",
+   "accepted": [
+    "She offered to help us with the bags."
+   ],
+   "reason": "From lesson 27: “offer” looks ahead, so **“to help”**."
+  },
+  {
+   "id": "t5",
+   "type": "arrange",
+   "ask": "Put this in English",
+   "quote": "त्यांनी ती रद्द केली.",
+   "quoteMr": true,
+   "parts": [
+    "off",
+    "they",
+    "called",
+    "it"
+   ],
+   "accepted": [
+    "They called it off."
+   ],
+   "reason": "From lesson 28: **“it”** goes in the middle."
+  }
+ ],
+ "revision": {
+  "recall": [
+   {
+    "id": "r1",
+    "idea": "passive",
+    "ask": "What does the English word for “गेला” do in रिपोर्ट पाठवला गेला?",
+    "answer": "“Was”, and after it the third form: The report was sent.",
+    "mr": "गेला: was. मग तिसरं रूप."
+   },
+   {
+    "id": "r2",
+    "idea": "havedone",
+    "ask": "What’s the difference between “I had washed the car” and “I had the car washed”?",
+    "answer": "In the first, I washed it myself, earlier. In the second, somebody washed it for me.",
+    "mr": "धुतली होती, आणि धुवून घेतली."
+   },
+   {
+    "id": "r3",
+    "idea": "words",
+    "ask": "Which word partners say -चा वास येणं, नीट बघणं and गायब असणं? Use each in a sentence of your own.",
+    "answer": "Smell of, look closely and be missing. For example: “The kitchen smelt of jaggery. I looked closely, and four laddoos were missing.”",
+    "mr": "आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा."
+   }
+  ],
+  "fresh": [
+   {
+    "id": "f1",
+    "type": "type",
+    "ask": "Correct this sentence",
+    "quote": "The road is closing because a bridge is being built.",
+    "accepted": [
+     "The road is closed because a bridge is being built.",
+     "The road has been closed because a bridge is being built."
+    ],
+    "reason": "Somebody closed it, and it stays that way: **“is closed”**."
+   },
+   {
+    "id": "f2",
+    "type": "type",
+    "ask": "Say this in English",
+    "quote": "तुला कामावर कधी घेतलं?",
+    "quoteMr": true,
+    "accepted": [
+     "When were you hired?",
+     "When were you employed?",
+     "When were you taken on?",
+     "When were you recruited?",
+     "When did they hire you?",
+     "When did they employ you?",
+     "When did they take you on?",
+     "When did they recruit you?"
+    ],
+    "reason": "The company is obvious, so **“were you hired”** is enough."
+   },
+   {
+    "id": "f3",
+    "type": "choose",
+    "ask": "Your watch stopped, and a shop fixed it. What do you say?",
+    "correct": 1,
+    "options": [
+     {
+      "text": "I have it fix.",
+      "reason": "The third form is **“fixed”**."
+     },
+     {
+      "text": "I had it fixed.",
+      "reason": "The thing goes **in the middle**."
+     },
+     {
+      "text": "I had fixed it.",
+      "reason": "This says that **you did it yourself**."
+     }
+    ]
+   },
+   {
+    "id": "f4",
+    "type": "arrange",
+    "ask": "Put this in English",
+    "quote": "निकाल उद्या जाहीर केले जातील.",
+    "quoteMr": true,
+    "parts": [
+     "announced",
+     "tomorrow",
+     "the results",
+     "will be"
+    ],
+    "accepted": [
+     "The results will be announced tomorrow.",
+     "Tomorrow, the results will be announced."
+    ],
+    "reason": "The doer is obvious, so **“will be announced”**."
+   }
+  ]
+ }
+}
