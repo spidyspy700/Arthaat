@@ -177,3 +177,7 @@ html.cover body { display: block; }
 .tell-us { display: grid; gap: 26px 6vw; padding: clamp(56px, 8vw, 100px) max(20px, 7vw); border-top: 1px solid var(--line); background: var(--wash); }
 .tell-us__mr { max-width: 34ch; margin-top: 16px; font: 400 19px/1.75 "Noto Serif Deva", serif; }
 @media (min-width: 900px) { .tell-us { grid-template-columns: 1fr 1.1fr; } }
+
+/* The last line of the page: where the code is. */
+.foot { padding: 22px max(20px, 7vw); border-top: 1px solid var(--line); font-size: 16px; line-height: 1.7; text-align: center; }
+.foot a { display: inline-block; padding: 6px 0; }
