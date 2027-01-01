@@ -7,11 +7,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / 'site'
+ADDRESS = 'https://arthaat.pages.dev/'
 LESSONS = re.findall(r"id: '(\d+-\d+)'", (ROOT / 'js/course.js').read_text(encoding='utf-8'))
 
-# A test copy: search engines are asked not to list it.
 HEADERS = """/*
-  X-Robots-Tag: noindex
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
 """
@@ -62,5 +61,12 @@ if __name__ == '__main__':
         shutil.copyfile(ROOT / name, target)
     (SITE / '_headers').write_text(HEADERS, encoding='utf-8', newline='\n')
     (SITE / '404.html').write_text(MISSING, encoding='utf-8', newline='\n')
+    # The feedback inbox runs in the worker, and only for its own address. Everything else is plain files.
+    shutil.copyfile(ROOT / 'server/worker.js', SITE / '_worker.js')
+    (SITE / '_routes.json').write_text('{"version": 1, "include": ["/api/*"], "exclude": []}\n', encoding='utf-8', newline='\n')
+    # For Google: every lesson has its own address.
+    pages = [ADDRESS, *(f'{ADDRESS}mockups/lesson?lesson={lesson}' for lesson in LESSONS)]
+    (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{p}</loc></url>\n' for p in pages) + '</urlset>\n', encoding='utf-8', newline='\n')
+    (SITE / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {ADDRESS}sitemap.xml\n', encoding='utf-8', newline='\n')
     all_files = [p for p in SITE.rglob('*') if p.is_file()]
     print(f'{len(all_files)} files, {sum(p.stat().st_size for p in all_files) / 1e6:.1f} MB, lessons {", ".join(LESSONS)}: {SITE}')

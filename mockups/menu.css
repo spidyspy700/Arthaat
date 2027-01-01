@@ -61,3 +61,30 @@ aside .all { display: none; }
 .path .book { border-top: 1px solid #dfc9a3; }
 .path .book__group { border-color: #ead9ba; }
 @media (max-width: 599px) { .mast .all [lang="mr"] { display: none; } .is-past .mast > p { display: none; } .is-past .mast__go { flex: 1; justify-content: space-between; } body:not(.is-past) .mast .button { display: none; } }
+
+/* Tell us: a section on the start page, and a box behind a link on the lesson pages. */
+.tell { display: grid; gap: 14px; }
+.tell__kinds legend { padding: 0; margin-bottom: 8px; font-weight: 600; }
+.tell__kinds div { display: flex; flex-wrap: wrap; gap: 8px; }
+.tell__kinds label { position: relative; cursor: pointer; }
+.tell__kinds input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.tell__kinds span { display: flex; align-items: center; min-height: 44px; padding: 5px 15px; border: 1px solid var(--control); border-radius: 5px; background: var(--paper); }
+.tell__kinds label:hover span { background: var(--wash); }
+.tell__kinds input:checked + span { border-color: var(--ink); background: var(--tint); box-shadow: inset 0 0 0 1px var(--ink); }
+.tell__kinds input:focus-visible + span { outline: 2px solid var(--spot-text); outline-offset: 3px; }
+.tell__label { margin-bottom: -6px; font-weight: 600; }
+.tell__label span { font-weight: 400; }
+.tell textarea { width: 100%; min-height: 130px; padding: 10px 14px; border: 1px solid var(--control); border-radius: 5px; background: #fff; font-size: 18px; line-height: 1.6; resize: vertical; }
+.tell__small { max-width: 62ch; color: var(--quiet); font-size: 15.5px; line-height: 1.55; }
+.tell .button { justify-self: start; background: var(--ink); color: #fff; }
+.tell .button:hover:enabled { background: #000; }
+.tell .button:disabled { background: none; color: var(--quiet); }
+.tell__said:empty { display: none; }
+.tell-link { padding: 0 20px 34px; color: var(--quiet); font-size: 15.5px; text-align: center; }
+.tell-link .link { color: var(--ink); }
+.tell-box { width: min(600px, calc(100% - 24px)); max-height: calc(100dvh - 24px); padding: 0 24px 24px; border: 2px solid var(--ink); border-radius: 6px; background: var(--paper); color: var(--ink); font-size: 17px; text-align: left; overflow-y: auto; }
+.tell-box::backdrop { background: rgb(42 36 32 / .45); }
+.tell-box__top { display: flex; justify-content: space-between; align-items: center; min-height: 60px; }
+.tell-box__top h2 { font: 400 25px/1.3 var(--book); }
+.tell-box__where { margin-bottom: 14px; color: var(--quiet); font-size: 15.5px; }
+@media (max-width: 599px) { .tell-box { padding: 0 16px 20px; } .tell-box__top h2 { font-size: 22px; } .tell__kinds span { padding: 5px 12px; } }

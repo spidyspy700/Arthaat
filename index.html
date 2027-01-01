@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arthaat: advanced English, explained in Marathi</title>
 <meta name="description" content="A free online course in advanced English for Marathi speakers. Grammar first, then emails, interviews and meetings, with every reason explained in Marathi.">
+<link rel="canonical" href="https://arthaat.pages.dev/">
+<meta property="og:title" content="Arthaat: advanced English, explained in Marathi">
+<meta property="og:description" content="A free online course in advanced English for Marathi speakers. Grammar first, then emails, interviews and meetings, with every reason explained in Marathi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arthaat.pages.dev/">
 <link rel="stylesheet" href="mockups/day-1.css">
 <link rel="stylesheet" href="mockups/lesson.css">
 <link rel="stylesheet" href="mockups/start.css">
@@ -62,6 +67,14 @@
     </div>
   </section>
 
+  <section class="tell-us" id="feedback">
+    <div>
+      <h2>Arthaat is new. Help us make it better.</h2>
+      <p class="tell-us__mr" lang="mr">कुठे अडखळलात? एखादं वाक्य कानाला खटकलं? की काही खूप आवडलं? मोकळेपणाने सांगा. तुमच्या सूचनांमधूनच अर्थात अजून चांगलं होईल.</p>
+    </div>
+    <div id="tell"></div>
+  </section>
+
   <section class="begin">
     <p class="begin__mr" lang="mr">चला, सुरुवात करूया.</p>
     <p id="first"></p>
@@ -72,6 +85,7 @@
 import { drawing, scene } from './js/art.js';
 import { $, el, inMr } from './js/ui.js';
 import { lessonNumber, lessons } from './js/course.js';
+import { feedbackForm } from './js/feedback.js';
 import { film } from './js/film.js';
 import { localDate } from './js/progress.js';
 import { contents, lessonMenu } from './js/menu.js';
@@ -140,6 +154,7 @@ let from = 0, long = 0;
 const follow = () => { const h = Math.max(0, Math.min(long, scrollY + innerHeight * 0.62 - from)); if (cord.lastChild) cord.lastChild.style.clipPath = `inset(0 -20px ${long - h}px -20px)`; };
 addEventListener('scroll', follow, { passive: true }); addEventListener('resize', cordFor); document.fonts.ready.then(cordFor);
 
+$('#tell').append(feedbackForm(() => 'Start page'));
 $('#toc').append(contents({ stores, open: next.id, page }));
 lessonMenu({ stores, page, next: () => ({ id: next.id, href: page(next.id, hash), label: hash ? 'Today’s revision:' : 'Next for you:', title: `${n}. ${name}` }) });
 $('#ready').textContent = `All ${lessons.length}. Start with lesson 1, or open any lesson from “All lessons” at the top.`;

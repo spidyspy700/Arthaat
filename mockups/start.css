@@ -117,7 +117,7 @@ html.cover body { display: block; }
 @media (min-width: 900px) { .back { grid-template-columns: 1fr 1.1fr; gap: 5vw; min-height: calc(100svh - 60px); } }
 
 /* ---------- how it works ---------- */
-.cover section > h2 { max-width: 20ch; font: 400 clamp(31px, 3.9vw, 54px)/1.12 var(--book); letter-spacing: -.01em; text-wrap: balance; }
+.cover section > h2, .tell-us h2 { max-width: 20ch; font: 400 clamp(31px, 3.9vw, 54px)/1.12 var(--book); letter-spacing: -.01em; text-wrap: balance; }
 .how { padding: clamp(64px, 11vw, 130px) max(20px, 7vw) clamp(56px, 9vw, 110px); border-top: 2px solid var(--ink); background: var(--paper); }
 .how ol { display: grid; gap: 40px; margin-top: 48px; }
 .how .art { width: 170px; }
@@ -173,3 +173,7 @@ html.cover body { display: block; }
 .page { max-width: 1080px; margin: 0 auto; }
 
 .plainlink { color: inherit; text-underline-offset: 4px; }
+
+.tell-us { display: grid; gap: 26px 6vw; padding: clamp(56px, 8vw, 100px) max(20px, 7vw); border-top: 1px solid var(--line); background: var(--wash); }
+.tell-us__mr { max-width: 34ch; margin-top: 16px; font: 400 19px/1.75 "Noto Serif Deva", serif; }
+@media (min-width: 900px) { .tell-us { grid-template-columns: 1fr 1.1fr; } }

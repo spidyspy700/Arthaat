@@ -88,7 +88,8 @@ export function film(box, opening, ending) {
   const skip = $('.film__skip', box);
   // Phones and tablets swipe from scene to scene. With a mouse, one turn of the wheel, a key or a button does the same.
   const hand = matchMedia('(max-width: 759px), (pointer: coarse)'), swiped = hand.matches;
-  hand.addEventListener('change', () => location.reload());
+  // Never in the middle of a note to us: that would lose it.
+  hand.addEventListener('change', () => { if (!document.querySelector('.tell textarea')?.value) location.reload(); });
   const reel = el('div', swiped ? 'reel' : 'steps'), bar = el('div', 'film__bar'), dots = el('div', 'film__dots'), back = el('button', 'film__back', 'Back'), next = el('button', 'button', 'Next'), aloud = el('p', 'film__aloud');
   const played = panels.map(() => 0), begun = new Map();
   if (swiped) { reel.tabIndex = 0; reel.setAttribute('role', 'group'); reel.setAttribute('aria-label', `The story, in ${panels.length} parts. Swipe, or use the Next button.`); }

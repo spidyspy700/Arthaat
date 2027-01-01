@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arthaat: lesson</title>
+<meta name="description" content="A lesson from Arthaat, a free course in advanced English for Marathi speakers.">
 <link rel="stylesheet" href="day-1.css">
 <link rel="stylesheet" href="lesson.css">
 <link rel="stylesheet" href="menu.css">
@@ -21,6 +22,7 @@ import { nextMilestone } from '../js/story.js';
 import { addDays, addDispute, comeBack, localDate, recordAnswer } from '../js/progress.js';
 import { chapters, lessonNumber, lessons } from '../js/course.js';
 import { allDue, blank, firstWords, keepFirst, nextUp, readStore, storeKey } from '../js/shelf.js';
+import { feedbackLink } from '../js/feedback.js';
 import { lessonMenu } from '../js/menu.js';
 import { tenseMap, tenseTable } from '../js/tenses.js';
 import { $, button, challenge, el, inMr, loom, section } from '../js/ui.js';
@@ -32,6 +34,7 @@ const load = async (id) => (await fetch(`../lessons/${id}.json`)).json();
 const lesson = await load(here), number = lessonNumber(here);
 const { ideas = [], revision = { recall: [], fresh: [] } } = lesson, isTest = lesson.kind === 'test'; // a chapter ends with a test
 document.title = `Arthaat: ${lesson.title}`;
+$('meta[name="description"]').content = lesson.goal.lead;
 
 /* ---------- what the learner has done, lesson by lesson ---------- */
 let storage = null;
@@ -630,6 +633,7 @@ addEventListener('hashchange', () => { show(location.hash.slice(1) || start()); 
 addEventListener('resize', () => redraw?.());
 show(start());
 document.fonts.ready.then(() => redraw?.());
+main.after(feedbackLink(() => { const at = $('h1', main)?.textContent ?? 'the end'; return at.includes(lesson.title) ? `Lesson ${at}` : `Lesson ${number}. ${lesson.title}: ${at}`; }));
 Object.assign(window, { trial: { lesson, lessonSteps, revisionSteps, progress, stores } }); // for checking the trial
 </script>
 </body>
