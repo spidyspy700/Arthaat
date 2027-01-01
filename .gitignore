@@ -6,3 +6,8 @@ node_modules/
 site/
 site.zip
 private-view/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/

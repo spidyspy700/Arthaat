@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="mr"><head><meta charset="utf-8"><title>Status 9: the letter, with a proper stamp</title>
+<link rel="stylesheet" href="../mockups/day-1.css">
+<style>
+/* 1080 x 1920: a ruled page, one line every 76px. Nothing that matters in the top 230 or the bottom 340. */
+body { display: block; position: relative; width: 1080px; height: 1920px; overflow: hidden; padding: 232px 60px 0 164px; font: 500 45px/76px "Noto Serif Deva", "Tiro Latin", serif;
+  background: linear-gradient(90deg, transparent 128px, #e3a552 128px 131px, transparent 131px),
+    repeating-linear-gradient(0deg, transparent 0 74px, #f4ead8 74px 76px) 0 220px, var(--paper); }
+h1 { font: 700 62px/76px "Noto Serif Deva", serif; }
+.gap { margin-top: 76px; } .date { font-size: 40px; }
+.subject { margin: 76px 0 0 -12px; padding-left: 12px; width: 790px; font-size: 53px; font-weight: 700; background: linear-gradient(transparent 6px, var(--tint) 6px 66px, transparent 66px); }
+.sign { text-align: right; padding-right: 70px; font-size: 66px; font-weight: 700; color: var(--spot-text); transform: rotate(-4deg); transform-origin: right; }
+.name { text-align: right; padding-right: 130px; }
+.to { margin-top: 0; font-weight: 700; } .to b { font: 400 62px/76px var(--book); color: var(--spot-text); }
+.ps { font-size: 40px; }
+.stamp { position: absolute; top: 214px; right: 56px; width: 372px; height: 362px; transform: rotate(3deg) scale(.8); transform-origin: top right; filter: drop-shadow(0 2px 2px rgb(70 35 5 / .3)) drop-shadow(0 8px 12px rgb(70 35 5 / .2)); }
+.stamp > svg { display: block; width: 372px; height: 362px; }
+.stamp svg svg { width: 324px !important; height: 240px; margin: 0; }
+</style></head><body>
+<div class="stamp"></div>
+<h1>पत्रलेखन</h1>
+<p class="date">१ जानेवारी २०२७</p>
+<p class="gap">प्रिय संकल्पवीर,</p>
+<p class="subject">विषय: संकल्पाच्या रजेचा अर्ज नामंजूर</p>
+<p>दरवर्षी आपला संकल्प १५ जानेवारीला रजेवर जातो.<br>यंदा रजा नाही. यंदा विचार मराठीत, रुबाब इंग्रजीत!</p>
+<p class="gap">त्यासाठी मी ‘अर्थात’ बनवलं.<br><strong style="font-weight:700">Level up your English, आपल्या मराठीतून!</strong></p>
+<p>रोज अर्धा तास. ६० धडे. सगळे मोफत.</p>
+<p>वाचा, आणि कसं वाटलं, ते नक्की कळवा.</p>
+<p class="sign">अर्थात, मी</p>
+<p class="name">शुभम्</p>
+<p class="to">पत्ता: <b lang="en">arthaat.pages.dev</b></p>
+<p class="ps">ता. क. बघताना बालभारतीची पुस्तकं आठवतील.</p>
+<script type="module">
+import { scene } from '../js/art.js';
+import { range } from '../js/scenes.js';
+const W = 372, H = 362, holes = range(19, (i) => `<circle cx="${6 + i * 20}" cy="0" r="6.5"/><circle cx="${6 + i * 20}" cy="${H}" r="6.5"/>`) + range(18, (i) => `<circle cx="0" cy="${11 + i * 20}" r="6.5"/><circle cx="${W}" cy="${11 + i * 20}" r="6.5"/>`);
+document.querySelector('.stamp').innerHTML = `<svg viewBox="0 0 ${W} ${H}"><mask id="torn"><path fill="#fff" d="M0 0H${W}V${H}H0Z"/><g fill="#000">${holes}</g></mask>
+  <path mask="url(#torn)" fill="#e9b163" d="M0 0H${W}V${H}H0Z"/><path fill="#fbfaf7" stroke="#2a2320" stroke-width="3" d="M22 22H350V266H22Z"/>
+  <text x="24" y="326" style="font:800 50px 'Noto Serif Deva',serif;fill:#2a2320">अर्थात</text>
+  <text x="349" y="300" text-anchor="end" style="font:600 21px 'Noto Serif Deva',serif;fill:#2a2320">६० धडे</text><text x="349" y="331" text-anchor="end" style="font:800 27px 'Noto Serif Deva',serif;fill:#2a2320">मोफत</text></svg>`;
+const art = scene('paar').closest('svg') ?? document.querySelector('.stamp svg svg');
+art.setAttribute('viewBox', '30 17 292 216'); art.setAttribute('x', 24); art.setAttribute('y', 24); art.setAttribute('width', 324); art.setAttribute('height', 240); art.style.overflow = 'hidden';
+document.querySelector('.stamp svg').append(art);
+await document.fonts.ready; window.ready = true;
+</script>
+</body></html>

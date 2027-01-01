@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Status 1: fill in the blank</title>
+<link rel="stylesheet" href="../mockups/day-1.css">
+<style>
+/* 1080 x 1920. Instagram covers roughly the top 250 and the bottom 340, so nothing that matters goes there. */
+body { width: 1080px; height: 1920px; overflow: hidden; display: flex; flex-direction: column; background: var(--paper); }
+header { height: 372px; padding: 0 84px 26px; display: flex; align-items: flex-end; border-bottom: 5px solid var(--ink); background-color: var(--tint);
+  background-image: repeating-linear-gradient(0deg, rgb(255 255 255 / .25) 0 2px, transparent 2px 6px), repeating-linear-gradient(90deg, rgb(143 74 12 / .08) 0 2px, transparent 2px 6px); }
+header p { font: 700 76px/1.35 "Noto Serif Deva", serif; }
+.mr { padding: 36px 84px 0; font: 600 67px/1.5 "Noto Serif Deva", serif; }
+.scene { width: 1080px !important; height: auto; margin-top: 10px; flex: none; }
+.en { padding: 18px 84px 0; font: 400 88px/1.28 var(--book); letter-spacing: -.01em; }
+.en i { display: inline-block; width: 300px; height: 84px; margin: 0 6px; border-bottom: 7px solid var(--spot); vertical-align: -14px; }
+footer { margin-top: auto; height: 582px; padding: 30px 84px 0; background: var(--wash); border-top: 2px solid var(--line); }
+footer p { font: 400 41px/1.4 var(--teach); }
+footer b { display: block; margin-top: 10px; font: 400 64px/1.2 var(--book); color: var(--spot-text); }
+footer .what { margin-top: 6px; font-size: 36px; }
+</style></head><body>
+<header><p lang="mr">रिकामी जागा भरा.</p></header>
+<p class="mr" lang="mr">या बसची वाट बघता बघता माझे केस पांढरे झाले.</p>
+<div id="art"></div>
+<p class="en">I’ve gone <i></i> waiting for this bus.</p>
+<footer><p>The answer is on the first page:</p><b>arthaat.pages.dev</b><p class="what">Advanced English, explained in Marathi. Free.</p></footer>
+<script type="module">import { scene } from '../js/art.js';
+// The joke is about waiting, so the bus must not be there yet: the same drawing without it, cropped to the people and the empty road.
+document.querySelector('#art').append(scene('queue'));
+const art = document.querySelector('#art svg'), drawn = [...art.querySelectorAll('g')].find((g) => /translate\(8 198\)/.test(g.getAttribute('transform')));
+window.busGone = Boolean(drawn); drawn?.remove();
+art.setAttribute('viewBox', '168 30 424 178'); art.setAttribute('aria-label', 'Four people wait at a bus stop beside an empty road');
+await document.fonts.ready; window.ready = true;</script>
+</body></html>

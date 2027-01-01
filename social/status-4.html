@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="mr"><head><meta charset="utf-8"><title>Status 4: a letter</title>
+<link rel="stylesheet" href="../mockups/day-1.css">
+<style>
+/* 1080 x 1920: a ruled page, one line every 76px. Nothing that matters in the top 230 or the bottom 340. */
+body { display: block; position: relative; width: 1080px; height: 1920px; overflow: hidden; padding: 232px 60px 0 164px; font: 500 45px/76px "Noto Serif Deva", "Tiro Latin", serif;
+  background: linear-gradient(90deg, transparent 128px, var(--spot) 128px 131px, transparent 131px 137px, var(--spot) 137px 139px, transparent 139px),
+    repeating-linear-gradient(0deg, transparent 0 74px, #e9d3ac 74px 76px) 0 220px, var(--paper); }
+h1 { font: 700 62px/76px "Noto Serif Deva", serif; }
+.subject { margin: 76px 0 0 -12px; padding-left: 12px; width: 790px; font-size: 53px; font-weight: 700; background: linear-gradient(transparent 6px, var(--tint) 6px 66px, transparent 66px); }
+.sign { text-align: right; padding-right: 70px; font-size: 66px; font-weight: 700; color: var(--spot-text); transform: rotate(-4deg); transform-origin: right; }
+.name { text-align: right; padding-right: 130px; }
+.to { margin-top: 0; font-weight: 700; } .to b { font: 400 62px/76px var(--book); color: var(--spot-text); }
+.ps { font-size: 40px; }
+.stamp { position: absolute; top: 236px; right: 62px; width: 290px; padding: 16px; background: radial-gradient(circle at 10px 10px, var(--paper) 6px, transparent 6.5px) -10px -10px / 20px 20px, var(--tint); transform: rotate(3deg); }
+.stamp div { background: var(--paper); border: 3px solid var(--ink); overflow: hidden; height: 196px; }
+.stamp svg { display: block; width: 252px !important; height: 190px; margin: 0; }
+</style></head><body>
+<div class="stamp"><div></div></div>
+<h1>पत्रलेखन</h1>
+<p>१ जानेवारी २०२७</p>
+<p>प्रति,</p>
+<p>सर्व संकल्पवीर</p>
+<p class="subject">विषय: संकल्पाच्या रजेचा अर्ज नामंजूर</p>
+<p>सप्रेम नमस्कार,</p>
+<p>दरवर्षी आपले संकल्प १५ जानेवारीला रजेवर जातात. यंदा रजा नाही. यंदा इंग्रजीत रुबाब!</p>
+<p>त्यासाठी मी ‘अर्थात’ बनवलं: Advanced English, उलगडून मराठीत. कारण मनाला भिडते, ती मराठीच!</p>
+<p>रोज अर्धा तास. ६० धडे, सगळे मोफत.</p>
+<p>कसं वाटलं, ते नक्की कळवा.</p>
+<p class="sign">अर्थात, मी</p>
+<p class="name">शुभम्</p>
+<p class="to">पत्ता: <b lang="en">arthaat.pages.dev</b></p>
+<p class="ps">ता. क. बघताना बालभारतीची पुस्तकं आठवतील.</p>
+<script type="module">import { scene } from '../js/art.js'; document.querySelector('.stamp div').append(scene('paar')); document.querySelector('.stamp svg').setAttribute('viewBox', '30 20 280 212'); await document.fonts.ready; window.ready = true;</script>
+</body></html>
