@@ -126,6 +126,8 @@ Then run `cognitive-load-analyser` over the chapter. Then three readers. New les
 **Private view (only the user, signed in to Claude): https://claude.ai/artifact/2kd5Py562eWEdq8tXMLjqT**, lessons 1 to 60, no recordings and no microphone there. Made from `private-view/` (not in git): `site/` with all lessons in one `lessons/all.json`.
 If port 8090 is taken: `PORT=8092 node tools/serve.js`, and `PORT=8092` before `pages.mjs`. Every page of every lesson opened without a problem at both sizes on 2027-01-01.
 
+**Code, public since 2027-01-01: https://github.com/spidyspy700/Arthaat** (`origin`, over HTTPS). Work on `week-1`, then move `main` forward. These notes are public too. Pushing does not update the website.
+
 **Test copy online: https://arthaat.pages.dev** *(user, 2026-12-31: Cloudflare, to test on a real learner)*. Cloudflare Pages project `arthaat`, uploaded by hand from the
 browser pane, where the user is signed in. Open to search engines since 2027-01-01 (user: "let google search it"): `robots.txt` and `sitemap.xml` come from `build-site.py`.
 Google Search Console: verified 2027-01-01 by the `google-site-verification` tag in `index.html` (**never remove it**), under the same account as Cloudflare. Sitemap submitted; it said "Couldn't fetch" straight after, though it opens fine: check again. "Request indexing" for the start page hit Google's daily limit: try again on 2027-01-02.
