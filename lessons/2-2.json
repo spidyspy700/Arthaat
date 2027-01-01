@@ -463,7 +463,11 @@
      "right": "I love this song!",
      "why": "You’ll see “I’m loving it” in **advertisements and chats**. In careful English, it’s “I love”.",
      "mr": "मला हे गाणं खूप आवडतंय!",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -602,7 +606,7 @@
    "In his head, Sagar hears तू काय करतोयस? He looks at the buttons. “I’m going to the fourth floor,” he says.",
    "The woman thinks about this. “Every day?”",
    "“Every day,” says Sagar proudly. “Except Sunday.”",
-   "“Good,” she says. “We need people who know where they’re going.” The doors open, and she gets out at the top floor.",
+   "“Good,” she says. “We need people who know where they’re going.” At the fourth floor, the doors open and he gets out. She goes on to the top floor.",
    "At lunch, Sagar tells his new manager about the friendly woman in the lift. His manager stops eating. “She runs the company,” he says. “What did you tell her?” Sagar puts down his spoon. “The truth,” he says."
   ],
   "gloss": [
@@ -668,7 +672,7 @@
     "options": [
      {
       "text": "She got out at the fourth floor.",
-      "reason": "She got out at **the top floor**."
+      "reason": "**Sagar** got out there. She went on to the top floor."
      },
      {
       "text": "She played along with it.",
@@ -710,7 +714,7 @@
     "mr": "लिफ्टमधून बाहेर पडणं",
     "pair": "बाहेर पडणं is “get out”. For a bus or a train, English says “get off”.",
     "place": "the lesson",
-    "seen": "she gets out",
+    "seen": "he gets out",
     "example": "We got out of the lift on the wrong floor."
    },
    {

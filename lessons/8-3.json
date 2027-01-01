@@ -285,7 +285,11 @@
      "right": "She won’t talk to you until you apologise.",
      "why": "“Unless” and “until” both do the job here, so **one of them is enough**.",
      "mr": "तू माफी मागेपर्यंत ती तुझ्याशी बोलणार नाही.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -483,7 +487,7 @@
      },
      {
       "text": "The phone was already broken.",
-      "reason": "It broke **that evening**."
+      "reason": "It was working until **it got wet**."
      },
      {
       "text": "The bucket was open to the rain.",

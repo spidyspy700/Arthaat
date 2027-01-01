@@ -131,7 +131,11 @@
      "right": "I graduated in 2025.",
      "why": "In most countries, “pass out” means **बेशुद्ध पडणं**!",
      "mr": "मी २०२५ मध्ये पदवीधर झालो.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

@@ -75,7 +75,7 @@ p "Not much," the old man whispered back. "A rich man has died. The police think
 p The film was wonderful. There was a storm, a locked room and a letter in green ink. Rohan forgot the bus, the rain and even Sagar. After half an hour, he was sure that the brother hadn't done it. "It's the doctor," he told Sagar quietly.
 p The old man smiled and offered them some popcorn. "That's what I thought," he said, "the first time I saw it."
 p Rohan stopped chewing. "You've seen it before?"
-p "Four times," said the old man. "I had promised my wife that I would never tell anyone the ending." He looked at the screen and sighed. "It's such a pity. The cook was so good in the first part."
+p "Four times," said the old man. "I promised my wife that I would never tell anyone the ending." He looked at the screen and sighed. "It's such a pity. The cook was so good in the first part."
 gl they had blamed each other | त्यांनी एकमेकांना दोष दिला होता
 gl a locked room | आतून बंद असलेली खोली
 gl Rohan stopped chewing | रोहनचं चघळणं थांबलं

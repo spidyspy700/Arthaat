@@ -291,7 +291,11 @@
      "right": "I’ll drop you off at the station.",
      "why": "People will understand you. But to let someone out of a car is **“drop off”**, and a place takes “at”.",
      "mr": "मी तुला स्टेशनवर सोडतो.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

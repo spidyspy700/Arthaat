@@ -45,7 +45,7 @@ g The moon doesn't wait for me when I miss the train. | when I miss the train | 
 g The moon doesn't wait for me when I miss the train, but the tea seller does. | but the tea seller does | "Does" stands for **"waits"**. | माझी ट्रेन चुकते, तेव्हा चंद्र माझ्यासाठी थांबत नाही, पण चहावाला थांबतो.
 x I don't have no umbrella. | I don't have an umbrella. | In plain English, **one no** is enough. | माझ्याकडे छत्री नाही.
 x She don't know the tune. | She doesn't know the tune. | With "she": **"doesn't"**. | तिला चाल माहीत नाही.
-X Me and Rohan wrote a song. | Rohan and I wrote a song. | You'd never say "me wrote". It's common in speech, but on paper, it's **"I"**. | मी आणि रोहनने एक गाणं लिहिलं.
+X Me and Rohan wrote a song. | Rohan and I wrote a song. | You'd never say "me wrote". It's common in speech, but on paper, it's **"I"**. | मी आणि रोहनने एक गाणं लिहिलं. | better
 hd You'll hear these sung. Here's what they say.
 hr I ain't sorry. | "I'm not sorry." | मला वाईट वाटत नाही.
 hr We was young. | "We were young." | आम्ही तरुण होतो.

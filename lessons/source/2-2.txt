@@ -63,7 +63,7 @@ g I understand why you want to wait. | why you want to wait | "Want" is in the m
 g I understand why you want to wait, but we only have ten minutes. | but we only have ten minutes | आपल्याकडे दहा मिनिटं आहेत starts with **"we"** in English. Time is something you **have**. | तुला का थांबायचंय, ते मला समजतंय, पण आपल्याकडे फक्त दहा मिनिटं आहेत.
 x I'm not knowing the answer. | I don't know the answer. | Knowing isn't an activity, so it's **"don't know"**. | मला उत्तर माहीत नाहीये.
 x I am having two brothers. | I have two brothers. | Brothers aren't an activity. For **family**, it's **"have"**. | मला दोन भाऊ आहेत.
-X I'm loving this song! | I love this song! | You'll see "I'm loving it" in **advertisements and chats**. In careful English, it's "I love". | मला हे गाणं खूप आवडतंय!
+X I'm loving this song! | I love this song! | You'll see "I'm loving it" in **advertisements and chats**. In careful English, it's "I love". | मला हे गाणं खूप आवडतंय! | better
 c You want to know whether your friend can lend you a charger. What do you ask?
 * Do you have a charger? | You're asking about **something your friend owns**, so "do" and "have".
 - Are you having a charger? | "Having" is for things you do, **like having lunch**.
@@ -81,7 +81,7 @@ p "Good morning," she says. "So, what do you do?"
 p In his head, Sagar hears तू काय करतोयस? He looks at the buttons. "I'm going to the fourth floor," he says.
 p The woman thinks about this. "Every day?"
 p "Every day," says Sagar proudly. "Except Sunday."
-p "Good," she says. "We need people who know where they're going." The doors open, and she gets out at the top floor.
+p "Good," she says. "We need people who know where they're going." At the fourth floor, the doors open and he gets out. She goes on to the top floor.
 p At lunch, Sagar tells his new manager about the friendly woman in the lift. His manager stops eating. "She runs the company," he says. "What did you tell her?" Sagar puts down his spoon. "The truth," he says.
 gl take a deep breath | खोल श्वास घेणं
 gl the reception desk | स्वागतकक्षातलं टेबल
@@ -96,14 +96,14 @@ c Why does the story say "he's wearing his brother's suit", and not "he wears"?
 - The suit belongs to him. | It's **his brother's**, and the grammar doesn't tell us that.
 c How do we know that the woman enjoyed his answer?
 * She played along with it. | "Every day?" and "We need people who know where they're going" are **gentle jokes**.
-- She got out at the fourth floor. | She got out at **the top floor**.
+- She got out at the fourth floor. | **Sagar** got out there. She went on to the top floor.
 - She told his manager about it. | **Sagar** told his manager.
 j "What do you do?" म्हणजे **तू काय काम करतोस?** सागरने ऐकलं, "तू आत्ता काय करतोयस?" म्हणून त्याने मजल्याचा नंबर सांगितला. तिने चूक दाखवली नाही, तर **त्याच्या उत्तरातच गंमत केली**: आपल्याला कुठे जायचंय, हे माहीत असलेली माणसं हवीच असतात!
 
 + words
 w take a deep breath | खोल श्वास घेणं | Both languages "take" a breath: घेणं. The English word for खोल here is "deep". | takes a deep breath | Take a deep breath before you begin.
 w first day at work | कामाचा पहिला दिवस | In Marathi, the first day is "of" work. In English, it's "at" work, with no "the". | first day at a | How was your first day at work?
-w get out of the lift | लिफ्टमधून बाहेर पडणं | बाहेर पडणं is "get out". For a bus or a train, English says "get off". | she gets out | We got out of the lift on the wrong floor.
+w get out of the lift | लिफ्टमधून बाहेर पडणं | बाहेर पडणं is "get out". For a bus or a train, English says "get off". | he gets out |  We got out of the lift on the wrong floor.
 w wear a suit | सूट घालणं | घालणं is the action of putting it on, and also having it on. English has two: "put on", then "wear". | he's wearing | Do I have to wear a suit?
 w run a company | कंपनी चालवणं | You चालवणं a car and a company in Marathi. In English, you drive a car but run a company. | runs the company | Her family runs a small hotel.
 w tell the truth | खरं सांगणं | You "tell" the truth. You don't "say" it. | "The truth," | To tell the truth, I forgot.

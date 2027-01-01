@@ -56,7 +56,7 @@ g You don't have to pay today. | today | It's free of pressure **for now**. The 
 g You don't have to pay today, but you mustn't lose this receipt. | but you mustn't lose this receipt | First **freedom**, and then **a clear "don't"**. | तुला आज पैसे द्यायची गरज नाही, पण ही पावती हरवू नकोस.
 x You haven't to bring anything. | You don't have to bring anything. | "Have to" makes its "no" with **"don't"**, like any other action. | काही आणायची गरज नाही.
 x He don't have to know. | He doesn't have to know. | One person: **"doesn't"**. Then "have" loses its "s". | त्याला कळायची गरज नाही.
-X You must not worry, everything is fine. | You don't need to worry. Everything's fine. | "Must not" sounds like **a rule against worrying**. "Don't worry" is friendly too. | काळजी करायची गरज नाही, सगळं ठीक आहे.
+X You must not worry, everything is fine. | You don't need to worry. Everything's fine. | "Must not" sounds like **a rule against worrying**. "Don't worry" is friendly too. | काळजी करायची गरज नाही, सगळं ठीक आहे. | better
 c The museum is free on Sundays. What do you tell a visitor?
 * You don't have to buy a ticket. | There's **no need**, because it's free.
 - You mustn't buy a ticket. | This says that buying one is **not allowed**.

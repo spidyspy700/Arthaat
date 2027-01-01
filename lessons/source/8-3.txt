@@ -36,7 +36,7 @@ g I won't know unless you tell me what you need. | what you need | From lesson 3
 g I won't know unless you tell me what you need, so write it down in case I forget. | so write it down in case I forget | "In case" is **विसरलो तर, म्हणून आधीच**. | तुला काय हवंय ते सांगितल्याशिवाय मला कळणार नाही, म्हणून लिहून ठेव, मी विसरलो तर असू दे.
 x Unless you don't hurry, we'll be late. | Unless you hurry, we'll be late. | "Unless" has the **"not" inside it**. | तू घाई केली नाहीस, तर उशीर होईल.
 x Take some water in case you will get thirsty. | Take some water in case you get thirsty. | After "in case", **no "will"**. | तहान लागली तर असू दे, थोडं पाणी घे.
-X Unless and until you apologise, she won't talk to you. | She won't talk to you until you apologise. | "Unless" and "until" both do the job here, so **one of them is enough**. | तू माफी मागेपर्यंत ती तुझ्याशी बोलणार नाही.
+X Unless and until you apologise, she won't talk to you. | She won't talk to you until you apologise. | "Unless" and "until" both do the job here, so **one of them is enough**. | तू माफी मागेपर्यंत ती तुझ्याशी बोलणार नाही. | better
 c Your mother gives you a torch for the trek. Why?
 * She gives it in case it gets dark. | She's getting ready **now** for something that may happen.
 - She gives it unless it gets dark. | This says that in the dark, you **don't get it**!
@@ -64,7 +64,7 @@ gl a bucket | बादली
 gl listened to it carefully | त्याचं लक्षपूर्वक ऐकलं
 c "The phone was in a bucket, in case it got wet." Why is this funny?
 * The bucket was open to the rain. | "The bucket had **no lid**", so the plan couldn't work.
-- The phone was already broken. | It broke **that evening**.
+- The phone was already broken. | It was working until **it got wet**.
 - The bucket was full of onions. | The story **doesn't say** that.
 c When does it rain, according to Aajoba?
 * whenever his knee hurts | "If my knee hurts, it rains." Both halves are short, so it's **always true** for him.

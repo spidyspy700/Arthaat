@@ -71,7 +71,7 @@ c Does Pawar Kaka believe that the boy is Isha?
 * No, but he lets him in. | His last line shows that he **knows very well**.
 - Yes, because he can't read. | He **reads the name** every time.
 - Yes, because he's very old. | He says it as **a joke**.
-j दाढीवाला मुलगा "इशा" म्हणून येतो. पवार काका त्याला पकडत नाहीत. ते म्हणतात, **"one of us is getting old"**, म्हणजे आपल्यापैकी एक जण म्हातारा होतोय! **सरळ आरोप न करता सांगितलं**, की मला सगळं कळलंय.
+j दाढीवाला मुलगा "ईशा" म्हणून येतो. पवार काका त्याला पकडत नाहीत. ते म्हणतात, **"one of us is getting old"**, म्हणजे आपल्यापैकी एक जण म्हातारा होतोय! **सरळ आरोप न करता सांगितलं**, की मला सगळं कळलंय.
 
 + words
 w take something seriously | मनापासून घेणं, गांभीर्याने घेणं | It has "-ly", because it says how you take it: seriously. | took his work seriously | She takes her music seriously.

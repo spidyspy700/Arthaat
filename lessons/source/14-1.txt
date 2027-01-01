@@ -21,7 +21,7 @@ k Keep the smallest words that do the job: "in order to" is "to", "at this point
 g We're late because of the rain and one very slow cow. | and one very slow cow | Fewer words leave room for **a better detail**. | पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला.
 g We're late because of the rain and one very slow cow, so please start without us. | so please start without us | The news, the reason and the request: **nothing else**. | पावसामुळे आणि एका अतिशय निवांत गायीमुळे आम्हाला उशीर झाला, म्हणून आमच्याशिवाय सुरुवात करा.
 x I returned back on Monday. | I returned on Monday. | "Return" already means **परत येणं**. | मी सोमवारी परत आलो.
-x The reason is because I was ill. | The reason is that I was ill. | "Reason" and "because" say **the same thing**. | कारण म्हणजे मी आजारी होतो.
+x The reason is because I was ill. | The reason is that I was ill. | "Reason" and "because" say **the same thing**. | कारण म्हणजे मी आजारी होतो. | better
 X Please be informed that the office is closed. | The office is closed. | They're informed **as soon as** they read it. | ऑफिस बंद आहे. | better
 c You're writing a sign for a broken door. Which one works?
 * Please use the other door. | It's read **in one second**.
@@ -86,7 +86,7 @@ f He told a joke on lawyers. | He told a joke about lawyers. | A joke is **"abou
 c The teacher wants everybody to hear your answer. What does she say?
 * Read it out, please. | मोठ्याने वाचणं is **"read out"**.
 - Read it off, please. | That's for **a screen or a list**.
-s रांग एक किलोमीटर लांब होती. | The queue was [a/one] [kilometre/kilometer/km] long. // The line was [a/one] [kilometre/kilometer/km] long. // It was [a/one] [kilometre/kilometer/km] long queue. | The number comes first, and then **"long"**.
+s रांग एक किलोमीटर लांब होती. | The queue was [a/one] [kilometre/kilometer/km] long. // The line was [a/one] [kilometre/kilometer/km] long. // It was a [kilometre/kilometer/km] long queue. | The number comes first, and then **"long"**.
 no The queue was long one kilometre.
 
 + write | Half the length | paper | Find something you've written: a message, an email, a caption. Today, you're the tailor.

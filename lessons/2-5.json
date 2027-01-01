@@ -925,20 +925,20 @@
   {
    "id": "t2",
    "type": "choose",
-   "ask": "How long is one semester? You began in July, and now it’s September. What do you say?",
-   "correct": 1,
+   "ask": "You began college in July, and now it’s September. What do you say?",
+   "correct": 2,
    "options": [
     {
      "text": "I’m studying here for two months.",
      "reason": "This doesn’t cover **the time from July until now**."
     },
     {
-     "text": "I’ve been studying here for two months.",
-     "reason": "Two months is **a length**, and you’re still there."
-    },
-    {
      "text": "I’ve been studying here since two months.",
      "reason": "“Since” needs **a point**: since July."
+    },
+    {
+     "text": "I’ve been studying here for two months.",
+     "reason": "Two months is **a length**, and you’re still there."
     }
    ]
   },

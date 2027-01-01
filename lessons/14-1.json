@@ -112,7 +112,11 @@
      "wrong": "The reason is because I was ill.",
      "right": "The reason is that I was ill.",
      "why": "“Reason” and “because” say **the same thing**.",
-     "mr": "कारण म्हणजे मी आजारी होतो."
+     "mr": "कारण म्हणजे मी आजारी होतो.",
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     },
     {
      "wrong": "Please be informed that the office is closed.",
@@ -620,10 +624,7 @@
      "The line was one km long.",
      "It was a kilometre long queue.",
      "It was a kilometer long queue.",
-     "It was a km long queue.",
-     "It was one kilometre long queue.",
-     "It was one kilometer long queue.",
-     "It was one km long queue."
+     "It was a km long queue."
     ],
     "reason": "The number comes first, and then **“long”**."
    }

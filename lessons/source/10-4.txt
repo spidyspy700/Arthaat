@@ -26,7 +26,7 @@ g I ran the college help desk for a year. | for a year | It's over, so **"ran"**
 g I ran the college help desk for a year and cut the waiting time from an hour to ten minutes. | and cut the waiting time from an hour to ten minutes | **From** here **to** there: a result that people can see. | मी वर्षभर कॉलेजचं हेल्प डेस्क चालवलं, आणि थांबायचा वेळ एका तासावरून दहा मिनिटांवर आणला.
 x I am having two years of experience. | I have two years of experience. | From lesson 6: you **have** it, all the time. | मला दोन वर्षांचा अनुभव आहे.
 x I have done a course last year. | I did a course last year. | From lesson 7: last year is over, so **"did"**. | मी गेल्या वर्षी एक कोर्स केला.
-X I passed out of college in 2025. | I graduated in 2025. | In most countries, "pass out" means **बेशुद्ध पडणं**! | मी २०२५ मध्ये पदवीधर झालो.
+X I passed out of college in 2025. | I graduated in 2025. | In most countries, "pass out" means **बेशुद्ध पडणं**! | मी २०२५ मध्ये पदवीधर झालो. | better
 c Nikhil wants to show that he's patient. Which line does it?
 * I teach maths to six-year-olds. | Nobody can do that **without** patience.
 - I'm a very patient person. | He says so, but he hasn't **shown** it.

@@ -2,8 +2,8 @@ title A clear update | थोडक्यात नेमकं सांगा
 scene inbox
 order new
 lead The college festival starts tomorrow. The printer can deliver 80 badges today, but you ordered 100. Meera has to decide whether to open the registration desk at nine.
-hook उरलेले बॅज दुपारी येतील. | *The remaining badges will arrive this afternoon. | The remaining badges will reach this afternoon.
-hookloom उरलेले;बॅज;दुपारी;येतील > The remaining;badges;will arrive;this afternoon > 0-0 1-1 2-3 3-2! ^2
+hook उरलेले बॅज उद्या येतील. | *The remaining badges will arrive tomorrow. | The remaining badges will reach tomorrow.
+hookloom उरलेले;बॅज;उद्या;येतील > The remaining;badges;will arrive;tomorrow > 0-0 1-1 2-3 3-2! ^2
 hookwhy **“Arrive”** नंतर ठिकाण सांगितलं नाही तरी चालतं. **“Reach”** वापरलं तर कुठे पोहोचतील ते सांगा, जसं “reach the college”.
 
 + whole | One decision before four | Read the email once. What would you do if you were Meera?

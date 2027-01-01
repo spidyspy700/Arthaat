@@ -410,7 +410,11 @@
      "right": "We’re having our house painted this month.",
      "why": "It’s fine if **you** are holding the brush. If a painter is, it’s “having it painted”.",
      "mr": "या महिन्यात आम्ही घराला रंग लावून घेतोय.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -950,7 +954,7 @@
     "id": "f1",
     "type": "type",
     "ask": "Correct this sentence",
-    "quote": "The road is closing because a bridge is being built.",
+    "quote": "The road is close because a bridge is being built.",
     "accepted": [
      "The road is closed because a bridge is being built.",
      "The road has been closed because a bridge is being built."

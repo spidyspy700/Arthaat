@@ -295,7 +295,11 @@
      "right": "Rohan and I wrote a song.",
      "why": "You’d never say “me wrote”. It’s common in speech, but on paper, it’s **“I”**.",
      "mr": "मी आणि रोहनने एक गाणं लिहिलं.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

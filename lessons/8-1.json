@@ -94,7 +94,11 @@
      "right": "The reason is that we don’t have time.",
      "why": "“Reason” and “because” say **the same thing twice**. After “the reason is”, use “that”.",
      "mr": "कारण असं आहे, की आपल्याकडे वेळ नाही.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [
@@ -502,7 +506,7 @@
      },
      {
       "text": "none of them",
-      "reason": "Each one came **for somebody else**, and even the dog was tired."
+      "reason": "Each one came **for somebody else**, and the dog didn’t want to come either."
      },
      {
       "text": "only Isha",

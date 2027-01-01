@@ -414,7 +414,11 @@
      "right": "You don’t need to worry. Everything’s fine.",
      "why": "“Must not” sounds like **a rule against worrying**. “Don’t worry” is friendly too.",
      "mr": "काळजी करायची गरज नाही, सगळं ठीक आहे.",
-     "fluent": true
+     "fluent": true,
+     "labels": [
+      "Could be better",
+      "Better"
+     ]
     }
    ],
    "grow": [

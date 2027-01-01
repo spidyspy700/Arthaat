@@ -110,7 +110,7 @@ h After "neither", there's no other "not".
 
 + speak | Three words for a friend | Introduce your best friend to someone. Use a list of three that matches, and one pair such as "both… and".
 sp A neat list | She's kind, funny and always hungry.
-sq A list and a pair | She's good at singing, cooking and forgetting birthdays. She's both my oldest friend and my worst driver. I'd trust her with either my life or my dog, but not with my car.
+sq A list and a pair | She's good at singing, cooking and forgetting birthdays. She's both my oldest friend and the worst driver I know. I'd trust her with either my life or my dog, but not with my car.
 sm "Singing, cooking, forgetting": तिन्ही एकाच रूपात. शेवटचा शब्द वेगळा निघाला, की तिथे हसू येतं. "Both… and", "either… or" जोडीनेच.
 n तीन गोष्टी, एकाच रूपात. | Three things in one form.
 n एक जोडी. | One pair: both… and, or either… or.

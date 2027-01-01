@@ -9,24 +9,24 @@
   "scene": "inbox",
   "lead": "The college festival starts tomorrow. The printer can deliver 80 badges today, but you ordered 100. Meera has to decide whether to open the registration desk at nine.",
   "hook": {
-   "mr": "उरलेले बॅज दुपारी येतील.",
+   "mr": "उरलेले बॅज उद्या येतील.",
    "options": [
-    "The remaining badges will reach this afternoon.",
-    "The remaining badges will arrive this afternoon."
+    "The remaining badges will reach tomorrow.",
+    "The remaining badges will arrive tomorrow."
    ],
    "correct": 1,
    "loom": {
     "mr": [
      "उरलेले",
      "बॅज",
-     "दुपारी",
+     "उद्या",
      "येतील"
     ],
     "en": [
      "The remaining",
      "badges",
      "will arrive",
-     "this afternoon"
+     "tomorrow"
     ],
     "pairs": [
      [

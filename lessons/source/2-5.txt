@@ -135,7 +135,7 @@ h Could your neighbour easily reply to your last sentence?
 
 + test
 f She is teaching here since 2015. | She has been teaching here since 2015. // She's been teaching here since 2015. // She has taught here since 2015. | She started in 2015 and **still teaches**: "has been teaching".
-c How long is one semester? You began in July, and now it's September. What do you say?
+c You began college in July, and now it's September. What do you say?
 * I've been studying here for two months. | Two months is **a length**, and you're still there.
 - I've been studying here since two months. | "Since" needs **a point**: since July.
 - I'm studying here for two months. | This doesn't cover **the time from July until now**.

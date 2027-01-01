@@ -16,7 +16,7 @@ g The bus was late, so we walked to the park. | to the park | The place follows 
 g The bus was late, so we walked to the park and arrived just before the rain. | and arrived just before the rain | **The same people** do both, so you needn't say "we" again. | बस उशिरा आली, म्हणून आम्ही बागेपर्यंत चालत गेलो आणि पावसाच्या अगदी आधी पोहोचलो.
 x Because I was ill, so I stayed at home. | Because I was ill, I stayed at home. | One joining word is enough: **"because" or "so"**. | मी आजारी होतो, म्हणून घरीच राहिलो.
 x I'm calling you because of I need help. | I'm calling you because I need help. | Before a full sentence, it's **"because"**. "Because of" takes a thing. | मला मदत हवीये, म्हणून फोन करतोय.
-X The reason is because we don't have time. | The reason is that we don't have time. | "Reason" and "because" say **the same thing twice**. After "the reason is", use "that". | कारण असं आहे, की आपल्याकडे वेळ नाही.
+X The reason is because we don't have time. | The reason is that we don't have time. | "Reason" and "because" say **the same thing twice**. After "the reason is", use "that". | कारण असं आहे, की आपल्याकडे वेळ नाही. | better
 c You didn't answer your friend's call. What do you explain?
 * Because I was driving, I didn't answer. | **One joining word**, at the start.
 - Because I was driving, so I didn't answer. | "Because" is there, so **drop the "so"**.
@@ -70,7 +70,7 @@ c "What lovely fresh air," said Father, although he had water in both shoes. Wha
 - His shoes are the reason for his words. | That would be **"because"**.
 - His words came before the rain. | It has been raining **since ten**.
 c How many of them really wanted to come?
-* none of them | Each one came **for somebody else**, and even the dog was tired.
+* none of them | Each one came **for somebody else**, and the dog didn't want to come either.
 - only the dog | He **hadn't wanted to come either**.
 - only Isha | She only **looked** excited, like the others.
 j प्रत्येक जण **दुसऱ्यासाठी** आला होता! कोणालाच पिकनिक नको होती, पण कोणी बोललंच नाही. शेवटी सगळे कुत्र्याकडे बघतात, म्हणजे **निदान त्याला तरी यायचं असेल**. पण तोही झोपलाय.

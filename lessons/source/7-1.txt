@@ -57,7 +57,7 @@ g I had my laptop repaired last week. | last week | The time comes **last**, as 
 g I had my laptop repaired last week, and it was returned the next day. | and it was returned the next day | By the shop, of course. **It's obvious**, so it isn't said. | मी गेल्या आठवड्यात माझा लॅपटॉप दुरुस्त करून घेतला, आणि तो दुसऱ्या दिवशी परत मिळाला.
 x I had repaired my shoes by the cobbler. | I had my shoes repaired by the cobbler. | Put **the shoes in the middle**. | मी चांभाराकडून बूट दुरुस्त करून घेतले.
 x She had her photo take yesterday. | She had her photo taken yesterday. | After the thing, **the third form: "taken"**. | तिने काल फोटो काढून घेतला.
-X We are painting our house this month. | We're having our house painted this month. | It's fine if **you** are holding the brush. If a painter is, it's "having it painted". | या महिन्यात आम्ही घराला रंग लावून घेतोय.
+X We are painting our house this month. | We're having our house painted this month. | It's fine if **you** are holding the brush. If a painter is, it's "having it painted". | या महिन्यात आम्ही घराला रंग लावून घेतोय. | better
 c Your suit is too long, and a tailor is fixing it. What do you say?
 * I'm having my suit shortened. | The tailor does it **for you**.
 - I'm shortening my suit now. | This puts **the needle in your hand**.
@@ -156,7 +156,7 @@ r passive | What does the English word for "गेला" do in रिपोर�
 r anytense | Take "repaired". Say that the work is going on, that it's finished, and that it's for tomorrow. | It is being repaired. It has been repaired. It will be repaired tomorrow. | "repaired" तसंच, बदलतो फक्त "be".
 r havedone | What's the difference between "I had washed the car" and "I had the car washed"? | In the first, I washed it myself, earlier. In the second, somebody washed it for me. | धुतली होती, आणि धुवून घेतली.
 r words | Which word partners say -चा वास येणं, नीट बघणं and गायब असणं? Use each in a sentence of your own. | Smell of, look closely and be missing. For example: "The kitchen smelt of jaggery. I looked closely, and four laddoos were missing." | आधी मराठीत प्रसंग आठवा, मग इंग्रजीत सांगा.
-f The road is closing because a bridge is being built. | The road is closed because a bridge is being built. // The road has been closed because a bridge is being built. | Somebody closed it, and it stays that way: **"is closed"**.
+f The road is close because a bridge is being built. | The road is closed because a bridge is being built. // The road has been closed because a bridge is being built. | Somebody closed it, and it stays that way: **"is closed"**.
 s तुला कामावर कधी घेतलं? | When were you hired? // When were you [employed/taken on/recruited]? // When did they hire you? // When did they [employ you/take you on/recruit you]? | The company is obvious, so **"were you hired"** is enough.
 no When did you hired? | When you were hired?
 c Your watch stopped, and a shop fixed it. What do you say?
