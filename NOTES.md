@@ -119,7 +119,7 @@ the tests check its pattern for every lesson.
    Small changes: `python tools/edit-lessons.py` (`@id`, then `old ||| new` lines).
 3. `node tools/browser-check/pages.mjs <empty temp folder> <ids>` opens every page at laptop and phone size. Then commit, and move the "Next" above.
 
-Before launch: read every lesson again line by line, test on laptop and phone, `python tools/build-site.py`, and **ask before uploading** (online is still commit 3281dc3, with chapter 1 only). Voices stay paused until then. The user should read the Marathi; no learner has seen chapters 2 to 14 yet.
+Before launch: read every lesson again line by line, test on laptop and phone, `python tools/build-site.py`, and **ask before uploading** (online since 2027-01-01: commit 57c966b, all 60 lessons). Voices stay paused until then. The user should read the Marathi; no learner has seen chapters 2 to 14 yet.
 Then run `cognitive-load-analyser` over the chapter. Then three readers. New lesson: write the file, add it to `lessons` in `js/course.js`, add good and wrong answers to
 `tests/fair-answers.test.js`, read every line alone (plan, rule 11), try it on phone and laptop.
 
